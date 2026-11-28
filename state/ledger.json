@@ -810,15 +810,18 @@
     "2026-11-28T09:30Z": {
       "episode": "062-maas",
       "media": "v/062-maas-a2946ca3.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-26T16:50:42.997Z",
       "postId": "6b08639344b7a2afa8af3100",
       "dueAt": "2026-11-28T09:30:00.000Z",
       "yt": {
         "postId": "6b08639444b7a2afa8af3143",
-        "status": "scheduled",
-        "dueAt": "2026-11-28T09:30:00.000Z"
-      }
+        "status": "failed",
+        "dueAt": "2026-11-28T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-28T09:31:18.389Z",
+      "link": "https://www.instagram.com/reel/DgR7_KtuSMa/"
     },
     "2026-11-28T18:00Z": {
       "episode": "064-islak-not",
@@ -857,6 +860,19 @@
         "postId": "6b09d6d7e19dcd08fbf3ea88",
         "status": "scheduled",
         "dueAt": "2026-11-29T18:00:00.000Z"
+      }
+    },
+    "2026-11-30T09:30Z": {
+      "episode": "085-egri-terazi",
+      "media": "v/085-egri-terazi-39258b06.mp4",
+      "status": "scheduled",
+      "at": "2026-11-28T15:28:34.938Z",
+      "postId": "6b0af354c2294c5dfcd72ba7",
+      "dueAt": "2026-11-30T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0af35579d323bf649003c8",
+        "status": "scheduled",
+        "dueAt": "2026-11-30T09:30:00.000Z"
       }
     }
   }
