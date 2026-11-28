@@ -1,6 +1,6 @@
 {
   "_not": "Cevapsız videoların yorumda cevap durumu. Kontrol saatleri görevi (yorum-kontrol) günceller. durum: bekliyor | taslak | yazildi",
-  "son_kontrol": "2026-11-28T08:25Z",
+  "son_kontrol": "2026-11-28T17:25Z",
   "videolar": {
     "050-bayramlasma": {
       "durum": "taslak",
@@ -96,7 +96,7 @@
     "055-vapur-lambalar": {
       "durum": "taslak",
       "yayin": "2026-11-25T18:06:49Z",
-      "not": "28 Kas 08:25Z (62 saatlik): hâlâ 0 yorum, 10 beğeni. Yanıt yok.",
+      "not": "28 Kas 17:25Z (71 saatlik): hâlâ 0 yorum, 10 beğeni, 1 paylaşım. Yanıt yok. Not: açıklamada hâlâ \"Cevap kapakta: asla\" yazıyor (26 Kas kuralına aykırı, eski yayın).",
       "link": "https://www.instagram.com/reel/DgLIfMRI2Ad/",
       "taslak": "Cevap: Asla! Her vapur ya iki lamba yakar, ya iki lamba söndürür, ya da birini yakıp birini söndürür; yanan lamba sayısı hep ikişer oynar. Sıfırdan başlayan sayı hep çift kalıyor, beş ise tek 💡 Kaptanlar üçer düğmeye bassaydı Lâl'in dileği üç vapurda gerçekleşirdi 😄"
     },
@@ -104,7 +104,7 @@
       "durum": "taslak",
       "yayin": "2026-11-26T09:31:24Z",
       "link": "https://www.instagram.com/reel/DgMyZIPqK--/",
-      "not": "28 Kas 08:25Z (47 saatlik): 5 izleyici yorumu + hesabın 1 yanıtı, 4 beğeni. Kerem 3 kişi (biri vurgu kuralıyla, biri üç notu tek tek ayırıp 'büyük ihtimalle Kerem'), Defne 1. Tartışma yanıtı taslakları yeni kurala göre yenilendi; onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "28 Kas 17:25Z (56 saatlik): değişiklik yok; 6 yorum, 4 beğeni. 08:25Z tartışma yanıtı taslakları (Defne diyen, vurgu kuralı, 'büyük ihtimalle Kerem') hâlâ gönderilmedi; onay bekliyor.",
       "taslak": "Cevap: Kerem! Türkçede soru eki, sorulan şeyin hemen yanına gelir. Necmi kimin yediğini, Defne ne zaman yendiğini soruyor; Kerem ise Hikmet Bey'in dün bir şey yediğini biliyor, bir tek baklava mı onu merak ediyor 😄 Kerem diyen herkese tebrikler 👏",
       "yanitlar": [
         {
@@ -125,7 +125,7 @@
       "durum": "taslak",
       "yayin": "2026-11-26T18:06:10Z",
       "link": "https://www.instagram.com/reel/DgNtKeKzImM/",
-      "not": "28 Kas 08:25Z (38 saatlik): 1 yorum ('Annesi yemiş', şaka), 4 beğeni, 1 paylaşım. Tartışma yanıtı taslağı hazır; onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "28 Kas 17:25Z (47 saatlik): değişiklik yok; 1 yorum ('Annesi yemiş'), 5 beğeni, 1 paylaşım. Taslak hâlâ onay bekliyor.",
       "taslak": "Cevap: Kerem! Türkçede gözüyle gören \"yedi\" der, başkasından duyan \"yemiş\" der. Defne \"Kerem yedi\" diyor, yani olayı kendisi gördü; Necmi \"Defne yemiş\" diyor, yani dedikodu taşıyor 👀 Cam bölmenin ardında sakin sakin yazı yazan Kerem'miş 😄",
       "yanitlar": [
         {
@@ -138,27 +138,27 @@
       "durum": "taslak",
       "yayin": "2026-11-27T09:31:27Z",
       "link": "https://www.instagram.com/reel/DgPXND9gluh/",
-      "not": "28 Kas 08:25Z (23 saatlik): 55 yorum, 61 beğeni, 7 paylaşım; hesap ~17 yoruma yanıt vermiş. Doğru soruyu 7 kişi net kurdu (en beğenilen 28 beğeniyle doğru), 2 kişinin sorusu doğru ama evet/hayır eşlemesi kaymış, 1 kişi 'büyük' yerine 'büyük ya da eşit' demeliydi. Yaygın yanlış: tek eşikli sorular (2'den büyük mü, çift mi, asal), 'tanımsız = bilmiyorum', evet/hayır olmayan sorular, talimat hilesi. Hesap '_ren.09_' yorumunu yanlış okuyup itiraz etmiş; düzeltme taslağı var. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "28 Kas 17:25Z (32 saatlik): 81 yorum, 83 beğeni, 17 paylaşım, 1 repost. Hesap bugün çok sayıda yanıt verdi (en sonuncusu ~17:20Z; kullanıcı telefondan aktif). Net doğru soru 8 kişi (67_bur4k_67 ikinci hâli, sahancio, ali_eren_3281, beytullah.sterk 37 beğeni, _ren.09_, ismailcucener_ alt yanıtta, emnnddk, bricks4kidzcanakkale); soru doğru ama eşleme kaymış 3 (fevzi.fd.5807, saygin_efe_turk, hsynshnvn); koşullu ya da emin değilim 3 (av.elifemirali şansa bağlı, mustafayzc0 dil hilesi, erdemakin21.07 öz-göndermeli soru). Yaygın yanlış: tek eşikli sorular (2'den büyük/küçük, çift, asal), evet-hayır olmayan sorular, talimat hilesi, 'tanımsız = bilmiyorum'. DÜZELTME GEREK: hesap emnnddk'nin yağmur sorusuna yanlış itiraz etti; _ren.09_ düzeltmesi hâlâ gönderilmedi. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
-          "hedef": "'Tuttuğun sayıdan farklı bir sayı tutacak olursam…' (28 beğeni)",
-          "metin": "ilginç yol, hikmet bey'in bilmediği bir şeyi soruya katmışsın. sence burada 'bilmiyorum' demesi dürüst bir cevap mı?"
+          "hedef": "emnnddk alt yanıtı: 'hava durumunu bilmediğini varsaydığım için...' (hesabın itirazı yanlıştı)",
+          "metin": "doğru söylüyorsun, yarın yağar mı hikmet bey de bilemez, 3'te 'evet' diyemez. orayı ters okumuşum"
         },
         {
-          "hedef": "'Aklımdan 1 ya da 2 tuttum, benim sayım seninkinden büyük mü' (eşleme tutmuyor)",
-          "metin": "bir yerde takıldım: hikmet bey 1'i tuttuysa senin sayın da 1 olabilir, 1 1'den büyük mü? 🤔"
-        },
-        {
-          "hedef": "'1 ise evet 2 ise hayır 3 ise bilmiyorum de' yorumu",
-          "metin": "hikmet bey 'kendi sayımı biliyorum, bilmiyorum demem ki' dedi ama. sayısı 3'ken 'bilmiyorum' derse yalan söylemiş olur"
-        },
-        {
-          "hedef": "'_ren.09_' açıklaması (hesap önce yanlış okumuştu)",
+          "hedef": "_ren.09_ açıklaması (devreden düzeltme)",
           "metin": "haklısın, 'çeksem' kısmını atlamışım, sen gerçekten çektin diye okudum 🙈"
         },
         {
-          "hedef": "'Bilmiyorum ne anlama geliyor' sorusu",
-          "metin": "hikmet bey sorunun cevabını gerçekten bilemiyorsa 'bilmiyorum' diyor, yalan yok. necmi'nin dediği gibi, bazen o bile her şeyi söylüyor"
+          "hedef": "yakisikli_cocuk212 alt yanıtı: '2 tanımsız oluyor o yüzden bilmiyorum'",
+          "metin": "0'ı 1'e bölünce tanımsız olmuyor, 0 çıkıyor. 0 pozitif mi diye sorsan hikmet bey ne der?"
+        },
+        {
+          "hedef": "av.elifemirali: kalan iki sayıdan biri, tek geldi, asal mı",
+          "metin": "'tek geldi' kısmı şansa kalmış ama, çift gelseydi ne yapacaktın?"
+        },
+        {
+          "hedef": "fevzi.fd.5807 alt yanıtı: 1 için de 'evet dersin' yazmış",
+          "metin": "1'i tuttuysa da 'evet' yazmışsın, o zaman 1'le 3'ü nasıl ayıracaksın?"
         }
       ]
     },
@@ -166,31 +166,41 @@
       "durum": "taslak",
       "yayin": "2026-11-27T18:06:12Z",
       "link": "https://www.instagram.com/reel/DgQSAciBVhD/",
-      "not": "28 Kas 08:25Z (14 saatlik): 57 yorum, 180 beğeni, 47 paylaşım; hesap 14 yoruma yanıt vermiş (ihsannuriyasar zincirindeki düzeltme dahil). Defne'nin yöntemini 2 kişi buldu (biri 20 turla olasılığı da yazdı, öbürü 'hangisi kırmızı' diyerek). Çoğunluk ek araçlı fiziksel yollar (renkli kâğıt 75 beğeni, karıştırma/üst üste çizme, kırmızı cam, camgöbeği ışık, çiçek, ısı) ya da güvene dayalı yollar (anket, etiket, yapay zekâ, spektrofotometre, yemin). Şakalar önde: 'Yediririm' 51, 'tadı farklı' 27. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "28 Kas 17:25Z (23 saatlik): 92 yorum, 285 beğeni, 57 paylaşım, 3 repost. Hesap bugün ~20 yoruma yanıt verdi (çoğu 'kalemler opaksa?', 'size güvenmiyor'). Defne'nin yolunu 3 kişi kurdu (mutidmr, oguzlpt, nazmi.gunduz19). Çoğunluk ek araçlı fiziksel yollar (renkli kâğıt, karıştırma, mavi kalem, kırmızı cam, çay bardağı, ışık, çiçek, ısı) ve güvene dayalı yollar (yapay zekâ, etiket, yemin, tık/çarpı alışkanlığı, spektrofotometre). Şakalar önde: 'tadı farklı' 112, 'Yediririm' 51, şiddet 36. EMİN DEĞİLİM: hesabın azizjuaneten yanıtındaki 'mor da turkuaz da aynı mavimsi gri' iddiası, ihsannuriyasar düzeltmesindeki mürekkep-zemin mantığıyla çelişiyor olabilir. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
-          "hedef": "mutidmr: göz kapat, Necmi değiştirsin ya da değiştirmesin, 20 tur 1/2^20",
-          "metin": "1/2^20'ye kadar götürmen hoş olmuş. sence necmi kaçıncı turda 'tamam, farklılar' der?"
+          "hedef": "nazmi.gunduz19 alt yanıtı: 'oyunu kendisi kuran o... hile olmaz' (hesap önce hile itirazı yapmıştı)",
+          "metin": "sırtında karıştırırsa hile yeri kalmıyor, orada haklısın. tek seferde bilsen 'şans' der ama, kaç kere üst üste bilmen lazım sence?"
         },
         {
-          "hedef": "oguzlpt: Defne arkasını döner, Necmi karıştırır, Defne kırmızıyı söyler, tekrar",
-          "metin": "defne'nin her seferinde 'kırmızı bu' demesi şart mı sence? necmi hangisini nereye koyduğunu zaten biliyor"
+          "hedef": "papyonadam_: çay bardağının arkasından bakmak",
+          "metin": "çay bardağını kırmızı cam niyetine kullanmak yaratıcı ☕ çay açık demlenmiş olsa da fark çıkar mı sence?"
         },
         {
-          "hedef": "mekemins: 'İkisini üst üste çiz'",
-          "metin": "kesiştikleri yer koyulaşırsa necmi onu görebilir. ama 'aynı kalemle üst üste çizince de koyulaşıyor' derse ne dersin?"
+          "hedef": "omergg_31: maviyle sarıdan yeşil yapmak, kırmızıyı kanıtlayamamak",
+          "metin": "kırmızıyı kanıtlaman gerekmiyor aslında, necmi'nin ikna olması gereken tek şey iki kalemin farklı olduğu. bu işini kolaylaştırır mı?"
         },
         {
-          "hedef": "kucukdinazor0: 'tatları farklı, kırmızı daha acı' (27 beğeni)",
+          "hedef": "fatihtugrasahin: tık genelde yeşil, çarpı kırmızı",
+          "metin": "'genelde' necmi'ye yetmez, kimseye güvenmeyen adam alışkanlığa hiç güvenmez 😄"
+        },
+        {
+          "hedef": "kucukdinazor0: 'tatları farklı, kırmızı daha acı' (112 beğeni, hâlâ yanıtsız)",
           "metin": "necmi kimseye güvenmiyor ama kalemi yalayacak kadar da gözü kara değil 😄"
         },
         {
-          "hedef": "okidokiyusuf: 'Yapay zekaya fotoğrafını çeker atarım'",
-          "metin": "necmi videoda 'makineye de güvenmiyorum' dedi ama, yapay zekâ da sonuçta makine"
+          "hedef": "İSTEĞE BAĞLI DÜZELTME: hesabın azizjuaneten yanıtı (emin değilim)",
+          "metin": "bir düzeltme: boya karışınca mor turkuazdan daha koyu çıkabilir, necmi o koyuluğu görebilir. orada fazla kesin konuşmuşum"
         }
       ]
+    },
+    "062-maas": {
+      "durum": "bekliyor",
+      "yayin": "2026-11-28T09:31:18Z",
+      "link": "https://www.instagram.com/reel/DgR7_KtuSMa/",
+      "not": "28 Kas 17:25Z (8 saatlik): 0 yorum, 8 beğeni, 5 paylaşım. Yanıt yok."
     }
   },
-  "son_kontrol_not": "28 Kas 08:25Z: yerleşik tarayıcıda oturum açık; 054, 055, 058, 059, 060, 061 yorumları (alt yanıtlar dahil) okundu. Cevap taslağı yazılmadı (28 Kas kuralı); yalnız tartışma yanıtı taslakları. Hiçbir şey gönderilmedi.",
+  "son_kontrol_not": "28 Kas 17:25Z: yerleşik tarayıcıda oturum açık; 055, 058, 059, 060, 061, 062 okundu (alt yanıtlar dahil). Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları ve iki düzeltme. Hiçbir şey gönderilmedi.",
   "_kural_28kas": "28 Kas kuralı: taslaklarda cevap yok. Eski 'taslak' alanlarındaki cevap metinleri kural öncesinden kalma; kullanıcı bir video için açıkça 'cevabı yaz' demedikçe kullanılmaz. 'yanitlar' yalnız tartışma yanıtı taslaklarıdır."
 }
