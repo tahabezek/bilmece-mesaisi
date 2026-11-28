@@ -826,15 +826,18 @@
     "2026-11-28T18:00Z": {
       "episode": "064-islak-not",
       "media": "v/064-islak-not-21094e24.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-26T19:20:32.968Z",
       "postId": "6b0886b2ce64081689e7bd7e",
       "dueAt": "2026-11-28T18:00:00.000Z",
       "yt": {
         "postId": "6b0886b31fa40915828fdfad",
-        "status": "scheduled",
-        "dueAt": "2026-11-28T18:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-11-28T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/VpUuzMyB9SU"
+      },
+      "sentAt": "2026-11-28T18:05:22.783Z",
+      "link": "https://www.instagram.com/reel/DgS2s-9BD3M/"
     },
     "2026-11-29T09:30Z": {
       "episode": "075-kopru-tren",
@@ -873,6 +876,19 @@
         "postId": "6b0af35579d323bf649003c8",
         "status": "scheduled",
         "dueAt": "2026-11-30T09:30:00.000Z"
+      }
+    },
+    "2026-11-30T18:00Z": {
+      "episode": "077-bekci",
+      "media": "v/077-bekci-c60e0d5d.mp4",
+      "status": "scheduled",
+      "at": "2026-11-28T19:09:13.972Z",
+      "postId": "6b0b270c6deb644351d086bf",
+      "dueAt": "2026-11-30T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0b270d5e276ead9fc85e87",
+        "status": "scheduled",
+        "dueAt": "2026-11-30T18:00:00.000Z"
       }
     }
   }
