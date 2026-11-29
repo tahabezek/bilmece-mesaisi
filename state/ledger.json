@@ -842,15 +842,18 @@
     "2026-11-29T09:30Z": {
       "episode": "075-kopru-tren",
       "media": "v/075-kopru-tren-bd89e88b.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-27T16:36:18.936Z",
       "postId": "6b09b1b32137ad18e1dbca52",
       "dueAt": "2026-11-29T09:30:00.000Z",
       "yt": {
         "postId": "6b09b1b4b83ec61257e38cf1",
-        "status": "scheduled",
-        "dueAt": "2026-11-29T09:30:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-11-29T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/EgTvm3z-Avg"
+      },
+      "sentAt": "2026-11-29T09:31:52.415Z",
+      "link": "https://www.instagram.com/reel/DgUg1VJof7x/"
     },
     "2026-11-29T18:00Z": {
       "episode": "076-torunlar",
@@ -889,6 +892,19 @@
         "postId": "6b0b270d5e276ead9fc85e87",
         "status": "scheduled",
         "dueAt": "2026-11-30T18:00:00.000Z"
+      }
+    },
+    "2026-12-01T09:30Z": {
+      "episode": "088-cekilis",
+      "media": "v/088-cekilis-640bbd4d.mp4",
+      "status": "scheduled",
+      "at": "2026-11-29T15:30:31.039Z",
+      "postId": "6b0c4547ccd886702807c3ed",
+      "dueAt": "2026-12-01T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0c45477409e3e8628b1b78",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T09:30:00.000Z"
       }
     }
   }
