@@ -1,6 +1,6 @@
 {
   "_not": "Cevapsız videoların yorumda cevap durumu. Kontrol saatleri görevi (yorum-kontrol) günceller. durum: bekliyor | taslak | yazildi",
-  "son_kontrol": "2026-11-28T17:25Z",
+  "son_kontrol": "2026-11-29T08:30Z",
   "videolar": {
     "050-bayramlasma": {
       "durum": "taslak",
@@ -104,7 +104,7 @@
       "durum": "taslak",
       "yayin": "2026-11-26T09:31:24Z",
       "link": "https://www.instagram.com/reel/DgMyZIPqK--/",
-      "not": "28 Kas 17:25Z (56 saatlik): değişiklik yok; 6 yorum, 4 beğeni. 08:25Z tartışma yanıtı taslakları (Defne diyen, vurgu kuralı, 'büyük ihtimalle Kerem') hâlâ gönderilmedi; onay bekliyor.",
+      "not": "29 Kas 08:30Z (71 saatlik): değişiklik yok; 6 yorum, 4 beğeni. Tartışma taslakları (Defne diyen, vurgu kuralı, 'büyük ihtimalle Kerem') hâlâ onay bekliyor; hiçbir şey gönderilmedi.",
       "taslak": "Cevap: Kerem! Türkçede soru eki, sorulan şeyin hemen yanına gelir. Necmi kimin yediğini, Defne ne zaman yendiğini soruyor; Kerem ise Hikmet Bey'in dün bir şey yediğini biliyor, bir tek baklava mı onu merak ediyor 😄 Kerem diyen herkese tebrikler 👏",
       "yanitlar": [
         {
@@ -125,7 +125,7 @@
       "durum": "taslak",
       "yayin": "2026-11-26T18:06:10Z",
       "link": "https://www.instagram.com/reel/DgNtKeKzImM/",
-      "not": "28 Kas 17:25Z (47 saatlik): değişiklik yok; 1 yorum ('Annesi yemiş'), 5 beğeni, 1 paylaşım. Taslak hâlâ onay bekliyor.",
+      "not": "29 Kas 08:30Z (62 saatlik): değişiklik yok; 1 yorum ('Annesi yemiş'), 5 beğeni, 1 paylaşım. Taslak hâlâ onay bekliyor.",
       "taslak": "Cevap: Kerem! Türkçede gözüyle gören \"yedi\" der, başkasından duyan \"yemiş\" der. Defne \"Kerem yedi\" diyor, yani olayı kendisi gördü; Necmi \"Defne yemiş\" diyor, yani dedikodu taşıyor 👀 Cam bölmenin ardında sakin sakin yazı yazan Kerem'miş 😄",
       "yanitlar": [
         {
@@ -138,7 +138,7 @@
       "durum": "taslak",
       "yayin": "2026-11-27T09:31:27Z",
       "link": "https://www.instagram.com/reel/DgPXND9gluh/",
-      "not": "28 Kas 17:25Z (32 saatlik): 81 yorum, 83 beğeni, 17 paylaşım, 1 repost. Hesap bugün çok sayıda yanıt verdi (en sonuncusu ~17:20Z; kullanıcı telefondan aktif). Net doğru soru 8 kişi (67_bur4k_67 ikinci hâli, sahancio, ali_eren_3281, beytullah.sterk 37 beğeni, _ren.09_, ismailcucener_ alt yanıtta, emnnddk, bricks4kidzcanakkale); soru doğru ama eşleme kaymış 3 (fevzi.fd.5807, saygin_efe_turk, hsynshnvn); koşullu ya da emin değilim 3 (av.elifemirali şansa bağlı, mustafayzc0 dil hilesi, erdemakin21.07 öz-göndermeli soru). Yaygın yanlış: tek eşikli sorular (2'den büyük/küçük, çift, asal), evet-hayır olmayan sorular, talimat hilesi, 'tanımsız = bilmiyorum'. DÜZELTME GEREK: hesap emnnddk'nin yağmur sorusuna yanlış itiraz etti; _ren.09_ düzeltmesi hâlâ gönderilmedi. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "29 Kas 08:30Z (47 saatlik): 105 yorum (+24), 84 beğeni, 17 paylaşım, 1 repost. Hesap dün ~18:00Z'de 15+ yanıt verdi (yakisikli_cocuk212 ve av.elifemirali konuşmaları dahil; o iki taslak düşürüldü), kaankucuk16'ya 'evet' dedi. Yeni doğru: kaankucuk16 (rastgele kalan kart), bahattin.aksinir (aklından 1 ya da 2; yanıtsız); xxnur42xx dürtmeden sonra özünü kurdu. Toplam net doğru 10. Yeni yanlışlar: tek eşik '2'den büyük mü' (o.bilal_ayar, sabrivriv, asslansamet, tajibayev_15; hesap hepsine yanıt verdi), fatih.akan.9 (Hikmet'in bildiği kalan kartları soruyor, 2'de 'bilmiyorum' diyemez), nurettin_efe38 ('2, 2'den büyük değil' sorusuna 'bilmiyorum' der sanıyor). DÜZELTME hâlâ gerek: emnnddk (yağmur sorusu doğruydu, hesap yanlış itiraz etti) ve _ren.09_. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "emnnddk alt yanıtı: 'hava durumunu bilmediğini varsaydığım için...' (hesabın itirazı yanlıştı)",
@@ -149,16 +149,24 @@
           "metin": "haklısın, 'çeksem' kısmını atlamışım, sen gerçekten çektin diye okudum 🙈"
         },
         {
-          "hedef": "yakisikli_cocuk212 alt yanıtı: '2 tanımsız oluyor o yüzden bilmiyorum'",
-          "metin": "0'ı 1'e bölünce tanımsız olmuyor, 0 çıkıyor. 0 pozitif mi diye sorsan hikmet bey ne der?"
+          "hedef": "nurettin_efe38 alt yanıtı: '2 ihtimali olmaz, küçük olmuyor, bilmiyorum demesi gerekir'",
+          "metin": "2, 2'den büyük değil ki, hikmet bey bunu biliyor. kendi sayısını bilen adam neden 'bilmiyorum' desin?"
         },
         {
-          "hedef": "av.elifemirali: kalan iki sayıdan biri, tek geldi, asal mı",
-          "metin": "'tek geldi' kısmı şansa kalmış ama, çift gelseydi ne yapacaktın?"
+          "hedef": "fatih.akan.9: 'kalan kartlardaki sayılar sendekinden küçük mü' (2'de bilmiyorum der sanıyor)",
+          "metin": "kalan iki kartın ne olduğunu hikmet bey zaten biliyor, kendi sayısını bildiği için. 2'yi tuttuysa gerçekten 'bilmiyorum' der mi?"
+        },
+        {
+          "hedef": "bahattin.aksinir: 'aklımdan 1 ya da 2 tuttum, seninki benimkinden büyük mü' (doğru yol, yanıtsız)",
+          "metin": "aklından tutman güzel yol, kart çekmeye bile gerek kalmıyor. hikmet bey üç sayıda ne der, onu yazmamışsın ama 🙂"
         },
         {
           "hedef": "fevzi.fd.5807 alt yanıtı: 1 için de 'evet dersin' yazmış",
           "metin": "1'i tuttuysa da 'evet' yazmışsın, o zaman 1'le 3'ü nasıl ayıracaksın?"
+        },
+        {
+          "hedef": "YEDEK: xxnur42xx ikinci yanıtı ('...ya da küçük mü demiş olcak'), hesabın 'çok yaklaştın'ından sonra",
+          "metin": "'küçük mü' kısmı ikinci soru olur ama 😄 tek soruyla bitirebiliyor musun?"
         }
       ]
     },
@@ -166,11 +174,27 @@
       "durum": "taslak",
       "yayin": "2026-11-27T18:06:12Z",
       "link": "https://www.instagram.com/reel/DgQSAciBVhD/",
-      "not": "28 Kas 17:25Z (23 saatlik): 92 yorum, 285 beğeni, 57 paylaşım, 3 repost. Hesap bugün ~20 yoruma yanıt verdi (çoğu 'kalemler opaksa?', 'size güvenmiyor'). Defne'nin yolunu 3 kişi kurdu (mutidmr, oguzlpt, nazmi.gunduz19). Çoğunluk ek araçlı fiziksel yollar (renkli kâğıt, karıştırma, mavi kalem, kırmızı cam, çay bardağı, ışık, çiçek, ısı) ve güvene dayalı yollar (yapay zekâ, etiket, yemin, tık/çarpı alışkanlığı, spektrofotometre). Şakalar önde: 'tadı farklı' 112, 'Yediririm' 51, şiddet 36. EMİN DEĞİLİM: hesabın azizjuaneten yanıtındaki 'mor da turkuaz da aynı mavimsi gri' iddiası, ihsannuriyasar düzeltmesindeki mürekkep-zemin mantığıyla çelişiyor olabilir. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "29 Kas 08:30Z (38 saatlik): 111 yorum (+19), 339 beğeni, 63 paylaşım, 4 repost. Hesap dün akşam 6 yanıt daha verdi (fatihtugrasahin 'ama buna inanmıyor' dahil; o taslak düşürüldü). Defne'nin yolunu kuran yeni kimse yok (hâlâ 3: mutidmr, oguzlpt, nazmi.gunduz19). Yeni yorumlar çoğunlukla ek araçlı: üst üste çizip renk karıştırma (patat_osman, ihsannuriyasar tartışması sürüyor), çay bardağı + prizma (burakeminaga), kravat + renk körü gözlüğü (duru_baydur), Google'a sor. 'tadı farklı' 177 beğeniye çıktı, hâlâ yanıtsız; altına 'bunu neden biliyorsun / küçük bir çocuktum' şakası geldi. EMİN DEĞİLİM (devreden): azizjuaneten yanıtındaki 'mor da turkuaz da aynı mavimsi gri' iddiası. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "nazmi.gunduz19 alt yanıtı: 'oyunu kendisi kuran o... hile olmaz' (hesap önce hile itirazı yapmıştı)",
           "metin": "sırtında karıştırırsa hile yeri kalmıyor, orada haklısın. tek seferde bilsen 'şans' der ama, kaç kere üst üste bilmen lazım sence?"
+        },
+        {
+          "hedef": "kucukdinazor0: 'tatları farklı, kırmızı daha acı' (177 beğeni, hâlâ yanıtsız)",
+          "metin": "necmi kimseye güvenmiyor ama kalemi yalayacak kadar da gözü kara değil 😄"
+        },
+        {
+          "hedef": "burakeminaga: çay bardağının arkası + bardak prizma gibi (3 saatlik, yanıtsız)",
+          "metin": "çay bardağından prizma yapmak iddialı 😎 masada çay olmasaydı ne yapardın?"
+        },
+        {
+          "hedef": "duru_baydur: kravata çizik, opaksa renk körü gözlüğü, 'ona da inanmazsa kanıtlayamayız'",
+          "metin": "gözlük fikri gerçek ama her renk körüne işe yaramıyor. 'kanıtlayamayız' demek için erken bence"
+        },
+        {
+          "hedef": "patat_osman (ana yorum): iki kalemle üst üste çizip farklı renk çıkarmak",
+          "metin": "üst üste çizince fark mürekkebe kalıyor, kapatıcı kalemde üstteki alttakini örter. necmi'nin 'oyunu ben kuracağım' lafı boşuna değil bence"
         },
         {
           "hedef": "papyonadam_: çay bardağının arkasından bakmak",
@@ -179,14 +203,6 @@
         {
           "hedef": "omergg_31: maviyle sarıdan yeşil yapmak, kırmızıyı kanıtlayamamak",
           "metin": "kırmızıyı kanıtlaman gerekmiyor aslında, necmi'nin ikna olması gereken tek şey iki kalemin farklı olduğu. bu işini kolaylaştırır mı?"
-        },
-        {
-          "hedef": "fatihtugrasahin: tık genelde yeşil, çarpı kırmızı",
-          "metin": "'genelde' necmi'ye yetmez, kimseye güvenmeyen adam alışkanlığa hiç güvenmez 😄"
-        },
-        {
-          "hedef": "kucukdinazor0: 'tatları farklı, kırmızı daha acı' (112 beğeni, hâlâ yanıtsız)",
-          "metin": "necmi kimseye güvenmiyor ama kalemi yalayacak kadar da gözü kara değil 😄"
         },
         {
           "hedef": "İSTEĞE BAĞLI DÜZELTME: hesabın azizjuaneten yanıtı (emin değilim)",
@@ -198,7 +214,23 @@
       "durum": "bekliyor",
       "yayin": "2026-11-28T09:31:18Z",
       "link": "https://www.instagram.com/reel/DgR7_KtuSMa/",
-      "not": "28 Kas 17:25Z (8 saatlik): 0 yorum, 8 beğeni, 5 paylaşım. Yanıt yok."
+      "not": "29 Kas 08:30Z (23 saatlik): hâlâ 0 yorum, 9 beğeni, 6 paylaşım. Yanıt yok."
+    },
+    "064-islak-not": {
+      "durum": "taslak",
+      "yayin": "2026-11-28T18:05:22Z",
+      "link": "https://www.instagram.com/reel/DgS2s-9BD3M/",
+      "not": "29 Kas 08:30Z (14 saatlik): 2 yorum, 15 beğeni, 1 paylaşım. İki yorum da doğru şifreyi ve ek gerekçesini yazdı (biri üçüncü eki '-a' diye yanlış andı, notta 'ın'). Hesap henüz yanıt vermedi. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "Üçüncü eki '-a' diye yazan doğru yorum (4 beğeni)",
+          "metin": "üçüncü ek notta 'a' değil ama 👀 'a' olsaydı iki rakam birden uyardı"
+        },
+        {
+          "hedef": "Üç eki tek tek açıklayan doğru yorum (6 beğeni)",
+          "metin": "üç eki de tek tek tartmışsın. 'u' alan başka bir rakam bulan çıkar mı, merak ediyorum"
+        }
+      ]
     }
   },
   "son_kontrol_not": "28 Kas 17:25Z: yerleşik tarayıcıda oturum açık; 055, 058, 059, 060, 061, 062 okundu (alt yanıtlar dahil). Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları ve iki düzeltme. Hiçbir şey gönderilmedi.",
