@@ -1,6 +1,6 @@
 {
   "_not": "Cevapsız videoların yorumda cevap durumu. Kontrol saatleri görevi (yorum-kontrol) günceller. durum: bekliyor | taslak | yazildi",
-  "son_kontrol": "2026-11-29T16:15Z",
+  "son_kontrol": "2026-11-30T16:30Z",
   "videolar": {
     "050-bayramlasma": {
       "durum": "taslak",
@@ -138,7 +138,7 @@
       "durum": "taslak",
       "yayin": "2026-11-27T09:31:27Z",
       "link": "https://www.instagram.com/reel/DgPXND9gluh/",
-      "not": "29 Kas 16:15Z (55 saatlik): 108 yorum (+3), 84 beğeni, 17 paylaşım, 1 repost. Yeni: senalyy.offical tek eşik 'ikiden büyük mü' (hesap 14:48Z 'hayır derse 1 ve 2 olabilir' dedi); beytullah.sterk, blgrc_cinar'ın 'asal mı diye sor' yorumuna 'evet derse 2 mi 3 mü' diye doğru itiraz etti (yanıt gerekmez). Net doğru hâlâ 10. Hesap bekleyen taslakların hiçbirini göndermedi. DÜZELTME hâlâ gerek: emnnddk ve _ren.09_. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "30 Kas 16:20Z (79 saatlik, 72 saat penceresinin dışında, düzeltmeler bekliyor diye bakıldı): değişiklik yok; 108 yorum, 85 beğeni, 17 paylaşım, son 24 saatte yeni yorum yok. Hesap emnnddk ve _ren.09_ düzeltmelerini göndermedi. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "emnnddk alt yanıtı: 'hava durumunu bilmediğini varsaydığım için...' (hesabın itirazı yanlıştı)",
@@ -174,12 +174,8 @@
       "durum": "taslak",
       "yayin": "2026-11-27T18:06:12Z",
       "link": "https://www.instagram.com/reel/DgQSAciBVhD/",
-      "not": "29 Kas 16:15Z (46 saatlik): 121 yorum (+10), 345 beğeni, 64 paylaşım, 4 repost. Hesap 14:30–15:54Z arası telefondan 3 yanıt verdi (senalyy.offical siyah-beyaz filtre ve gözlük: 'makineye güvenmiyor'; mehmet_eren7225 yaprak/kalp: 'hayatı boyunca hep gri onlar'). mehmet_eren7225 'hiç mi dememişler ağaç yaprağı yeşil diye 😂' ile döndü (iki kez yazmış), yeni taslak eklendi. ihsannuriyasar, patat_osman'a 'ikimizinki aynı mantık' dedi (haklı: ikisi de saydam mürekkebin karışmasına dayanıyor; aralarındaki tartışma, yanıt önerilmedi). papyonadam_, burakeminaga'ya 'çalma, biz yazdık' şakası yaptı. 'tadı farklı' 182 beğeni, hâlâ yanıtsız. Bekleyen taslakların hiçbiri gönderilmedi. EMİN DEĞİLİM (devreden): azizjuaneten yanıtındaki 'mor da turkuaz da aynı mavimsi gri' iddiası.",
+      "not": "30 Kas 16:20Z (70 saatlik): 122 yorum, 357 beğeni, 66 paylaşım, 5 repost. Hesap telefondan aktif: dün ~17Z sumeyya_adymn (ışık kırılması: \"kırmızı yeşilden daha az kırılır\", fizikçe doğru) ve mehmet_eren7225 (\"farklı renk çıkması zor\") yanıtlandı; bugün ~15:30Z muratakarsuuuu_ (kalem üstündeki yazı: \"necmi onlara inanmıyor\") ve senalyy.offical (\"niye güvenmiyor\": \"kandırdığınızı düşünüyor\") yanıtlandı. mehmet_eren7225 taslağı düştü. burakeminaga ile papyonadam_ arasında çay bardağı fikri yüzünden atışma çıktı (21 saat önce, burakeminaga \"iftira\" dedi); ikisine yazılacak çay bardağı taslakları şimdilik bekletilsin. \"tadı farklı\" 190 beğeni, hâlâ yanıtsız. Bekleyen taslakların hiçbiri gönderilmedi. EMİN DEĞİLİM (devreden): azizjuaneten yanıtındaki mor/turkuaz iddiası.",
       "yanitlar": [
-        {
-          "hedef": "mehmet_eren7225: 'hiç mi dememişler ağaç yaprağı yeşil diye yazık adama 😂' (hesabın 'hep gri onlar' yanıtından sonra, 29 Kas 15:58Z)",
-          "metin": "demişlerdir de 😄 kalemi yaprağa mı kalbe mi benzettiğine yine kendi gözü karar verecek ama"
-        },
         {
           "hedef": "nazmi.gunduz19 alt yanıtı: 'oyunu kendisi kuran o... hile olmaz' (hesap önce hile itirazı yapmıştı)",
           "metin": "sırtında karıştırırsa hile yeri kalmıyor, orada haklısın. tek seferde bilsen 'şans' der ama, kaç kere üst üste bilmen lazım sence?"
@@ -189,7 +185,7 @@
           "metin": "necmi kimseye güvenmiyor ama kalemi yalayacak kadar da gözü kara değil 😄"
         },
         {
-          "hedef": "burakeminaga: çay bardağının arkası + bardak prizma gibi (3 saatlik, yanıtsız)",
+          "hedef": "burakeminaga: çay bardağının arkası + bardak prizma gibi (3 saatlik, yanıtsız) [BEKLET: iki yorumcu arasında atışma var, 30 Kas]",
           "metin": "çay bardağından prizma yapmak iddialı 😎 masada çay olmasaydı ne yapardın?"
         },
         {
@@ -201,7 +197,7 @@
           "metin": "üst üste çizince fark mürekkebe kalıyor, kapatıcı kalemde üstteki alttakini örter. necmi'nin 'oyunu ben kuracağım' lafı boşuna değil bence"
         },
         {
-          "hedef": "papyonadam_: çay bardağının arkasından bakmak",
+          "hedef": "papyonadam_: çay bardağının arkasından bakmak [BEKLET: iki yorumcu arasında atışma var, 30 Kas]",
           "metin": "çay bardağını kırmızı cam niyetine kullanmak yaratıcı ☕ çay açık demlenmiş olsa da fark çıkar mı sence?"
         },
         {
@@ -218,13 +214,13 @@
       "durum": "bekliyor",
       "yayin": "2026-11-28T09:31:18Z",
       "link": "https://www.instagram.com/reel/DgR7_KtuSMa/",
-      "not": "29 Kas 16:15Z (31 saatlik): hâlâ 0 yorum, 9 beğeni, 6 paylaşım. Yanıt yok."
+      "not": "30 Kas 16:20Z (55 saatlik): hâlâ 0 yorum, 10 beğeni, 6 paylaşım. Yanıt yok."
     },
     "064-islak-not": {
       "durum": "taslak",
       "yayin": "2026-11-28T18:05:22Z",
       "link": "https://www.instagram.com/reel/DgS2s-9BD3M/",
-      "not": "29 Kas 16:15Z (22 saatlik): değişiklik yok; 2 yorum (ikisi de doğru şifre), 19 beğeni, 1 paylaşım. Hesap henüz yanıt vermedi. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "30 Kas 16:20Z (46 saatlik): değişiklik yok; 2 yorum (ikisi de doğru şifre), 20 beğeni, 2 paylaşım. Hesap yanıt vermedi. Taslaklar yeniden doğrulandı (-u yalnız 9, -ya yalnız 6, -ın yalnız 0; -a olsaydı 0 ve 9). Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "Üçüncü eki '-a' diye yazan doğru yorum (4 beğeni)",
@@ -240,9 +236,37 @@
       "durum": "bekliyor",
       "yayin": "2026-11-29T09:31:52Z",
       "link": "https://www.instagram.com/reel/DgUg1VJof7x/",
-      "not": "29 Kas 16:15Z (7 saatlik): 0 yorum, 4 beğeni. Yanıt yok."
+      "not": "30 Kas 16:20Z (31 saatlik): hâlâ 0 yorum, 4 beğeni. Yanıt yok."
+    },
+    "076-torunlar": {
+      "durum": "taslak",
+      "yayin": "2026-11-29T18:04:05Z",
+      "link": "https://www.instagram.com/reel/DgVbc2IBGIV/",
+      "not": "30 Kas 16:20Z (22 saatlik): 5 izleyici yorumu + hesabın 1 yanıtı (patat_osman'a, metinsiz/GIF, ~3 saat önce), 9 beğeni, 1 paylaşım. 5 izleyicinin 5'i de doğru (hiç torunu yok). furkang44 doğru ama gerekçesinde \"3. cümle doğruysa 1 ve 2 de doğru çıkar\" kısmı hatalı (1 ile 2 aynı anda doğru olamaz; büyük ihtimalle \"ya da\" demek istedi). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "emresinirci: \"Bence 0 torunu var. Diğer ihtimallerde iki cevap doğru oluyor.\"",
+          "metin": "peki necmi \"ikisi doğru\" deseydi, kaç torunu olurdu? 🙂"
+        },
+        {
+          "hedef": "furkang44: uzun gerekçe, \"-1 torununuzun olamayacağını hesaba katarsak... nesli tehlikede\"",
+          "metin": "-1 torun ihtimalini de elemişsin, titizliğe bak 😄"
+        }
+      ]
+    },
+    "085-egri-terazi": {
+      "durum": "taslak",
+      "yayin": "2026-11-30T09:30Z (planlı saat; ledger henüz \"sent\" yazmadı, profilde 6 saatlik görünüyor)",
+      "link": "https://www.instagram.com/reel/DgXFljlP-Wo/",
+      "not": "30 Kas 16:20Z (~7 saatlik): 1 yorum, 7 beğeni. shiiro_inazuma \"tartının toplam uzunluğuna bağlı çarparız\" (kol oranıyla hesap; Defne'de ölçecek bir şey yok, yöntem tutmaz). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "shiiro_inazuma: \"Tartının toplam uzunluğuna bağlı çarparız\"",
+          "metin": "kolları neyle ölçeceksin ama, defne'nin elinde ağırlıkla şekerden başka hiçbir şey yok 🙂"
+        }
+      ]
     }
   },
-  "son_kontrol_not": "29 Kas 16:15Z: yerleşik tarayıcıda oturum açık; 059, 060, 061, 062, 064, 075 okundu (060 ve 061 alt yanıtlar dahil). Hesap bugün 14:30–15:54Z arası telefondan aktifti. Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları ve iki düzeltme. Hiçbir şey gönderilmedi.",
+  "son_kontrol_not": "30 Kas 16:20Z: yerleşik tarayıcıda oturum açık; 060, 061, 062, 064, 075, 076, 085 okundu (061 ve 060 tüm yorumlar ve alt yanıtlar yüklendi). Hesap dün akşam ve bugün ~15:30Z telefondan aktifti (061 ve 076'ya kendi yanıtları). 085 yayınlanmış ama ledger'da hâlâ scheduled. Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları. Hiçbir şey gönderilmedi.",
   "_kural_28kas": "28 Kas kuralı: taslaklarda cevap yok. Eski 'taslak' alanlarındaki cevap metinleri kural öncesinden kalma; kullanıcı bir video için açıkça 'cevabı yaz' demedikçe kullanılmaz. 'yanitlar' yalnız tartışma yanıtı taslaklarıdır."
 }
