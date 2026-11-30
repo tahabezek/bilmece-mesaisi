@@ -910,7 +910,12 @@
       "at": "2026-11-30T22:47:16.913Z",
       "postId": "6b0dfd2c72c127ea56f8466a",
       "dueAt": "2026-12-01T09:30:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0dff862a8bcb254010e6d9",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T09:30:00.000Z"
+      }
     },
     "2026-12-01T18:00Z": {
       "episode": "065-zarflar",
@@ -919,7 +924,12 @@
       "at": "2026-11-30T22:48:12.944Z",
       "postId": "6b0dfd65d7825bcd3c61cf0c",
       "dueAt": "2026-12-01T18:00:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0dff8772c127ea56f9302a",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T18:00:00.000Z"
+      }
     },
     "2026-12-02T09:30Z": {
       "episode": "067-besi-birden",
@@ -928,7 +938,12 @@
       "at": "2026-11-30T22:49:10.233Z",
       "postId": "6b0dfd9dd7825bcd3c61e59f",
       "dueAt": "2026-12-02T09:30:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0dff8828d82d57f699594f",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T09:30:00.000Z"
+      }
     },
     "2026-12-02T18:00Z": {
       "episode": "087-yarim-bardak",
