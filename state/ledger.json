@@ -874,28 +874,34 @@
     "2026-11-30T09:30Z": {
       "episode": "085-egri-terazi",
       "media": "v/085-egri-terazi-39258b06.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-28T15:28:34.938Z",
       "postId": "6b0af354c2294c5dfcd72ba7",
       "dueAt": "2026-11-30T09:30:00.000Z",
       "yt": {
         "postId": "6b0af35579d323bf649003c8",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T09:30:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-11-30T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/nOoViJ8FdkU"
+      },
+      "sentAt": "2026-11-30T09:31:16.712Z",
+      "link": "https://www.instagram.com/reel/DgXFljlP-Wo/"
     },
     "2026-11-30T18:00Z": {
       "episode": "077-bekci",
       "media": "v/077-bekci-c60e0d5d.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-28T19:09:13.972Z",
       "postId": "6b0b270c6deb644351d086bf",
       "dueAt": "2026-11-30T18:00:00.000Z",
       "yt": {
         "postId": "6b0b270d5e276ead9fc85e87",
-        "status": "scheduled",
-        "dueAt": "2026-11-30T18:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-11-30T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/mYLXzC0xGC0"
+      },
+      "sentAt": "2026-11-30T18:08:04.203Z",
+      "link": "https://www.instagram.com/reel/DgYAkpzzXqK/"
     },
     "2026-12-01T09:30Z": {
       "episode": "088-cekilis",
@@ -921,6 +927,32 @@
         "postId": "6b0c6db7ccd88670281bc050",
         "status": "scheduled",
         "dueAt": "2026-12-01T18:00:00.000Z"
+      }
+    },
+    "2026-12-02T09:30Z": {
+      "episode": "067-besi-birden",
+      "media": "v/067-besi-birden-5ad4520e.mp4",
+      "status": "scheduled",
+      "at": "2026-11-30T19:04:25.013Z",
+      "postId": "6b0dc8ebdc84347a51c38429",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0dc8ed359e7c0903611413",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T09:30:00.000Z"
+      }
+    },
+    "2026-12-02T18:00Z": {
+      "episode": "087-yarim-bardak",
+      "media": "v/087-yarim-bardak-b96ca2aa.mp4",
+      "status": "scheduled",
+      "at": "2026-11-30T19:04:25.013Z",
+      "postId": "6b0dc8ec1a7dc710c3ec6de3",
+      "dueAt": "2026-12-02T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0dc8eddc84347a51c38595",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T18:00:00.000Z"
       }
     }
   }
