@@ -119,14 +119,15 @@
   "ŞARTI GERÇEKLEŞTİ"
  ],
  "cevapsiz": {
-  "kesim": 29.668,
+  "kesim": 27.448,
   "kart": 39.424,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "95ca6038",
-  "tarih": "2026-11-27",
-  "not": "üretim ajanı + iki tur bağımsız göz; koordinatör şeride baktı 27 Kas"
+  "sha": "37f23913",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: üretim ajanı + iki tur bağımsız göz; koordinatör şeride baktı 27 Kas"
  }
 }

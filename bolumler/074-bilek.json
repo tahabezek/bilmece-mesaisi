@@ -198,14 +198,15 @@
   "DAHA ÇOK MAÇ KAZANIRDI"
  ],
  "cevapsiz": {
-  "kesim": 31.58,
+  "kesim": 27.91,
   "kart": 41.538,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "3ae8c9ed",
-  "tarih": "2026-11-26",
-  "not": "üretim ajanı + iki tur bağımsız göz; koordinatör şeride baktı 26 Kas"
+  "sha": "5dc8c57f",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: üretim ajanı + iki tur bağımsız göz; koordinatör şeride baktı 26 Kas"
  }
 }

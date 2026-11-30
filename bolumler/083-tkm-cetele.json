@@ -122,14 +122,15 @@
   "7 EL"
  ],
  "cevapsiz": {
-  "kesim": 32.756,
+  "kesim": 28.756,
   "kart": 44.892,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "f8e7210f",
-  "tarih": "2026-11-27",
-  "not": "Hikmet temel hıza döndü (robotik bulundu, 28 Kas); görüntü değişmedi; yayına uygun (ses kulakla kontrol bekliyor)"
+  "sha": "c8dc93d0",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara); kısalan filmde ses −15,1 LUFS çıktı, +0,9 dB. Önceki not: Hikmet temel hıza döndü (robotik bulundu, 28 Kas); görüntü değişmedi; yayına uygun (ses kulakla kontrol bekliyor)"
  }
 }

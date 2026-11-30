@@ -20,7 +20,7 @@ Bilmece Mesaisi Instagram Reels için yapılan, Türkçe çizgi animasyonlu bir 
 2. **JSON.** 029–040 düzeninde.
    - `caption`: belgedeki açıklama metni (`\n\n` ile).
    - 5 hashtag.
-   - `cdSure: 10`. İpucu repliği varsa `countdown: "n1-0.3"`, yoksa `"d3-0.3"`.
+   - `cdSure: 10`, `countdown: "d3-0.3"`. **Sözlü ipucu (n1) yok** (1 Ara 2026, kullanıcı: "sondaki ipuçları çok şey ele veriyor"). İstenirse sayaç içinde belirsiz, sözsüz küçük bir eylem; ipucu yorumda verilir. Eski bölümler `node tools/cevapsiz.mjs --ipucusuz <id>` ile ipucundan önce kesilir.
    - `cdShare` 084 ve sonrasında yazılmaz (`research/uzmanlik/USTALIK_DEFTERI.md` § 5, deney); `v4: true`, `coverAt: 0`, `music.style: "yumusak"`.
    - **`disabled` alanı koyma.** "Zengin Kız Fakir Oğlan" hiçbir yerde geçmez.
    - Kesme işaretli ve tırnaklı repliklerde `tts` alanını işaretsiz yaz.

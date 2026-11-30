@@ -131,14 +131,15 @@
   "PARMAKLARIYLA"
  ],
  "cevapsiz": {
-  "kesim": 35.606,
+  "kesim": 32.846,
   "kart": 45.952,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "5cb20231",
-  "tarih": "2026-11-27",
-  "not": "Hikmet temel hıza döndü (robotik bulundu, 28 Kas); şart taşımayan kelime kırpıldı, görüntü yalnız çapa/itme düzeltmesi; yayına uygun (ses kulakla kontrol bekliyor)"
+  "sha": "fabb4fb2",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Hikmet temel hıza döndü (robotik bulundu, 28 Kas); şart taşımayan kelime kırpıldı, görüntü yalnız çapa/itme düzeltmesi; yayına uygun (ses kulakla kontrol bekliyor)"
  }
 }

@@ -158,14 +158,15 @@
   "ON DAKİKA ERKEN KARŞILAŞ"
  ],
  "cevapsiz": {
-  "kesim": 35.136,
+  "kesim": 32.226,
   "kart": 46.222,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "8624b13c",
-  "tarih": "2026-11-26",
-  "not": "rozet #60 için yeniden render (26 Kas)"
+  "sha": "99d0fbcf",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: rozet #60 için yeniden render (26 Kas)"
  }
 }

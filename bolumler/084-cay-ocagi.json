@@ -114,13 +114,14 @@
  ],
  "denetim": {
   "surum": 1,
-  "sha": "e5d82090",
-  "tarih": "2026-11-27",
-  "not": "Hikmet hızı temel ayara (−4%) döndü, Necmi +4%; görüntü değişmedi, göz düzeltmeleri korunuyor; yayına uygun (ses kulakla kontrol bekliyor)"
+  "sha": "631d26d8",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Hikmet hızı temel ayara (−4%) döndü, Necmi +4%; görüntü değişmedi, göz düzeltmeleri korunuyor; yayına uygun (ses kulakla kontrol bekliyor)"
  },
  "cevapsiz": {
-  "kesim": 33.934,
+  "kesim": 31.634,
   "kart": 43.072,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  }
 }

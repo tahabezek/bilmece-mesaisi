@@ -120,14 +120,15 @@
   "KENDİ NUMARASI"
  ],
  "cevapsiz": {
-  "kesim": 32.534,
+  "kesim": 29.304,
   "kart": 46.68,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "640bbd4d",
-  "tarih": "2026-11-28",
-  "not": "Açık yöntem sorusu (A11). Avukat düzeltmesi uygulandı: zarflar masadan alınmaz. Kapılar geçti, bağımsız göz bulguları uygulandı. Alt masa bandı 085 düzeninde (IG açıklama alanı). Kulak kontrolü: h1 'çekti', n1 tonlaması."
+  "sha": "11eed1d8",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Açık yöntem sorusu (A11). Avukat düzeltmesi uygulandı: zarflar masadan alınmaz. Kapılar geçti, bağımsız göz bulguları uygulandı. Alt masa bandı 085 düzeninde (IG açıklama alanı). Kulak kontrolü: h1 'çekti', n1 tonlaması."
  }
 }

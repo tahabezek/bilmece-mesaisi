@@ -160,14 +160,15 @@
   "KOLAY RAKİP ORTADA"
  ],
  "cevapsiz": {
-  "kesim": 31.846,
+  "kesim": 28.966,
   "kart": 42.952,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "ae3ee74b",
-  "tarih": "2026-11-26",
-  "not": "rozet #61 için yeniden render (26 Kas)"
+  "sha": "cfab41d0",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: rozet #61 için yeniden render (26 Kas)"
  }
 }

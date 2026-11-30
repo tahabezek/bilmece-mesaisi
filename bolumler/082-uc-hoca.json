@@ -125,14 +125,15 @@
   "KARA SAÇLI SARI"
  ],
  "cevapsiz": {
-  "kesim": 32.536,
+  "kesim": 28.138,
   "kart": 42.862,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "denetim": {
   "surum": 1,
-  "sha": "5f100bb5",
-  "tarih": "2026-11-27",
-  "not": "Hikmet temel hıza döndü (robotik bulundu, 28 Kas); görüntü değişmedi; yayına uygun (ses kulakla kontrol bekliyor)"
+  "sha": "a47ab24f",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Hikmet temel hıza döndü (robotik bulundu, 28 Kas); görüntü değişmedi; yayına uygun (ses kulakla kontrol bekliyor)"
  }
 }

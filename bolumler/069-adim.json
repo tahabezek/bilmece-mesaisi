@@ -265,9 +265,10 @@
  "cdShare": "Bunu bir arkadaşına sor!",
  "v4": true,
  "cevapsiz": {
-  "kesim": 35.578,
+  "kesim": 31.37,
   "kart": 46.154,
-  "tarih": "2026-11-20"
+  "tarih": "2026-11-20",
+  "ipucusuz": true
  },
  "sizinti": [
   "NECMİ DAHA ÇOK",
@@ -275,8 +276,8 @@
  ],
  "denetim": {
   "surum": 1,
-  "sha": "f1aab4a1",
-  "tarih": "2026-11-26",
-  "not": "yeni dil (tembel/şampiyon), sira 58; göz denetimi 26 Kas"
+  "sha": "eb97d066",
+  "tarih": "2026-12-01",
+  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: yeni dil (tembel/şampiyon), sira 58; göz denetimi 26 Kas"
  }
 }
