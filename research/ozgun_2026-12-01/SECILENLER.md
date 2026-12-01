@@ -2,6 +2,8 @@
 
 14 aday yazıldı (`adaylar.md`, `adaylar2.md`); iki kör çözücü, iki avukat ve bilinirlik turundan (`avukat.md`, `tur2.md`) geçti. Dördü çekirdek, ikisi yedek, sekizi elendi. Metinler avukatın onarımlarıyla son hâlindedir.
 
+**Sıra (1 Ara):** dört çekirdek 096–099 olarak sıraya yazıldı: `hikayeler/bolum_096-099.md` (096 Sızıntı, 097 Sağ yan, 098 Tıpatıp, 099 Gol kâhini). Videolar üretilmedi; kullanıcı "bugün üretme" dedi.
+
 Sınırlar: insan testi yok. "Daha önce hiç var olmamış" kanıtlanamaz; 60'tan fazla Türkçe ve İngilizce aramada hiçbirinin aynısı çıkmadı, ama Instagram ve TikTok içerikleri arama motorlarında neredeyse görünmüyor.
 
 ---
