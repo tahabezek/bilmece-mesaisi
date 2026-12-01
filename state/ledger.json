@@ -906,16 +906,19 @@
     "2026-12-01T09:30Z": {
       "episode": "088-cekilis",
       "media": "v/088-cekilis-11eed1d8.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-30T22:47:16.913Z",
       "postId": "6b0dfd2c72c127ea56f8466a",
       "dueAt": "2026-12-01T09:30:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b0dff862a8bcb254010e6d9",
-        "status": "scheduled",
-        "dueAt": "2026-12-01T09:30:00.000Z"
-      }
+        "status": "failed",
+        "dueAt": "2026-12-01T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-12-01T09:30:53.328Z",
+      "link": "https://www.instagram.com/reel/DgZqVtYKvbZ/"
     },
     "2026-12-01T18:00Z": {
       "episode": "065-zarflar",
@@ -965,7 +968,25 @@
       "at": "2026-12-01T15:54:53.491Z",
       "postId": "6b0eee04699de8e30a9fcdbc",
       "dueAt": "2026-12-01T20:00:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0eefc826548dda8f2d5d4b",
+        "status": "scheduled",
+        "dueAt": "2026-12-01T20:00:00.000Z"
+      }
+    },
+    "2026-12-03T09:30Z": {
+      "episode": "069-adim",
+      "media": "v/069-adim-eb97d066.mp4",
+      "status": "scheduled",
+      "at": "2026-12-01T16:02:13.176Z",
+      "postId": "6b0eefc77123d0e666a85339",
+      "dueAt": "2026-12-03T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0eefc826548dda8f2d5da5",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T09:30:00.000Z"
+      }
     }
   }
 }
