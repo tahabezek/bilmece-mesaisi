@@ -124,9 +124,9 @@
   "ipucusuz": true
  },
  "denetim": {
-  "surum": 1,
+  "surum": 2,
   "sha": "f9417a35",
   "tarih": "2026-12-01",
-  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Somut Türkçe soru (D8, Rıza sürümü; yaş açığı kapalı). İpucu: arkadaki düğün çerçevesi. Alt bant düz masa önü (IG arayüzü altında, kabul). Kulak: n0 'yaş da küçük', n3 'Rıza'nın', h3 tonu."
+  "not": "Kural sürümü 2 (1 Ara): bağımsız usta denetiminde kaldı; matematik testi < 2 evet"
  }
 }

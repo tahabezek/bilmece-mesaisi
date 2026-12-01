@@ -141,5 +141,7 @@
   "sha": "fabb4fb2",
   "tarih": "2026-12-01",
   "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Hikmet temel hıza döndü (robotik bulundu, 28 Kas); şart taşımayan kelime kırpıldı, görüntü yalnız çapa/itme düzeltmesi; yayına uygun (ses kulakla kontrol bekliyor)"
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): çok bilinen kabartma yazı klasiği"
 }

@@ -123,5 +123,7 @@
   "kart": 43.072,
   "tarih": "2026-11-20",
   "ipucusuz": true
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): eniyileme (ortanca) problemi"
 }

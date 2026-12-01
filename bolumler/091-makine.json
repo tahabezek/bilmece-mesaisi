@@ -120,5 +120,7 @@
   "sha": "e05ec821",
   "tarih": "2026-12-01",
   "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Açık yöntem sorusu (C1). İpucu 'Pasta olsa biri keser, öbürü seçerdi.' Kanca makine çekişi 0,02 sn. 090'dan ≥10 bölüm sonra (sira 76). Kulak: n1 tonu, d2 'beş bin' (+16%), h2."
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): 090 ile aynı fikir; açık artırma da cevap"
 }

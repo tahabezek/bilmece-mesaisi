@@ -934,20 +934,6 @@
         "dueAt": "2026-12-01T18:00:00.000Z"
       }
     },
-    "2026-12-02T09:30Z": {
-      "episode": "067-besi-birden",
-      "media": "v/067-besi-birden-3a010bdc.mp4",
-      "status": "scheduled",
-      "at": "2026-11-30T22:49:10.233Z",
-      "postId": "6b0dfd9dd7825bcd3c61e59f",
-      "dueAt": "2026-12-02T09:30:00.000Z",
-      "note": "elle (--simdi)",
-      "yt": {
-        "postId": "6b0dff8828d82d57f699594f",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T09:30:00.000Z"
-      }
-    },
     "2026-12-02T18:00Z": {
       "episode": "087-yarim-bardak",
       "media": "v/087-yarim-bardak-b96ca2aa.mp4",
@@ -975,10 +961,24 @@
         "dueAt": "2026-12-01T20:00:00.000Z"
       }
     },
-    "2026-12-03T09:30Z": {
+    "2026-12-02T09:30Z#elendi": {
+      "episode": "067-besi-birden",
+      "media": "v/067-besi-birden-3a010bdc.mp4",
+      "status": "skipped",
+      "at": "2026-11-30T22:49:10.233Z",
+      "postId": "6b0dfd9dd7825bcd3c61e59f",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi",
+      "yt": {
+        "postId": "6b0dff8828d82d57f699594f",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T09:30:00.000Z"
+      }
+    },
+    "2026-12-03T09:30Z#elendi": {
       "episode": "069-adim",
       "media": "v/069-adim-eb97d066.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-01T16:02:13.176Z",
       "postId": "6b0eefc77123d0e666a85339",
       "dueAt": "2026-12-03T09:30:00.000Z",
@@ -986,7 +986,26 @@
         "postId": "6b0eefc826548dda8f2d5da5",
         "status": "scheduled",
         "dueAt": "2026-12-03T09:30:00.000Z"
-      }
+      },
+      "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi"
+    },
+    "2026-12-02T09:30Z": {
+      "episode": "079-kus-yeminler",
+      "media": "v/079-kus-yeminler-37f23913.mp4",
+      "status": "scheduled",
+      "at": "2026-12-01T17:52:46.592Z",
+      "postId": "6b0f09a189c8f313a5257608",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "note": "elle (--simdi)"
+    },
+    "2026-12-03T09:30Z": {
+      "episode": "093-amca-dayi",
+      "media": "v/093-amca-dayi-f9417a35.mp4",
+      "status": "scheduled",
+      "at": "2026-12-01T17:53:43.799Z",
+      "postId": "6b0f09dabeceb189cf7ec5ff",
+      "dueAt": "2026-12-03T09:30:00.000Z",
+      "note": "elle (--simdi)"
     }
   }
 }

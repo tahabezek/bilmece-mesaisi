@@ -290,9 +290,9 @@
   "GERİDEN"
  ],
  "denetim": {
-  "surum": 1,
+  "surum": 2,
   "sha": "50125a86",
   "tarih": "2026-12-01",
-  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: rozet #56 için yeniden render (26 Kas)"
+  "not": "Kural sürümü 2 (1 Ara): bağımsız usta denetiminde kaldı; matematik testi < 2 evet"
  }
 }

@@ -129,10 +129,10 @@
   "14, 14, 0, 0"
  ],
  "denetim": {
-  "surum": 1,
+  "surum": 2,
   "sha": "5fc6fb29",
   "tarih": "2026-12-01",
-  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Sesler son işlemsiz (Rıza formantsız Ahmet −8Hz −4%, Hikmet temel −4%), hiçbir satır +4% üstünde değil; şartlar korunuyor; görüntüde tek değişiklik sayaçta Rıza'nın eğilmesi; yayına uygun (ses kulakla kontrol bekliyor)"
+  "not": "Kural sürümü 2 (1 Ara): bağımsız usta denetiminde kaldı; matematik testi < 2 evet"
  },
  "cevapsiz": {
   "kesim": 31.354,

@@ -109,9 +109,9 @@
   "ipucusuz": true
  },
  "denetim": {
-  "surum": 1,
+  "surum": 2,
   "sha": "6856ebd4",
   "tarih": "2026-12-01",
-  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Açık yöntem sorusu (C4). Kadraj ve altyazı turu: pide kahraman, balonlar tam cümle 48 px, örtü altyazı zemini. İpucu: 'Bence kesen, kendi payını bilmeli.' Kulak: d2 'bana yarısı kalır', h1 'Necmi yüz lira', n1 tonu."
+  "not": "Kural sürümü 2 (1 Ara): bağımsız usta denetiminde kaldı; matematik testi < 2 evet"
  }
 }

@@ -132,5 +132,7 @@
   "sha": "c8dc93d0",
   "tarih": "2026-12-01",
   "not": "İpucusuz yeniden kesim (1 Ara); kısalan filmde ses −15,1 LUFS çıktı, +0,9 dB. Önceki not: Hikmet temel hıza döndü (robotik bulundu, 28 Kas); görüntü değişmedi; yayına uygun (ses kulakla kontrol bekliyor)"
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): sayım alıştırması, sayılar kaynakla aynı"
 }

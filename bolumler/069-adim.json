@@ -279,5 +279,7 @@
   "sha": "eb97d066",
   "tarih": "2026-12-01",
   "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: yeni dil (tembel/şampiyon), sira 58; göz denetimi 26 Kas"
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): minimaks klasiği, 12 kişilik ızgara kafada tutulmaz"
 }

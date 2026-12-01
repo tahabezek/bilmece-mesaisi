@@ -1,4 +1,4 @@
-# Yayın kuralları (kural sürümü 1, 26 Kas 2026)
+# Yayın kuralları (kural sürümü 2, 1 Ara 2026)
 
 Bu dosya, bir bölümün yayına çıkabilmesi için geçmesi gereken her kuralı tek yerde toplar. Kurallar kullanıcının bugüne kadarki kararlarından gelir; kaynakları hafızada ve `hikayeler/AJAN_BRIEF.md`'de.
 
@@ -27,6 +27,16 @@ Bu dosya, bir bölümün yayına çıkabilmesi için geçmesi gereken her kural�
 - **[G]** Söylenen ile görünen çelişmez (kullanıcının en sevmediği hata). Kart, altyazı, açıklama metni ve sahne aynı şeyi anlatır.
 - **[G]** Tek cevaplıdır ya da açık uçluysa bilerek öyledir; ikinci makul cevap yoktur.
 - **[G]** Türkçe dil bilgisi bilmecesi yalnız zorunlu biçime dayanır (ek uyumu gibi, başka seçenek olmayan); konuşanın tercihine (kip, zaman, vurgu, kibarlık sözü) dayanmaz. Test: "Gerçek bir konuşmacı öbür biçimi de kullanır mı?" Evetse bilmece çöker. (26 Kas: 059'da "yemiş/yedi" bu yüzden saçma bulundu.)
+- **[G] Matematik problemi değil (1 Ara 2026).** Kullanıcı: "Bazıları çok kalitesiz, bazıları direkt matematik problemi; amacımız bu değil." (080 Sarkan ip ve 095 Revani örnek gösterildi.) Bölüm aşağıdakilerden ikisine "evet" diyorsa yayına girmez:
+  1. Kulak testi: soru "kaç metre, kaç dakika, en az kaç, hangisinin şansı, oran, ortalama" diye bitiyor ve o büyüklüğü bulmak işin kendisi.
+  2. Cevaba giden yolun okulda bir adı var (denklem, oran, olasılık, sayma, hız-zaman, alan).
+  3. Doğru bakışı bulduktan sonra hâlâ iş kalıyor (bir cümle ve bir işlemden fazlası).
+  4. Hikâye silinince soru hiç değişmiyor; ofis kurgusu soyut problemin kostümü.
+  5. Çekici yanlış cevap bir yanlış sahne değil, bir yanlış sayı.
+  6. Cevap "her zaman, kesin, en kötü durumda" gibi kanıt isteyen bir genelleme.
+  7. Cevabı duyan "tabii ya" yerine "ha, öyle hesaplanıyormuş" diyor.
+- **[G] Kitaplıktan çeviri değil.** Kaynağı Gardner, Mosteller, Putnam, mülakat kitabı ya da okul klasiği olan ve yalnız adları değişmiş soru alınmaz; sayılar da aynıysa hiç alınmaz. Yapısal bilinirlik araması (Türkçe + İngilizce) seçimde zorunludur.
+- **[G] Denetçi ayarı.** Kör panel ve izleyici benzetimi "matematik hissi"ni hafife alıyor (1 Ara: panel 080 ve 095'e 7 verdi, kullanıcı ikisini de kötü buldu). Tür hükmünde usta denetimi ve kullanıcının sözü esas alınır.
 - Seçim aşamasında (`research/uzmanlik/BILMECE_USTALIK.md`): bilinen klasik yok, harf sayma yok, okul ya da fizik bilgisi yok, basit aritmetik yok, arşivle aynı mekanizma yok, zekâ kokar.
 
 ## 3. Ekran ve okunabilirlik

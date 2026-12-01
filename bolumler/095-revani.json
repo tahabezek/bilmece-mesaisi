@@ -135,5 +135,7 @@
   "sha": "b95fc143",
   "tarih": "2026-12-01",
   "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Açık yöntem sorusu (D1). Üstten insert kareyi kanıtlıyor, merkez/ışınsal kesim hiç görünmüyor. İpucu 'Kenarı paylaştır, gerisi kendiliğinden gelir.' 090'dan 10 bölüm sonra (sira 74). Kulak: h1 'tepside', h2 'kenar da', n1 tonu."
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 1 Ara 2026 (bağımsız denetim + kullanıcı: matematik problemi/bilinen): kullanıcı: kalitesiz, matematik problemi; alan hesabı"
 }
