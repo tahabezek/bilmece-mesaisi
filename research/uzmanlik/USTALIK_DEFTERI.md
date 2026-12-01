@@ -111,3 +111,20 @@ Araştırma şunu söylüyor: gösterilen cevap da güçlü aha üretir, hatta k
 | Okur itirazı defteri ve sabitlenmiş düzeltme | her yorum kontrolünde | Carroll, Gardner |
 | Dokunma verisi: izlenmeyen, gönderilmeyen bölümlerin mekanizması incelenir; izleyici değil sunum değiştirilir | haftalık analizde | Perelman |
 | Atıf: her bölümün kaynağı kayıtlı (halk, klasik, özgün) | her bölüm | Loyd'un dersi |
+
+## 9. Aralık 2026 dönüşü: matematikten insan durumuna
+
+Kullanıcı (1 Ara 2026): "Bazıları çok kalitesiz, bazıları direkt matematik problemi; amacımız bu değil. Artık daha önce hiç var olmayan bilmeceler üretmenin zamanı."
+
+Bağımsız denetim (`research/denetim_2026-12-01/`): kuyruktaki 23 bölümün 11'i kılık değiştirmiş matematik, 3'ü mantık alıştırması, 3'ü yöntem sorusuydu; 16'sı çekildi. Yeni kaynak çalışması: `derin_6_icgoru_gelenekleri.md` (Japon ウミガメ topluluğunun yazım rehberleri, 33 mekanizma ailesi, 11 icat yöntemi).
+
+**Yeni üretim sırası.** Teoremden başlanmaz. Önce herkesin bildiği ama üstüne düşünmediği bir gündelik iz ya da düzenek bulunur (kendi mesajın sağda durur, canlı yayın herkese aynı anda gelmez, kimse iki kez aynı imzayı atamaz); sonra o izin imkânsız gibi gösterdiği insan durumu yazılır; en son soru.
+
+**Kör testte tutan üç kalıp (1 Ara, benim çıkarımım):**
+1. *Üç gözlem, tek gizli neden.* Davranış bir koşulla değişir; koşullar birlikte tek açıklamayı zorlar (asansör bilmecesinin iskeleti). Tek gözlem keyfî kalır, üçü kanıt olur.
+2. *İkinci kanal.* İmkânsız görünen bilgi, kimsenin saymadığı ikinci bir yoldan gelir; soru o yolu bir koşulla açar ve kapatır (pencere açık, pencere kapalı).
+3. *Kanıtta yokluk.* Şüpheliler kanıtta görünenlerdir; cevap, kanıtta hiç görünmeyen kişidir.
+
+**Tutmayanlar:** tek gözleme dayanan gizli neden (cevap doyurmaz), cevabı sorunun içinde duran sihir numarası, iki yüzlü nesne türünden dikkat soruları (fazla kolay), bilinen anakronizm kalıbı.
+
+**Kısıt sınıflarına iki ek:** S12 iz ve tanık (nesne ne olduğunu üstünde taşır), S13 amaç ve değer (nesne ya da mekân asıl işi için kullanılmıyor).
