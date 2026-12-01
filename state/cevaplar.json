@@ -1,6 +1,6 @@
 {
   "_not": "Cevapsız videoların yorumda cevap durumu. Kontrol saatleri görevi (yorum-kontrol) günceller. durum: bekliyor | taslak | yazildi",
-  "son_kontrol": "2026-11-30T16:30Z",
+  "son_kontrol": "2026-12-01T15:30Z",
   "videolar": {
     "050-bayramlasma": {
       "durum": "taslak",
@@ -138,7 +138,7 @@
       "durum": "taslak",
       "yayin": "2026-11-27T09:31:27Z",
       "link": "https://www.instagram.com/reel/DgPXND9gluh/",
-      "not": "30 Kas 16:20Z (79 saatlik, 72 saat penceresinin dışında, düzeltmeler bekliyor diye bakıldı): değişiklik yok; 108 yorum, 85 beğeni, 17 paylaşım, son 24 saatte yeni yorum yok. Hesap emnnddk ve _ren.09_ düzeltmelerini göndermedi. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "1 Ara 15:30Z (102 saatlik, pencere dışı; düzeltmeler bekliyor diye bakıldı): değişiklik yok; 108 yorum, 85 beğeni, 17 paylaşım, yeni yorum yok. emnnddk ve _ren.09_ düzeltmeleri hâlâ gönderilmedi. Onay bekliyor.",
       "yanitlar": [
         {
           "hedef": "emnnddk alt yanıtı: 'hava durumunu bilmediğini varsaydığım için...' (hesabın itirazı yanlıştı)",
@@ -174,7 +174,7 @@
       "durum": "taslak",
       "yayin": "2026-11-27T18:06:12Z",
       "link": "https://www.instagram.com/reel/DgQSAciBVhD/",
-      "not": "30 Kas 16:20Z (70 saatlik): 122 yorum, 357 beğeni, 66 paylaşım, 5 repost. Hesap telefondan aktif: dün ~17Z sumeyya_adymn (ışık kırılması: \"kırmızı yeşilden daha az kırılır\", fizikçe doğru) ve mehmet_eren7225 (\"farklı renk çıkması zor\") yanıtlandı; bugün ~15:30Z muratakarsuuuu_ (kalem üstündeki yazı: \"necmi onlara inanmıyor\") ve senalyy.offical (\"niye güvenmiyor\": \"kandırdığınızı düşünüyor\") yanıtlandı. mehmet_eren7225 taslağı düştü. burakeminaga ile papyonadam_ arasında çay bardağı fikri yüzünden atışma çıktı (21 saat önce, burakeminaga \"iftira\" dedi); ikisine yazılacak çay bardağı taslakları şimdilik bekletilsin. \"tadı farklı\" 190 beğeni, hâlâ yanıtsız. Bekleyen taslakların hiçbiri gönderilmedi. EMİN DEĞİLİM (devreden): azizjuaneten yanıtındaki mor/turkuaz iddiası.",
+      "not": "1 Ara 15:30Z (93 saatlik): 128 yorum (+6), 367 beğeni, 66 paylaşım, 5 repost. Hesap bugün ~13:06Z telefondan aktif: niee8773990 (renk körü gözlüğü: \"ulaşabilirsin ama icatlara inanmıyor\") ve alieren_adlibiri (yapay zekaya sorarım: \"yapay zekaya inanmıyor\") yanıtlandı; alieren 13:37Z \"cahille tartışılmaz o zaman\" dedi, yanıtsız. d.alperencoban (17 saat önce) kırmızı/yeşil filtre önerdi, yanıtsız. Filtre fizikçe doğru (kırmızı camda kırmızı çizgi kâğıtla neredeyse aynı görünür, yeşil koyu kalır); bölüm şartına (n4 \"makineye de güvenmiyorum\") göre geçip geçmeyeceği tartışmalı, hüküm verilmedi. Eski bekleyen taslakların hiçbiri gönderilmedi; çay bardağı ikilisi hâlâ BEKLET. EMİN DEĞİLİM (devreden): azizjuaneten yanıtındaki mor/turkuaz iddiası.",
       "yanitlar": [
         {
           "hedef": "nazmi.gunduz19 alt yanıtı: 'oyunu kendisi kuran o... hile olmaz' (hesap önce hile itirazı yapmıştı)",
@@ -207,6 +207,14 @@
         {
           "hedef": "İSTEĞE BAĞLI DÜZELTME: hesabın azizjuaneten yanıtı (emin değilim)",
           "metin": "bir düzeltme: boya karışınca mor turkuazdan daha koyu çıkabilir, necmi o koyuluğu görebilir. orada fazla kesin konuşmuşum"
+        },
+        {
+          "hedef": "d.alperencoban: \"Kırmızı veya yeşil renkli bir filtre getiririm. Kalemlerden biri görünür diğeri görünmez?\" (yanıtsız)",
+          "metin": "kırmızı camdan bakınca kırmızı çizgi kâğıtla neredeyse aynı görünür, yeşil koyu kalır, o kısım doğru. necmi camı kendi eline alsa yine de 'hile var' der mi sence?"
+        },
+        {
+          "hedef": "alieren_adlibiri: \"@bilmecemesaisi cahille tartışılmaz o zaman\" (hesabın \"yapay zekaya inanmıyor\" yanıtından sonra)",
+          "metin": "cahil değil, inatçı 😄 ne lafa ne makineye, yalnız kendi denediğine inanıyor"
         }
       ]
     },
@@ -214,13 +222,13 @@
       "durum": "bekliyor",
       "yayin": "2026-11-28T09:31:18Z",
       "link": "https://www.instagram.com/reel/DgR7_KtuSMa/",
-      "not": "30 Kas 16:20Z (55 saatlik): hâlâ 0 yorum, 10 beğeni, 6 paylaşım. Yanıt yok."
+      "not": "1 Ara 15:30Z (78 saatlik): hâlâ 0 yorum, 10 beğeni, 6 paylaşım. Yanıt yok."
     },
     "064-islak-not": {
       "durum": "taslak",
       "yayin": "2026-11-28T18:05:22Z",
       "link": "https://www.instagram.com/reel/DgS2s-9BD3M/",
-      "not": "30 Kas 16:20Z (46 saatlik): değişiklik yok; 2 yorum (ikisi de doğru şifre), 20 beğeni, 2 paylaşım. Hesap yanıt vermedi. Taslaklar yeniden doğrulandı (-u yalnız 9, -ya yalnız 6, -ın yalnız 0; -a olsaydı 0 ve 9). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "1 Ara 15:30Z (69 saatlik): değişiklik yok; 2 yorum (ikisi de doğru şifre; beğeniler 4 ve 7), 20 beğeni, 2 paylaşım. Hesap yanıt vermedi. Taslaklar onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "Üçüncü eki '-a' diye yazan doğru yorum (4 beğeni)",
@@ -233,16 +241,22 @@
       ]
     },
     "075-kopru-tren": {
-      "durum": "bekliyor",
+      "durum": "taslak",
       "yayin": "2026-11-29T09:31:52Z",
       "link": "https://www.instagram.com/reel/DgUg1VJof7x/",
-      "not": "30 Kas 16:20Z (31 saatlik): hâlâ 0 yorum, 4 beğeni. Yanıt yok."
+      "not": "1 Ara 15:30Z (54 saatlik): 1 yorum, 5 beğeni. ertan_kimyacim (10 saat önce) yalnız \"40\" yazdı: doğru (tren girişe varınca Necmi 6/8'de, kalan 2/8'de tren tüm köprüyü geçer, 4 kat hız). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "ertan_kimyacim: \"40\"",
+          "metin": "tek kelimeyle bırakıp gitmişsin 😄 kafadan mı çıkardın, kâğıtla mı?"
+        }
+      ]
     },
     "076-torunlar": {
       "durum": "taslak",
       "yayin": "2026-11-29T18:04:05Z",
       "link": "https://www.instagram.com/reel/DgVbc2IBGIV/",
-      "not": "30 Kas 16:20Z (22 saatlik): 5 izleyici yorumu + hesabın 1 yanıtı (patat_osman'a, metinsiz/GIF, ~3 saat önce), 9 beğeni, 1 paylaşım. 5 izleyicinin 5'i de doğru (hiç torunu yok). furkang44 doğru ama gerekçesinde \"3. cümle doğruysa 1 ve 2 de doğru çıkar\" kısmı hatalı (1 ile 2 aynı anda doğru olamaz; büyük ihtimalle \"ya da\" demek istedi). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "1 Ara 15:30Z (45 saatlik): değişiklik yok; 5 izleyici yorumu + hesabın 1 yanıtı, 10 beğeni, 1 paylaşım. 5'i de doğru (hiç torunu yok). Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "emresinirci: \"Bence 0 torunu var. Diğer ihtimallerde iki cevap doğru oluyor.\"",
@@ -256,17 +270,51 @@
     },
     "085-egri-terazi": {
       "durum": "taslak",
-      "yayin": "2026-11-30T09:30Z (planlı saat; ledger henüz \"sent\" yazmadı, profilde 6 saatlik görünüyor)",
+      "yayin": "2026-11-30T09:31:16Z",
       "link": "https://www.instagram.com/reel/DgXFljlP-Wo/",
-      "not": "30 Kas 16:20Z (~7 saatlik): 1 yorum, 7 beğeni. shiiro_inazuma \"tartının toplam uzunluğuna bağlı çarparız\" (kol oranıyla hesap; Defne'de ölçecek bir şey yok, yöntem tutmaz). Onay bekliyor, hiçbir şey gönderilmedi.",
+      "not": "1 Ara 15:30Z (30 saatlik): 2 yorum, 8 beğeni. Yeni: patat_osman (16 saat önce) tam yöntemi yazdı (önce şekeri ağırlıkla dengele, denge yerini işaretle, ağırlığın yerine aynı dengeye kadar şeker koy): doğru, referansla aynı. Yorumunda \"milleti dolandıracaz diye ne hallere girdiniz\" şakası var. shiiro_inazuma taslağı duruyor. Onay bekliyor, hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "shiiro_inazuma: \"Tartının toplam uzunluğuna bağlı çarparız\"",
           "metin": "kolları neyle ölçeceksin ama, defne'nin elinde ağırlıkla şekerden başka hiçbir şey yok 🙂"
+        },
+        {
+          "hedef": "patat_osman: \"gidin bir terazi bulun düzgün bişi, milleti dolandıracaz diye...\" + yöntem",
+          "metin": "çay ocağının terazisi bu, hikmet bey yenisine para vermez 😄"
         }
       ]
+    },
+    "077-bekci": {
+      "durum": "taslak",
+      "yayin": "2026-11-30T18:08:04Z",
+      "link": "https://www.instagram.com/reel/DgYAkpzzXqK/",
+      "not": "1 Ara 15:30Z (21 saatlik): 8.074 izlenme, 22 beğeni, 8 yorum (6 izleyici + hesabın 2 yanıtı), 1 repost, 9 paylaşım; 061'den beri en iyi açılış. Hesap telefondan yanıtladı: sclldeniz \"yüzme biliyordur\" (dere vadinin dibinde, 16 saat önce) ve ihsannuriyasar (4 saat önce, \"bekçi inatçı biri çıkana kadar bekliyor\"). Doğru fikir (bekçi çıkmadan dönmek): gkhn.sntrk, salihsimz. Geri geri yürümek: u_haliil (zamanlaması doğru, 3. dakikada yarıyı geçmiş), sercandikyol; bekçi yüze bakarsa çalışır, adıma bakarsa çalışmaz, EMİN DEĞİLİM, hüküm verilmedi. İNCE NOKTA: ihsannuriyasar'ın yolu (geri dön deyince dön, bekçi girince yine ilerle; 3. dakikada 3/5'te, 5. dakikada karşıda) videodaki \"hemen giriyor\" sözüyle çalışıyor; hesabın \"çıkana kadar bekliyor\" kuralı videoda yok. İtiraz gelirse yanıt gerekebilir. Onay bekliyor, hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "gkhn.sntrk: \"bekçi bakmadan önce ters tarafa dönerse... gitmek istediği tarafa yönlendirir\" (yanıtsız)",
+          "metin": "bekçiyi kendi kuralıyla çevirmek, ilginç yol 😄 necmi köprünün neresindeyken dönmeli peki?"
+        },
+        {
+          "hedef": "salihsimz: \"İlk 3dk dolduğu vakit bir ters istikamete dönerim.\" (yanıtsız)",
+          "metin": "üçüncü dakikayı kollamak akıllıca. bekçi seni çevirdikten sonra bir sonraki çıkışına kadar köye yetişebiliyor musun?"
+        },
+        {
+          "hedef": "u_haliil: \"Geri geri yürümüştür, 3. dakika köprünün yarısını geçmiş olur...\" (4 beğeni, yanıtsız)",
+          "metin": "sallanan köprüde geri geri yürümek ayrı cesaret 😄 bekçi yüzüne mi bakıyor, adımına mı?"
+        },
+        {
+          "hedef": "sercandikyol: \"Geri geri yürür\" (taze, yanıtsız)",
+          "metin": "geri geri giderken bekçi kapıyı açarsa ne görür sence?"
+        }
+      ]
+    },
+    "088-cekilis": {
+      "durum": "bekliyor",
+      "yayin": "2026-12-01T09:30Z (planlı saat; ledger henüz \"sent\" yazmadı, profilde 5 saatlik)",
+      "link": "https://www.instagram.com/reel/DgZqVtYKvbZ/",
+      "not": "1 Ara 15:30Z (~6 saatlik, ipucusuz kesim): 89 izlenme, 0 yorum, 4 beğeni, 7 paylaşım. Yanıt yok."
     }
   },
-  "son_kontrol_not": "30 Kas 16:20Z: yerleşik tarayıcıda oturum açık; 060, 061, 062, 064, 075, 076, 085 okundu (061 ve 060 tüm yorumlar ve alt yanıtlar yüklendi). Hesap dün akşam ve bugün ~15:30Z telefondan aktifti (061 ve 076'ya kendi yanıtları). 085 yayınlanmış ama ledger'da hâlâ scheduled. Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları. Hiçbir şey gönderilmedi.",
+  "son_kontrol_not": "1 Ara 15:30Z: yerleşik tarayıcıda oturum açık; 088, 077, 085, 076, 075, 064 okundu; pencere dışından 061 (tüm yorumlar), 060 ve 062 sayım için. Hesap bugün ~13:06Z telefondan aktifti (061'de iki, 077'de bir yanıt). 088 yayınlanmış ama ledger'da hâlâ scheduled. Cevap taslağı yazılmadı; yalnız tartışma yanıtı taslakları. Hiçbir şey gönderilmedi.",
   "_kural_28kas": "28 Kas kuralı: taslaklarda cevap yok. Eski 'taslak' alanlarındaki cevap metinleri kural öncesinden kalma; kullanıcı bir video için açıkça 'cevabı yaz' demedikçe kullanılmaz. 'yanitlar' yalnız tartışma yanıtı taslaklarıdır."
 }
