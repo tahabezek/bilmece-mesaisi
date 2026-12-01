@@ -957,6 +957,15 @@
         "status": "scheduled",
         "dueAt": "2026-12-02T18:00:00.000Z"
       }
+    },
+    "2026-12-01T20:00Z": {
+      "episode": "088-cekilis",
+      "media": "v/088-cekilis-a59fbc0f.mp4",
+      "status": "scheduled",
+      "at": "2026-12-01T15:54:53.491Z",
+      "postId": "6b0eee04699de8e30a9fcdbc",
+      "dueAt": "2026-12-01T20:00:00.000Z",
+      "note": "elle (--simdi)"
     }
   }
 }

@@ -10,71 +10,71 @@
   "#bilmece",
   "#zekasorusu",
   "#mantık",
-  "#yılbaşı",
-  "#çekiliş"
+  "#hesapkavgası",
+  "#lokanta"
  ],
  "card": [
-  "Yılbaşı çekilişi: kimse kendini",
-  "çekmesin, kimse kimseyi bilmesin."
+  "Kimse kendi hesabını ödemesin,",
+  "kimse kimin ödediğini bilmesin."
  ],
- "caption": "Zeka sorusu: Ofiste dört kişi yılbaşı hediyeleşmesi yapacak; herkes bir kişiye hediye alacak. Geçen yıl biri kendini çekti, dört kez yeniden çektiler. Hikmet Bey bu yıl tek çekiliş istiyor: kimse kendini çekmeyecek, kimse kimin kimi çektiğini bilmeyecek, Hikmet Bey dahil. Masada bir torba, kâğıtlar, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört zarf var.\n\nÇekilişi nasıl yaparlar?",
+ "caption": "Zeka sorusu: Dört iş arkadaşı lokantada her seferinde \"Ben ödeyeceğim!\" diye yarım saat hesap kavgası ediyor. Bu sefer Hikmet Bey bir kural koyuyor: herkes başka birinin hesabını ödeyecek, kimse kendi hesabını ödemeyecek, herkes yalnızca kimin hesabını ödeyeceğini bilecek ve kimse kendi hesabını kimin ödediğini bilmeyecek, Hikmet Bey dahil. Masada bir ekmek sepeti, peçeteler, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört boş hesap kılıfı var. Sepetten isim çekip kendini çekenin geri atması işe yaramıyor: son çeken kendini çekerse sepette başka isim kalmıyor.\n\nBunu nasıl yaparlar?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
   "lines": [
    {
+    "id": "nk",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Bırakın, bu hesabı ben ödeyeceğim!",
+    "rate": "+2%"
+   },
+   {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.3,
-    "text": "Geçen yıl biri kendini çekti; dört kez yeniden çektik."
+    "gap": 0.25,
+    "text": "Her seferinde kavga ediyoruz. Bu sefer herkes başka birinin hesabını ödeyecek."
    },
    {
     "id": "h2",
     "who": "hikmet",
     "gap": 0.25,
-    "text": "Bu yıl tek çekiliş. Kimse kendini çekmeyecek, kimse kimin kimi çektiğini bilmeyecek; ben dahil."
+    "text": "Kendi hesabını kimin ödediğini kimse bilmeyecek; ben dahil."
    },
    {
     "id": "n0",
     "who": "necmi",
     "gap": 0.25,
-    "text": "Kendini çeken geri atar, yeniden çeker.",
+    "text": "Herkes sepetten bir isim çeksin. Kendini çeken geri atsın, yeniden çeksin.",
     "rate": "+2%"
    },
    {
     "id": "d2",
     "who": "defne",
     "gap": 0.25,
-    "text": "Olmaz, tek çekiliş dedi. Son çeken kendini çekerse torbada başka isim kalmaz. Nasıl yapacağız?"
-   },
-   {
-    "id": "n1",
-    "who": "necmi",
-    "gap": 10.4,
-    "text": "İsim değil de başka bir şey çeksek?",
-    "rate": "+2%"
+    "text": "Olmaz, son çeken kendini çekerse sepette isim kalmaz. Nasıl yapacağız?"
    },
    {
     "id": "d3",
     "who": "defne",
-    "gap": 1.1,
+    "gap": 10.3,
     "text": "Buldum! İsim değil, numara çekeceğiz."
    },
    {
     "id": "d4",
     "who": "defne",
     "gap": 0.35,
-    "text": "Herkes gizlice bir numara çeker; adını bir sonraki numaranın zarfına koyar, dördü çeken birinciye. Sonra herkes kendi zarfını açar, okur, geri koyar."
+    "text": "Herkes gizlice bir numara çeker; adını bir sonraki numaranın kılıfına koyar, dördü çeken birinciye. Sonra herkes kendi kılıfını açar, okur, geri koyar."
    },
    {
     "id": "d6",
     "who": "defne",
     "gap": 0.7,
-    "text": "Bunu ofiste çekilişi yapan birine gönder."
+    "text": "Bunu hesapta hep kavga eden birine gönder."
    }
   ]
  },
- "countdown": "n1-0.3",
+ "countdown": "d3-0.3",
  "cdSure": 10,
  "music": {
   "think": [
@@ -82,7 +82,7 @@
    "d3"
   ],
   "riser": [
-   "n1",
+   "d3-3.5",
    "d3"
   ],
   "hit": "d3",
@@ -92,23 +92,23 @@
  "sfx": [
   [
    "swish",
-   "h1-0.02"
+   "h1-0.04"
   ],
   [
    "knock",
-   "h2:2+0.07"
+   "h1:5+0.05"
   ],
   [
    "pop",
-   "n0:1-0.12"
+   "n0:6-0.12"
   ],
   [
    "pop",
-   "n0:4-0.07"
+   "n0:9-0.07"
   ],
   [
    "pop",
-   "d2:5-0.14"
+   "d2:2-0.14"
   ]
  ],
  "v4": true,
@@ -116,19 +116,18 @@
   "NUMARA",
   "BİR FAZLA",
   "BİR SONRAKİ",
-  "KENDİ ZARFINI",
+  "KENDİ KILIFI",
   "KENDİ NUMARASI"
  ],
  "cevapsiz": {
-  "kesim": 29.304,
-  "kart": 46.68,
-  "tarih": "2026-11-20",
-  "ipucusuz": true
+  "kesim": 31.394,
+  "kart": 45.52,
+  "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 1,
-  "sha": "11eed1d8",
+  "sha": "a59fbc0f",
   "tarih": "2026-12-01",
-  "not": "İpucusuz yeniden kesim (1 Ara, kullanıcı: sondaki ipuçları çok şey ele veriyor). Önceki not: Açık yöntem sorusu (A11). Avukat düzeltmesi uygulandı: zarflar masadan alınmaz. Kapılar geçti, bağımsız göz bulguları uygulandı. Alt masa bandı 085 düzeninde (IG açıklama alanı). Kulak kontrolü: h1 'çekti', n1 tonlaması."
+  "not": "Yeniden kurgu (1 Ara): ilk yayın 90 izlenmede kaldı (çekiliş/giveaway önerilmez). Konsept lokantada hesap kavgası; çekiliş/hediye/yılbaşı yok; sözlü ipucu yok. Kulak: nk ünlem tonu, d2 'sepette', h1 vurgu."
  }
 }
