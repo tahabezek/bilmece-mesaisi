@@ -1,0 +1,550 @@
+{
+ "d1": {
+  "key": "f4eec4b311d2",
+  "trimmed": "f4eec4b311d2",
+  "wkey": "f4eec4b311d2",
+  "heard": "Hikmet Bey, Tolga gruba yazmış, grip olmuş, bugün evdeymiş.",
+  "words": [
+   {
+    "w": "Hikmet",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "Bey,",
+    "t0": 0.32,
+    "t1": 0.62
+   },
+   {
+    "w": "Tolga",
+    "t0": 0.62,
+    "t1": 0.92
+   },
+   {
+    "w": "gruba",
+    "t0": 0.92,
+    "t1": 1.18
+   },
+   {
+    "w": "yazmış,",
+    "t0": 1.18,
+    "t1": 1.56
+   },
+   {
+    "w": "grip",
+    "t0": 1.78,
+    "t1": 1.94
+   },
+   {
+    "w": "olmuş,",
+    "t0": 1.94,
+    "t1": 2.22
+   },
+   {
+    "w": "bugün",
+    "t0": 2.5,
+    "t1": 2.66
+   },
+   {
+    "w": "evdeymiş.",
+    "t0": 2.66,
+    "t1": 3.12
+   }
+  ],
+  "dur": 3.29
+ },
+ "n2": {
+  "key": "f491327e4332",
+  "trimmed": "f491327e4332",
+  "wkey": "f491327e4332",
+  "heard": "Kanıt diye yatağından fotoğrafta göndermiş.",
+  "words": [
+   {
+    "w": "Kanıt",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "diye",
+    "t0": 0.38,
+    "t1": 0.56
+   },
+   {
+    "w": "yatağından",
+    "t0": 0.56,
+    "t1": 1.2
+   },
+   {
+    "w": "fotoğraf",
+    "t0": 1.2,
+    "t1": 2.0
+   },
+   {
+    "w": "da",
+    "t0": 2.0,
+    "t1": 2.0
+   },
+   {
+    "w": "göndermiş.",
+    "t0": 2.0,
+    "t1": 2.66
+   }
+  ],
+  "dur": 2.78
+ },
+ "h2": {
+  "key": "96fa9e1481b3",
+  "trimmed": "96fa9e1481b3",
+  "wkey": "96fa9e1481b3",
+  "heard": "Babasından kalma kurmalı saati bu.",
+  "words": [
+   {
+    "w": "Babasından",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "kalma",
+    "t0": 0.66,
+    "t1": 1.1
+   },
+   {
+    "w": "kurmalı",
+    "t0": 1.1,
+    "t1": 1.56
+   },
+   {
+    "w": "saati",
+    "t0": 1.56,
+    "t1": 1.96
+   },
+   {
+    "w": "bu.",
+    "t0": 1.96,
+    "t1": 2.1
+   }
+  ],
+  "dur": 2.24
+ },
+ "h3": {
+  "key": "b371e9f1b954",
+  "trimmed": "b371e9f1b954",
+  "wkey": "b371e9f1b954",
+  "heard": "Dün ofiste ikisi de aynı saati gösteriyordu, bizzat baktım.",
+  "words": [
+   {
+    "w": "Dün",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "ofiste",
+    "t0": 0.22,
+    "t1": 0.58
+   },
+   {
+    "w": "ikisi",
+    "t0": 0.58,
+    "t1": 1.06
+   },
+   {
+    "w": "de",
+    "t0": 1.06,
+    "t1": 1.22
+   },
+   {
+    "w": "aynı",
+    "t0": 1.22,
+    "t1": 1.54
+   },
+   {
+    "w": "saati",
+    "t0": 1.54,
+    "t1": 1.96
+   },
+   {
+    "w": "gösteriyordu,",
+    "t0": 1.96,
+    "t1": 2.7
+   },
+   {
+    "w": "bizzat",
+    "t0": 3.02,
+    "t1": 3.48
+   },
+   {
+    "w": "baktım.",
+    "t0": 3.48,
+    "t1": 3.84
+   }
+  ],
+  "dur": 4.03
+ },
+ "n3": {
+  "key": "ed30e58b7295",
+  "trimmed": "ed30e58b7295",
+  "wkey": "ed30e58b7295",
+  "heard": "Bakın kol saati doğru gidiyor bence telefonu bozulmuş.",
+  "words": [
+   {
+    "w": "Bakın,",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "kol",
+    "t0": 0.5,
+    "t1": 0.86
+   },
+   {
+    "w": "saati",
+    "t0": 0.86,
+    "t1": 1.32
+   },
+   {
+    "w": "doğru",
+    "t0": 1.32,
+    "t1": 1.58
+   },
+   {
+    "w": "gidiyor.",
+    "t0": 1.58,
+    "t1": 2.08
+   },
+   {
+    "w": "Bence",
+    "t0": 2.08,
+    "t1": 2.8
+   },
+   {
+    "w": "telefonu",
+    "t0": 2.8,
+    "t1": 3.4
+   },
+   {
+    "w": "bozulmuş.",
+    "t0": 3.4,
+    "t1": 4.0
+   }
+  ],
+  "dur": 4.188
+ },
+ "d2": {
+  "key": "31a243e12375",
+  "trimmed": "31a243e12375",
+  "wkey": "31a243e12375",
+  "heard": "Yazıyorum, Tolga telefonun bir saat geri.",
+  "words": [
+   {
+    "w": "Yazıyorum,",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "Tolga,",
+    "t0": 0.72,
+    "t1": 1.06
+   },
+   {
+    "w": "telefonun",
+    "t0": 1.06,
+    "t1": 1.62
+   },
+   {
+    "w": "bir",
+    "t0": 1.62,
+    "t1": 1.74
+   },
+   {
+    "w": "saat",
+    "t0": 1.74,
+    "t1": 1.98
+   },
+   {
+    "w": "geri.",
+    "t0": 1.98,
+    "t1": 2.2
+   }
+  ],
+  "dur": 2.4
+ },
+ "h4": {
+  "key": "e339756bb57e",
+  "trimmed": "e339756bb57e",
+  "wkey": "e339756bb57e",
+  "heard": "Cevap yazdı, bozuldu herhalde, sabahtan beri böyle.",
+  "words": [
+   {
+    "w": "Cevap",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "yazdı,",
+    "t0": 0.44,
+    "t1": 0.88
+   },
+   {
+    "w": "bozuldu",
+    "t0": 1.16,
+    "t1": 1.62
+   },
+   {
+    "w": "herhalde,",
+    "t0": 1.62,
+    "t1": 2.24
+   },
+   {
+    "w": "sabahtan",
+    "t0": 2.42,
+    "t1": 3.04
+   },
+   {
+    "w": "beri",
+    "t0": 3.04,
+    "t1": 3.3
+   },
+   {
+    "w": "böyle.",
+    "t0": 3.3,
+    "t1": 3.48
+   }
+  ],
+  "dur": 3.72
+ },
+ "d5": {
+  "key": "1f882d4cc728",
+  "trimmed": "1f882d4cc728",
+  "wkey": "1f882d4cc728",
+  "heard": "Hayır, bozuk değil.",
+  "words": [
+   {
+    "w": "Hayır,",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "bozuk",
+    "t0": 0.48,
+    "t1": 0.72
+   },
+   {
+    "w": "değil.",
+    "t0": 0.72,
+    "t1": 0.96
+   }
+  ],
+  "dur": 1.13
+ },
+ "n4": {
+  "key": "caff69ac867f",
+  "trimmed": "caff69ac867f",
+  "wkey": "caff69ac867f",
+  "heard": "Bozuk değilse telefon neden 1 saat geri, kol saati neden değil.",
+  "words": [
+   {
+    "w": "Bozuk",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "değilse",
+    "t0": 0.42,
+    "t1": 0.98
+   },
+   {
+    "w": "telefon",
+    "t0": 0.98,
+    "t1": 1.36
+   },
+   {
+    "w": "neden",
+    "t0": 1.36,
+    "t1": 1.72
+   },
+   {
+    "w": "bir",
+    "t0": 1.72,
+    "t1": 2.08
+   },
+   {
+    "w": "saat",
+    "t0": 2.08,
+    "t1": 2.38
+   },
+   {
+    "w": "geri,",
+    "t0": 2.38,
+    "t1": 2.76
+   },
+   {
+    "w": "kol",
+    "t0": 2.76,
+    "t1": 3.24
+   },
+   {
+    "w": "saati",
+    "t0": 3.24,
+    "t1": 3.7
+   },
+   {
+    "w": "neden",
+    "t0": 3.7,
+    "t1": 4.02
+   },
+   {
+    "w": "değil?",
+    "t0": 4.02,
+    "t1": 4.3
+   }
+  ],
+  "dur": 4.47
+ },
+ "d3": {
+  "key": "8ff13137a3bb",
+  "trimmed": "8ff13137a3bb",
+  "wkey": "8ff13137a3bb",
+  "heard": "Buldum, telefon saati kendi ayarlar, kurmalı saat ayarlamaz.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Telefon",
+    "t0": 0.7,
+    "t1": 0.96
+   },
+   {
+    "w": "saati",
+    "t0": 0.96,
+    "t1": 1.42
+   },
+   {
+    "w": "kendi",
+    "t0": 1.42,
+    "t1": 1.6
+   },
+   {
+    "w": "ayarlar,",
+    "t0": 1.6,
+    "t1": 2.12
+   },
+   {
+    "w": "kurmalı",
+    "t0": 2.34,
+    "t1": 2.7
+   },
+   {
+    "w": "saat",
+    "t0": 2.7,
+    "t1": 2.84
+   },
+   {
+    "w": "ayarlamaz.",
+    "t0": 2.84,
+    "t1": 3.46
+   }
+  ],
+  "dur": 3.568
+ },
+ "d4": {
+  "key": "bd18a69b5c3c",
+  "trimmed": "bd18a69b5c3c",
+  "wkey": "bd18a69b5c3c",
+  "heard": "Tolga evde değil, saat bir saat geri olan bir ülkede.",
+  "words": [
+   {
+    "w": "Tolga",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "evde",
+    "t0": 0.3,
+    "t1": 0.58
+   },
+   {
+    "w": "değil,",
+    "t0": 0.58,
+    "t1": 0.76
+   },
+   {
+    "w": "saati",
+    "t0": 1.0,
+    "t1": 1.22
+   },
+   {
+    "w": "bir",
+    "t0": 1.22,
+    "t1": 1.44
+   },
+   {
+    "w": "saat",
+    "t0": 1.44,
+    "t1": 1.64
+   },
+   {
+    "w": "geri",
+    "t0": 1.64,
+    "t1": 1.86
+   },
+   {
+    "w": "olan",
+    "t0": 1.86,
+    "t1": 2.1
+   },
+   {
+    "w": "bir",
+    "t0": 2.1,
+    "t1": 2.26
+   },
+   {
+    "w": "ülkede.",
+    "t0": 2.26,
+    "t1": 2.64
+   }
+  ],
+  "dur": 2.75
+ },
+ "d6": {
+  "key": "bd24c6390372",
+  "trimmed": "bd24c6390372",
+  "wkey": "bd24c6390372",
+  "heard": "Bunu hasta izne alan birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "hasta",
+    "t0": 0.2,
+    "t1": 0.5
+   },
+   {
+    "w": "izni",
+    "t0": 0.5,
+    "t1": 0.94
+   },
+   {
+    "w": "alan",
+    "t0": 0.94,
+    "t1": 1.12
+   },
+   {
+    "w": "birine",
+    "t0": 1.12,
+    "t1": 1.52
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.52,
+    "t1": 1.86
+   }
+  ],
+  "dur": 2.03
+ }
+}

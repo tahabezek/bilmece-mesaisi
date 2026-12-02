@@ -1,0 +1,151 @@
+{
+ "id": "102-iki-saat",
+ "num": 102,
+ "sira": 76,
+ "bpm": 120,
+ "slug": "iki-saat",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#saat",
+  "#dedektif"
+ ],
+ "card": [
+  "Telefon bir saat geri,",
+  "kol saati değil. Neden?"
+ ],
+ "caption": "Zeka sorusu: Tolga gruba yazdı: \"Grip oldum, bugün evdeyim.\" Kanıt diye yatağından fotoğraf da gönderdi: komodinde ilaç kutusu, babasından kalma kurmalı kol saati ve iş telefonu. Kol saati üçü on geçiyor, telefon ikiyi on geçiyor; ikisi de çalışıyor. Dün ofiste ikisi de aynı saati gösteriyordu. Tolga: \"Telefon bozuldu herhalde.\" Defne: \"Bozuk değil.\"\n\nTelefon neden bir saat geri; kol saati neden değil?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Hikmet Bey, Tolga gruba yazmış. Grip olmuş, bugün evdeymiş.",
+    "tts": "Hikmet Bey, Tolga gruba yazmış, grip olmuş, bugün evdeymiş."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Kanıt diye yatağından fotoğraf da göndermiş."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.9,
+    "text": "Babasından kalma kurmalı saati bu."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Dün ofiste ikisi de aynı saati gösteriyordu; bizzat baktım.",
+    "tts": "Dün ofiste ikisi de aynı saati gösteriyordu, bizzat baktım."
+   },
+   {
+    "id": "n3",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Bakın, kol saati doğru gidiyor. Bence telefonu bozulmuş."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Yazıyorum: Tolga, telefonun bir saat geri.",
+    "tts": "Yazıyorum, Tolga, telefonun bir saat geri."
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Cevap yazdı: bozuldu herhalde, sabahtan beri böyle.",
+    "tts": "Cevap yazdı, bozuldu herhalde, sabahtan beri böyle."
+   },
+   {
+    "id": "d5",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Hayır, bozuk değil."
+   },
+   {
+    "id": "n4",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Bozuk değilse telefon neden bir saat geri, kol saati neden değil?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Telefon saati kendi ayarlar, kurmalı saat ayarlamaz."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Tolga evde değil; saati bir saat geri olan bir ülkede.",
+    "tts": "Tolga evde değil, saati bir saat geri olan bir ülkede."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu hasta izni alan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "n4>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "@0.28"
+  ],
+  [
+   "pop",
+   "n2:3-0.08"
+  ],
+  [
+   "pop",
+   "d2>+0.05"
+  ],
+  [
+   "pop",
+   "h4-0.42"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "YURT DIŞI",
+  "YURTDIŞI",
+  "ÜLKE",
+  "SAAT DİLİMİ",
+  "OTOMATİK",
+  "KENDİLİĞİNDEN"
+ ],
+ "cevapsiz": {
+  "kesim": 42.578,
+  "kart": 52.196,
+  "tarih": "2026-11-20"
+ }
+}

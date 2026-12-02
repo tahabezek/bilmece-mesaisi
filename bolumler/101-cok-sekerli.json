@@ -1,0 +1,163 @@
+{
+ "id": "101-cok-sekerli",
+ "num": 101,
+ "sira": 74,
+ "bpm": 120,
+ "slug": "cok-sekerli",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#türkkahvesi",
+  "#aile"
+ ],
+ "card": [
+  "Misafir \"fark etmez\" dedi;",
+  "ona çok şekerli kahve geldi."
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey'in oğlu Emre, geçen ay tanıştığı Zeynep'i ilk kez eve getirdi; annesine hiçbir şey anlatmamıştı. Nermin Hanım kahveleri sordu. Hikmet Bey \"sade\", Emre \"orta\" dedi; Zeynep çekindi: \"Fark etmez efendim.\" Hikmet Bey güldü: \"Hanım misafire hep orta yapar.\" Nermin Hanım dört kahveyle döndü: Hikmet Bey'e sade, Emre'ye orta, Zeynep'e çok şekerli. Zeynep ilk yudumda durdu, Nermin Hanım'a baktı; ikisi de gülümsedi.\n\nHikmet Bey neyi anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "e1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "+4%",
+    "pitch": "+22Hz",
+    "text": "Anne, baba, sürpriz! Bu Zeynep, geçen ay tanıştık.",
+    "not": "Emre (yan karakter): sahnede who = b101_emre; ses yalnız edge-tts Ahmet, +22 Hz, +4% (son işlem yok)"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Annesine bile tek kelime etmemiş!"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+4%",
+    "pitch": "-10Hz",
+    "text": "Hoş geldin kızım. Kahveleri nasıl içersiniz?",
+    "not": "Nermin Hanım (yan karakter): sahnede who = b101_nermin; ses yalnız edge-tts Emel, -10 Hz, +4%"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Benimki sade olsun."
+   },
+   {
+    "id": "e2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "+4%",
+    "pitch": "+22Hz",
+    "text": "Benimki orta, anne.",
+    "not": "Emre"
+   },
+   {
+    "id": "z1",
+    "who": "defne",
+    "gap": 0.4,
+    "rate": "+4%",
+    "pitch": "+14Hz",
+    "text": "Fark etmez efendim, nasıl olursa.",
+    "not": "Zeynep (yan karakter): sahnede who = b101_zeynep; ses yalnız edge-tts Emel, +14 Hz, +4%"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Hanım misafire hep orta yapar."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 1.9,
+    "rate": "+4%",
+    "pitch": "-10Hz",
+    "text": "Hikmet Bey'e sade, Emre'ye orta, bana da az şekerli.",
+    "tts": "Hikmet Beye sade, Emreye orta, bana da az şekerli.",
+    "not": "Nermin Hanım"
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+4%",
+    "pitch": "-10Hz",
+    "text": "Bu da sana kızım. Seninki çok şekerli.",
+    "not": "Nermin Hanım"
+   },
+   {
+    "id": "e3",
+    "who": "hikmet",
+    "gap": 4.6,
+    "rate": "+4%",
+    "pitch": "+22Hz",
+    "text": "Baba, ne oldu? Neyi anladın?",
+    "not": "Emre"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.4,
+    "text": "Buldum! Hanım, sen Zeynep'i tanıyorsun.",
+    "tts": "Buldum! Hanım, sen Zeynebi tanıyorsun."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Kahvesini sormadan bildin. Onları sen tanıştırdın!"
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu sürprizi bozulan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "e3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "TANIYOR",
+  "TANIŞIYOR",
+  "ÖNCEDEN",
+  "BİLİYORDU",
+  "TANIŞTIR"
+ ],
+ "cevapsiz": {
+  "kesim": 43.482,
+  "kart": 53.528,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "b6a0035f",
+  "tarih": "2026-12-02",
+  "not": "Kural sürümü 2 (3 Ara): koordinatör göz denetimi (temas kâğıdı); kullanıcının kurgusu; sonucu söyleyen replik yok"
+ }
+}

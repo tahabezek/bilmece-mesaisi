@@ -1,0 +1,479 @@
+{
+ "e1": {
+  "key": "8149a05d5e02",
+  "trimmed": "8149a05d5e02",
+  "wkey": "8149a05d5e02",
+  "heard": "Anne, baba sürpriz. Bu Zeynep geçen ay tanıştık.",
+  "words": [
+   {
+    "w": "Anne,",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "baba,",
+    "t0": 0.54,
+    "t1": 0.76
+   },
+   {
+    "w": "sürpriz!",
+    "t0": 0.76,
+    "t1": 1.52
+   },
+   {
+    "w": "Bu",
+    "t0": 1.52,
+    "t1": 2.02
+   },
+   {
+    "w": "Zeynep,",
+    "t0": 2.02,
+    "t1": 2.52
+   },
+   {
+    "w": "geçen",
+    "t0": 2.52,
+    "t1": 3.02
+   },
+   {
+    "w": "ay",
+    "t0": 3.02,
+    "t1": 3.16
+   },
+   {
+    "w": "tanıştık.",
+    "t0": 3.16,
+    "t1": 3.62
+   }
+  ],
+  "dur": 3.738
+ },
+ "h1": {
+  "key": "7e40af841f35",
+  "trimmed": "7e40af841f35",
+  "wkey": "7e40af841f35",
+  "heard": "Annesine bile tek kelime etmemiş.",
+  "words": [
+   {
+    "w": "Annesine",
+    "t0": 0.0,
+    "t1": 0.6
+   },
+   {
+    "w": "bile",
+    "t0": 0.6,
+    "t1": 0.8
+   },
+   {
+    "w": "tek",
+    "t0": 0.8,
+    "t1": 1.1
+   },
+   {
+    "w": "kelime",
+    "t0": 1.1,
+    "t1": 1.48
+   },
+   {
+    "w": "etmemiş!",
+    "t0": 1.48,
+    "t1": 2.04
+   }
+  ],
+  "dur": 2.15
+ },
+ "a1": {
+  "key": "3da92e1f8b16",
+  "trimmed": "3da92e1f8b16",
+  "wkey": "3da92e1f8b16",
+  "heard": "Hoş geldin kızım, kahveleri nasıl içersiniz?",
+  "words": [
+   {
+    "w": "Hoş",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "geldin",
+    "t0": 0.2,
+    "t1": 0.7
+   },
+   {
+    "w": "kızım.",
+    "t0": 0.7,
+    "t1": 0.92
+   },
+   {
+    "w": "Kahveleri",
+    "t0": 1.34,
+    "t1": 1.86
+   },
+   {
+    "w": "nasıl",
+    "t0": 1.86,
+    "t1": 2.06
+   },
+   {
+    "w": "içersiniz?",
+    "t0": 2.06,
+    "t1": 2.74
+   }
+  ],
+  "dur": 2.928
+ },
+ "h2": {
+  "key": "0131c2a45c71",
+  "trimmed": "0131c2a45c71",
+  "wkey": "0131c2a45c71",
+  "heard": "Benimki sade olsun.",
+  "words": [
+   {
+    "w": "Benimki",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "sade",
+    "t0": 0.52,
+    "t1": 0.9
+   },
+   {
+    "w": "olsun.",
+    "t0": 0.9,
+    "t1": 1.16
+   }
+  ],
+  "dur": 1.46
+ },
+ "e2": {
+  "key": "2af3af5142b0",
+  "trimmed": "2af3af5142b0",
+  "wkey": "2af3af5142b0",
+  "heard": "Benimki orta, anne.",
+  "words": [
+   {
+    "w": "Benimki",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "orta,",
+    "t0": 0.48,
+    "t1": 0.86
+   },
+   {
+    "w": "anne.",
+    "t0": 1.06,
+    "t1": 1.26
+   }
+  ],
+  "dur": 1.46
+ },
+ "z1": {
+  "key": "322879cd4dcc",
+  "trimmed": "322879cd4dcc",
+  "wkey": "322879cd4dcc",
+  "heard": "Fark etmez efendim, nasıl olursa.",
+  "words": [
+   {
+    "w": "Fark",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "etmez",
+    "t0": 0.24,
+    "t1": 0.54
+   },
+   {
+    "w": "efendim,",
+    "t0": 0.54,
+    "t1": 0.94
+   },
+   {
+    "w": "nasıl",
+    "t0": 1.3,
+    "t1": 1.46
+   },
+   {
+    "w": "olursa.",
+    "t0": 1.46,
+    "t1": 2.04
+   }
+  ],
+  "dur": 2.14
+ },
+ "h3": {
+  "key": "5a6982858148",
+  "trimmed": "5a6982858148",
+  "wkey": "5a6982858148",
+  "heard": "Hanım misafire hep orta yapar.",
+  "words": [
+   {
+    "w": "Hanım",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "misafire",
+    "t0": 0.26,
+    "t1": 0.96
+   },
+   {
+    "w": "hep",
+    "t0": 0.96,
+    "t1": 1.18
+   },
+   {
+    "w": "orta",
+    "t0": 1.18,
+    "t1": 1.54
+   },
+   {
+    "w": "yapar.",
+    "t0": 1.54,
+    "t1": 1.9
+   }
+  ],
+  "dur": 2.0
+ },
+ "a2": {
+  "key": "a9ad1fe72795",
+  "trimmed": "a9ad1fe72795",
+  "wkey": "a9ad1fe72795",
+  "heard": "İkmet Bey 'e saade, Emre 'ye orta, bana da az şekerli.",
+  "words": [
+   {
+    "w": "Hikmet",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "Beye",
+    "t0": 0.32,
+    "t1": 0.66
+   },
+   {
+    "w": "sade,",
+    "t0": 0.66,
+    "t1": 0.96
+   },
+   {
+    "w": "Emreye",
+    "t0": 1.16,
+    "t1": 1.42
+   },
+   {
+    "w": "orta,",
+    "t0": 1.54,
+    "t1": 1.86
+   },
+   {
+    "w": "bana",
+    "t0": 2.1,
+    "t1": 2.26
+   },
+   {
+    "w": "da",
+    "t0": 2.26,
+    "t1": 2.42
+   },
+   {
+    "w": "az",
+    "t0": 2.42,
+    "t1": 2.58
+   },
+   {
+    "w": "şekerli.",
+    "t0": 2.58,
+    "t1": 3.08
+   }
+  ],
+  "dur": 3.18
+ },
+ "a3": {
+  "key": "dd0df536a733",
+  "trimmed": "dd0df536a733",
+  "wkey": "dd0df536a733",
+  "heard": "Bu da sana kızım. Seninki çok şekerli.",
+  "words": [
+   {
+    "w": "Bu",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "da",
+    "t0": 0.14,
+    "t1": 0.28
+   },
+   {
+    "w": "sana",
+    "t0": 0.28,
+    "t1": 0.5
+   },
+   {
+    "w": "kızım.",
+    "t0": 0.5,
+    "t1": 0.82
+   },
+   {
+    "w": "Seninki",
+    "t0": 1.24,
+    "t1": 1.68
+   },
+   {
+    "w": "çok",
+    "t0": 1.68,
+    "t1": 1.9
+   },
+   {
+    "w": "şekerli.",
+    "t0": 1.9,
+    "t1": 2.42
+   }
+  ],
+  "dur": 2.538
+ },
+ "e3": {
+  "key": "09fd7bae10a4",
+  "trimmed": "09fd7bae10a4",
+  "wkey": "09fd7bae10a4",
+  "heard": "Baba ne oldu? Neyi anladın?",
+  "words": [
+   {
+    "w": "Baba,",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "ne",
+    "t0": 0.3,
+    "t1": 0.72
+   },
+   {
+    "w": "oldu?",
+    "t0": 0.72,
+    "t1": 1.02
+   },
+   {
+    "w": "Neyi",
+    "t0": 1.4,
+    "t1": 1.74
+   },
+   {
+    "w": "anladın?",
+    "t0": 1.74,
+    "t1": 2.18
+   }
+  ],
+  "dur": 2.358
+ },
+ "d3": {
+  "key": "9890ce152095",
+  "trimmed": "9890ce152095",
+  "wkey": "9890ce152095",
+  "heard": "Buldum, hanım sen Zeynep 'i tanıyorsun.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "Hanım,",
+    "t0": 0.68,
+    "t1": 1.24
+   },
+   {
+    "w": "sen",
+    "t0": 1.24,
+    "t1": 1.6
+   },
+   {
+    "w": "Zeynebi",
+    "t0": 1.6,
+    "t1": 2.04
+   },
+   {
+    "w": "tanıyorsun.",
+    "t0": 2.16,
+    "t1": 2.58
+   }
+  ],
+  "dur": 2.898
+ },
+ "d4": {
+  "key": "27965b4fbf85",
+  "trimmed": "27965b4fbf85",
+  "wkey": "27965b4fbf85",
+  "heard": "Kahvesini sormadan bildin. Onları sen tanıştırdın.",
+  "words": [
+   {
+    "w": "Kahvesini",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "w": "sormadan",
+    "t0": 0.62,
+    "t1": 1.22
+   },
+   {
+    "w": "bildin.",
+    "t0": 1.22,
+    "t1": 1.68
+   },
+   {
+    "w": "Onları",
+    "t0": 2.04,
+    "t1": 2.44
+   },
+   {
+    "w": "sen",
+    "t0": 2.44,
+    "t1": 2.66
+   },
+   {
+    "w": "tanıştırdın!",
+    "t0": 2.66,
+    "t1": 3.44
+   }
+  ],
+  "dur": 3.608
+ },
+ "d6": {
+  "key": "fa69efa94447",
+  "trimmed": "fa69efa94447",
+  "wkey": "fa69efa94447",
+  "heard": "Bunu sürprizi bozulan birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "sürprizi",
+    "t0": 0.24,
+    "t1": 0.84
+   },
+   {
+    "w": "bozulan",
+    "t0": 0.84,
+    "t1": 1.32
+   },
+   {
+    "w": "birine",
+    "t0": 1.32,
+    "t1": 1.7
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.7,
+    "t1": 2.08
+   }
+  ],
+  "dur": 2.27
+ }
+}
