@@ -998,16 +998,19 @@
     "2026-12-02T09:30Z": {
       "episode": "079-kus-yeminler",
       "media": "v/079-kus-yeminler-37f23913.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-01T17:52:46.592Z",
       "postId": "6b0f09a189c8f313a5257608",
       "dueAt": "2026-12-02T09:30:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b0f7eabf77e1a4f4aa131e2",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T09:30:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-02T09:30:00.000Z",
+        "link": "https://www.youtube.com/watch?v=nEniUZA_TDE"
+      },
+      "sentAt": "2026-12-02T09:32:12.933Z",
+      "link": "https://www.instagram.com/reel/DgcPTIEJRzf/"
     },
     "2026-12-03T09:30Z": {
       "episode": "093-amca-dayi",
@@ -1034,6 +1037,19 @@
         "postId": "6b0f7ead4d8d8b8a7355d05b",
         "status": "scheduled",
         "dueAt": "2026-12-03T18:00:00.000Z"
+      }
+    },
+    "2026-12-04T09:30Z": {
+      "episode": "090-pide",
+      "media": "v/090-pide-6856ebd4.mp4",
+      "status": "scheduled",
+      "at": "2026-12-02T14:26:39.955Z",
+      "postId": "6b102ae0077725ee8b8c2b28",
+      "dueAt": "2026-12-04T09:30:00.000Z",
+      "yt": {
+        "postId": "6b102ae067b1ec9202844de3",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T09:30:00.000Z"
       }
     }
   }
