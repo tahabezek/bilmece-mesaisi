@@ -139,5 +139,7 @@
   "kart": 48.188,
   "tarih": "2026-11-20",
   "ipucusuz": true
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 3 Ara 2026 (sıra denetimi, kural sürümü 2): ortalama ve \"kaçar yolcu\" sorusu; matematik problemi"
 }

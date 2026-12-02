@@ -170,5 +170,7 @@
   "sha": "cfab41d0",
   "tarih": "2026-12-01",
   "not": "Kural sürümü 2 (1 Ara): bağımsız usta denetiminde kaldı; matematik testi < 2 evet"
- }
+ },
+ "disabled": true,
+ "disabledNote": "ELENDİ 3 Ara 2026 (sıra denetimi, kural sürümü 2): bilinen olasılık klasiği (Mosteller'ın Elmer problemi), soru \"hangisinin şansı\""
 }
