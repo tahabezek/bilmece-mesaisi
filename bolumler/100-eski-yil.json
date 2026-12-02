@@ -1,0 +1,150 @@
+{
+ "id": "100-eski-yil",
+ "num": 100,
+ "sira": 75,
+ "bpm": 120,
+ "slug": "eski-yil",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#tadilat",
+  "#usta"
+ ],
+ "card": [
+  "Kâğıttaki tarih: 15.07.2026",
+  "Defne: \"Bu temmuzda yazılmadı.\""
+ ],
+ "caption": "Zeka sorusu: Usta Fikret, Hikmet Bey'in mutfağını yenilemeye başlarken bir kâğıda kendi eliyle \"İşi altı ay içinde teslim edeceğim\" yazıp imzaladı; kâğıt mutfak duvarına asıldı. İş hâlâ bitmedi. Hikmet Bey: \"Süren doldu!\" Fikret kâğıdı gösterdi: tarih 15.07.2026. \"Temmuzda yazdım, daha vaktim var.\" Hikmet Bey: \"Sen bunu kışın yazdın.\" Kâğıtta kazıntı, silinti yok. Defne tarihe yakından baktı: yılın son rakamı önce 5 yazılmış, sonra üstünden geçilip 6 yapılmış. Defne: \"Hikmet Bey haklı.\"\n\nDefne, kâğıdın temmuzda yazılmadığını nereden anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Altı ayda bitecekti, mutfağım hâlâ yarım!"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Fikret Usta işe başlarken bu kâğıdı kendi eliyle yazıp imzaladı."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Bu yıl başladın, aylardır her gün buradasın. Süren çoktan doldu!"
+   },
+   {
+    "id": "f1",
+    "who": "hikmet",
+    "gap": 0.55,
+    "rate": "+3%",
+    "pitch": "+8Hz",
+    "text": "On beş temmuzda yazdım; daha vaktim var.",
+    "tts": "On beş temmuzda yazdım, daha vaktim var.",
+    "not": "Usta Fikret (yan karakter): sahnede who = b100_fikret; ses yalnız edge-tts Ahmet, +8 Hz, +3% (son işlem yok)"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Hayır, sen bunu kışın yazdın!"
+   },
+   {
+    "id": "f2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "+3%",
+    "pitch": "+8Hz",
+    "text": "Hikmet Bey, tarih ortada.",
+    "not": "Usta Fikret"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Bir bakayım. Kazıntı yok, silinti yok. Yazı da kalem de sizin."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 1.1,
+    "text": "Fikret Usta, Hikmet Bey haklı."
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Bravo Defne! Bunu nereden anladın?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.4,
+    "text": "Buldum! Kâğıt ocakta yazılmış."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Yılın ilk haftalarında el eski yılı yazar, sonra düzeltilir. Temmuzda kimse yılı şaşırmaz."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu süresi dolmuş bir ustaya gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h5>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "zip",
+   [
+    "@0.3",
+    "@1.05"
+   ]
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "OCAK",
+  "YILBAŞI",
+  "ESKİ YIL",
+  "GEÇEN YIL",
+  "ALIŞKANLIK",
+  "2025"
+ ],
+ "cevapsiz": {
+  "kesim": 40.393,
+  "kart": 50.739,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "03551837",
+  "tarih": "2026-12-02",
+  "not": "Kural sürümü 2 (3 Ara): koordinatör göz denetimi (temas kâğıdı, tarih insertinde 5'in üstüne yazılmış 6 okunuyor); beş test geçti"
+ }
+}

@@ -1,1058 +1,1067 @@
 {
- "slots": {
-  "2026-11-04T18:00Z": {
-   "episode": "016-tuz",
-   "media": "v/016-tuz.mp4",
-   "status": "failed",
-   "at": "2026-11-04T17:47:47Z",
-   "postId": "6aeb6fc2b60af5ca167b5588",
-   "dueAt": "2026-11-04T18:00:00.000Z",
-   "note": "elle planlandı (25 dk kuralı)",
-   "error": "Buffer: media hatası (dosya planlamadan sonra aynı adla değişti)"
-  },
-  "2026-11-05T09:30Z": {
-   "episode": "003-istanbul",
-   "media": "v/003-istanbul-cda4b5bf.mp4",
-   "status": "sent",
-   "at": "2026-11-04T19:19:23.788Z",
-   "postId": "6aeb8570f67f30658c53db2a",
-   "dueAt": "2026-11-05T09:30:00.000Z",
-   "sentAt": "2026-11-05T09:31:44.266Z",
-   "link": "https://www.instagram.com/reel/DfWttyWCo7B/",
-   "yt": {
-    "postId": "6aec64763d11ecc9426fcde7",
-    "status": "sent",
-    "dueAt": "2026-11-05T15:30:00.000Z",
-    "note": "sonradan YouTube kopyası",
-    "link": "https://www.youtube.com/watch?v=9FZlpnpd6pE"
-   }
-  },
-  "2026-11-05T18:00Z": {
-   "episode": "010-bakis",
-   "media": "v/010-bakis-9cf9f85a.mp4",
-   "status": "sent",
-   "at": "2026-11-04T19:19:23.788Z",
-   "postId": "6aeb85728ee551b5aa773efc",
-   "dueAt": "2026-11-05T18:00:00.000Z",
-   "yt": {
-    "postId": "6aec6461b79fec805d22ae67",
-    "status": "sent",
-    "dueAt": "2026-11-05T18:00:00.000Z",
-    "link": "https://www.youtube.com/watch?v=UFAEj94PJRQ"
-   },
-   "sentAt": "2026-11-05T18:06:14.109Z",
-   "link": "https://www.instagram.com/reel/DfXohv2AYcl/"
-  },
-  "2026-11-06T09:30Z": {
-   "episode": "011-ters-dosya",
-   "media": "v/011-ters-dosya-f14e350c.mp4",
-   "status": "sent",
-   "at": "2026-11-04T19:19:23.788Z",
-   "postId": "6aeb8574f67f30658c53dcf7",
-   "dueAt": "2026-11-06T09:30:00.000Z",
-   "yt": {
-    "postId": "6aec64613d11ecc9426fc8b5",
-    "status": "sent",
-    "dueAt": "2026-11-06T09:30:00.000Z",
-    "link": "https://www.youtube.com/watch?v=abFIBDnRQAY"
-   },
-   "sentAt": "2026-11-06T09:31:34.666Z",
-   "link": "https://www.instagram.com/reel/DfZSh3zDdoM/"
-  },
-  "2026-11-04T18:55Z": {
-   "episode": "016-tuz",
-   "media": "v/016-tuz-ad03bc30.mp4",
-   "status": "failed",
-   "at": "2026-11-04T18:44:24.463Z",
-   "postId": "6aeb7d3b7631b8ab98bfe5ec",
-   "dueAt": "2026-11-04T18:55:00.000Z",
-   "note": "elle (--simdi)",
-   "error": "Buffer media hatası (thumbnailOffset 0)"
-  },
-  "2026-11-04T19:07Z": {
-   "episode": "016-tuz",
-   "media": "v/016-tuz-5a8fde76.mp4",
-   "status": "failed",
-   "at": "2026-11-04T18:56:13.301Z",
-   "error": "durduruldu"
-  },
-  "2026-11-04T19:18Z": {
-   "episode": "016-tuz",
-   "media": "v/016-tuz-5a8fde76.mp4",
-   "status": "sent",
-   "at": "2026-11-04T19:07:00.465Z",
-   "postId": "6aeb828709e5f61702c44f5f",
-   "dueAt": "2026-11-04T19:18:00.000Z",
-   "note": "elle (--simdi)",
-   "link": "https://www.instagram.com/reel/DfVMJOrlOf5/",
-   "yt": {
-    "postId": "6aec64753d11ecc9426fcd6e",
-    "status": "sent",
-    "dueAt": "2026-11-05T12:30:00.000Z",
-    "note": "sonradan YouTube kopyası",
-    "link": "https://www.youtube.com/watch?v=72ZvYIX5FMc"
-   }
-  },
-  "2026-11-06T18:00Z": {
-   "episode": "002-iskur",
-   "media": "v/002-iskur-b7981da5.mp4",
-   "status": "sent",
-   "at": "2026-11-04T19:19:23.788Z",
-   "postId": "6aeb85756cbba97f5cbea1d8",
-   "dueAt": "2026-11-06T18:00:00.000Z",
-   "yt": {
-    "postId": "6aec6462e08f8251dfaaa7d1",
-    "status": "sent",
-    "dueAt": "2026-11-06T18:00:00.000Z",
-    "link": "https://www.youtube.com/watch?v=C50G06-0frE"
-   },
-   "sentAt": "2026-11-06T18:04:48.386Z",
-   "link": "https://www.instagram.com/reel/DfaNO5OiLYo/"
-  },
-  "2026-11-07T09:30Z": {
-   "episode": "012-salatalik",
-   "media": "v/012-salatalik-44f15873.mp4",
-   "status": "sent",
-   "at": "2026-11-05T11:10:17.039Z",
-   "postId": "6aec644cb79fec805d22a5be",
-   "dueAt": "2026-11-07T09:30:00.000Z",
-   "yt": {
-    "postId": "6aec6462b79fec805d22aec4",
-    "status": "sent",
-    "dueAt": "2026-11-07T09:30:00.000Z",
-    "link": "https://www.youtube.com/watch?v=pJRzhCj9M00"
-   },
-   "sentAt": "2026-11-07T09:31:17.837Z",
-   "link": "https://www.instagram.com/reel/Dfb3R9jmKzD/"
-  },
-  "2026-11-07T18:00Z": {
-   "episode": "007-salter",
-   "media": "v/007-salter-d786e924.mp4",
-   "status": "sent",
-   "at": "2026-11-05T18:58:03.716Z",
-   "postId": "6aecd20ca3dc12fb8013ee19",
-   "dueAt": "2026-11-07T18:00:00.000Z",
-   "yt": {
-    "postId": "6aecd20d4070500dc302ab17",
-    "status": "sent",
-    "dueAt": "2026-11-07T18:00:00.000Z",
-    "link": "https://www.youtube.com/watch?v=TBT0V3PFNIU"
-   },
-   "sentAt": "2026-11-07T18:04:09.135Z",
-   "link": "https://www.instagram.com/reel/Dfcx6OqkgIm/"
-  },
-  "2026-11-08T09:30Z": {
-   "episode": "004-canta",
-   "media": "v/004-canta-ef187c4f.mp4",
-   "status": "sent",
-   "at": "2026-11-06T14:12:08.793Z",
-   "postId": "6aede1e4e45c1855cb44b75c",
-   "dueAt": "2026-11-08T09:30:00.000Z",
-   "yt": {
-    "postId": "6aede1e5730edf821ad5c59a",
-    "status": "sent",
-    "dueAt": "2026-11-08T09:30:00.000Z",
-    "link": "https://www.youtube.com/watch?v=ha6MZVeWA48"
-   },
-   "sentAt": "2026-11-08T09:31:30.308Z",
-   "link": "https://www.instagram.com/reel/DfecDbRlGrl/"
-  },
-  "2026-11-08T18:00Z": {
-   "episode": "008-tutsu",
-   "media": "v/008-tutsu-7709828d.mp4",
-   "status": "sent",
-   "at": "2026-11-06T22:04:08.047Z",
-   "postId": "6aee4f0a004e4879a719f6c5",
-   "dueAt": "2026-11-08T18:00:00.000Z",
-   "yt": {
-    "postId": "6aee4f0ba7751de7c9ae09a4",
-    "status": "sent",
-    "dueAt": "2026-11-08T18:00:00.000Z",
-    "link": "https://www.youtube.com/watch?v=YFkYbeH_hK0"
-   },
-   "sentAt": "2026-11-08T18:08:54.727Z",
-   "link": "https://www.instagram.com/reel/DffXIShoIoj/"
-  },
-  "2026-11-09T09:30Z": {
-   "episode": "009-cay-ocagi",
-   "media": "v/009-cay-ocagi-0176e9ca.mp4",
-   "status": "sent",
-   "at": "2026-11-07T12:54:33.682Z",
-   "postId": "6aef1fbbd6bbae6fa1894218",
-   "dueAt": "2026-11-09T09:30:00.000Z",
-   "yt": {
-    "postId": "6aef1fbc004e4879a7578e74",
-    "status": "sent",
-    "dueAt": "2026-11-09T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/Le216FIlrZI"
-   },
-   "sentAt": "2026-11-09T09:31:23.654Z",
-   "link": "https://www.instagram.com/reel/DfhA30YDU-y/"
-  },
-  "2026-11-09T18:00Z": {
-   "episode": "013-izin-kurasi",
-   "media": "v/013-izin-kurasi-6960314e.mp4",
-   "status": "sent",
-   "at": "2026-11-07T20:50:58.637Z",
-   "postId": "6aef8f73229bf05daf72f071",
-   "dueAt": "2026-11-09T18:00:00.000Z",
-   "yt": {
-    "postId": "6aef8f749214322f6815f465",
-    "status": "sent",
-    "dueAt": "2026-11-09T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/6FOG0j8WiXY"
-   },
-   "sentAt": "2026-11-09T18:04:42.716Z",
-   "link": "https://www.instagram.com/reel/Dfh7nEYlUVT/"
-  },
-  "2026-11-10T09:30Z": {
-   "episode": "014-klasorler",
-   "media": "v/014-klasorler-3362a375.mp4",
-   "status": "sent",
-   "at": "2026-11-08T13:17:46.243Z",
-   "postId": "6af076bb9214322f68558411",
-   "dueAt": "2026-11-10T09:30:00.000Z",
-   "yt": {
-    "postId": "6af076bc229bf05dafb3042d",
-    "status": "sent",
-    "dueAt": "2026-11-10T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/na0kzDdb1ZY"
-   },
-   "sentAt": "2026-11-10T09:31:29.205Z",
-   "link": "https://www.instagram.com/reel/Dfjlq3BlPnO/"
-  },
-  "2026-11-10T18:00Z": {
-   "episode": "015-yaka-kartlari",
-   "media": "v/015-yaka-kartlari-8c3a8d7b.mp4",
-   "status": "sent",
-   "at": "2026-11-08T21:06:24.605Z",
-   "postId": "6af0e492229bf05dafd5ddd8",
-   "dueAt": "2026-11-10T18:00:00.000Z",
-   "yt": {
-    "postId": "6af0e4939214322f68789292",
-    "status": "sent",
-    "dueAt": "2026-11-10T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/3nN6e1FjjIY"
-   },
-   "sentAt": "2026-11-10T18:07:10.780Z",
-   "link": "https://www.instagram.com/reel/DfkgfcAHDRp/"
-  },
-  "2026-11-11T09:30Z": {
-   "episode": "017-balik",
-   "media": "v/017-balik-fd7eac4a.mp4",
-   "status": "sent",
-   "at": "2026-11-09T16:09:11.765Z",
-   "postId": "6af1f0f008578dcbeb63c9ef",
-   "dueAt": "2026-11-11T09:30:00.000Z",
-   "yt": {
-    "postId": "6af1f0f00b813b465063ef3f",
-    "status": "sent",
-    "dueAt": "2026-11-11T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/cdRRC15Y1rU"
-   },
-   "sentAt": "2026-11-11T09:31:29.269Z",
-   "link": "https://www.instagram.com/reel/DfmKeMDlFDx/"
-  },
-  "2026-11-11T18:00Z": {
-   "episode": "018-kumbara",
-   "media": "v/018-kumbara-282e728c.mp4",
-   "status": "sent",
-   "at": "2026-11-09T20:12:35.445Z",
-   "postId": "6af229660606df2887a2fa4f",
-   "dueAt": "2026-11-11T18:00:00.000Z",
-   "yt": {
-    "postId": "6af22966398ae91929aca0da",
-    "status": "sent",
-    "dueAt": "2026-11-11T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/KGJqug9zYmw"
-   },
-   "sentAt": "2026-11-11T18:07:10.710Z",
-   "link": "https://www.instagram.com/reel/DfnFWsIFLGi/"
-  },
-  "2026-11-12T18:00Z": {
-   "episode": "029-iki-lira",
-   "media": "v/029-iki-lira-08983091.mp4",
-   "status": "sent",
-   "at": "2026-11-11T19:46:40.103Z",
-   "postId": "6af4c664cf36c484ae9368cd",
-   "dueAt": "2026-11-12T18:00:00.000Z",
-   "yt": {
-    "postId": "6af4c6652f8776bfa37a0d63",
-    "status": "sent",
-    "dueAt": "2026-11-12T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/dQtX-DV9_cs"
-   },
-   "sentAt": "2026-11-12T18:05:27.264Z",
-   "link": "https://www.instagram.com/reel/Dfpp-xvnH8i/"
-  },
-  "2026-11-12T09:30Z#eski": {
-   "episode": "028f-cita-fable",
-   "media": "v/028f-cita-fable-1392cf15.mp4",
-   "status": "skipped",
-   "at": "2026-11-11T19:14:11.917Z",
-   "postId": "6af4bebaf0d62ba60e2d33e6",
-   "dueAt": "2026-11-12T09:30:00.000Z",
-   "yt": {
-    "postId": "6af4bebba77244ffce8f2b4c",
-    "status": "scheduled",
-    "dueAt": "2026-11-12T09:30:00.000Z"
-   },
-   "note": "rozet #25 yanlıştı, #16 ile yeniden render edildi; gönderi silindi"
-  },
-  "2026-11-12T09:30Z": {
-   "episode": "028f-cita-fable",
-   "media": "v/028f-cita-fable-34170cb7.mp4",
-   "status": "sent",
-   "at": "2026-11-11T19:21:33.073Z",
-   "postId": "6af4c0770e1aab0352b2a853",
-   "dueAt": "2026-11-12T09:30:00.000Z",
-   "yt": {
-    "postId": "6af4c0770113073f857202a9",
-    "status": "sent",
-    "dueAt": "2026-11-12T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/tMNZ7Ypcfp4"
-   },
-   "sentAt": "2026-11-12T09:31:01.149Z",
-   "link": "https://www.instagram.com/reel/DfovPCsAdLu/"
-  },
-  "2026-11-13T09:30Z": {
-   "episode": "031-kitap-kurdu",
-   "media": "v/031-kitap-kurdu-b9bb1425.mp4",
-   "status": "sent",
-   "at": "2026-11-11T20:02:11.560Z",
-   "postId": "6af4ca08b459c6001d4b6f53",
-   "dueAt": "2026-11-13T09:30:00.000Z",
-   "yt": {
-    "postId": "6af4ca09b459c6001d4b6fa4",
-    "status": "sent",
-    "dueAt": "2026-11-13T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/HvwPamKVops"
-   },
-   "sentAt": "2026-11-13T09:31:38.179Z",
-   "link": "https://www.instagram.com/reel/DfrUF7cGXSV/"
-  },
-  "2026-11-13T18:00Z": {
-   "episode": "030-kilitli-kutu",
-   "media": "v/030-kilitli-kutu-56273006.mp4",
-   "status": "sent",
-   "at": "2026-11-11T21:32:45.866Z",
-   "postId": "6af4df482b84624b7152f098",
-   "dueAt": "2026-11-13T18:00:00.000Z",
-   "yt": {
-    "postId": "6af4df492b84624b7152f0fc",
-    "status": "sent",
-    "dueAt": "2026-11-13T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/Jtl7-0uxgl0"
-   },
-   "sentAt": "2026-11-13T18:05:37.612Z",
-   "link": "https://www.instagram.com/reel/DfsO1Z_gDvQ/"
-  },
-  "2026-11-14T09:30Z": {
-   "episode": "033-altlik-oyunu",
-   "media": "v/033-altlik-oyunu-22abc641.mp4",
-   "status": "sent",
-   "at": "2026-11-12T15:07:47.723Z",
-   "postId": "6af5d6ed31d8b91b5459b761",
-   "dueAt": "2026-11-14T09:30:00.000Z",
-   "yt": {
-    "postId": "6af5d6ee99bda5b01435891f",
-    "status": "sent",
-    "dueAt": "2026-11-14T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/9smRbMARpD8"
-   },
-   "sentAt": "2026-11-14T09:31:05.342Z",
-   "link": "https://www.instagram.com/reel/Dft40OCCQ3-/"
-  },
-  "2026-11-14T18:00Z": {
-   "episode": "034-cay-sut",
-   "media": "v/034-cay-sut-5412f18e.mp4",
-   "status": "sent",
-   "at": "2026-11-12T19:08:11.652Z",
-   "postId": "6af60edc11a42cfbe89111af",
-   "dueAt": "2026-11-14T18:00:00.000Z",
-   "yt": {
-    "postId": "6af60eddd647bbafc5ac61bf",
-    "status": "sent",
-    "dueAt": "2026-11-14T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/C0lwiRHFo5Y"
-   },
-   "sentAt": "2026-11-14T18:04:18.360Z",
-   "link": "https://www.instagram.com/reel/DfuzbN4kYAO/"
-  },
-  "2026-11-15T09:30Z": {
-   "episode": "032-iki-gun",
-   "media": "v/032-iki-gun-5153f803.mp4",
-   "status": "sent",
-   "at": "2026-11-13T14:31:03.922Z",
-   "postId": "6af71f684f78da1d8baa67de",
-   "dueAt": "2026-11-15T09:30:00.000Z",
-   "yt": {
-    "postId": "6af71f6949bae9df2d100e96",
-    "status": "sent",
-    "dueAt": "2026-11-15T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/09u-bS6GDyg"
-   },
-   "sentAt": "2026-11-15T09:31:22.499Z",
-   "link": "https://www.instagram.com/reel/DfwdntRArP-/"
-  },
-  "2026-11-15T18:00Z": {
-   "episode": "035-kasar",
-   "media": "v/035-kasar-bf589917.mp4",
-   "status": "sent",
-   "at": "2026-11-13T18:46:06.004Z",
-   "postId": "6af75b2feea5d89b92e09921",
-   "dueAt": "2026-11-15T18:00:00.000Z",
-   "yt": {
-    "postId": "6af75b304b28296eb10a6b0e",
-    "status": "sent",
-    "dueAt": "2026-11-15T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/tq55oy_KOwk"
-   },
-   "sentAt": "2026-11-15T18:04:37.374Z",
-   "link": "https://www.instagram.com/reel/DfxYW_yAWKh/"
-  },
-  "2026-11-16T09:30Z": {
-   "episode": "036-yalancilar",
-   "media": "v/036-yalancilar-47ace859.mp4",
-   "status": "sent",
-   "at": "2026-11-14T13:27:58.626Z",
-   "postId": "6af86211b9a106584c489cd1",
-   "dueAt": "2026-11-16T09:30:00.000Z",
-   "yt": {
-    "postId": "6af86211e86a5789a6ac1b21",
-    "status": "sent",
-    "dueAt": "2026-11-16T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/S9wMjUV0kls"
-   },
-   "sentAt": "2026-11-16T09:31:28.573Z",
-   "link": "https://www.instagram.com/reel/DfzCb8AAITa/"
-  },
-  "2026-11-16T18:00Z": {
-   "episode": "037-kac",
-   "media": "v/037-kac-bc6aaaf4.mp4",
-   "status": "sent",
-   "at": "2026-11-14T21:26:32.476Z",
-   "postId": "6af8d23be86a5789a6d1fe74",
-   "dueAt": "2026-11-16T18:00:00.000Z",
-   "yt": {
-    "postId": "6af8d23bb9a106584c6e5057",
-    "status": "sent",
-    "dueAt": "2026-11-16T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/wNI3n4--S8w"
-   },
-   "sentAt": "2026-11-16T18:05:38.071Z",
-   "link": "https://www.instagram.com/reel/Dfz9R5CkmpS/"
-  },
-  "2026-11-17T09:30Z": {
-   "episode": "038-kagit-top",
-   "media": "v/038-kagit-top-d40c03cf.mp4",
-   "status": "failed",
-   "at": "2026-11-15T13:54:10.552Z",
-   "postId": "6af9b9b5e5a113497aeeb96b",
-   "dueAt": "2026-11-17T09:30:00.000Z",
-   "yt": {
-    "postId": "6af9b9b5b9a106584cb07224",
-    "status": "sent",
-    "dueAt": "2026-11-17T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/7QDJKoDjcAE"
-   },
-   "error": "It looks like there was an issue with the media attached to this post. Please check to ensure the media meets all specifications."
-  },
-  "2026-11-17T18:00Z": {
-   "episode": "039-kolonlu-oda",
-   "media": "v/039-kolonlu-oda-888b2254.mp4",
-   "status": "sent",
-   "at": "2026-11-15T21:44:15.007Z",
-   "postId": "6afa27ef06e1675856a941a7",
-   "dueAt": "2026-11-17T18:00:00.000Z",
-   "yt": {
-    "postId": "6afa27ef60a910801c4d0068",
-    "status": "sent",
-    "dueAt": "2026-11-17T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/w_p0iARJ5f0"
-   },
-   "sentAt": "2026-11-17T18:06:49.383Z",
-   "link": "https://www.instagram.com/reel/Df2iFpGkbB7/"
-  },
-  "2026-11-18T09:30Z": {
-   "episode": "040-tavla",
-   "media": "v/040-tavla-405fcb8a.mp4",
-   "status": "sent",
-   "at": "2026-11-16T15:38:47.323Z",
-   "postId": "6afb23b848b687b0327bca4e",
-   "dueAt": "2026-11-18T09:30:00.000Z",
-   "yt": {
-    "postId": "6afb23b967619c57d50cd2b6",
-    "status": "sent",
-    "dueAt": "2026-11-18T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/FySsClK8KZ4"
-   },
-   "sentAt": "2026-11-18T09:31:53.653Z",
-   "link": "https://www.instagram.com/reel/Df4MHl3DDcU/"
-  },
-  "2026-11-18T18:00Z": {
-   "episode": "044-serbet",
-   "media": "v/044-serbet-1a6d725c.mp4",
-   "status": "sent",
-   "at": "2026-11-16T21:15:23.607Z",
-   "postId": "6afb729c7ce1e67c469ea216",
-   "dueAt": "2026-11-18T18:00:00.000Z",
-   "yt": {
-    "postId": "6afb729d7ce1e67c469ea24d",
-    "status": "sent",
-    "dueAt": "2026-11-18T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/EHx-kyCalgQ"
-   },
-   "sentAt": "2026-11-18T18:06:21.189Z",
-   "link": "https://www.instagram.com/reel/Df5G45qD-Fd/"
-  },
-  "2026-11-17T16:08Z": {
-   "episode": "038-kagit-top",
-   "media": "v/038-kagit-top-d40c03cf.mp4",
-   "status": "sent",
-   "at": "2026-11-17T15:57:45.840Z",
-   "postId": "6afc797d104bf3e6248ca3ac",
-   "dueAt": "2026-11-17T16:08:00.000Z",
-   "note": "elle (--simdi)",
-   "sentAt": "2026-11-17T16:10:56.215Z",
-   "link": "https://www.instagram.com/reel/Df2U9xCAVu-/"
-  },
-  "2026-11-19T09:30Z": {
-   "episode": "041-seker-cuvali",
-   "media": "v/041-seker-cuvali-4596ae77.mp4",
-   "status": "sent",
-   "at": "2026-11-17T15:57:45.292Z",
-   "postId": "6afc79be0ec7d2b0822c53a4",
-   "dueAt": "2026-11-19T09:30:00.000Z",
-   "yt": {
-    "postId": "6afc79bff78506c8dd32a7b4",
-    "status": "sent",
-    "dueAt": "2026-11-19T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/0dBqWuzijl4"
-   },
-   "sentAt": "2026-11-19T09:33:32.253Z",
-   "link": "https://www.instagram.com/reel/Df6xFUvAe1t/"
-  },
-  "2026-11-19T18:00Z": {
-   "episode": "045-farkli-sayilar",
-   "media": "v/045-farkli-sayilar-8eb727ec.mp4",
-   "status": "sent",
-   "at": "2026-11-17T18:47:56.997Z",
-   "postId": "6afca1907ab2c2731e0b9e8c",
-   "dueAt": "2026-11-19T18:00:00.000Z",
-   "yt": {
-    "postId": "6afca1917ab2c2731e0b9f26",
-    "status": "failed",
-    "dueAt": "2026-11-19T18:00:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-19T18:06:16.245Z",
-   "link": "https://www.instagram.com/reel/Df7rrHtDcUk/"
-  },
-  "2026-11-20T09:30Z": {
-   "episode": "042-hileli-para",
-   "media": "v/042-hileli-para-90b005ea.mp4",
-   "status": "sent",
-   "at": "2026-11-18T15:36:30.762Z",
-   "postId": "6afdc630ff73344f88f67675",
-   "dueAt": "2026-11-20T09:30:00.000Z",
-   "yt": {
-    "postId": "6afdc631b3f8322ac748447f",
-    "status": "sent",
-    "dueAt": "2026-11-20T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/O6miXuGkjxk"
-   },
-   "sentAt": "2026-11-20T09:32:24.807Z",
-   "link": "https://www.instagram.com/reel/Df9Vuzijv6a/"
-  },
-  "2026-11-20T18:00Z": {
-   "episode": "046-tas-kagit-zar",
-   "media": "v/046-tas-kagit-zar-8ee8bc06.mp4",
-   "status": "sent",
-   "at": "2026-11-18T18:28:07.406Z",
-   "postId": "6afdee69025b095d64738322",
-   "dueAt": "2026-11-20T18:00:00.000Z",
-   "yt": {
-    "postId": "6afdee6a296db422084dc675",
-    "status": "sent",
-    "dueAt": "2026-11-20T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/odiVtH0kZlk"
-   },
-   "sentAt": "2026-11-20T18:05:48.485Z",
-   "link": "https://www.instagram.com/reel/Df-QfJAGl50/"
-  },
-  "2026-11-21T09:30Z": {
-   "episode": "043-lokum",
-   "media": "v/043-lokum-2dc0473d.mp4",
-   "status": "sent",
-   "at": "2026-11-19T15:41:48.088Z",
-   "postId": "6aff18ede03d69424b6cfa18",
-   "dueAt": "2026-11-21T09:30:00.000Z",
-   "yt": {
-    "postId": "6aff18eee03d69424b6cfa6f",
-    "status": "failed",
-    "dueAt": "2026-11-21T09:30:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-21T09:31:11.275Z",
-   "link": "https://www.instagram.com/reel/Df_6a3RAWZC/"
-  },
-  "2026-11-21T18:00Z": {
-   "episode": "048-balikci",
-   "media": "v/048-balikci-7717d2e4.mp4",
-   "status": "sent",
-   "at": "2026-11-19T18:43:35.668Z",
-   "postId": "6aff438a58a5c010ac5cdf96",
-   "dueAt": "2026-11-21T18:00:00.000Z",
-   "yt": {
-    "postId": "6aff438be3ce990685fd8fdb",
-    "status": "sent",
-    "dueAt": "2026-11-21T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/JEC2FkrSuSE"
-   },
-   "sentAt": "2026-11-21T18:05:33.835Z",
-   "link": "https://www.instagram.com/reel/DgA1J_jE7Kp/"
-  },
-  "2026-11-22T09:30Z": {
-   "episode": "050-bayramlasma",
-   "media": "v/050-bayramlasma-20652db7.mp4",
-   "status": "sent",
-   "at": "2026-11-21T19:05:03.963Z",
-   "postId": "6b01eb99d864a011056af9a6",
-   "dueAt": "2026-11-22T09:30:00.000Z",
-   "yt": {
-    "postId": "6b01eb9ad5eabfb8cc5452ef",
-    "status": "sent",
-    "dueAt": "2026-11-22T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/rcZkqxB6eqk"
-   },
-   "sentAt": "2026-11-22T09:31:06.068Z",
-   "link": "https://www.instagram.com/reel/DgCfN_2DhLm/"
-  },
-  "2026-11-22T18:00Z": {
-   "episode": "047-bardaklar",
-   "media": "v/047-bardaklar-97983218.mp4",
-   "status": "sent",
-   "at": "2026-11-20T18:03:56.096Z",
-   "postId": "6b008bbd861298c9b13fd3af",
-   "dueAt": "2026-11-22T18:00:00.000Z",
-   "yt": {
-    "postId": "6b008bbdd425f1473a018af1",
-    "status": "failed",
-    "dueAt": "2026-11-22T18:00:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-22T18:03:15.077Z",
-   "link": "https://www.instagram.com/reel/DgDZz8wjLJS/"
-  },
-  "2026-11-23T09:30Z": {
-   "episode": "051-kimin-sayisi",
-   "media": "v/051-kimin-sayisi-26c0daa8.mp4",
-   "status": "sent",
-   "at": "2026-11-21T14:36:49.656Z",
-   "postId": "6b01acb3142c9575191e9cf1",
-   "dueAt": "2026-11-23T09:30:00.000Z",
-   "yt": {
-    "postId": "6b01acb40247969092dc2e5c",
-    "status": "sent",
-    "dueAt": "2026-11-23T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/zaHYMwDTblo"
-   },
-   "sentAt": "2026-11-23T09:32:32.467Z",
-   "link": "https://www.instagram.com/reel/DgFEIhBko7T/"
-  },
-  "2026-11-23T18:00Z": {
-   "episode": "056-iki-anne",
-   "media": "v/056-iki-anne-c84430e2.mp4",
-   "status": "sent",
-   "at": "2026-11-21T18:13:12.413Z",
-   "postId": "6b01df798bd84d59660c4859",
-   "dueAt": "2026-11-23T18:00:00.000Z",
-   "yt": {
-    "postId": "6b01df7a142c95751934980d",
-    "status": "sent",
-    "dueAt": "2026-11-23T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/bfsl45CFsfg"
-   },
-   "sentAt": "2026-11-23T18:07:01.936Z",
-   "link": "https://www.instagram.com/reel/DgF-8TrnFGU/"
-  },
-  "2026-11-24T09:30Z": {
-   "episode": "057-birim",
-   "media": "v/057-birim-985129b2.mp4",
-   "status": "sent",
-   "at": "2026-11-22T14:31:09.715Z",
-   "postId": "6b02fcded864a01105cdf499",
-   "dueAt": "2026-11-24T09:30:00.000Z",
-   "yt": {
-    "postId": "6b02fcdecc364169c15e8058",
-    "status": "failed",
-    "dueAt": "2026-11-24T09:30:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-24T09:31:47.644Z",
-   "link": "https://www.instagram.com/reel/DgHo1hTiuU-/"
-  },
-  "2026-11-24T18:00Z": {
-   "episode": "053-vapur-uykucu",
-   "media": "v/053-vapur-uykucu-912c327a.mp4",
-   "status": "sent",
-   "at": "2026-11-22T18:40:00.122Z",
-   "postId": "6b033731c72676f5e94fff3f",
-   "dueAt": "2026-11-24T18:00:00.000Z",
-   "yt": {
-    "postId": "6b033732d5eabfb8ccce7914",
-    "status": "sent",
-    "dueAt": "2026-11-24T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/FZw2IjhjdvQ"
-   },
-   "sentAt": "2026-11-24T18:09:18.403Z",
-   "link": "https://www.instagram.com/reel/DgIj50wCXvd/"
-  },
-  "2026-11-25T09:30Z": {
-   "episode": "054-vapur-tanidik",
-   "media": "v/054-vapur-tanidik-340d460c.mp4",
-   "status": "sent",
-   "at": "2026-11-23T18:00:16.529Z",
-   "postId": "6b047f640720ccb673fd0d58",
-   "dueAt": "2026-11-25T09:30:00.000Z",
-   "yt": {
-    "postId": "6b047f660720ccb673fd0ede",
-    "status": "sent",
-    "dueAt": "2026-11-25T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/kxB_9AvPRIQ"
-   },
-   "sentAt": "2026-11-25T09:31:55.264Z",
-   "link": "https://www.instagram.com/reel/DgKNro6NNIq/"
-  },
-  "2026-11-25T18:00Z": {
-   "episode": "055-vapur-lambalar",
-   "media": "v/055-vapur-lambalar-444c7c8b.mp4",
-   "status": "sent",
-   "at": "2026-11-23T18:00:16.529Z",
-   "postId": "6b047f656dffe25404d1ab08",
-   "dueAt": "2026-11-25T18:00:00.000Z",
-   "yt": {
-    "postId": "6b047f670720ccb673fd0f6c",
-    "status": "sent",
-    "dueAt": "2026-11-25T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/zoJlYMHfXIA"
-   },
-   "sentAt": "2026-11-25T18:06:49.109Z",
-   "link": "https://www.instagram.com/reel/DgLIfMRI2Ad/"
-  },
-  "2026-11-26T09:30Z": {
-   "episode": "058-soru-eki",
-   "media": "v/058-soru-eki-deea42e3.mp4",
-   "status": "sent",
-   "at": "2026-11-24T09:54:10.677Z",
-   "postId": "6b055ef4d289cd5f34774fec",
-   "dueAt": "2026-11-26T09:30:00.000Z",
-   "yt": {
-    "postId": "6b055ef5127d3666e7d99dd0",
-    "status": "failed",
-    "dueAt": "2026-11-26T09:30:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-26T09:31:24.556Z",
-   "link": "https://www.instagram.com/reel/DgMyZIPqK--/"
-  },
-  "2026-11-26T18:00Z": {
-   "episode": "059-tanik",
-   "media": "v/059-tanik-fc261f15.mp4",
-   "status": "sent",
-   "at": "2026-11-25T23:56:03.648Z",
-   "postId": "6b0775e207071a60673ad410",
-   "dueAt": "2026-11-26T18:00:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0784b0b8e2338b85798d38",
-    "status": "sent",
-    "dueAt": "2026-11-26T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/QmYkXWh5Dcw"
-   },
-   "sentAt": "2026-11-26T18:06:10.426Z",
-   "link": "https://www.instagram.com/reel/DgNtKeKzImM/"
-  },
-  "2026-11-27T09:30Z": {
-   "episode": "060-bilmiyorum",
-   "media": "v/060-bilmiyorum-77cdde11.mp4",
-   "status": "sent",
-   "at": "2026-11-25T17:10:01.606Z",
-   "postId": "6b07169ddb153417ca120940",
-   "dueAt": "2026-11-27T09:30:00.000Z",
-   "yt": {
-    "postId": "6b07169ea9ddd28789fcd8bd",
-    "status": "sent",
-    "dueAt": "2026-11-27T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/wWbs1iogK8Q"
-   },
-   "sentAt": "2026-11-27T09:31:27.412Z",
-   "link": "https://www.instagram.com/reel/DgPXND9gluh/"
-  },
-  "2026-11-27T18:00Z": {
-   "episode": "061-renk-koru",
-   "media": "v/061-renk-koru-645536be.mp4",
-   "status": "sent",
-   "at": "2026-11-25T23:58:43.824Z",
-   "postId": "6b077670b96dd8d351719a23",
-   "dueAt": "2026-11-27T18:00:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0784b1a791bea1b23f4fcf",
-    "status": "sent",
-    "dueAt": "2026-11-27T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/eec4NpGvro8"
-   },
-   "sentAt": "2026-11-27T18:06:12.366Z",
-   "link": "https://www.instagram.com/reel/DgQSAciBVhD/"
-  },
-  "2026-11-28T09:30Z": {
-   "episode": "062-maas",
-   "media": "v/062-maas-a2946ca3.mp4",
-   "status": "sent",
-   "at": "2026-11-26T16:50:42.997Z",
-   "postId": "6b08639344b7a2afa8af3100",
-   "dueAt": "2026-11-28T09:30:00.000Z",
-   "yt": {
-    "postId": "6b08639444b7a2afa8af3143",
-    "status": "failed",
-    "dueAt": "2026-11-28T09:30:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-28T09:31:18.389Z",
-   "link": "https://www.instagram.com/reel/DgR7_KtuSMa/"
-  },
-  "2026-11-28T18:00Z": {
-   "episode": "064-islak-not",
-   "media": "v/064-islak-not-21094e24.mp4",
-   "status": "sent",
-   "at": "2026-11-26T19:20:32.968Z",
-   "postId": "6b0886b2ce64081689e7bd7e",
-   "dueAt": "2026-11-28T18:00:00.000Z",
-   "yt": {
-    "postId": "6b0886b31fa40915828fdfad",
-    "status": "sent",
-    "dueAt": "2026-11-28T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/VpUuzMyB9SU"
-   },
-   "sentAt": "2026-11-28T18:05:22.783Z",
-   "link": "https://www.instagram.com/reel/DgS2s-9BD3M/"
-  },
-  "2026-11-29T09:30Z": {
-   "episode": "075-kopru-tren",
-   "media": "v/075-kopru-tren-bd89e88b.mp4",
-   "status": "sent",
-   "at": "2026-11-27T16:36:18.936Z",
-   "postId": "6b09b1b32137ad18e1dbca52",
-   "dueAt": "2026-11-29T09:30:00.000Z",
-   "yt": {
-    "postId": "6b09b1b4b83ec61257e38cf1",
-    "status": "sent",
-    "dueAt": "2026-11-29T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/EgTvm3z-Avg"
-   },
-   "sentAt": "2026-11-29T09:31:52.415Z",
-   "link": "https://www.instagram.com/reel/DgUg1VJof7x/"
-  },
-  "2026-11-29T18:00Z": {
-   "episode": "076-torunlar",
-   "media": "v/076-torunlar-cfc331cf.mp4",
-   "status": "sent",
-   "at": "2026-11-27T19:14:46.201Z",
-   "postId": "6b09d6d602e606c3af7867fe",
-   "dueAt": "2026-11-29T18:00:00.000Z",
-   "yt": {
-    "postId": "6b09d6d7e19dcd08fbf3ea88",
-    "status": "failed",
-    "dueAt": "2026-11-29T18:00:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-11-29T18:04:05.295Z",
-   "link": "https://www.instagram.com/reel/DgVbc2IBGIV/"
-  },
-  "2026-11-30T09:30Z": {
-   "episode": "085-egri-terazi",
-   "media": "v/085-egri-terazi-39258b06.mp4",
-   "status": "sent",
-   "at": "2026-11-28T15:28:34.938Z",
-   "postId": "6b0af354c2294c5dfcd72ba7",
-   "dueAt": "2026-11-30T09:30:00.000Z",
-   "yt": {
-    "postId": "6b0af35579d323bf649003c8",
-    "status": "sent",
-    "dueAt": "2026-11-30T09:30:00.000Z",
-    "link": "https://www.youtube.com/shorts/nOoViJ8FdkU"
-   },
-   "sentAt": "2026-11-30T09:31:16.712Z",
-   "link": "https://www.instagram.com/reel/DgXFljlP-Wo/"
-  },
-  "2026-11-30T18:00Z": {
-   "episode": "077-bekci",
-   "media": "v/077-bekci-c60e0d5d.mp4",
-   "status": "sent",
-   "at": "2026-11-28T19:09:13.972Z",
-   "postId": "6b0b270c6deb644351d086bf",
-   "dueAt": "2026-11-30T18:00:00.000Z",
-   "yt": {
-    "postId": "6b0b270d5e276ead9fc85e87",
-    "status": "sent",
-    "dueAt": "2026-11-30T18:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/mYLXzC0xGC0"
-   },
-   "sentAt": "2026-11-30T18:08:04.203Z",
-   "link": "https://www.instagram.com/reel/DgYAkpzzXqK/"
-  },
-  "2026-12-01T09:30Z": {
-   "episode": "088-cekilis",
-   "media": "v/088-cekilis-11eed1d8.mp4",
-   "status": "sent",
-   "at": "2026-11-30T22:47:16.913Z",
-   "postId": "6b0dfd2c72c127ea56f8466a",
-   "dueAt": "2026-12-01T09:30:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0dff862a8bcb254010e6d9",
-    "status": "failed",
-    "dueAt": "2026-12-01T09:30:00.000Z",
-    "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-   },
-   "sentAt": "2026-12-01T09:30:53.328Z",
-   "link": "https://www.instagram.com/reel/DgZqVtYKvbZ/"
-  },
-  "2026-12-01T18:00Z": {
-   "episode": "065-zarflar",
-   "media": "v/065-zarflar-50125a86.mp4",
-   "status": "sent",
-   "at": "2026-11-30T22:48:12.944Z",
-   "postId": "6b0dfd65d7825bcd3c61cf0c",
-   "dueAt": "2026-12-01T18:00:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0dff8772c127ea56f9302a",
-    "status": "sent",
-    "dueAt": "2026-12-01T18:00:00.000Z",
-    "link": "https://www.youtube.com/watch?v=6kaKE3hAdfI"
-   },
-   "sentAt": "2026-12-01T18:04:56.587Z",
-   "link": "https://www.instagram.com/reel/DgalH6_h4FP/"
-  },
-  "2026-12-02T18:00Z": {
-   "episode": "087-yarim-bardak",
-   "media": "v/087-yarim-bardak-b96ca2aa.mp4",
-   "status": "scheduled",
-   "at": "2026-11-30T19:04:25.013Z",
-   "postId": "6b0dc8ec1a7dc710c3ec6de3",
-   "dueAt": "2026-12-02T18:00:00.000Z",
-   "yt": {
-    "postId": "6b0dc8eddc84347a51c38595",
-    "status": "scheduled",
-    "dueAt": "2026-12-02T18:00:00.000Z"
-   }
-  },
-  "2026-12-01T20:00Z": {
-   "episode": "088-cekilis",
-   "media": "v/088-cekilis-a59fbc0f.mp4",
-   "status": "sent",
-   "at": "2026-12-01T15:54:53.491Z",
-   "postId": "6b0eee04699de8e30a9fcdbc",
-   "dueAt": "2026-12-01T20:00:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0eefc826548dda8f2d5d4b",
-    "status": "sent",
-    "dueAt": "2026-12-01T20:00:00.000Z",
-    "link": "https://www.youtube.com/shorts/AKqr804Mju0"
-   },
-   "sentAt": "2026-12-01T20:02:00.889Z",
-   "link": "https://www.instagram.com/reel/DgayiQqvUxm/"
-  },
-  "2026-12-02T09:30Z#elendi": {
-   "episode": "067-besi-birden",
-   "media": "v/067-besi-birden-3a010bdc.mp4",
-   "status": "skipped",
-   "at": "2026-11-30T22:49:10.233Z",
-   "postId": "6b0dfd9dd7825bcd3c61e59f",
-   "dueAt": "2026-12-02T09:30:00.000Z",
-   "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi",
-   "yt": {
-    "postId": "6b0dff8828d82d57f699594f",
-    "status": "scheduled",
-    "dueAt": "2026-12-02T09:30:00.000Z"
-   }
-  },
-  "2026-12-03T09:30Z#elendi": {
-   "episode": "069-adim",
-   "media": "v/069-adim-eb97d066.mp4",
-   "status": "skipped",
-   "at": "2026-12-01T16:02:13.176Z",
-   "postId": "6b0eefc77123d0e666a85339",
-   "dueAt": "2026-12-03T09:30:00.000Z",
-   "yt": {
-    "postId": "6b0eefc826548dda8f2d5da5",
-    "status": "scheduled",
-    "dueAt": "2026-12-03T09:30:00.000Z"
-   },
-   "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi"
-  },
-  "2026-12-02T09:30Z": {
-   "episode": "079-kus-yeminler",
-   "media": "v/079-kus-yeminler-37f23913.mp4",
-   "status": "sent",
-   "at": "2026-12-01T17:52:46.592Z",
-   "postId": "6b0f09a189c8f313a5257608",
-   "dueAt": "2026-12-02T09:30:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0f7eabf77e1a4f4aa131e2",
-    "status": "sent",
-    "dueAt": "2026-12-02T09:30:00.000Z",
-    "link": "https://www.youtube.com/watch?v=nEniUZA_TDE"
-   },
-   "sentAt": "2026-12-02T09:32:12.933Z",
-   "link": "https://www.instagram.com/reel/DgcPTIEJRzf/"
-  },
-  "2026-12-03T09:30Z": {
-   "episode": "093-amca-dayi",
-   "media": "v/093-amca-dayi-f9417a35.mp4",
-   "status": "scheduled",
-   "at": "2026-12-01T17:53:43.799Z",
-   "postId": "6b0f09dabeceb189cf7ec5ff",
-   "dueAt": "2026-12-03T09:30:00.000Z",
-   "note": "elle (--simdi)",
-   "yt": {
-    "postId": "6b0f7eaca547c92df8323dbd",
-    "status": "scheduled",
-    "dueAt": "2026-12-03T09:30:00.000Z"
-   }
-  },
-  "2026-12-03T18:00Z#elendi": {
-   "episode": "072-dama",
-   "media": "v/072-dama-cfab41d0.mp4",
-   "status": "skipped",
-   "at": "2026-12-02T02:12:07.848Z",
-   "postId": "6b0f7eab4d8d8b8a7355cfe1",
-   "dueAt": "2026-12-03T18:00:00.000Z",
-   "yt": {
-    "postId": "6b0f7ead4d8d8b8a7355d05b",
-    "status": "deleted",
-    "dueAt": "2026-12-03T18:00:00.000Z"
-   },
-   "note": "3 Ara: bölüm elendi (bilinen olasılık klasiği (Mosteller, Elmer problemi)), Buffer gönderisi silindi"
-  },
-  "2026-12-04T09:30Z#elendi": {
-   "episode": "090-pide",
-   "media": "v/090-pide-6856ebd4.mp4",
-   "status": "skipped",
-   "at": "2026-12-02T14:26:39.955Z",
-   "postId": "6b102ae0077725ee8b8c2b28",
-   "dueAt": "2026-12-04T09:30:00.000Z",
-   "yt": {
-    "postId": "6b102ae067b1ec9202844de3",
-    "status": "deleted",
-    "dueAt": "2026-12-04T09:30:00.000Z"
-   },
-   "note": "3 Ara: bölüm elendi (adil bölüşüm problemi (matematik)), Buffer gönderisi silindi"
+  "slots": {
+    "2026-11-04T18:00Z": {
+      "episode": "016-tuz",
+      "media": "v/016-tuz.mp4",
+      "status": "failed",
+      "at": "2026-11-04T17:47:47Z",
+      "postId": "6aeb6fc2b60af5ca167b5588",
+      "dueAt": "2026-11-04T18:00:00.000Z",
+      "note": "elle planlandı (25 dk kuralı)",
+      "error": "Buffer: media hatası (dosya planlamadan sonra aynı adla değişti)"
+    },
+    "2026-11-05T09:30Z": {
+      "episode": "003-istanbul",
+      "media": "v/003-istanbul-cda4b5bf.mp4",
+      "status": "sent",
+      "at": "2026-11-04T19:19:23.788Z",
+      "postId": "6aeb8570f67f30658c53db2a",
+      "dueAt": "2026-11-05T09:30:00.000Z",
+      "sentAt": "2026-11-05T09:31:44.266Z",
+      "link": "https://www.instagram.com/reel/DfWttyWCo7B/",
+      "yt": {
+        "postId": "6aec64763d11ecc9426fcde7",
+        "status": "sent",
+        "dueAt": "2026-11-05T15:30:00.000Z",
+        "note": "sonradan YouTube kopyası",
+        "link": "https://www.youtube.com/watch?v=9FZlpnpd6pE"
+      }
+    },
+    "2026-11-05T18:00Z": {
+      "episode": "010-bakis",
+      "media": "v/010-bakis-9cf9f85a.mp4",
+      "status": "sent",
+      "at": "2026-11-04T19:19:23.788Z",
+      "postId": "6aeb85728ee551b5aa773efc",
+      "dueAt": "2026-11-05T18:00:00.000Z",
+      "yt": {
+        "postId": "6aec6461b79fec805d22ae67",
+        "status": "sent",
+        "dueAt": "2026-11-05T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=UFAEj94PJRQ"
+      },
+      "sentAt": "2026-11-05T18:06:14.109Z",
+      "link": "https://www.instagram.com/reel/DfXohv2AYcl/"
+    },
+    "2026-11-06T09:30Z": {
+      "episode": "011-ters-dosya",
+      "media": "v/011-ters-dosya-f14e350c.mp4",
+      "status": "sent",
+      "at": "2026-11-04T19:19:23.788Z",
+      "postId": "6aeb8574f67f30658c53dcf7",
+      "dueAt": "2026-11-06T09:30:00.000Z",
+      "yt": {
+        "postId": "6aec64613d11ecc9426fc8b5",
+        "status": "sent",
+        "dueAt": "2026-11-06T09:30:00.000Z",
+        "link": "https://www.youtube.com/watch?v=abFIBDnRQAY"
+      },
+      "sentAt": "2026-11-06T09:31:34.666Z",
+      "link": "https://www.instagram.com/reel/DfZSh3zDdoM/"
+    },
+    "2026-11-04T18:55Z": {
+      "episode": "016-tuz",
+      "media": "v/016-tuz-ad03bc30.mp4",
+      "status": "failed",
+      "at": "2026-11-04T18:44:24.463Z",
+      "postId": "6aeb7d3b7631b8ab98bfe5ec",
+      "dueAt": "2026-11-04T18:55:00.000Z",
+      "note": "elle (--simdi)",
+      "error": "Buffer media hatası (thumbnailOffset 0)"
+    },
+    "2026-11-04T19:07Z": {
+      "episode": "016-tuz",
+      "media": "v/016-tuz-5a8fde76.mp4",
+      "status": "failed",
+      "at": "2026-11-04T18:56:13.301Z",
+      "error": "durduruldu"
+    },
+    "2026-11-04T19:18Z": {
+      "episode": "016-tuz",
+      "media": "v/016-tuz-5a8fde76.mp4",
+      "status": "sent",
+      "at": "2026-11-04T19:07:00.465Z",
+      "postId": "6aeb828709e5f61702c44f5f",
+      "dueAt": "2026-11-04T19:18:00.000Z",
+      "note": "elle (--simdi)",
+      "link": "https://www.instagram.com/reel/DfVMJOrlOf5/",
+      "yt": {
+        "postId": "6aec64753d11ecc9426fcd6e",
+        "status": "sent",
+        "dueAt": "2026-11-05T12:30:00.000Z",
+        "note": "sonradan YouTube kopyası",
+        "link": "https://www.youtube.com/watch?v=72ZvYIX5FMc"
+      }
+    },
+    "2026-11-06T18:00Z": {
+      "episode": "002-iskur",
+      "media": "v/002-iskur-b7981da5.mp4",
+      "status": "sent",
+      "at": "2026-11-04T19:19:23.788Z",
+      "postId": "6aeb85756cbba97f5cbea1d8",
+      "dueAt": "2026-11-06T18:00:00.000Z",
+      "yt": {
+        "postId": "6aec6462e08f8251dfaaa7d1",
+        "status": "sent",
+        "dueAt": "2026-11-06T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=C50G06-0frE"
+      },
+      "sentAt": "2026-11-06T18:04:48.386Z",
+      "link": "https://www.instagram.com/reel/DfaNO5OiLYo/"
+    },
+    "2026-11-07T09:30Z": {
+      "episode": "012-salatalik",
+      "media": "v/012-salatalik-44f15873.mp4",
+      "status": "sent",
+      "at": "2026-11-05T11:10:17.039Z",
+      "postId": "6aec644cb79fec805d22a5be",
+      "dueAt": "2026-11-07T09:30:00.000Z",
+      "yt": {
+        "postId": "6aec6462b79fec805d22aec4",
+        "status": "sent",
+        "dueAt": "2026-11-07T09:30:00.000Z",
+        "link": "https://www.youtube.com/watch?v=pJRzhCj9M00"
+      },
+      "sentAt": "2026-11-07T09:31:17.837Z",
+      "link": "https://www.instagram.com/reel/Dfb3R9jmKzD/"
+    },
+    "2026-11-07T18:00Z": {
+      "episode": "007-salter",
+      "media": "v/007-salter-d786e924.mp4",
+      "status": "sent",
+      "at": "2026-11-05T18:58:03.716Z",
+      "postId": "6aecd20ca3dc12fb8013ee19",
+      "dueAt": "2026-11-07T18:00:00.000Z",
+      "yt": {
+        "postId": "6aecd20d4070500dc302ab17",
+        "status": "sent",
+        "dueAt": "2026-11-07T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=TBT0V3PFNIU"
+      },
+      "sentAt": "2026-11-07T18:04:09.135Z",
+      "link": "https://www.instagram.com/reel/Dfcx6OqkgIm/"
+    },
+    "2026-11-08T09:30Z": {
+      "episode": "004-canta",
+      "media": "v/004-canta-ef187c4f.mp4",
+      "status": "sent",
+      "at": "2026-11-06T14:12:08.793Z",
+      "postId": "6aede1e4e45c1855cb44b75c",
+      "dueAt": "2026-11-08T09:30:00.000Z",
+      "yt": {
+        "postId": "6aede1e5730edf821ad5c59a",
+        "status": "sent",
+        "dueAt": "2026-11-08T09:30:00.000Z",
+        "link": "https://www.youtube.com/watch?v=ha6MZVeWA48"
+      },
+      "sentAt": "2026-11-08T09:31:30.308Z",
+      "link": "https://www.instagram.com/reel/DfecDbRlGrl/"
+    },
+    "2026-11-08T18:00Z": {
+      "episode": "008-tutsu",
+      "media": "v/008-tutsu-7709828d.mp4",
+      "status": "sent",
+      "at": "2026-11-06T22:04:08.047Z",
+      "postId": "6aee4f0a004e4879a719f6c5",
+      "dueAt": "2026-11-08T18:00:00.000Z",
+      "yt": {
+        "postId": "6aee4f0ba7751de7c9ae09a4",
+        "status": "sent",
+        "dueAt": "2026-11-08T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=YFkYbeH_hK0"
+      },
+      "sentAt": "2026-11-08T18:08:54.727Z",
+      "link": "https://www.instagram.com/reel/DffXIShoIoj/"
+    },
+    "2026-11-09T09:30Z": {
+      "episode": "009-cay-ocagi",
+      "media": "v/009-cay-ocagi-0176e9ca.mp4",
+      "status": "sent",
+      "at": "2026-11-07T12:54:33.682Z",
+      "postId": "6aef1fbbd6bbae6fa1894218",
+      "dueAt": "2026-11-09T09:30:00.000Z",
+      "yt": {
+        "postId": "6aef1fbc004e4879a7578e74",
+        "status": "sent",
+        "dueAt": "2026-11-09T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/Le216FIlrZI"
+      },
+      "sentAt": "2026-11-09T09:31:23.654Z",
+      "link": "https://www.instagram.com/reel/DfhA30YDU-y/"
+    },
+    "2026-11-09T18:00Z": {
+      "episode": "013-izin-kurasi",
+      "media": "v/013-izin-kurasi-6960314e.mp4",
+      "status": "sent",
+      "at": "2026-11-07T20:50:58.637Z",
+      "postId": "6aef8f73229bf05daf72f071",
+      "dueAt": "2026-11-09T18:00:00.000Z",
+      "yt": {
+        "postId": "6aef8f749214322f6815f465",
+        "status": "sent",
+        "dueAt": "2026-11-09T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/6FOG0j8WiXY"
+      },
+      "sentAt": "2026-11-09T18:04:42.716Z",
+      "link": "https://www.instagram.com/reel/Dfh7nEYlUVT/"
+    },
+    "2026-11-10T09:30Z": {
+      "episode": "014-klasorler",
+      "media": "v/014-klasorler-3362a375.mp4",
+      "status": "sent",
+      "at": "2026-11-08T13:17:46.243Z",
+      "postId": "6af076bb9214322f68558411",
+      "dueAt": "2026-11-10T09:30:00.000Z",
+      "yt": {
+        "postId": "6af076bc229bf05dafb3042d",
+        "status": "sent",
+        "dueAt": "2026-11-10T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/na0kzDdb1ZY"
+      },
+      "sentAt": "2026-11-10T09:31:29.205Z",
+      "link": "https://www.instagram.com/reel/Dfjlq3BlPnO/"
+    },
+    "2026-11-10T18:00Z": {
+      "episode": "015-yaka-kartlari",
+      "media": "v/015-yaka-kartlari-8c3a8d7b.mp4",
+      "status": "sent",
+      "at": "2026-11-08T21:06:24.605Z",
+      "postId": "6af0e492229bf05dafd5ddd8",
+      "dueAt": "2026-11-10T18:00:00.000Z",
+      "yt": {
+        "postId": "6af0e4939214322f68789292",
+        "status": "sent",
+        "dueAt": "2026-11-10T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/3nN6e1FjjIY"
+      },
+      "sentAt": "2026-11-10T18:07:10.780Z",
+      "link": "https://www.instagram.com/reel/DfkgfcAHDRp/"
+    },
+    "2026-11-11T09:30Z": {
+      "episode": "017-balik",
+      "media": "v/017-balik-fd7eac4a.mp4",
+      "status": "sent",
+      "at": "2026-11-09T16:09:11.765Z",
+      "postId": "6af1f0f008578dcbeb63c9ef",
+      "dueAt": "2026-11-11T09:30:00.000Z",
+      "yt": {
+        "postId": "6af1f0f00b813b465063ef3f",
+        "status": "sent",
+        "dueAt": "2026-11-11T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/cdRRC15Y1rU"
+      },
+      "sentAt": "2026-11-11T09:31:29.269Z",
+      "link": "https://www.instagram.com/reel/DfmKeMDlFDx/"
+    },
+    "2026-11-11T18:00Z": {
+      "episode": "018-kumbara",
+      "media": "v/018-kumbara-282e728c.mp4",
+      "status": "sent",
+      "at": "2026-11-09T20:12:35.445Z",
+      "postId": "6af229660606df2887a2fa4f",
+      "dueAt": "2026-11-11T18:00:00.000Z",
+      "yt": {
+        "postId": "6af22966398ae91929aca0da",
+        "status": "sent",
+        "dueAt": "2026-11-11T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/KGJqug9zYmw"
+      },
+      "sentAt": "2026-11-11T18:07:10.710Z",
+      "link": "https://www.instagram.com/reel/DfnFWsIFLGi/"
+    },
+    "2026-11-12T18:00Z": {
+      "episode": "029-iki-lira",
+      "media": "v/029-iki-lira-08983091.mp4",
+      "status": "sent",
+      "at": "2026-11-11T19:46:40.103Z",
+      "postId": "6af4c664cf36c484ae9368cd",
+      "dueAt": "2026-11-12T18:00:00.000Z",
+      "yt": {
+        "postId": "6af4c6652f8776bfa37a0d63",
+        "status": "sent",
+        "dueAt": "2026-11-12T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/dQtX-DV9_cs"
+      },
+      "sentAt": "2026-11-12T18:05:27.264Z",
+      "link": "https://www.instagram.com/reel/Dfpp-xvnH8i/"
+    },
+    "2026-11-12T09:30Z#eski": {
+      "episode": "028f-cita-fable",
+      "media": "v/028f-cita-fable-1392cf15.mp4",
+      "status": "skipped",
+      "at": "2026-11-11T19:14:11.917Z",
+      "postId": "6af4bebaf0d62ba60e2d33e6",
+      "dueAt": "2026-11-12T09:30:00.000Z",
+      "yt": {
+        "postId": "6af4bebba77244ffce8f2b4c",
+        "status": "scheduled",
+        "dueAt": "2026-11-12T09:30:00.000Z"
+      },
+      "note": "rozet #25 yanlıştı, #16 ile yeniden render edildi; gönderi silindi"
+    },
+    "2026-11-12T09:30Z": {
+      "episode": "028f-cita-fable",
+      "media": "v/028f-cita-fable-34170cb7.mp4",
+      "status": "sent",
+      "at": "2026-11-11T19:21:33.073Z",
+      "postId": "6af4c0770e1aab0352b2a853",
+      "dueAt": "2026-11-12T09:30:00.000Z",
+      "yt": {
+        "postId": "6af4c0770113073f857202a9",
+        "status": "sent",
+        "dueAt": "2026-11-12T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/tMNZ7Ypcfp4"
+      },
+      "sentAt": "2026-11-12T09:31:01.149Z",
+      "link": "https://www.instagram.com/reel/DfovPCsAdLu/"
+    },
+    "2026-11-13T09:30Z": {
+      "episode": "031-kitap-kurdu",
+      "media": "v/031-kitap-kurdu-b9bb1425.mp4",
+      "status": "sent",
+      "at": "2026-11-11T20:02:11.560Z",
+      "postId": "6af4ca08b459c6001d4b6f53",
+      "dueAt": "2026-11-13T09:30:00.000Z",
+      "yt": {
+        "postId": "6af4ca09b459c6001d4b6fa4",
+        "status": "sent",
+        "dueAt": "2026-11-13T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/HvwPamKVops"
+      },
+      "sentAt": "2026-11-13T09:31:38.179Z",
+      "link": "https://www.instagram.com/reel/DfrUF7cGXSV/"
+    },
+    "2026-11-13T18:00Z": {
+      "episode": "030-kilitli-kutu",
+      "media": "v/030-kilitli-kutu-56273006.mp4",
+      "status": "sent",
+      "at": "2026-11-11T21:32:45.866Z",
+      "postId": "6af4df482b84624b7152f098",
+      "dueAt": "2026-11-13T18:00:00.000Z",
+      "yt": {
+        "postId": "6af4df492b84624b7152f0fc",
+        "status": "sent",
+        "dueAt": "2026-11-13T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/Jtl7-0uxgl0"
+      },
+      "sentAt": "2026-11-13T18:05:37.612Z",
+      "link": "https://www.instagram.com/reel/DfsO1Z_gDvQ/"
+    },
+    "2026-11-14T09:30Z": {
+      "episode": "033-altlik-oyunu",
+      "media": "v/033-altlik-oyunu-22abc641.mp4",
+      "status": "sent",
+      "at": "2026-11-12T15:07:47.723Z",
+      "postId": "6af5d6ed31d8b91b5459b761",
+      "dueAt": "2026-11-14T09:30:00.000Z",
+      "yt": {
+        "postId": "6af5d6ee99bda5b01435891f",
+        "status": "sent",
+        "dueAt": "2026-11-14T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/9smRbMARpD8"
+      },
+      "sentAt": "2026-11-14T09:31:05.342Z",
+      "link": "https://www.instagram.com/reel/Dft40OCCQ3-/"
+    },
+    "2026-11-14T18:00Z": {
+      "episode": "034-cay-sut",
+      "media": "v/034-cay-sut-5412f18e.mp4",
+      "status": "sent",
+      "at": "2026-11-12T19:08:11.652Z",
+      "postId": "6af60edc11a42cfbe89111af",
+      "dueAt": "2026-11-14T18:00:00.000Z",
+      "yt": {
+        "postId": "6af60eddd647bbafc5ac61bf",
+        "status": "sent",
+        "dueAt": "2026-11-14T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/C0lwiRHFo5Y"
+      },
+      "sentAt": "2026-11-14T18:04:18.360Z",
+      "link": "https://www.instagram.com/reel/DfuzbN4kYAO/"
+    },
+    "2026-11-15T09:30Z": {
+      "episode": "032-iki-gun",
+      "media": "v/032-iki-gun-5153f803.mp4",
+      "status": "sent",
+      "at": "2026-11-13T14:31:03.922Z",
+      "postId": "6af71f684f78da1d8baa67de",
+      "dueAt": "2026-11-15T09:30:00.000Z",
+      "yt": {
+        "postId": "6af71f6949bae9df2d100e96",
+        "status": "sent",
+        "dueAt": "2026-11-15T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/09u-bS6GDyg"
+      },
+      "sentAt": "2026-11-15T09:31:22.499Z",
+      "link": "https://www.instagram.com/reel/DfwdntRArP-/"
+    },
+    "2026-11-15T18:00Z": {
+      "episode": "035-kasar",
+      "media": "v/035-kasar-bf589917.mp4",
+      "status": "sent",
+      "at": "2026-11-13T18:46:06.004Z",
+      "postId": "6af75b2feea5d89b92e09921",
+      "dueAt": "2026-11-15T18:00:00.000Z",
+      "yt": {
+        "postId": "6af75b304b28296eb10a6b0e",
+        "status": "sent",
+        "dueAt": "2026-11-15T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/tq55oy_KOwk"
+      },
+      "sentAt": "2026-11-15T18:04:37.374Z",
+      "link": "https://www.instagram.com/reel/DfxYW_yAWKh/"
+    },
+    "2026-11-16T09:30Z": {
+      "episode": "036-yalancilar",
+      "media": "v/036-yalancilar-47ace859.mp4",
+      "status": "sent",
+      "at": "2026-11-14T13:27:58.626Z",
+      "postId": "6af86211b9a106584c489cd1",
+      "dueAt": "2026-11-16T09:30:00.000Z",
+      "yt": {
+        "postId": "6af86211e86a5789a6ac1b21",
+        "status": "sent",
+        "dueAt": "2026-11-16T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/S9wMjUV0kls"
+      },
+      "sentAt": "2026-11-16T09:31:28.573Z",
+      "link": "https://www.instagram.com/reel/DfzCb8AAITa/"
+    },
+    "2026-11-16T18:00Z": {
+      "episode": "037-kac",
+      "media": "v/037-kac-bc6aaaf4.mp4",
+      "status": "sent",
+      "at": "2026-11-14T21:26:32.476Z",
+      "postId": "6af8d23be86a5789a6d1fe74",
+      "dueAt": "2026-11-16T18:00:00.000Z",
+      "yt": {
+        "postId": "6af8d23bb9a106584c6e5057",
+        "status": "sent",
+        "dueAt": "2026-11-16T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/wNI3n4--S8w"
+      },
+      "sentAt": "2026-11-16T18:05:38.071Z",
+      "link": "https://www.instagram.com/reel/Dfz9R5CkmpS/"
+    },
+    "2026-11-17T09:30Z": {
+      "episode": "038-kagit-top",
+      "media": "v/038-kagit-top-d40c03cf.mp4",
+      "status": "failed",
+      "at": "2026-11-15T13:54:10.552Z",
+      "postId": "6af9b9b5e5a113497aeeb96b",
+      "dueAt": "2026-11-17T09:30:00.000Z",
+      "yt": {
+        "postId": "6af9b9b5b9a106584cb07224",
+        "status": "sent",
+        "dueAt": "2026-11-17T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/7QDJKoDjcAE"
+      },
+      "error": "It looks like there was an issue with the media attached to this post. Please check to ensure the media meets all specifications."
+    },
+    "2026-11-17T18:00Z": {
+      "episode": "039-kolonlu-oda",
+      "media": "v/039-kolonlu-oda-888b2254.mp4",
+      "status": "sent",
+      "at": "2026-11-15T21:44:15.007Z",
+      "postId": "6afa27ef06e1675856a941a7",
+      "dueAt": "2026-11-17T18:00:00.000Z",
+      "yt": {
+        "postId": "6afa27ef60a910801c4d0068",
+        "status": "sent",
+        "dueAt": "2026-11-17T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/w_p0iARJ5f0"
+      },
+      "sentAt": "2026-11-17T18:06:49.383Z",
+      "link": "https://www.instagram.com/reel/Df2iFpGkbB7/"
+    },
+    "2026-11-18T09:30Z": {
+      "episode": "040-tavla",
+      "media": "v/040-tavla-405fcb8a.mp4",
+      "status": "sent",
+      "at": "2026-11-16T15:38:47.323Z",
+      "postId": "6afb23b848b687b0327bca4e",
+      "dueAt": "2026-11-18T09:30:00.000Z",
+      "yt": {
+        "postId": "6afb23b967619c57d50cd2b6",
+        "status": "sent",
+        "dueAt": "2026-11-18T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/FySsClK8KZ4"
+      },
+      "sentAt": "2026-11-18T09:31:53.653Z",
+      "link": "https://www.instagram.com/reel/Df4MHl3DDcU/"
+    },
+    "2026-11-18T18:00Z": {
+      "episode": "044-serbet",
+      "media": "v/044-serbet-1a6d725c.mp4",
+      "status": "sent",
+      "at": "2026-11-16T21:15:23.607Z",
+      "postId": "6afb729c7ce1e67c469ea216",
+      "dueAt": "2026-11-18T18:00:00.000Z",
+      "yt": {
+        "postId": "6afb729d7ce1e67c469ea24d",
+        "status": "sent",
+        "dueAt": "2026-11-18T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/EHx-kyCalgQ"
+      },
+      "sentAt": "2026-11-18T18:06:21.189Z",
+      "link": "https://www.instagram.com/reel/Df5G45qD-Fd/"
+    },
+    "2026-11-17T16:08Z": {
+      "episode": "038-kagit-top",
+      "media": "v/038-kagit-top-d40c03cf.mp4",
+      "status": "sent",
+      "at": "2026-11-17T15:57:45.840Z",
+      "postId": "6afc797d104bf3e6248ca3ac",
+      "dueAt": "2026-11-17T16:08:00.000Z",
+      "note": "elle (--simdi)",
+      "sentAt": "2026-11-17T16:10:56.215Z",
+      "link": "https://www.instagram.com/reel/Df2U9xCAVu-/"
+    },
+    "2026-11-19T09:30Z": {
+      "episode": "041-seker-cuvali",
+      "media": "v/041-seker-cuvali-4596ae77.mp4",
+      "status": "sent",
+      "at": "2026-11-17T15:57:45.292Z",
+      "postId": "6afc79be0ec7d2b0822c53a4",
+      "dueAt": "2026-11-19T09:30:00.000Z",
+      "yt": {
+        "postId": "6afc79bff78506c8dd32a7b4",
+        "status": "sent",
+        "dueAt": "2026-11-19T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/0dBqWuzijl4"
+      },
+      "sentAt": "2026-11-19T09:33:32.253Z",
+      "link": "https://www.instagram.com/reel/Df6xFUvAe1t/"
+    },
+    "2026-11-19T18:00Z": {
+      "episode": "045-farkli-sayilar",
+      "media": "v/045-farkli-sayilar-8eb727ec.mp4",
+      "status": "sent",
+      "at": "2026-11-17T18:47:56.997Z",
+      "postId": "6afca1907ab2c2731e0b9e8c",
+      "dueAt": "2026-11-19T18:00:00.000Z",
+      "yt": {
+        "postId": "6afca1917ab2c2731e0b9f26",
+        "status": "failed",
+        "dueAt": "2026-11-19T18:00:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-19T18:06:16.245Z",
+      "link": "https://www.instagram.com/reel/Df7rrHtDcUk/"
+    },
+    "2026-11-20T09:30Z": {
+      "episode": "042-hileli-para",
+      "media": "v/042-hileli-para-90b005ea.mp4",
+      "status": "sent",
+      "at": "2026-11-18T15:36:30.762Z",
+      "postId": "6afdc630ff73344f88f67675",
+      "dueAt": "2026-11-20T09:30:00.000Z",
+      "yt": {
+        "postId": "6afdc631b3f8322ac748447f",
+        "status": "sent",
+        "dueAt": "2026-11-20T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/O6miXuGkjxk"
+      },
+      "sentAt": "2026-11-20T09:32:24.807Z",
+      "link": "https://www.instagram.com/reel/Df9Vuzijv6a/"
+    },
+    "2026-11-20T18:00Z": {
+      "episode": "046-tas-kagit-zar",
+      "media": "v/046-tas-kagit-zar-8ee8bc06.mp4",
+      "status": "sent",
+      "at": "2026-11-18T18:28:07.406Z",
+      "postId": "6afdee69025b095d64738322",
+      "dueAt": "2026-11-20T18:00:00.000Z",
+      "yt": {
+        "postId": "6afdee6a296db422084dc675",
+        "status": "sent",
+        "dueAt": "2026-11-20T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/odiVtH0kZlk"
+      },
+      "sentAt": "2026-11-20T18:05:48.485Z",
+      "link": "https://www.instagram.com/reel/Df-QfJAGl50/"
+    },
+    "2026-11-21T09:30Z": {
+      "episode": "043-lokum",
+      "media": "v/043-lokum-2dc0473d.mp4",
+      "status": "sent",
+      "at": "2026-11-19T15:41:48.088Z",
+      "postId": "6aff18ede03d69424b6cfa18",
+      "dueAt": "2026-11-21T09:30:00.000Z",
+      "yt": {
+        "postId": "6aff18eee03d69424b6cfa6f",
+        "status": "failed",
+        "dueAt": "2026-11-21T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-21T09:31:11.275Z",
+      "link": "https://www.instagram.com/reel/Df_6a3RAWZC/"
+    },
+    "2026-11-21T18:00Z": {
+      "episode": "048-balikci",
+      "media": "v/048-balikci-7717d2e4.mp4",
+      "status": "sent",
+      "at": "2026-11-19T18:43:35.668Z",
+      "postId": "6aff438a58a5c010ac5cdf96",
+      "dueAt": "2026-11-21T18:00:00.000Z",
+      "yt": {
+        "postId": "6aff438be3ce990685fd8fdb",
+        "status": "sent",
+        "dueAt": "2026-11-21T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/JEC2FkrSuSE"
+      },
+      "sentAt": "2026-11-21T18:05:33.835Z",
+      "link": "https://www.instagram.com/reel/DgA1J_jE7Kp/"
+    },
+    "2026-11-22T09:30Z": {
+      "episode": "050-bayramlasma",
+      "media": "v/050-bayramlasma-20652db7.mp4",
+      "status": "sent",
+      "at": "2026-11-21T19:05:03.963Z",
+      "postId": "6b01eb99d864a011056af9a6",
+      "dueAt": "2026-11-22T09:30:00.000Z",
+      "yt": {
+        "postId": "6b01eb9ad5eabfb8cc5452ef",
+        "status": "sent",
+        "dueAt": "2026-11-22T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/rcZkqxB6eqk"
+      },
+      "sentAt": "2026-11-22T09:31:06.068Z",
+      "link": "https://www.instagram.com/reel/DgCfN_2DhLm/"
+    },
+    "2026-11-22T18:00Z": {
+      "episode": "047-bardaklar",
+      "media": "v/047-bardaklar-97983218.mp4",
+      "status": "sent",
+      "at": "2026-11-20T18:03:56.096Z",
+      "postId": "6b008bbd861298c9b13fd3af",
+      "dueAt": "2026-11-22T18:00:00.000Z",
+      "yt": {
+        "postId": "6b008bbdd425f1473a018af1",
+        "status": "failed",
+        "dueAt": "2026-11-22T18:00:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-22T18:03:15.077Z",
+      "link": "https://www.instagram.com/reel/DgDZz8wjLJS/"
+    },
+    "2026-11-23T09:30Z": {
+      "episode": "051-kimin-sayisi",
+      "media": "v/051-kimin-sayisi-26c0daa8.mp4",
+      "status": "sent",
+      "at": "2026-11-21T14:36:49.656Z",
+      "postId": "6b01acb3142c9575191e9cf1",
+      "dueAt": "2026-11-23T09:30:00.000Z",
+      "yt": {
+        "postId": "6b01acb40247969092dc2e5c",
+        "status": "sent",
+        "dueAt": "2026-11-23T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/zaHYMwDTblo"
+      },
+      "sentAt": "2026-11-23T09:32:32.467Z",
+      "link": "https://www.instagram.com/reel/DgFEIhBko7T/"
+    },
+    "2026-11-23T18:00Z": {
+      "episode": "056-iki-anne",
+      "media": "v/056-iki-anne-c84430e2.mp4",
+      "status": "sent",
+      "at": "2026-11-21T18:13:12.413Z",
+      "postId": "6b01df798bd84d59660c4859",
+      "dueAt": "2026-11-23T18:00:00.000Z",
+      "yt": {
+        "postId": "6b01df7a142c95751934980d",
+        "status": "sent",
+        "dueAt": "2026-11-23T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/bfsl45CFsfg"
+      },
+      "sentAt": "2026-11-23T18:07:01.936Z",
+      "link": "https://www.instagram.com/reel/DgF-8TrnFGU/"
+    },
+    "2026-11-24T09:30Z": {
+      "episode": "057-birim",
+      "media": "v/057-birim-985129b2.mp4",
+      "status": "sent",
+      "at": "2026-11-22T14:31:09.715Z",
+      "postId": "6b02fcded864a01105cdf499",
+      "dueAt": "2026-11-24T09:30:00.000Z",
+      "yt": {
+        "postId": "6b02fcdecc364169c15e8058",
+        "status": "failed",
+        "dueAt": "2026-11-24T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-24T09:31:47.644Z",
+      "link": "https://www.instagram.com/reel/DgHo1hTiuU-/"
+    },
+    "2026-11-24T18:00Z": {
+      "episode": "053-vapur-uykucu",
+      "media": "v/053-vapur-uykucu-912c327a.mp4",
+      "status": "sent",
+      "at": "2026-11-22T18:40:00.122Z",
+      "postId": "6b033731c72676f5e94fff3f",
+      "dueAt": "2026-11-24T18:00:00.000Z",
+      "yt": {
+        "postId": "6b033732d5eabfb8ccce7914",
+        "status": "sent",
+        "dueAt": "2026-11-24T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/FZw2IjhjdvQ"
+      },
+      "sentAt": "2026-11-24T18:09:18.403Z",
+      "link": "https://www.instagram.com/reel/DgIj50wCXvd/"
+    },
+    "2026-11-25T09:30Z": {
+      "episode": "054-vapur-tanidik",
+      "media": "v/054-vapur-tanidik-340d460c.mp4",
+      "status": "sent",
+      "at": "2026-11-23T18:00:16.529Z",
+      "postId": "6b047f640720ccb673fd0d58",
+      "dueAt": "2026-11-25T09:30:00.000Z",
+      "yt": {
+        "postId": "6b047f660720ccb673fd0ede",
+        "status": "sent",
+        "dueAt": "2026-11-25T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/kxB_9AvPRIQ"
+      },
+      "sentAt": "2026-11-25T09:31:55.264Z",
+      "link": "https://www.instagram.com/reel/DgKNro6NNIq/"
+    },
+    "2026-11-25T18:00Z": {
+      "episode": "055-vapur-lambalar",
+      "media": "v/055-vapur-lambalar-444c7c8b.mp4",
+      "status": "sent",
+      "at": "2026-11-23T18:00:16.529Z",
+      "postId": "6b047f656dffe25404d1ab08",
+      "dueAt": "2026-11-25T18:00:00.000Z",
+      "yt": {
+        "postId": "6b047f670720ccb673fd0f6c",
+        "status": "sent",
+        "dueAt": "2026-11-25T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/zoJlYMHfXIA"
+      },
+      "sentAt": "2026-11-25T18:06:49.109Z",
+      "link": "https://www.instagram.com/reel/DgLIfMRI2Ad/"
+    },
+    "2026-11-26T09:30Z": {
+      "episode": "058-soru-eki",
+      "media": "v/058-soru-eki-deea42e3.mp4",
+      "status": "sent",
+      "at": "2026-11-24T09:54:10.677Z",
+      "postId": "6b055ef4d289cd5f34774fec",
+      "dueAt": "2026-11-26T09:30:00.000Z",
+      "yt": {
+        "postId": "6b055ef5127d3666e7d99dd0",
+        "status": "failed",
+        "dueAt": "2026-11-26T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-26T09:31:24.556Z",
+      "link": "https://www.instagram.com/reel/DgMyZIPqK--/"
+    },
+    "2026-11-26T18:00Z": {
+      "episode": "059-tanik",
+      "media": "v/059-tanik-fc261f15.mp4",
+      "status": "sent",
+      "at": "2026-11-25T23:56:03.648Z",
+      "postId": "6b0775e207071a60673ad410",
+      "dueAt": "2026-11-26T18:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0784b0b8e2338b85798d38",
+        "status": "sent",
+        "dueAt": "2026-11-26T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/QmYkXWh5Dcw"
+      },
+      "sentAt": "2026-11-26T18:06:10.426Z",
+      "link": "https://www.instagram.com/reel/DgNtKeKzImM/"
+    },
+    "2026-11-27T09:30Z": {
+      "episode": "060-bilmiyorum",
+      "media": "v/060-bilmiyorum-77cdde11.mp4",
+      "status": "sent",
+      "at": "2026-11-25T17:10:01.606Z",
+      "postId": "6b07169ddb153417ca120940",
+      "dueAt": "2026-11-27T09:30:00.000Z",
+      "yt": {
+        "postId": "6b07169ea9ddd28789fcd8bd",
+        "status": "sent",
+        "dueAt": "2026-11-27T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/wWbs1iogK8Q"
+      },
+      "sentAt": "2026-11-27T09:31:27.412Z",
+      "link": "https://www.instagram.com/reel/DgPXND9gluh/"
+    },
+    "2026-11-27T18:00Z": {
+      "episode": "061-renk-koru",
+      "media": "v/061-renk-koru-645536be.mp4",
+      "status": "sent",
+      "at": "2026-11-25T23:58:43.824Z",
+      "postId": "6b077670b96dd8d351719a23",
+      "dueAt": "2026-11-27T18:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0784b1a791bea1b23f4fcf",
+        "status": "sent",
+        "dueAt": "2026-11-27T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/eec4NpGvro8"
+      },
+      "sentAt": "2026-11-27T18:06:12.366Z",
+      "link": "https://www.instagram.com/reel/DgQSAciBVhD/"
+    },
+    "2026-11-28T09:30Z": {
+      "episode": "062-maas",
+      "media": "v/062-maas-a2946ca3.mp4",
+      "status": "sent",
+      "at": "2026-11-26T16:50:42.997Z",
+      "postId": "6b08639344b7a2afa8af3100",
+      "dueAt": "2026-11-28T09:30:00.000Z",
+      "yt": {
+        "postId": "6b08639444b7a2afa8af3143",
+        "status": "failed",
+        "dueAt": "2026-11-28T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-28T09:31:18.389Z",
+      "link": "https://www.instagram.com/reel/DgR7_KtuSMa/"
+    },
+    "2026-11-28T18:00Z": {
+      "episode": "064-islak-not",
+      "media": "v/064-islak-not-21094e24.mp4",
+      "status": "sent",
+      "at": "2026-11-26T19:20:32.968Z",
+      "postId": "6b0886b2ce64081689e7bd7e",
+      "dueAt": "2026-11-28T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0886b31fa40915828fdfad",
+        "status": "sent",
+        "dueAt": "2026-11-28T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/VpUuzMyB9SU"
+      },
+      "sentAt": "2026-11-28T18:05:22.783Z",
+      "link": "https://www.instagram.com/reel/DgS2s-9BD3M/"
+    },
+    "2026-11-29T09:30Z": {
+      "episode": "075-kopru-tren",
+      "media": "v/075-kopru-tren-bd89e88b.mp4",
+      "status": "sent",
+      "at": "2026-11-27T16:36:18.936Z",
+      "postId": "6b09b1b32137ad18e1dbca52",
+      "dueAt": "2026-11-29T09:30:00.000Z",
+      "yt": {
+        "postId": "6b09b1b4b83ec61257e38cf1",
+        "status": "sent",
+        "dueAt": "2026-11-29T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/EgTvm3z-Avg"
+      },
+      "sentAt": "2026-11-29T09:31:52.415Z",
+      "link": "https://www.instagram.com/reel/DgUg1VJof7x/"
+    },
+    "2026-11-29T18:00Z": {
+      "episode": "076-torunlar",
+      "media": "v/076-torunlar-cfc331cf.mp4",
+      "status": "sent",
+      "at": "2026-11-27T19:14:46.201Z",
+      "postId": "6b09d6d602e606c3af7867fe",
+      "dueAt": "2026-11-29T18:00:00.000Z",
+      "yt": {
+        "postId": "6b09d6d7e19dcd08fbf3ea88",
+        "status": "failed",
+        "dueAt": "2026-11-29T18:00:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-11-29T18:04:05.295Z",
+      "link": "https://www.instagram.com/reel/DgVbc2IBGIV/"
+    },
+    "2026-11-30T09:30Z": {
+      "episode": "085-egri-terazi",
+      "media": "v/085-egri-terazi-39258b06.mp4",
+      "status": "sent",
+      "at": "2026-11-28T15:28:34.938Z",
+      "postId": "6b0af354c2294c5dfcd72ba7",
+      "dueAt": "2026-11-30T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0af35579d323bf649003c8",
+        "status": "sent",
+        "dueAt": "2026-11-30T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/nOoViJ8FdkU"
+      },
+      "sentAt": "2026-11-30T09:31:16.712Z",
+      "link": "https://www.instagram.com/reel/DgXFljlP-Wo/"
+    },
+    "2026-11-30T18:00Z": {
+      "episode": "077-bekci",
+      "media": "v/077-bekci-c60e0d5d.mp4",
+      "status": "sent",
+      "at": "2026-11-28T19:09:13.972Z",
+      "postId": "6b0b270c6deb644351d086bf",
+      "dueAt": "2026-11-30T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0b270d5e276ead9fc85e87",
+        "status": "sent",
+        "dueAt": "2026-11-30T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/mYLXzC0xGC0"
+      },
+      "sentAt": "2026-11-30T18:08:04.203Z",
+      "link": "https://www.instagram.com/reel/DgYAkpzzXqK/"
+    },
+    "2026-12-01T09:30Z": {
+      "episode": "088-cekilis",
+      "media": "v/088-cekilis-11eed1d8.mp4",
+      "status": "sent",
+      "at": "2026-11-30T22:47:16.913Z",
+      "postId": "6b0dfd2c72c127ea56f8466a",
+      "dueAt": "2026-12-01T09:30:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0dff862a8bcb254010e6d9",
+        "status": "failed",
+        "dueAt": "2026-12-01T09:30:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-12-01T09:30:53.328Z",
+      "link": "https://www.instagram.com/reel/DgZqVtYKvbZ/"
+    },
+    "2026-12-01T18:00Z": {
+      "episode": "065-zarflar",
+      "media": "v/065-zarflar-50125a86.mp4",
+      "status": "sent",
+      "at": "2026-11-30T22:48:12.944Z",
+      "postId": "6b0dfd65d7825bcd3c61cf0c",
+      "dueAt": "2026-12-01T18:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0dff8772c127ea56f9302a",
+        "status": "sent",
+        "dueAt": "2026-12-01T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=6kaKE3hAdfI"
+      },
+      "sentAt": "2026-12-01T18:04:56.587Z",
+      "link": "https://www.instagram.com/reel/DgalH6_h4FP/"
+    },
+    "2026-12-02T18:00Z": {
+      "episode": "087-yarim-bardak",
+      "media": "v/087-yarim-bardak-b96ca2aa.mp4",
+      "status": "scheduled",
+      "at": "2026-11-30T19:04:25.013Z",
+      "postId": "6b0dc8ec1a7dc710c3ec6de3",
+      "dueAt": "2026-12-02T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0dc8eddc84347a51c38595",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T18:00:00.000Z"
+      }
+    },
+    "2026-12-01T20:00Z": {
+      "episode": "088-cekilis",
+      "media": "v/088-cekilis-a59fbc0f.mp4",
+      "status": "sent",
+      "at": "2026-12-01T15:54:53.491Z",
+      "postId": "6b0eee04699de8e30a9fcdbc",
+      "dueAt": "2026-12-01T20:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0eefc826548dda8f2d5d4b",
+        "status": "sent",
+        "dueAt": "2026-12-01T20:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/AKqr804Mju0"
+      },
+      "sentAt": "2026-12-01T20:02:00.889Z",
+      "link": "https://www.instagram.com/reel/DgayiQqvUxm/"
+    },
+    "2026-12-02T09:30Z#elendi": {
+      "episode": "067-besi-birden",
+      "media": "v/067-besi-birden-3a010bdc.mp4",
+      "status": "skipped",
+      "at": "2026-11-30T22:49:10.233Z",
+      "postId": "6b0dfd9dd7825bcd3c61e59f",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi",
+      "yt": {
+        "postId": "6b0dff8828d82d57f699594f",
+        "status": "scheduled",
+        "dueAt": "2026-12-02T09:30:00.000Z"
+      }
+    },
+    "2026-12-03T09:30Z#elendi": {
+      "episode": "069-adim",
+      "media": "v/069-adim-eb97d066.mp4",
+      "status": "skipped",
+      "at": "2026-12-01T16:02:13.176Z",
+      "postId": "6b0eefc77123d0e666a85339",
+      "dueAt": "2026-12-03T09:30:00.000Z",
+      "yt": {
+        "postId": "6b0eefc826548dda8f2d5da5",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T09:30:00.000Z"
+      },
+      "note": "1 Ara: bölüm elendi (matematik problemi), Buffer gönderisi silindi"
+    },
+    "2026-12-02T09:30Z": {
+      "episode": "079-kus-yeminler",
+      "media": "v/079-kus-yeminler-37f23913.mp4",
+      "status": "sent",
+      "at": "2026-12-01T17:52:46.592Z",
+      "postId": "6b0f09a189c8f313a5257608",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0f7eabf77e1a4f4aa131e2",
+        "status": "sent",
+        "dueAt": "2026-12-02T09:30:00.000Z",
+        "link": "https://www.youtube.com/watch?v=nEniUZA_TDE"
+      },
+      "sentAt": "2026-12-02T09:32:12.933Z",
+      "link": "https://www.instagram.com/reel/DgcPTIEJRzf/"
+    },
+    "2026-12-03T09:30Z": {
+      "episode": "093-amca-dayi",
+      "media": "v/093-amca-dayi-f9417a35.mp4",
+      "status": "scheduled",
+      "at": "2026-12-01T17:53:43.799Z",
+      "postId": "6b0f09dabeceb189cf7ec5ff",
+      "dueAt": "2026-12-03T09:30:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b0f7eaca547c92df8323dbd",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T09:30:00.000Z"
+      }
+    },
+    "2026-12-03T18:00Z#elendi": {
+      "episode": "072-dama",
+      "media": "v/072-dama-cfab41d0.mp4",
+      "status": "skipped",
+      "at": "2026-12-02T02:12:07.848Z",
+      "postId": "6b0f7eab4d8d8b8a7355cfe1",
+      "dueAt": "2026-12-03T18:00:00.000Z",
+      "yt": {
+        "postId": "6b0f7ead4d8d8b8a7355d05b",
+        "status": "deleted",
+        "dueAt": "2026-12-03T18:00:00.000Z"
+      },
+      "note": "3 Ara: bölüm elendi (bilinen olasılık klasiği (Mosteller, Elmer problemi)), Buffer gönderisi silindi"
+    },
+    "2026-12-04T09:30Z#elendi": {
+      "episode": "090-pide",
+      "media": "v/090-pide-6856ebd4.mp4",
+      "status": "skipped",
+      "at": "2026-12-02T14:26:39.955Z",
+      "postId": "6b102ae0077725ee8b8c2b28",
+      "dueAt": "2026-12-04T09:30:00.000Z",
+      "yt": {
+        "postId": "6b102ae067b1ec9202844de3",
+        "status": "deleted",
+        "dueAt": "2026-12-04T09:30:00.000Z"
+      },
+      "note": "3 Ara: bölüm elendi (adil bölüşüm problemi (matematik)), Buffer gönderisi silindi"
+    },
+    "2026-12-03T18:00Z": {
+      "episode": "098-tipatip",
+      "media": "v/098-tipatip-d6c440eb.mp4",
+      "status": "scheduled",
+      "at": "2026-12-02T17:36:05.207Z",
+      "postId": "6b1057394eac4bd15151a5ea",
+      "dueAt": "2026-12-03T18:00:00.000Z",
+      "note": "elle (--simdi)"
+    }
   }
- }
 }
