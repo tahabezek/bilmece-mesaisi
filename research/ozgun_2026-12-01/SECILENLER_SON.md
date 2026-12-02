@@ -8,6 +8,8 @@ Kullanıcının isteği: sayı sınırı olmadan, yapabildiğim en iyi bilmecele
 
 **Durum:** yalnız metin. 097–099 sırada (Sağ yan, Tıpatıp, Gol kâhini); ötekiler sıraya yazılmadı, hiçbirinin videosu yok.
 
+**Kullanıcının metin eleştirileri (3 Ara 2026) henüz bu dosyaya işlenmedi:** 10, 11, 13, 14, 16, 17 yeniden yazılacak; 9. Sağ yan çıkarıldı (sıradan da).
+
 **Kullanıcının çıkardıkları (3 Ara 2026):** 3. Sızıntı (sıradan da çıkarıldı), 5. Kapıdaki yabancı, 7. İki delik. İki delik için gerekçesi: "yeni zımba izi görüntüsü verirsek aşırı kolay, vermezsek çözülemez"; sorunun "hangi sayfa?"ya çevrilmesi gösterim ikilemini onun gözünde çözmedi. Öbür ikisi için gerekçe söylemedi. Numaralar değişmedi; metinleri `havuz_son.md` içinde (H01, H18, H09).
 
 ---
@@ -50,13 +52,6 @@ Hikmet Bey bir düğünde yan masadaki adama takıldı: "Ben bu adamı tanıyoru
 ---
 
 # İkinci küme: iki jürinin de "iyi" dedikleri
-
-## 9. Sağ yan (usta A · yönetmen C) — sırada, 097
-Hikmet Bey'in yeni ortağı Rıza Bey'in üç huyu var. Kiminle yürürse yürüsün, hep onun sağ yanına geçer. Arabayı kendisi kullanırken yanındaki ne sorsa cevapsız kalır; ama yolcu koltuğuna oturduğu gün çenesi hiç durmaz. Batıl inancı yok, kabalık da etmiyor, gözleri de keskin. Rıza Bey'in sırrı ne?
-
-**Cevap:** Sağ kulağı duymuyor. Üç durumda da karşısındakini sol yanına alıyor; direksiyondayken yolcu sağında kalır, onu duyamaz.
-
-**Not:** Yönetmenin çekincesi: sağ ve solun çizimde şaşmaması ve üç sahnenin süreye sığması zor.
 
 ## 10. Çok şekerli (usta B üst · yönetmen B)
 Hikmet Bey'in oğlu Emre, "geçen ay tanıştım" dediği Zeynep'i ilk kez eve getirdi; sürpriz olsun diye annesine önceden hiçbir şey anlatmamıştı. Tanışma faslı bitti; kahve lafı o ana kadar hiç geçmemişti. Hikmet Bey'in eşi Nermin Hanım "Ben kahveleri yapayım" deyip mutfağa geçti; kimseye bir şey sormadı. Dört fincan Türk kahvesiyle döndü: Hikmet Bey'e sade, Emre'ye orta, kendine az şekerli, Zeynep'e çok şekerli. Zeynep ilk yudumda gülümsedi: "Tam sevdiğim gibi." Hikmet Bey fincanını bıraktı, güldü: "Hanım, sen bu kızı bizden önce tanıyorsun." Hikmet Bey nereden anladı?
