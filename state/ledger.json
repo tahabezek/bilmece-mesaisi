@@ -940,15 +940,18 @@
     "2026-12-02T18:00Z": {
       "episode": "087-yarim-bardak",
       "media": "v/087-yarim-bardak-b96ca2aa.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-11-30T19:04:25.013Z",
       "postId": "6b0dc8ec1a7dc710c3ec6de3",
       "dueAt": "2026-12-02T18:00:00.000Z",
       "yt": {
         "postId": "6b0dc8eddc84347a51c38595",
-        "status": "scheduled",
-        "dueAt": "2026-12-02T18:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-02T18:00:00.000Z",
+        "link": "https://www.youtube.com/watch?v=_ioRcNjC8J0"
+      },
+      "sentAt": "2026-12-02T18:07:26.382Z",
+      "link": "https://www.instagram.com/reel/DgdKKFCuqgT/"
     },
     "2026-12-01T20:00Z": {
       "episode": "088-cekilis",
@@ -1061,7 +1064,12 @@
       "at": "2026-12-02T17:36:05.207Z",
       "postId": "6b1057394eac4bd15151a5ea",
       "dueAt": "2026-12-03T18:00:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b108ea1bc4bf87df5d78df0",
+        "status": "scheduled",
+        "dueAt": "2026-12-03T18:00:00.000Z"
+      }
     },
     "2026-12-04T09:30Z": {
       "episode": "100-eski-yil",
@@ -1070,7 +1078,12 @@
       "at": "2026-12-02T17:37:32.052Z",
       "postId": "6b1057904eac4bd15151d136",
       "dueAt": "2026-12-04T09:30:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b108ea3801c4f3cc414c0f1",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T09:30:00.000Z"
+      }
     },
     "2026-12-04T18:00Z": {
       "episode": "101-cok-sekerli",
@@ -1079,7 +1092,12 @@
       "at": "2026-12-02T18:08:32.892Z",
       "postId": "6b105ed5d500e15f13646957",
       "dueAt": "2026-12-04T18:00:00.000Z",
-      "note": "elle (--simdi)"
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b108ea4625246225f329e1e",
+        "status": "scheduled",
+        "dueAt": "2026-12-04T18:00:00.000Z"
+      }
     }
   }
 }
