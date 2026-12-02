@@ -1,0 +1,156 @@
+{
+ "id": "103-duran-saat",
+ "num": 103,
+ "sira": 77,
+ "bpm": 120,
+ "slug": "duran-saat",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#saat",
+  "#dedektif"
+ ],
+ "card": [
+  "Bozuk saat bir gecede çalıştı.",
+  "Üçü de \"Ben yapmadım\" diyor."
+ ],
+ "caption": "Zeka sorusu: Ofisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek.\n\nSaati kim onardı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "n0",
+    "who": "necmi",
+    "gap": 1.75,
+    "text": "Radyoya göre ayarladım; saniyesi saniyesine.",
+    "tts": "Radyoya göre ayarladım, saniyesi saniyesine."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Haftalardır duruyor. Hurdaya atalım, yenisini alırız.",
+    "tts": "Haftalardır duruyor. Hurdaya atalım, yenisini alırız."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Ben bu ofise geldiğim gün asılmıştı."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Evet arkadaşlar, dokuz oldu, başlayalım!"
+   },
+   {
+    "id": "n3",
+    "who": "necmi",
+    "gap": 1.3,
+    "text": "Saat çalışıyor! Yeni pil takılmış, camı da silinmiş."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Ofisin anahtarı yalnız üçümüzde var."
+   },
+   {
+    "id": "n4",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Bana bakmayın, ben yapmadım."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Valla ben de yapmadım."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Ben de yapmadım; işinize bakın.",
+    "tts": "Ben de yapmadım, işinize bakın."
+   },
+   {
+    "id": "n5",
+    "who": "necmi",
+    "gap": 4.2,
+    "text": "O zaman saati kim onardı?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Saati Hikmet Bey onardı."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Kendi kol saatine bakarak kurmuş; o saat beş dakika ileri.",
+    "tts": "Kendi kol saatine bakarak kurmuş, o saat beş dakika ileri."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu saati hep ileri olan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "n5>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "@0.36"
+  ],
+  [
+   "pop",
+   "@0.86"
+  ],
+  [
+   "pop",
+   "@1.36"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "İLERİ",
+  "BEŞ DAKİKA",
+  "KENDİ SAATİ",
+  "KURDU"
+ ],
+ "cevapsiz": {
+  "kesim": 45.886,
+  "kart": 54.744,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "f8b32a8a",
+  "tarih": "2026-12-02",
+  "not": "Kural sürümü 2 (3 Ara): koordinatör göz denetimi (temas kâğıdı); bağımsız gözün ilk cevabı Necmi (yanlış), birinci test geçti"
+ }
+}

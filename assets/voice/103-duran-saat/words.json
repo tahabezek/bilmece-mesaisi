@@ -1,0 +1,494 @@
+{
+ "n0": {
+  "key": "6ca844b8e9c4",
+  "trimmed": "6ca844b8e9c4",
+  "wkey": "6ca844b8e9c4",
+  "heard": "Radyoya göre ayarladım, saniyesi saniyesine.",
+  "words": [
+   {
+    "w": "Radyoya",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "göre",
+    "t0": 0.58,
+    "t1": 0.82
+   },
+   {
+    "w": "ayarladım,",
+    "t0": 0.82,
+    "t1": 1.56
+   },
+   {
+    "w": "saniyesi",
+    "t0": 1.86,
+    "t1": 2.52
+   },
+   {
+    "w": "saniyesine.",
+    "t0": 2.52,
+    "t1": 3.24
+   }
+  ],
+  "dur": 3.39
+ },
+ "h1": {
+  "key": "7eab43353b10",
+  "trimmed": "7eab43353b10",
+  "wkey": "7eab43353b10",
+  "heard": "Haftalardır duruyor, hurdaya atalım yenisini alırız.",
+  "words": [
+   {
+    "w": "Haftalardır",
+    "t0": 0.0,
+    "t1": 0.78
+   },
+   {
+    "w": "duruyor.",
+    "t0": 0.78,
+    "t1": 1.16
+   },
+   {
+    "w": "Hurdaya",
+    "t0": 1.42,
+    "t1": 1.98
+   },
+   {
+    "w": "atalım,",
+    "t0": 1.98,
+    "t1": 2.34
+   },
+   {
+    "w": "yenisini",
+    "t0": 2.34,
+    "t1": 2.96
+   },
+   {
+    "w": "alırız.",
+    "t0": 2.96,
+    "t1": 3.44
+   }
+  ],
+  "dur": 3.548
+ },
+ "n2": {
+  "key": "dd94dcf12a13",
+  "trimmed": "dd94dcf12a13",
+  "wkey": "dd94dcf12a13",
+  "heard": "Ben bu ofise geldiğim gün asılmıştı.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "bu",
+    "t0": 0.24,
+    "t1": 0.48
+   },
+   {
+    "w": "ofise",
+    "t0": 0.48,
+    "t1": 0.84
+   },
+   {
+    "w": "geldiğim",
+    "t0": 0.84,
+    "t1": 1.38
+   },
+   {
+    "w": "gün",
+    "t0": 1.38,
+    "t1": 1.52
+   },
+   {
+    "w": "asılmıştı.",
+    "t0": 1.52,
+    "t1": 2.24
+   }
+  ],
+  "dur": 2.38
+ },
+ "h2": {
+  "key": "579ee51bcd0d",
+  "trimmed": "579ee51bcd0d",
+  "wkey": "579ee51bcd0d",
+  "heard": "Evet arkadaşlar, 9 oldu. Başlayalım.",
+  "words": [
+   {
+    "w": "Evet",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "arkadaşlar,",
+    "t0": 0.24,
+    "t1": 0.9
+   },
+   {
+    "w": "dokuz",
+    "t0": 0.9,
+    "t1": 1.54
+   },
+   {
+    "w": "oldu,",
+    "t0": 1.54,
+    "t1": 2.0
+   },
+   {
+    "w": "başlayalım!",
+    "t0": 2.3,
+    "t1": 2.82
+   }
+  ],
+  "dur": 3.0
+ },
+ "n3": {
+  "key": "674ad72be155",
+  "trimmed": "674ad72be155",
+  "wkey": "674ad72be155",
+  "heard": "Saat çalışıyor. Yeni pil takılmış, camı da silinmiş.",
+  "words": [
+   {
+    "w": "Saat",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "çalışıyor!",
+    "t0": 0.48,
+    "t1": 1.16
+   },
+   {
+    "w": "Yeni",
+    "t0": 1.42,
+    "t1": 1.8
+   },
+   {
+    "w": "pil",
+    "t0": 1.8,
+    "t1": 1.96
+   },
+   {
+    "w": "takılmış,",
+    "t0": 1.96,
+    "t1": 2.56
+   },
+   {
+    "w": "camı",
+    "t0": 2.98,
+    "t1": 3.32
+   },
+   {
+    "w": "da",
+    "t0": 3.32,
+    "t1": 3.42
+   },
+   {
+    "w": "silinmiş.",
+    "t0": 3.42,
+    "t1": 3.98
+   }
+  ],
+  "dur": 4.168
+ },
+ "d1": {
+  "key": "c3f054c44e42",
+  "trimmed": "c3f054c44e42",
+  "wkey": "c3f054c44e42",
+  "heard": "Ofisin anahtarı yalnız üçümüzde var.",
+  "words": [
+   {
+    "w": "Ofisin",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "anahtarı",
+    "t0": 0.36,
+    "t1": 0.88
+   },
+   {
+    "w": "yalnız",
+    "t0": 0.88,
+    "t1": 1.2
+   },
+   {
+    "w": "üçümüzde",
+    "t0": 1.2,
+    "t1": 1.74
+   },
+   {
+    "w": "var.",
+    "t0": 1.74,
+    "t1": 1.86
+   }
+  ],
+  "dur": 2.04
+ },
+ "n4": {
+  "key": "46b3386a1dfb",
+  "trimmed": "46b3386a1dfb",
+  "wkey": "46b3386a1dfb",
+  "heard": "Bana bakmayın, ben yapmadım.",
+  "words": [
+   {
+    "w": "Bana",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "bakmayın,",
+    "t0": 0.24,
+    "t1": 0.82
+   },
+   {
+    "w": "ben",
+    "t0": 0.82,
+    "t1": 1.3
+   },
+   {
+    "w": "yapmadım.",
+    "t0": 1.3,
+    "t1": 1.96
+   }
+  ],
+  "dur": 2.1
+ },
+ "d2": {
+  "key": "b2bd4dc6101d",
+  "trimmed": "b2bd4dc6101d",
+  "wkey": "b2bd4dc6101d",
+  "heard": "Valla ben de yapmadım.",
+  "words": [
+   {
+    "w": "Valla",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "ben",
+    "t0": 0.34,
+    "t1": 0.53
+   },
+   {
+    "w": "de",
+    "t0": 0.53,
+    "t1": 0.72
+   },
+   {
+    "w": "yapmadım.",
+    "t0": 0.72,
+    "t1": 1.2
+   }
+  ],
+  "dur": 1.29
+ },
+ "h3": {
+  "key": "eeb8e8902f35",
+  "trimmed": "eeb8e8902f35",
+  "wkey": "eeb8e8902f35",
+  "heard": "Ben de yapmadım, işinize bakın.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.21
+   },
+   {
+    "w": "de",
+    "t0": 0.21,
+    "t1": 0.42
+   },
+   {
+    "w": "yapmadım,",
+    "t0": 0.42,
+    "t1": 0.98
+   },
+   {
+    "w": "işinize",
+    "t0": 1.18,
+    "t1": 1.62
+   },
+   {
+    "w": "bakın.",
+    "t0": 1.62,
+    "t1": 1.86
+   }
+  ],
+  "dur": 2.14
+ },
+ "n5": {
+  "key": "243b567734b2",
+  "trimmed": "243b567734b2",
+  "wkey": "243b567734b2",
+  "heard": "O zaman saati kim onardı?",
+  "words": [
+   {
+    "w": "O",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "zaman",
+    "t0": 0.16,
+    "t1": 0.44
+   },
+   {
+    "w": "saati",
+    "t0": 0.44,
+    "t1": 1.02
+   },
+   {
+    "w": "kim",
+    "t0": 1.02,
+    "t1": 1.22
+   },
+   {
+    "w": "onardı?",
+    "t0": 1.22,
+    "t1": 1.64
+   }
+  ],
+  "dur": 1.9
+ },
+ "d3": {
+  "key": "735f96dd6d86",
+  "trimmed": "735f96dd6d86",
+  "wkey": "735f96dd6d86",
+  "heard": "Buldum. Saati Hikmet Bey onardı.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Saati",
+    "t0": 0.7,
+    "t1": 1.12
+   },
+   {
+    "w": "Hikmet",
+    "t0": 1.12,
+    "t1": 1.46
+   },
+   {
+    "w": "Bey",
+    "t0": 1.46,
+    "t1": 1.64
+   },
+   {
+    "w": "onardı.",
+    "t0": 1.64,
+    "t1": 2.0
+   }
+  ],
+  "dur": 2.248
+ },
+ "d4": {
+  "key": "f56d91585b55",
+  "trimmed": "f56d91585b55",
+  "wkey": "f56d91585b55",
+  "heard": "Kendi kol saatine bakarak kurmuş, o saat beş dakika ileri.",
+  "words": [
+   {
+    "w": "Kendi",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "kol",
+    "t0": 0.28,
+    "t1": 0.46
+   },
+   {
+    "w": "saatine",
+    "t0": 0.46,
+    "t1": 0.88
+   },
+   {
+    "w": "bakarak",
+    "t0": 0.88,
+    "t1": 1.24
+   },
+   {
+    "w": "kurmuş,",
+    "t0": 1.24,
+    "t1": 1.62
+   },
+   {
+    "w": "o",
+    "t0": 1.62,
+    "t1": 1.94
+   },
+   {
+    "w": "saat",
+    "t0": 1.94,
+    "t1": 2.12
+   },
+   {
+    "w": "beş",
+    "t0": 2.12,
+    "t1": 2.34
+   },
+   {
+    "w": "dakika",
+    "t0": 2.34,
+    "t1": 2.54
+   },
+   {
+    "w": "ileri.",
+    "t0": 2.54,
+    "t1": 3.0
+   }
+  ],
+  "dur": 3.14
+ },
+ "d6": {
+  "key": "d82f06236170",
+  "trimmed": "d82f06236170",
+  "wkey": "d82f06236170",
+  "heard": "Bunu saati hep ileri olan birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "saati",
+    "t0": 0.22,
+    "t1": 0.64
+   },
+   {
+    "w": "hep",
+    "t0": 0.64,
+    "t1": 0.84
+   },
+   {
+    "w": "ileri",
+    "t0": 0.84,
+    "t1": 1.12
+   },
+   {
+    "w": "olan",
+    "t0": 1.12,
+    "t1": 1.3
+   },
+   {
+    "w": "birine",
+    "t0": 1.3,
+    "t1": 1.68
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.68,
+    "t1": 2.04
+   }
+  ],
+  "dur": 2.2
+ }
+}
