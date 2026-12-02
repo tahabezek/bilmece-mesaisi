@@ -6,7 +6,9 @@ Kullanıcının isteği: sayı sınırı olmadan, yapabildiğim en iyi bilmecele
 
 **Sınırlar:** insan testi yok; bütün puanlar yapay zekâ denetçilerin. "Daha önce hiç var olmamış" kanıtlanamaz; 400'den fazla aramada hiçbirinin aynısı çıkmadı, ama Instagram ve TikTok içerikleri aramada görünmüyor. Jüri düzeltmelerinden sonraki son metinler yeniden kör teste girmedi. Usta jürinin genel hükmü: havuz temiz ama yumuşak; gerçekten zor olan yok.
 
-**Durum:** yalnız metin. 096–099 sırada (Sızıntı, Sağ yan, Tıpatıp, Gol kâhini); ötekiler sıraya yazılmadı, hiçbirinin videosu yok.
+**Durum:** yalnız metin. 097–099 sırada (Sağ yan, Tıpatıp, Gol kâhini); ötekiler sıraya yazılmadı, hiçbirinin videosu yok.
+
+**Kullanıcının çıkardıkları (3 Ara 2026):** 3. Sızıntı (sıradan da çıkarıldı), 5. Kapıdaki yabancı, 7. İki delik. İki delik için gerekçesi: "yeni zımba izi görüntüsü verirsek aşırı kolay, vermezsek çözülemez"; sorunun "hangi sayfa?"ya çevrilmesi gösterim ikilemini onun gözünde çözmedi. Öbür ikisi için gerekçe söylemedi. Numaralar değişmedi; metinleri `havuz_son.md` içinde (H01, H18, H09).
 
 ---
 
@@ -26,11 +28,6 @@ Ofisin duvar saati haftalardır duruyordu. Hikmet Bey kestirip attı: "Hurda bu;
 
 **Video notu:** İki saat söylenmez, tek yakın planda gösterilir. İki saat (11) ile art arda yayımlanmaz.
 
-## 3. Sızıntı (usta B üst · yönetmen A) — sırada, 096
-Ofisin dört kişilik WhatsApp grubu var: Hikmet Bey, Defne, Necmi ve Kerem. Hikmet Bey gruba "Bu ay prim yok, kimseye söylemeyin" yazdı. Defne "Peki" yazdı, Necmi "Tamam müdürüm" yazdı. Akşam bu konuşmanın ekran görüntüsü bütün binada dolaşıyordu. Görüntüde üç mesaj da solda duruyor, her birinin üstünde yazanın adı var. Hikmet Bey köpürüyor: "İkinizden biri sızdırdı!" Ekran görüntüsü kimin telefonundan çıktı?
-
-**Cevap:** Kerem'in. İnsanın kendi telefonunda kendi mesajı sağda ve adsız durur; üç yazanın üçü de solda ve adlıysa telefon üçünün de değildir.
-
 ## 4. Dilekçe (usta B üst · yönetmen A)
 Hikmet Bey sabah masasına bir deste zarf koydu: oğlunun düğün davetiyeleri; hepsi aynı kalın krem zarf, üstleri henüz yazılmamış. Az sonra Necmi girdi, kapıyı kapattı: "Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz." Elindeki zarf da aynı krem zarftandı; davetiyeleri kırtasiyeden o almıştı. Utandı, zarfı destenin ortasına sıkıştırıp çıktı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı, Defne ve Necmi girip çıktı. Döndüğünde bütün zarflar kapalıydı; tek tek açtı: hepsi davetiye. Dilekçe yok. Hikmet Bey: "Biri Necmi'nin gitmesini istemiyor." Dilekçeyi kim aldı; nereden belli?
 
@@ -38,24 +35,12 @@ Hikmet Bey sabah masasına bir deste zarf koydu: oğlunun düğün davetiyeleri;
 
 **Video notu:** Film "Biri Necmi'nin gitmesini istemiyor" cümlesinde kesilir.
 
-## 5. Kapıdaki yabancı (usta B · yönetmen A)
-Hikmet Bey bu daireyi bir ay önce emlakçıdan kiraladı; ev sahibini hiç görmedi. Üçüncü kat. O günden beri haftada birkaç akşam, hep aynı saatte, kapısında bir anahtar şıkırtısı duyuyor: biri anahtarını kilide sokmaya çalışıyor, olmuyor. Bir akşam gözetleme deliğinden baktı: yaşlı, iyi giyimli bir adam. Adam önce paspasın altına baktı; sonra elini duvara uzatıp merdiven ışığını yaktı, anahtarına şaşkın şaşkın baktı, başını iki yana salladı. Giderken kapının pirinç tokmağını koluyla sildi ve bir kat yukarı, bir ay önce dolan daireye çıktı. Hırsız değil, sarhoş değil, bunamış da değil. Bu adam kim; neden haftada birkaç akşam Hikmet Bey'in kapısını açmaya çalışıyor?
-
-**Cevap:** Dairenin sahibi ve eski sakini. Dairesini kiraya verip aynı apartmanda üst kata taşındı; ayakları yılların alışkanlığıyla hâlâ üçüncü katta duruyor. Paspasın altı eskiden yedek anahtarın yeriydi; tokmağı silmek de eski huyu.
-
 ## 6. Geç gülen (usta A, birinci · yönetmen B)
 Ofis hep birlikte sinemaya gitti; film yabancı bir komedi. Salon çoğu espride, oyuncu daha cümlesini bitirmeden kahkahayı basıyor. Kerem ise hep bir an sonra gülüyor. Necmi dalga geçti: "Bizim Kerem'in jetonu geç düşüyor." Geçen hafta yerli filmde Kerem herkesle aynı anda gülmüştü. Defne: "Kerem'in jetonu geç düşmüyor; bizimki erken düşüyor." Kerem neden herkesten sonra gülüyor?
 
 **Cevap:** Film altyazılı. Salon espriyi altyazıdan okuyup oyuncu cümlesini bitirmeden gülüyor. Kerem filmin dilini biliyor; filmi kulağıyla izliyor, espriyi oyuncunun ağzından, yani en son duyuyor.
 
 **Not:** Yorumda "dili bilen de altyazıya bakar" itirazı gelir; olguyu ölçen deney yok, yalnız altyazı yönergeleri ve sinema yazıları var.
-
-## 7. İki delik (usta A · yönetmen B)
-Ev sahibi, kiracısı Hikmet Bey'in önüne üç sayfalık kira sözleşmesini koydu; sayfalar köşesinden tek zımbayla tutturulmuş. "Bu kâğıtlar imzalandığı günden beri hiç ayrılmadı" dedi. Hikmet Bey içindeki bir maddeyi hatırlamıyor; imzası yalnız son sayfada. Defne zımbayı söktü, sayfaları yan yana koydu: birinci ve üçüncü sayfanın köşesinde üst üste gelen dörder delik var, ikinci sayfada yalnız iki. Ev sahibi omuz silkti: "Eski kâğıt, delinir." Defne: "Bu üç sayfa hep birlikte durmamış." Sonradan konan sayfa hangisi; nereden belli?
-
-**Cevap:** İkinci sayfa. Deste bir kez sökülüp yeniden zımbalanmış: eski sayfalar iki zımbanın da deliğini taşır. Yalnız yeni zımbanın deliğini taşıyan sayfa, ilk zımbalandıklarında orada değildi.
-
-**Not:** Kullanıcının gösterim itirazı üzerine soru "ne gördü?"den "hangi sayfa?"ya çevrildi: delikler gösterilir, çıkarım izleyicide kalır.
 
 ## 8. Yirmi yıllık yabancı (usta A · yönetmen B)
 Hikmet Bey bir düğünde yan masadaki adama takıldı: "Ben bu adamı tanıyorum." Yanına gitti, yüzüne uzun uzun baktı; çıkaramadı. Adam da gözlerini kısıp baktı: "Bu gözleri bir yerden tanıyorum." O da çıkaramadı. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: "Tabii ya!" Hikmet Bey bu adamı nereden tanıyor?
