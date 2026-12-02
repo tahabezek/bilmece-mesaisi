@@ -1,0 +1,560 @@
+{
+ "s1": {
+  "key": "5c508d96a079",
+  "trimmed": "5c508d96a079",
+  "wkey": "5c508d96a079",
+  "heard": "Depodan 2 izin kağıdı getirdim Hikmet Bey, ikisinde de sizin imzanız var.",
+  "words": [
+   {
+    "w": "Depodan",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "iki",
+    "t0": 0.48,
+    "t1": 0.7
+   },
+   {
+    "w": "izin",
+    "t0": 0.7,
+    "t1": 1.02
+   },
+   {
+    "w": "kâğıdı",
+    "t0": 1.02,
+    "t1": 1.34
+   },
+   {
+    "w": "getirdim",
+    "t0": 1.34,
+    "t1": 1.84
+   },
+   {
+    "w": "Hikmet",
+    "t0": 1.84,
+    "t1": 2.2
+   },
+   {
+    "w": "Bey,",
+    "t0": 2.2,
+    "t1": 2.66
+   },
+   {
+    "w": "ikisinde",
+    "t0": 2.66,
+    "t1": 3.12
+   },
+   {
+    "w": "de",
+    "t0": 3.12,
+    "t1": 3.26
+   },
+   {
+    "w": "sizin",
+    "t0": 3.26,
+    "t1": 3.46
+   },
+   {
+    "w": "imzanız",
+    "t0": 3.46,
+    "t1": 4.08
+   },
+   {
+    "w": "var.",
+    "t0": 4.08,
+    "t1": 4.26
+   }
+  ],
+  "dur": 4.41
+ },
+ "h1": {
+  "key": "e020bfea723b",
+  "trimmed": "e020bfea723b",
+  "wkey": "e020bfea723b",
+  "heard": "Bunu hatırlıyorum. Bunu ise hiç hatırlamıyorum.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "hatırlıyorum,",
+    "t0": 0.28,
+    "t1": 0.98
+   },
+   {
+    "w": "bunu",
+    "t0": 1.32,
+    "t1": 1.52
+   },
+   {
+    "w": "ise",
+    "t0": 1.52,
+    "t1": 1.84
+   },
+   {
+    "w": "hiç",
+    "t0": 1.84,
+    "t1": 2.0
+   },
+   {
+    "w": "hatırlamıyorum.",
+    "t0": 2.0,
+    "t1": 2.74
+   }
+  ],
+  "dur": 2.95
+ },
+ "d1": {
+  "key": "e22fe71bef80",
+  "trimmed": "e22fe71bef80",
+  "wkey": "e22fe71bef80",
+  "heard": "Bu kağıtta tarih başka renk kalemle yazılmış.",
+  "words": [
+   {
+    "w": "Bu",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "kâğıtta",
+    "t0": 0.16,
+    "t1": 0.56
+   },
+   {
+    "w": "tarih",
+    "t0": 0.56,
+    "t1": 0.9
+   },
+   {
+    "w": "başka",
+    "t0": 0.9,
+    "t1": 1.06
+   },
+   {
+    "w": "renk",
+    "t0": 1.06,
+    "t1": 1.46
+   },
+   {
+    "w": "kalemle",
+    "t0": 1.46,
+    "t1": 1.76
+   },
+   {
+    "w": "yazılmış.",
+    "t0": 1.76,
+    "t1": 2.1
+   }
+  ],
+  "dur": 2.3
+ },
+ "h2": {
+  "key": "dc428e571c21",
+  "trimmed": "dc428e571c21",
+  "wkey": "dc428e571c21",
+  "heard": "Doğruk tarihleri hep sekreterim yazar.",
+  "words": [
+   {
+    "w": "Doğru,",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "tarihleri",
+    "t0": 0.58,
+    "t1": 1.3
+   },
+   {
+    "w": "hep",
+    "t0": 1.3,
+    "t1": 1.52
+   },
+   {
+    "w": "sekreterim",
+    "t0": 1.52,
+    "t1": 2.16
+   },
+   {
+    "w": "yazar.",
+    "t0": 2.16,
+    "t1": 2.58
+   }
+  ],
+  "dur": 2.7
+ },
+ "d2": {
+  "key": "1d1aea347369",
+  "trimmed": "1d1aea347369",
+  "wkey": "1d1aea347369",
+  "heard": "Kağıt Aynı Kaşede Yerinde",
+  "words": [
+   {
+    "w": "Kâğıt",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "aynı,",
+    "t0": 0.34,
+    "t1": 0.6
+   },
+   {
+    "w": "kaşe",
+    "t0": 0.6,
+    "t1": 1.1
+   },
+   {
+    "w": "de",
+    "t0": 1.1,
+    "t1": 1.1
+   },
+   {
+    "w": "yerinde.",
+    "t0": 1.1,
+    "t1": 1.5
+   }
+  ],
+  "dur": 1.66
+ },
+ "h3": {
+  "key": "3ae219810c3c",
+  "trimmed": "3ae219810c3c",
+  "wkey": "3ae219810c3c",
+  "heard": "Çizgisi çizgisine kıvrımı kıvrımına aynı.",
+  "words": [
+   {
+    "w": "Çizgisi",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "çizgisine,",
+    "t0": 0.5,
+    "t1": 1.1
+   },
+   {
+    "w": "kıvrımı",
+    "t0": 1.1,
+    "t1": 1.76
+   },
+   {
+    "w": "kıvrımına",
+    "t0": 1.76,
+    "t1": 2.34
+   },
+   {
+    "w": "aynı.",
+    "t0": 2.34,
+    "t1": 2.56
+   }
+  ],
+  "dur": 2.78
+ },
+ "s2": {
+  "key": "ba4663fef19f",
+  "trimmed": "ba4663fef19f",
+  "wkey": "ba4663fef19f",
+  "heard": "Gördünüz mü bir tek kalem farkı vardı o da açıklandı imzalar birebire aynı ikisi de sizin.",
+  "words": [
+   {
+    "w": "Gördünüz",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "w": "mü?",
+    "t0": 0.62,
+    "t1": 0.973
+   },
+   {
+    "w": "Bir",
+    "t0": 0.973,
+    "t1": 1.327
+   },
+   {
+    "w": "tek",
+    "t0": 1.327,
+    "t1": 1.68
+   },
+   {
+    "w": "kalem",
+    "t0": 1.68,
+    "t1": 2.06
+   },
+   {
+    "w": "farkı",
+    "t0": 2.06,
+    "t1": 2.46
+   },
+   {
+    "w": "vardı,",
+    "t0": 2.46,
+    "t1": 2.76
+   },
+   {
+    "w": "o",
+    "t0": 2.76,
+    "t1": 3.02
+   },
+   {
+    "w": "da",
+    "t0": 3.02,
+    "t1": 3.28
+   },
+   {
+    "w": "açıklandı.",
+    "t0": 3.28,
+    "t1": 4.14
+   },
+   {
+    "w": "İmzalar",
+    "t0": 4.14,
+    "t1": 4.64
+   },
+   {
+    "w": "birebir",
+    "t0": 4.64,
+    "t1": 5.2
+   },
+   {
+    "w": "aynı,",
+    "t0": 5.2,
+    "t1": 5.48
+   },
+   {
+    "w": "ikisi",
+    "t0": 5.48,
+    "t1": 5.96
+   },
+   {
+    "w": "de",
+    "t0": 5.96,
+    "t1": 6.12
+   },
+   {
+    "w": "sizin.",
+    "t0": 6.12,
+    "t1": 6.32
+   }
+  ],
+  "dur": 6.586
+ },
+ "d5": {
+  "key": "383322688feb",
+  "trimmed": "383322688feb",
+  "wkey": "383322688feb",
+  "heard": "Hayır Sinan, Biri Sahte",
+  "words": [
+   {
+    "w": "Hayır",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "Sinan,",
+    "t0": 0.18,
+    "t1": 0.62
+   },
+   {
+    "w": "biri",
+    "t0": 0.8,
+    "t1": 1.02
+   },
+   {
+    "w": "sahte.",
+    "t0": 1.02,
+    "t1": 1.34
+   }
+  ],
+  "dur": 1.52
+ },
+ "h4": {
+  "key": "e41691dbf2ad",
+  "trimmed": "e41691dbf2ad",
+  "wkey": "e41691dbf2ad",
+  "heard": "Neden bu kadar eminsin?",
+  "words": [
+   {
+    "w": "Neden",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "bu",
+    "t0": 0.3,
+    "t1": 0.58
+   },
+   {
+    "w": "kadar",
+    "t0": 0.58,
+    "t1": 0.86
+   },
+   {
+    "w": "eminsin?",
+    "t0": 0.86,
+    "t1": 1.42
+   }
+  ],
+  "dur": 1.55
+ },
+ "d3": {
+  "key": "d0eaa0ddda67",
+  "trimmed": "d0eaa0ddda67",
+  "wkey": "d0eaa0ddda67",
+  "heard": "Buldum, kimse aynı imzayı çizgisi çizgisine aynı atamaz.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "Kimse",
+    "t0": 0.68,
+    "t1": 0.94
+   },
+   {
+    "w": "aynı",
+    "t0": 0.94,
+    "t1": 1.32
+   },
+   {
+    "w": "imzayı",
+    "t0": 1.32,
+    "t1": 1.76
+   },
+   {
+    "w": "çizgisi",
+    "t0": 1.76,
+    "t1": 2.18
+   },
+   {
+    "w": "çizgisine",
+    "t0": 2.18,
+    "t1": 2.72
+   },
+   {
+    "w": "aynı",
+    "t0": 2.72,
+    "t1": 2.98
+   },
+   {
+    "w": "atamaz.",
+    "t0": 2.98,
+    "t1": 3.36
+   }
+  ],
+  "dur": 3.548
+ },
+ "d4": {
+  "key": "a40dea981148",
+  "trimmed": "a40dea981148",
+  "wkey": "a40dea981148",
+  "heard": "50 atılan imza hep biraz ayrışır, biri öbürünün altına konuk cema tutularak çizilmiş.",
+  "words": [
+   {
+    "w": "Elle",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "atılan",
+    "t0": 0.22,
+    "t1": 0.62
+   },
+   {
+    "w": "imza",
+    "t0": 0.62,
+    "t1": 1.0
+   },
+   {
+    "w": "hep",
+    "t0": 1.0,
+    "t1": 1.24
+   },
+   {
+    "w": "biraz",
+    "t0": 1.24,
+    "t1": 1.5
+   },
+   {
+    "w": "ayrışır.",
+    "t0": 1.5,
+    "t1": 2.06
+   },
+   {
+    "w": "Biri",
+    "t0": 2.28,
+    "t1": 2.5
+   },
+   {
+    "w": "öbürünün",
+    "t0": 2.5,
+    "t1": 3.0
+   },
+   {
+    "w": "altına",
+    "t0": 3.0,
+    "t1": 3.38
+   },
+   {
+    "w": "konup",
+    "t0": 3.38,
+    "t1": 3.7
+   },
+   {
+    "w": "cama",
+    "t0": 3.7,
+    "t1": 3.88
+   },
+   {
+    "w": "tutularak",
+    "t0": 3.88,
+    "t1": 4.36
+   },
+   {
+    "w": "çizilmiş.",
+    "t0": 4.36,
+    "t1": 4.74
+   }
+  ],
+  "dur": 4.908
+ },
+ "d6": {
+  "key": "b29c0d34bdc5",
+  "trimmed": "b29c0d34bdc5",
+  "wkey": "b29c0d34bdc5",
+  "heard": "Bunu imzasına güvenen birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "imzasına",
+    "t0": 0.2,
+    "t1": 0.8
+   },
+   {
+    "w": "güvenen",
+    "t0": 0.8,
+    "t1": 1.2
+   },
+   {
+    "w": "birine",
+    "t0": 1.2,
+    "t1": 1.48
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.48,
+    "t1": 1.82
+   }
+  ],
+  "dur": 1.98
+ }
+}
