@@ -1,0 +1,138 @@
+{
+ "id": "107-vesikalik",
+ "num": 107,
+ "sira": 83,
+ "bpm": 120,
+ "slug": "vesikalik",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#vesikalık",
+  "#fotoğraf"
+ ],
+ "card": [
+  "Vesikalıkta rötuş yok, hata yok.",
+  "Hikmet Bey kendini tanımıyor."
+ ],
+ "caption": "Zeka sorusu: Mahallenin eski usul fotoğrafçısı Cevdet Usta, Hikmet Bey'in vesikalığını getirdi. Hikmet Bey yüzünü buruşturdu: \"Bu ben değilim. Bir tuhaflık var ama ne olduğunu söyleyemiyorum.\" Defne ile Necmi fotoğrafa baktı: \"Tıpatıp sizsiniz.\" Fotoğrafta rötuş yok, hata yok; Cevdet Usta: \"Elimi bile sürmedim.\"\n\nFotoğraf doğruysa Hikmet Bey kendini neden tanımıyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "c0",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "-2%",
+    "pitch": "+16Hz",
+    "text": "Buyurun Hikmet Bey, vesikalıklarınız hazır.",
+    "not": "Cevdet Usta"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Usta, bu ben değilim!"
+   },
+   {
+    "id": "c1",
+    "who": "hikmet",
+    "gap": 1.7,
+    "rate": "-2%",
+    "pitch": "+16Hz",
+    "text": "Sizsiniz efendim. Elimi bile sürmedim.",
+    "not": "Fotoğrafçı Cevdet Usta (yan karakter): sahnede who = b107_cevdet; ses yalnız edge-tts Ahmet, +16 Hz, -2% (son işlem yok)"
+   },
+   {
+    "id": "c2",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "-2%",
+    "pitch": "+16Hz",
+    "text": "Kırk yıllık makinem; ne eksik ne fazla çeker.",
+    "tts": "Kırk yıllık makinem, ne eksik ne fazla çeker.",
+    "not": "Cevdet Usta"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Bir tuhaflık var ama ne olduğunu söyleyemiyorum."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 1.1,
+    "rate": "+4%",
+    "text": "Hikmet Bey, tıpatıp sizsiniz."
+   },
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.9,
+    "text": "Aynen öyle. Tıpatıp siz, müdürüm."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Elli yıldır bu yüzü taşıyorum. Bu o yüz değil!"
+   },
+   {
+    "id": "c3",
+    "who": "hikmet",
+    "gap": 0.5,
+    "rate": "-2%",
+    "pitch": "+16Hz",
+    "text": "Fotoğraf doğruysa, siz kendinizi neden tanımıyorsunuz?",
+    "tts": "Fotoğraf doğruysa, siz kendinizi neden tanımıyorsunuz?",
+    "not": "Cevdet Usta"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Hikmet Bey kendini hep aynada görüyor."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Aynadaki yüz terstir; fotoğraf ise yüzü herkesin gördüğü gibi, düz çeker."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu fotoğrafını hiç beğenmeyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "c3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "AYNA",
+  "TERS",
+  "YANSIMA",
+  "SAĞ",
+  "SOL"
+ ]
+}

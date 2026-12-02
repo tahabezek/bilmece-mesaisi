@@ -1,0 +1,128 @@
+{
+ "id": "108-kim-asik",
+ "num": 108,
+ "sira": 78,
+ "bpm": 120,
+ "slug": "kim-asik",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#aşk",
+  "#dedektif"
+ ],
+ "card": [
+  "Aşk Mahkemesi'nde üç sanık var.",
+  "Biri yalan söylüyor. Kim âşık?"
+ ],
+ "caption": "Zeka sorusu: Ofisin yılbaşı oyunu \"Aşk Mahkemesi\"nin provası yapılıyor. Hâkim Hikmet Bey; sanıklar Ferhat rolünde Necmi, Mecnun rolünde Sinan, Kerem rolünde İsmet. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim Hikmet Bey: \"Üç sanıktan yalnız biri yalan söylüyor.\"\n\nAralarında âşık olan var mı; varsa kim ya da kimler?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.55,
+    "text": "Aşk Mahkemesi açılmıştır! Aranızda âşık olan var mı, varsa kim ya da kimler?"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Yılbaşı oyununun provası: Necmi Ferhat, Sinan Mecnun, bizim İsmet de Kerem oldu."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Sanıklar, sırayla ifade verin. Kâtip Hanım, zabta geçin!"
+   },
+   {
+    "id": "k1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Ferhat ile Mecnun'dan yalnız biri âşık.",
+    "tts": "Ferhat ile Mecnundan yalnız biri âşık.",
+    "not": "İsmet (Kerem rolünde, yan karakter): sahnede who = b108_ismet; ses yalnız edge-tts Ahmet, +24 Hz, +4% (son işlem yok)"
+   },
+   {
+    "id": "m1",
+    "who": "hikmet",
+    "gap": 0.7,
+    "rate": "+3%",
+    "pitch": "+10Hz",
+    "text": "Kerem ile Ferhat'tan yalnız biri âşık değil.",
+    "tts": "Kerem ile Ferhattan yalnız biri âşık değil.",
+    "not": "Sinan (Mecnun rolünde, 098'deki depo sorumlusu): sahnede who = b108_sinan; ses 098 ile aynı, Ahmet +10 Hz, +3%"
+   },
+   {
+    "id": "f1",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Ne Kerem ne Mecnun; âşık olan yalnız benim.",
+    "tts": "Ne Kerem ne Mecnun, âşık olan yalnız benim!"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Üç sanıktan yalnız biri yalan söylüyor.",
+    "tts": "Üç sanıktan yalnız biri, yalan söylüyor."
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Ferhat doğru söyleseydi üçü de doğru olurdu."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Yalancı Ferhat; Kerem de Mecnun da âşık.",
+    "tts": "Yalancı Ferhat, Kerem de Mecnun da âşık."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu aşkını saklayan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "@0.4"
+  ],
+  [
+   "knock",
+   "h2:4-0.06"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "FERHAT YALAN",
+  "KEREM VE MECNUN"
+ ]
+}

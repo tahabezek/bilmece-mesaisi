@@ -1,0 +1,114 @@
+{
+ "id": "112-sade-mi-sutlu-mu",
+ "num": 112,
+ "sira": 85,
+ "bpm": 120,
+ "slug": "sade-mi-sutlu-mu",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#kahve",
+  "#dedektif"
+ ],
+ "card": [
+  "Biri hep aynı kahveyi içiyor.",
+  "Kim, ve hangi kahveyi?"
+ ],
+ "caption": "Zeka sorusu: Ofisin kahve molası. Necmi, Hikmet Bey ve Defne her molada ya sade ya sütlü kahve içiyor; kimin ne içtiği moladan molaya değişebilir. Çaycı İsmet karıştırmaktan bıkmış; üçü ona birer kural söylüyor. Necmi: \"Ben sade içersem, Hikmet Bey'le Defne ikisi de aynı kahveyi içer.\" Hikmet Bey: \"Ben sütlü içersem, Defne ile Necmi ikisi de aynı kahveyi içer.\" Defne: \"Ben sade içersem, Necmi ile Hikmet Bey'den biri sade, öbürü sütlü içer.\" İsmet: \"Bu üçünden biri her molada hep aynı kahveyi içiyor.\"\n\nHangisi, ve hangi kahveyi?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "i1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Her molada üç kahve: kimi sade, kimi sütlü. Karıştırmaktan bıktım!",
+    "tts": "Her molada üç kahve, kimi sade, kimi sütlü. Karıştırmaktan bıktım!",
+    "not": "İsmet (yan karakter, 104/108/109'daki ile aynı): sahnede who = b112_ismet; ses Ahmet +24 Hz, +4% (son işlem yok)"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Üzülme İsmet; her birimiz sana bir kural söyleyelim.",
+    "tts": "Üzülme İsmet, her birimiz sana bir kural söyleyelim."
+   },
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Ben sade içersem, Hikmet Bey'le Defne ikisi de aynı kahveyi içer.",
+    "tts": "Ben sade içersem, Hikmet Beyle Defne ikisi de aynı kahveyi içer."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.8,
+    "text": "Ben sütlü içersem, Defne ile Necmi ikisi de aynı kahveyi içer."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.8,
+    "rate": "+4%",
+    "text": "Ben sade içersem, Necmi ile Hikmet Bey'den biri sade, öbürü sütlü içer.",
+    "tts": "Ben sade içersem, Necmi ile Hikmet Beyden biri sade, öbürü sütlü içer."
+   },
+   {
+    "id": "i2",
+    "who": "hikmet",
+    "gap": 0.8,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Bu üçünden biri her molada hep aynı kahveyi içiyor. Ama hangisi, neyi?",
+    "tts": "Bu üçünden biri her molada hep aynı kahveyi içiyor. Ama hangisi, neyi?",
+    "not": "İsmet"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Necmi sade içseydi kurallar birbirini tutmazdı."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Demek Necmi her molada sütlü içiyor."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kahvesini hep aynı içen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "i2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "NECMİ HEP",
+  "HEP SÜTLÜ"
+ ]
+}

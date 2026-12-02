@@ -1,0 +1,107 @@
+{
+ "id": "105-gec-gulen",
+ "num": 105,
+ "sira": 79,
+ "bpm": 120,
+ "slug": "gec-gulen",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#sinema",
+  "#dedektif"
+ ],
+ "card": [
+  "Herkes güldü; Kerem bir an sonra.",
+  "Her espride aynı. Neden?"
+ ],
+ "caption": "Zeka sorusu: Ofis hep birlikte sinemada; film yabancı bir komedi. Çoğu espride salon, oyuncu daha cümlesini bitirmeden kahkahayı basıyor; Kerem ise hep bir an sonra gülüyor. Necmi: \"Bizim Kerem'in jetonu geç düşüyor.\" Defne: \"Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü. Bu salonda esprileri en iyi anlayan o.\"\n\nKerem neden herkesten sonra gülüyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h0",
+    "who": "hikmet",
+    "gap": 2.2,
+    "text": "Bu oyuncu çok komik!"
+   },
+   {
+    "id": "n0",
+    "who": "necmi",
+    "gap": 4.0,
+    "text": "Bizim Kerem'in jetonu geç düşüyor.",
+    "tts": "Bizim Keremin jetonu geç düşüyor."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 3.6,
+    "text": "Haklısın; her espride herkesten bir an sonra gülüyor.",
+    "tts": "Haklısın, her espride herkesten bir an sonra gülüyor."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 1.6,
+    "text": "Bu salonda esprileri en iyi anlayan o."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "O zaman neden hep herkesten sonra gülüyor?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Kerem filmin dilini biliyor."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Salon espriyi alttaki yazıdan okuyor; Kerem oyuncunun ağzından duyuyor.",
+    "tts": "Salon espriyi alttaki yazıdan okuyor, Kerem oyuncunun ağzından duyuyor."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu yabancı film izleyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "ALTYAZI",
+  "OKUYOR",
+  "DİLİ BİLİYOR",
+  "İNGİLİZCE"
+ ]
+}

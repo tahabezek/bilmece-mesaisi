@@ -1,0 +1,125 @@
+{
+ "id": "110-bes-kapi",
+ "num": 110,
+ "sira": 82,
+ "bpm": 120,
+ "slug": "bes-kapi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#kaçışodası",
+  "#dedektif"
+ ],
+ "card": [
+  "Beş kapı, beş not; notlar doğru.",
+  "Çıkış hangi renk kapıda?"
+ ],
+ "caption": "Zeka sorusu: Ofis, Hikmet Bey'in ısmarladığı kaçış odası oyununda. Son odada yan yana beş renkli kapı var: beyaz, kırmızı, mavi, sarı ve siyah; sıraları bilinmiyor. Yalnız biri dışarı açılıyor. Her kapının üstünde bir not var ve notların hepsi doğru. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\"\n\nÇıkış hangi renk kapıda?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Son oda! Beş kapıdan yalnız biri dışarı açılıyor."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Kapılar yan yana; her kapının üstünde bir not var. Notların hepsi doğru.",
+    "tts": "Kapılar yan yana, her kapının üstünde bir not var. Notların hepsi doğru."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Süre bitiyor! Okuyun bakalım, çıkış hangi renk kapıda?"
+   },
+   {
+    "id": "b1",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+3%",
+    "text": "Çıkış ile aramda yalnız bir kapı var.",
+    "not": "Beyaz kapının notu (Defne okur)"
+   },
+   {
+    "id": "k1",
+    "who": "necmi",
+    "gap": 0.85,
+    "text": "Çıkış ile aramda en az bir kapı var.",
+    "not": "Kırmızı kapının notu (Necmi okur)"
+   },
+   {
+    "id": "m1",
+    "who": "hikmet",
+    "gap": 0.85,
+    "text": "Beyaz ve sarı kapılarla aramda en az bir kapı var.",
+    "not": "Mavi kapının notu (Hikmet okur); 'mavi' sözde geçmez"
+   },
+   {
+    "id": "s1",
+    "who": "necmi",
+    "gap": 0.85,
+    "text": "Beyaz kapının solundayım.",
+    "not": "Siyah kapının notu (Necmi okur)"
+   },
+   {
+    "id": "y1",
+    "who": "defne",
+    "gap": 0.85,
+    "rate": "+3%",
+    "text": "En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.",
+    "tts": "En sağdaki kapı benim, beyaz kapı ile aramda yalnız bir kapı var.",
+    "not": "Sarı kapının notu (Defne okur)"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Sarı en sağda, beyaz ortada; mavi ancak en solda durur.",
+    "tts": "Buldum! Sarı en sağda, beyaz ortada, mavi ancak en solda durur."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Beyazdan iki kapı uzakta, kırmızıdan da uzak: çıkış mavi kapı."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kaçış odası seven birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "y1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "ÇIKIŞ MAVİ",
+  "MAVİ KAPIDA",
+  "EN SOLDA"
+ ]
+}

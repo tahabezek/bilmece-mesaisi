@@ -1,0 +1,160 @@
+{
+ "id": "104-dilekce",
+ "num": 104,
+ "sira": 76,
+ "bpm": 120,
+ "slug": "dilekce",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#dilekçe",
+  "#dedektif"
+ ],
+ "card": [
+  "Aynı zarflardan biri dilekçeydi.",
+  "Öğlen yoktu. Dilekçeyi kim aldı?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey sabah masasına oğlunun düğün davetiyelerini koydu; hepsi aynı krem zarfta, üstleri henüz yazılmamış. Necmi girdi, kapıyı kapattı: \"Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz.\" Dilekçenin zarfı da davetiyelerle aynı krem zarftı; davetiye zarflarını kırtasiyeden Necmi almıştı. Necmi utandı, zarfı destenin ortasına sıkıştırıp çıktı. Bunu Hikmet Bey'den başka gören olmadı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı İsmet, Defne ve Necmi girip çıktı. Hikmet Bey döndüğünde zarfların hepsi kapalıydı. Tek tek açtı: hepsi davetiye, dilekçe yok. Hikmet Bey: \"Biri Necmi'nin gitmesini istemiyor.\"\n\nDilekçeyi kim aldı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Gel Necmi! Aldığın davetiye zarfları çok şık olmuş."
+   },
+   {
+    "id": "n0",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1.5,
+    "text": "Necmi, öğlene kadar toplantıdayım; sonra konuşuruz.",
+    "tts": "Necmi, öğlene kadar toplantıdayım, sonra konuşuruz."
+   },
+   {
+    "id": "i1",
+    "who": "hikmet",
+    "gap": 2.1,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Hikmet Bey yok; çayını masasına bırakayım.",
+    "tts": "Hikmet Bey yok, çayını masasına bırakayım.",
+    "not": "İsmet (yan karakter, 108/109'daki ile aynı): sahnede who = b104_ismet; ses Ahmet +24 Hz, +4% (son işlem yok)"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.78,
+    "text": "Bu dosyayı da masasına bırakayım."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 1.53,
+    "text": "Gözlüğümü burada mı unuttum acaba?"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 2.6,
+    "text": "Hepsi davetiye. Dilekçe yok!"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Biri Necmi'nin gitmesini istemiyor. Ama dilekçeyi kim aldı?",
+    "tts": "Biri Necminin gitmesini istemiyor. Ama dilekçeyi kim aldı?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Dilekçeyi Necmi'nin kendisi aldı.",
+    "tts": "Buldum! Dilekçeyi Necminin kendisi aldı."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Aynı zarfların hangisi olduğunu yalnız onu koyan bilir. Necmi vazgeçmiş."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu emekliliği hep erteleyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h4>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "@0.8"
+  ],
+  [
+   "swish",
+   "@7.15"
+  ],
+  [
+   "zip",
+   [
+    "@25.46",
+    "@25.76"
+   ]
+  ],
+  [
+   "zip",
+   [
+    "@26.01",
+    "@26.31"
+   ]
+  ],
+  [
+   "zip",
+   [
+    "@27.81",
+    "@28.11"
+   ]
+  ],
+  [
+   "zip",
+   [
+    "@28.41",
+    "@28.71"
+   ]
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "VAZGEÇ",
+  "KENDİSİ ALDI",
+  "GERİ ALDI",
+  "PİŞMAN"
+ ]
+}

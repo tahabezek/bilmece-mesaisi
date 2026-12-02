@@ -1,0 +1,114 @@
+{
+ "id": "111-haftada-bir-gun",
+ "num": 111,
+ "sira": 84,
+ "bpm": 120,
+ "slug": "haftada-bir-gun",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#haftanıngünleri",
+  "#dedektif"
+ ],
+ "card": [
+  "Altı gün yalan, bir gün doğru.",
+  "Elif hangi gün doğru söylüyor?"
+ ],
+ "caption": "Zeka sorusu: Necmi'nin torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"\n\nElif haftanın hangi günü doğruyu söylüyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Benim torunum Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "-2%",
+    "text": "Elif üç gün art arda ofise uğradı ve her gün bize bir şey söyledi."
+   },
+   {
+    "id": "e1",
+    "who": "defne",
+    "gap": 1.2,
+    "rate": "+0%",
+    "pitch": "+40Hz",
+    "text": "Ben perşembe ve cuma günleri yalan söylerim.",
+    "not": "Elif (Necmi'nin torunu, küçük kız; yan karakter): sahnede who = b111_elif; ses Emel +40 Hz, +0% (son işlem yok)"
+   },
+   {
+    "id": "e2",
+    "who": "defne",
+    "gap": 2.4,
+    "rate": "+0%",
+    "pitch": "+40Hz",
+    "text": "Bugün günlerden salı, çarşamba ya da pazar.",
+    "not": "Elif, ikinci gün"
+   },
+   {
+    "id": "e3",
+    "who": "defne",
+    "gap": 2.4,
+    "rate": "+0%",
+    "pitch": "+40Hz",
+    "text": "Ben pazartesi ve cumartesi günleri yalan söylerim.",
+    "not": "Elif, üçüncü gün"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Üç gün, üç söz. Elif haftanın hangi günü doğruyu söylüyor?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Hiçbirinde doğruyu söylemeseydi birinci ile üçüncü söz çelişirdi."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Günler çarşamba, perşembe ve cuma; doğru gün cuma.",
+    "tts": "Günler çarşamba, perşembe ve cuma, doğru gün cuma."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu yaramaz bir torunu olana gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "CUMA GÜNÜ DOĞRU",
+  "DOĞRU GÜN CUMA",
+  "ÇARŞAMBA VE PERŞEMBE"
+ ]
+}

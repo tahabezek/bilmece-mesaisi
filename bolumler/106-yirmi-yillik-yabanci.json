@@ -1,0 +1,123 @@
+{
+ "id": "106-yirmi-yillik-yabanci",
+ "num": 106,
+ "sira": 81,
+ "bpm": 120,
+ "slug": "yirmi-yillik-yabanci",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#düğün",
+  "#dedektif"
+ ],
+ "card": [
+  "İki adam birbirini tanıyor.",
+  "Ama nereden, ikisi de bilmiyor."
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"\n\nHikmet Bey bu adamı nereden tanıyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Defne, şu yan masadaki adamı ben tanıyorum."
+   },
+   {
+    "id": "d0",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Kim o, Hikmet Bey?"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "İşte onu çıkaramıyorum. Gidip bir bakayım."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 1.5,
+    "text": "Kusura bakmayın, biz sizinle tanışıyor muyuz?"
+   },
+   {
+    "id": "a1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+2%",
+    "pitch": "-22Hz",
+    "text": "Bu gözleri bir yerden tanıyorum ama çıkaramadım.",
+    "not": "Yan masadaki adam (yan karakter): sahnede who = b106_adam; ses yalnız edge-tts Ahmet, -22 Hz, +2% (son işlem yok)"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.6,
+    "text": "İkisi yirmi yıldır, haftanın beş günü, sabah yarım saat, akşam yarım saat, birbirinden bir metre uzakta bulunuyor.",
+    "not": "Anlatıcı (Defne'nin sesi, kuyruksuz balon, ağız oynamaz)"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 5.0,
+    "text": "Hay Allah, tabii ya! Nasıl da çıkaramadım?"
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.5,
+    "text": "Hikmet Bey, bu adamı nereden tanıyorsunuz?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Adam, Hikmet Bey'in servis şoförü.",
+    "tts": "Buldum! Adam, Hikmet Beyin servis şoförü."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Hikmet Bey yirmi yıldır onu arkadan görüyor; adam da onu yalnız dikiz aynasından."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu her sabah serviste uyuyan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "d2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "SERVİS",
+  "ŞOFÖR",
+  "OTOBÜS",
+  "AYNA",
+  "DİREKSİYON",
+  "ENSE"
+ ]
+}

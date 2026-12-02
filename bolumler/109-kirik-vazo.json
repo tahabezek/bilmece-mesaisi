@@ -1,0 +1,130 @@
+{
+ "id": "109-kirik-vazo",
+ "num": 109,
+ "sira": 80,
+ "bpm": 120,
+ "slug": "kirik-vazo",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#vazo",
+  "#dedektif"
+ ],
+ "card": [
+  "Dededen kalma vazoyu kim kırdı?",
+  "Dört ifadeden yalnız biri doğru."
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey'in dedesinden kalan vazo sabah kırık bulundu. Gece binada yalnız dört kişi vardı: İsmet, Gülten Abla, Rıfat ve Cemal. İsmet: \"Vazoyu kıran ben değilim.\" Gülten Abla: \"Rıfat kırdı; gece onu gördüm.\" Cemal: \"Hayır, kıran Gülten Abla'nın kendisi.\" Rıfat: \"Gülten Abla koca bir yalancı!\" Hikmet Bey: \"Dördünden yalnız biri doğru söylüyor.\"\n\nVazoyu kim kırdı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Dedemden kalan vazoyu kim kırdı? Akşam sağlamdı, sabah paramparça!"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Gece binada yalnız dört kişi vardı: İsmet, Gülten Abla, Rıfat ve Cemal."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Hepsi burada. Teker teker anlatın bakalım, gece ne oldu?"
+   },
+   {
+    "id": "i1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Vazoyu kıran ben değilim.",
+    "not": "İsmet (yan karakter, 108'deki ile aynı): sahnede who = b109_ismet; ses Ahmet +24 Hz, +4%"
+   },
+   {
+    "id": "g1",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+0%",
+    "pitch": "-12Hz",
+    "text": "Rıfat kırdı; gece onu gördüm.",
+    "tts": "Rıfat kırdı, gece onu gördüm.",
+    "not": "Gülten Abla (yan karakter): sahnede who = b109_gulten; ses Emel -12 Hz, +0%"
+   },
+   {
+    "id": "c1",
+    "who": "hikmet",
+    "gap": 0.7,
+    "rate": "-2%",
+    "pitch": "-22Hz",
+    "text": "Hayır, kıran Gülten Abla'nın kendisi.",
+    "tts": "Hayır, kıran Gülten Ablanın kendisi.",
+    "not": "Cemal (yan karakter): sahnede who = b109_cemal; ses Ahmet -22 Hz, -2%"
+   },
+   {
+    "id": "r1",
+    "who": "hikmet",
+    "gap": 0.7,
+    "rate": "+3%",
+    "pitch": "+12Hz",
+    "text": "Gülten Abla koca bir yalancı!",
+    "not": "Rıfat (yan karakter): sahnede who = b109_rifat; ses Ahmet +12 Hz, +3%"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Dördünden yalnız biri doğru söylüyor."
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Gülten Abla ile Rıfat'tan biri mutlaka doğru söylüyor.",
+    "tts": "Buldum! Gülten Abla ile Rıfattan biri mutlaka doğru söylüyor."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Demek İsmet de yalan söylüyor; vazoyu o kırmış.",
+    "tts": "Demek İsmet de yalan söylüyor, vazoyu o kırmış."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu masum yüzlü birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "İSMET KIRDI",
+  "ÇAYCI"
+ ]
+}

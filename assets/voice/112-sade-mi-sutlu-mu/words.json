@@ -1,0 +1,503 @@
+{
+ "i1": {
+  "key": "41ef02eb8caa",
+  "trimmed": "41ef02eb8caa",
+  "wkey": "41ef02eb8caa",
+  "heard": "Her molada üç kahve, kimi sade, kimi sütlü. Karıştırmaktan bıktım.",
+  "words": [
+   {
+    "w": "Her",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "molada",
+    "t0": 0.22,
+    "t1": 0.6
+   },
+   {
+    "w": "üç",
+    "t0": 0.6,
+    "t1": 0.82
+   },
+   {
+    "w": "kahve,",
+    "t0": 0.82,
+    "t1": 1.28
+   },
+   {
+    "w": "kimi",
+    "t0": 1.42,
+    "t1": 1.68
+   },
+   {
+    "w": "sade,",
+    "t0": 1.68,
+    "t1": 2.06
+   },
+   {
+    "w": "kimi",
+    "t0": 2.28,
+    "t1": 2.5
+   },
+   {
+    "w": "sütlü.",
+    "t0": 2.5,
+    "t1": 2.86
+   },
+   {
+    "w": "Karıştırmaktan",
+    "t0": 3.5,
+    "t1": 4.04
+   },
+   {
+    "w": "bıktım!",
+    "t0": 4.04,
+    "t1": 4.4
+   }
+  ],
+  "dur": 4.528
+ },
+ "h1": {
+  "key": "9fd8f1db8b4d",
+  "trimmed": "9fd8f1db8b4d",
+  "wkey": "9fd8f1db8b4d",
+  "heard": "Üzülme İsmet, her birimiz sana bir kural söyleyelim.",
+  "words": [
+   {
+    "w": "Üzülme",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "İsmet,",
+    "t0": 0.48,
+    "t1": 0.94
+   },
+   {
+    "w": "her",
+    "t0": 0.94,
+    "t1": 1.38
+   },
+   {
+    "w": "birimiz",
+    "t0": 1.38,
+    "t1": 1.74
+   },
+   {
+    "w": "sana",
+    "t0": 1.74,
+    "t1": 2.02
+   },
+   {
+    "w": "bir",
+    "t0": 2.02,
+    "t1": 2.28
+   },
+   {
+    "w": "kural",
+    "t0": 2.28,
+    "t1": 2.64
+   },
+   {
+    "w": "söyleyelim.",
+    "t0": 2.64,
+    "t1": 3.2
+   }
+  ],
+  "dur": 3.34
+ },
+ "n1": {
+  "key": "0a625934bc92",
+  "trimmed": "0a625934bc92",
+  "wkey": "0a625934bc92",
+  "heard": "Ben sade içersen, Hikmet Bey 'le Defne ikisi de aynı kahveyi içer.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "sade",
+    "t0": 0.32,
+    "t1": 0.74
+   },
+   {
+    "w": "içersem,",
+    "t0": 0.74,
+    "t1": 1.62
+   },
+   {
+    "w": "Hikmet",
+    "t0": 1.72,
+    "t1": 2.1
+   },
+   {
+    "w": "Beyle",
+    "t0": 2.1,
+    "t1": 2.42
+   },
+   {
+    "w": "Defne",
+    "t0": 2.42,
+    "t1": 2.8
+   },
+   {
+    "w": "ikisi",
+    "t0": 2.8,
+    "t1": 3.2
+   },
+   {
+    "w": "de",
+    "t0": 3.2,
+    "t1": 3.4
+   },
+   {
+    "w": "aynı",
+    "t0": 3.4,
+    "t1": 3.72
+   },
+   {
+    "w": "kahveyi",
+    "t0": 3.72,
+    "t1": 4.3
+   },
+   {
+    "w": "içer.",
+    "t0": 4.3,
+    "t1": 4.5
+   }
+  ],
+  "dur": 4.73
+ },
+ "h2": {
+  "key": "fad2cffd81eb",
+  "trimmed": "fad2cffd81eb",
+  "wkey": "fad2cffd81eb",
+  "heard": "Ben sütlü içersem, Defne ile Necmi ikisi de aynı kahveyi içer.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "sütlü",
+    "t0": 0.3,
+    "t1": 0.7
+   },
+   {
+    "w": "içersem,",
+    "t0": 0.7,
+    "t1": 1.3
+   },
+   {
+    "w": "Defne",
+    "t0": 1.5,
+    "t1": 1.96
+   },
+   {
+    "w": "ile",
+    "t0": 1.96,
+    "t1": 2.14
+   },
+   {
+    "w": "Necmi",
+    "t0": 2.14,
+    "t1": 2.64
+   },
+   {
+    "w": "ikisi",
+    "t0": 2.64,
+    "t1": 3.0
+   },
+   {
+    "w": "de",
+    "t0": 3.0,
+    "t1": 3.16
+   },
+   {
+    "w": "aynı",
+    "t0": 3.16,
+    "t1": 3.52
+   },
+   {
+    "w": "kahveyi",
+    "t0": 3.52,
+    "t1": 4.1
+   },
+   {
+    "w": "içer.",
+    "t0": 4.1,
+    "t1": 4.26
+   }
+  ],
+  "dur": 4.47
+ },
+ "d1": {
+  "key": "ec2d2b68b1cc",
+  "trimmed": "ec2d2b68b1cc",
+  "wkey": "ec2d2b68b1cc",
+  "heard": "Ben sade içersem, Necmi ile Hikmet Bey'den biri sade, öbürü sütlü içer.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "sade",
+    "t0": 0.22,
+    "t1": 0.56
+   },
+   {
+    "w": "içersem,",
+    "t0": 0.56,
+    "t1": 1.08
+   },
+   {
+    "w": "Necmi",
+    "t0": 1.28,
+    "t1": 1.72
+   },
+   {
+    "w": "ile",
+    "t0": 1.72,
+    "t1": 1.86
+   },
+   {
+    "w": "Hikmet",
+    "t0": 1.86,
+    "t1": 2.18
+   },
+   {
+    "w": "Beyden",
+    "t0": 2.18,
+    "t1": 2.6
+   },
+   {
+    "w": "biri",
+    "t0": 2.6,
+    "t1": 2.74
+   },
+   {
+    "w": "sade,",
+    "t0": 2.74,
+    "t1": 3.2
+   },
+   {
+    "w": "öbürü",
+    "t0": 3.38,
+    "t1": 3.66
+   },
+   {
+    "w": "sütlü",
+    "t0": 3.66,
+    "t1": 3.96
+   },
+   {
+    "w": "içer.",
+    "t0": 3.96,
+    "t1": 4.14
+   }
+  ],
+  "dur": 4.4
+ },
+ "i2": {
+  "key": "ae26676ed83e",
+  "trimmed": "ae26676ed83e",
+  "wkey": "ae26676ed83e",
+  "heard": "Bu üçünden biri her molada hep aynı kahveyi içiyor. Ama hangisi neyi?",
+  "words": [
+   {
+    "w": "Bu",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "üçünden",
+    "t0": 0.22,
+    "t1": 0.64
+   },
+   {
+    "w": "biri",
+    "t0": 0.64,
+    "t1": 0.88
+   },
+   {
+    "w": "her",
+    "t0": 0.88,
+    "t1": 1.18
+   },
+   {
+    "w": "molada",
+    "t0": 1.18,
+    "t1": 1.56
+   },
+   {
+    "w": "hep",
+    "t0": 1.56,
+    "t1": 1.8
+   },
+   {
+    "w": "aynı",
+    "t0": 1.8,
+    "t1": 2.06
+   },
+   {
+    "w": "kahveyi",
+    "t0": 2.06,
+    "t1": 2.54
+   },
+   {
+    "w": "içiyor.",
+    "t0": 2.54,
+    "t1": 2.9
+   },
+   {
+    "w": "Ama",
+    "t0": 2.9,
+    "t1": 3.4
+   },
+   {
+    "w": "hangisi,",
+    "t0": 3.4,
+    "t1": 4.0
+   },
+   {
+    "w": "neyi?",
+    "t0": 4.0,
+    "t1": 4.52
+   }
+  ],
+  "dur": 4.688
+ },
+ "d3": {
+  "key": "afe3fc3c41b9",
+  "trimmed": "afe3fc3c41b9",
+  "wkey": "afe3fc3c41b9",
+  "heard": "Buldum, Necmi Sade içseydi kurallar birbirini tutmazdı.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Necmi",
+    "t0": 0.74,
+    "t1": 1.06
+   },
+   {
+    "w": "sade",
+    "t0": 1.06,
+    "t1": 1.38
+   },
+   {
+    "w": "içseydi",
+    "t0": 1.38,
+    "t1": 1.84
+   },
+   {
+    "w": "kurallar",
+    "t0": 1.84,
+    "t1": 2.3
+   },
+   {
+    "w": "birbirini",
+    "t0": 2.3,
+    "t1": 2.7
+   },
+   {
+    "w": "tutmazdı.",
+    "t0": 2.7,
+    "t1": 3.22
+   }
+  ],
+  "dur": 3.319
+ },
+ "d4": {
+  "key": "9c35b8d8210b",
+  "trimmed": "9c35b8d8210b",
+  "wkey": "9c35b8d8210b",
+  "heard": "Demek Necmi her mola da sütlü içiyor.",
+  "words": [
+   {
+    "w": "Demek",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "Necmi",
+    "t0": 0.32,
+    "t1": 0.66
+   },
+   {
+    "w": "her",
+    "t0": 0.66,
+    "t1": 0.86
+   },
+   {
+    "w": "molada",
+    "t0": 0.86,
+    "t1": 1.08
+   },
+   {
+    "w": "sütlü",
+    "t0": 1.2,
+    "t1": 1.5
+   },
+   {
+    "w": "içiyor.",
+    "t0": 1.5,
+    "t1": 1.78
+   }
+  ],
+  "dur": 1.95
+ },
+ "d6": {
+  "key": "2833a00d8adf",
+  "trimmed": "2833a00d8adf",
+  "wkey": "2833a00d8adf",
+  "heard": "Bunu kahvesini hep aynı içen birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "kahvesini",
+    "t0": 0.2,
+    "t1": 0.8
+   },
+   {
+    "w": "hep",
+    "t0": 0.8,
+    "t1": 1.0
+   },
+   {
+    "w": "aynı",
+    "t0": 1.0,
+    "t1": 1.28
+   },
+   {
+    "w": "içen",
+    "t0": 1.28,
+    "t1": 1.56
+   },
+   {
+    "w": "birine",
+    "t0": 1.56,
+    "t1": 1.84
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.84,
+    "t1": 2.2
+   }
+  ],
+  "dur": 2.36
+ }
+}
