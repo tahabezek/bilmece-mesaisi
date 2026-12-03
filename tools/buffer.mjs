@@ -59,7 +59,7 @@ export async function createReel({ channelId, text, videoUrl, dueAtISO, thumbnai
       needsApproval: false, source: 'bilmece-mesaisi',
       // thumbnailOffset 0 gönderilirse Instagram 'media' hatası veriyor (2026-11-04, iki kez): 0 ise hiç gönderme, Buffer varsayılanı kullanır
       assets: [{ video: { url: videoUrl, metadata: thumbnailOffsetMs > 0 ? { thumbnailOffset: thumbnailOffsetMs } : undefined } }],
-      metadata: { instagram: { type: 'reel', shouldShareToFeed: shareToFeed } },
+      metadata: { instagram: { type: 'reel', shouldShareToFeed: shareToFeed, isAiGenerated: true } },   // 3 Ara 2026 kullanıcı: "yapay zekâyla oluşturuldu" etiketi
     } }, { timeoutMs: 120000 });
   if (d.createPost.message) throw new Error('createPost: ' + d.createPost.message);
   return d.createPost.post;
@@ -67,7 +67,7 @@ export async function createReel({ channelId, text, videoUrl, dueAtISO, thumbnai
 
 // YouTube Shorts: aynı video, başlık + açıklama; Instagram gönderisiyle aynı dakikaya planlanır
 export function youtubeMeta(cfgYt, title) {
-  return { youtube: { title: title.slice(0, 100), categoryId: cfgYt.categoryId, privacy: cfgYt.privacy, madeForKids: cfgYt.madeForKids, notifySubscribers: cfgYt.notifySubscribers, embeddable: true } };
+  return { youtube: { isAiGenerated: true, title: title.slice(0, 100), categoryId: cfgYt.categoryId, privacy: cfgYt.privacy, madeForKids: cfgYt.madeForKids, notifySubscribers: cfgYt.notifySubscribers, embeddable: true } };
 }
 export async function createShort({ cfgYt, title, text, videoUrl, dueAtISO }) {
   const d = await gql(`mutation($in: CreatePostInput!) { createPost(input: $in) {
