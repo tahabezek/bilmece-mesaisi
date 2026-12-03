@@ -1063,16 +1063,19 @@
     "2026-12-03T18:00Z": {
       "episode": "098-tipatip",
       "media": "v/098-tipatip-d6c440eb.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-02T17:36:05.207Z",
       "postId": "6b1057394eac4bd15151a5ea",
       "dueAt": "2026-12-03T18:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b108ea1bc4bf87df5d78df0",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T18:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-03T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/ItCQEhpeRVI"
+      },
+      "sentAt": "2026-12-03T18:06:35.359Z",
+      "link": "https://www.instagram.com/reel/Dgfu5aZgSed/"
     },
     "2026-12-04T09:30Z": {
       "episode": "100-eski-yil",
@@ -1100,6 +1103,19 @@
         "postId": "6b108ea4625246225f329e1e",
         "status": "scheduled",
         "dueAt": "2026-12-04T18:00:00.000Z"
+      }
+    },
+    "2026-12-05T18:00Z": {
+      "episode": "103-duran-saat",
+      "media": "v/103-duran-saat-f8b32a8a.mp4",
+      "status": "scheduled",
+      "at": "2026-12-03T18:49:50.673Z",
+      "postId": "6b11b9d5f0936f6ae694dfd6",
+      "dueAt": "2026-12-05T18:00:00.000Z",
+      "yt": {
+        "postId": "6b11b9d64689bb56a2cd9180",
+        "status": "scheduled",
+        "dueAt": "2026-12-05T18:00:00.000Z"
       }
     }
   }
