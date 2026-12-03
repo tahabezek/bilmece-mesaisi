@@ -1018,16 +1018,19 @@
     "2026-12-03T09:30Z": {
       "episode": "093-amca-dayi",
       "media": "v/093-amca-dayi-f9417a35.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-01T17:53:43.799Z",
       "postId": "6b0f09dabeceb189cf7ec5ff",
       "dueAt": "2026-12-03T09:30:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b0f7eaca547c92df8323dbd",
-        "status": "scheduled",
-        "dueAt": "2026-12-03T09:30:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-03T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/QKhM_a8raOE"
+      },
+      "sentAt": "2026-12-03T09:32:01.644Z",
+      "link": "https://www.instagram.com/reel/Dge0BMShgmE/"
     },
     "2026-12-03T18:00Z#elendi": {
       "episode": "072-dama",
