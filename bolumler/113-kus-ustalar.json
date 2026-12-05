@@ -1,0 +1,173 @@
+{
+ "id": "113-kus-ustalar",
+ "num": 113,
+ "sira": 86,
+ "bpm": 120,
+ "slug": "kus-ustalar",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#dama",
+  "#kahvehane"
+ ],
+ "card": [
+  "Dama bilmeyen çaycı iki ustaya",
+  "birden nasıl yenilmedi?"
+ ],
+ "caption": "Zeka sorusu: Mahallenin iki dama ustası, Hikmet Bey ile karşı dükkânın sahibi Hüsnü Usta yıllardır küs; aynı masaya oturmuyorlar. Dama bilmeyen çaycı İsmet aynı akşam ikisine birden meydan okuyor: \"İkinize birden yenilirsem bir ay çaylar benden.\" Hikmet Bey içeride, Hüsnü Usta bahçede oynuyor; birbirlerini görmüyorlar. İsmet tepsiyle iki masa arasında gidip geliyor. Bahçede ilk hamleyi Hüsnü Usta'ya bırakıyor, içeride kendisi başlıyor. Gece bitiyor; İsmet tek çay ısmarlamıyor.\n\nDama bilmeyen İsmet nasıl yenilmedi?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "i1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Hikmet Bey, Hüsnü Usta! Dama bilmem ama ikinize birden meydan okuyorum.",
+    "not": "İsmet (yan karakter, 108/109/112'deki ile aynı): sahnede who = b113_ismet; ses Ahmet +24 Hz, +4% (son işlem yok)"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Ben Hüsnü'yle aynı masaya oturmam!",
+    "tts": "Ben Hüsnüyle aynı masaya oturmam!"
+   },
+   {
+    "id": "u1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "-2%",
+    "pitch": "-18Hz",
+    "text": "Ben de onunla oturmam!",
+    "not": "Hüsnü Usta (yan karakter): sahnede who = b113_husnu; ses Ahmet -18 Hz, -2%"
+   },
+   {
+    "id": "i2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Biriniz içeride, öbürünüz bahçede oynar. Ben ikinize birden yenilirsem, bir ay çaylar benden!",
+    "not": "İsmet",
+    "tts": "Biriniz içeride, öbürünüz bahçede oynar. Ben ikinize birden yenilirsem... bir ay çaylar benden!"
+   },
+   {
+    "id": "i3",
+    "who": "hikmet",
+    "gap": 1.1,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Buyur usta, ilk hamle senin.",
+    "not": "İsmet, bahçede Hüsnü Usta'ya"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1.5,
+    "text": "Hadi bakalım İsmet, göster marifetini!",
+    "tts": "Hadi bakalım İsmet, göster marifetini!"
+   },
+   {
+    "id": "i4",
+    "who": "hikmet",
+    "gap": 3,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "İyi geceler ustalar! Bu ay çaylar yine sizden.",
+    "not": "İsmet, gece yarısı"
+   },
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Dama bilmeyen İsmet nasıl yenilmedi?"
+   },
+   {
+    "id": "d3",
+    "who": "necmi",
+    "gap": 10.3,
+    "text": "Buldum! Ustalar aslında birbirleriyle oynadı."
+   },
+   {
+    "id": "d4",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "İsmet bahçedeki hamleyi içeride oynadı, içerinin cevabını bahçeye götürdü."
+   },
+   {
+    "id": "d6",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Bunu küs iki arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "n1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "@0.3"
+  ],
+  [
+   "knock",
+   "i3-0.2"
+  ],
+  [
+   "knock",
+   "i3>+0.62"
+  ],
+  [
+   "knock",
+   "h2-0.36"
+  ],
+  [
+   "knock",
+   "h2:4+0.52"
+  ],
+  [
+   "swish",
+   "h2:4+1.3"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "AYNI HAMLE",
+  "HAMLEYİ TAŞI",
+  "TAŞIDI",
+  "KOPYALA",
+  "BİRBİRLERİYLE OYNADI",
+  "BİRBİRİYLE OYNA",
+  "AYNA"
+ ],
+ "cevapsiz": {
+  "kesim": 42.144,
+  "kart": 54.022,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "9fecfe09",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

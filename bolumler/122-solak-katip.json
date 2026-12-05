@@ -1,0 +1,137 @@
+{
+ "id": "122-solak-katip",
+ "num": 122,
+ "sira": 95,
+ "bpm": 120,
+ "slug": "solak-katip",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#solak",
+  "#nostalji"
+ ],
+ "card": [
+  "İki solak kalemi aynı tutuyor.",
+  "Neden yalnız birinin eli temiz?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: 1920'de on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.\n\nDedenin eli neden hiç mürekkebe bulanmıyordu?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Dedem de benim gibi solaktı, ama eli hiç mürekkebe bulanmazdı.",
+    "not": "Hikmet dede, bugün, çalışma odasında torunu Ada'ya anlatır; sol elinde dolma kalem, el kenarı lacivert"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bin dokuz yüz yirmide on yaşındaydı; okulda kamış kalem ve mürekkeple yazardı.",
+    "tts": "Bin dokuz yüz yirmide on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı.",
+    "not": "Anlatıcı (geri dönüş, 1920 mektep): balon kuyruksuz, kimsenin ağzı oynamaz"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 1.1,
+    "text": "Ben yetmişlerde dolma kalemle yazardım; her gün elimin kenarı lacivert olurdu.",
+    "tts": "Ben yetmişlerde dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
+    "not": "Anlatıcı (geri dönüş, 1970'ler sınıf): küçük Hikmet sırada yazar; ağzı oynamaz"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.8,
+    "text": "İkimiz de kalemi aynı biçimde tutardık; mürekkeplerimiz de aynı çabuklukta kururdu.",
+    "tts": "İkimiz de kalemi aynı biçimde tutardık, mürekkeplerimiz de aynı çabuklukta kururdu.",
+    "not": "Hikmet dede, bugün; kalemi tutuşunu gösterir"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Dede, peki dedenin eli hiç mürekkebe neden bulanmıyordu?",
+    "not": "Ada (torun, 9 yaşında; 117/119'daki kart): sahnede who = b122_ada; ses Emel +28 Hz, +2% (son işlem yok)",
+    "tts": "Dede, peki dedenin eli hiç mürekkebe neden bulanmıyordu?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Buldum! Senin deden sağdan sola yazıyordu.",
+    "not": "Ada (arşiv, kesilir)"
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Sol eli boş kâğıda doğru gidiyor, ıslak satıra hiç değmiyordu.",
+    "tts": "Sol eli boş kağıda doğru gidiyor, ıslak satıra hiç değmiyordu.",
+    "not": "arşiv"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Bunu solak bir arkadaşına gönder.",
+    "not": "arşiv"
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "a1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "SAĞDAN",
+  "SOLDAN SAĞA",
+  "ESKİ HARF",
+  "ESKİ YAZI",
+  "OSMANLICA",
+  "HARF DEVRİMİ",
+  "HARF İNKILABI",
+  "1928",
+  "ARAP",
+  "ELİFBA",
+  "KURUTMA"
+ ],
+ "cevapsiz": {
+  "kesim": 35.43,
+  "kart": 45.148,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "608216da",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: ajan içi bağımsız göz (sızıntı yok) + koordinatör temas kâğıdı; yazı/yön hiçbir karede yok"
+ }
+}

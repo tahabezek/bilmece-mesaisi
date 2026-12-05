@@ -134,5 +134,16 @@
   "YANSIMA",
   "SAĞ",
   "SOL"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 39.754,
+  "kart": 50.182,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "f7efac44",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

@@ -1,0 +1,153 @@
+{
+ "id": "119-yarik-degnek",
+ "num": 119,
+ "sira": 92,
+ "bpm": 120,
+ "slug": "yarik-degnek",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#koyhayati",
+  "#ekmek"
+ ],
+ "card": [
+  "Okuma yazma yok, şahit de yok.",
+  "Veresiye kavgası nasıl bitti?"
+ ],
+ "caption": "Zeka sorusu: Hikmet dedenin köyünde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi. Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. Her ay sonu aynı kavga: Rıza \"Sen eksik sayarsın\" der, Musa \"Sen fazla sayarsın\" derdi. İkisi ayrı ayrı çentik tutsa ay sonunda yine iki ayrı sayı çıkardı; ortada güvendikleri kimse de yoktu. Sonunda bir değnek ve bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.\n\nBir değnek ve bir çakıyla nasıl?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Bizim köyde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi.",
+    "not": "Hikmet dede, bugün, evin önünde torunu Ada'ya anlatır; elinde köy ekmeği"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi.",
+    "not": "Anlatıcı (geri dönüş, köy fırını, sabah): balon kuyruksuz, kimsenin ağzı oynamaz"
+   },
+   {
+    "id": "r1",
+    "who": "hikmet",
+    "gap": 0.9,
+    "rate": "+3%",
+    "pitch": "+14Hz",
+    "text": "Otuz ekmek aldın Musa! Sen eksik sayarsın.",
+    "not": "Fırıncı Rıza (yan karakter): sahnede who = b119_riza; ses Ahmet +14 Hz, +3% (son işlem yok)"
+   },
+   {
+    "id": "m1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "-2%",
+    "pitch": "-26Hz",
+    "text": "Yirmi yedi aldım Rıza! Sen fazla sayarsın.",
+    "not": "Çoban Musa (yan karakter): sahnede who = b119_musa; ses Ahmet -26 Hz, -2% (son işlem yok)"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Ayrı ayrı çentik tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu.",
+    "tts": "Ayrı ayrı çentik tutsalar iki sayı çıkacaktı, ikisinin de güvendiği kimse yoktu.",
+    "not": "Anlatıcı (geri dönüş): Rıza ile Musa sırt sırta, ikisi de parmakla sayıyor"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bir değnek ve bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.",
+    "not": "Hikmet dede, bugün; elinde tek, bütün, yontulmamış bir değnek ve kapalı çakı"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Dede, bir değnek ve bir çakıyla nasıl?",
+    "not": "Ada (torun, 9 yaşında; 117'deki kart): sahnede who = b119_ada; ses Emel +28 Hz, +2% (son işlem yok)"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Buldum! Değneği boyuna ikiye yardılar.",
+    "not": "Ada (arşiv, kesilir)"
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Her sabah iki yarıya tek çentik attılar; biri gizlice çentik eklese eşi tutmazdı.",
+    "tts": "Her sabah iki yarıya tek çentik attılar, biri gizlice çentik eklese eşi tutmazdı.",
+    "not": "arşiv"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Bunu veresiye defteri tutan birine gönder.",
+    "not": "arşiv"
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "a1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "YARD",
+  "YARMA",
+  "YARMIŞ",
+  "İKİYE",
+  "İKİ PARÇA",
+  "YARI",
+  "BİRLEŞTİR",
+  "BOYUNA",
+  "YAN YANA",
+  "ÇETELE",
+  "TEK ÇENTİK",
+  "EŞİ"
+ ],
+ "cevapsiz": {
+  "kesim": 40.306,
+  "kart": 51.444,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "60502635",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

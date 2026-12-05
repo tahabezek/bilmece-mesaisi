@@ -1,0 +1,140 @@
+{
+ "id": "114-kapi-deligi",
+ "num": 114,
+ "sira": 87,
+ "bpm": 120,
+ "slug": "kapi-deligi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#dedektif",
+  "#bilezik",
+  "#kapıcı"
+ ],
+ "card": [
+  "Bilezik kayıp, kapı zorlanmamış.",
+  "Kim aldı? Hikmet nereden anladı?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey'in yaşlı annesi bütün gün evde yoktu. Akşam döndüğünde komodinin üstündeki altın bileziği yerinde değildi; kapı zorlanmamıştı. Evin anahtarı yalnız iki kişide vardı: borçları herkesçe bilinen yeğen Tolga'da ve çiçekleri sulayan kapıcı Hasan'da. Tolga o gün hiç uğramadığını söyledi. Kapıcı Hasan: \"Üçte faturayı getirdim, zile bastım, açan olmadı. Sonra kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.\" Hikmet Bey bileziği kimin aldığını o an anladı.\n\nBileziği kim aldı, Hikmet Bey nereden anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Annemin altın bileziği komodinin üstünden kaybolmuş!"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "-6%",
+    "pitch": "-18Hz",
+    "text": "Oğlum, bütün gün teyzendeydim. Kapı da zorlanmamış.",
+    "not": "Anne (yan karakter, Hikmet Bey'in annesi): sahnede who = b114_anne; ses Emel -18 Hz, -6% (son işlem yok)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Evin anahtarı yalnız iki kişide var: Tolga'da ve kapıcı Hasan'da.",
+    "tts": "Evin anahtarı yalnız iki kişide var: Tolgada ve kapıcı Hasanda."
+   },
+   {
+    "id": "t1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+4%",
+    "pitch": "+18Hz",
+    "text": "Ben bugün hiç uğramadım amca! Borcum var diye hırsız mı oldum?",
+    "not": "Tolga (yan karakter, yeğen): sahnede who = b114_tolga; ses Ahmet +18 Hz, +4%"
+   },
+   {
+    "id": "s1",
+    "who": "hikmet",
+    "gap": 0.5,
+    "rate": "+2%",
+    "pitch": "-12Hz",
+    "text": "Üçte faturayı getirdim, zile bastım, açan olmadı.",
+    "not": "Kapıcı Hasan (yan karakter): sahnede who = b114_hasan; ses Ahmet -12 Hz, +2%"
+   },
+   {
+    "id": "s2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "+2%",
+    "pitch": "-12Hz",
+    "text": "Sonra kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.",
+    "not": "Kapıcı Hasan",
+    "tts": "Sonra, kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Bileziği kimin aldığını şimdi anladım."
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Bileziği Hasan aldı."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Kapı deliğinden dışarıdan bakan içeriyi göremez; salonu ancak içeri giren bilir.",
+    "tts": "Kapı deliğinden dışarıdan bakan içeriyi göremez, salonu ancak içeri giren bilir."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu kapıcısına anahtar bırakan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "DIŞARIDAN GÖRÜNMEZ",
+  "İÇERİDEN",
+  "IŞIK",
+  "İÇERİ GİRMİŞ",
+  "İÇERİ GİREN",
+  "YALNIZ DIŞARIYI",
+  "HASAN ALDI",
+  "KAPICI ALDI"
+ ],
+ "cevapsiz": {
+  "kesim": 38.656,
+  "kart": 49.744,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "4269674a",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: bağımsız göz UYGUN; saat/ağız, ara duvar, sulama kabı, sayaçta fatura düzeltildi; i2 ve s2 sesi yeniden üretildi (whisper doğru)"
+ }
+}

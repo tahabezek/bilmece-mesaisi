@@ -1,0 +1,144 @@
+{
+ "id": "121-kardes-ziyareti",
+ "num": 121,
+ "sira": 94,
+ "bpm": 120,
+ "slug": "kardes-ziyareti",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#koy",
+  "#kardes"
+ ],
+ "card": [
+  "Kardeşi şehre inip akşam döner.",
+  "Necmi neden köyde kalmak zorunda?"
+ ],
+ "caption": "Zeka sorusu: Necmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı akşam dönebiliyor; Necmi neden köyde en az bir gece kalmak zorunda?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "k1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Kardeşim Yusuf köyde oturur, ben şehirde. İkimizin de arabası yok.",
+    "not": "Necmi ofiste anlatır (ağzı oynar)"
+   },
+   {
+    "id": "k2",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Köy kırk kilometre uzakta. Günde bir kez gidip gelen tek bir minibüs var.",
+    "not": "Anlatıcı: Necmi (ekranda yol; kuyruksuz balon)"
+   },
+   {
+    "id": "k3",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Yol bozuk; taksi girmez, minibüsten başka araç işlemez.",
+    "tts": "Yol bozuk, taksi girmez, minibüsten başka araç işlemez.",
+    "not": "Anlatıcı: taksi asfaltın bittiği yerde durur"
+   },
+   {
+    "id": "k4",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Yusuf şehre iner, işini görür, aynı akşam evine döner.",
+    "not": "Anlatıcı: Yusuf şehirde, sonra köy evine girer"
+   },
+   {
+    "id": "k5",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Ama ben köye her gidişimde, acelem olsa da en az bir gece kalmak zorundayım.",
+    "not": "Anlatıcı: köy evi, gece; Necmi saatine bakar (ağzı kapalı)"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "-6%",
+    "pitch": "-18Hz",
+    "text": "Kal oğlum, yarın gidersin.",
+    "not": "Anne (Necmi ile Yusuf'un annesi): sahnede who = b121_anne; ses Emel -18 Hz, -6% (115'teki nine ayarı, son işlem yok)"
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Kalıyorum anne, zaten kalıyorum!",
+    "not": "Necmi köy evinde annesine (ağzı oynar)"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Kardeşin aynı akşam dönüyor; sen neden hep bir gece kalıyorsun?",
+    "tts": "Kardeşin aynı akşam dönüyor, sen neden hep bir gece kalıyorsun?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Minibüs geceyi köyde geçiriyor."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu köyü uzak bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "GECEYİ KÖYDE",
+  "ŞOFÖR KÖYLÜ",
+  "SABAH KÖYDEN",
+  "AKŞAM VARIYOR",
+  "AKŞAM VARIR",
+  "SON MİNİBÜS",
+  "İLK MİNİBÜS",
+  "SEFER SAATİ",
+  "MİNİBÜS KÖYDE",
+  "KÖYDE YATAR"
+ ],
+ "cevapsiz": {
+  "kesim": 45.406,
+  "kart": 56.372,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "5db751ca",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: bağımsız göz UYGUN; 'kalmak zorunda' şartı söze ve karta eklendi, kesme zamanlaması düzeltildi"
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "115-okuyamayan-nine",
+ "num": 115,
+ "sira": 88,
+ "bpm": 120,
+ "slug": "okuyamayan-nine",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#mektup",
+  "#babaanne"
+ ],
+ "card": [
+  "Okuma bilmeyen nine ağladı.",
+  "Mektup okunmadan nasıl anladı?"
+ ],
+ "caption": "Zeka sorusu: Yıl 1994. Defne'nin babaannesi Zeliha Nine okuma yazma bilmezdi; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu. Nine her mektubu önce öper, zarfını da yastığının altında saklardı. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi.\n\nOkuma bilmeyen nine, mektup okunmadan neyi, nasıl anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Bin dokuz yüz doksan dört. Babaannem okuma yazma bilmezdi."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu.",
+    "tts": "Askerdeki oğlu Yusufun mektuplarını ona komşu kızı Gül okurdu.",
+    "not": "Anlatıcı: bugünkü Defne (geri dönüşte kuyruksuz balon, kimsenin ağzı oynamaz)"
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.5,
+    "text": "Her mektubu önce öper, zarfını yastığının altında saklardı.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "a4",
+    "who": "defne",
+    "gap": 1,
+    "text": "Mart ayında aynı kışladan yine bir zarf geldi.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "a5",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Babaannem zarfı eline alır almaz ağlamaya başladı.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "g1",
+    "who": "defne",
+    "gap": 0.9,
+    "rate": "+10%",
+    "pitch": "+30Hz",
+    "text": "Anneciğim, merak etme, çok iyiyim, ellerinden öperim.",
+    "not": "Gül (komşu kızı, 15 yaşında; mektubu okur): sahnede who = b115_gul; ses Emel +30 Hz, +10% (son işlem yok)"
+   },
+   {
+    "id": "z1",
+    "who": "defne",
+    "gap": 0.55,
+    "rate": "-6%",
+    "pitch": "-18Hz",
+    "text": "Benim Yusuf'um iyi değil kızım, ben bilirim.",
+    "tts": "Benim Yusufum iyi değil kızım, ben bilirim.",
+    "not": "Zeliha Nine (Defne'nin babaannesi): sahnede who = b115_nine; ses Emel -18 Hz, -6% (114'teki anne ayarı, son işlem yok)"
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.8,
+    "text": "Babaannem haklıydı: Yusuf amcamın başı dertteydi.",
+    "tts": "Babaannem haklıydı. Yusuf amcamın başı dertteydi."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Ninen okuma bilmiyordu; mektup okunmadan neyi, nasıl anladı?",
+    "tts": "Ninen okuma bilmiyordu, mektup okunmadan neyi, nasıl anladı?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Zarfın üstündeki yazı başkasınındı."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Nine harfleri okuyamaz ama oğlunun yazısını resim gibi tanırdı."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu askerden mektup yazmış birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "YAZI",
+  "BAŞKASI YAZMIŞ",
+  "BAŞKASININ",
+  "YAZAMAMIŞ",
+  "YAZAMADI",
+  "BAŞKA BİR EL",
+  "ELİ YARALI",
+  "RESİM GİBİ",
+  "TANIDI",
+  "HASTANE"
+ ],
+ "cevapsiz": {
+  "kesim": 43.636,
+  "kart": 54.514,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ed66deb6",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: bağımsız göz UYGUN; nine Mart planında düğme sütunundan çekildi; zarflarda yazı yok"
+ }
+}

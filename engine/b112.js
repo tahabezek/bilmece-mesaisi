@@ -21,13 +21,13 @@ if (!H.CARDS[IS]) {
   H.CARDS[IS] = {
     ...g, key: IS, name: 'İsmet', role: 'çaycı (yan karakter)', seed: 1081,
     head: { w: 0.98, h: 1.0, ear: 0.13 }, neck: 0.06,
-    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#8E3B2E', shade: '#72301F' },
+    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#F4F1EA', shade: '#D8D2C4' },
     arm: { ...g.arm, upper: 0.42, lower: 0.4, w: 0.17, color: '#F4F1EA', shade: '#D8D2C4' },
     leg: { ...g.leg, upper: 0.44, lower: 0.42, color: '#2E2F33', shade: '#222326' },
     shoe: { ...g.shoe, color: '#2A1E17' },
     skin: '#E2AC80', skinShade: '#C99268', hair: '#2A1F1A',
     eyes: { gap: 0.34, w: 0.21, h: 0.26, y: 0.04 },
-    features: ['waistcoat', 'hairSpiky'],
+    features: ['jacket', 'hairSlick', 'mustacheThick'],   // (4 Ara) b104_ismet'e eşlendi: beyaz ceket, papyon, bıyık
   };
 }
 
@@ -241,6 +241,8 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
       const k = S.KAMp.sayac, u = clamp01((t - tm.sayac) / (tm.buldum - tm.sayac));
       Object.assign(cam, { zoom: Math.exp(lerp(Math.log(k[0]), Math.log(k[0] * 1.05), u)), cx: k[1], cy: lerp(k[2], k[2] - 12, u) });
     }
+    // (4 Ara, hareket kapısı) pano planlarında yüz şeridi panonun üstünde dar kalır: bekleyiş boyunca doğrusal itme
+    if (B.sc.pano && ITME[B.sc.id]) { const [z, dx, o] = ITME[B.sc.id]; itme(cam, clamp01(B.sc.lt / (B.sc.t1 - B.sc.t0)), z, dx, o); }
   },
   dunya(K, t, B) { sahne(K, t, S, B); },
   ekran(K, t, B) {
@@ -253,6 +255,15 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   },
 });
 const YA0 = 1240;
+// (4 Ara) Bekleyişte doğrusal itme: plan boyunca zoom ×(1 + z (u − o)); başların üst hizası (ekran y = ay) sabit kalır,
+// yüzler panoya doğru büyür, kartın altına girmez. dx: plan boyunca dünya px yana kayma. o = 0: plan asıl kadrajla başlar;
+// o = 0,5: asıl kadraj planın ortasında; o = 1: plan biraz genişten başlar, asıl kadrajda biter (kenardaki yüz kesilmez).
+// Pano ve sayaç ekran uzayında, kıpırdamaz.
+const ITME = { pn: [0.08, 40], ph: [0.08, 40], pd: [0.08, 40], pi: [0.08, 40], sayac: [0.1, 0, 1] };
+function itme(cam, u, z, dx = 0, o = 0, ax = 540, ay = 540) {
+  const z0 = cam.zoom, z1 = z0 * (1 + z * (u - o)), wx = cam.cx + (ax - 540) / z0, wy = cam.cy + (ay - 960) / z0;
+  cam.zoom = z1; cam.cx = wx - (ax - 540) / z1 + dx * (u - o); cam.cy = wy - (ay - 960) / z1;
+}
 
 // ═══════════════════════════ Dünya ═══════════════════════════
 const bak = (k, p, q) => { const h = H.eklem(k, p, 'head'); return [Math.max(-0.75, Math.min(0.75, (q[0] - h[0]) / 380)), Math.max(-0.5, Math.min(0.55, (q[1] - h[1]) / 420))]; };

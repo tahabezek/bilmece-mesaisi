@@ -126,5 +126,16 @@
  "sizinti": [
   "İSMET KIRDI",
   "ÇAYCI"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 37.906,
+  "kart": 47.244,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "8f8a56f0",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

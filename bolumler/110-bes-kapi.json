@@ -121,5 +121,16 @@
   "ÇIKIŞ MAVİ",
   "MAVİ KAPIDA",
   "EN SOLDA"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 39.574,
+  "kart": 50.382,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "1d446a1d",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: hareket kapısı düzeltildi; bağımsız göz UYGUN (ifadeler caption ile birebir, tek çözüm); kalan hafif kusurlar raporda"
+ }
 }

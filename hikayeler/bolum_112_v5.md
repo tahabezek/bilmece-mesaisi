@@ -23,7 +23,7 @@ Sayaç: dördü + tam pano, doğrusal itme ×1,05. Üçü düşünür (bakışla
 - **Kendi çözümüm (belgeyle aynı):** Necmi sade içerse Hikmet ile Defne aynı içer. İkisi sütlüyse Hikmet'in kuralı Defne ile Necmi'nin aynı içmesini ister (sütlü ≠ sade): olmaz. İkisi sadeyse Defne'nin kuralı Necmi ile Hikmet'in farklı içmesini ister (ikisi de sade): olmaz. Demek Necmi hiç sade içemez. Sütlüde (sütlü, sade, sade), (sütlü, sade, sütlü), (sütlü, sütlü, sütlü) üçü de kurallara uyar: Necmi hep sütlü, öbürleri değişir.
 - **İlk akla gelen (yanlış) tahmin:** Hikmet ya da Defne (kurallarda en çok onların adı geçiyor), ya da "kimse".
 - **İsmet (`b112_ismet`):** 104/108/109'daki kartın birebir kopyası (kısa, yuvarlak baş, dik saç, bordo yelek); ses Ahmet +24 Hz, +4% (108/109 ile aynı). cast.js'e dokunulmadı.
-- **Kadro:** Hikmet, Defne, Necmi, İsmet. Kerem yok.
+- **Kadro:** Hikmet, Defne, Necmi, İsmet. Kerem yok. İsmet (`b112_ismet`) 4 Ara'da `b104_ismet`'e birebir eşlendi: düz yana taranmış saç, kalın bıyık, beyaz ceket, kırmızı papyon.
 - **Ses (son işlem yok):** Defne d1 +4% (hız sınırı); Hikmet ve Necmi `voices.json` ayarında.
 - **Döngüler:** ocaktan buhar, pencerede martı, duvar saati.
 - **Sızıntı yasağı:** "Necmi hep", "hep sütlü". JSON `sizinti`: NECMİ HEP, HEP SÜTLÜ.

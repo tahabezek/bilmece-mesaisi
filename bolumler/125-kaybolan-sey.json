@@ -1,0 +1,131 @@
+{
+ "id": "125-kaybolan-sey",
+ "num": 125,
+ "sira": 98,
+ "bpm": 120,
+ "slug": "kaybolan-sey",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#bilmeceler",
+  "#ofis",
+  "#çaymolası"
+ ],
+ "card": [
+  "Adını söylediğin an kaybolur.",
+  "Bu şey nedir?"
+ ],
+ "caption": "Zeka sorusu: Mesai bitmek üzere, ofiste kimse kalmamış. Necmi çay molasında Defne'ye bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Defneciğim, öyle bir şey var ki adını söylediğin anda kaybolur."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Haydi bil bakalım, nedir o?"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.6,
+    "text": "Sır mı? Söyleyince sır kalmaz ki."
+   },
+   {
+    "id": "n4",
+    "who": "necmi",
+    "gap": 0.65,
+    "text": "Yok yok, sır değil."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Rüya mı o zaman? Anlatınca uçup gider."
+   },
+   {
+    "id": "n3",
+    "who": "necmi",
+    "gap": 0.55,
+    "text": "Söyleyince kaybolur dedim, anlatınca değil."
+   },
+   {
+    "id": "n5",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Mesai bitmeden bilirsen yarınki çaylar benden."
+   },
+   {
+    "id": "dq",
+    "who": "defne",
+    "gap": 0.8,
+    "text": "Adını söylediğim anda kaybolan şey ne olabilir?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Bu sessizlik."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Sessizlik dediğin an ses çıkarırsın; sessizlik bozulur.",
+    "tts": "Sessizlik dediğin an ses çıkarırsın, sessizlik bozulur."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu çok konuşan bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "dq>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "SESSİZLİK",
+  "SESSİZ",
+  "SUS",
+  "SES ÇIKAR",
+  "SUSUNCA",
+  "ŞŞŞ",
+  "KÜTÜPHANE"
+ ],
+ "cevapsiz": {
+  "kesim": 35.926,
+  "kart": 43.804,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "7f1b56a4",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

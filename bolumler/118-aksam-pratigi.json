@@ -1,0 +1,151 @@
+{
+ "id": "118-aksam-pratigi",
+ "num": 118,
+ "sira": 91,
+ "bpm": 120,
+ "slug": "aksam-pratigi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#gitar",
+  "#annekiz"
+ ],
+ "card": [
+  "Kızı her akşam gitar çalışıyor.",
+  "Annesi yalanı nereden anladı?"
+ ],
+ "caption": "Zeka sorusu: Ayşe, kızı Nehir'e altı ay önce bir gitar aldı; ders parasını da her ay o veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor, kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sevdi, sonra gülümseyerek sordu: \"Bu sesler telefondan mı geliyor?\"\n\nAyşe nereden anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "e1",
+    "who": "defne",
+    "gap": 0.3,
+    "rate": "+8%",
+    "pitch": "+28Hz",
+    "text": "Anne, ben çalışmaya başlıyorum!",
+    "not": "Nehir (Ayşe'nin kızı, 13 yaşında): sahnede who = b118_nehir; ses Emel +28 Hz, +8% (son işlem yok)"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Nehir her akşam odasına kapanıp tam bir saat gitar çalışırdı.",
+    "not": "Anlatıcı (Hikmet Bey, ekranda yok): kuyruksuz balon; kapının arkasından acemi gitar sesi (b118_gitar.mjs)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Gitarı ona annesi Ayşe altı ay önce almıştı.",
+    "not": "Anlatıcı; geri dönüş ALTI AY ÖNCE"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Her ay ders parasını da o veriyordu.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 1.1,
+    "text": "Bir akşam, kapının arkasından yine o acemi gitar sesi geliyordu.",
+    "not": "Anlatıcı; gitar sesi yeniden"
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.75,
+    "text": "Saat dolunca Nehir, annesinin yanına oturdu.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "h6",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Annesi kızının elini avucuna aldı, bir süre sevdi.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.6,
+    "rate": "+0%",
+    "pitch": "-14Hz",
+    "text": "Bu sesler telefondan mı geliyor, kızım?",
+    "not": "Ayşe (anne, kırklarında): sahnede who = b118_ayse; ses Emel -14 Hz, +0% (son işlem yok); gülümseyerek"
+   },
+   {
+    "id": "h7",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Ayşe, kızının çalmadığını nereden anladı?",
+    "tts": "Ayşe kızının çalmadığını nereden anladı?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Nehir'in parmak uçları yumuşacıktı.",
+    "tts": "Buldum! Nehirin parmak uçları yumuşacıktı."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Her akşam gitar çalanın parmak uçları birkaç haftada sertleşir."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu gitar kursuna giden birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h7>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "PARMAK",
+  "NASIR",
+  "SERT",
+  "YUMUŞAK",
+  "UÇLARI",
+  "PARMAK UCU",
+  "ELLERİ YUMUŞAK",
+  "TEL İZİ"
+ ],
+ "cevapsiz": {
+  "kesim": 42.072,
+  "kart": 52.67,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ac63b8c8",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: ajan içi bağımsız göz + koordinatör kare kontrolü; parmak ucu yakın planı yok"
+ }
+}

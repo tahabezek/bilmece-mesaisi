@@ -1,0 +1,439 @@
+{
+ "h1": {
+  "key": "5695363a7c5c",
+  "trimmed": "5695363a7c5c",
+  "wkey": "5695363a7c5c",
+  "heard": "Dedem de benim gibi solaktı ama eli hiç mürekkebe bulanmazdı.",
+  "words": [
+   {
+    "w": "Dedem",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "de",
+    "t0": 0.48,
+    "t1": 0.6
+   },
+   {
+    "w": "benim",
+    "t0": 0.6,
+    "t1": 0.84
+   },
+   {
+    "w": "gibi",
+    "t0": 0.84,
+    "t1": 1.06
+   },
+   {
+    "w": "solaktı,",
+    "t0": 1.06,
+    "t1": 1.8
+   },
+   {
+    "w": "ama",
+    "t0": 1.8,
+    "t1": 2.128
+   },
+   {
+    "w": "eli",
+    "t0": 2.128,
+    "t1": 2.456
+   },
+   {
+    "w": "hiç",
+    "t0": 2.456,
+    "t1": 2.62
+   },
+   {
+    "w": "mürekkebe",
+    "t0": 2.62,
+    "t1": 3.2
+   },
+   {
+    "w": "bulanmazdı.",
+    "t0": 3.2,
+    "t1": 3.86
+   }
+  ],
+  "dur": 3.98
+ },
+ "h2": {
+  "key": "642db0d06244",
+  "trimmed": "642db0d06244",
+  "wkey": "642db0d06244",
+  "heard": "1920'de 10 yaşındaydı, okulda Kamış Kalem ve Mürekkepli yazardı.",
+  "words": [
+   {
+    "w": "Bin",
+    "t0": 0.0,
+    "t1": 0.17
+   },
+   {
+    "w": "dokuz",
+    "t0": 0.17,
+    "t1": 0.51
+   },
+   {
+    "w": "yüz",
+    "t0": 0.51,
+    "t1": 0.68
+   },
+   {
+    "w": "yirmide",
+    "t0": 0.68,
+    "t1": 1.19
+   },
+   {
+    "w": "on",
+    "t0": 1.19,
+    "t1": 1.36
+   },
+   {
+    "w": "yaşındaydı,",
+    "t0": 1.36,
+    "t1": 2.16
+   },
+   {
+    "w": "okulda",
+    "t0": 2.36,
+    "t1": 2.76
+   },
+   {
+    "w": "kamış",
+    "t0": 2.76,
+    "t1": 3.06
+   },
+   {
+    "w": "kalem",
+    "t0": 3.06,
+    "t1": 3.44
+   },
+   {
+    "w": "ve",
+    "t0": 3.44,
+    "t1": 3.56
+   },
+   {
+    "w": "mürekkeple",
+    "t0": 3.56,
+    "t1": 4.2
+   },
+   {
+    "w": "yazardı.",
+    "t0": 4.2,
+    "t1": 4.6
+   }
+  ],
+  "dur": 4.78
+ },
+ "h3": {
+  "key": "d1ce1905bb94",
+  "trimmed": "d1ce1905bb94",
+  "wkey": "d1ce1905bb94",
+  "heard": "Ben 70 'lerde dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.204
+   },
+   {
+    "w": "yetmişlerde",
+    "t0": 0.204,
+    "t1": 1.02
+   },
+   {
+    "w": "dolma",
+    "t0": 1.02,
+    "t1": 1.4
+   },
+   {
+    "w": "kalemle",
+    "t0": 1.4,
+    "t1": 1.84
+   },
+   {
+    "w": "yazardım,",
+    "t0": 1.84,
+    "t1": 2.44
+   },
+   {
+    "w": "her",
+    "t0": 2.44,
+    "t1": 2.77
+   },
+   {
+    "w": "gün",
+    "t0": 2.77,
+    "t1": 3.1
+   },
+   {
+    "w": "elimin",
+    "t0": 3.1,
+    "t1": 3.38
+   },
+   {
+    "w": "kenarı",
+    "t0": 3.38,
+    "t1": 3.84
+   },
+   {
+    "w": "lacivert",
+    "t0": 3.84,
+    "t1": 4.46
+   },
+   {
+    "w": "olurdu.",
+    "t0": 4.46,
+    "t1": 4.8
+   }
+  ],
+  "dur": 4.93
+ },
+ "h4": {
+  "key": "bb0b7f4cd3ef",
+  "trimmed": "bb0b7f4cd3ef",
+  "wkey": "bb0b7f4cd3ef",
+  "heard": "İkimizde kalemi aynı biçimde tutardık, mürekkeplerimizde aynı çabuklukta kururdu.",
+  "words": [
+   {
+    "w": "İkimiz",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "de",
+    "t0": 0.56,
+    "t1": 0.56
+   },
+   {
+    "w": "kalemi",
+    "t0": 0.56,
+    "t1": 0.92
+   },
+   {
+    "w": "aynı",
+    "t0": 0.92,
+    "t1": 1.2
+   },
+   {
+    "w": "biçimde",
+    "t0": 1.2,
+    "t1": 1.66
+   },
+   {
+    "w": "tutardık,",
+    "t0": 1.66,
+    "t1": 2.28
+   },
+   {
+    "w": "mürekkeplerimiz",
+    "t0": 2.52,
+    "t1": 3.56
+   },
+   {
+    "w": "de",
+    "t0": 3.56,
+    "t1": 3.56
+   },
+   {
+    "w": "aynı",
+    "t0": 3.56,
+    "t1": 3.82
+   },
+   {
+    "w": "çabuklukta",
+    "t0": 3.82,
+    "t1": 4.5
+   },
+   {
+    "w": "kururdu.",
+    "t0": 4.5,
+    "t1": 4.92
+   }
+  ],
+  "dur": 5.05
+ },
+ "a1": {
+  "key": "b8661d979c20",
+  "trimmed": "b8661d979c20",
+  "wkey": "b8661d979c20",
+  "heard": "Dede peki dedenin eli hiç mürekkebe neden bulanmıyordu.",
+  "words": [
+   {
+    "w": "Dede,",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "peki",
+    "t0": 0.28,
+    "t1": 0.62
+   },
+   {
+    "w": "dedenin",
+    "t0": 0.62,
+    "t1": 0.98
+   },
+   {
+    "w": "eli",
+    "t0": 0.98,
+    "t1": 1.3
+   },
+   {
+    "w": "hiç",
+    "t0": 1.3,
+    "t1": 1.46
+   },
+   {
+    "w": "mürekkebe",
+    "t0": 1.46,
+    "t1": 1.94
+   },
+   {
+    "w": "neden",
+    "t0": 1.94,
+    "t1": 2.12
+   },
+   {
+    "w": "bulanmıyordu?",
+    "t0": 2.12,
+    "t1": 2.94
+   }
+  ],
+  "dur": 3.11
+ },
+ "d3": {
+  "key": "4049add95a50",
+  "trimmed": "4049add95a50",
+  "wkey": "4049add95a50",
+  "heard": "Buldum. Senin deden sağdan sola yazıyordu.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "Senin",
+    "t0": 0.78,
+    "t1": 1.0
+   },
+   {
+    "w": "deden",
+    "t0": 1.0,
+    "t1": 1.46
+   },
+   {
+    "w": "sağdan",
+    "t0": 1.46,
+    "t1": 1.84
+   },
+   {
+    "w": "sola",
+    "t0": 1.84,
+    "t1": 2.04
+   },
+   {
+    "w": "yazıyordu.",
+    "t0": 2.04,
+    "t1": 2.7
+   }
+  ],
+  "dur": 2.868
+ },
+ "d4": {
+  "key": "427bc9b6e8be",
+  "trimmed": "427bc9b6e8be",
+  "wkey": "427bc9b6e8be",
+  "heard": "Sol eli boş kağıda doğru gidiyor, ıslak satıra hiç demiyordu.",
+  "words": [
+   {
+    "w": "Sol",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "eli",
+    "t0": 0.16,
+    "t1": 0.48
+   },
+   {
+    "w": "boş",
+    "t0": 0.48,
+    "t1": 0.64
+   },
+   {
+    "w": "kağıda",
+    "t0": 0.64,
+    "t1": 1.02
+   },
+   {
+    "w": "doğru",
+    "t0": 1.02,
+    "t1": 1.26
+   },
+   {
+    "w": "gidiyor,",
+    "t0": 1.26,
+    "t1": 1.7
+   },
+   {
+    "w": "ıslak",
+    "t0": 1.92,
+    "t1": 2.32
+   },
+   {
+    "w": "satıra",
+    "t0": 2.32,
+    "t1": 2.68
+   },
+   {
+    "w": "hiç",
+    "t0": 2.68,
+    "t1": 2.84
+   },
+   {
+    "w": "değmiyordu.",
+    "t0": 2.84,
+    "t1": 3.44
+   }
+  ],
+  "dur": 3.62
+ },
+ "d6": {
+  "key": "9fedbaa758d2",
+  "trimmed": "9fedbaa758d2",
+  "wkey": "9fedbaa758d2",
+  "heard": "Bunu solak bir arkadaşına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "solak",
+    "t0": 0.22,
+    "t1": 0.64
+   },
+   {
+    "w": "bir",
+    "t0": 0.64,
+    "t1": 0.76
+   },
+   {
+    "w": "arkadaşına",
+    "t0": 0.76,
+    "t1": 1.42
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.42,
+    "t1": 1.8
+   }
+  ],
+  "dur": 1.96
+ }
+}

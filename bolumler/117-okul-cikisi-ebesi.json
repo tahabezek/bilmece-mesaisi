@@ -1,0 +1,162 @@
+{
+ "id": "117-okul-cikisi-ebesi",
+ "num": 117,
+ "sira": 90,
+ "bpm": 120,
+ "slug": "okul-cikisi-ebesi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#dede",
+  "#cocukoyunlari"
+ ],
+ "card": [
+  "Heykel oyununda okul çıkışı",
+  "dede neden hep kazanıyor?"
+ ],
+ "caption": "Zeka sorusu: Hikmet dede torunları Ada ve Efe'yle bahçede \"Heykel\" oynuyor: duvara dönüyor, \"Bir, iki, üç!\" diyor, arkasını dönüyor; kımıldarken yakalanan başa dönüyor. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı.\n\nDede okul çıkışı neden hep kazanıyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Bir, iki, üç! Sen kımıldadın, Efe, haydi başa dön!",
+    "not": "Hikmet dede duvarda; \"üç\"te hızla döner ve Efe'yi gösterir (kendinden emin)",
+    "tts": "Bir, iki, üç! Sen kımıldadın Efe, haydi başa dön!"
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.55,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Dede, hafta sonu sabah oynayınca hep biz kazanıyoruz.",
+    "not": "Ada (torun, 9 yaşında): sahnede who = b117_ada; ses Emel +28 Hz, +2% (son işlem yok)"
+   },
+   {
+    "id": "e1",
+    "who": "defne",
+    "gap": 0.3,
+    "rate": "+6%",
+    "pitch": "+50Hz",
+    "text": "Okul çıkışı oynayınca hep sen kazanıyorsun!",
+    "not": "Efe (torun, 7 yaşında): sahnede who = b117_efe; ses Emel +50 Hz, +6% (son işlem yok)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1.5,
+    "text": "Bir, iki, üç!",
+    "tts": "Bir... iki... üç?",
+    "not": "Geçen cumartesi sabah (geri dönüş): dede yavaş döner, kimseyi yakalayamaz, şaşkın"
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 1.5,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Dede, seni yakaladım! Yine biz kazandık.",
+    "not": "Ada (pijamalı): sahnede who = b117_ada_pj"
+   },
+   {
+    "id": "e2",
+    "who": "defne",
+    "gap": 0.9,
+    "rate": "+6%",
+    "pitch": "+50Hz",
+    "text": "Dede, yoksa gözlüğün mü değişti?",
+    "not": "Efe (okul çıkışı, bugün)"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Ne gözlüğüm değişti ne kulağım. Bahçe aynı, duvar aynı, döndüğüm yer de aynı."
+   },
+   {
+    "id": "e3",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+6%",
+    "pitch": "+50Hz",
+    "text": "Abla, dedem okul çıkışı neden hep kazanıyor?",
+    "not": "Efe, Ada'ya fısıldar gibi"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Buldum! Okul çıkışı gölgelerimiz dedemin duvarına düşüyor.",
+    "not": "Ada (arşiv, kesilir)"
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Öğleden sonra ışık arkamızdan geliyor; dedem dönmeden kimin kımıldadığını görüyor.",
+    "tts": "Öğleden sonra ışık arkamızdan geliyor, dedem dönmeden kimin kımıldadığını görüyor.",
+    "not": "arşiv"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Bunu hep ebe kalan birine gönder.",
+    "not": "arşiv"
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "e3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "GÜNEŞ",
+  "GÖLGE",
+  "GÖLGESİ",
+  "GÖLGELER",
+  "IŞIK",
+  "ARKALARINDAN",
+  "ARKAMIZDAN",
+  "DUVARA DÜŞ",
+  "YANSIMA",
+  "BATI"
+ ],
+ "cevapsiz": {
+  "kesim": 39.354,
+  "kart": 50.692,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "23f9ad6c",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: bağımsız göz UYGUN; Efe ağzı, parmak, yüz örtüşmeleri ve kenarlar düzeltildi; gölge/güneş yok"
+ }
+}

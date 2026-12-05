@@ -175,7 +175,7 @@ export function build(ep, tl) {
     { id: 'hn2', t0: tm.h1 - 0.12, cam: [[0, ...KAM.hn]] },
     { id: 'defne', t0: tm.d1 - 0.12, cam: [[0, ...KAM.defne]] },
     { id: 'geriPerde', t0: tm.geri, ins: true, geri: true, konusma: [tm.geri, tm.geriG + 0.1], cam: [[0, ...KAM.ins]] },
-    { id: 'geriSira', t0: tm.geriSal, geri: true, cam: [[0, 1.3, 620, 1055]] },
+    { id: 'geriSira', t0: tm.geriSal, geri: true, cam: [[0, 1.3, 620, 1030]] },   // (4 Ara) biraz aşağıda: üstte hap yeri
     { id: 'kd2', t0: tm.geriCik, cam: [[0, ...KAM.kd]] },
     { id: 'hn3', t0: tm.h2 - 0.12, cam: [[0, ...KAM.hn]] },
     { id: 'sayac', t0: cd0, cam: [[0, ...KAM.sira]] },
@@ -186,7 +186,7 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
-  const kis = { h2: cd0 };
+  const kis = { h2: cd0 - 0.35 };   // (4 Ara) h2 balonu sayaç girmeden (cd0 − 0,05) tamamen kalkar
   const tlS = { ...tl, lines: tl.lines.map(l => kis[l.id] ? { ...l, t1: Math.min(l.t1, kis[l.id]) } : l) };
   return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tl };
 }
@@ -218,7 +218,9 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     if (B.sc.geri) H.gecmisTonu(K, 0.1);
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
     H.saatRozet(K, t, tm.geri, { x: 540, y: 660, r: 70, saat: 21.3 });
-    H.zamanHapi(K, t, tm.geri + 0.2, tm.geri + 1.5, 'GEÇEN HAFTA', { y: 660, saat: 21.3 });
+    if (id === 'geriPerde') H.zamanHapi(K, t, tm.geri + 0.2, tm.geriSal + 1, 'GEÇEN HAFTA', { y: 660, saat: 21.3 });   // (4 Ara) kesmede aynı karede gider
+    // (4 Ara) sıra planında da hap kalır (bugünkü sıradan ayrılsın); yüzlere binmesin diye kartla başlar arasında, küçük
+    if (id === 'geriSira') H.zamanHapi(K, t, tm.geriSal - 0.6, tm.geriCik + 1, 'GEÇEN HAFTA', { y: 515, size: 40, saat: 21.3 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
     if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { h1: 1, d1: 2, d4: 5 }, kuyruksuz: !!B.sc.ins || !!B.sc.geri });
     if (globalThis.__dbg) H.guvenliAlan(K);
@@ -264,12 +266,16 @@ function salon(K, t, S, B) {
   const tlD = S.tlD;
   const Gs = geri ? [tm.geriG] : tm.G, Ks = geri ? [tm.geriG] : tm.K;
   salonArka(K, t, Gs);
+  // (4 Ara) Kadraj hilesi: yakın planlarda kenara düşen kişi kadrajın tamamen dışına alınır (yarım yüz kalmaz).
+  // hn: Hikmet + Necmi + Kerem tam içeride, Defne sağda tam dışarıda · kd: Necmi + Kerem + Defne, Hikmet solda tam dışarıda · defne (1,55x): Necmi solda tam dışarıda
+  const OFF = { hikmet: id === 'kd' || id === 'kd2' ? -120 : 0, necmi: id === 'defne' || id === 'buldum' ? -130 : 0, genc: 0, defne: id === 'hn' || id === 'hn2' || id === 'hn3' ? 120 : 0 };
+  const XX = k => X[k] + OFF[k];
   // kendi sıralarının koltuk sırtları (arkalarında)
-  for (const k of Object.keys(X)) koltukSirti(K, X[k], 1010);
+  for (const k of Object.keys(X)) koltukSirti(K, XX(k), 1010);
   const sayacta = t >= tm.cd0 && t < tm.buldum - 0.05;
 
   // ——— Hikmet ———
-  const hp = H.kisi('hikmet', { x: X.hikmet, y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
+  const hp = H.kisi('hikmet', { x: XX('hikmet'), y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
   const hO = { heads };
   hO.R = [[hp.x + 60, hp.y - 300], 1, 'A'];
   if (!geri) {
@@ -281,13 +287,14 @@ function salon(K, t, S, B) {
   }
   if (!(t >= tm.h0 - 0.1 && t < tm.h0s)) gulsun(hp, t, Gs);
   // ——— Necmi ———
-  const np = H.kisi('necmi', { x: X.necmi, y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
+  const np = H.kisi('necmi', { x: XX('necmi'), y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
   const nO = { heads };
   const mis = [np.x - 10, 1250];
   // mısıra uzanma döngüsü: sol el kutuda, sağ el periyodik olarak kutuya dalar (yüze kalkmaz)
   const dong = 0.5 - 0.5 * Math.cos(TAU * ((t + 0.7) % 3.2) / 3.2);
   nO.L = [[mis[0] - 40, mis[1] - 40], 1, 'A'];
   nO.R = [[mis[0] + 30 + 40 * dong, mis[1] - 110 - 70 * dong], 1, 'A'];
+  if (geri) { nO.L = [[mis[0] - 15, mis[1] - 40], 1, 'A']; nO.R = [[mis[0] + 65, mis[1] - 40], 1, 'A']; }   // (4 Ara) geçen hafta: elinde mısır değil bardak (iki elle tutar)
   if (!geri) {
     if (id === 'hn' && t >= tm.n0 - 0.1) { np.expr = IF.tebessum; np.head.look = [-0.5, 0.05]; nO.R = [[np.x - 120, np.y - 360], pIn(t, tm.n0, tm.n0s + 0.1, 0.3), 'A']; }
     if (id === 'hn2' || id === 'hn3') np.head.look = [-0.5, 0.05];
@@ -301,7 +308,7 @@ function salon(K, t, S, B) {
   if (id === 'cevap' || id === 'buldum') kp.head.look = [0.4, 0];
   gulsun(kp, t, Ks);
   // ——— Defne ———
-  const dp = H.kisi('defne', { x: X.defne, y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
+  const dp = H.kisi('defne', { x: XX('defne'), y: 1500, expr: IF.izle, ...POZ.dur, head: { tilt: 0, look: PERDE_BAK } });
   const dO = { heads };
   dO.L = [[dp.x - 50, dp.y - 290], 1, 'A']; dO.R = [[dp.x + 50, dp.y - 290], 1, 'A'];
   if (!geri) {
@@ -320,7 +327,8 @@ function salon(K, t, S, B) {
   const hc = oyna(K, t, tlD, 'hikmet', hp, { ...hO, sessiz });
   bardak(K, [hc.handR[0], hc.handR[1] + 40]); hc.tut('R');
   const nc = oyna(K, t, tlD, 'necmi', np, { ...nO, sessiz });
-  misir(K, mis); nc.tut('L');
+  if (geri) { bardak(K, [mis[0] + 25, mis[1] - 10]); nc.tut('L'); nc.tut('R'); }
+  else { misir(K, mis); nc.tut('L'); }
   oyna(K, t, tlD, 'defne', dp, { ...dO, sessiz });
   oyna(K, t, tlD, 'genc', kp, { ...kO, sessiz: true });   // Kerem önde: yüzü hiç örtülmez
   // ön sıranın koltuk sırtları (gövdeleri örter)

@@ -72,7 +72,7 @@ function hikmet(K, t, tl, p, o) {
 
 // ═══════════════════════════ Ölçüler (dünya) ═══════════════════════════
 const OFIS = 'b107_ofis';
-const X = { cevdet: 380, hikmet: 640, defne: 905, necmi: 1100 };
+const X = { cevdet: 380, hikmet: 640, defne: 905, necmi: 1190 };   // (4 Ara) Necmi 1100 → 1190: yüzü Defne'nin saçının arkasında kalmasın
 const MASA = { arka: 1160, on: 1205, x0: 770, x1: 1260 };
 const KAM = {
   giris: [1.22, 650, 1122],
@@ -82,7 +82,7 @@ const KAM = {
   necmi: [1.36, 1010, 1040],
   hikmet2: [1.45, 640, 1010],
   soru: [1.3, 520, 1060],
-  sayac: [1.15, 870, 1100],
+  sayac: [1.15, 890, 1100],   // (4 Ara) Necmi sağa alındı; itme boyunca yüzü kadrajda
   buldum: [1.45, 905, 1040],
   ins: [1.0, 4000, 960],
 };
@@ -111,19 +111,22 @@ function vesikalik(K, c, k = 1, { arka = false, rot = 0, t = 0 } = {}) {
   ctx.save(); ctx.translate(c[0], c[1]); ctx.rotate(rot);
   ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.fillStyle = arka ? '#F2EEE4' : '#FFFFFF'; ctx.fill();
   if (!arka) {
-    const m = w * 0.07;
+    const m = w * 0.075;
     ctx.save(); ctx.beginPath(); ctx.rect(-w / 2 + m, -h / 2 + m, w - 2 * m, h - 2 * m); ctx.clip();
     ctx.fillStyle = '#D7E0E2'; ctx.fillRect(-w / 2, -h / 2, w, h);
-    // Hikmet Bey'in bölümdeki çizimi, çevrilmeden: baş fotoğrafın üst yarısında, omuzlar altta
-    const s = h * 0.36, p0 = H.kisi('hikmet', { x: 0, y: 0, s, ...POZ.dur }), hd = H.eklem('hikmet', p0, 'head');
-    const p = H.kisi('hikmet', { x: 0, y: -h * 0.06 - hd[1], s, ...POZ.dur, expr: IF.vesika, head: { tilt: 0, look: [0, 0] } });
+    // (4 Ara) Gerçek vesikalık (~3,5×4,5): baş büyük, kadraj omuz hizasında kesilir. Hikmet Bey'in bölümdeki çizimi, çevrilmeden.
+    const s = h * 0.5, p0 = H.kisi('hikmet', { x: 0, y: 0, s, ...POZ.dur }), hd = H.eklem('hikmet', p0, 'head');
+    const p = H.kisi('hikmet', { x: 0, y: -h * 0.02 - hd[1], s, ...POZ.dur, expr: IF.vesika, head: { tilt: 0, look: [0, 0] } });
     p.blink = 0;
     H.drawChar(ctx, 'hikmet', p, t); asim(K, p);
     ctx.restore();
   } else {
     ctx.globalAlpha = 0.5; for (let i = 0; i < 3; i++) K.line(-w * 0.3, -h * 0.1 + i * h * 0.12, w * 0.3, -h * 0.1 + i * h * 0.12, Math.max(1.5, k * 1.5), '#B9B2A2'); ctx.globalAlpha = 1;
   }
-  ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.lineWidth = Math.max(2.5, 3 * k); ctx.strokeStyle = INK; ctx.stroke();
+  // kenar: çerçeve yok; kâğıdın ince kenarı (dünyada küçükken seçilsin diye koyu, insertte açık ve ince)
+  ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h);
+  if (k > 2) { ctx.lineWidth = 3; ctx.strokeStyle = '#B9B2A2'; } else { ctx.lineWidth = 2.5; ctx.strokeStyle = INK; }
+  ctx.stroke();
   ctx.restore();
 }
 // Eski körüklü makine (Cevdet Usta'nın boynunda): c gövdenin merkezi
@@ -212,8 +215,11 @@ function fotoIns(K, t, S, B) {
   K.rect(-200, -200, 1480, 2400, defne ? '#E0C7A2' : '#E0C7A2', 0, 0);
   K.rect(-200, 1250, 1480, 1000, defne ? '#B07A48' : H.CARDS.hikmet.torso.color, 0, 0);
   const t0 = defne ? tm.foto2Kes : tm.fotoKes, u = ease.state(seg(t, t0, 0.5));
-  const k = 6.4, c = [540, lerp(930, 905, u)], rot = lerp(-0.035, -0.02, u);
+  // (4 Ara) elde tutulan fotoğraf hafifçe salınır (sürekli döngü; küçülen fotoğrafla insert donuk kalmasın)
+  const sal = Math.sin(TAU * (t - t0) / 2.6), sal2 = Math.sin(TAU * (t - t0) / 3.4 + 1.1);
+  const k = 5.6, c = [540 + 14 * sal, lerp(930, 905, u) + 10 * sal2], rot = lerp(-0.035, -0.02, u) + 0.03 * sal2;
   const w = FW * k, h = FH * k;
+  K.ctx.save(); K.ctx.translate(c[0] + 10, c[1] + 14); K.ctx.rotate(rot); K.rect(-w / 2, -h / 2, w, h, 'rgba(40,30,20,0.18)', 0, 0); K.ctx.restore();   // kâğıt gölgesi
   vesikalik(K, c, k, { rot, t });
   // eller fotoğrafın iki yan kenarını, alt köşelere yakın tutar (başparmaklar önde)
   const ys = c[1] + h * 0.3;
@@ -270,7 +276,7 @@ export function build(ep, tl) {
   for (const w of film.kontrol()) if (!/sert kesme sayısı|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
   // Cevdet Usta'nın satırları Ahmet sesiyle (perde ve hızla ayrışır): dudak ve balon kuyruğu Cevdet'e bağlanır
   const kim = l => /^c\d/.test(l.id) ? { ...l, who: CV } : l;
-  const tlS = { ...tl, lines: tl.lines.map(kim).map(l => l.id === 'c3' ? { ...l, t1: Math.min(l.t1, cd0 + 0.25) } : l) };
+  const tlS = { ...tl, lines: tl.lines.map(kim).map(l => l.id === 'c3' ? { ...l, t1: Math.min(l.t1, cd0 - 0.35) } : l) };   // (4 Ara) c3 balonu sayaç girmeden kalkar
   const tlA = { ...tl, lines: [] };
   const tlD = { ...tl, lines: tl.lines.map(kim) };
   return { tm, film, tlS, tlA, tlD };
@@ -286,7 +292,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const { tm } = S, id = B.sc.id;
     if (id === 'sayac') {
       const u = clamp01((t - tm.sayKes) / (tm.foto2Kes - tm.sayKes));
-      Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.15), Math.log(1.27), u)), cx: lerp(870, 840, u), cy: lerp(1100, 1080, u) });
+      Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.15), Math.log(1.27), u)), cx: lerp(890, 895, u), cy: lerp(1100, 1080, u) });
     }
     if (INS(id)) {
       const a = id === 'fotoIns' ? tm.fotoKes : tm.foto2Kes, b = id === 'fotoIns' ? tm.cevKes : tm.buldum;
@@ -342,9 +348,18 @@ const KAY = {
 };
 const xOf = (id, k) => X[k] + ((KAY[id] || {})[k] || 0);
 // Fotoğrafın durumu: kimin elinde, nerede. Kadrajda daima arka yüzü kameraya döner (yüz yalnız insertte).
+// (4 Ara) Zarfın yeri (Cevdet Usta uzatır); fotoğraf 1,0–2,5 sn arasında zarftan çıkar
+const ZARF = t => [X.cevdet + 70 + 55 * W(t, 0.3, 0.5), 1500 - 1.55 * C_BOY];
+const CIK = [1.0, 1.65, 2.5];   // çekmeye başlar · zarftan tamamen çıkar · karın hizasında
 function fotoAt(t, tm, hp, dp) {
   const hEl = [hp.x + 12, hp.y - 1.5 * hp.s];                   // Hikmet: karın hizası (yüzü örtmez)
   const dEl = [dp.x - 10, dp.y - 1.38 * dp.s];                    // Defne: göğüs altı (yüzü örtmez)
+  if (t < CIK[2]) {
+    const z = ZARF(t), ust = [z[0] + 4, z[1] - 92];
+    if (t < CIK[0]) return { p: [z[0], z[1] - 6], kim: 'Z' };
+    if (t < CIK[1]) return { p: kar([z[0], z[1] - 6], ust, ease.state(seg(t, CIK[0], CIK[1] - CIK[0]))), kim: 'Z' };
+    return { p: kar(ust, hEl, ease.state(seg(t, CIK[1], CIK[2] - CIK[1]))), kim: 'H' };
+  }
   if (t < tm.ver) return { p: hEl, kim: 'H' };
   const u = ease.state(seg(t, tm.ver, 0.4));                     // Hikmet uzatır
   const orta = [(hp.x + dp.x) / 2 + 20, hp.y - 1.7 * hp.s];
@@ -359,6 +374,8 @@ function sahne(K, t, S, B) {
   const hp = H.kisi('hikmet', { x: xOf(id, 'hikmet'), expr: IF.burus, ...POZ.dur, head: { tilt: 0, look: [0, 0.3] } });
   const dp = H.kisi('defne', { x: xOf(id, 'defne'), expr: IF.sakin, ...POZ.dur, head: { tilt: 0, look: [-0.4, 0] } });
   const F = fotoAt(t, tm, hp, dp);
+  if (id === 'necmi') F.p = [F.p[0] + 40, F.p[1] - 58];   // (4 Ara) Defne fotoğrafı göğüs hizasına kaldırır: Necmi'nin parmağı seçilsin
+  let necmiKol = null;
   const hikVar = id !== 'necmi', defVar = id !== 'cevdet' || xOf(id, 'defne') < 1500;
 
   // ——— Necmi (masanın arkasında, Defne'nin yanında) ———
@@ -368,20 +385,21 @@ function sahne(K, t, S, B) {
     if (id === 'necmi') {
       np.head.tilt = -7 * W(t, tm.necKes + 0.1, 0.4); np.expr = t < tm.n1 ? IF.merak : IF.tebessum;
       np.head.look = t < tm.n1tip ? bak('necmi', np, F.p) : bak('necmi', np, [X.hikmet, 900]);
-      const g = pIn(t, tm.n1tip - 0.1, tm.n1s, 0.3);
-      if (g > 0.01) nO.L = [[F.p[0] + 80, F.p[1] - 30], g, 'A'];
+      const g = pIn(t, tm.n1tip - 0.35, tm.n1s, 0.3);
+      if (g > 0.01) nO.L = [[F.p[0] + 105, F.p[1] - 30], g, 'A'];
     }
     if (sayacta) { np.expr = IF.dusun; np.head.look = bak('necmi', np, [X.hikmet, 900]); }
     if (id === 'buldum' || id === 'cevap') np.head.look = bak('necmi', np, [X.defne, 900]);
     const nc = oyna(K, t, tlD, 'necmi', np, nO);
-    if (nO.L && nO.L[1] > 0.6) nc.isaret('L', F.p);
+    if (id === 'necmi' && nO.L) necmiKol = { np, g: nO.L[1] };   // gösteren kol Defne'nin önüne, en son yeniden çizilir
+    else if (nO.L && nO.L[1] > 0.6) nc.isaret('L', F.p);
   }
 
   // ——— Defne (masanın arkasında) ———
   let dc = null, dTut = 0;
   if (defVar) {
     const dO = { heads };
-    if (F.kim !== 'H') {   // fotoğraf Defne'nin elinde (sol el; ikili ve Necmi planında iki el)
+    if (F.kim === 'D' || F.kim === 'HD') {   // fotoğraf Defne'nin elinde (sol el; ikili ve Necmi planında iki el)
       dTut = id === 'ikili' || id === 'necmi' ? 2 : 1;
       dO[id === 'buldum' ? 'R' : 'L'] = [[F.p[0] + (id === 'buldum' ? 34 : -34), F.p[1] + 26], 1, 'A'];
       if (dTut === 2) dO.R = [[F.p[0] + 34, F.p[1] + 26], F.kim === 'D' ? 1 : 0, 'A'];
@@ -413,7 +431,7 @@ function sahne(K, t, S, B) {
     if (id === 'giris') {
       cp.head.look = bak(CV, cp, [X.hikmet, 880]);
       cp.expr = t < tm.h1 ? IF.tebessum : IF.sasir;
-      const z = [cp.x + 70 - 30 * W(t, 0.3, 0.4), cp.y - 1.55 * cp.s];
+      const z = ZARF(t);
       zf = z; cO.R = [[z[0] + 30, z[1] + 10], 1, 'A'];
     }
     if (id === 'cevdet') {
@@ -431,15 +449,25 @@ function sahne(K, t, S, B) {
     const nk = H.eklem(CV, cp, 'neck');
     K.line(mk[0] - 40, mk[1] - 28, nk[0] - 22, nk[1] + 12, 5, '#2E2B28'); K.line(mk[0] + 40, mk[1] - 28, nk[0] + 22, nk[1] + 12, 5, '#2E2B28');
     makine(K, mk, 0.9);
-    if (zf) { zarf(K, zf, -0.08); cc.tut('R'); }
+    if (zf) {
+      if (F.kim === 'Z' && t >= CIK[0]) vesikalik(K, F.p, 1, { arka: true, rot: -0.08 });   // zarftan çıkan fotoğraf (arkası kameraya)
+      zarf(K, zf, -0.08); cc.tut('R');
+    }
     if (cO.R && id === 'cevdet' && cO.R[1] > 0.5) cc.tut('R');
   }
 
   // ——— Hikmet Bey (yalnız önden) ———
   if (hikVar) {
     const hO = { heads };
-    const elde = F.kim !== 'D';
+    const elde = F.kim === 'H' || F.kim === 'HD';
     if (elde) { hO.L = [[F.p[0] - 34, F.p[1] + 26], 1, 'A']; hO.R = [[F.p[0] + 34, F.p[1] + 26], F.kim === 'HD' && t > tm.ver + 0.5 ? 0 : 1, 'A']; }
+    let cekiyor = false;
+    if (t < CIK[2]) {   // (4 Ara) sol eliyle zarfa uzanır (0,5–1,0), fotoğrafı üst kenarından çeker; sağ el karın hizasında karşılar
+      const z = ZARF(t);
+      if (F.kim === 'Z') { cekiyor = t >= CIK[0] - 0.1; hO.L = [[F.p[0] - 10, F.p[1] - 46], W(t, 0.5, 0.5), 'A']; delete hO.R; }
+      else { cekiyor = true; hO.L = [[F.p[0] - 10, F.p[1] - 46 + 72 * W(t, CIK[2] - 0.45, 0.4)], 1, 'A']; hO.R = [[F.p[0] + 34, F.p[1] + 26], W(t, CIK[2] - 0.5, 0.4), 'A']; }
+      void z;
+    }
     if (id === 'giris') {
       hp.expr = t < tm.h1 - 0.3 ? IF.merak : IF.burus;
       hp.head.look = t < tm.h1 ? bak('hikmet', hp, F.p) : bak('hikmet', hp, [X.cevdet, 880]);
@@ -460,11 +488,24 @@ function sahne(K, t, S, B) {
     if (sayacta) { hp.expr = IF.dusun; hp.head.look = [0.1, 0.25]; hp.head.tilt = -3 * Math.sin(Math.PI * seg(t, tm.sayKes + 1.5, 2.5)); }
     if (id === 'buldum' || id === 'cevap') { hp.expr = IF.merak; hp.head.look = bak('hikmet', hp, [X.defne, 900]); }
     const hc = hikmet(K, t, tlD, hp, hO);
-    if (elde) { vesikalik(K, F.p, 1, { arka: true, rot: -0.04 }); hc.tut('L'); if (hO.R[1] > 0.5) hc.tut('R'); }
+    if (elde) { vesikalik(K, F.p, 1, { arka: true, rot: -0.04 }); hc.tut('L'); if (hO.R && hO.R[1] > 0.5) hc.tut('R'); }
+    else if (cekiyor) hc.tut('L');
   }
   // fotoğraf Defne'deyse: fotoğraf, sonra tutan eller
-  if (F.kim !== 'H' && dc && dTut) {
+  if ((F.kim === 'D' || F.kim === 'HD') && dc && dTut) {
     if (F.kim === 'D') vesikalik(K, F.p, 1, { arka: true, rot: 0.03 });
     dc.tut(id === 'buldum' ? 'R' : 'L'); if (dTut === 2 && dc.dO.R && dc.dO.R[1] > 0.5) dc.tut('R');
+  }
+  // (4 Ara) Necmi'nin gösteren kolu: Necmi Defne'nin arkasında çizildiği için kol görünmüyordu; omuzdan ele yeniden çizilir,
+  // işaret parmağı fotoğrafa uzanır
+  if (necmiKol && necmiKol.g > 0.05) {
+    const { np, g } = necmiKol, c = H.CARDS.necmi, sh = H.eklem('necmi', np, 'shL'), el = H.eklem('necmi', np, 'elL'), hd = H.eklem('necmi', np, 'handL');
+    const w = c.arm.w * np.s, lw = c.line * np.s;
+    K.ctx.save(); K.ctx.globalAlpha = clamp01((g - 0.45) * 4);
+    for (const [a, b] of [[el, hd]]) K.line(a[0], a[1], b[0], b[1], w + lw * 2, INK);
+    for (const [a, b] of [[el, hd]]) K.line(a[0], a[1], b[0], b[1], w, c.arm.color);
+    K.ctx.restore();
+    void sh;
+    if (g > 0.7) H.isaret(K, 'necmi', hd, np.s, [F.p[0] + 10, F.p[1] - 20], 1.7);
   }
 }

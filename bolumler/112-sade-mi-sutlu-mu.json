@@ -110,5 +110,16 @@
  "sizinti": [
   "NECMİ HEP",
   "HEP SÜTLÜ"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 40.136,
+  "kart": 49.035,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "9aba0ad0",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

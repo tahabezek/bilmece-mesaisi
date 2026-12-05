@@ -1,0 +1,156 @@
+{
+ "id": "116-kahvede-yemin",
+ "num": 116,
+ "sira": 89,
+ "bpm": 120,
+ "slug": "kahvede-yemin",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#kahvehane",
+  "#yemin"
+ ],
+ "card": [
+  "Cemil Bey yalan yemin etmez.",
+  "Hikmet Bey neyi fark etti?"
+ ],
+ "caption": "Zeka sorusu: Necmi, mahallenin cimrisi Cemil Bey'e beş yüz lira borç vermişti. Parasını isteyince Cemil Bey \"Ödedim\" dedi. Cemil Bey cimridir ama yalan yere yemin etmez; bunu bütün mahalle bilir. Çay ocağında İsmet \"Yemin et, iş bitsin\" dedi. Cemil Bey katlı gazetesini Necmi'ye uzattı: \"Şunu bir tut.\" Sonra elini kaldırdı: \"Vallahi o parayı Necmi'nin eline verdim.\" Gazetesini geri alıp kalkarken Hikmet Bey güldü: \"Dur Cemil Bey, o gazeteyi bir aç.\"\n\nHikmet Bey neyi fark etti?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "a1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Cemil Bey, geçen ay verdiğim beş yüz lirayı ne zaman ödeyeceksin?",
+    "not": "Necmi (alacaklı): voices.json sesi ve titremesi"
+   },
+   {
+    "id": "c1",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "-4%",
+    "pitch": "-22Hz",
+    "text": "Ödedim ya Necmi, unuttun mu?",
+    "not": "Cemil Bey (yan karakter, mahallenin cimrisi): sahnede who = b116_cemil; ses Ahmet -22 Hz, -4% (son işlem yok)"
+   },
+   {
+    "id": "a2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Hayır Cemil Bey, bir kuruş bile almadım!",
+    "not": "Necmi"
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Cemil Bey cimridir ama yalan yere yemin etmez. Bunu bütün mahalle bilir."
+   },
+   {
+    "id": "i1",
+    "who": "hikmet",
+    "gap": 0.9,
+    "rate": "+4%",
+    "pitch": "+24Hz",
+    "text": "Yemin et Cemil Bey, iş bitsin!",
+    "not": "İsmet (çaycı, 108/109/112/113'teki kart ve ses): sahnede who = b116_ismet; ses Ahmet +24 Hz, +4%"
+   },
+   {
+    "id": "c2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "-4%",
+    "pitch": "-22Hz",
+    "text": "Necmi, şunu bir tut bakayım.",
+    "not": "Cemil Bey"
+   },
+   {
+    "id": "c3",
+    "who": "hikmet",
+    "gap": 0.9,
+    "rate": "-4%",
+    "pitch": "-22Hz",
+    "text": "Vallahi o parayı Necmi'nin eline verdim.",
+    "tts": "Vallahi o parayı Necminin eline verdim.",
+    "not": "Cemil Bey, sağ eli havada (yemin)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1.6,
+    "text": "Dur Cemil Bey, o gazeteyi bir aç."
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.65,
+    "text": "Buldum! Para gazetenin içindeydi."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Yemin ettiği an para gerçekten Necmi'nin elindeydi; sonra gazeteyle geri aldı.",
+    "tts": "Yemin ettiği an para gerçekten Necminin elindeydi, sonra gazeteyle geri aldı."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu borcunu unutan bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "c2+0.4"
+  ],
+  [
+   "swish",
+   "c3>+0.75"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "İÇİNDE",
+  "PARA GAZETEDE",
+  "GAZETENİN ARASI",
+  "GAZETENİN İÇİ",
+  "ELİNDEYDİ",
+  "KELİMESİ KELİMESİNE",
+  "HİLE",
+  "SAKLADI"
+ ],
+ "cevapsiz": {
+  "kesim": 38.348,
+  "kart": 49.506,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "f6bd7e58",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

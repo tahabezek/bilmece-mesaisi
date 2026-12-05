@@ -15,7 +15,7 @@
  ],
  "card": [
   "İki adam birbirini tanıyor.",
-  "Ama nereden, ikisi de bilmiyor."
+  "Nereden tanıdıkları bilinmiyor."
  ],
  "caption": "Zeka sorusu: Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"\n\nHikmet Bey bu adamı nereden tanıyor?",
  "voice": {
@@ -65,7 +65,7 @@
    {
     "id": "h4",
     "who": "hikmet",
-    "gap": 5.0,
+    "gap": 5,
     "text": "Hay Allah, tabii ya! Nasıl da çıkaramadım?"
    },
    {
@@ -119,5 +119,16 @@
   "AYNA",
   "DİREKSİYON",
   "ENSE"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 42.926,
+  "kart": 53.475,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "87793ba9",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

@@ -1,0 +1,530 @@
+{
+ "e1": {
+  "key": "a3a733761d0d",
+  "trimmed": "a3a733761d0d",
+  "wkey": "a3a733761d0d",
+  "heard": "Anne ben çalışmaya başlıyorum.",
+  "words": [
+   {
+    "w": "Anne,",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "ben",
+    "t0": 0.3,
+    "t1": 0.54
+   },
+   {
+    "w": "çalışmaya",
+    "t0": 0.54,
+    "t1": 1.04
+   },
+   {
+    "w": "başlıyorum!",
+    "t0": 1.04,
+    "t1": 1.56
+   }
+  ],
+  "dur": 1.75
+ },
+ "h1": {
+  "key": "801bff59aa23",
+  "trimmed": "801bff59aa23",
+  "wkey": "801bff59aa23",
+  "heard": "Nehir her akşam odasına kapanıp tam bir saat gitar çalışırdı.",
+  "words": [
+   {
+    "w": "Nehir",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "her",
+    "t0": 0.4,
+    "t1": 0.58
+   },
+   {
+    "w": "akşam",
+    "t0": 0.58,
+    "t1": 0.98
+   },
+   {
+    "w": "odasına",
+    "t0": 0.98,
+    "t1": 1.38
+   },
+   {
+    "w": "kapanıp",
+    "t0": 1.38,
+    "t1": 1.94
+   },
+   {
+    "w": "tam",
+    "t0": 1.94,
+    "t1": 2.14
+   },
+   {
+    "w": "bir",
+    "t0": 2.14,
+    "t1": 2.34
+   },
+   {
+    "w": "saat",
+    "t0": 2.34,
+    "t1": 2.58
+   },
+   {
+    "w": "gitar",
+    "t0": 2.58,
+    "t1": 3.0
+   },
+   {
+    "w": "çalışırdı.",
+    "t0": 3.0,
+    "t1": 3.6
+   }
+  ],
+  "dur": 3.72
+ },
+ "h2": {
+  "key": "1dd26eb248e6",
+  "trimmed": "1dd26eb248e6",
+  "wkey": "1dd26eb248e6",
+  "heard": "Gitarı ona annesi Ayşe 6 ay önce almıştı.",
+  "words": [
+   {
+    "w": "Gitarı",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "ona",
+    "t0": 0.48,
+    "t1": 0.64
+   },
+   {
+    "w": "annesi",
+    "t0": 0.64,
+    "t1": 1.1
+   },
+   {
+    "w": "Ayşe",
+    "t0": 1.1,
+    "t1": 1.52
+   },
+   {
+    "w": "altı",
+    "t0": 2.18,
+    "t1": 2.78
+   },
+   {
+    "w": "ay",
+    "t0": 2.78,
+    "t1": 2.78
+   },
+   {
+    "w": "önce",
+    "t0": 2.78,
+    "t1": 2.78
+   },
+   {
+    "w": "almıştı.",
+    "t0": 2.78,
+    "t1": 2.78
+   }
+  ],
+  "dur": 2.901
+ },
+ "h3": {
+  "key": "51c353712bdb",
+  "trimmed": "51c353712bdb",
+  "wkey": "51c353712bdb",
+  "heard": "Her ay ders parasını da o veriyordu.",
+  "words": [
+   {
+    "w": "Her",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "ay",
+    "t0": 0.2,
+    "t1": 0.4
+   },
+   {
+    "w": "ders",
+    "t0": 0.4,
+    "t1": 0.64
+   },
+   {
+    "w": "parasını",
+    "t0": 0.64,
+    "t1": 1.18
+   },
+   {
+    "w": "da",
+    "t0": 1.18,
+    "t1": 1.34
+   },
+   {
+    "w": "o",
+    "t0": 1.34,
+    "t1": 1.5
+   },
+   {
+    "w": "veriyordu.",
+    "t0": 1.5,
+    "t1": 1.94
+   }
+  ],
+  "dur": 2.15
+ },
+ "h4": {
+  "key": "41448e2dc838",
+  "trimmed": "41448e2dc838",
+  "wkey": "41448e2dc838",
+  "heard": "Bir akşam, kapının arkasından yine o acemi giter sesi geliyordu.",
+  "words": [
+   {
+    "w": "Bir",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "akşam,",
+    "t0": 0.22,
+    "t1": 0.74
+   },
+   {
+    "w": "kapının",
+    "t0": 0.92,
+    "t1": 1.32
+   },
+   {
+    "w": "arkasından",
+    "t0": 1.32,
+    "t1": 2.04
+   },
+   {
+    "w": "yine",
+    "t0": 2.04,
+    "t1": 2.32
+   },
+   {
+    "w": "o",
+    "t0": 2.32,
+    "t1": 2.56
+   },
+   {
+    "w": "acemi",
+    "t0": 2.56,
+    "t1": 2.9
+   },
+   {
+    "w": "gitar",
+    "t0": 2.9,
+    "t1": 3.2
+   },
+   {
+    "w": "sesi",
+    "t0": 3.2,
+    "t1": 3.38
+   },
+   {
+    "w": "geliyordu.",
+    "t0": 3.38,
+    "t1": 4.02
+   }
+  ],
+  "dur": 4.181
+ },
+ "h5": {
+  "key": "6591ddcc509d",
+  "trimmed": "6591ddcc509d",
+  "wkey": "6591ddcc509d",
+  "heard": "Saat Dolunca Nehir annesinin yanına oturdu.",
+  "words": [
+   {
+    "w": "Saat",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "dolunca",
+    "t0": 0.48,
+    "t1": 0.9
+   },
+   {
+    "w": "Nehir,",
+    "t0": 0.9,
+    "t1": 1.3
+   },
+   {
+    "w": "annesinin",
+    "t0": 1.3,
+    "t1": 1.98
+   },
+   {
+    "w": "yanına",
+    "t0": 1.98,
+    "t1": 2.34
+   },
+   {
+    "w": "oturdu.",
+    "t0": 2.34,
+    "t1": 2.76
+   }
+  ],
+  "dur": 2.92
+ },
+ "h6": {
+  "key": "90cc726e8e17",
+  "trimmed": "90cc726e8e17",
+  "wkey": "90cc726e8e17",
+  "heard": "Annesi kızının eline abucuna aldı, bir süre sevdi.",
+  "words": [
+   {
+    "w": "Annesi",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "kızının",
+    "t0": 0.52,
+    "t1": 0.88
+   },
+   {
+    "w": "elini",
+    "t0": 0.88,
+    "t1": 1.3
+   },
+   {
+    "w": "avucuna",
+    "t0": 1.3,
+    "t1": 1.78
+   },
+   {
+    "w": "aldı,",
+    "t0": 1.78,
+    "t1": 2.22
+   },
+   {
+    "w": "bir",
+    "t0": 2.22,
+    "t1": 2.56
+   },
+   {
+    "w": "süre",
+    "t0": 2.56,
+    "t1": 2.96
+   },
+   {
+    "w": "sevdi.",
+    "t0": 2.96,
+    "t1": 3.28
+   }
+  ],
+  "dur": 3.4
+ },
+ "a1": {
+  "key": "b0f2874322c8",
+  "trimmed": "b0f2874322c8",
+  "wkey": "b0f2874322c8",
+  "heard": "Bu sesler telefondan mı geliyor? Kızım.",
+  "words": [
+   {
+    "w": "Bu",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "sesler",
+    "t0": 0.14,
+    "t1": 0.54
+   },
+   {
+    "w": "telefondan",
+    "t0": 0.54,
+    "t1": 1.2
+   },
+   {
+    "w": "mı",
+    "t0": 1.2,
+    "t1": 1.32
+   },
+   {
+    "w": "geliyor,",
+    "t0": 1.32,
+    "t1": 1.64
+   },
+   {
+    "w": "kızım?",
+    "t0": 2.0,
+    "t1": 2.3
+   }
+  ],
+  "dur": 2.45
+ },
+ "h7": {
+  "key": "5c67fab97756",
+  "trimmed": "5c67fab97756",
+  "wkey": "5c67fab97756",
+  "heard": "Ayşe kızının çalmadığını nereden anladı?",
+  "words": [
+   {
+    "w": "Ayşe",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "kızının",
+    "t0": 0.42,
+    "t1": 0.8
+   },
+   {
+    "w": "çalmadığını",
+    "t0": 0.8,
+    "t1": 1.48
+   },
+   {
+    "w": "nereden",
+    "t0": 1.48,
+    "t1": 1.98
+   },
+   {
+    "w": "anladı?",
+    "t0": 1.98,
+    "t1": 2.34
+   }
+  ],
+  "dur": 2.52
+ },
+ "d3": {
+  "key": "c26b7e902ee6",
+  "trimmed": "c26b7e902ee6",
+  "wkey": "c26b7e902ee6",
+  "heard": "buldum, nehirin parmak uçları yumuşacıktı.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "Nehirin",
+    "t0": 0.74,
+    "t1": 1.36
+   },
+   {
+    "w": "parmak",
+    "t0": 1.36,
+    "t1": 1.8
+   },
+   {
+    "w": "uçları",
+    "t0": 1.8,
+    "t1": 2.18
+   },
+   {
+    "w": "yumuşacıktı.",
+    "t0": 2.18,
+    "t1": 2.9
+   }
+  ],
+  "dur": 3.028
+ },
+ "d4": {
+  "key": "ce3f06dcd3d6",
+  "trimmed": "ce3f06dcd3d6",
+  "wkey": "ce3f06dcd3d6",
+  "heard": "Her akşam gitar çalanın parmak uçları birkaç haftada sertleşir.",
+  "words": [
+   {
+    "w": "Her",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "akşam",
+    "t0": 0.18,
+    "t1": 0.64
+   },
+   {
+    "w": "gitar",
+    "t0": 0.64,
+    "t1": 1.02
+   },
+   {
+    "w": "çalanın",
+    "t0": 1.02,
+    "t1": 1.42
+   },
+   {
+    "w": "parmak",
+    "t0": 1.42,
+    "t1": 1.86
+   },
+   {
+    "w": "uçları",
+    "t0": 1.86,
+    "t1": 2.3
+   },
+   {
+    "w": "birkaç",
+    "t0": 2.3,
+    "t1": 2.82
+   },
+   {
+    "w": "haftada",
+    "t0": 2.82,
+    "t1": 3.16
+   },
+   {
+    "w": "sertleşir.",
+    "t0": 3.16,
+    "t1": 3.82
+   }
+  ],
+  "dur": 3.91
+ },
+ "d6": {
+  "key": "b93933dea561",
+  "trimmed": "b93933dea561",
+  "wkey": "b93933dea561",
+  "heard": "Bunu gitar kursuna giden birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "gitar",
+    "t0": 0.26,
+    "t1": 0.66
+   },
+   {
+    "w": "kursuna",
+    "t0": 0.66,
+    "t1": 1.16
+   },
+   {
+    "w": "giden",
+    "t0": 1.16,
+    "t1": 1.48
+   },
+   {
+    "w": "birine",
+    "t0": 1.48,
+    "t1": 1.84
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.84,
+    "t1": 2.22
+   }
+  ],
+  "dur": 2.39
+ }
+}

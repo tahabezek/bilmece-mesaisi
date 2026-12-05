@@ -18,7 +18,7 @@ Sayaç (grup, dört yüz panonun üstünde; ortaya doğrusal itme 1,00 → 1,07x
 - **Referans cevap (arşiv, kesilir):** Ferhat yalan söylüyor; Kerem ve Mecnun âşık, Ferhat değil. (Ferhat doğru söyleseydi üç söz de doğru olurdu.)
 - **İlk akla gelen (yanlış):** Ferhat (en gür iddia onun) ya da "hiç kimse".
 - **Cevap olanlar:** İsmet ve Sinan hiçbir plânda tek değil (İsmet: grup / İsmet+Hikmet+Kerem / Ferhat+Kerem / Hikmet+İsmet; Sinan: grup / Defne+Ferhat / üçlü). Sayaçta kamera ortaya iter.
-- **Kadro ve çizim:** Hikmet, Defne, Necmi, Kerem (`genc`, konuşmaz) cast.js'ten. Sinan: `b098.js`'teki kartın aynısı (`b108_sinan`). İsmet (`b108_ismet`, 109'daki ile birebir aynı): Kerem'in kartından; kısa, yuvarlak yüzlü, iri gözlü, dik saç, bordo yelek, beyaz gömlek, elinde çay tepsisi; masum ve sevimli.
+- **Kadro ve çizim:** Hikmet, Defne, Necmi, Kerem (`genc`, konuşmaz) cast.js'ten. Sinan: `b098.js`'teki kartın aynısı (`b108_sinan`). İsmet (`b108_ismet`, 104/109'daki ile birebir aynı): Kerem'in kartından; kısa, yuvarlak yüzlü, iri gözlü, düz yana taranmış saç, kalın bıyık, beyaz ceket, kırmızı papyon, elinde çay tepsisi; masum ve sevimli. (4 Ara: `b104_ismet`'e eşlendi; eski diken saç ve bordo yelek kadrajdaki Kerem'e benziyordu.)
 - **Ses:** Hikmet (Ahmet −6 Hz −4%), Defne (Emel), Necmi (onaylı titreme), Sinan (Ahmet +10 Hz +3%, 098 ile aynı), İsmet (Ahmet +24 Hz +4%). Formant ve son işlem yok.
 - **Döngüler:** pencerede kar, çaydan buhar, duvar saati; tokmak iki vuruş; Defne'nin kalemi zabıtta yazar.
 - **Sızıntı yasağı:** "Ferhat yalan", "Kerem ve Mecnun" (kesimden önce sözde, ekranda ve açıklamada yok).

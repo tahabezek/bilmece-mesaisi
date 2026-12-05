@@ -1,0 +1,138 @@
+{
+ "id": "124-bayram-kapisi",
+ "num": 124,
+ "sira": 97,
+ "bpm": 120,
+ "slug": "bayram-kapisi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#bayram",
+  "#kardes",
+  "#mantik"
+ ],
+ "card": [
+  "Kardeşlerden ikisi kapıya geldi.",
+  "Kaç kız, kaç erkek kardeşler?"
+ ],
+ "caption": "Zeka sorusu: Bayram sabahı Hikmet Bey'in kapısını mahalleden bir kardeş grubu çalar. Kapıda yalnız ikisi var: Elif ile Emir; öbür kardeşler aşağıda, merdivende bekliyor. Hikmet Bey şeker kâsesini alıp sorar: \"Kaç kardeşsiniz, kaç şeker vereyim?\" Elif: \"Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\" Emir: \"Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\" Hepsi aynı ailenin çocukları; kimse kendini saymıyor.\n\nKaç kız, kaç erkek kardeşler?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Hoş geldiniz çocuklar! Kaç kardeşsiniz, kaç şeker vereyim?",
+    "not": "Hikmet kapıda, şeker kâsesi elinde; Emir elini öper"
+   },
+   {
+    "id": "e1",
+    "who": "defne",
+    "gap": 0.4,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "İyi bayramlar, Hikmet amca! Öbürleri aşağıda, merdivende bekliyor.",
+    "not": "Elif (10 yaşında): sahnede who = b124_elif; ses Emel +28 Hz, +2% (117 Ada ayarı, son işlem yok)"
+   },
+   {
+    "id": "m1",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+6%",
+    "pitch": "+50Hz",
+    "text": "Kaç kardeş olduğumuzu bilmeceyle söyleyeceğiz!",
+    "not": "Emir (8 yaşında): sahnede who = b124_emir; ses Emel +50 Hz, +6% (117 Efe ayarı, son işlem yok)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Bilmeceyle mi? Hadi bakalım, söyleyin."
+   },
+   {
+    "id": "e2",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+2%",
+    "pitch": "+28Hz",
+    "text": "Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.",
+    "not": "Elif, Emir'e bakıp kıkırdar"
+   },
+   {
+    "id": "m2",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+6%",
+    "pitch": "+50Hz",
+    "text": "Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.",
+    "not": "Emir, Elif'e bakıp kıkırdar"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Siz beni sınıyorsunuz! Durun bakalım; kaç kız, kaç erkek kardeşsiniz?",
+    "tts": "Siz beni sınıyorsunuz! Durun bakalım, kaç kız, kaç erkek kardeşsiniz?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Dört kız, üç erkeksiniz."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Elif'in üç kız, üç erkek kardeşi var. Emir'in iki erkek kardeşi, dört kız kardeşinin yarısı.",
+    "tts": "Elifin üç kız, üç erkek kardeşi var. Emirin iki erkek kardeşi, dört kız kardeşinin yarısı."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu kardeşi çok olan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h3>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "YEDİ",
+  "DÖRT KIZ",
+  "ÜÇ ERKEK",
+  "ÜÇ KIZ KARDEŞİM",
+  "İKİ ERKEK KARDEŞİM",
+  "DÖRT KIZ KARDEŞİM"
+ ],
+ "cevapsiz": {
+  "kesim": 38.792,
+  "kart": 51.468,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "b1489f1a",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

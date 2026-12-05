@@ -14,7 +14,7 @@ Sayaç (10 sn): ikili plan, doğrusal itme 1,3 → 1,42 (Defne eli çenesinde d�
 
 - **Logline:** Hikmet Bey bir düğünde yan masadaki adamı tanıyor ama çıkaramıyor; adam da onun gözlerini tanıyor; adam vestiyere yürürken Hikmet Bey arkasından bakınca hatırlıyor.
 - **Akılda kalacak tek şey:** Yirmi yıl bir metre arayla durup birbirinin yüzünü bilmemek: biri hep öbürünün arkasında.
-- **Kart:** `İki adam birbirini tanıyor.` (27) / `Ama nereden, ikisi de bilmiyor.` (31).
+- **Kart:** `İki adam birbirini tanıyor.` (27) / `Nereden tanıdıkları bilinmiyor.` (31; 4 Ara: eksiltili kart tam cümle oldu).
 - **Referans cevap (arşiv, kesilir):** Adam, Hikmet Bey'in yirmi yıldır bindiği servisin şoförü; Hikmet Bey hep arkasında oturur, ensesini görür; şoför onu yalnız dikiz aynasından, bir çift göz olarak bilir.
 - **Kadro:** Hikmet Bey, Defne (ve anlatıcı sesi); yan karakterler: yan masadaki adam (`b106_adam`, Kerem'in kartından: kahve takım, kırmızı kravat, koyu kır saç, kalın bıyık; arkadan görünüşü `b106_adam_arka` + `arkaBas`), vestiyer görevlisi (`b106_vestiyer`, Defne'nin kartından, sessiz). Kerem, Necmi yok.
 - **Kimlik kilidi:** Adamın sağ kulağının arkasında beyaz tutam, ensesinde (ortanın biraz solunda) koyu ben. Önden: tutamın ucu sağ kulağının (ekranda sol) arkasından görünür; yandan (yürüyüş): tutam ve ben; arkadan: tutam ekranda sağ kulakta, ben ensede. Üç çizim fonksiyonu tek yerde: `onDetay`, `yanDetay`, `arkaBas`.
@@ -56,7 +56,7 @@ Sayaç (10 sn): ikili plan, doğrusal itme 1,3 → 1,42 (Defne eli çenesinde d�
 **Taslağa göre değişenler (şartlar ve cevap aynı)**
 - "sabah akşam yarımşar saat" → "sabah yarım saat, akşam yarım saat": whisper "yarımşar"ı "yarım şarj" duydu. Anlam aynı.
 - "Tabii ya!" → "Hay Allah, tabii ya! Nasıl da çıkaramadım?": "Ah," ile başlayan sürümde "Ah" yutuldu; T ile başlayan satır tuzağından da kaçınıldı.
-- Anlatıcı satırı Defne'nin sesiyle, kuyruksuz balonla, ekranda kimsenin ağzı oynamadan (Defne o planda yok); soru ise Defne'nin sahnedeki sözü.
+- Anlatıcı satırı Defne'nin sesiyle, ekranda kimsenin ağzı oynamadan (Defne o planda yok); soru ise Defne'nin sahnedeki sözü. (4 Ara, bağımsız göz: satır artık balonsuz anlatıcı yazısı, açık yazı + koyu kontur; yuz/anl planlarında Defne kadrajın tamamen dışında.)
 
 ## Beş test (kullanıcının ölçütü) ve ilk akla gelen cevap
 - **İlk akla gelen cevap (tahminim):** "Aynı serviste / otobüste her gün yan yana oturan iki yolcu" (ya da "aynı asansör"). Bu yanlış: yan yana oturan yolcular birbirinin yüzünü tanır. Doğrusu için biri hep öbürünün arkasında, öbürü onu yalnız gözlerinden (aynadan) görüyor olmalı. "Sabah akşam yarım saat" işe gidiş gelişi düşündürür ama şoför–yolcu ve "yüzü değil enseyi, göz değil yüzü" çıkarımı ayrıca gerekir.
@@ -68,3 +68,6 @@ Sayaç (10 sn): ikili plan, doğrusal itme 1,3 → 1,42 (Defne eli çenesinde d�
 ## Kritik (stil kareleri, 3 Ara; tam render gece)
 Düzeltilenler: oturanların bacakları örtünün altından görünüyordu → masanın arkasındakiler zemin çizgisinde kırpılıyor (`altKes`); masa ortasındaki uzun çiçek adamın yüzünü örtüyordu → alçak çiçek + mum (alev döngüsü); arkadaki dans eden çift yüzlerin yanında kalabalık yapıyordu → kaldırıldı, kemer küçüldü; arkadan baş "yüzsüz yüz" gibi okunuyordu → saç kulak memesine kadar iner, ensede dar deri bandı ve ben; alna vurma görünmüyordu (baş kollardan sonra çiziliyor) → kol ve avuç başın üstüne yeniden çiziliyor, yol dışarıdan yay çizer; geniş ve ikili planlarda zemin %30'u aşıyordu → masalar yaklaştı, kadraj aşağı indi, ön plana masa eklendi; "VESTİYER" tabelası kartın ve adamın başının altında kalıyordu → sola ve aşağı alındı; zaman hapı Hikmet'in saçına değiyordu → y 562.
 Bağımsız göz: gece, kesilmiş film üzerinde yapılacak.
+
+**Görsel-mantık düzeltmesi (4 Ara, kullanıcı notu):** Yüz yüze planda Hikmet Bey adamın solundaydı ve kameraya bakıyordu; tutamın olduğu taraftaydı. Artık adamın karşısında, tutamın öbür tarafında (ekranda adamın sağı) ayakta duruyor: yan görünüş, adama dönük, öne eğik, eli adamın masasında. Adamın başı ve gözleri ona dönüyor. Göz insertı Hikmet Bey'in bakış açısı: adam kameraya, hafif yukarı bakıyor; tutam bu açıdan görünmediği için insertte çizilmiyor. Düğün biterken adam kalkınca ve sayaç boyunca Hikmet Bey yan görünüşte başını sağa, vestiyere çeviriyor (önden görünüşte kalın gözlük yüzünden bakış seçilmiyordu).
+Koordinatör notu (4 Ara): anlatıcı satırı d1 kutusuz yazıdan kanal standardı kuyruksuz anlatıcı kutusuna döndü (altyazı kutusu, sol şerit; ağız oynamaz). Açılışta (grup/ikili) adamın başı Hikmet Bey'in masası tarafına, aşağı kaşığa dönük; tutam başın arkasına döndüğü için bu planlarda önden ucu çizilmiyor.

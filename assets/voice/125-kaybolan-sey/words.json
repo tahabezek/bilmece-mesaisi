@@ -1,0 +1,431 @@
+{
+ "n1": {
+  "key": "3b8e35f59cfe",
+  "trimmed": "3b8e35f59cfe",
+  "wkey": "3b8e35f59cfe",
+  "heard": "Defneciğim, öyle bir şey varki adını söylediğin anda kaybolur.",
+  "words": [
+   {
+    "w": "Defneciğim,",
+    "t0": 0.0,
+    "t1": 0.7
+   },
+   {
+    "w": "öyle",
+    "t0": 1.0,
+    "t1": 1.16
+   },
+   {
+    "w": "bir",
+    "t0": 1.16,
+    "t1": 1.43
+   },
+   {
+    "w": "şey",
+    "t0": 1.43,
+    "t1": 1.7
+   },
+   {
+    "w": "var",
+    "t0": 1.7,
+    "t1": 1.97
+   },
+   {
+    "w": "ki",
+    "t0": 1.97,
+    "t1": 2.24
+   },
+   {
+    "w": "adını",
+    "t0": 2.24,
+    "t1": 2.5
+   },
+   {
+    "w": "söylediğin",
+    "t0": 2.5,
+    "t1": 3.18
+   },
+   {
+    "w": "anda",
+    "t0": 3.18,
+    "t1": 3.4
+   },
+   {
+    "w": "kaybolur.",
+    "t0": 3.4,
+    "t1": 4.04
+   }
+  ],
+  "dur": 4.14
+ },
+ "n2": {
+  "key": "cc67eb89e1a3",
+  "trimmed": "cc67eb89e1a3",
+  "wkey": "cc67eb89e1a3",
+  "heard": "Haydi Bil Bakalım, Nedir O?",
+  "words": [
+   {
+    "w": "Haydi",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "bil",
+    "t0": 0.4,
+    "t1": 0.56
+   },
+   {
+    "w": "bakalım,",
+    "t0": 0.56,
+    "t1": 1.04
+   },
+   {
+    "w": "nedir",
+    "t0": 1.32,
+    "t1": 1.72
+   },
+   {
+    "w": "o?",
+    "t0": 1.72,
+    "t1": 1.82
+   }
+  ],
+  "dur": 1.95
+ },
+ "d1": {
+  "key": "33e2c3f4ed61",
+  "trimmed": "33e2c3f4ed61",
+  "wkey": "33e2c3f4ed61",
+  "heard": "Sır mı? Söyleyince sır kalmaz ki.",
+  "words": [
+   {
+    "w": "Sır",
+    "t0": 0.0,
+    "t1": 0.41
+   },
+   {
+    "w": "mı?",
+    "t0": 0.41,
+    "t1": 0.82
+   },
+   {
+    "w": "Söyleyince",
+    "t0": 0.82,
+    "t1": 1.28
+   },
+   {
+    "w": "sır",
+    "t0": 1.28,
+    "t1": 1.54
+   },
+   {
+    "w": "kalmaz",
+    "t0": 1.54,
+    "t1": 2.0
+   },
+   {
+    "w": "ki.",
+    "t0": 2.0,
+    "t1": 2.14
+   }
+  ],
+  "dur": 2.278
+ },
+ "n4": {
+  "key": "6d084a66c399",
+  "trimmed": "6d084a66c399",
+  "wkey": "6d084a66c399",
+  "heard": "Yok yok, sır değil.",
+  "words": [
+   {
+    "w": "Yok",
+    "t0": 0.0,
+    "t1": 0.353
+   },
+   {
+    "w": "yok,",
+    "t0": 0.353,
+    "t1": 0.707
+   },
+   {
+    "w": "sır",
+    "t0": 0.707,
+    "t1": 1.06
+   },
+   {
+    "w": "değil.",
+    "t0": 1.06,
+    "t1": 1.34
+   }
+  ],
+  "dur": 1.54
+ },
+ "d2": {
+  "key": "2486e548fc63",
+  "trimmed": "2486e548fc63",
+  "wkey": "2486e548fc63",
+  "heard": "Rüya mı o zaman anlatınca uçup gider.",
+  "words": [
+   {
+    "w": "Rüya",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "mı",
+    "t0": 0.38,
+    "t1": 0.56
+   },
+   {
+    "w": "o",
+    "t0": 0.56,
+    "t1": 0.74
+   },
+   {
+    "w": "zaman?",
+    "t0": 0.74,
+    "t1": 0.96
+   },
+   {
+    "w": "Anlatınca",
+    "t0": 0.96,
+    "t1": 1.86
+   },
+   {
+    "w": "uçup",
+    "t0": 1.86,
+    "t1": 2.16
+   },
+   {
+    "w": "gider.",
+    "t0": 2.16,
+    "t1": 2.34
+   }
+  ],
+  "dur": 2.588
+ },
+ "n3": {
+  "key": "07cc6d7a327c",
+  "trimmed": "07cc6d7a327c",
+  "wkey": "07cc6d7a327c",
+  "heard": "Söyleyince kaybolur dedim, anlatınca değil.",
+  "words": [
+   {
+    "w": "Söyleyince",
+    "t0": 0.0,
+    "t1": 0.72
+   },
+   {
+    "w": "kaybolur",
+    "t0": 0.72,
+    "t1": 1.38
+   },
+   {
+    "w": "dedim,",
+    "t0": 1.38,
+    "t1": 1.6
+   },
+   {
+    "w": "anlatınca",
+    "t0": 1.94,
+    "t1": 2.56
+   },
+   {
+    "w": "değil.",
+    "t0": 2.56,
+    "t1": 2.82
+   }
+  ],
+  "dur": 3.01
+ },
+ "n5": {
+  "key": "2b7a1b3644bf",
+  "trimmed": "2b7a1b3644bf",
+  "wkey": "2b7a1b3644bf",
+  "heard": "Mesai bitmeden bilirsen yarınki çaylar benden.",
+  "words": [
+   {
+    "w": "Mesai",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "bitmeden",
+    "t0": 0.58,
+    "t1": 1.1
+   },
+   {
+    "w": "bilirsen",
+    "t0": 1.1,
+    "t1": 1.66
+   },
+   {
+    "w": "yarınki",
+    "t0": 1.66,
+    "t1": 2.12
+   },
+   {
+    "w": "çaylar",
+    "t0": 2.12,
+    "t1": 2.6
+   },
+   {
+    "w": "benden.",
+    "t0": 2.6,
+    "t1": 3.06
+   }
+  ],
+  "dur": 3.25
+ },
+ "dq": {
+  "key": "39f049a7fbb2",
+  "trimmed": "39f049a7fbb2",
+  "wkey": "39f049a7fbb2",
+  "heard": "adını söylediğim anda kaybolan şey ne olabilir.",
+  "words": [
+   {
+    "w": "Adını",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "söylediğim",
+    "t0": 0.26,
+    "t1": 0.78
+   },
+   {
+    "w": "anda",
+    "t0": 0.78,
+    "t1": 0.96
+   },
+   {
+    "w": "kaybolan",
+    "t0": 0.96,
+    "t1": 1.52
+   },
+   {
+    "w": "şey",
+    "t0": 1.52,
+    "t1": 1.67
+   },
+   {
+    "w": "ne",
+    "t0": 1.67,
+    "t1": 1.82
+   },
+   {
+    "w": "olabilir?",
+    "t0": 1.82,
+    "t1": 2.1
+   }
+  ],
+  "dur": 2.34
+ },
+ "d3": {
+  "key": "872be1bbdaf3",
+  "trimmed": "872be1bbdaf3",
+  "wkey": "872be1bbdaf3",
+  "heard": "buldum bu sessizlik",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Bu",
+    "t0": 0.46,
+    "t1": 0.86
+   },
+   {
+    "w": "sessizlik.",
+    "t0": 0.86,
+    "t1": 1.42
+   }
+  ],
+  "dur": 1.558
+ },
+ "d4": {
+  "key": "db649f42ecbc",
+  "trimmed": "db649f42ecbc",
+  "wkey": "db649f42ecbc",
+  "heard": "Sessizlik dediğin an ses çıkarırsın, sessizlik bozulur.",
+  "words": [
+   {
+    "w": "Sessizlik",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "dediğin",
+    "t0": 0.56,
+    "t1": 0.88
+   },
+   {
+    "w": "an",
+    "t0": 0.88,
+    "t1": 1.05
+   },
+   {
+    "w": "ses",
+    "t0": 1.05,
+    "t1": 1.22
+   },
+   {
+    "w": "çıkarırsın,",
+    "t0": 1.22,
+    "t1": 1.8
+   },
+   {
+    "w": "sessizlik",
+    "t0": 2.0,
+    "t1": 2.48
+   },
+   {
+    "w": "bozulur.",
+    "t0": 2.48,
+    "t1": 2.88
+   }
+  ],
+  "dur": 3.0
+ },
+ "d6": {
+  "key": "725c5fdb0a9d",
+  "trimmed": "725c5fdb0a9d",
+  "wkey": "725c5fdb0a9d",
+  "heard": "Bunu çok konuşan bir arkadaşına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "çok",
+    "t0": 0.2,
+    "t1": 0.4
+   },
+   {
+    "w": "konuşan",
+    "t0": 0.4,
+    "t1": 0.86
+   },
+   {
+    "w": "bir",
+    "t0": 0.86,
+    "t1": 0.98
+   },
+   {
+    "w": "arkadaşına",
+    "t0": 0.98,
+    "t1": 1.56
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.56,
+    "t1": 1.88
+   }
+  ],
+  "dur": 2.05
+ }
+}

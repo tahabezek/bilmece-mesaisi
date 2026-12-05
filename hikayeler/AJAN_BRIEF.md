@@ -71,6 +71,14 @@ Bu sette bağımsız gözün en sık bulduğu hatalar, baştan önle:
 - **İşaret eden el nesneyi değil boşluğu gösteriyor.**
 - **Kart eksiltili ya da iki anlamlı** ("Yalnız…" = "ama"); kart kapaktır, tek başına anlaşılmalı.
 
+## Görsel-mantık tutarlılığı (4 Ara 2026, kullanıcı)
+
+> "Videodaki görsel kareler de hikâyemizi desteklemeli, cevabı özellikle; mantıksız bir sekans olmamalı."
+
+- Kareler referans cevabın fiziğiyle tutarlı olur: kim nerede durur/oturur, nereye bakar, kim neyi nereden görebilir, nesneler sahneden sahneye aynı yerde ve biçimde kalır, zaman/ışık/kıyafet hikâyeyle uyumlu olur.
+- Hiçbir kare cevabı imkânsız kılmaz ya da başka bir cevabı desteklemez. Hedef: cevap gösterilmez ama izleyici cevabı öğrendiğinde videoya dönüp "evet, öyleydi" diyebilir.
+- Kendi göz kontrolünde sızıntıdan ayrı olarak bu maddeyi de denetle; raporda "görsel-mantık: temiz / şu düzeltildi" yaz.
+
 ## Sınırlar
 - **Paylaşılan dosyalara yazma:**
   - `engine/hikaye.js, mekan.js, cast.js, office.js, sahne.js, kalip.js, core.js, bolum.html`

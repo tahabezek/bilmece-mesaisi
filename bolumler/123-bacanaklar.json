@@ -1,0 +1,164 @@
+{
+ "id": "123-bacanaklar",
+ "num": 123,
+ "sira": 96,
+ "bpm": 120,
+ "slug": "bacanaklar",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#bayram",
+  "#bulmaca"
+ ],
+ "card": [
+  "Dört kız kardeş, dört eş.",
+  "Beş ipucuyla: kim kiminle evli?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey'in bayram sofrasında dört kız kardeş ve eşleri var. Kızlar Gönül, Nermin, Sevim ve Türkan; yaşları 25, 26, 29 ve 31 (sırası karışık). Eşleri Ahmet, Celal, Kemal ve Tarık; yaşları 27, 29, 30 ve 33 (sırası karışık). İpuçları: 1) Tarık, Türkan'dan yaşlı. 2) Kemal'in eşi, Tarık'ın eşinden genç. 3) Ahmet, Celal'den genç ama Nermin'in eşinden yaşlı. 4) Gönül'ün eşi, Türkan'dan iki yaş küçük. 5) Tarık'ın eşi ile Celal arasında dört yaş fark var.\n\nKim kiminle evli?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Dört kız kardeş, dört eş. Kim kiminle evli?"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Kızlar yirmi beş, yirmi altı, yirmi dokuz ve otuz bir yaşında."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Eşleri yirmi yedi, yirmi dokuz, otuz ve otuz üç yaşında."
+   },
+   {
+    "id": "k1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+2%",
+    "pitch": "+14Hz",
+    "text": "Kimse alınmasın ama Tarık, Türkan'dan yaşlı.",
+    "tts": "Kimse alınmasın ama Tarık, Türkandan yaşlı.",
+    "not": "Kemal (yan karakter, damat): sahnede who = b123_kemal; ses Ahmet +14 Hz, +2% (son işlem yok)"
+   },
+   {
+    "id": "g1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+8%",
+    "pitch": "-6Hz",
+    "text": "Bir de şu var: Kemal'in eşi, Tarık'ın eşinden genç.",
+    "tts": "Bir de şu var: Kemalin eşi, Tarıkın eşinden genç.",
+    "not": "Gönül (yan karakter, kız kardeş): sahnede who = b123_gonul; ses Emel -6 Hz, +8%"
+   },
+   {
+    "id": "s1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+10%",
+    "pitch": "+12Hz",
+    "text": "Ayrıca Ahmet, Celal'den genç ama Nermin'in eşinden yaşlı.",
+    "tts": "Ayrıca Ahmet, Celalden genç ama Nerminin eşinden yaşlı.",
+    "not": "Sevim (yan karakter, kız kardeş): sahnede who = b123_sevim; ses Emel +12 Hz, +10%"
+   },
+   {
+    "id": "r1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "+6%",
+    "pitch": "-16Hz",
+    "text": "Benden de bir tane: Gönül'ün eşi, Türkan'dan iki yaş küçük.",
+    "tts": "Benden de bir tane: Gönülün eşi, Türkandan iki yaş küçük.",
+    "not": "Nermin (yan karakter, kız kardeş): sahnede who = b123_nermin; ses Emel -16 Hz, +6%"
+   },
+   {
+    "id": "a1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+0%",
+    "pitch": "-16Hz",
+    "text": "Son ipucu: Tarık'ın eşi ile Celal arasında dört yaş fark var.",
+    "tts": "Son ipucu: Tarıkın eşi ile Celal arasında dört yaş fark var.",
+    "not": "Ahmet (yan karakter, damat): sahnede who = b123_ahmet; ses Ahmet -16 Hz, +0%"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Hadi bakalım, kim kiminle evli?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Tarık otuz üç yaşında olmalı."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Gönül ile Ahmet, Sevim ile Tarık, Nermin ile Kemal, Türkan ile Celal."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu bayram sofrasındaki bacanağına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h4>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "GÖNÜL İLE AHMET",
+  "AHMET İLE GÖNÜL",
+  "SEVİM İLE TARIK",
+  "TARIK İLE SEVİM",
+  "NERMİN İLE KEMAL",
+  "KEMAL İLE NERMİN",
+  "TÜRKAN İLE CELAL",
+  "CELAL İLE TÜRKAN",
+  "GÖNÜL'ÜN EŞİ AHMET",
+  "SEVİM'İN EŞİ TARIK",
+  "NERMİN'İN EŞİ KEMAL",
+  "TÜRKAN'IN EŞİ CELAL",
+  "29'LUK ÇİFT",
+  "TARIK 33",
+  "TARIK OTUZ ÜÇ"
+ ],
+ "cevapsiz": {
+  "kesim": 43.539,
+  "kart": 55.117,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "89a66cb4",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: pano ipuçları belgeyle aynı, tek çözüm doğrulandı (bac.mjs), çiftler yan yana değil; açılış ve sayaç kadrajı yaklaştırıldı"
+ }
+}

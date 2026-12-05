@@ -5,7 +5,7 @@
 // tek açar: hepsi davetiye. "Biri Necmi'nin gitmesini istemiyor. Ama dilekçeyi kim aldı?" (Cevap arşivde kalır, kesilir.)
 // Video notu: kimse zarflara uzanırken gösterilmez; deste ziyaret planlarında kadraj kenarında; Necmi kötü niyetli çizilmez.
 // İsmet yan karakterdir: cast.js'e dokunulmadan Kerem'in (genc) kartından bu dosyada türetilir; kart 108/109'daki İsmet'in
-// birebir kopyasıdır (3 Ara: 104, 108, 109'da aynı çizim, aynı ses Ahmet +24 Hz +4%).
+// ölçüleri ve sesi aynıdır (Ahmet +24 Hz +4%); (4 Ara) kıyafet ve saç hikâye dosyasındaki tarife çekildi (beyaz ceket, papyon, bıyık).
 // Her kare t'nin saf fonksiyonudur; Math.random yok; anlar ses çizelgesindeki kelime çapalarından okunur.
 import * as H from './hikaye.js';
 import * as M from './mekan.js';
@@ -19,18 +19,19 @@ const kar = (a, b, u) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u)];
 const IS = 'b104_ismet';
 if (!H.CARDS[IS]) {
   const g = H.CARDS.genc;
-  // İsmet: ofisin çaycısı (108/109'daki kartın aynısı). Kısa boylu, yuvarlak yüzlü, iri gözlü; dik kısa saç, bordo yelek,
-  // beyaz gömlek kolları, siyah pantolon. Siluet: kısa + yuvarlak baş + elinde çay tepsisi.
+  // İsmet: ofisin çaycısı. Kısa boylu, yuvarlak yüzlü, iri gözlü; düz yana taranmış saç, kalın bıyık, beyaz ceket, kırmızı
+  // papyon, siyah pantolon (hikâye dosyasındaki tarif). (4 Ara) Kerem'in diken saçı kaldırıldı: izleyici Kerem sanmasın.
+  // Siluet: kısa + yuvarlak baş + bıyık + beyaz ceket + elinde çay tepsisi.
   H.CARDS[IS] = {
     ...g, key: IS, name: 'İsmet', role: 'çaycı (yan karakter)', seed: 1081,
     head: { w: 0.98, h: 1.0, ear: 0.13 }, neck: 0.06,
-    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#8E3B2E', shade: '#72301F' },
+    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#F4F1EA', shade: '#D8D2C4' },
     arm: { ...g.arm, upper: 0.42, lower: 0.4, w: 0.17, color: '#F4F1EA', shade: '#D8D2C4' },
     leg: { ...g.leg, upper: 0.44, lower: 0.42, color: '#2E2F33', shade: '#222326' },
     shoe: { ...g.shoe, color: '#2A1E17' },
     skin: '#E2AC80', skinShade: '#C99268', hair: '#2A1F1A',
     eyes: { gap: 0.34, w: 0.21, h: 0.26, y: 0.04 },
-    features: ['waistcoat', 'hairSpiky'],
+    features: ['jacket', 'hairSlick', 'mustacheThick'],
   };
 }
 const I_BOY = 222;   // 108/109'daki ölçek
@@ -324,7 +325,7 @@ export function build(ep, tl) {
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
   // İsmet'in satırı Ahmet sesiyle (perde ve hızla ayrışır): dudak ve balon kuyruğu İsmet'e bağlanır
   const kim = l => l.id === 'i1' ? { ...l, who: IS } : l;
-  const kis = { n0: tm.desteKes + 0.3, h4: tm.cd0 + 0.25 };
+  const kis = { n0: tm.desteKes + 0.3, h4: tm.cd0 - 0.35 };   // (4 Ara) h4 balonu sayaç girmeden (cd0 − 0,05) tamamen kalkar
   const tlS = { ...tl, lines: tl.lines.map(kim).map(l => kis[l.id] ? { ...l, t1: Math.min(l.t1, kis[l.id]) } : l) };
   const tlA = { ...tl, lines: [] };
   const tlD = { ...tl, lines: tl.lines.map(kim) };
@@ -360,7 +361,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
     if (id === 'atla') H.zamanHapi(K, t, tm.atla + 0.1, tm.P1 - 0.06, 'TOPLANTI SÜRERKEN', { y: 1060, saat: 10.3 });   // kesmede hap da gider (İsmet'in yüzüne binmez)
-    H.zamanHapi(K, t, tm.P4 + 0.2, tm.acKes - 0.02, 'ÖĞLEN', { y: 1300, saat: 12.1 });
+    if (id === 'don') H.zamanHapi(K, t, tm.P4 + 0.2, tm.acKes + 1, 'ÖĞLEN', { y: 1300, saat: 12.1 });   // (4 Ara) kesmede aynı karede gider
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
     if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { h1: 2, n0: 2, h4: 4, d4: 6 }, kuyruksuz: INS(id) });
     if (globalThis.__dbg) H.guvenliAlan(K);
@@ -473,6 +474,8 @@ function sahne(K, t, S, B) {
   if (id === 'grup' || id === 'ikili' || id === 'ikili2' || id === 'necmi') {
     const x = id === 'grup' ? 380 : id === 'necmi' ? 470 : 620;
     const np = H.kisi('necmi', { x, y: 1500, expr: IF.kaygi, ...POZ.dur, head: { tilt: 0, look: [0, 0] } });
+    // (4 Ara) eşit fırsat: Necmi de İsmet ve Defne gibi masanın sol köşesine (çay ve dosya hizası) iki yan adımla gelir; desteye uzanmaz
+    if (id === 'necmi') H.yanAdim(np, t, { t0: tm.P3 + 0.6, x0: 470, x1: 560, adim: 2 });
     const nO = { heads };
     let nZ = null;
     const HK = [960, 850];

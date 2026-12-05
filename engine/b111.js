@@ -273,6 +273,8 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
       const k = S.KAMp.sayac, u = clamp01((t - tm.sayac) / (tm.buldum - tm.sayac));
       Object.assign(cam, { zoom: Math.exp(lerp(Math.log(k[0]), Math.log(k[0] * 1.05), u)), cx: k[1], cy: lerp(k[2], k[2] - 12, u) });
     }
+    // (4 Ara, hareket kapısı) pano planlarında yüz şeridi panonun üstünde dar kalır: bekleyiş boyunca doğrusal itme
+    if (B.sc.pano && ITME[B.sc.id]) { const [z, dx, o] = ITME[B.sc.id]; itme(cam, clamp01(B.sc.lt / (B.sc.t1 - B.sc.t0)), z, dx, o); }
   },
   dunya(K, t, B) { sahne(K, t, S, B); },
   ekran(K, t, B) {
@@ -287,6 +289,15 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   },
 });
 const YA0 = 1240;
+// (4 Ara) Bekleyişte doğrusal itme: plan boyunca zoom ×(1 + z (u − o)); başların üst hizası (ekran y = ay) sabit kalır,
+// yüzler panoya doğru büyür, kartın altına girmez. dx: plan boyunca dünya px yana kayma. o = 0: plan asıl kadrajla başlar;
+// o = 0,5: asıl kadraj planın ortasında; o = 1: plan biraz genişten başlar, asıl kadrajda biter (kenardaki yüz kesilmez).
+// Pano ve sayaç ekran uzayında, kıpırdamaz.
+const ITME = { g1: [0.08, 40], g2: [0.08, 40], g3: [0.08, 40], sayac: [0.1, 0, 1] };
+function itme(cam, u, z, dx = 0, o = 0, ax = 540, ay = 540) {
+  const z0 = cam.zoom, z1 = z0 * (1 + z * (u - o)), wx = cam.cx + (ax - 540) / z0, wy = cam.cy + (ay - 960) / z0;
+  cam.zoom = z1; cam.cx = wx - (ax - 540) / z1 + dx * (u - o); cam.cy = wy - (ay - 960) / z1;
+}
 
 // ═══════════════════════════ Dünya ═══════════════════════════
 const bak = (k, p, q) => { const h = H.eklem(k, p, 'head'); return [Math.max(-0.75, Math.min(0.75, (q[0] - h[0]) / 380)), Math.max(-0.5, Math.min(0.55, (q[1] - h[1]) / 420))]; };

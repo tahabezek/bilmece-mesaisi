@@ -31,7 +31,7 @@
    {
     "id": "n0",
     "who": "necmi",
-    "gap": 4.0,
+    "gap": 4,
     "text": "Bizim Kerem'in jetonu geç düşüyor.",
     "tts": "Bizim Keremin jetonu geç düşüyor."
    },
@@ -103,5 +103,16 @@
   "OKUYOR",
   "DİLİ BİLİYOR",
   "İNGİLİZCE"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 38.409,
+  "kart": 47.637,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "657f83d2",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

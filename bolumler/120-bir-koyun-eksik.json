@@ -1,0 +1,158 @@
+{
+ "id": "120-bir-koyun-eksik",
+ "num": 120,
+ "sira": 93,
+ "bpm": 120,
+ "slug": "bir-koyun-eksik",
+ "title": "Bir koyun eksik",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#koyun",
+  "#nine"
+ ],
+ "card": [
+  "180 koyunun hiçbirinde çan yok.",
+  "Nine eksik koyunu nasıl bildi?"
+ ],
+ "caption": "Zeka sorusu: Rabia Nine'nin yüz seksen koyunu var; hiçbirinde çan yok, ninenin gözleri de eskisi gibi görmüyor. Baharda koyunlar sabah dağa çıkar, o yıl doğan kuzular bütün gün ağılda kalır. O bahar sürüdeki her koyun kuzulamıştı. Bir akşam çoban sürüyü ağıla soktu. Nine kapının önünde oturuyordu, tek bir koyuna bakmadı. Yarım saat sonra nine çobana \"Bir koyun eksik\" dedi. Çoban saydı: nine haklıydı.\n\nNine nasıl anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Rabia Nine'nin yüz seksen koyunu vardı; hiçbirinde çan yoktu.",
+    "tts": "Rabia Ninenin yüz seksen koyunu vardı; hiçbirinde çan yoktu.",
+    "not": "Anlatıcı (Hikmet Bey, ekranda yok): kuyruksuz balon"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Gözleri de artık eskisi gibi görmüyordu.",
+    "not": "Anlatıcı; nine yakın plan, gözleri kısık"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Baharda koyunlar sabahları dağlara çıkardı; kuzular ise gün boyu ağılda kalırdı.",
+    "not": "Anlatıcı; sabah sürü çıkar, kuzular ağılda"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "O bahar her koyun kuzulamıştı.",
+    "not": "Anlatıcı; nine yalağa su döker, kuzular kalabalık ve eşit"
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.9,
+    "text": "Bir akşam çoban, sürüyü dağdan getirip içeri soktu.",
+    "not": "Anlatıcı; sürü girişi: genel ortam melemesi (b120_ses.mjs), müzikle azalır"
+   },
+   {
+    "id": "h6",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Nine kapının önündeydi; tek bir koyuna bile bakmadı.",
+    "not": "Anlatıcı; nine yün eğiriyor"
+   },
+   {
+    "id": "r1",
+    "who": "defne",
+    "gap": 2,
+    "rate": "-8%",
+    "pitch": "-24Hz",
+    "text": "Oğlum, bir koyun eksik.",
+    "not": "Rabia Nine: sahnede who = b120_nine; ses Emel -24 Hz, -8% (son işlem yok). Öncesinde YARIM SAAT SONRA hapı"
+   },
+   {
+    "id": "c1",
+    "who": "hikmet",
+    "gap": 1.3,
+    "rate": "+3%",
+    "pitch": "+14Hz",
+    "text": "Yüz yetmiş dokuz! Haklısın nine.",
+    "not": "Çoban: sahnede who = b120_coban; ses Ahmet +14 Hz, +3% (son işlem yok). Öncesinde sessiz sayım (176, 177, 178)"
+   },
+   {
+    "id": "h7",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Nine eksik koyunu nasıl anladı?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Yarım saat sonra bir kuzu hâlâ meliyordu.",
+    "tts": "Buldum! Yarım saat sonra bir kuzu hala meliyordu."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Her kuzu anasını bulunca susar; onun anası dönmemişti."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu köyde büyüyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h7>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "MELE",
+  "MELİ",
+  "DUYDU",
+  "DUYAR",
+  "KULAK",
+  "SES",
+  "SUSMA",
+  "SUSTU",
+  "SUSAR",
+  "EMME",
+  "EMZİ",
+  "ANASINI",
+  "ANASI DÖN",
+  "BAĞIR"
+ ],
+ "cevapsiz": {
+  "kesim": 43.188,
+  "kart": 53.376,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "25982a58",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
+}

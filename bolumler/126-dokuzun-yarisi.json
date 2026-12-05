@@ -1,0 +1,129 @@
+{
+  "id": "126-dokuzun-yarisi",
+  "num": 126,
+  "sira": 99,
+  "bpm": 120,
+  "slug": "dokuzun-yarisi",
+  "coverAt": 0,
+  "cevapsizTasarim": true,
+  "hashtags": [
+    "#bilmece",
+    "#zekasorusu",
+    "#bilmeceler",
+    "#ofis",
+    "#çikolata"
+  ],
+  "card": [
+    "Kâğıt ve kalem serbest.",
+    "Dokuzun yarısı nasıl dört olur?"
+  ],
+  "caption": "Zeka sorusu: Hikmet Bey masasından bir çikolata çıkarır ve Defne'ye döner: \"Bunu bilirsen çikolata senin. Dokuzun yarısı dört. Kâğıtla, kalemle göster bakalım.\" Defne itiraz eder: \"Dokuzun yarısı dört buçuk!\" Hikmet Bey: \"Dört buçuk değil; tam dört. Sayıyı nasıl yazdığına bağlı.\" Yazmak serbest, bölmek serbest; kural yok.\n\nDokuzun yarısı nasıl dört olur?",
+  "voice": {
+    "tight": 0.28,
+    "tail": 2.4,
+    "lines": [
+      {
+        "id": "h1",
+        "who": "hikmet",
+        "gap": 0.3,
+        "text": "Bunu bilirsen çikolata senin. Dokuzun yarısı dört."
+      },
+      {
+        "id": "h2",
+        "who": "hikmet",
+        "gap": 0.45,
+        "text": "Kâğıtla, kalemle göster bakalım.",
+        "tts": "Kağıtla, kalemle göster bakalım."
+      },
+      {
+        "id": "d1",
+        "who": "defne",
+        "gap": 0.65,
+        "text": "Dokuzun yarısı dört buçuk!"
+      },
+      {
+        "id": "h3",
+        "who": "hikmet",
+        "gap": 0.75,
+        "text": "Dört buçuk değil; tam dört. Sayıyı nasıl yazdığına bağlı.",
+        "tts": "Dört buçuk değil, tam dört. Sayıyı nasıl yazdığına bağlı."
+      },
+      {
+        "id": "d2",
+        "who": "defne",
+        "gap": 0.75,
+        "text": "Yazmak da bölmek de serbest mi?"
+      },
+      {
+        "id": "h4",
+        "who": "hikmet",
+        "gap": 0.5,
+        "text": "Hepsi serbest Defneciğim, hiçbir kural yok. Çikolata da seni bekliyor."
+      },
+      {
+        "id": "dq",
+        "who": "defne",
+        "gap": 1.1,
+        "text": "Dokuzun yarısı nasıl dört olur ki?"
+      },
+      {
+        "id": "d3",
+        "who": "defne",
+        "gap": 10.3,
+        "text": "Buldum! Dokuzu Roma rakamıyla yaz."
+      },
+      {
+        "id": "d4",
+        "who": "defne",
+        "gap": 0.35,
+        "text": "Ortasından yatay kes; üst yarısı Roma rakamıyla dört olur.",
+        "tts": "Ortasından yatay kes, üst yarısı Roma rakamıyla dört olur."
+      },
+      {
+        "id": "d6",
+        "who": "defne",
+        "gap": 0.7,
+        "text": "Bunu çikolatayı hak eden bir arkadaşına gönder."
+      }
+    ]
+  },
+  "countdown": "d3-0.3",
+  "cdSure": 10,
+  "music": {
+    "think": [
+      "dq>",
+      "d3"
+    ],
+    "riser": [
+      "d3-3.5",
+      "d3"
+    ],
+    "hit": "d3",
+    "end": "d6>",
+    "style": "yumusak"
+  },
+  "sfx": [],
+  "v4": true,
+  "sizinti": [
+    "ROMA",
+    "IX",
+    "IV",
+    "ÜST YARISI",
+    "YATAY",
+    "ORTADAN KES",
+    "ORTASINDAN KES"
+  ],
+  "cevapsiz": {
+    "kesim": 33.914,
+    "kart": 42.952,
+    "tarih": "2026-11-20"
+  },
+  "denetim": {
+    "surum": 2,
+    "sha": "840647b5",
+    "tarih": "2026-12-04",
+    "not": ""
+  },
+  "disabled": true,
+  "disabledNot": "4 Ara: kullanıcı panelde sil dedi"
+}

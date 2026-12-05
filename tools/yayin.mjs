@@ -99,9 +99,12 @@ async function bufferPosts(now) {
   return out.filter(p => !seen.has(p.id) && seen.add(p.id) && ['scheduled', 'sending', 'sent', 'needs_approval'].includes(p.status));
 }
 // bölüm id → Buffer'daki gönderileri
+// Defterde silindi: true işaretli gönderi (kullanıcı Instagram'dan sildi; Buffer 'sent' göstermeye devam eder) sayılmaz.
+const silinenler = () => new Set(Object.values(loadLedger().slots).filter(s => s.silindi && s.postId).map(s => s.postId));
 function bufferEpisodes(posts) {
-  const m = new Map();
-  for (const p of posts) { const e = bolumOf(p.text); if (e) m.set(e.id, [...(m.get(e.id) || []), p]); }
+  const m = new Map(), sil = silinenler();
+  for (const p of posts) {
+    if (sil.has(p.id)) continue; const e = bolumOf(p.text); if (e) m.set(e.id, [...(m.get(e.id) || []), p]); }
   return m;
 }
 // Buffer'da olup defterde olmayan gönderiyi deftere işle (defter kendini onarır) ve uyar; çift kopyada alarm ver.
@@ -230,7 +233,7 @@ async function syncStatus(ledger, now) {
     }
   }
   for (const [k, s] of Object.entries(ledger.slots)) {
-    const p = s.postId && byId.get(s.postId); if (!p) continue;
+    const p = s.postId && byId.get(s.postId); if (!p || s.silindi) continue;
     if (p.status === 'sent' && s.status !== 'sent') { Object.assign(s, { status: 'sent', sentAt: p.sentAt, link: p.externalLink || undefined }); log(`yayında ${k} → ${s.episode} ${p.externalLink || ''}`); }
     if (p.status === 'error' && s.status !== 'failed') {
       Object.assign(s, { status: 'failed', error: String(p.error?.message || 'Buffer hatası').slice(0, 300) });

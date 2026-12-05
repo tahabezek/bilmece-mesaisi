@@ -45,6 +45,7 @@ const BOYS = { [AD]: 236, [ADA]: 236, [VS]: 240 };
 const kisi = (key, o) => H.kisi(key, { s: BOYS[key] ?? H.BOY[key], ...o });
 // Oturan (masanın arkasında): baş merkezi verilen yüksekliğe gelecek y
 const otY = (key, basY) => { const p = kisi(key, { x: 0, y: 1500, ...POZ.dur }); return 1500 + basY - H.eklem(key, p, 'head')[1]; };
+const otYs = (key, basY, o) => { const p = kisi(key, { x: 0, y: 1500, ...o }); return 1500 + basY - H.eklem(key, p, 'head')[1]; };   // yan görünüş
 
 // ═══════════════════════════ Ölçüler (dünya) ═══════════════════════════
 const SALON = 'b106_salon';
@@ -57,8 +58,9 @@ const VES = { x0: 1700, x1: 2300, tezgah: 1185, adam: 2010, gorevli: 2235 };
 const KAM = {
   grup: [1.2, 705, 1150],
   ikili: [1.3, 508, 1110],
-  yuz: [1.3, 900, 1060],
-  anl: [1.2, 890, 1075],
+  yuz: [1.3, 1150, 1060],   // (4 Ara) Hikmet adamın sağında
+  anl: [1.2, 1140, 1075],
+  atla: [1.1, 705, 1150],   // (4 Ara) adam kalkıp yürürken kesmeye kadar kadrajda kalsın
   arka: [1.3, 2000, 1060],
   tabii: [1.45, 610, 1115],
   soru: [1.3, 508, 1110],
@@ -68,6 +70,13 @@ const KAM = {
 };
 const IOX = 3460;   // insert dünyası: ekran x + IOX (kamera [1, 4000, 960])
 
+// (4 Ara) yuz/anl: Hikmet adamın karşısında, ekranda sağında ayakta, yan görünüş, adama dönük ve öne eğik
+const HK_YUZ = 1330;
+const hkYuz = (t, tm, id) => {
+  const eg = id === 'anl' ? 1 : ease.state(seg(t, tm.egil, 0.45));
+  return H.kisi('hikmet', { x: HK_YUZ, y: 1500, view: 'side', facing: -1, lean: 12 * eg, expr: IF.merak,
+    armL: { sh: -4, el: 8 }, armR: { sh: 6, el: 10 }, head: { tilt: 7 * eg, look: [0, 0] } });
+};
 const IF = {
   notr: { brow: 0, browTilt: 0, eye: 1, pupil: 1, curve: 0.1, open: 0, w: 0.95 },
   merak: { brow: 0.08, browTilt: -0.05, eye: 1.12, pupil: 0.85, curve: 0.06, open: 0, w: 0.8 },
@@ -256,16 +265,17 @@ M.mekanEkle(SALON, {
 });
 
 // ═══════════════════════════ Inserts (ekran koordinatı, dünya x + IOX) ═══════════════════════════
-// Göz insertı: adamın yüzü büyük; gözlerini kısar ve konuşur
+// Göz insertı (Hikmet'in bakış açısı): adamın yüzü büyük; Hikmet'in gözlerine bakar, gözlerini kısar ve konuşur
 const GOZ = { x: 540, bas: 880, s: 620 };
 function gozIns(K, t, S) {
   const { tm } = S;
   K.rect(-200, -200, 1480, 2400, DUVAR, 0, 0);
   for (let x = -180; x < 1300; x += 120) K.line(x, -200, x, 2200, 5, DUVAR2);
   const p0 = kisi(AD, { x: 0, y: 1500, s: GOZ.s, ...POZ.dur }), dy = GOZ.bas - H.eklem(AD, p0, 'head')[1];
-  const p = kisi(AD, { x: GOZ.x, y: 1500 + dy, s: GOZ.s, ...POZ.dur, expr: t < tm.a1 + 0.15 ? IF.merak : IF.kisik, head: { tilt: 0, look: [-0.25, -0.05] } });
+  const p = kisi(AD, { x: GOZ.x, y: 1500 + dy, s: GOZ.s, ...POZ.dur, expr: t < tm.a1 + 0.15 ? IF.merak : IF.kisik, head: { tilt: 3, look: [0, -0.22] } });
   oyna(K, t, S.tlD, AD, p, {});
-  onDetay(K, p);
+  // (4 Ara, görsel-mantık) Insert Hikmet'in bakış açısıdır: adam kameraya (Hikmet'in gözlerine), hafif yukarı bakar.
+  // Hikmet adamın solunda durduğundan sağ kulağın arkasındaki tutam bu açıdan görünmez: onDetay burada çizilmez.
 }
 // Ense insertı: adamın başının arkası büyük (tutam ve ben), yaka
 const ENSE = { x: 560, bas: 900, s: 640 };
@@ -307,11 +317,11 @@ export function build(ep, tl) {
   tm.anlKes = tm.a1s + 0.22;
   tm.atla = tm.d1s + 0.1;                          // zaman atlaması: düğün biterken
   tm.kalkA = tm.atla + 0.55;                       // adam kalkar
-  tm.yuru0 = tm.kalkA + 0.55;                      // sağa yürür, kadrajdan çıkar
-  tm.arkaKes = tm.atla + 2.1;
+  tm.yuru0 = tm.kalkA + 0.5;   // (4 Ara) yürürken, kadrajdan taşmadan bakış kesmesi                      // sağa yürür, kadrajdan çıkar
+  tm.arkaKes = tm.atla + 1.4;
   tm.paltoAl = tm.arkaKes + 0.2;                   // vestiyerci paltoyu raftan alır
   tm.paltoKon = tm.paltoAl + 0.75;                 // tezgâha koyar
-  tm.enseKes = tm.arkaKes + 1.25;
+  tm.enseKes = tm.arkaKes + 1.95;   // (4 Ara) ense insertı eski anında ve süresinde kalır
   tm.tabiiKes = tm.h4 - 0.3;
   tm.soruKes = tm.d2 - 0.14;
   tm.arka2Kes = cd - 4.4;                          // sayacın son 4,4 sn'si: vestiyerde palto
@@ -319,10 +329,10 @@ export function build(ep, tl) {
   const film = H.sahneler([
     { id: 'grup', t0: 0, cam: [[0, ...KAM.grup], [tm.ikiKes - 0.1, 1.22, 708, 1148]] },
     { id: 'ikili', t0: tm.ikiKes, cam: [[0, ...KAM.ikili], [tm.yuzKes - 0.1, 1.32, 512, 1106]] },
-    { id: 'yuz', t0: tm.yuzKes, cam: [[0, ...KAM.yuz], [tm.gozKes - 0.1, 1.34, 896, 1058]] },
+    { id: 'yuz', t0: tm.yuzKes, cam: [[0, ...KAM.yuz], [tm.gozKes - 0.1, 1.34, 1146, 1058]] },
     { id: 'goz', t0: tm.gozKes, ins: true, cam: [[0, ...KAM.ins]] },
-    { id: 'anl', t0: tm.anlKes, cam: [[0, ...KAM.anl], [tm.atla - 0.1, 1.28, 892, 1072]] },
-    { id: 'atla', t0: tm.atla, cam: [[0, ...KAM.grup]] },
+    { id: 'anl', t0: tm.anlKes, cam: [[0, ...KAM.anl], [tm.atla - 0.1, 1.28, 1142, 1072]] },
+    { id: 'atla', t0: tm.atla, cam: [[0, ...KAM.atla]] },
     { id: 'arka', t0: tm.arkaKes, cam: [[0, ...KAM.arka], [tm.enseKes - 0.1, 1.33, 1995, 1058]] },
     { id: 'ense', t0: tm.enseKes, ins: true, cam: [[0, ...KAM.ins]] },
     { id: 'tabii', t0: tm.tabiiKes, cam: [[0, ...KAM.tabii]] },
@@ -335,10 +345,12 @@ export function build(ep, tl) {
   for (const w of film.kontrol()) if (!/sert kesme sayısı|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
   // Adamın satırı Ahmet sesiyle (perde ve hızla ayrışır): dudak ve balon kuyruğu adama bağlanır. d1 anlatıcıdır: ağız oynamaz.
   const kim = l => l.id === 'a1' ? { ...l, who: AD } : l;
-  const tlS = { ...tl, lines: tl.lines.map(kim).map(l => l.id === 'd2' ? { ...l, t1: Math.min(l.t1, cd0 + 0.25) } : l) };
+  // (4 Ara, koordinatör) d1 anlatıcıdır: kuyruksuz anlatıcı kutusu (anl planında), ağız oynamaz (tlD'de yok); d2 sayaç girmeden kalkar
+  const tlS = { ...tl, lines: tl.lines.map(kim).map(l => l.id === 'd2' ? { ...l, t1: Math.min(l.t1, cd0 - 0.35) } : l) };
+  const d1 = tl.lines.find(l => l.id === 'd1');
   const tlA = { ...tl, lines: [] };
   const tlD = { ...tl, lines: tl.lines.map(kim).filter(l => l.id !== 'd1') };
-  return { tm, film, tlS, tlA, tlD };
+  return { tm, film, tlS, tlA, tlD, d1 };
 }
 
 // ═══════════════════════════ draw ═══════════════════════════
@@ -370,10 +382,9 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const { tm } = S, id = B.sc.id;
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
-    H.zamanHapi(K, t, tm.atla + 0.15, tm.arkaKes - 0.06, 'DÜĞÜN BİTERKEN', { y: 562, saat: 23.75 });
+    if (id === 'atla') H.zamanHapi(K, t, tm.atla + 0.15, tm.arkaKes + 1, 'DÜĞÜN BİTERKEN', { y: 562, saat: 23.75 });   // (4 Ara) kesmede aynı karede gider
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
-    const vo = t >= tm.d1 - 0.1 && t < tm.d1s + 0.4;
-    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: id === 'goz' ? 1345 : YA0, split: { h1: 2, h2: 3, h3: 2, a1: 5, d1: 9, h4: 4, d4: 6 }, kuyruksuz: INS(id) || vo });
+    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: id === 'goz' ? 1345 : YA0, split: { h1: 2, h2: 3, h3: 2, a1: 5, d1: 9, h4: 4, d4: 6 }, kuyruksuz: INS(id) || id === 'anl' });   // (4 Ara, koordinatör) d1: kanal standardı kuyruksuz anlatıcı kutusu (eski kutusuz yazı masa örtüsünde okunmuyordu)
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -411,9 +422,11 @@ function sahne(K, t, S, B) {
 
   // ——— T1 sandalyeleri ve oturanlar (Defne, Hikmet) ———
   if (!vesSahne) {
-    sandalye(K, X.defne, T1.top); sandalye(K, X.hikmet, T1.top);
+    // (4 Ara) Kadraj hilesi: yuz/anl planlarında Defne kadrajın tamamen dışında (anlatıcı satırı ona ait görünmesin, yarım yüz kalmasın)
+    const dX = X.defne + (id === 'yuz' || id === 'anl' ? -170 : 0);
+    sandalye(K, dX, T1.top); sandalye(K, X.hikmet, T1.top);
     // Defne
-    const dp = kisi('defne', { x: X.defne, y: otY('defne', 1052), expr: IF.sakin, ...POZ.dur, head: { tilt: 0, look: [0.35, 0] } });
+    const dp = kisi('defne', { x: dX, y: otY('defne', 1052), expr: IF.sakin, ...POZ.dur, head: { tilt: 0, look: [0.35, 0] } });
     const dO = { heads };
     const hkBas = [X.hikmet, 1030];
     if (id === 'grup') { dp.expr = IF.merak; dp.head.look = t < tm.h1s ? bak('defne', dp, hkBas) : bak('defne', dp, [X.adam, 1040]); }
@@ -460,6 +473,16 @@ function sahne(K, t, S, B) {
         if (sayacta) { const s = W(t, tm.cd0 + 3.2, 0.3) * (1 - W(t, tm.cd0 + 4.4, 0.3)); hp.head.tilt = 5 * s; }
       }
       if (id === 'buldum' || id === 'cevap') { hp.expr = IF.sasir; hp.head.look = bak('hikmet', hp, [X.defne, 1052]); }
+      // (4 Ara, görsel-mantık) Bakış kesmeleri: önden görünüşte kalın gözlük yüzünden bakış seçilmiyordu (kameraya bakıyor
+      // gibiydi). Adam kalkınca ve sayaçta Hikmet başını sağa, vestiyere çevirir: yan görünüş, sağa dönük; masa altını örter.
+      const yanBak = (id === 'atla' && t >= tm.kalkA + 0.1) || (sayacta && t >= tm.cd0 + 0.3);
+      if (yanBak) {
+        const o = { view: 'side', facing: 1, lean: 2, armL: { sh: -4, el: 40 }, armR: { sh: 10, el: 50 } };
+        const ys = otYs('hikmet', 1030, o);
+        const yp = H.kisi('hikmet', { x: X.hikmet, y: ys, ...o, expr: id === 'atla' ? IF.dusun : IF.bilmis, head: { tilt: id === 'atla' ? -3 : 0, look: [0, 0] } });
+        if (sayacta) yp.head.tilt = 5 * W(t, tm.cd0 + 3.2, 0.3) * (1 - W(t, tm.cd0 + 4.4, 0.3)) - 3 * W(t, tm.cd0 + 6.0, 0.5);   // hafif başını sallar, sonra çenesini kaldırır
+        Object.assign(hp, yp); for (const k of Object.keys(hO)) if (k !== 'heads') delete hO[k];
+      }
       let hc = null; altKes(K, () => { hc = oyna(K, t, tlD, 'hikmet', hp, hO); });
       if (id === 'tabii' && hp.armR.sh > 20) alnaVur(K, hp, clamp01((hp.armR.sh - 16) / 156));   // kol ve avuç başın önünde
     }
@@ -468,43 +491,45 @@ function sahne(K, t, S, B) {
 
   // ——— T2: adam (oturur, kalkar, yürür) ———
   if (!vesSahne) {
-    if (!ADAM_KAYIP && (id !== 'atla' || t < tm.yuru0)) sandalye(K, X.adam, T2.top);
+    const aX = X.adam + (id === 'ikili' ? 110 : 0);   // (4 Ara) ikili planda adam sağda kadrajın tamamen dışında
+    if (!ADAM_KAYIP && (id !== 'atla' || t < tm.yuru0)) sandalye(K, aX, T2.top);
     if (ADAM_MASADA || (id === 'atla' && t < tm.yuru0)) {
       const yOt = otY(AD, 1040), kalk = id === 'atla' ? W(t, tm.kalkA, 0.45) : 0;
-      const ap = kisi(AD, { x: X.adam, y: lerp(yOt, 1500, kalk), expr: IF.notr, ...POZ.dur, head: { tilt: 0, look: [0, 0.1] } });
+      const ap = kisi(AD, { x: aX, y: lerp(yOt, 1500, kalk), expr: IF.notr, ...POZ.dur, head: { tilt: 0, look: [0, 0.1] } });
       const aO = { heads };
       if (id === 'grup' || id === 'ikili') {   // çorbasını içer (döngü değil, eylem): kaşık tabaktan ağza
         const k = 0.5 - 0.5 * Math.cos(TAU * Math.max(0, t - 0.3) / 2.2);
         aO.R = [[ap.x + 40, lerp(T2.top - 30, 1080, k)], 1, 'A'];
-        ap.head.look = [0.0, 0.25];
+        // (4 Ara) başı Hikmet'in masası tarafına, aşağı (kaşığa) dönük: sağ kulağının arkası (tutam) geriye döner, Hikmet'e dönük değil
+        ap.head.look = [-0.4, 0.3]; ap.head.tilt = -4;
       }
       if (id === 'yuz' || id === 'anl') {
         ap.expr = t < tm.h3s ? IF.merak : IF.kisik;
-        const hk = [790, 890];
-        ap.head.look = bak(AD, ap, hk); ap.head.tilt = t < tm.h3 ? 0 : -5;
+        // başı ve gözleri Hikmet'e döner (yukarı-sağa); bakışlar buluşur
+        const hk = H.eklem('hikmet', hkYuz(t, tm, id), 'head');
+        ap.head.look = bak(AD, ap, hk); ap.head.tilt = 5 * W(t, tm.yuzKes + 0.2, 0.4);
       }
       if (id === 'atla') { ap.expr = IF.tebessum; ap.head.look = [0.4, 0]; }
       altKes(K, () => oyna(K, t, tlD, AD, ap, aO));
-      onDetay(K, ap);
+      if (id !== 'grup' && id !== 'ikili') onDetay(K, ap);   // (4 Ara) açılışta baş Hikmet'e doğru dönük: tutam başın arkasında kalır
       if (aO.R) { const h = H.eklem(AD, ap, 'handR'); K.line(h[0] - 8, h[1] + 10, h[0] + 26, h[1] - 18, 6, '#9AA3A0'); }
     }
     if (id === 'atla' && t >= tm.yuru0) {
-      const ap = H.yuru(AD, t, { t0: tm.yuru0, x0: X.adam, x1: 1640, hiz: 460, s: BOYS[AD] });
+      const ap = H.yuru(AD, t, { t0: tm.yuru0, x0: X.adam, x1: 1640, hiz: 150, s: BOYS[AD] });
       ap.expr = IF.tebessum;
       oyna(K, t, null, AD, ap, {});
       yanDetay(K, ap);
     }
     // Hikmet adamın yanında (yuz / anl): ayakta, öne eğilir, yüzüne bakar
+    // (4 Ara, görsel-mantık) Hikmet adamın karşısında, tutamın ÖBÜR tarafında (ekranda adamın sağı = adamın solu): yan görünüş,
+    // adama dönük, öne eğik. Adamın başı ona döner, bakışlar buluşur. Tutam (adamın sağ kulağının arkası) Hikmet'in göremeyeceği yanda kalır.
     if (id === 'yuz' || id === 'anl') {
-      const hp = H.kisi('hikmet', { x: 790, y: 1500, expr: IF.merak, ...POZ.dur, head: { tilt: 0, look: [0.6, 0.3] } });
-      const eg = W(t, tm.egil, 0.45);
-      hp.head.tilt = 9 * eg; hp.head.look = bak('hikmet', hp, [X.adam, 1040]);
+      const hp = hkYuz(t, tm, id);
       hp.expr = t < tm.a1 ? IF.merak : t < tm.a1s ? IF.sasir : IF.dusun;
-      if (id === 'anl') { hp.expr = IF.dusun; hp.head.tilt = 9; }
+      if (id === 'anl') hp.expr = IF.dusun;
       const hO = { heads };
-      const el = pIn(t, tm.egil + 0.2, tm.a1 - 0.1, 0.3);
-      if (el > 0.01) hO.L = [[T2.x - 160, T2.top - 6], el, 'A'];   // eli adamın masasına dayanır
-      if (id === 'anl') hO.R = [H.elYeri('hikmet', hp, 'R', 'gogus'), 1, 'A'];
+      const el = id === 'anl' ? 1 : W(t, tm.egil + 0.2, 0.3);
+      if (el > 0.01) hO.R = [[T2.x + 165, T2.top - 6], el, 'A'];   // eli adamın masasına dayanır (adama yakın kol)
       masa(K, T2, t, { tabak: 1, bardak: 1 });
       oyna(K, t, tlD, 'hikmet', hp, hO);
     } else masa(K, T2, t, { tabak: ADAM_KAYIP ? 0 : 1, bardak: 1 });

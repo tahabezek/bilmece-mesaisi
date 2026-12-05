@@ -15,7 +15,7 @@
  ],
  "card": [
   "Aynı zarflardan biri dilekçeydi.",
-  "Öğlen yoktu. Dilekçeyi kim aldı?"
+  "Öğlen dilekçe yoktu. Kim aldı?"
  ],
  "caption": "Zeka sorusu: Hikmet Bey sabah masasına oğlunun düğün davetiyelerini koydu; hepsi aynı krem zarfta, üstleri henüz yazılmamış. Necmi girdi, kapıyı kapattı: \"Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz.\" Dilekçenin zarfı da davetiyelerle aynı krem zarftı; davetiye zarflarını kırtasiyeden Necmi almıştı. Necmi utandı, zarfı destenin ortasına sıkıştırıp çıktı. Bunu Hikmet Bey'den başka gören olmadı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı İsmet, Defne ve Necmi girip çıktı. Hikmet Bey döndüğünde zarfların hepsi kapalıydı. Tek tek açtı: hepsi davetiye, dilekçe yok. Hikmet Bey: \"Biri Necmi'nin gitmesini istemiyor.\"\n\nDilekçeyi kim aldı?",
  "voice": {
@@ -156,5 +156,16 @@
   "KENDİSİ ALDI",
   "GERİ ALDI",
   "PİŞMAN"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 44.282,
+  "kart": 54.508,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "86f103d6",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

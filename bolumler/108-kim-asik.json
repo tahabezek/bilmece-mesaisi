@@ -124,5 +124,16 @@
  "sizinti": [
   "FERHAT YALAN",
   "KEREM VE MECNUN"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 39.016,
+  "kart": 47.464,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "c18e3b9e",
+  "tarih": "2026-12-04",
+  "not": ""
+ }
 }

@@ -29,18 +29,19 @@ if (!H.CARDS[SN]) {
     skin: '#D4A07A', skinShade: '#BB8760', hair: '#231C18',
     features: ['cardigan', 'hairMessy', 'mustacheThick'],
   };
-  // İsmet: ofisin çaycısı. Kısa boylu, yuvarlak yüzlü, iri gözlü; dik kısa saç, bordo yelek, beyaz gömlek kolları, siyah pantolon.
-  // Siluet: kısa + yuvarlak baş + elinde çay tepsisi. (109'daki İsmet ile aynı kart.)
+  // İsmet: ofisin çaycısı. Kısa boylu, yuvarlak yüzlü, iri gözlü; düz yana taranmış saç, kalın bıyık, beyaz ceket, kırmızı
+  // papyon, siyah pantolon. Siluet: kısa + yuvarlak baş + bıyık + beyaz ceket + elinde çay tepsisi.
+  // (4 Ara) 104'teki b104_ismet kartına birebir eşlendi; eski diken saç + bordo yelek Kerem'e benziyordu (Kerem kadrajda).
   H.CARDS[IS] = {
     ...g, key: IS, name: 'İsmet', role: 'çaycı (yan karakter)', seed: 1081,
     head: { w: 0.98, h: 1.0, ear: 0.13 }, neck: 0.06,
-    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#8E3B2E', shade: '#72301F' },
+    torso: { ...g.torso, len: 0.88, shoulder: 0.64, hip: 0.62, depth: 0.46, belly: 0.1, color: '#F4F1EA', shade: '#D8D2C4' },
     arm: { ...g.arm, upper: 0.42, lower: 0.4, w: 0.17, color: '#F4F1EA', shade: '#D8D2C4' },
     leg: { ...g.leg, upper: 0.44, lower: 0.42, color: '#2E2F33', shade: '#222326' },
     shoe: { ...g.shoe, color: '#2A1E17' },
     skin: '#E2AC80', skinShade: '#C99268', hair: '#2A1F1A',
     eyes: { gap: 0.34, w: 0.21, h: 0.26, y: 0.04 },
-    features: ['waistcoat', 'hairSpiky'],
+    features: ['jacket', 'hairSlick', 'mustacheThick'],
   };
 }
 const SC = { defne: 245, necmi: 225, [SN]: 238, [IS]: 222, hikmet: 250, genc: 232 };
@@ -319,6 +320,8 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
       const u = clamp01((t - tm.sayac) / (tm.buldum - tm.sayac));
       Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.0), Math.log(1.07), u)), cx: 760, cy: lerp(1188, 1172, u) });
     }
+    // (4 Ara, hareket kapısı) pano planlarında yüz şeridi panonun üstünde dar kalır: bekleyiş boyunca doğrusal itme
+    if (B.sc.pano && ITME[B.sc.id]) { const [z, dx, o] = ITME[B.sc.id]; itme(cam, clamp01(B.sc.lt / (B.sc.t1 - B.sc.t0)), z, dx, o); }
   },
   dunya(K, t, B) { sahne(K, t, S, B); },
   ekran(K, t, B) {
@@ -334,6 +337,15 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   },
 });
 const YA0 = 1240;
+// (4 Ara) Bekleyişte doğrusal itme: plan boyunca zoom ×(1 + z (u − o)); başların üst hizası (ekran y = ay) sabit kalır,
+// yüzler panoya doğru büyür, kartın altına girmez. dx: plan boyunca dünya px yana kayma. o = 0: plan asıl kadrajla başlar;
+// o = 0,5: asıl kadraj planın ortasında; o = 1: plan biraz genişten başlar, asıl kadrajda biter (kenardaki yüz kesilmez).
+// Pano ve sayaç ekran uzayında, kıpırdamaz.
+const ITME = { s3k: [0.08, 40], s3m: [0.08, 40], fer: [0.08, 40], hik2: [0.06, -30], grup2: [0.06, 60, 0.5] };
+function itme(cam, u, z, dx = 0, o = 0, ax = 540, ay = 540) {
+  const z0 = cam.zoom, z1 = z0 * (1 + z * (u - o)), wx = cam.cx + (ax - 540) / z0, wy = cam.cy + (ay - 960) / z0;
+  cam.zoom = z1; cam.cx = wx - (ax - 540) / z1 + dx * (u - o); cam.cy = wy - (ay - 960) / z1;
+}
 
 // ═══════════════════════════ Dünya ═══════════════════════════
 const bak = (k, p, q) => { const h = H.eklem(k, p, 'head'); return [Math.max(-0.75, Math.min(0.75, (q[0] - h[0]) / 380)), Math.max(-0.5, Math.min(0.55, (q[1] - h[1]) / 420))]; };

@@ -16,7 +16,7 @@ Sayaç (Hikmet Bey'e doğrusal itme, 1,3 → 1,4x): boş zarfın içine bakar, k
 
 - **Logline:** Hikmet Bey'in masasındaki birbirinin aynı davetiye zarflarının arasına Necmi emeklilik dilekçesini sıkıştırır; öğlene kadar odaya üç kişi girip çıkar; zarflar açılınca dilekçe yok.
 - **Akılda kalacak tek şey:** Birbirinin aynı zarfların arasından doğru olanı yalnız onu oraya koyan çekebilir.
-- **Kart:** `Aynı zarflardan biri dilekçeydi.` (32) / `Öğlen yoktu. Dilekçeyi kim aldı?` (32).
+- **Kart:** `Aynı zarflardan biri dilekçeydi.` (32) / `Öğlen dilekçe yoktu. Kim aldı?` (30).
 - **Referans cevap (arşiv, kesilir):** Necmi'nin kendisi; hangisinin dilekçe olduğunu yalnız onu koyan bilir. Necmi vazgeçti.
 - **Kadro:** Hikmet Bey, Necmi, Defne; yan karakter çaycı İsmet (`b104_ismet`, Kerem'in kartından türetildi; beyaz ceket, papyon, kalın bıyık). Kerem yok.
 - **Kahraman nesne:** krem zarf (`zarf`, `deste`, `acikYigin`; hepsi tek renk ve tek ölçüde, Necmi'ninki dahil).

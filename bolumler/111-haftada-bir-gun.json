@@ -110,5 +110,16 @@
   "CUMA GÜNÜ DOĞRU",
   "DOĞRU GÜN CUMA",
   "ÇARŞAMBA VE PERŞEMBE"
- ]
+ ],
+ "cevapsiz": {
+  "kesim": 39.298,
+  "kart": 49.446,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "d1230d71",
+  "tarih": "2026-12-04",
+  "not": "4 Ara: hareket kapısı düzeltildi; bağımsız göz UYGUN (ifadeler caption ile birebir, tek çözüm); kalan hafif kusurlar raporda"
+ }
 }
