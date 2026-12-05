@@ -1105,10 +1105,19 @@
         "dueAt": "2026-12-04T18:00:00.000Z"
       }
     },
+    "2026-12-05T09:30Z": {
+      "episode": "103-duran-saat",
+      "media": "v/103-duran-saat-f8b32a8a.mp4",
+      "status": "sent",
+      "at": "2026-12-02T18:25:18.384Z",
+      "postId": "6b1062e131ffad8380fb2be4",
+      "dueAt": "2026-12-05T09:30:00.000Z",
+      "note": "elle (--simdi); defter kaydı 4 Ara çakışma çözümünde kaybolmuştu, 6 Ara geri yazıldı"
+    },
     "2026-12-05T18:00Z": {
       "episode": "103-duran-saat",
       "media": "v/103-duran-saat-f8b32a8a.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-03T18:49:50.673Z",
       "postId": "6b11b9d5f0936f6ae694dfd6",
       "dueAt": "2026-12-05T18:00:00.000Z",
@@ -1116,7 +1125,8 @@
         "postId": "6b11b9d64689bb56a2cd9180",
         "status": "scheduled",
         "dueAt": "2026-12-05T18:00:00.000Z"
-      }
+      },
+      "note": "6 Ara: ÇİFT YAYIN. 103 zaten 5 Ara 09:30Z yuvasında yayındaydı (--simdi, defteri push edilmemişti); bot bu yuvaya ikinci kez kurdu. Kullanıcı 21:00 gönderisini elle sildi."
     }
   }
 }

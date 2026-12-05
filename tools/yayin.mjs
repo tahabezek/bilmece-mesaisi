@@ -62,6 +62,10 @@ function episodes() {
     .filter(e => !e.disabled && e.caption)
     .sort((a, b) => (a.sira ?? 1000 + a.num) - (b.sira ?? 1000 + b.num));   // yayın sırası (sira) önce; yoksa üretim numarası
 }
+function allEpisodes() {
+  return fs.readdirSync(path.join(root, 'bolumler')).filter(f => f.endsWith('.json'))
+    .map(f => JSON.parse(fs.readFileSync(path.join(root, 'bolumler', f), 'utf8'))).filter(e => e.caption);
+}
 function usedEpisodes(ledger) { return new Set(Object.values(ledger.slots).filter(s => !NOT_USED.has(s.status)).map(s => s.episode)); }
 function nextEpisode(ledger, taken) {
   const used = usedEpisodes(ledger);
@@ -75,6 +79,42 @@ const shaOf = ep => { mediaName(ep); return _h.get(video(ep)); };
 // denetim mührü: güncel kural sürümü + aynı video dosyası
 const muhurlu = e => fs.existsSync(video(e)) && e.denetim?.surum === KURAL_SURUM && e.denetim.sha === shaOf(e);
 const postText = ep => [ep.caption, (ep.hashtags || []).join(' ')].filter(Boolean).join('\n\n');
+
+// ——— çift yayın kilidi (6 Ara 2026) ———
+// 5 Ara'da 103 iki kez çıktı: --simdi yerelde kuruldu, defter push edilmedi, bot kendi defterine bakıp aynı bölümü
+// ikinci yuvaya koydu. Artık "bu bölüm kullanıldı mı?" sorusunun cevabı Buffer'ın kendisidir; defter yalnız yardımcıdır.
+const norm = t => String(t || '').replace(/\s+/g, ' ').trim().toLocaleLowerCase('tr');
+function bolumOf(text) {
+  const n = norm(text);
+  return allEpisodes().find(e => { const c = norm(e.caption).slice(0, 140); return c.length > 20 && n.startsWith(c); }) || null;
+}
+// Kanalın -2 gün … +21 gün aralığındaki canlı gönderileri (hata ve taslak hariç). Sayfa sınırına takılmamak için 2 günlük parçalar.
+async function bufferPosts(now) {
+  const out = [], start = now.getTime() - 2 * 86400e3, end = now.getTime() + 21 * 86400e3;
+  for (let a = start; a < end; a += 2 * 86400e3) {
+    const part = await postsBetween(cfg.organizationId, cfg.channelId, new Date(a).toISOString(), new Date(Math.min(a + 2 * 86400e3, end)).toISOString());
+    out.push(...part);
+  }
+  const seen = new Set();
+  return out.filter(p => !seen.has(p.id) && seen.add(p.id) && ['scheduled', 'sending', 'sent', 'needs_approval'].includes(p.status));
+}
+// bölüm id → Buffer'daki gönderileri
+function bufferEpisodes(posts) {
+  const m = new Map();
+  for (const p of posts) { const e = bolumOf(p.text); if (e) m.set(e.id, [...(m.get(e.id) || []), p]); }
+  return m;
+}
+// Buffer'da olup defterde olmayan gönderiyi deftere işle (defter kendini onarır) ve uyar; çift kopyada alarm ver.
+function defteriOnar(ledger, bufEps) {
+  const known = new Set(Object.values(ledger.slots).map(s => s.postId).filter(Boolean));
+  for (const [id, posts] of bufEps) for (const p of posts) {
+    if (known.has(p.id) || !p.dueAt) continue;
+    let k = slotKey(new Date(p.dueAt)); if (ledger.slots[k] && ledger.slots[k].postId !== p.id) k += '#buffer';
+    ledger.slots[k] = { episode: id, status: p.status === 'sent' ? 'sent' : 'scheduled', postId: p.id, dueAt: p.dueAt, at: new Date().toISOString(), note: "Buffer'da bulundu, defterde yoktu (onarıldı)" };
+    summary.push('⚠️ ' + k + ' ' + id + ": Buffer'da vardı, defterde yoktu; deftere işlendi.");
+  }
+  for (const [id, posts] of bufEps) if (posts.length > 1) summary.push('❌ ÇİFT YAYIN: ' + id + " Buffer'da " + posts.length + ' kez var (' + posts.map(p => p.dueAt).join(', ') + '). Fazlasını hemen sil.');
+}
 
 // ——— medya: 'media' dalına yetim commit, eski dosyalar budanır (git plumbing; çalışma ağacına dokunmaz) ———
 function git(a, opts = {}) {
@@ -161,12 +201,15 @@ async function simdi(id, iso, ledgerIn) {
   const ep = episodes().find(e => e.id === id) || JSON.parse(fs.readFileSync(path.join(root, 'bolumler', id + '.json'), 'utf8'));
   if (!muhurlu(ep)) throw new Error(`${id}: denetim mührü yok ya da eskimiş (node tools/denetim.mjs ${id} --onayla)`);
   const due = iso ? new Date(iso) : new Date(Math.ceil((Date.now() + 10 * 60e3) / 60e3) * 60e3);
+  const zaten = bufferEpisodes(await bufferPosts(new Date())).get(ep.id);
+  if (zaten) throw new Error(id + " Buffer'da zaten var (" + zaten.map(p => p.status + ' ' + p.dueAt).join(', ') + '); ikinci kez kurulmaz.');
   const ledger = ledgerIn || loadLedger(), rel = mediaName(ep), mp4 = video(ep), url = cfg.mediaBaseUrl + rel, k = slotKey(due);
   ledger.slots[k] = { episode: ep.id, media: rel, status: 'media', at: new Date().toISOString() }; saveLedger(ledger);
   publishMedia(ledger, [[rel, mp4]]);
   if (!(await waitLive(url, fs.statSync(mp4).size))) throw new Error('medya yayına çıkmadı: ' + url);
   const post = await createReel({ channelId: cfg.channelId, text: postText(ep), videoUrl: url, dueAtISO: due.toISOString(), thumbnailOffsetMs: Math.round((ep.coverAt ?? 0) * 1000), shareToFeed: cfg.shareToFeed });
   Object.assign(ledger.slots[k], { status: 'scheduled', postId: post.id, dueAt: post.dueAt, note: 'elle (--simdi)' }); saveLedger(ledger);
+  if (!process.env.GITHUB_ACTIONS) log('⚠️ state/ledger.json yerelde değişti: hemen commit + push et. Bot Buffer\'a da bakar ama defter gerçeği göstermeli.');
   log(`✅ ${k} → ${ep.id} (${url})`);
   return k;
 }
@@ -221,17 +264,19 @@ async function main() {
     if (ch.isDisconnected || ch.isLocked) throw new Error(`Buffer kanalı kullanılamıyor: ${JSON.stringify(ch)}`);
     if (ch.isQueuePaused) summary.push('⚠️ Buffer kuyruğu duraklatılmış; planlanan gönderiler çıkmaz.');
   }
+  const bufEps = DRY ? new Map() : bufferEpisodes(await bufferPosts(now));
+  if (!DRY) defteriOnar(ledger, bufEps);
   const slots = upcomingSlots(now);
   const tol = cfg.slotToleranceMinutes * 60e3;
   const existing = DRY ? [] : await postsBetween(cfg.organizationId, cfg.channelId,
     new Date(now.getTime() - 3600e3).toISOString(), new Date(now.getTime() + (cfg.horizonHours + 2) * 3600e3).toISOString());
   const filled = t => existing.some(p => p.dueAt && Math.abs(new Date(p.dueAt) - t) <= tol);
 
-  const plan = [], taken = new Set(), empty = [];
+  const plan = [], taken = new Set(bufEps.keys()), empty = [];   // Buffer'da olan bölüm asla yeniden seçilmez
   for (const t of slots) {
     if (filled(t)) { log(`dolu  ${slotKey(t)}`); continue; }
     const prev = ledger.slots[slotKey(t)];
-    const tekrar = prev && prev.status === 'failed' ? episodes().find(e => e.id === prev.episode && muhurlu(e)) : null;
+    const tekrar = prev && prev.status === 'failed' && !taken.has(prev.episode) ? episodes().find(e => e.id === prev.episode && muhurlu(e)) : null;
     const ep = tekrar || nextEpisode(ledger, taken);
     if (!ep) { empty.push(slotKey(t)); continue; }
     taken.add(ep.id);
@@ -255,6 +300,8 @@ async function main() {
     if ((p.t - Date.now()) / 60e3 < cfg.minLeadMinutes) { Object.assign(ledger.slots[k], { status: 'failed', error: 'süre geçti' }); summary.push(`⚠️ ${k}: süre geçti, atlandı`); continue; }
     const again = await postsBetween(cfg.organizationId, cfg.channelId, new Date(p.t - tol).toISOString(), new Date(p.t.getTime() + tol).toISOString());
     if (again.length) { Object.assign(ledger.slots[k], { status: 'skipped', note: 'yuvada başka gönderi vardı' }); log(`dolu (yarış) ${k}`); continue; }
+    const son = bufferEpisodes(await bufferPosts(new Date())).get(p.ep.id);   // son an: başka bir yerden kurulmuş mu?
+    if (son) { Object.assign(ledger.slots[k], { status: 'skipped', note: "bölüm Buffer'da zaten var" }); summary.push('⚠️ ' + k + ': ' + p.ep.id + " Buffer'da zaten var, kurulmadı"); continue; }
     ledger.slots[k].status = 'sending'; saveLedger(ledger);
     try {
       const post = await createReel({ channelId: cfg.channelId, text: postText(p.ep), videoUrl: p.url, dueAtISO: p.t.toISOString(), thumbnailOffsetMs: Math.round((p.ep.coverAt ?? 0) * 1000), shareToFeed: cfg.shareToFeed });
