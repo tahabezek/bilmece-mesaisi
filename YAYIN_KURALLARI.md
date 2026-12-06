@@ -18,6 +18,7 @@ Bu dosya, bir bölümün yayına çıkabilmesi için geçmesi gereken her kural�
 - **[O]** Ekranda hiçbir anda "CEVAP: …" kapağı, "Buldum" ya da "NEDEN?" sayacı yok. Bölüm dosyasında `kapak` yok.
 - **[O]** Bölüm dosyasında `sizinti` listesi var (cevabı ele veren sözler); bunlar ne ekranda ne açıklama metninde geçer.
 - **[O]** Açıklama metninde "cevap kapakta / videoda / videonun sonunda / yorumlarda", "yoruma yaz" yok.
+- **[O]** Açıklamada ve etiketlerde yarışma dili yok: çekiliş, bedava, hediye, ödül, etiketle, takip et, beğenin, katılın (088 dersi: Instagram önermiyor). Etiketler Türkçe harfle yazılır (#köy, #kardeş, #mantık; #koy, #kardes değil).
 - **[G]** Görüntü cevabı söylemez: cevap olan nesne, kişi ya da seçenek renk, ışık, büyütme, yakın plan ısrarı, parmak ya da bakışla öne çıkarılmaz. Sayaçta parmak ya da bakış cevabın üstünde beklemez. Altyazı kuyruğu cevabı ok gibi göstermez.
 - **[G]** İpucu (`n1`) düşündürür, cevabı söylemez; son karede okunur kalır.
 

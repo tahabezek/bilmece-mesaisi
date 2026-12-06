@@ -23,7 +23,11 @@ const up = s => String(s).toLocaleUpperCase('tr-TR').replace(/[’'"“”.,;:!?
 // ekranda hiçbir zaman: cevap kapağı ("CEVAP: ASLA"), "Buldum!" (kesimden sonra gelmeli), eski "NEDEN?" sayacı
 const GENEL_YASAK = [/^s*CEVAPs*:/i, /BULDUM/i, /^s*NEDENs*?s*$/i];
 const YASAK_ACIKLAMA = [/cevap\s*(kapakta|videoda|videonun|yorumda|yorumlarda|:)/i, /cevab[ıi]\s*(kapakta|videonun|yorumda|yorumlarda)/i,
-  /yorum(a|lara)?\s*yaz/i, /videonun sonunda/i, /zengin k[ıi]z/i];
+  /yorum(a|lara)?\s*yaz/i, /videonun sonunda/i, /zengin k[ıi]z/i,
+  // 6 Ara 2026: yarışma/çekiliş dili Instagram önerisini kapatıyor (088 dersi); açıklama ve etikette yasak
+  /çekiliş/i, /bedava/i, /hediye/i, /ödül/i, /etiketle/i, /takip\s*et/i, /beğen(in|ip)/i, /katıl[ıi]n/i];
+// Türkçe harfi düşürülmüş etiket, Türkçe aramada ayrı (küçük) etiket sayılır
+const ASCII_ETIKET = /^#(mantik|koy|kardes|kardesler|cocuk|cocukoyunlari|koyhayati|dugun|cay|caymolasi|kiz|anne kiz|annekiz|ogretmen|ogrenci|dogum|gunluk)$/;
 const sha = f => createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
 const sure = f => { const m = /Duration: (\d+):(\d+):([\d.]+)/.exec(spawnSync(ff, ['-hide_banner', '-i', f], { encoding: 'utf8' }).stderr); return m ? +m[1] * 3600 + +m[2] * 60 + +m[3] : NaN; };
 
@@ -94,6 +98,8 @@ for (const id of ids) {
   ok('açıklamada cevap vaadi ya da yorum çağrısı yok', !capYasak.length, capYasak.length ? capYasak.join(' ') : 'temiz');
   const capSiz = (ep.sizinti || []).filter(s => up(cap).includes(up(s)));
   ok('açıklamada sızıntı yok', !capSiz.length, capSiz.length ? capSiz.join(', ') : 'temiz');
+  const asciiEt = (ep.hashtags || []).filter(h => ASCII_ETIKET.test(h) || YASAK_ACIKLAMA.some(r => r.test(h)));
+  ok('etiketler Türkçe harfli ve yarışma dilsiz', !asciiEt.length, asciiEt.length ? asciiEt.join(' ') : 'temiz');
   ok('hashtag ≤ 5', (ep.hashtags || []).length <= 5 && ep.hashtags.every(h => /^#\S+$/.test(h)), (ep.hashtags || []).join(' '));
 
   // 3. video dosyası
