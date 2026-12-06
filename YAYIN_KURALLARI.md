@@ -53,7 +53,7 @@ Bu dosya, bir bölümün yayına çıkabilmesi için geçmesi gereken her kural�
 - **[O]** `prebuilt/` dosyası son render'la aynı.
 - **[G]** El dokunduğu şeye değer; yüzen nesne, yüzü kapatan kol, kenarda yarım yüz yok. Konuşan belli (konuşmayanın ağzı açık değil).
 - **[G]** Sessizlik boşluğu yok, müzik kesilmez. Kerem hiç konuşmaz.
-- **[G]** Çocuk karakter seslendirilmez. Emel'e perde eklemek çocuk sesi vermez, "incelmiş yetişkin kadın" sesi çıkarır (6 Ara, kullanıcı: 117'de "çocukların sesleri çok kötü"). Çocuk görünür ama sözü yetişkin karaktere geçer. Yan karakterde perde kaydırma en fazla ±15 Hz olur.
+- **[G]** Çocuk karakter seslendirilmez. Emel'e perde eklemek çocuk sesi vermez, "incelmiş yetişkin kadın" sesi çıkarır (6 Ara, kullanıcı: 117'de "çocukların sesleri çok kötü"). Çocuk görünür ama sözü yetişkin karaktere geçer.
 - Ses kulakla dinlenemiyorsa raporda "kulakla kontrol" diye kullanıcıya bırakılır.
 
 ## 5. Kanal
