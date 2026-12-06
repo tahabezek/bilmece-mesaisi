@@ -271,9 +271,13 @@ async function main() {
   if (!DRY) defteriOnar(ledger, bufEps);
   const slots = upcomingSlots(now);
   const tol = cfg.slotToleranceMinutes * 60e3;
+  // 6 Ara 2026: günde tek video. O Türkiye gününde (elle kurulan dahil) gönderilmiş/planlı bir Reels varsa yuva dolu sayılır.
   const existing = DRY ? [] : await postsBetween(cfg.organizationId, cfg.channelId,
-    new Date(now.getTime() - 3600e3).toISOString(), new Date(now.getTime() + (cfg.horizonHours + 2) * 3600e3).toISOString());
-  const filled = t => existing.some(p => p.dueAt && Math.abs(new Date(p.dueAt) - t) <= tol);
+    new Date(now.getTime() - 26 * 3600e3).toISOString(), new Date(now.getTime() + (cfg.horizonHours + 2) * 3600e3).toISOString());
+  const gunTR = d => new Date(new Date(d).getTime() + cfg.trUtcOffsetHours * 3600e3).toISOString().slice(0, 10);
+  const canli = p => ['sent', 'scheduled', 'sending'].includes(p.status);
+  const filled = t => existing.some(p => p.dueAt && (Math.abs(new Date(p.dueAt) - t) <= tol
+    || (cfg.slotsTR.length === 1 && canli(p) && gunTR(p.dueAt) === gunTR(t))));
 
   const plan = [], taken = new Set(bufEps.keys()), empty = [];   // Buffer'da olan bölüm asla yeniden seçilmez
   for (const t of slots) {

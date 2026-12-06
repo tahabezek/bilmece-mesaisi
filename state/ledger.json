@@ -1145,37 +1145,12 @@
       "dueAt": "2026-12-06T09:30:00.000Z",
       "yt": {
         "postId": "6b149f61917a597feb6c0c29",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T09:30:00.000Z"
+        "status": "sent",
+        "dueAt": "2026-12-06T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/vBsT1KMLkTE"
       },
       "silindi": true,
       "note": "6 Ara: kullanıcı beğenmedi, Instagram’dan kaldırdı."
-    },
-    "2026-12-06T18:00Z": {
-      "episode": "108-kim-asik",
-      "media": "v/108-kim-asik-c18e3b9e.mp4",
-      "status": "scheduled",
-      "at": "2026-12-05T23:33:12.104Z",
-      "postId": "6b149f5eb4760ec00e27a497",
-      "dueAt": "2026-12-06T18:00:00.000Z",
-      "yt": {
-        "postId": "6b149f611835e1e9e9f8318c",
-        "status": "scheduled",
-        "dueAt": "2026-12-06T18:00:00.000Z"
-      }
-    },
-    "2026-12-07T09:30Z": {
-      "episode": "105-gec-gulen",
-      "media": "v/105-gec-gulen-657f83d2.mp4",
-      "status": "scheduled",
-      "at": "2026-12-05T23:33:12.104Z",
-      "postId": "6b149f5f1c202fc1dc347e1a",
-      "dueAt": "2026-12-07T09:30:00.000Z",
-      "yt": {
-        "postId": "6b149f62917a597feb6c0c54",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T09:30:00.000Z"
-      }
     },
     "2026-12-07T18:00Z": {
       "episode": "109-kirik-vazo",
@@ -1198,6 +1173,34 @@
       "postId": "6b155859917a597febc0502a",
       "dueAt": "2026-12-06T12:53:00.000Z",
       "note": "elle (--simdi)"
+    },
+    "2026-12-06T18:00Z#tekvideo": {
+      "episode": "108-kim-asik",
+      "media": "v/108-kim-asik-c18e3b9e.mp4",
+      "status": "skipped",
+      "at": "2026-12-05T23:33:12.104Z",
+      "postId": "6b149f5eb4760ec00e27a497",
+      "dueAt": "2026-12-06T18:00:00.000Z",
+      "yt": {
+        "postId": "6b149f611835e1e9e9f8318c",
+        "status": "deleted",
+        "dueAt": "2026-12-06T18:00:00.000Z"
+      },
+      "note": "6 Ara: günde tek videoya geçildi; Buffer gönderisi silindi, bölüm stoğa döndü."
+    },
+    "2026-12-07T09:30Z#tekvideo": {
+      "episode": "105-gec-gulen",
+      "media": "v/105-gec-gulen-657f83d2.mp4",
+      "status": "skipped",
+      "at": "2026-12-05T23:33:12.104Z",
+      "postId": "6b149f5f1c202fc1dc347e1a",
+      "dueAt": "2026-12-07T09:30:00.000Z",
+      "yt": {
+        "postId": "6b149f62917a597feb6c0c54",
+        "status": "deleted",
+        "dueAt": "2026-12-07T09:30:00.000Z"
+      },
+      "note": "6 Ara: günde tek videoya geçildi; Buffer gönderisi silindi, bölüm stoğa döndü."
     }
   }
 }
