@@ -1138,7 +1138,7 @@
     "2026-12-06T09:30Z": {
       "episode": "104-dilekce",
       "media": "v/104-dilekce-86f103d6.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-05T23:33:12.104Z",
       "postId": "6b149f5c1c202fc1dc347d54",
       "dueAt": "2026-12-06T09:30:00.000Z",
@@ -1146,7 +1146,9 @@
         "postId": "6b149f61917a597feb6c0c29",
         "status": "scheduled",
         "dueAt": "2026-12-06T09:30:00.000Z"
-      }
+      },
+      "silindi": true,
+      "note": "6 Ara: kullanıcı beğenmedi, Instagram’dan kaldırdı."
     },
     "2026-12-06T18:00Z": {
       "episode": "108-kim-asik",
