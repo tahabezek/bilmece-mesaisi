@@ -1203,6 +1203,19 @@
         "dueAt": "2026-12-07T09:30:00.000Z"
       },
       "note": "6 Ara: günde tek videoya geçildi; Buffer gönderisi silindi, bölüm stoğa döndü."
+    },
+    "2026-12-08T18:00Z": {
+      "episode": "108-kim-asik",
+      "media": "v/108-kim-asik-c18e3b9e.mp4",
+      "status": "scheduled",
+      "at": "2026-12-06T18:21:10.248Z",
+      "postId": "6b15a79d53f3e69d92dbfc53",
+      "dueAt": "2026-12-08T18:00:00.000Z",
+      "yt": {
+        "postId": "6b15a79e584d9bf481e80ce1",
+        "status": "scheduled",
+        "dueAt": "2026-12-08T18:00:00.000Z"
+      }
     }
   }
 }
