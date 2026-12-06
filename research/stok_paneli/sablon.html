@@ -36,6 +36,22 @@
   video { width:220px; border-radius:8px; display:block; margin-top:6px; background:#000; }
   .not { font-size:12px; color:var(--vurgu); margin-top:6px; }
   .bos { color:var(--soluk); padding:20px; text-align:center; }
+  details { margin:4px 0 12px; }
+  summary { cursor:pointer; color:var(--vurgu); font-weight:600; }
+  .cevap { background:#faf7f0; border-left:3px solid var(--vurgu); padding:8px 12px; margin:8px 0; border-radius:4px; }
+  .kararlar { display:flex; gap:8px; margin:6px 0 8px; }
+  .kararlar button, .filtre button { border:1px solid var(--cizgi); background:var(--kart); border-radius:16px; padding:5px 16px; font:inherit; cursor:pointer; }
+  .k-tut.secili { background:var(--yesil); color:#fff; border-color:var(--yesil); }
+  .k-duzelt.secili { background:var(--sari); color:#fff; border-color:var(--sari); }
+  .k-sil.secili { background:var(--vurgu); color:#fff; border-color:var(--vurgu); }
+  .filtre { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:6px; }
+  .filtre button.aktif { background:var(--yazi); color:#fff; border-color:var(--yazi); }
+  .kayit { font-size:12px; color:var(--soluk); min-height:18px; margin-bottom:6px; }
+  textarea { width:100%; min-height:56px; border:1px solid var(--cizgi); border-radius:8px; padding:8px; font:inherit; resize:vertical; }
+  .karar-bekleyen { background:#f1ece4; color:var(--gri); }
+  .karar-tut { background:#e6f1ea; color:var(--yesil); }
+  .karar-duzelt { background:#fbf0d9; color:var(--sari); }
+  .karar-sil { background:#f7e3dc; color:var(--vurgu); }
   @media (max-width:600px){ .bas{grid-template-columns:40px 1fr;} .bas .etiket{grid-column:2;justify-self:start;} .detay{padding-left:14px;} input[type=search]{margin-left:0;width:100%;} }
 </style>
 </head>
@@ -88,17 +104,62 @@ function ciz() {
       x.not ? `<span class="etiket kaldirildi">Kaldırıldı · ${esc(x.tarih.slice(0, 10))}</span>` : `<span class="etiket yayinda">${esc(x.tarih.slice(0, 10))}</span>`,
       (x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">Instagram'da aç</a>` : '') + (x.not ? `<div class="not">${esc(x.not)}</div>` : ''))).join('');
   } else {
-    h = `<h2>Üretim bekleyen (${rows.length}): seçildi, henüz render edilmedi</h2>` + rows.map(x => satir(x, `<span class="etiket yapimda">Bekliyor</span>`, '')).join('');
+    const say = d => D.bekleyen.filter(x => (dec[x.id]?.durum || 'bekleyen') === d).length;
+    h = `<h2>Üretim bekleyen (${rows.length}): seçildi, henüz render edilmedi</h2>
+      <div class="filtre">${[['hepsi', 'Hepsi', D.bekleyen.length], ['bekleyen', 'Kararsız', say('bekleyen')], ['tut', 'Tut', say('tut')], ['duzelt', 'Düzelt', say('duzelt')], ['sil', 'Sil', say('sil')]]
+        .map(([v, t, n]) => `<button data-f="${v}" class="${filtre === v ? 'aktif' : ''}">${t} ${n}</button>`).join('')}</div>
+      <div class="kayit" id="kayit">${kayitMesaj}</div>`;
+    rows = rows.filter(x => filtre === 'hepsi' || (dec[x.id]?.durum || 'bekleyen') === filtre);
+    h += rows.map(x => {
+      const d = dec[x.id] || {}, s = d.durum || 'bekleyen';
+      return satir(x, `<span class="etiket karar-${s}">${KARAR[s]}</span>`,
+        `<details${cevapAcik.has(x.id) ? ' open' : ''} data-id="${x.id}"><summary>Cevabı göster</summary><p class="soru cevap">${esc(x.cevap)}</p>
+          ${x.gosterme ? `<div class="kartyazi"><b>Videoda gösterilmeyecek:</b> ${esc(x.gosterme)}</div>` : ''}</details>
+        <div class="kararlar" data-id="${x.id}">${['tut', 'duzelt', 'sil'].map(a => `<button data-a="${a}" class="k-${a}${s === a ? ' secili' : ''}">${KARAR[a]}</button>`).join('')}</div>
+        <textarea data-id="${x.id}" placeholder="Not (ne düzelsin, neden sil…)">${esc(d.not || '')}</textarea>`);
+    }).join('');
   }
   L.innerHTML = h || '<div class="bos">Kayıt yok.</div>';
-  L.querySelectorAll('.bas').forEach(b => b.onclick = () => b.parentElement.classList.toggle('acik'));
+  L.querySelectorAll('.bas').forEach(b => {
+    const id = b.parentElement.querySelector('[data-id]')?.dataset.id;
+    if (id && acik.has(id)) b.parentElement.classList.add('acik');
+    b.onclick = () => { const on = b.parentElement.classList.toggle('acik'); if (id) on ? acik.add(id) : acik.delete(id); };
+  });
+  L.querySelectorAll('.filtre button').forEach(b => b.onclick = () => { filtre = b.dataset.f; ciz(); });
+  L.querySelectorAll('details[data-id]').forEach(el => el.ontoggle = () => el.open ? cevapAcik.add(el.dataset.id) : cevapAcik.delete(el.dataset.id));
+  L.querySelectorAll('.kararlar button').forEach(b => b.onclick = async () => {
+    const id = b.parentElement.dataset.id, cur = dec[id]?.durum, nv = cur === b.dataset.a ? 'bekleyen' : b.dataset.a;
+    await kaydet(id, { durum: nv });
+  });
+  L.querySelectorAll('textarea[data-id]').forEach(t => t.onchange = () => kaydet(t.dataset.id, { not: t.value }));
+}
+
+const KARAR = { bekleyen: 'Kararsız', tut: 'Tut', duzelt: 'Düzelt', sil: 'Sil' };
+const dec = {}, acik = new Set(), cevapAcik = new Set();
+let filtre = 'hepsi', kayitMesaj = '';
+async function kaydet(id, degisim) {
+  const onceki = { ...(dec[id] || {}) };
+  dec[id] = { durum: 'bekleyen', not: '', ...dec[id], ...degisim };
+  try {
+    const r = await fetch('kararlar.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, durum: dec[id].durum, not: dec[id].not }) });
+    const j = await r.json(); if (!j.ok) throw new Error(j.error || 'Kaydedilemedi');
+    kayitMesaj = 'Kaydedildi.';
+  } catch (e) { dec[id] = onceki; kayitMesaj = 'Kaydedilemedi: ' + e.message; }
+  ciz();
+}
+async function yukle() {
+  try {
+    const j = await (await fetch('kararlar.php', { cache: 'no-store' })).json();
+    for (const [id, x] of Object.entries(j.kararlar || {})) dec[id] = { durum: x.durum || 'bekleyen', not: x.not || '' };
+  } catch { kayitMesaj = 'Kararlar okunamadı (panel http://localhost üzerinden açılmalı).'; }
+  ciz();
 }
 
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
   grup = b.dataset.g; document.querySelectorAll('nav button').forEach(x => x.classList.toggle('aktif', x === b)); ciz();
 });
 document.getElementById('ara').oninput = e => { ara = k(e.target.value.trim()); ciz(); };
-ozet(); ciz();
+ozet(); ciz(); yukle();
 </script>
 </body>
 </html>

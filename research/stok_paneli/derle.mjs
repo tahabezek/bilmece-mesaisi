@@ -70,10 +70,13 @@ const md = fs.existsSync(R('hikayeler/bolum_134-152.md')) ? fs.readFileSync(R('h
 for (const blok of md.split(/\n## /).slice(1)) {
   const m = blok.match(/^(\d+) · (.+)\n/); if (!m || byId[Object.keys(byId).find(k => k.startsWith(m[1] + '-'))]) continue;
   const q = (blok.match(/\*\*Şartlar[^\n]*\n\n([\s\S]*?)\n\n\*\*Referans/) || [])[1] || '';
-  bekleyen.push({ no: +m[1], ad: m[2], soru: q.replace(/^> ?/gm, '').trim() });
+  const c = (blok.match(/\*\*Referans cevap[^\n]*\n\n([\s\S]*?)(?:\n\n\*\*|$)/) || [])[1] || '';
+  const g = (blok.match(/\*\*Gösterme:\*\* ([^\n]+)/) || [])[1] || '';
+  bekleyen.push({ id: m[1], no: +m[1], ad: m[2], soru: q.replace(/^> ?/gm, '').trim(), cevap: c.replace(/^> ?/gm, '').trim(), gosterme: g });
 }
 
 const data = { olusturma: trTarih(new Date().toISOString()), yayinlanan, siradaki, bekleyen };
 const html = fs.readFileSync(R('research/stok_paneli/sablon.html'), 'utf8').replace('/*VERI*/null', JSON.stringify(data));
 fs.writeFileSync(R('research/stok_paneli/index.html'), html);
+fs.writeFileSync(R('research/stok_paneli/veri.json'), JSON.stringify(data));   // kararlar.php geçerli kimlikleri buradan okur
 console.log(`yayınlanan ${yayinlanan.length}, sıradaki ${siradaki.length} (planlı ${siradaki.filter(x => x.durum === 'planli').length}, hazır ${siradaki.filter(x => x.durum === 'hazir').length}, mühürsüz ${siradaki.filter(x => x.durum === 'muhursuz').length}, yapımda ${siradaki.filter(x => x.durum === 'yapimda').length}), üretim bekleyen ${bekleyen.length}`);
