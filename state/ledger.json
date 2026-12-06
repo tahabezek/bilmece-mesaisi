@@ -1152,19 +1152,6 @@
       "silindi": true,
       "note": "6 Ara: kullanıcı beğenmedi, Instagram’dan kaldırdı."
     },
-    "2026-12-07T18:00Z": {
-      "episode": "109-kirik-vazo",
-      "media": "v/109-kirik-vazo-8f8a56f0.mp4",
-      "status": "scheduled",
-      "at": "2026-12-05T23:33:12.104Z",
-      "postId": "6b149f608f3fff7d729ceba0",
-      "dueAt": "2026-12-07T18:00:00.000Z",
-      "yt": {
-        "postId": "6b149f621835e1e9e9f831c7",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T18:00:00.000Z"
-      }
-    },
     "2026-12-06T12:53Z": {
       "episode": "117-okul-cikisi-ebesi",
       "media": "v/117-okul-cikisi-ebesi-23f9ad6c.mp4",
@@ -1204,15 +1191,57 @@
       },
       "note": "6 Ara: günde tek videoya geçildi; Buffer gönderisi silindi, bölüm stoğa döndü."
     },
-    "2026-12-08T18:00Z": {
+    "2026-12-07T18:00Z#sira": {
+      "episode": "109-kirik-vazo",
+      "media": "v/109-kirik-vazo-8f8a56f0.mp4",
+      "status": "skipped",
+      "at": "2026-12-05T23:33:12.104Z",
+      "postId": "6b149f608f3fff7d729ceba0",
+      "dueAt": "2026-12-07T18:00:00.000Z",
+      "yt": {
+        "postId": "6b149f621835e1e9e9f831c7",
+        "status": "deleted",
+        "dueAt": "2026-12-07T18:00:00.000Z"
+      },
+      "note": "6 Ara gece: kullanıcı \"yarın 21de Kim âşık çıksın, sıralama bozuldu\"; Buffer gönderisi silindi, sira düzenine göre yeniden kuruldu."
+    },
+    "2026-12-08T18:00Z#sira": {
       "episode": "108-kim-asik",
       "media": "v/108-kim-asik-c18e3b9e.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-06T18:21:10.248Z",
       "postId": "6b15a79d53f3e69d92dbfc53",
       "dueAt": "2026-12-08T18:00:00.000Z",
       "yt": {
         "postId": "6b15a79e584d9bf481e80ce1",
+        "status": "deleted",
+        "dueAt": "2026-12-08T18:00:00.000Z"
+      },
+      "note": "6 Ara gece: kullanıcı \"yarın 21de Kim âşık çıksın, sıralama bozuldu\"; Buffer gönderisi silindi, sira düzenine göre yeniden kuruldu."
+    },
+    "2026-12-07T18:00Z": {
+      "episode": "108-kim-asik",
+      "media": "v/108-kim-asik-c18e3b9e.mp4",
+      "status": "scheduled",
+      "at": "2026-12-06T20:24:30.268Z",
+      "postId": "6b15c485d2f760b733a26597",
+      "dueAt": "2026-12-07T18:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b15c4c11c3199c0f2ce1442",
+        "status": "scheduled",
+        "dueAt": "2026-12-07T18:00:00.000Z"
+      }
+    },
+    "2026-12-08T18:00Z": {
+      "episode": "105-gec-gulen",
+      "media": "v/105-gec-gulen-657f83d2.mp4",
+      "status": "scheduled",
+      "at": "2026-12-06T20:24:52.156Z",
+      "postId": "6b15c4c00b3f568c37dbc48b",
+      "dueAt": "2026-12-08T18:00:00.000Z",
+      "yt": {
+        "postId": "6b15c4c20b3f568c37dbc4e6",
         "status": "scheduled",
         "dueAt": "2026-12-08T18:00:00.000Z"
       }
