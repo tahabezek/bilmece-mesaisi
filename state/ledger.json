@@ -1080,7 +1080,7 @@
     "2026-12-04T09:30Z": {
       "episode": "100-eski-yil",
       "media": "v/100-eski-yil-03551837.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-02T17:37:32.052Z",
       "postId": "6b1057904eac4bd15151d136",
       "dueAt": "2026-12-04T09:30:00.000Z",
@@ -1089,7 +1089,8 @@
         "postId": "6b108ea3801c4f3cc414c0f1",
         "status": "scheduled",
         "dueAt": "2026-12-04T09:30:00.000Z"
-      }
+      },
+      "sentAt": "2026-12-04T09:31:00.000Z"
     },
     "2026-12-04T18:00Z": {
       "episode": "101-cok-sekerli",
