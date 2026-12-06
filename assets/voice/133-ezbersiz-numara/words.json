@@ -1,0 +1,573 @@
+{
+ "h1": {
+  "key": "5ba8746ef79d",
+  "trimmed": "5ba8746ef79d",
+  "wkey": "5ba8746ef79d",
+  "heard": "Rıfat Lede 12 torununun numarasını ezberebilir.",
+  "words": [
+   {
+    "w": "Rıfat",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "Dede",
+    "t0": 0.38,
+    "t1": 0.66
+   },
+   {
+    "w": "on",
+    "t0": 0.66,
+    "t1": 0.747
+   },
+   {
+    "w": "iki",
+    "t0": 0.747,
+    "t1": 0.92
+   },
+   {
+    "w": "torununun",
+    "t0": 0.92,
+    "t1": 1.5
+   },
+   {
+    "w": "numarasını",
+    "t0": 1.5,
+    "t1": 2.12
+   },
+   {
+    "w": "ezbere",
+    "t0": 2.12,
+    "t1": 2.492
+   },
+   {
+    "w": "bilir.",
+    "t0": 2.492,
+    "t1": 2.74
+   }
+  ],
+  "dur": 2.96
+ },
+ "r1": {
+  "key": "e1d14e175c85",
+  "trimmed": "e1d14e175c85",
+  "wkey": "e1d14e175c85",
+  "heard": "Bana rehber mi lazım? Hepsi burada.",
+  "words": [
+   {
+    "w": "Bana",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "rehber",
+    "t0": 0.34,
+    "t1": 0.9
+   },
+   {
+    "w": "mi",
+    "t0": 0.9,
+    "t1": 1.02
+   },
+   {
+    "w": "lazım?",
+    "t0": 1.02,
+    "t1": 1.42
+   },
+   {
+    "w": "Hepsi",
+    "t0": 1.84,
+    "t1": 2.32
+   },
+   {
+    "w": "burada!",
+    "t0": 2.32,
+    "t1": 2.54
+   }
+  ],
+  "dur": 2.888
+ },
+ "h2": {
+  "key": "1e1d9e142f1e",
+  "trimmed": "1e1d9e142f1e",
+  "wkey": "1e1d9e142f1e",
+  "heard": "Her numarayı parmağıyla tek tek tuşlar.",
+  "words": [
+   {
+    "w": "Her",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "numarayı",
+    "t0": 0.22,
+    "t1": 0.74
+   },
+   {
+    "w": "parmağıyla",
+    "t0": 0.74,
+    "t1": 1.38
+   },
+   {
+    "w": "tek",
+    "t0": 1.38,
+    "t1": 1.61
+   },
+   {
+    "w": "tek",
+    "t0": 1.61,
+    "t1": 1.84
+   },
+   {
+    "w": "tuşlar.",
+    "t0": 1.84,
+    "t1": 2.28
+   }
+  ],
+  "dur": 2.44
+ },
+ "h3": {
+  "key": "33d94409de27",
+  "trimmed": "33d94409de27",
+  "wkey": "33d94409de27",
+  "heard": "Çalan telefonu da ekrana bakmadan açar.",
+  "words": [
+   {
+    "w": "Çalan",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "telefonu",
+    "t0": 0.36,
+    "t1": 0.94
+   },
+   {
+    "w": "da",
+    "t0": 0.94,
+    "t1": 1.04
+   },
+   {
+    "w": "ekrana",
+    "t0": 1.04,
+    "t1": 1.48
+   },
+   {
+    "w": "bakmadan",
+    "t0": 1.48,
+    "t1": 1.96
+   },
+   {
+    "w": "açar.",
+    "t0": 1.96,
+    "t1": 2.34
+   }
+  ],
+  "dur": 2.45
+ },
+ "r2": {
+  "key": "ff16e88d7e76",
+  "trimmed": "ff16e88d7e76",
+  "wkey": "ff16e88d7e76",
+  "heard": "Alo, buyur dinliyorum.",
+  "words": [
+   {
+    "w": "Alo,",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "buyur,",
+    "t0": 0.48,
+    "t1": 0.92
+   },
+   {
+    "w": "dinliyorum!",
+    "t0": 0.92,
+    "t1": 1.54
+   }
+  ],
+  "dur": 1.76
+ },
+ "h4": {
+  "key": "6ff99a0ff9b2",
+  "trimmed": "6ff99a0ff9b2",
+  "wkey": "6ff99a0ff9b2",
+  "heard": "Ama bir tek emrenin numarasını bilmez.",
+  "words": [
+   {
+    "w": "Ama",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "bir",
+    "t0": 0.32,
+    "t1": 0.48
+   },
+   {
+    "w": "tek",
+    "t0": 0.48,
+    "t1": 0.64
+   },
+   {
+    "w": "Emrenin",
+    "t0": 0.64,
+    "t1": 1.06
+   },
+   {
+    "w": "numarasını",
+    "t0": 1.06,
+    "t1": 1.64
+   },
+   {
+    "w": "bilmez.",
+    "t0": 1.64,
+    "t1": 2.04
+   }
+  ],
+  "dur": 2.26
+ },
+ "k1": {
+  "key": "73b519e84318",
+  "trimmed": "73b519e84318",
+  "wkey": "73b519e84318",
+  "heard": "Rıfat dede, Emre 'nin numarası kaç?",
+  "words": [
+   {
+    "w": "Rıfat",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "Dede,",
+    "t0": 0.42,
+    "t1": 0.88
+   },
+   {
+    "w": "Emrenin",
+    "t0": 0.96,
+    "t1": 1.22
+   },
+   {
+    "w": "numarası",
+    "t0": 1.36,
+    "t1": 1.84
+   },
+   {
+    "w": "kaç?",
+    "t0": 1.84,
+    "t1": 2.06
+   }
+  ],
+  "dur": 2.32
+ },
+ "r3": {
+  "key": "71440c8e26f1",
+  "trimmed": "71440c8e26f1",
+  "wkey": "71440c8e26f1",
+  "heard": "05 05 ötesi gelmiyor.",
+  "words": [
+   {
+    "w": "Sıfır",
+    "t0": 0.0,
+    "t1": 0.613
+   },
+   {
+    "w": "beş...",
+    "t0": 0.613,
+    "t1": 0.92
+   },
+   {
+    "w": "Sıfır",
+    "t0": 0.92,
+    "t1": 1.533
+   },
+   {
+    "w": "beş...",
+    "t0": 1.533,
+    "t1": 1.84
+   },
+   {
+    "w": "Ötesi",
+    "t0": 1.84,
+    "t1": 2.66
+   },
+   {
+    "w": "gelmiyor!",
+    "t0": 2.66,
+    "t1": 3.1
+   }
+  ],
+  "dur": 3.346
+ },
+ "h5": {
+  "key": "94bb713796fa",
+  "trimmed": "94bb713796fa",
+  "wkey": "94bb713796fa",
+  "heard": "Oysa Emre en sevdiği torunu her gün konuşurlar.",
+  "words": [
+   {
+    "w": "Oysa",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "Emre",
+    "t0": 0.42,
+    "t1": 0.66
+   },
+   {
+    "w": "en",
+    "t0": 0.66,
+    "t1": 0.84
+   },
+   {
+    "w": "sevdiği",
+    "t0": 0.84,
+    "t1": 1.38
+   },
+   {
+    "w": "torunu,",
+    "t0": 1.38,
+    "t1": 1.72
+   },
+   {
+    "w": "her",
+    "t0": 1.72,
+    "t1": 2.01
+   },
+   {
+    "w": "gün",
+    "t0": 2.01,
+    "t1": 2.3
+   },
+   {
+    "w": "konuşurlar.",
+    "t0": 2.3,
+    "t1": 2.96
+   }
+  ],
+  "dur": 3.1
+ },
+ "h6": {
+  "key": "a96f62edced5",
+  "trimmed": "a96f62edced5",
+  "wkey": "a96f62edced5",
+  "heard": "Üstelik Emre numarasını yıllardır değiştirmedi.",
+  "words": [
+   {
+    "w": "Üstelik",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "Emre",
+    "t0": 0.52,
+    "t1": 0.8
+   },
+   {
+    "w": "numarasını",
+    "t0": 0.8,
+    "t1": 1.4
+   },
+   {
+    "w": "yıllardır",
+    "t0": 1.4,
+    "t1": 1.96
+   },
+   {
+    "w": "değiştirmedi.",
+    "t0": 1.96,
+    "t1": 2.58
+   }
+  ],
+  "dur": 2.79
+ },
+ "k2": {
+  "key": "af39159bbb6a",
+  "trimmed": "af39159bbb6a",
+  "wkey": "af39159bbb6a",
+  "heard": "Sizce Rıfat dede en sevdiği torununun numarasını neden bilmiyor?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "Rıfat",
+    "t0": 0.48,
+    "t1": 0.84
+   },
+   {
+    "w": "Dede",
+    "t0": 0.84,
+    "t1": 1.18
+   },
+   {
+    "w": "en",
+    "t0": 1.18,
+    "t1": 1.34
+   },
+   {
+    "w": "sevdiği",
+    "t0": 1.34,
+    "t1": 1.82
+   },
+   {
+    "w": "torununun",
+    "t0": 1.82,
+    "t1": 2.28
+   },
+   {
+    "w": "numarasını",
+    "t0": 2.28,
+    "t1": 2.82
+   },
+   {
+    "w": "neden",
+    "t0": 2.82,
+    "t1": 3.06
+   },
+   {
+    "w": "bilmiyor?",
+    "t0": 3.06,
+    "t1": 3.62
+   }
+  ],
+  "dur": 3.85
+ },
+ "d3": {
+  "key": "d14816abb65c",
+  "trimmed": "d14816abb65c",
+  "wkey": "d14816abb65c",
+  "heard": "buldum, evine her gün dedesini kendisi arıyor.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.68
+   },
+   {
+    "w": "Emre",
+    "t0": 0.68,
+    "t1": 1.16
+   },
+   {
+    "w": "her",
+    "t0": 1.16,
+    "t1": 1.4
+   },
+   {
+    "w": "gün",
+    "t0": 1.4,
+    "t1": 1.64
+   },
+   {
+    "w": "dedesini",
+    "t0": 1.64,
+    "t1": 2.1
+   },
+   {
+    "w": "kendisi",
+    "t0": 2.1,
+    "t1": 2.56
+   },
+   {
+    "w": "arıyor.",
+    "t0": 2.56,
+    "t1": 2.88
+   }
+  ],
+  "dur": 3.058
+ },
+ "d4": {
+  "key": "d73f0ac1f69b",
+  "trimmed": "d73f0ac1f69b",
+  "wkey": "d73f0ac1f69b",
+  "heard": "Dede onun numarasını hiç duşlamadı, ekranda da görmedi.",
+  "words": [
+   {
+    "w": "Dede",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "onun",
+    "t0": 0.26,
+    "t1": 0.48
+   },
+   {
+    "w": "numarasını",
+    "t0": 0.48,
+    "t1": 1.2
+   },
+   {
+    "w": "hiç",
+    "t0": 1.2,
+    "t1": 1.42
+   },
+   {
+    "w": "tuşlamadı,",
+    "t0": 1.42,
+    "t1": 2.06
+   },
+   {
+    "w": "ekranda",
+    "t0": 2.36,
+    "t1": 2.84
+   },
+   {
+    "w": "da",
+    "t0": 2.84,
+    "t1": 2.9
+   },
+   {
+    "w": "görmedi.",
+    "t0": 2.9,
+    "t1": 3.28
+   }
+  ],
+  "dur": 3.5
+ },
+ "d6": {
+  "key": "a7e05bc5a5d6",
+  "trimmed": "a7e05bc5a5d6",
+  "wkey": "a7e05bc5a5d6",
+  "heard": "Bunu dedesini seven bir arkadaşına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "dedesini",
+    "t0": 0.28,
+    "t1": 0.8
+   },
+   {
+    "w": "seven",
+    "t0": 0.8,
+    "t1": 1.08
+   },
+   {
+    "w": "bir",
+    "t0": 1.08,
+    "t1": 1.36
+   },
+   {
+    "w": "arkadaşına",
+    "t0": 1.36,
+    "t1": 2.02
+   },
+   {
+    "w": "gönder.",
+    "t0": 2.02,
+    "t1": 2.4
+   }
+  ],
+  "dur": 2.57
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "id": "133-ezbersiz-numara",
+ "num": 133,
+ "sira": 105,
+ "bpm": 120,
+ "slug": "ezbersiz-numara",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#dede",
+  "#bulmaca"
+ ],
+ "card": [
+  "12 torununun numarasını biliyor.",
+  "En sevdiğininkini neden bilmiyor?"
+ ],
+ "caption": "Zeka sorusu: Rıfat Dede on iki torununun telefon numarasını ezbere biliyor. Rehber kullanmıyor, her numarayı tuşlayarak arıyor. Telefon çalınca da ekrana bakmadan açıyor. Bir tek Emre'nin numarasını bilmiyor; sorsan ilk iki rakamdan öteye gidemiyor. Oysa Emre onun en sevdiği torunu ve her gün konuşuyorlar. Emre de numarasını yıllardır değiştirmedi.\n\nRıfat Dede en çok konuştuğu torununun numarasını neden bilmiyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Rıfat Dede on iki torununun numarasını ezbere bilir.",
+    "not": "Hikmet Bey anlatır (balon kuyruksuz, ağzı oynamaz)"
+   },
+   {
+    "id": "r1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Bana rehber mi lazım? Hepsi burada!",
+    "not": "Rıfat Dede (yan karakter): sahnede who = b133_dede; ses Ahmet -18 Hz, -8% (son işlem yok)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Her numarayı parmağıyla tek tek tuşlar."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Çalan telefonu da ekrana bakmadan açar."
+   },
+   {
+    "id": "r2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Alo, buyur, dinliyorum!",
+    "not": "Rıfat Dede"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Ama bir tek Emre'nin numarasını bilmez.",
+    "tts": "Ama bir tek Emrenin numarasını bilmez."
+   },
+   {
+    "id": "k1",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Rıfat Dede, Emre'nin numarası kaç?",
+    "tts": "Rıfat Dede, Emrenin numarası kaç?",
+    "not": "Hikmet Bey sahnede konuşur (ağzı oynar)"
+   },
+   {
+    "id": "r3",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Sıfır beş... Sıfır beş... Ötesi gelmiyor!",
+    "not": "Rıfat Dede"
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Oysa Emre en sevdiği torunu, her gün konuşurlar."
+   },
+   {
+    "id": "h6",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Üstelik Emre numarasını yıllardır değiştirmedi."
+   },
+   {
+    "id": "k2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Sizce Rıfat Dede en sevdiği torununun numarasını neden bilmiyor?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Emre her gün dedesini kendisi arıyor."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Dede onun numarasını hiç tuşlamadı, ekranda da görmedi."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu dedesini seven bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "k2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "h3-0.45"
+  ],
+  [
+   "buzz",
+   "h3+0.25"
+  ],
+  [
+   "buzz",
+   "h3+0.85"
+  ],
+  [
+   "swish",
+   "h4-0.5"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "Emre arıyor",
+  "Emre arar",
+  "o arıyor",
+  "kendisi arıyor",
+  "önce arıyor",
+  "hep arıyor",
+  "hiç aramadı",
+  "aramak zorunda",
+  "hiç tuşlamadı",
+  "tuşlamadı",
+  "tuşladığını ezberler",
+  "ekranda görmedi",
+  "hiç görmedi"
+ ],
+ "cevapsiz": {
+  "kesim": 44.494,
+  "kart": 54.892,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "a5ef1e31",
+  "tarih": "2026-12-06",
+  "not": ""
+ }
+}
