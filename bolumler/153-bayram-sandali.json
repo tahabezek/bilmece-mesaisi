@@ -1,0 +1,175 @@
+{
+ "id": "153-bayram-sandali",
+ "num": 153,
+ "sira": 106,
+ "bpm": 120,
+ "slug": "bayram-sandali",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#bayram",
+  "#aile"
+ ],
+ "card": [
+  "Sandal iki kişilik, kavga yasak.",
+  "Herkes adaya nasıl geçer?"
+ ],
+ "caption": "Zeka sorusu: Bayramda bütün aile göldeki adadaki yazlığa geçecek. Kıyıda iki kişilik bir sandal var. Kıyıda Necmi, karısı Sevgi, Necmi'nin annesi, Necmi'nin ablası ve köpekleri Karabaş bekliyor.\nSandala en fazla iki kişi biner; köpek de bir kişi sayılır.\nKürek çekmeyi yalnız Necmi ile Sevgi biliyor; Karabaş suya girmez.\nNecmi yanlarında yokken Sevgi kaynanasıyla aynı yerde kalırsa (kıyı, ada ya da sandal) kavga çıkar.\nNecmi yanlarında yokken Sevgi görümcesiyle aynı yerde kalırsa da kavga çıkar.\nKarabaş anneyi hiç sevmez: Necmi de Sevgi de yanlarında yokken anneyle kalırsa havlamaya başlar.\n\nKimse kavga etmeden, köpek havlamadan herkes adaya nasıl geçer?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "k1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Bayramda bütün aile adadaki yazlığa geçeceğiz."
+   },
+   {
+    "id": "k2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Ben, karım Sevgi, annem, ablam ve Karabaş."
+   },
+   {
+    "id": "r1",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Sandala en fazla iki kişi biner, köpek de bir kişi sayılır."
+   },
+   {
+    "id": "s1",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+2%",
+    "pitch": "-12Hz",
+    "text": "Kürek çekmeyi yalnız Necmi ile ben biliriz.",
+    "not": "Sevgi (yan karakter, Necmi'nin karısı): sahnede who = b153_sevgi; ses Emel -12 Hz, +2% (son işlem yok)"
+   },
+   {
+    "id": "r2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Karabaş da suya girmez."
+   },
+   {
+    "id": "r3",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Ben yokken Sevgi annemle aynı yerde kalırsa kavga çıkar."
+   },
+   {
+    "id": "r4",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Kıyı, ada ya da sandal fark etmez."
+   },
+   {
+    "id": "r5",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Ben yokken Sevgi ablamla kalırsa da kavga çıkar."
+   },
+   {
+    "id": "r6",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Karabaş annemi hiç sevmez."
+   },
+   {
+    "id": "r7",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Sevgi de ben de yokken annemle kalırsa havlamaya başlar."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Kimse kavga etmeden, köpek havlamadan herkes adaya nasıl geçer?"
+   },
+   {
+    "id": "d3",
+    "who": "necmi",
+    "gap": 10.3,
+    "text": "Buldum! İlk seferde Sevgi ile Karabaş geçer."
+   },
+   {
+    "id": "d4",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Sonra Karabaş'ı da Sevgi'yi de birer kez geri getiririz.",
+    "tts": "Sonra Karabaşı da Sevgiyi de birer kez geri getiririz."
+   },
+   {
+    "id": "d6",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Bunu bayramda ailene gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "r1:3-0.06"
+  ],
+  [
+   "pop",
+   "r1:4-0.06"
+  ],
+  [
+   "swish",
+   "r3-0.5"
+  ],
+  [
+   "swish",
+   "q1-0.45"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "geri getir",
+  "köpeği geri",
+  "Sevgi döner",
+  "önce Sevgi",
+  "Sevgi ile Karabaş",
+  "Karabaş'ı geri",
+  "Sevgi'yi geri",
+  "geri döner",
+  "geri götür",
+  "ilk seferde",
+  "on bir sefer",
+  "11 sefer",
+  "tek döner"
+ ],
+ "cevapsiz": {
+  "kesim": 49.11,
+  "kart": 59.498,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "8a3e8740",
+  "tarih": "2026-12-08",
+  "not": ""
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "k1": {
+  "key": "67de6972a096",
+  "trimmed": "67de6972a096",
+  "wkey": "67de6972a096",
+  "heard": "Bayramda bütün aile adadaki yazlığa geçeceğiz.",
+  "words": [
+   {
+    "w": "Bayramda",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "bütün",
+    "t0": 0.66,
+    "t1": 0.92
+   },
+   {
+    "w": "aile",
+    "t0": 0.92,
+    "t1": 1.42
+   },
+   {
+    "w": "adadaki",
+    "t0": 1.42,
+    "t1": 1.94
+   },
+   {
+    "w": "yazlığa",
+    "t0": 1.94,
+    "t1": 2.46
+   },
+   {
+    "w": "geçeceğiz.",
+    "t0": 2.46,
+    "t1": 2.98
+   }
+  ],
+  "dur": 3.22
+ },
+ "k2": {
+  "key": "fe217a5c44ea",
+  "trimmed": "fe217a5c44ea",
+  "wkey": "fe217a5c44ea",
+  "heard": "Ben karım sevgi, annem, ablam ve kara baş.",
+  "words": [
+   {
+    "w": "Ben,",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "karım",
+    "t0": 0.28,
+    "t1": 0.78
+   },
+   {
+    "w": "Sevgi,",
+    "t0": 0.78,
+    "t1": 1.34
+   },
+   {
+    "w": "annem,",
+    "t0": 1.54,
+    "t1": 2.02
+   },
+   {
+    "w": "ablam",
+    "t0": 2.2,
+    "t1": 2.56
+   },
+   {
+    "w": "ve",
+    "t0": 2.56,
+    "t1": 2.74
+   },
+   {
+    "w": "Karabaş.",
+    "t0": 2.74,
+    "t1": 2.96
+   }
+  ],
+  "dur": 3.44
+ },
+ "r1": {
+  "key": "ffd7f58fe11d",
+  "trimmed": "ffd7f58fe11d",
+  "wkey": "ffd7f58fe11d",
+  "heard": "Sandala en fazla iki kişi biner, köpek de bir kişi sayılır.",
+  "words": [
+   {
+    "w": "Sandala",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "en",
+    "t0": 0.66,
+    "t1": 0.9
+   },
+   {
+    "w": "fazla",
+    "t0": 0.9,
+    "t1": 1.26
+   },
+   {
+    "w": "iki",
+    "t0": 1.26,
+    "t1": 1.6
+   },
+   {
+    "w": "kişi",
+    "t0": 1.6,
+    "t1": 1.92
+   },
+   {
+    "w": "biner,",
+    "t0": 1.92,
+    "t1": 2.32
+   },
+   {
+    "w": "köpek",
+    "t0": 2.56,
+    "t1": 2.98
+   },
+   {
+    "w": "de",
+    "t0": 2.98,
+    "t1": 3.14
+   },
+   {
+    "w": "bir",
+    "t0": 3.14,
+    "t1": 3.3
+   },
+   {
+    "w": "kişi",
+    "t0": 3.3,
+    "t1": 3.6
+   },
+   {
+    "w": "sayılır.",
+    "t0": 3.6,
+    "t1": 4.12
+   }
+  ],
+  "dur": 4.23
+ },
+ "s1": {
+  "key": "ca9988b90bda",
+  "trimmed": "ca9988b90bda",
+  "wkey": "ca9988b90bda",
+  "heard": "Cürek çekmeyi yalnız Necmi ile ben biliriz.",
+  "words": [
+   {
+    "w": "Kürek",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "çekmeyi",
+    "t0": 0.24,
+    "t1": 0.74
+   },
+   {
+    "w": "yalnız",
+    "t0": 0.74,
+    "t1": 1.08
+   },
+   {
+    "w": "Necmi",
+    "t0": 1.08,
+    "t1": 1.54
+   },
+   {
+    "w": "ile",
+    "t0": 1.54,
+    "t1": 1.793
+   },
+   {
+    "w": "ben",
+    "t0": 1.793,
+    "t1": 1.92
+   },
+   {
+    "w": "biliriz.",
+    "t0": 1.92,
+    "t1": 2.4
+   }
+  ],
+  "dur": 2.49
+ },
+ "r2": {
+  "key": "b8e9971f8ff6",
+  "trimmed": "b8e9971f8ff6",
+  "wkey": "b8e9971f8ff6",
+  "heard": "Karabaşta suya girmez.",
+  "words": [
+   {
+    "w": "Karabaş",
+    "t0": 0.0,
+    "t1": 0.7
+   },
+   {
+    "w": "da",
+    "t0": 0.7,
+    "t1": 0.7
+   },
+   {
+    "w": "suya",
+    "t0": 0.7,
+    "t1": 1.04
+   },
+   {
+    "w": "girmez.",
+    "t0": 1.04,
+    "t1": 1.46
+   }
+  ],
+  "dur": 1.67
+ },
+ "r3": {
+  "key": "2ab706edab0f",
+  "trimmed": "2ab706edab0f",
+  "wkey": "2ab706edab0f",
+  "heard": "Ben yokken sevgi annemle aynı yerde kalırsa kavga çıkar.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "yokken",
+    "t0": 0.32,
+    "t1": 0.84
+   },
+   {
+    "w": "Sevgi",
+    "t0": 0.84,
+    "t1": 1.3
+   },
+   {
+    "w": "annemle",
+    "t0": 1.3,
+    "t1": 1.82
+   },
+   {
+    "w": "aynı",
+    "t0": 1.82,
+    "t1": 2.14
+   },
+   {
+    "w": "yerde",
+    "t0": 2.14,
+    "t1": 2.48
+   },
+   {
+    "w": "kalırsa",
+    "t0": 2.48,
+    "t1": 3.04
+   },
+   {
+    "w": "kavga",
+    "t0": 3.04,
+    "t1": 3.44
+   },
+   {
+    "w": "çıkar.",
+    "t0": 3.44,
+    "t1": 3.62
+   }
+  ],
+  "dur": 3.93
+ },
+ "r4": {
+  "key": "857c82e94c10",
+  "trimmed": "857c82e94c10",
+  "wkey": "857c82e94c10",
+  "heard": "Kıyır, ada ya da sandal fark etmez.",
+  "words": [
+   {
+    "w": "Kıyı,",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "ada",
+    "t0": 0.44,
+    "t1": 0.75
+   },
+   {
+    "w": "ya",
+    "t0": 0.75,
+    "t1": 0.905
+   },
+   {
+    "w": "da",
+    "t0": 0.905,
+    "t1": 1.06
+   },
+   {
+    "w": "sandal",
+    "t0": 1.06,
+    "t1": 1.54
+   },
+   {
+    "w": "fark",
+    "t0": 1.54,
+    "t1": 1.78
+   },
+   {
+    "w": "etmez.",
+    "t0": 1.78,
+    "t1": 2.24
+   }
+  ],
+  "dur": 2.45
+ },
+ "r5": {
+  "key": "9bd0d0123273",
+  "trimmed": "9bd0d0123273",
+  "wkey": "9bd0d0123273",
+  "heard": "Ben yokken sevgi ablamla kalırsa da kavga çıkar.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "yokken",
+    "t0": 0.34,
+    "t1": 0.84
+   },
+   {
+    "w": "Sevgi",
+    "t0": 0.84,
+    "t1": 1.32
+   },
+   {
+    "w": "ablamla",
+    "t0": 1.32,
+    "t1": 1.84
+   },
+   {
+    "w": "kalırsa",
+    "t0": 1.84,
+    "t1": 2.32
+   },
+   {
+    "w": "da",
+    "t0": 2.32,
+    "t1": 2.46
+   },
+   {
+    "w": "kavga",
+    "t0": 2.46,
+    "t1": 2.84
+   },
+   {
+    "w": "çıkar.",
+    "t0": 2.84,
+    "t1": 3.06
+   }
+  ],
+  "dur": 3.35
+ },
+ "r6": {
+  "key": "fcf7d2fb9f71",
+  "trimmed": "fcf7d2fb9f71",
+  "wkey": "fcf7d2fb9f71",
+  "heard": "Karabaş annemi hiç sevmez.",
+  "words": [
+   {
+    "w": "Karabaş",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "annemi",
+    "t0": 0.58,
+    "t1": 0.98
+   },
+   {
+    "w": "hiç",
+    "t0": 0.98,
+    "t1": 1.14
+   },
+   {
+    "w": "sevmez.",
+    "t0": 1.14,
+    "t1": 1.66
+   }
+  ],
+  "dur": 1.89
+ },
+ "r7": {
+  "key": "4d3b43339ff1",
+  "trimmed": "4d3b43339ff1",
+  "wkey": "4d3b43339ff1",
+  "heard": "Sevgi de bende yokken annemle kalırsa havlamaya başlar.",
+  "words": [
+   {
+    "w": "Sevgi",
+    "t0": 0.0,
+    "t1": 0.52
+   },
+   {
+    "w": "de",
+    "t0": 0.52,
+    "t1": 0.693
+   },
+   {
+    "w": "ben",
+    "t0": 0.693,
+    "t1": 0.867
+   },
+   {
+    "w": "de",
+    "t0": 0.867,
+    "t1": 1.04
+   },
+   {
+    "w": "yokken",
+    "t0": 1.04,
+    "t1": 1.46
+   },
+   {
+    "w": "annemle",
+    "t0": 1.46,
+    "t1": 2.08
+   },
+   {
+    "w": "kalırsa",
+    "t0": 2.08,
+    "t1": 2.58
+   },
+   {
+    "w": "havlamaya",
+    "t0": 2.58,
+    "t1": 3.08
+   },
+   {
+    "w": "başlar.",
+    "t0": 3.08,
+    "t1": 3.52
+   }
+  ],
+  "dur": 3.7
+ },
+ "q1": {
+  "key": "60c3476e8bbe",
+  "trimmed": "60c3476e8bbe",
+  "wkey": "60c3476e8bbe",
+  "heard": "Kimse kavga etmeden, köpek havlamadan herkes adaya nasıl geçer?",
+  "words": [
+   {
+    "w": "Kimse",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "kavga",
+    "t0": 0.44,
+    "t1": 0.88
+   },
+   {
+    "w": "etmeden,",
+    "t0": 0.88,
+    "t1": 1.4
+   },
+   {
+    "w": "köpek",
+    "t0": 1.74,
+    "t1": 2.04
+   },
+   {
+    "w": "havlamadan",
+    "t0": 2.04,
+    "t1": 2.7
+   },
+   {
+    "w": "herkes",
+    "t0": 2.7,
+    "t1": 3.14
+   },
+   {
+    "w": "adaya",
+    "t0": 3.14,
+    "t1": 3.64
+   },
+   {
+    "w": "nasıl",
+    "t0": 3.64,
+    "t1": 3.88
+   },
+   {
+    "w": "geçer?",
+    "t0": 3.88,
+    "t1": 4.44
+   }
+  ],
+  "dur": 4.56
+ },
+ "d3": {
+  "key": "4598e7c1781b",
+  "trimmed": "4598e7c1781b",
+  "wkey": "4598e7c1781b",
+  "heard": "Buldum, ilk seferde sevgi ile kara baş geçer.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "İlk",
+    "t0": 0.66,
+    "t1": 1.16
+   },
+   {
+    "w": "seferde",
+    "t0": 1.16,
+    "t1": 1.8
+   },
+   {
+    "w": "Sevgi",
+    "t0": 1.8,
+    "t1": 2.26
+   },
+   {
+    "w": "ile",
+    "t0": 2.26,
+    "t1": 2.44
+   },
+   {
+    "w": "Karabaş",
+    "t0": 2.44,
+    "t1": 2.68
+   },
+   {
+    "w": "geçer.",
+    "t0": 3.0,
+    "t1": 3.4
+   }
+  ],
+  "dur": 3.538
+ },
+ "d4": {
+  "key": "28ac6fa3e2bd",
+  "trimmed": "28ac6fa3e2bd",
+  "wkey": "28ac6fa3e2bd",
+  "heard": "Sonra kara başı da sevgide birer kez geri getiririz.",
+  "words": [
+   {
+    "w": "Sonra",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Karabaşı",
+    "t0": 0.46,
+    "t1": 1.118
+   },
+   {
+    "w": "da",
+    "t0": 1.118,
+    "t1": 1.282
+   },
+   {
+    "w": "Sevgiyi",
+    "t0": 1.282,
+    "t1": 1.776
+   },
+   {
+    "w": "de",
+    "t0": 1.776,
+    "t1": 1.94
+   },
+   {
+    "w": "birer",
+    "t0": 1.94,
+    "t1": 2.32
+   },
+   {
+    "w": "kez",
+    "t0": 2.32,
+    "t1": 2.6
+   },
+   {
+    "w": "geri",
+    "t0": 2.6,
+    "t1": 2.8
+   },
+   {
+    "w": "getiririz.",
+    "t0": 2.8,
+    "t1": 3.46
+   }
+  ],
+  "dur": 3.57
+ },
+ "d6": {
+  "key": "49fdfed328dd",
+  "trimmed": "49fdfed328dd",
+  "wkey": "49fdfed328dd",
+  "heard": "Bunu bayramda ailene gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "bayramda",
+    "t0": 0.28,
+    "t1": 0.9
+   },
+   {
+    "w": "ailene",
+    "t0": 0.9,
+    "t1": 1.4
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.4,
+    "t1": 1.82
+   }
+  ],
+  "dur": 2.01
+ }
+}
