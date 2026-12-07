@@ -1222,16 +1222,19 @@
     "2026-12-07T18:00Z": {
       "episode": "108-kim-asik",
       "media": "v/108-kim-asik-c18e3b9e.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-06T20:24:30.268Z",
       "postId": "6b15c485d2f760b733a26597",
       "dueAt": "2026-12-07T18:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b15c4c11c3199c0f2ce1442",
-        "status": "scheduled",
-        "dueAt": "2026-12-07T18:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-07T18:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/VnOkQrLvDdM"
+      },
+      "sentAt": "2026-12-07T18:06:24.740Z",
+      "link": "https://www.instagram.com/reel/DgqB7ncBgjm/"
     },
     "2026-12-08T18:00Z": {
       "episode": "105-gec-gulen",
@@ -1244,6 +1247,19 @@
         "postId": "6b15c4c20b3f568c37dbc4e6",
         "status": "scheduled",
         "dueAt": "2026-12-08T18:00:00.000Z"
+      }
+    },
+    "2026-12-09T18:00Z": {
+      "episode": "109-kirik-vazo",
+      "media": "v/109-kirik-vazo-8f8a56f0.mp4",
+      "status": "scheduled",
+      "at": "2026-12-07T19:09:51.891Z",
+      "postId": "6b1704c5d83bc3d802dcaf8c",
+      "dueAt": "2026-12-09T18:00:00.000Z",
+      "yt": {
+        "postId": "6b1704c635962ff45d50a7a3",
+        "status": "scheduled",
+        "dueAt": "2026-12-09T18:00:00.000Z"
       }
     }
   }
