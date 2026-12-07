@@ -3,7 +3,7 @@
   "organizationId": "6aeada131889a61372619c9d",
   "channelId": "6aeaf1bae29c69a1715a0e09",
   "slotsTR": [
-    "21:00"
+    "20:00"
   ],
   "launchDate": "",
   "launchExtraSlotTR": "17:00",
@@ -23,5 +23,5 @@
     "madeForKids": false,
     "notifySubscribers": true
   },
-  "_gunde": "6 Ara 2026: kullanıcı kararıyla günde tek video (21:00). 12:30 yuvası kaldırıldı."
+  "_gunde": "6 Ara 2026: günde tek video. 8 Ara 2026: kullanıcı kararıyla saat 21:00 yerine 20:00."
 }

@@ -6,7 +6,7 @@
   - Hazır videoyu `media` dalına koyar; video oradan GitHub Pages bağlantısıyla yayına açılır.
   - Videoyu Buffer'da o saate planlar.
   - Buffer da videoyu Instagram'a Reels olarak gönderir.
-- **Yayın saatleri** (Türkiye saati): 6 Aralık 2026’dan beri günde tek video, 21:00. O gün elle kurulmuş bir gönderi varsa bot o günü boş geçer. Açılış günü araya bir de 17:00 girer, yani ilk gün 3 Reels çıkar.
+- **Yayın saatleri** (Türkiye saati): 6 Aralık 2026’dan beri günde tek video; 8 Aralık 2026’dan beri saat 20:00 (önce 21:00). O gün elle kurulmuş bir gönderi varsa bot o günü boş geçer. Açılış günü araya bir de 17:00 girer, yani ilk gün 3 Reels çıkar.
 - **Kayıtlar:** Hangi bölümün hangi yuvaya gittiği `state/ledger.json` dosyasında tutulur. Buffer'da zaten dolu olan yuvaya dokunulmaz.
 - **Uyarılar:** Hata ya da uyarı olursa çalıştırma başarısız sayılır ve GitHub e-postayla haber verir. Sessiz kalan hata olmaz.
 

@@ -1236,10 +1236,10 @@
       "sentAt": "2026-12-07T18:06:24.740Z",
       "link": "https://www.instagram.com/reel/DgqB7ncBgjm/"
     },
-    "2026-12-08T18:00Z": {
+    "2026-12-08T18:00Z#saat": {
       "episode": "105-gec-gulen",
       "media": "v/105-gec-gulen-657f83d2.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-06T20:24:52.156Z",
       "postId": "6b15c4c00b3f568c37dbc48b",
       "dueAt": "2026-12-08T18:00:00.000Z",
@@ -1247,12 +1247,27 @@
         "postId": "6b15c4c20b3f568c37dbc4e6",
         "status": "scheduled",
         "dueAt": "2026-12-08T18:00:00.000Z"
+      },
+      "note": "8 Ara: kullanıcı \"geç güleni yarın 12:30'da yayınla\"; 21:00 gönderileri silindi, 12:30'a yeniden kuruldu."
+    },
+    "2026-12-08T09:30Z": {
+      "episode": "105-gec-gulen",
+      "media": "v/105-gec-gulen-657f83d2.mp4",
+      "status": "scheduled",
+      "at": "2026-12-07T23:30:59.384Z",
+      "postId": "6b1741b2a26ceab95d88ac7f",
+      "dueAt": "2026-12-08T09:30:00.000Z",
+      "note": "elle: kullanıcı isteğiyle 12:30 (8 Ara)",
+      "yt": {
+        "postId": "6b1741b376c4ee6bb1d4c0c9",
+        "status": "scheduled",
+        "dueAt": "2026-12-08T09:30:00.000Z"
       }
     },
-    "2026-12-09T18:00Z": {
+    "2026-12-09T18:00Z#saat": {
       "episode": "109-kirik-vazo",
       "media": "v/109-kirik-vazo-8f8a56f0.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-07T19:09:51.891Z",
       "postId": "6b1704c5d83bc3d802dcaf8c",
       "dueAt": "2026-12-09T18:00:00.000Z",
@@ -1260,6 +1275,21 @@
         "postId": "6b1704c635962ff45d50a7a3",
         "status": "scheduled",
         "dueAt": "2026-12-09T18:00:00.000Z"
+      },
+      "note": "8 Ara: kullanıcı yayın saatini 21:00'den 20:00'a aldı; gönderi 20:00'a taşındı."
+    },
+    "2026-12-09T17:00Z": {
+      "episode": "109-kirik-vazo",
+      "media": "v/109-kirik-vazo-8f8a56f0.mp4",
+      "status": "scheduled",
+      "at": "2026-12-07T23:31:12.266Z",
+      "postId": "6b1741bf6da600ca1564c6b7",
+      "dueAt": "2026-12-09T17:00:00.000Z",
+      "note": "elle: 8 Ara: kullanıcı yayın saatini 21:00'den 20:00'a aldı; gönderi 20:00'a taşındı.",
+      "yt": {
+        "postId": "6b1741c06da600ca1564c6fd",
+        "status": "scheduled",
+        "dueAt": "2026-12-09T17:00:00.000Z"
       }
     }
   }
