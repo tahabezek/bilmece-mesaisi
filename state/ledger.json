@@ -1298,15 +1298,31 @@
     "2026-12-08T17:00Z": {
       "episode": "153-bayram-sandali",
       "media": "v/153-bayram-sandali-8a3e8740.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-07T23:45:59.302Z",
       "postId": "6b174572445a8fbaced8f9cd",
       "dueAt": "2026-12-08T17:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b174580445a8fbaced8ffbc",
+        "status": "sent",
+        "dueAt": "2026-12-08T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/vYsMD0Kzeow"
+      },
+      "sentAt": "2026-12-08T17:05:21.634Z",
+      "link": "https://www.instagram.com/reel/Dgsf1VDT9WM/"
+    },
+    "2026-12-10T17:00Z": {
+      "episode": "106-yirmi-yillik-yabanci",
+      "media": "v/106-yirmi-yillik-yabanci-87793ba9.mp4",
+      "status": "scheduled",
+      "at": "2026-12-08T18:15:16.218Z",
+      "postId": "6b1849699f3cb7e0fdee3961",
+      "dueAt": "2026-12-10T17:00:00.000Z",
+      "yt": {
+        "postId": "6b18496ad5d2bab5ac5d1cf0",
         "status": "scheduled",
-        "dueAt": "2026-12-08T17:00:00.000Z"
+        "dueAt": "2026-12-10T17:00:00.000Z"
       }
     }
   }
