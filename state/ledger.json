@@ -1253,16 +1253,19 @@
     "2026-12-08T09:30Z": {
       "episode": "105-gec-gulen",
       "media": "v/105-gec-gulen-657f83d2.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-07T23:30:59.384Z",
       "postId": "6b1741b2a26ceab95d88ac7f",
       "dueAt": "2026-12-08T09:30:00.000Z",
       "note": "elle: kullanıcı isteğiyle 12:30 (8 Ara)",
       "yt": {
         "postId": "6b1741b376c4ee6bb1d4c0c9",
-        "status": "scheduled",
-        "dueAt": "2026-12-08T09:30:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-08T09:30:00.000Z",
+        "link": "https://www.youtube.com/shorts/AOADj_xvIOE"
+      },
+      "sentAt": "2026-12-08T09:31:05.279Z",
+      "link": "https://www.instagram.com/reel/Dgrr5vjTdU9/"
     },
     "2026-12-09T18:00Z#saat": {
       "episode": "109-kirik-vazo",
