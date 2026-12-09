@@ -1284,16 +1284,19 @@
     "2026-12-09T17:00Z": {
       "episode": "109-kirik-vazo",
       "media": "v/109-kirik-vazo-8f8a56f0.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-07T23:31:12.266Z",
       "postId": "6b1741bf6da600ca1564c6b7",
       "dueAt": "2026-12-09T17:00:00.000Z",
       "note": "elle: 8 Ara: kullanıcı yayın saatini 21:00'den 20:00'a aldı; gönderi 20:00'a taşındı.",
       "yt": {
         "postId": "6b1741c06da600ca1564c6fd",
-        "status": "scheduled",
-        "dueAt": "2026-12-09T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-09T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/XAgYgYba2s0"
+      },
+      "sentAt": "2026-12-09T17:08:35.990Z",
+      "link": "https://www.instagram.com/reel/DgvE8BFh3uO/"
     },
     "2026-12-08T17:00Z": {
       "episode": "153-bayram-sandali",
@@ -1323,6 +1326,19 @@
         "postId": "6b18496ad5d2bab5ac5d1cf0",
         "status": "scheduled",
         "dueAt": "2026-12-10T17:00:00.000Z"
+      }
+    },
+    "2026-12-11T17:00Z": {
+      "episode": "110-bes-kapi",
+      "media": "v/110-bes-kapi-1d446a1d.mp4",
+      "status": "scheduled",
+      "at": "2026-12-09T20:47:58.554Z",
+      "postId": "6b19bee3a7edc30928c427d1",
+      "dueAt": "2026-12-11T17:00:00.000Z",
+      "yt": {
+        "postId": "6b19bee40fc1e806a478c005",
+        "status": "scheduled",
+        "dueAt": "2026-12-11T17:00:00.000Z"
       }
     }
   }
