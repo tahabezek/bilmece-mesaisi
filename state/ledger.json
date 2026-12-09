@@ -1317,13 +1317,14 @@
     },
     "2026-12-10T17:00Z": {
       "episode": "106-yirmi-yillik-yabanci",
-      "media": "v/106-yirmi-yillik-yabanci-87793ba9.mp4",
+      "media": "v/106-yirmi-yillik-yabanci-4b67c6ec.mp4",
       "status": "scheduled",
-      "at": "2026-12-08T18:15:16.218Z",
-      "postId": "6b1849699f3cb7e0fdee3961",
+      "at": "2026-12-09T22:17:04.511Z",
+      "postId": "6b19d385317e5b32caf537e7",
       "dueAt": "2026-12-10T17:00:00.000Z",
+      "note": "elle (--simdi); 10 Ara: eski video (87793ba9) kullanıcı onayıyla silinip yeni kurguyla yeniden kuruldu",
       "yt": {
-        "postId": "6b18496ad5d2bab5ac5d1cf0",
+        "postId": "6b19d3927e596080c98bbf07",
         "status": "scheduled",
         "dueAt": "2026-12-10T17:00:00.000Z"
       }
