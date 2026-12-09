@@ -1,0 +1,49 @@
+[
+  {
+    "id": "G6-031",
+    "sourceAuditId": "P-U13",
+    "contentHash": "7906d2f38013fdc1eea51f89d3a8362b9c03fdb1a916966dadccdde79ab6ae47",
+    "decision": "kabul",
+    "reasoning": "Yeni soru kuralların zorladığı seçimi soruyor;kişilerin gözlenmeyen günlük alışkanlığını çıkarmaya çalışmıyor. Cevaptaki karşıvarsayım tamdır: Necmi sade olursa Hikmet ve Defne aynı olmalı;ikisi sade seçeneği Defne'nin,ikisi sütlü seçeneği Hikmet'in koşulunu bozar. Geriye Necmi sütlü kalır. Listelenen üç izinli durum eksiksizdir;Hikmet ve Defne'nin ikişer seçeneğinin de bir modelde bulunması onlarda sabitliğin kurallardan çıkmadığını gösterir. Son cümle kuralla zorunlu olmayı fiilen her gün değişmeyle doğru biçimde ayırıyor.",
+    "counterexample": "Kuralları koruyup Necmi'yi sade yapan karşımodel yok;Hikmet veya Defne'nin tek içeceğe zorunlu olduğunu gösteren sonuç da yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sekiz sade/sütlü üçlüsü bağımsız yeniden tarandı.",
+      "Tam üç model kaldı:(sütlü,sade,sade),(sütlü,sade,sütlü),(sütlü,sütlü,sütlü).",
+      "Cevabın Necmi-sade varsayımındaki iki alt dalı ayrı ayrı koşul ihlaliyle kontrol edildi."
+    ]
+  },
+  {
+    "id": "G6-032",
+    "sourceAuditId": "P-U14",
+    "contentHash": "0e4cdf696a8a2f8e9f67d1095e1a8f2c53d435709b3ffc21dcf42693c767027d",
+    "decision": "kabul",
+    "reasoning": "Yeni eleme kanıtının bütün adımları doğru. Bedriye'nin eşinin Şükriye'den2küçük olması Şükriye'yi29veya31e sınırlar. Cüneyt27ve29Atıf'ın iki yönlü yaş eşitsizliğiyle elenir. Özellikle Cüneyt33dalında Taha için33dolu olduğundan Şükriye'den büyük tek kalan yaş30dur ve Şükriye29olur. Dört yaş farkı Taha'nın eşini29yapar;yaşlar kadınlar içinde farklı olduğundan bu eş gerçekten Şükriye'dir. Atıf30ve33ü alamadığı ve27den büyük eş yaşı gerektiği için29;Nuriye'nin eşi27olur. Aynı anda Bedriye'nin eşi de29-2=27gerektiğinden aynı erkek iki ayrı kız kardeşle evlenmiş olur;çelişki gerçektir. Cüneyt30dalında eş26,Taha33,Atıf29,Nuriye'nin eşiKıraç27vegeri kalan kadın yaşları ardışık olarak zorunlu çıkar. Kadın ve erkeğin29olabilmesi soruda açıkça izinli;hiçbir adım sekiz yaşın tümünün farklı olmasına dayanmıyor.",
+    "counterexample": "Bütün13824dağılımda ikinci çözüm yok. Cüneyt33karşıvarsayımındaki zorunlu değerler son Bedriye koşuluyla gerçekten çelişiyor;başka eş seçerek kaçış yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "24kadın-yaşı×24erkek-yaşı×24evlilik=13824model bağımsız yeniden tarandı.",
+      "Tek çözüm:Bedriye29–Atıf29;Kadriye26–Taha33;Nuriye25–Kıraç27;Şükriye31–Cüneyt30.",
+      "Cüneyt33,Şükriye∈{29,31},Taha>Şükriye,Atıf<Cüneyt,Atıf>Nuriye'nin eşi ve dört-yaş-farkı altmodeli ayrıca tarandı;12kısmi atamanın hepsinde Şükriye29,Taha30,Atıf29,Nuriye'nin eşi27,Taha'nın eşiŞükriye zorunlu çıktı.",
+      "Bu12kısmi atamada Bedriye'nin eşi27koşulu Nuriye'nin27yaşındaki eşiyle çakışarak dalı kapatır.",
+      "Nihai cevabın beş ilişkisel koşulu tek tek sayısal karşılaştırıldı."
+    ]
+  },
+  {
+    "id": "G6-033",
+    "sourceAuditId": "P-P05",
+    "contentHash": "a023d3d4b9304af186df55eff02f8ded9cdee56f03e2b99a3e8a1754df798970",
+    "decision": "kabul",
+    "reasoning": "Yeni açık 'bu dört davetliden en az biri geldi' koşulu önceki anne/anlatıcı-sofrası karşımodelini kapatıyor. Hayri gelirse Nurten gelmez;Nurten gelmezse Hayri de gelmez sözleri Hayri'nin gelişini çelişkiye götürür. Hayri yokken Cemile,ardından Rasim de gelemez. En az bir davetli geldiğinden Nurten gelmek zorunda ve dört davetli arasında tek gelendir. Cevaptaki 'sofra boş kalmadı' son cümlesi artık yeni açık davetli koşulunun kısa anlatımı olarak kullanılıyor;kanıt için ayrıca ev sahibinin kimliği veya sofra doluluğu varsayımı gerekmiyor.",
+    "counterexample": "Önceki bütün davetlilerin gelmemesi modeli yeni en-az-bir-davetli koşulunu doğrudan ihlal eder;başka geçerli katılım modeli yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dört davetli için16katılım modeli bağımsız yeniden tarandı.",
+      "Dört koşullu söz ve en-az-bir-davetli koşulunu aynı anda sağlayan tek model Nurten=var,Hayri=Cemile=Rasim=yok.",
+      "Annenin veya anlatıcının masada bulunması artık davetli varlığı koşulunun yerine geçirilemez;revizyon bu kapsamı açıkça ayırıyor."
+    ]
+  }
+]

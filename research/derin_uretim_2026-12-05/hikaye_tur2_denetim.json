@@ -1,0 +1,142 @@
+[
+  {
+    "id": "H17",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Anahtar ile adres bilgisini birleştiren açıklama geçerli; iade edilmiş nesnenin kopyalanmış olabileceğini görmek temiz bir terslik. Ancak son iki cümle hem ilgili müşterileri hem iki gerekli bilgiyi açıkça ayırdığı için okura çok az çıkarım kalıyor.",
+    "objections": [
+      "Dört puanlık zorluk mevcut metne göre yüksek. 'Ceplerinde ev anahtarları' ve 'evden alınmış' diye çözümün iki girdisi sona birlikte konmuş.",
+      "Kanalın 030-kilitli-kutu bölümünde taşınan anahtarın kopyalanması açıkça kullanılıyor. Bu aday tam bölüm tekrarı değil; anahtarın geri verilmesine rağmen adresle eşleştirilmesi farklı. Yine de kopyalama fikri kanal için tamamen yeni sayılamaz.",
+      "Soru suçluluk ispatı istemediği için başka erişim ihtimalleri mantık hatası değil. 'Onu neden aklamaz?' sınırı korunmalı."
+    ],
+    "proposedFix": "Son cümlede iki ortak özelliği çözüm girdileri halinde özetlemek yerine müşteri ifadelerinin arasına dağıtın: birisi ceketi dükkâna götürmüş, başka biri evden alımda anahtar unutmamış, mağdurlar ise iki durumu birlikte yaşamış olsun. Bunu uzun bir mantık tablosuna çevirmeyin. Anahtarların eksiksiz iadesi ana kanca olarak kalsın.",
+    "score": 3,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "030 ile anahtar kopyası alt adımı ortak; bütün çözüm ve sahne aynı değil.",
+    "verificationNote": "Bölüm metinlerinde anahtar/kopya/evden erişim araması yapıldı; 030 ve 114 okundu. Açık cevaplı mantık incelemesi, kör test değil."
+  },
+  {
+    "id": "H18",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Satranç gösterisini aileye ulaşacak haber taşıyıcısına dönüştürmesi, mektup–memleket–haberin yayılacağı ülke ayrıntılarını aynı amaç altında topluyor. Kaynak bilinmese de verilenlerden bulunabilecek doğal bir insan niyeti var.",
+    "objections": [
+      "Mevcut mektup ipucu nedeniyle gerçek zorluk 4 yerine yaklaşık 3 olabilir; bu adayın değeri aşırı güçlüğü değil tutarlı ve dokunaklı amaç değişimi.",
+      "Haberin yakınlarına kesin ulaşacağı iddia edilemez; soru ve cevap zaten 'yapmış olabilir/umuyor olabilir' sınırında kalıyor.",
+      "Tarihsel anlatı ile kurmaca çerçevesi açık tutulmalı. Kaynak, başarı garantisini veya her yakınla yeniden buluşmayı göstermiyor."
+    ],
+    "proposedFix": "Ana mekanizmayı koruyun. 'Normal turnuvalarda da başarı kazanabilecekken' gibi kanıt gerektirmeyen kıyas yerine, gösterinin kendisini yorması ile haberde adının ve bulunduğu kentin geçmesine gösterdiği ilgiyi öne çıkarabilirsiniz. Cevapta umut ettiğini söylemek yeterli.",
+    "score": 4,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "S05'teki satranç ustalarının hamlelerini birbirine aktarma çözümüyle yalnız araç aynı; çözüm adımı ve çıkar farklı. Önceki 14 ve bölüm taramasında eş mekanizma bulunmadı.",
+    "verificationNote": "ChessBase '48 blindfold boards' yazısının 72–77. satırları bağımsız okundu; Najdorf'un haber yoluyla ailesine ulaşma amacı kaynakta var. Birincil kişisel belge bulunduğu iddia edilmedi."
+  },
+  {
+    "id": "H19",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Karşılıklı iftiranın yanlış olay eşleştirmesine rağmen doğru suçlu kümesini vermesi geçerli bir terslik. Sırf kaynaklı eski bilmece olduğu için elenmiyor; bu haliyle kısa ve eğlenceli bir yedek.",
+    "objections": [
+      "Polis kılığı çözemiyorken iki görüntünün gerçekten iki fail olduğunu bilmesi ayrı şey. Öykü 'polis gerçekte iki faili gözaltına almış oldu' düzeyinde kalmalı; doğru suç atfı veya mahkûmiyet sonucuna gitmemeli.",
+      "İki kişinin birbirinden nefret etmesi ve rakibini suçlamak istemesi, karşılıklı kılığı oldukça hızlı düşündürüyor; zorluk 4 yüksek.",
+      "Kusursuz yüz taklidi gerçekçi bir olay için ağır kabul. Maske/kostüm komedisi veya stilize öykü olarak daha iyi çalışır."
+    ],
+    "proposedFix": "Son soru 'Polis iki soygunu da yanlış kişiye bağlamasına rağmen neden iki gerçek soyguncuyu da gözaltına almış oldu?' yapılırsa kanca netleşir. Bu değişiklik çözümü açık ederse mevcut kısa metin korunabilir; yüksek zorluk etiketi düşürülmeli. Kusursuz kılık açık bir öykü kabulü olarak kalsın.",
+    "score": 3,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "Önceki 14'teki yalancı kimliklerinden ayrı; burada yalan beyan değil çapraz kimlik hedeflemesi var. Bölüm taramasında aynı somut çözüm görülmedi.",
+    "verificationNote": "Mantıksal eşleme iki dünya üzerinden kontrol edildi: A→B görüntüsü, B→A görüntüsü. Kaynak dökümünün ikincil olduğu yazarca doğru belirtilmiş; bağımsız podcast dinlemesi yapılmadı."
+  },
+  {
+    "id": "H20",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Güvenilir aracı sanılan bankanın da aynı sahte kimlik ağına ait olması güçlü ve tarihsel olarak desteklenen bir çekirdek. Ancak aboneliği ve cevapların gönderileceği kurumu aynı grubun seçtiğini son cümlede söylemek, çözümün neredeyse tamamını veriyor.",
+    "objections": [
+      "Son ipucu ile cevap arasında tek adım kalıyor: 'kurumu kendileri bildirmişler' → 'sahte kurum'. Bu nedenle mevcut soru 4/5 zorlukta değil.",
+      "'Gerçek bankanın kasasına girmediler' şartı bankadaki bir çalışandan bilgi alma ihtimalini dışlamaz. Bu tek başına kusur değil; verilen diğer ayrıntıları daha iyi bağlayan referans çözüm tercih edilmeli.",
+      "Adları farklı iki kurumun aynı kontrol altında olması ile iki kurumun da hukuken sahte olması ayrılmalı. Tarihsel vakada ikisi de kurgusal; genel mantık için aynı kontrol yeterli."
+    ],
+    "proposedFix": "Şöyle kısaltmayı deneyin: 'Sıfırdan açılan bir gazeteye yalnızca abonelik ücretini ödediler. Bulmacayı bu gazetede yayımlamaları gerekmiyordu; başka gazetelerin yarışmalarında kullanacakları cevaplar kendilerine düzenli gelmeye başladı. Ajans kendi kuralını uygulamaya devam ettiğine göre neyi kontrol etmemiş olabilir?' Başlangıçta bankayı gazetenin bildirdiği bilgisi genel düzen içinde kalsın; failin onu da seçtiği ayrıca tekrar edilmesin.",
+    "score": 3,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "S19 resme sahte geçmiş yerleştirir; burada gizli cevabın emanetçisinin kimliği sahtedir. Güven teması ortak ama somut çözüm aynı değil.",
+    "verificationNote": "1959-03-24 Daily Iowan arşiv metni ve United States v. Johnston kararının law.co üzerindeki metni bağımsız kontrol edildi. Her ikisi Suburban Publishers ile Middlesex Trust'ın kurgusal adlar olduğu düzeni destekliyor.",
+    "checkedSourceUrls": [
+      "https://dailyiowan.lib.uiowa.edu/DI/1959/di1959-03-24.pdf",
+      "https://law.co/app/cases/161910/united-states-of-america-plaintiff-appellee-v-walter-rex-johnston-iii-defendant-"
+    ]
+  },
+  {
+    "id": "H21",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Gerçek el yazısını gerçek itiraf sanma hatası ile tek müdahaleyi bütün yapraklara uygulayarak gizleme katmanı birlikte çalışıyor. Eksik tek şerit somut ipucu sağlıyor; çoklu bağlam açıklaması bu sorunun açık yapısında kusur değil.",
+    "objections": [
+      "Bir üst satırın kesilmesi alıntı/kurgu açıklamasını mümkün kılar; onu zorunlu kılmaz. Cevap 'olabilir' diye kalmalı, yazarın kesin masumiyetine sıçramamalı.",
+      "Kesiklerin hepsinin aynı olması müdahaleyi sıradanlaştırabilir; ama çöpte tek şeridin eksik olması ayrıca şüphe doğuruyor. Bunun kusursuz bir sahtecilik değil, soruşturulabilir bir hata olduğu anlatılmalı.",
+      "Yazar sözcüğü ve kesik üst satır birlikte cevabı yaklaştırıyor; 4 yerine 3 zorluk daha uygun olabilir."
+    ],
+    "proposedFix": "Cevabın iki kısmını ayrı somut cümleyle verin: 'Üstte Bu, romandaki hırsızın repliğidir yazıyor olabilir. Boş yapraklar da kesilince kâğıtların hep bu boyda olduğu izlenimi oluşur.' Yazarın hangi nedenle yazdığı açık kalabilir. Kesme işleminden suçlunun kimliğini çıkarmayın.",
+    "score": 4,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "Chesterton'ın The Wrong Shape ana hilesinin açık uyarlaması; ancak önceki 14 ve yayın arşivinde aynı kesik bağlam + bütün yaprakları kamuflaj için kesme adımı görülmedi. Kaynaklı olması ayrı etiket, kanal içi tekrar başka değerlendirme.",
+    "verificationNote": "Gutenberg kaynak öyküsünde 23 kesik yaprağa karşı 22 kesik parça, koparılan tırnak işareti ve diğer kâğıtları eşleştirmek için kesme açıkça okundu. Uyarlama özgün kaynağa mekanik olarak uyuyor; estetik zevk çıkarımı burada gerekmiyor."
+  },
+  {
+    "id": "H22",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Birbirinden ayrı görünen üç davranışın boş evde hayat belirtisi üretmek için yapılması doğal ve tutarlı. Yanlış hüküm veya fiziksel imkânsızlık yok; fakat aile tatile gidince diye başlaması çözümü belirginleştiriyor.",
+    "objections": [
+      "Tatil, araba hareketi ve kapıya ayak izi birlikteliği yaygın doluluk taklidini hemen çağırıyor. Üç ipucu düşünmeyi derinleştirmekten çok aynı cevabı tekrarlıyor.",
+      "Her akşam dış kapıya çöp koymak her mahallede olağan yaşam işareti sayılmayabilir; sahnenin apartman mı müstakil ev mi olduğu davranışın anlaşılmasını etkiler.",
+      "Hırsızlığı kesin önleme iddiası yok; dolayısıyla gerçek güvenlik başarısı kanıtı aranmamalı."
+    ],
+    "proposedFix": "Ailenin tatilde olduğu bilgisini sona, teşekkür ettikleri dönüş anına bırakın. En çok iki davranış kullanın; her biri diğerini tamamlasın. Örneğin yalnız çöpün gece görünmesi ve sabah geri alınması üzerinden kısa soru kurulabilir. Ana zor seçkide değil kolay geçiş öyküsü olarak tutulabilir.",
+    "score": 3,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "H05'te rol algısı yüzünden görünmezlik, H16'da yokluğu haber veren sinyal var; burada varlığı taklit eden gündelik izler üretiliyor. Aynı çözüm adımı değil.",
+    "verificationNote": "İpuçlarının amaç birliği ve alternatif eylem yorumları değerlendirildi; tarihsel veya etkisi kanıtlanmış koruma yöntemi diye kabul edilmedi."
+  },
+  {
+    "id": "H23",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Mantıksal açıklama doğru; fakat soru zaten ünlünün kendi adıyla fotoğraf numarasını aynı dilekçeye yazdığını söylüyor, sonra hangi eşleştirmenin ortaya çıktığını soruyor. Okurun bulacağı gizli adım kalmamış.",
+    "objections": [
+      "Ad ile numarayı ilişkilendirmek soru metnindeki açık olgunun aynen tekrarı. Ana sorun kolaylık değil, cevap ile verilenin aynı olması.",
+      "Fotoğrafın daha fazla kopyalanması yayılma etkisini çağırsa da referans cevap o katmana gitmiyor; bu ayrıntı düşünceyi yeni bir sonuca taşımıyor.",
+      "Tarihsel şöhret veya gerçek davanın ilginçliği bu metni kendi başına güçlü bilmeceye dönüştürmüyor."
+    ],
+    "proposedFix": "Bu haliyle araştırma notu/düşünce örneği olarak saklayın. Yeni bir soruya dönüştürmek için gizletme isteği ile hassas kimlik bağlantısının dolaylı ortaya çıkması arasında okurun çıkaracağı ek bir eylem gerekir; yalnız son cümleyi kısaltmak yetmez. Önce kendi adının yer almadığı itirazı bir temsilcinin yanıtının kimlik açığa çıkarması gibi yeni bir sahne kurulursa ayrı aday olarak yeniden denetlenebilir.",
+    "score": 2,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "Önceki 14 ile somut tekrar yok. S20'nin yayımlanan bilginin gerçekliği değiştirmesiyle geniş geri tepme ailesinde; aynı çözüm adımı değil.",
+    "verificationNote": "Kurgu koşullarından sonuç doğrudan çıkıyor. Kaynak davanın hukuki haklılığına dair değerlendirme yapılmadı."
+  },
+  {
+    "id": "H24",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Hasarın nesnenin olay tanığı olarak değerini artırması mümkün; ancak taş, kaporta deliği ve gökyüzündeki ışık birlikte neredeyse göktaşını adlandırıyor. Ana problem mantık yürütmekten çok olay türünü tanımaya dönüşmüş.",
+    "objections": [
+      "Gökyüzü ipucu çıkarılırsa cevap rastgele nadir olay bilgisine bağımlı hale gelir; kalırsa çok kolay teşhis sorusu olur. Mevcut kurgu bu dengeyi aşacak ikinci düşünce katmanı sağlamıyor.",
+      "Arabanın kullanım değeri ile koleksiyon değeri ayrımı geçerli fakat tek başına kullanıcının istediği güçlü yanıltıcı mekanizma düzeyinde değil.",
+      "Tamir edilmemesini istemek çözümü başlıkta ve metinde ayrıca güçlendiriyor; farklı ayrıntılar aynı teşhisi tekrar ediyor."
+    ],
+    "proposedFix": "Bu haliyle tarihsel ilginç olay kaydında tutun, en iyi bilmece seçkisine almayın. Daha güçlü bir adayda nesnenin hasarının olayın gerçekliğini nasıl doğruladığı veya onarım talebinin iki tarafın farklı amaçlarını nasıl açığa çıkardığı sorulabilir; bunun için yeni somut ilişki gerekir.",
+    "score": 2,
+    "reasoningValid": true,
+    "mechanismDuplicate": false,
+    "duplicateNote": "S17'de sanat eserinin değerinin düşmesi savunma olur; burada kullanım hasarı koleksiyon ilgisi doğurur. Tematik değer tersliği dışında aynı somut adım yok.",
+    "verificationNote": "ASU Buseck Center Peekskill kaydı bağımsız okundu: park halindeki arabaya meteor çarpması destekleniyor. Metin bu kaynaktan satış değeri artışına dair evrensel garanti çıkarmıyor."
+  }
+]

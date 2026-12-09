@@ -1,0 +1,60 @@
+[
+  {
+    "id": "H19",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Çıkarılan doğrudan suçlama ipucu soruyu iyileştirmiş. A birinci gece B görünümünde soyar; B ikinci gece A görünümünde soyar. Polis birinci geceyi B'ye, ikinci geceyi A'ya yanlış bağlar fakat gözaltına aldığı {A,B} kümesi gerçekten iki failin kümesidir. Her hırsız kendi soygununu yapmış, yüzünü gizlemiş ve görüntüde rakibinin görünmesini sağlamıştır; buna rağmen ötekinin bağımsız hareketi nedeniyle yakalanmıştır. Kusursuz kılık varsayımı altında olay içi mantık temiz; kısa, komik ve tek bakış değişimi olan kaynaklı seçenek.",
+    "objections": [
+      "Kılıkların kusursuzluğu soru öncülü olduğundan cevapta ayrıca ispatlanması gerekmez; ancak gerçekçi suç incelemesi diye sunulmamalı. Kamera benzerliği tek başına mahkûmiyetin doğruluğunu sağlamaz.",
+      "İki kişinin birbirinden habersiz aynı karşılıklı kılığı seçmesi tesadüftür; açık bir 'nasıl mümkün olabilir' öyküsünde kabul edilir, genel veya garantili bir plan değildir.",
+      "alternativeAnswers alanında hâlâ 'rakibi suçlama ayrıntıları' deniyor. Bu ayrıntı güncel sorudan çıkarılmış durumda; öncül gibi geri taşınmamalı.",
+      "Kaynak bilmeceyle aynı ana mekanizma. Bu bir yeni icat değil; kaynağın dürüstçe belirtilmesi gerekiyor."
+    ],
+    "proposedFix": "Soru/cevap kullanılabilir. alternativeAnswers içindeki eski ipucu göndermesini temizle. İstenirse açıklamaya 'Kılıkları işe yaradı; yakalanmalarına yol açan, ötekinin de aynı oyunu oynamasıydı' eklenebilir. Yakalanmayı doğru soygun isnadıyla eşitleme.",
+    "score": 3,
+    "reasoningValid": true
+  },
+  {
+    "id": "H20",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Son ipucu cümlesinin kaldırılması çözümü saklarken gerekli kuralları korumuş: ajans aynı bulmacayı birçok gazeteye veriyor ve emaneti saklayacak bankayı başvuran gazete seçiyor. Grubun sahte gazete adına alım yapıp kendi yönettiği sahte bankayı göstermesi cevapların olağan akışla kendilerine ulaşmasını, diğer gerçek gazetelerde de aynı cevapları kullanabilmelerini birlikte açıklıyor. İki kurum adını bağımsız kontrol sanma yanılgısı güçlü. Kaynağa sadık: Johnston kararının tam metninin 35–36. paragrafları bu düzeneği açıkça anlatıyor.",
+    "objections": [
+      "Girişteki 'bir bankaya' ifadesi ilk okumada gerçek banka olduğunu düşündürüyor. Fakat bunu ajansın gerçek banka saydığı adres olarak okumak, özellikle daha sonra 'gerçek bir bankanın kasasına' ayrımı yapıldığı için meşru; gerçek banka olma öncülü eklenmemeli.",
+      "Bu, bankaların genel güvenlik açığına dair iddia değil; ajansın kurum kimliğini doğrulamamasından yararlanan belirli bir kurgu.",
+      "Kaynak notunda kararın yalnız arama sonucundan okunduğu yazıyor. Bu bağımsız turda kararın tam metni erişilebilir bir başka arşivden açıldı; eski erişim sınırı artık yeni doğrulamayı eksik anlatıyor."
+    ],
+    "proposedFix": "Soru ve cevap esasen hazır. Kaynak listesine https://law.resource.org/pub/us/case/reporter/F2/318/318.F2d.288.15093.15094_1.html eklenip kaynak notu 'kararın 35–36. paragrafları tam metinden bağımsız denetlendi' olarak güncellenebilir. Bütün kararın hukuki incelemesinin yapıldığı iddia edilmesin.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "H21",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Somut üst satır örneği referans cevabı artık tam bir mümkün dünya haline getiriyor: yazar gerçek kelimeleri bir oyun repliği olarak yazmış, üstteki bağlam kesilince metin itiraf görünümü kazanmış olabilir. Boş sayfalara aynı kesimin uygulanması tek belirleyici müdahaleyi sıradan sayfa biçimi içinde gizler; yazılı sayfanın şeridinin ayrıca kayıp oluşu bağlamı saklama açıklamasını destekler. İki ayrıntı birlikte iş görüyor. Yeni başlık cevabı önceki kadar ele vermiyor. Chesterton'ın The Wrong Shape metninde alıntı işaretini kesme ve bütün kâğıtları ona uydurma çekirdeği doğrulandı; bu açıkça kaynaklı uyarlama.",
+    "objections": [
+      "Kalan gerçek el yazısı hırsızlığı tek başına kanıtlamadığı gibi, bağlamın kesilmiş olması da yazarın masumiyetini kesin kanıtlamaz. Soru yalnız kesme davranışının tutarlı amacını istediğinden sorun yok.",
+      "Üst satırın içeriği verilmiş bir bilgi değil, bir olasılıktır. Cevaptaki 'olabilir' ve 'örneğin' kalmalı; tek kesin açıklama diye sunulmamalı.",
+      "Son sorunun kendisi bütün boş yaprakların tek yaprağı değiştirmeyi gizlemek için kesildiğine yaklaştırıyor. Asıl düşünme yükü gerçek el yazısı ile gerçek itirafı ayırmakta; 4/5 güçlük olarak pazarlamak yüksek olabilir.",
+      "Başlık değişse ve somut replik eklense de ana hile kaynakla aynı. Yeni icat olarak sınıflandırılmamalı."
+    ],
+    "proposedFix": "Mantıksal onarım gerekmiyor. Açıklamada 'Bu, yazarı otomatik olarak temize çıkarmaz; bulunan cümlenin tek başına itiraf sayılamayacağı tutarlı bir açıklamadır' sınırı korunsun. Güçlüğü 3 düzeyinde değerlendirmek daha ölçülü olabilir.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "S19",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Yalnız başlık değişmiş ve değişiklik yerinde: 'Plaket istemeyen bağışçı' bağış ile alışılmadık çıkarı öne çıkarıyor, sahte geçmiş üretme cevabını peşinen söylemiyor. Soru ve cevap önceki güçlü nedensel yapıyı koruyor. Bağışla erişim kazanma, kataloglara sahte kayıt koyma ve kuşkucu alıcıların tam da bu kuruma giderek doğrulama yaptığını sanması birlikte açıklanıyor. Archivaria incelemesindeki arşiv ve katalog tahrifatı mekanizmasına sadakat önceki denetimde doğrulanmıştı; başlık revizyonu bu hükmü değiştirmiyor.",
+    "objections": [
+      "Masum bir tüccar da arşiv araştırmasıyla unutulmuş eser bulabilir; bu ihtimal bilinçli açık soruyu geçersiz kılmaz fakat kesin fail çıkarımını engeller.",
+      "Arşive çalışmak için erişim, kayıt değiştirmeye yasal yetki vermez. Cevabın gizli sahtecilik eylemi önerdiği anlaşılmalı.",
+      "H20 ile aynı sunum içinde art arda gelirse bağımsız görünen güven kurumunu önceden kontrol etme teması tekrarlı hissedilebilir. Somut çözüm adımları aynı değildir; sıralama meselesidir."
+    ],
+    "proposedFix": "Yeni başlığı koru. Mantıksal onarım gerekmiyor. İstenirse cevapta 'sahte kayıtları gizlice yerleştirmiş veya katalog sayfalarını değiştirmiş olabilir' denerek eylem daha somutlaştırılabilir. H20 ile arasına farklı mekanizmalı bir öykü koy.",
+    "score": 4,
+    "reasoningValid": true
+  }
+]

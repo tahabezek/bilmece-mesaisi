@@ -341,7 +341,7 @@ export function build(ep, tl) {
     m1: T('m1'), yirmi: T('m1:0'), aldim: T('m1:2'), sen2: T('m1:4'), fazla: T('m1:5'), m1s: T('m1>'),
     h3: T('h3'), centik: T('h3:2'), iki3: T('h3:4'), ikisinin: T('h3:7'), kimse: T('h3:10'), h3s: T('h3>'),
     h4: T('h4'), degnek: T('h4:1'), cakiyla: T('h4:4'), bir4: T('h4:10'), h4s: T('h4>'),
-    a1: T('a1'), a1s: T('a1>'),
+    a1: T('a1'), a1deg: T('a1:3'), a1caki: T('a1:6'), a1s: T('a1>'),
   };
   tm.gecmisKes = tm.h2 - 0.3; tm.rizaKes = tm.r1 - 0.45; tm.musaKes = tm.m1 - 0.25; tm.kusKes = tm.h3 - 0.35;
   tm.bugunKes = tm.h4 - 0.4; tm.adaKes = tm.a1 - 0.25; tm.insKes = cd - 4.6;
@@ -355,9 +355,9 @@ export function build(ep, tl) {
     musa: kadraj([[MU, X.musa]], 1.42, 360, 640),
     kus: kadraj([[MU, X.musa], [RZ, X.riza]], 1.1, 565, 630),
     bugun2: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.28, 515, 620),
-    ada: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.42, 505, 560),
+    ada: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.4, 505, 490),   // 6 Ara: iki satırlık soru balonu Ada'nın yüzüne binmesin diye yüzler yukarıda
     ins: kadraj([[MU, X.musa], [RZ, X.riza]], 1.2, 540, 620),
-    buldum: kadraj([[ADA, X.ada]], 1.45, 380, 760),
+    buldum: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.5, 540, 620),   // 6 Ara: Buldum'u dede söyler, ikisi kadrajda
   };
   tm.K0 = K0;
   const it = (k, f = 1.025, dx = 0, dy = 0) => [k[0] * f, k[1] + dx, k[2] + dy];
@@ -375,7 +375,8 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
-  const KIM = { r1: RZ, m1: MU, a1: ADA, d3: ADA, d4: ADA, d6: ADA };
+  // 6 Ara (YAYIN_KURALLARI §4): çocuk seslendirilmez; a1/d3/d4/d6 Hikmet'in sesi ve ağzıyla. Ada'nın ağzı hiç oynamaz.
+  const KIM = { r1: RZ, m1: MU };
   const kim = l => KIM[l.id] ? { ...l, who: KIM[l.id] } : l;
   const tlS = { ...tl, lines: tl.lines.map(kim) };
   return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tlS };
@@ -405,7 +406,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     if (id === 'riza') H.zamanHapi(K, t, tm.rizaKes + 0.2, tm.rizaKes + 1.75, 'AY SONU', { x: 330, y: 610, saat: 7.5 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
     const anlat = !!B.sc.gecmis;   // geçmişte anlatıcı (dede) kadrajda yok: balon kuyruksuz
-    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? Object.fromEntries(Object.entries(kb).filter(([k]) => k !== 'hikmet')) : kb, { y: YA0, split: { h1: 6, h3: 7, h4: 8 }, kuyruksuz: anlat && (t < tm.r1 - 0.1 || t > tm.m1s + 0.1) });
+    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? Object.fromEntries(Object.entries(kb).filter(([k]) => k !== 'hikmet')) : kb, { y: id === 'ada' ? 1262 : YA0, split: { h1: 6, h3: 7, h4: 8 }, kuyruksuz: anlat && (t < tm.r1 - 0.1 || t > tm.m1s + 0.1) });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -469,7 +470,9 @@ function evSahne(K, t, S, B) {
     H.onayla(ap, t, tm.musa1, 1, 0.34);
   } else {
     // değnek sağ elde (dış yanda, yüze binmez); "değnek"te hafifçe kalkar; "çakıyla"da sol el yelek cebinden kapalı çakıyı çıkarır
-    const kalk = pIn(t, tm.degnek - 0.15, tm.cakiyla + 0.1, 0.3, 0.35);
+    // a1'de ("değnek") soruyu sorarken değneği yine hafifçe kaldırır; Buldum'da kısa bir kaldırış
+    const kalk = Math.max(pIn(t, tm.degnek - 0.15, tm.cakiyla + 0.1, 0.3, 0.35), id === 'ada' ? pIn(t, tm.a1deg - 0.15, tm.a1caki + 0.1, 0.3, 0.35) : 0,
+      id === 'buldum' ? Math.sin(Math.PI * seg(t, tm.buldum - 0.03, 0.5)) : 0);
     const dn = sayacta ? 11 * Math.sin(TAU * (t - tm.sayac) / 3.2) * W(t, tm.sayac + 0.2, 0.4) : 0;
     const el = [X.dede + 70, 1140 - 30 * kalk];
     deg = { c: [el[0], el[1] - 2], a: (-12 + dn) * Math.PI / 180, L: 240, u: 0.48 };
@@ -484,7 +487,8 @@ function evSahne(K, t, S, B) {
     dp.expr = IF.sevgi;
     dp.head.look = t < tm.degnek - 0.1 ? bak('hikmet', dp, BAS(ADA, ap)) : t < tm.cakiyla + 0.2 ? bak('hikmet', dp, deg.c) : t < tm.bir4 - 0.2 ? bak('hikmet', dp, ck || deg.c) : bak('hikmet', dp, BAS(ADA, ap));
     if (t >= tm.bir4 - 0.2) dp.expr = IF.tebessum;
-    if (id === 'ada') { dp.expr = IF.tebessum; dp.head.look = bak('hikmet', dp, BAS(ADA, ap)); }
+    if (id === 'ada') { dp.expr = IF.tebessum; dp.head.look = t > tm.a1deg - 0.1 && t < tm.a1caki + 0.2 ? bak('hikmet', dp, deg.c) : bak('hikmet', dp, BAS(ADA, ap)); }
+    if (id === 'buldum') { dp.expr = IF.gulus; dp.head.look = bak('hikmet', dp, BAS(ADA, ap)); }
     if (sayacta) {   // dede değneği ağır ağır çevirir, ona bakar; arada Ada'ya göz ucuyla bakar
       const c0 = tm.sayac; dp.expr = IF.emin;
       dp.head.look = t < c0 + 3.2 ? bak('hikmet', dp, deg.c) : t < c0 + 4.4 ? bak('hikmet', dp, BAS(ADA, ap)) : bak('hikmet', dp, deg.c);
@@ -492,18 +496,17 @@ function evSahne(K, t, S, B) {
     // Ada: değneğe, çakıya, dedeye bakar
     ap.expr = IF.merak;
     ap.head.look = t < tm.degnek ? bak(ADA, ap, BAS('hikmet', dp)) : t < tm.cakiyla + 0.3 ? bak(ADA, ap, deg.c) : t < tm.bir4 ? bak(ADA, ap, ck || deg.c) : bak(ADA, ap, BAS('hikmet', dp));
-    if (id === 'ada') { ap.expr = t < tm.a1s ? IF.merak : IF.dusun; ap.head.look = bak(ADA, ap, BAS('hikmet', dp)); }
+    if (id === 'ada') { ap.expr = t < tm.a1s ? IF.merak : IF.dusun; ap.head.look = t > tm.a1deg && t < tm.a1caki + 0.3 ? bak(ADA, ap, deg.c) : bak(ADA, ap, BAS('hikmet', dp)); }
     if (sayacta) {   // eli çenede, değneğe bakar
       const c0 = tm.sayac, ch = W(t, c0 + 0.3, 0.4);
       ap.expr = IF.dusun; karPoz(ap, { armR: { sh: 18, el: -168 } }, ch);
       ap.head.look = t < c0 + 2.4 ? bak(ADA, ap, deg.c) : t < c0 + 3.6 ? [0.35, -0.3] : bak(ADA, ap, deg.c);
     }
-    if (id === 'buldum' || id === 'cevap') { ap.expr = IF.gulus; ap.head.look = [0.1, -0.1]; }
+    if (id === 'buldum' || id === 'cevap') { ap.expr = IF.gulus; ap.head.look = bak(ADA, ap, BAS('hikmet', dp)); }   // dinler, ağzı kapalı
   }
-  if (id === 'buldum') ap.y -= H.buldumHop(t, tm.buldum, 46);
 
   // ——— Çizim: dede, nesneleri, Ada ———
-  if (id !== 'buldum') {
+  {
     const dc = oyna(K, t, tlD, 'hikmet', dp, dO);
     if (ekmek) { somun(K, ekmek, 1.0); dc.tut('L'); dc.tut('R'); }
     if (deg) { degnek(K, deg.c, deg.a, deg.L, deg.u); dc.tut('R'); }
@@ -511,7 +514,7 @@ function evSahne(K, t, S, B) {
   }
   const ac = oyna(K, t, tlD, ADA, ap, aO); yaka(K, ap);
   void ac;
-  if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, BAS(ADA, ap), { son: tm.proof, k: ap.s / 245 });
+  if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, BAS('hikmet', dp), { son: tm.proof, k: dp.s / 245 });
 }
 
 // ═══════════════════════════ 1964: köy fırını ═══════════════════════════

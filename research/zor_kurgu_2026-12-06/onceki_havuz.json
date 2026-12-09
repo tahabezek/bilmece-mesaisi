@@ -1,0 +1,926 @@
+[
+  {
+    "id": "O6-T01",
+    "ad": "İlk açılan hediye",
+    "mekanizma": "İki ters çevirme arasındaki bilinmeyen blok kesimiyle sıra ilişkisini korumak; daha sonra gelen tek kimlik bilgisini bütün diziyi eşleyen çapa olarak kullanmak.",
+    "soru": "Altı arkadaş aynı kâğıtla sardıkları birer kitabı kulübe getiriyor. Her kitabın içine onu veren kişinin kimliği yazılmış. Kitaplar geliş sırasıyla tek bir yığına konuyor; yeni gelen en üste bırakılıyor. Ece bu sırayı biliyor. Bir görevli bütün kitapları her seferinde yalnız en üsttekini alıp boş ikinci kutuya, aldıklarını üst üste koyarak aktarıyor. Sonra paravanın arkasında üstteki bir grup kitabı, kendi aralarındaki sırayı bozmadan blok hâlinde yığının altına alıyor; kaç tane aldığı bilinmiyor. İkinci görevli kitapları yine tek tek üstten alıp boş üçüncü kutuya, aldıklarını üst üste koyuyor. Başka hareket yapılmıyor. Son kutunun en üstündeki hediye açılıp kimin verdiği öğrenilince Ece, kalan beş paketin de kimden geldiğini söyleyebiliyor. Paketlerde dışarıdan ayırt edici işaret yoksa bunu nasıl yapıyor?"
+  },
+  {
+    "id": "O6-T03",
+    "ad": "Doğru paltolar, yanlış şemsiyeler",
+    "mekanizma": "Bir işin ilk yarısında taşıyıcıya, ikinci yarısında asıl sahibe bağlanan eşyaların iki doğru yerel eşleştirmeyle yanlış kişiye ulaşması.",
+    "soru": "Bir çocuk şenliğinde Deniz ile Efe'nin birer paltosu ve birer şemsiyesi var. Paltoların içindeki adlar gerçek sahiplerini gösteriyor. İkisi de girişte kendisine ait şemsiyeyi taşıyor. Giriş görevlisi her çocuğun şemsiyesini, o anda üzerinden çıkardığı paltoyla aynı askıya asıyor. Çıkış görevlisi ise her paltoyu içindeki adı okuyarak sahibine veriyor ve aynı askıdaki şemsiyeyi de yanına ekliyor. İki görevli de bu kuralları eksiksiz uyguluyor; askılarda sonradan hiçbir değişiklik yapılmıyor. Deniz ile Efe çıkarken kendi paltolarını alıyor ama ikisinin şemsiyesi de ötekinin elinde. Bu nasıl olmuş olabilir?"
+  },
+  {
+    "id": "O6-Q02",
+    "ad": "İkinci karşılaştırma",
+    "mekanizma": "Bilinmeyen iki karşılaştırmayı, etkisinin yönü bilinen bir aktarım üzerinden birbirine bağlamak; mutlak ölçüm yerine bağdaşmaz iddia aramak.",
+    "soru": "Bir depoya alınacak işçi, dolu kolilerin hangisinin daha ağır olduğunu el yordamıyla güvenilir biçimde ayırabildiğini söylüyor. Depo yöneticisi ağır kolileri kaldıramıyor ve o gün elinde bir tartı yok. İşçi iki koliyi kaldırıp A'nın B'den ağır olduğunu söylüyor. Yönetici bunun doğru olup olmadığını bilmiyor. Kolilerde çıkarılıp ötekine konabilen tahta parçaları var; kapağı açmak veya bir parçayı taşımak için işçinin dışarıda beklediği sırada yardımcıdan yararlanabiliyor. Gerçek ağırlıkları hiç öğrenmeden, işçinin ikinci karşılaştırmasında ilk iddiasıyla bağdaşmayan bir sonuç verip vermediğini sınayacak nasıl bir değişiklik yapabilir?"
+  },
+  {
+    "id": "O6-P04",
+    "ad": "Rakibin önündeki araba",
+    "mekanizma": "Rakibin müşteri kazanmak için açtığı ücretsiz hizmeti, kendindeki ücretsiz iş yükünü devretmek için kullanmak; rakibe giden her işin kendi kaybın olmadığını ayırmak.",
+    "soru": "Bir bisikletçi, mahalle okulunun birikmiş patlak iç lastiklerinin her ay ücretsiz onarılmasını üstlenmiş; bunu şimdiye kadar kendisi yapıyormuş. Bu iş ona kazanç getirmiyor ama iş saatini alıyor. Karşı sokağa yeni bir tamirci açılıyor ve bütün hafta, getirilen her iç lastiğe ücretsiz yama yapacağını ilan ediyor; miktar sınırı koymuyor. Eski bisikletçi ilanı görünce kendi dükkânını kapatmıyor, fiyatlarını da indirmiyor. Ertesi sabah okulun el arabasını iterek yeni tamircinin önüne gidiyor; sonra kendi dükkânına dönüp para ödeyen müşterilerinin işlerini yapıyor. Rakibinin kampanyasına neden katkıda bulunmuş olabilir? Bunu rakibinin mutlaka zarar edeceğini söylemeden açıkla."
+  },
+  {
+    "id": "O6-P01",
+    "ad": "İki ustanın sırası",
+    "mekanizma": "Bütün işlerden birini önce bitirmeye zorlanmak yerine, bir işin yer belirleme ile kalıcı uygulama aşamalarını ayırarak işlemleri iç içe geçirmek.",
+    "soru": "Dar bir nişe, arkasına sonradan el girmeyecek büyük bir kitaplık yerleştirilecek. Ev sahibi duvarın kitaplık arkasında kalan kısmının da boyanmasını istiyor. Duvardaki bağlantı delikleri, kitaplık nişe oturtulup gerçek yerleri işaretlendikten sonra delinebiliyor; boyacı ise duvardaki bütün delme işleri bitmeden son boyayı yapmak istemiyor. Ev sahibi 'Önce kitaplık tamamlansa arkasını boyayamazsınız; önce boya tamamlansa sonra duvarı deleceksiniz' diye işi durduruyor. Ölçüleri değiştirmeden ve kitaplığın arkasını boyasız bırakmadan bu çıkmazı nasıl çözersiniz?"
+  },
+  {
+    "id": "O6-P02",
+    "ad": "Yardım gelince duran iş",
+    "mekanizma": "İki kişinin ortak kaynakların bir kısmını yarım işlerine bağlayıp, diğer kısmı karşı taraftan beklemesi.",
+    "soru": "Bir terzi normalde iki perdeyi de tek başına hazırlayabiliyor. Dikişi bitmiş her perdeyi geniş masada ölçüp işaretlemesi ve ütülemesi gerekiyor. Atölyede bir geniş masa, bir ütü var. Yeni yardımcısı gelince bir perdeyi ona veriyor. Terzi kendi perdesini masaya yayıyor; yardımcı öbür perdenin başında ütüyü hazırlıyor. Bir süre sonra ikisi de bekliyor. Ütü bozuk değil, masada da çalışmayı engelleyen bir hasar yok. İkisi de başladığı perdeyi bırakıp ötekinin işini araya almak istemiyor. Terzi yardımcısını iplik almaya gönderip onun hazırladıklarını kenara alınca iş yeniden ilerliyor. Yardım, işi hangi küçük düzen yüzünden durdurmuş olabilir?"
+  },
+  {
+    "id": "O6-Q01",
+    "ad": "Ustanın ikinci listesi",
+    "mekanizma": "Gerçek cevabı bilmeden, aynı sabit soruyu başka düzen içinde yeniden sunarak cevaplar arasında bilinen değişmezlik ilişkisi kurmak.",
+    "soru": "Bir koleksiyonerin elinde eski seramik atölyelerinin damgalarını gösteren fotoğraflar var. Bu koleksiyonda her damga tek bir atölyenin sabit işareti; koleksiyoner hiçbirinin adını bilmiyor. Bir uzman damgaları tanıdığını söyleyip ilk fotoğraf listesindeki her işaretin yanına ait olduğu atölyeyi yazıyor. Koleksiyoner bu yanıtları elinde tutarak uzmana ikinci bir liste verebiliyor; elinde aynı fotoğrafların fazladan baskıları ve makas var. İkinci güvenilir uzman veya bildiği tek bir doğru ad olmadan, iki çalışma arasında bazı yanlışları ortaya çıkarabilecek bir sınamayı nasıl kurabilir?"
+  },
+  {
+    "id": "O6-Q05",
+    "ad": "İki kopyanın toplantısı",
+    "mekanizma": "Rakibin eleştirisini somut ve yerel olarak denetlenebilir karşı örneğe dönüştürmek; eleştiri aşamasından önce iki iddiayı sabitlemek.",
+    "soru": "Bir kafe sahibi duvardaki büyük ve ayrıntılı süs desenini yeni bir panoya aynen kopyalatmak istiyor. İki usta aynı ücretle işi istiyor ve her biri kendi çiziminin doğru olacağını söylüyor. Kafe sahibinin bütün çizgileri tek tek karşılaştıracak zamanı yok; ama biri belirli bir yeri gösterirse asıl desenle o küçük bölümü karşılaştırıp gerçekten farklı olup olmadığını görebiliyor. İki usta da işi ötekinin almasını istemiyor. Kafe sahibi taslakları tek toplantıda teslim alıp orada inceleyecek; teslimden sonra kimse kendi taslağını değiştiremeyecek. Bu rekabeti, taslaklardaki hataların ortaya çıkmasına yardımcı olacak biçimde nasıl kullanabilir?"
+  },
+  {
+    "id": "O6-T05",
+    "ad": "Tabureyi tezgâha koyan temizlikçi",
+    "mekanizma": "Bir nesnenin bütününü bitirme zorunluluğunu kaldırıp sonraki temas yüzeyini önce temizlemek; henüz bitirilmemiş başka bir yüzeyi geçici destek olarak kullanmak.",
+    "soru": "Bir atölyede çamurlu bir tabure, kirli bir tezgâh ve kirli bir zemin var. Temizlikçi üçünü de temizleyecek; temizlediği yüzeyleri yeniden kirletip ikinci kez silmek istemiyor. Tabure ayakta dururken oturağı rahatça silinebiliyor, fakat ayaklarının altı için tabureyi ters çevirmek gerekiyor. Usta 'Önce zemini silsen kirli ayakları yine basacak; önce tezgâhı silsen tabureyi ters koyup onu kirleteceksin' diyor. Temizlikçi buna rağmen işe tabureyi ters olarak kirli tezgâha koymakla başlıyor. Bir yüzeyi ikinci kez temizlemeden bu başlangıcı nasıl tamamlayabilir?"
+  },
+  {
+    "id": "O6-T06",
+    "ad": "Üç odanın üç fotoğrafı",
+    "mekanizma": "Ayrı zamanlardaki doğru yerel gözlemleri eşzamanlı bir toplam sanmak; tekrarlanan tekil nesne ile gözlemler arasındaki zamanı birlikte kullanmak.",
+    "soru": "Bir toplantı yeri sahibi, üç odasının da aynı anda kullanıma hazır olduğunu göstermek için aynı gün çekilmiş üç gerçek fotoğraf gönderiyor. Her fotoğrafta farklı oda ve masanın çevresinde yeterli sayıda sandalye görülüyor. Görüntülerde hiçbir oynama yok. Alıcı, fotoğrafların saatlerine bakıyor: odalar beşer dakika arayla çekilmiş. Sonra bir ayrıntı fark ediyor: firmanın her sandalyeye yalnız bir kez verdiği K17 numaralı metal etiket, üç fotoğrafta da bir sandalyenin arkasında görünüyor. Bu durum bütün fotoğraflar doğru olsa bile hangi iddiayı kanıtlamaya yetmediklerini gösterir?"
+  },
+  {
+    "id": "O6-P03",
+    "ad": "Kimsenin oturmadığı tabure",
+    "mekanizma": "Bir eşyanın alışılmış adıyla işlevini özdeş saymamak; aynı eşyanın iki farklı ihtiyacı aynı anda karşılayamamasını eylem sonucundan okumak.",
+    "soru": "Küçük bir çayevinin mutfağa açılan kapısı, tutulmazsa kendi kendine kapanıyor. Garson mutfaktan iki eli dolu tepsilerle çıkıyor. Kapının dibinde eski bir tabure duruyor; üzerinde hiç müşteri görülmüyor. Bir müşteri bu tabureyi dışarıdaki arkadaşına götürünce garsonun servisleri uzuyor: kapının yanında tepsisini bir yere bırakıp yeniden alması gerekiyor. Garson tabureyi geri istiyor, fakat müşterinin arkadaşına boşta duran başka bir sandalyeyi hemen götürüyor. Tabureyi müşteriden esirgemesine rağmen ona oturacak yer sağlaması neden çelişki değil?"
+  },
+  {
+    "id": "O6-P05",
+    "ad": "İki kişinin sağ tarafı",
+    "mekanizma": "Aynı doğru yön sözcüğünün farklı bakışlara göre farklı hedef göstermesi; ortak sabit referans tanımlayarak anlaşmazlığı gidermek.",
+    "soru": "Bir vitrinin iki yanındaki saksılar yeniden düzenleniyor. Dükkân sahibi sokakta, vitrini yüzüne almış duruyor. Yardımcısı içeride, vitrinden sokağa bakıyor. Sahibi 'Şu saksıyı sağa al' diyor; yardımcı kendi sağındaki boş yere taşıyor. Sahibi 'Ters tarafa götürdün' diye itiraz ediyor. Yardımcı da gerçekten sağına götürdüğünü söylüyor. İkisinin de sağını solunu doğru bildiği ve birbirlerini doğru duyduğu kabul ediliyor. 'Sağ' demek yerine el işareti yapmadan, bundan sonraki bütün taşımalarda aynı karışıklığı önleyecek kısa bir tarif nasıl verilebilir?"
+  },
+  {
+    "id": "O6-P06",
+    "ad": "Dokunulmayan çay",
+    "mekanizma": "Bir alışverişin görünen ürünüyle beraber sağladığı kullanım imkânını ayırmak; bir olayın iki farklı faydasından hangisinin hedef olduğunu ayrıntılardan çıkarmak.",
+    "soru": "Otogarın kapalı bekleme salonu bakımda. Dışarıda yağmur yağıyor; hemen yanındaki küçük kafede ise yalnız sipariş verenler masada oturabiliyor. Bir yolcu otobüsünün henüz gelmediğini öğrenince en ucuz çayı alıyor. Çayın tadını sevmediğini de saklamıyor, ama değiştirilmesini veya parasının geri verilmesini istemiyor. Camın yanındaki yerine oturuyor, çaya dokunmuyor ve otobüsü görür görmez kalkıyor. Çayı içmediği hâlde bu alışveriş neden amacına ulaşmış olabilir? Bu açıklama için gizli bir haber, anlaşma veya hastalık eklemek gerekiyor mu?"
+  },
+  {
+    "id": "O6-Q03",
+    "ad": "Prova çantasındaki kart",
+    "mekanizma": "Birden çok kişinin özel yanıtını, ilk olumlu eylemden sonra değişmesi gerekmeyen tek ortak fiziksel duruma yazmak.",
+    "soru": "Bir tiyatro ekibi yeni bir sahneyi ancak bütün oyuncular kendilerini rahat hissediyorsa oynayacak. Yönetmen kimin çekindiğini öğrenmek istemiyor; yalnız en az bir kişinin itirazı olup olmadığını bilmek istiyor. İsimli formlar veya ayrı ayrı yanıt kâğıtları toplanmayacak. Eldeki malzeme, içinde köşesi önceden çizgi boyunca kolayca kopacak tek bir kart bulunan opak bir bez çanta. Her oyuncu sırayla yalnız bir odaya girecek, çantaya elini sokup dışarı çıkacak; yönetmen çantayı ancak herkes geçtikten sonra açacak. Oyuncular yönteme dürüstçe uyacak. Kartın üzerinde el yazısı veya kişiye özgü bir iz oluşturmadan istenen tek sonucu nasıl bildirebilirler?"
+  },
+  {
+    "id": "O6-Q04",
+    "ad": "İki dükkânın değiş tokuşu",
+    "mekanizma": "Sırf taşıma ambalajı sayılan bir nesneyi geçici çalışma yüzeyi yaparak, iki dolu kaynağın değiş tokuşunu başlatmak.",
+    "soru": "Yan yana iki şapkacı, farklı yükseklikteki geniş teşhir tezgâhlarını birbirleriyle değiştirmek istiyor. Tezgâhlar boşaltılmadan taşınamıyor; iki dükkân da bütün şapkalarını ezilmeden ve yere koymadan tutmak zorunda. Taşımaya yardım edecek kişiler var, ama başka bir tezgâh veya sehpa ödünç alamıyorlar. Bir dükkânda son sevkiyattan kalmış geniş bir ahşap sandık duruyor; düz kapağı kapatıldığında o dükkânın şapkalarının hepsi üzerine yan yana sığabiliyor. Sandığı parçalamadan ve iki dükkânın şapkalarını birbirine karıştırmadan tezgâh değişimini nasıl yapabilirler?"
+  },
+  {
+    "id": "O6-T02",
+    "ad": "Boş kutunun iki işi",
+    "mekanizma": "Aynı nesnenin önce işlem yapılacak ürün, sonra taşıma kabı olması; nesneye ait eski kontrol bilgisini yeni içeriğe yaymak.",
+    "soru": "Bir müzede ahşap eşya süsleme atölyesi yapılıyor. Katılımcılar süsleyecekleri kendi eşyalarını getiriyor; boyalar ve fırçalar salonda veriliyor. Girişte getirilen eşya kontrol edilip üzerine bir katılımcı etiketi yapıştırılıyor. Çıkışta yalnız etiketin aynı eşyanın üzerinde olup olmadığına bakılıyor. Bir adam içi boş, küçük kapaklı bir kutu getiriyor ve bütün atölye boyunca kutunun dışını boyuyor. Çıkmadan önce sergilenen küçük bir figürü alıyor; figür kutuya rahatça sığıyor. Adam figürü yanında götürdüğünde kutusunda gizli bölme yok ve etiket de gerçek. Girişte boş olduğu görülmüş bu kutu neden adamın planı için özellikle kullanışlı olabilir?"
+  },
+  {
+    "id": "O6-T04",
+    "ad": "Korumasını istediği sandık",
+    "mekanizma": "Karşı tarafın koruyucu davranışını seçim yapmaya zorlayan dar bir olanakla birleştirip gizli önceliğini öğrenmeye çalışmak.",
+    "soru": "Bir koleksiyoncunun depoda dışarıdan birbirinin aynı görünen iki ağır sandığı var. Birinde eşsiz bir eser, diğerinde değersiz ambalajlar bulunuyor; hangisinin dolu olduğunu yalnız koleksiyoncu biliyor. Sandıklar kilitli, dışarıda bekleyen bir adam içlerini göremiyor. Adam iki sandığı da taşıyabilecek bir araç bulabilecekken, kapıya yalnız tek sandıklık küçük bir taşıma arabası getiriyor. Ardından koleksiyoncuya depoya az sonra tavandan su ineceğini söylüyor; gerçekte böyle bir tehlike yok. Kendisi sandıklara dokunmadan koleksiyoncunun neyi arabaya koyacağını izliyor. Neden iki sandığa da yetecek bir araç yerine yalnız bir sandıklık yer hazırlamış olabilir?"
+  },
+  {
+    "id": "D6-B06",
+    "ad": "Rakibin kalesini koruyan takım",
+    "mekanizma": "Tur hedefi ve farklı evrelerde değişen skor kuralının, normalde başarı sayılan eylemin değerini ters çevirmesi; rakibin karşı hamlesini hesaba katma.",
+    "soru": "Bir eleme maçında Mavi takımın tur atlaması için rakibini en az iki gol farkla yenmesi gerekiyor; başka sonuçlarda Kırmızı takım geçecek. Turnuvanın alışılmadık kuralı şu: beraberlikte uzatma oynanıyor, uzatmadaki ilk gol maçı bitiriyor ve skora iki gol olarak yazılıyor. Normal sürenin bitmesine az kala skor Mavi lehine 2–1. Mavi oyuncular önce kendi kalelerine bilerek gol atıyor. Sonra bir kısmı kendi kalesini, bir kısmı Kırmızı takımın kalesini savunuyor. Her iki takım da yalnız tur atlamak istiyorsa, Mavi takım neden bu iki tuhaf hareketi peş peşe yapıyor?"
+  },
+  {
+    "id": "D6-A01",
+    "ad": "Avludaki değişmeyen yer",
+    "mekanizma": "Açıkça yapılan etkinliği aynı yerde ilerleyen gizli işin örtüsü yapmak; seyrek gözlem ile bütün seansları karıştırmamak.",
+    "soru": "Bir esir kampında mahkûmlar, tahtadan yaptıkları, kapalı kutu gövdeli büyük bir jimnastik sehpasını her gün toprak avluya taşıyor. Koca avlu boşken bile sehpayı aynı noktaya koyuyorlar. Bazıları üstünden atlarken ötekiler çevresinde bekliyor. Haftalar geçtikçe spor süresi uzuyor; sporcuların kondisyonu ise belirgin biçimde düzelmiyor. Akşam sehpa yine barakaya taşınıyor. Nöbetçiler bazen devrilen sehpanın içinin boş olduğunu da görmüş. Sonunda bu düzenin bir kaçış planının parçası olduğu anlaşılıyor. Sehpanın yeri neden değişmiyor, spor neden gittikçe uzuyor ve boş görülmesi planı neden çürütmüyor?"
+  },
+  {
+    "id": "D6-A02",
+    "ad": "Geciken doğru haber",
+    "mekanizma": "Doğru bilginin doğrulanabilirliğini korurken kullanılabilirlik süresini geçirtmek; geçmişteki doğruluğu sonraki aldatma için güvene çevirmek.",
+    "soru": "Bir casus, karşı ülkeye yaklaşan bir askerî harekât hakkında ayrıntılı bir mektup yolluyor. Mektuptaki bilgiler gerçekten doğru; posta damgası da harekâttan öncesine ait. Fakat casus, daha hızlı bir haberleşme yolu varken bu mektubun harekât bittikten sonra ulaşmasını sağlayacak yolu seçmiş. Alıcılar yine de onu başarılı ve güvenilir buluyor. Daha sonra bu casusun, mektubu alanların karşısındaki taraf için çalıştığı anlaşılıyor. Doğru haber vermekle kendi tarafını nasıl korumuş, gecikmeyle nasıl kazanç sağlamış olabilir?"
+  },
+  {
+    "id": "D6-B01",
+    "ad": "Ödülün iki koşulu",
+    "mekanizma": "Birbirine bağlı yargılarda gerekçeleri toplamakla kişisel sonuçları toplamanın farklı toplu karar üretmesi.",
+    "soru": "Bir resim yarışmasında ödül için iki koşul var: eser hem özgün hem de teknik bakımdan başarılı bulunmalı. Üç jüri üyesinin kanaati kesinleşmiş. Aylin iki koşulun da sağlandığını düşünüyor. Bora eseri özgün, fakat teknik olarak yetersiz buluyor. Cem tekniği başarılı buluyor, fakat özgün olmadığını düşünüyor. Herkes aynı ödül koşulunu kabul ediyor; kimse fikrini değiştirmeyecek ve her oylamada içtenlikle cevap verecek. Oylama yöntemi henüz belirlenmemiş. Eserin sahibi, hiçbir jüri üyesini ikna etmeden, çoğunluk kararına dayanarak ödül alabileceği bir yöntem önerebilir mi?"
+  },
+  {
+    "id": "D6-B07",
+    "ad": "Aynı odanın iki anahtarı",
+    "mekanizma": "Bir kaynağın durumunu kontrol etme ile onu kendine ayırmanın ayrı adımlar olması; araya başka işlem girdiğinde doğru gözlemin karar için eskimesi.",
+    "soru": "Bir otelin iki ayrı resepsiyon masası aynı ortak oda çizelgesini kullanıyor. Çizelge yalnız kayıt tutuyor: her tahsis yeni satır olarak ekleniyor, çakışan ikinci satırı engelleyen ayrı bir denetim yok. Görevliler, o gece için boş gördükleri odayı müşteriye verebiliyor; tahsis kaydını anahtarı teslim etmeden önce tamamlıyor. Akşam iki farklı görevli, o gece kalacak iki farklı müşteriye aynı odanın anahtarını veriyor. Çizelge anında güncelleniyor; yanlış okuma, yalan veya silinen kayıt yok. İkisi de oda gerçekten boşken baktığı ve kendi kaydını anahtardan önce girdiği hâlde bu nasıl olmuş olabilir?"
+  },
+  {
+    "id": "D6-A04",
+    "ad": "Eski fotoğrafın müşterisi",
+    "mekanizma": "Görünürdeki arama hedefini, arama yolunun ve geride bırakılan izlerin denetimine dönüştürmek; başarısız sonucun müşterinin gerçek amacında başarı olması.",
+    "soru": "Bir adam, bir aracı üzerinden özel dedektife eski bir fotoğraf veriyor ve fotoğraftaki kişiyi bulmasını istiyor. Dedektiften, bulsa bile aranan kişiye yaklaşmamasını; yalnız nerelere sorduğunu, kimlerle konuştuğunu ve ne öğrendiğini ayrıntılı yazmasını istiyor. Haftalar sonra dedektif 'Bulamadım' raporunu veriyor. Müşteri özellikle hangi eski tanıdıkların yeni bir adres söyleyebildiğini soruyor; kimsenin söyleyemediğini öğrenince söz verdiği primin tamamını ödüyor. Fotoğraftaki kişi aslında müşterinin kendisi. Kendi nerede olduğunu bildiğine göre ne satın almış olabilir?"
+  },
+  {
+    "id": "D6-A03",
+    "ad": "Olmayan arıza",
+    "mekanizma": "Bilinmeyen bir adlandırmayı doğrudan çözmek yerine, kontrollü olarak üretilen ayırt edici haberin başka bilgi sisteminde hangi adla yeniden belirdiğini izlemek.",
+    "soru": "Bir donanma, düşmanın saldıracağı yer için kullandığı 'K9' adını çözmeye çalışıyor. Mesajın cümleleri okunabiliyor ama K9'un hangi ada olduğu bilinmiyor. Komutan, kendi adalarından birine yalnız özel hat üzerinden bir emir veriyor. Bir süre sonra o adadan şifresiz bir telsiz haberi çıkıyor: 'Su arıtma düzeneğimiz bozuldu.' Oysa düzenek sağlam. Düşman haberleşmesinde daha sonra 'K9'da su sıkıntısı var' cümlesi görülüyor. Komutan neyi sınamış olabilir ve son haber neden tek başına teknik bir arıza raporu değildir?"
+  },
+  {
+    "id": "D6-A05",
+    "ad": "Vitrindeki son iz",
+    "mekanizma": "Katmanların sırasından son yerleşmeyi çıkarmak; bir nesnenin oluşmasıyla bulunduğu yere konmasını ayrı olaylar olarak düşünmek.",
+    "soru": "Bir atölye sahibi şu sırayı anlatıyor: 'Hırsız önce vitrini kırdı. İçeri girince yerdeki boya kutusunu devirdi. Boyaya basıp çıktı. Sonra kimse cam parçalarını yerinden oynatmadı.' Zemindeki boyalı ayak izleri, birkaç iri cam parçasının altında da kesintisiz devam ediyor. Camlar kaldırıldığında onların altına denk gelen izlerin de kuru boya olduğu görülüyor; camların alt yüzleri temiz. İncelemeci, anlatılan sırada bir eksik bulunduğunu söylüyor. Bu bulgu neyi gösterir; vitrinin mutlaka en son kırıldığını söyler mi?"
+  },
+  {
+    "id": "D6-A08",
+    "ad": "İç taraftaki parmak izi",
+    "mekanizma": "Bir izin taşıyıcısının yönünü değiştirmek; izin bugünkü konumunu, oluştuğu andaki yön ve mekânla karıştırmamak.",
+    "soru": "Bir dükkânda gece hırsızlık oluyor. Kapının camındaki parmak izi, önceki gün gelen bir kuryeye ait çıkıyor. Kurye 'Dükkâna hiç girmedim, dışarıdan cama vurup görevliyi çağırdım' diyor. İzin bugün iç yüzde bulunması ona karşı kanıt sayılıyor. Oysa kapının iki fotoğrafında bir tuhaflık var: dün ve bugün dışarıdan çekilen, ters çevrilmemiş fotoğraflarda aynı camın üst ortasındaki küçük oyuk hep üstte; alt köşedeki belirgin çatlak ise sağdan sola geçmiş. Çerçeve değişmemiş. Bu ayrıntılar kuryenin açıklamasını nasıl mümkün kılar? Onu kesin aklar mı?"
+  },
+  {
+    "id": "D6-B03",
+    "ad": "Geciken müşterinin rahatlığı",
+    "mekanizma": "Sosyal yükümlülük gibi algılanan davranışın bir fiyat ilan edilince satın alınabilir hizmet gibi yorumlanması.",
+    "soru": "Bir kostüm atölyesinde müşterilerin kiraladıkları giysileri akşam kapanmadan geri getirmeleri gerekiyor. Terzi gecikenleri beklemekten bıkınca küçük ama gerçekten tahsil edilen bir gecikme bedeli ilan ediyor. Sonraki haftalarda gecikenler azalmak yerine artıyor. Üstelik önce mahcup olan bazı müşteriler artık giysiyi ertesi gün getirip bedeli rahatça ödüyor. Çalışma saatleri, ulaşım ve müşteri kitlesi değişmediğine göre, bu bedel davranışı nasıl ters yönde etkilemiş olabilir?"
+  },
+  {
+    "id": "D6-B05",
+    "ad": "Üç kişinin istemediği bina",
+    "mekanizma": "Tercihleri veya sonuçları toplamanın dağınık özel kanıtları toplamanın yerini tutmaması; fikir birliğinin eksik ortak bilgi saklayabilmesi.",
+    "soru": "Mahalle kütüphanesinin taşınması düşünülen bir bina için eski raporda üç engel vardı: akan çatı, kullanılamayan elektrik hattı ve eksik kullanım izni. Son haftalarda bu konularla ilgili yeni yazılar, iş bölümüne göre üç gönüllüye ayrı ayrı gelmişti. Toplantıda başkan yalnızca 'Taşınalım mı?' diye sordu; üçü de içtenlikle hayır dedi. Başkan bu oy birliğini yeterli bulmadı. Kimseyi binaya yeniden göndermeden, yalnız ellerindeki yazıları masaya koymalarını istedi. Ardından aynı üç kişi içtenlikle evet dedi. Hiçbir yazının yanlış olmadığı bir açıklama kurabilir misin?"
+  },
+  {
+    "id": "D6-D01",
+    "ad": "Onarılmayan toplar",
+    "mekanizma": "Rakibin doğru teşhisini, nesne sonradan değiştiğinde eski bilgiyi sürdürmesine yol açacak biçimde kullanmak.",
+    "soru": "Bir ordunun sınırdaki topları aslında tahta maketler. Başlangıçta uzaktan gerçek sanılıyorlar; sonra brandaları yırtılınca düşman gözcüleri maket olduklarını fark ediyor. Komutan bunu öğrenince örtüleri onarmayı yasaklıyor. Birkaç gece sonra ise aynı mevzilere gizli bir sevkiyat yaptırıyor. Düşmanın maketleri tanımış olması komutanın bundan sonraki planına nasıl yarayabilir?"
+  },
+  {
+    "id": "D6-B04",
+    "ad": "Atın yeni sınavı",
+    "mekanizma": "Sınayıcının bildiği cevabın farkında olmadan davranışsal yan kanala sızması; bilgi sahibini körleyerek açıklamayı sınamak.",
+    "soru": "Bir atın, önüne konan yazılı sözcüklerden söyleneni seçebildiği gösteriliyor. Sahibinin gizli işaret verdiğinden kuşkulanan araştırmacılar onu dışarı çıkarıyor; at yabancılarla da başarılı oluyor. Sonra aynı görevi yeni sınayıcılarla tekrarlıyorlar. At sözcükleri yine açıkça görüyor, fakat ona komut veren yeni kişi levhaların yalnız arkalarını görüyor; doğru sözcüğün nereye konduğunu bilenler de atın görüş alanının dışında kalıyor. Bu kez başarı çöküyor. Sahibiyle hiçbir sınayıcı bilinçli hile yapmadıysa, at ilk denemelerde neyi okuyor olabilir?"
+  },
+  {
+    "id": "D6-C01",
+    "ad": "Aynı dosyadaki iki imza",
+    "mekanizma": "Yetkili onayı başvuru kimliğine bağlayıp onaylanan somut sürümü sabitlememek; kontrol edilen nesne ile son kullanılan nesneyi ayırmak.",
+    "soru": "Bir sergi için hem bütçe hem güvenlik onayı gerekiyor. Başvuran, çizimleri ve harcama listesini aynı dosyayla iki memura sırayla götürüyor. Her memur kendi alanını kontrol edip ayrı onay yaprağını imzalıyor; başvuru dosyası arada sahibine geri veriliyor. İmzalar gerçek. İki memur da önündeki dosyayı doğru değerlendirmiş, kendi görevini atlamamış. Buna rağmen son dosyada bütçe sınırı aşılmış ve güvenlik şartı da bozulmuş. Sahte imza, yanlış hesap veya dikkatsiz memur olmadan bu nasıl mümkün olabilir?"
+  },
+  {
+    "id": "D6-C03",
+    "ad": "Olmazsa para kazanacaklar",
+    "mekanizma": "Başarısız ortak girişimde yer alan kişiyi ödüllendirerek, başarısızlık beklentisini katılmamanın gerekçesi olmaktan çıkarmak.",
+    "soru": "Bir çarşıdaki dükkânlar ortak bir sundurma istiyor. İşin başlaması için bütün dükkânların imza atması gerekiyor. Her dükkân sahibi, sundurmanın kendisine sağladığı yararı kendi payından değerli buluyor; yine de 'Ötekiler yanaşmazsa uğraştığımla kalırım' diyerek bekliyorlar. Katılmanın, payını emanetçiye yatırmak dışında ayrıca bir masrafı veya işi yok. Yüklenici yeni teklifini güvenilir bir emanetçiye yatırdığı parayla güvenceye alıyor: Herkes katılırsa herkes kendi payını ödeyecek, sundurma yapılacak. Biri bile katılmazsa, katılanların yatırdığı para bütünüyle geri verilecek; ayrıca yalnız katılanlar yükleniciden küçük bir ek ödeme alacak. Yüklenici neden projenin başarısızlığına ödül koyuyor? Bu, herkesi başarısızlığı beklemeye teşvik etmez mi?"
+  },
+  {
+    "id": "D6-C04",
+    "ad": "Dışarıda kalan ressam",
+    "mekanizma": "Bir adet geçerli başlangıç nesnesiyle ardışık değiştirme zinciri kurmak; türü doğrulayıp tekil nesnenin giriş-çıkış eşleşmesini izlememek.",
+    "soru": "Bir resim atölyesine çocuklar gün boyunca tek tek giriyor. Her çocuğa girişte atölye mührünü taşıyan bir boş kâğıt veriliyor; yaptığı resmi çıkarken görevliye bırakması gerekiyor. Kâğıtlarda çocuğa özel numara yok ve görevli yalnız mührü kontrol ediyor. Çocuklar içeride yalnız; dışarıdan kimse girip onların yerine resim yapamıyor. Buna rağmen bir ressam, çocuklarla önceden anlaşarak bir dizi resmi kendi elinden çıkmış olarak teslim ettirebiliyor. Ressamın başlangıçta elinde yalnız bir tane kullanılmamış resmî kâğıt var; yeni resmî kâğıt çalamıyor veya mühür uyduramıyor. Çocukların gelişleri arasında onun bir resim yapmasına yetecek zaman bulunuyor. Elindeki tek kâğıt bu düzeni nasıl sürdürebilir?"
+  },
+  {
+    "id": "D6-C05",
+    "ad": "Cevabını bilmediği soru",
+    "mekanizma": "Cevabı bilinen kontrol görevi ile cevabı bilinmeyen üretim görevini aynı pakette sunmak; birini giriş denetimi, diğerini yeni bilgi edinme için kullanmak.",
+    "soru": "Bir arşivci, silinmiş yazıları okuyabilen gönüllüler arıyor. Gelenlere ikişer sözcük gösteriyor; ikilideki sözcüklerden birini kendisi de henüz okuyamıyor. Buna rağmen gelişigüzel cevapların bir bölümünü ayıklayabiliyor. Sonra aynı okunamamış sözcüğü, birbirinden habersiz başka gönüllülere farklı ikililer içinde yeniden gösteriyor. Arşivci bütün cevapları baştan bilmiyorsa hem gönüllüleri sınayıp hem yeni sözcükleri nasıl çözmeye çalışıyor olabilir?"
+  },
+  {
+    "id": "D6-A06",
+    "ad": "Zarfın geçirdiği kaza",
+    "mekanizma": "Ortak baskının üst üste gelen taşıyıcıları aynı anda işaretlemesinden işlem sırası çıkarmak; bir ayrıntıdaki yanlış tarih ile bütün nesnenin sahteliğini ayırmak.",
+    "soru": "Bir koleksiyoncuya gelen eski zarf, posta damgasının bulunduğu köşeden yırtılmış ve saydam bantla onarılmış. Satıcı 'Posta damgası vurulduktan sonra taşıma sırasında yırtılmış; bu bant o hasarı kapatıyor' diyor. Yakından bakılınca damganın çizgilerinin hem kâğıtta hem bandın üst yüzünde aynı baskının devamı olarak bulunduğu görülüyor. Damganın sonradan elle tamamlanmadığı da biliniyor. Satıcının anlattığında hangi zaman sırası uyuşmuyor? Bu durum zarfın sahte olduğunu da kanıtlar mı?"
+  },
+  {
+    "id": "D6-A07",
+    "ad": "Sökülen döşeme",
+    "mekanizma": "Çöp veya taşıyıcı sanılan nesnenin içinde yıllar boyunca birikmiş değerli malzemeyi hedeflemek; temizlik ile değer arasındaki beklenen ilişkiyi ters çevirmek.",
+    "soru": "Yıllardır altın takı üretilen eski bir atölye kapanıyor. Makineler ve eldeki bütün takılar satıldıktan sonra bir alıcı, eskimiş ahşap döşemeyi söküp götürmek için para teklif ediyor. Tahtaları mobilya yapmak veya antika diye satmak istemiyor; sağlam kalmalarına da önem vermiyor. Fakat sökümden önce araların süpürülmesine, yıkanmasına ve çıkan pisliğin atılmasına karşı çıkıyor. Hurdacıya benzeyen bu alıcının asıl satın aldığı ne olabilir?"
+  },
+  {
+    "id": "D6-B02",
+    "ad": "İsteyen çıkmayan yolculuk",
+    "mekanizma": "Bireysel isteksizlikle toplu rızanın bir arada bulunması; başkalarının tercihine ilişkin karşılıklı yanlış varsayımlar.",
+    "soru": "Bir aile kavurucu bir günde evde otururken baba, uzaktaki sahil kasabasına gitmeyi öneriyor. Kızı, 'Sizin için uygunsa ben gelirim' diyor. Eşi, 'Yolda sorun çıkarmam' diye cevap veriyor. Oğlu da arabayı hazırlıyor. Gidip dönüyorlar; yolculuk kötü geçiyor. Akşam ayrı ayrı konuşulunca hiçbirinin aslında yola çıkmak istemediği anlaşılıyor; baba da buna dahil. Karar sırasında kimse kendi isteği hakkında yalan söylemediğine göre, bu yolculuğu nasıl birlikte seçmiş olabilirler?"
+  },
+  {
+    "id": "D6-B08",
+    "ad": "Buluşunu herkese dağıtan atölye",
+    "mekanizma": "Bilgiyi herkese açarak, sonradan onu tek kişinin dışlayıcı hakkına dönüştürme imkânını sınırlamak.",
+    "soru": "Küçük bir atölye, üretiminde işine yarayan yeni bir yöntemi ayrıntılı çizimleriyle yayımlıyor. Rakipler de metni ücretsiz alabiliyor. Atölye yöntemini satmıyor, bundan bir tanıtım kampanyası da yapmıyor. Yine de ustabaşı, 'Bundan sonra bu işi sürdürebilmek için daha rahatım' diyor. Öykünün geçtiği düzende, önceden yeterince açık biçimde yayımlanmış bir yöntem sonradan yeni buluş diye bir kişinin tekeline verilemiyor. Atölye kendi avantajını neden açığa çıkarmış olabilir?"
+  },
+  {
+    "id": "D6-C02",
+    "ad": "Çöpe giden boş sayfalar",
+    "mekanizma": "Bir aramayı zorlaştırırken yalnız seçenek sayısını değil, kolayca elenemeyen seçenek sayısını artırmak.",
+    "soru": "Bir atölye sahibi gizli fiyat teklifini, kâğıdı uzun şeritlere ayıran eski makineden geçiriyor. Şeritlerin yeniden yan yana konabileceğini bildiği için aynı renkte ve aynı boyda bir tomar boş kâğıdı da kesip aralarına karıştırıyor. Yardımcısı boş kâğıtları geri alıyor: 'Bunlar düşündüğün kadar işe yaramaz. Fazladan kâğıt kullanacaksak üzerlerine de yazı basmalıyız.' Neden? Yazılı kâğıtlarla neyi zorlaştırmaya çalışıyor olabilir?"
+  },
+  {
+    "id": "D6-C06",
+    "ad": "Sırasını bozmadan öne geçen adam",
+    "mekanizma": "Nesnenin listedeki yerini değiştirmek yerine, o nesneye sahip olan kişiyi değiştirmek.",
+    "soru": "Bir tamirhanede işler geliş sırasına göre yapılıyor. Sıra, müşteriye değil bırakılmış bisiklete ait: bisiklet satılırsa yeni sahibi aynı tamir fişiyle işi teslim alabiliyor. Bora'nın bisikletinin önünde pek çok iş var. Bora usta ile konuşmuyor, hiçbir fişi değiştirmiyor ve hiçbir bisikletin listedeki yeri oynamıyor. Yine de akşama, kendisinden önce bırakılmış bisikletlerden birini kendi bisikleti olarak alıp gidebiliyor. Nasıl?"
+  },
+  {
+    "id": "D6-C07",
+    "ad": "Şekere bakıp gösteriyi durduran müdür",
+    "mekanizma": "Doğrudan gözlenmesi pahalı bir sürecin özenini, içine konmuş ucuz ve görünür bir kontrol maddesiyle sınamak.",
+    "soru": "Gezici bir gösterinin sahnesi ağır donanımla kuruluyor. Teknik şartların bulunduğu uzun sözleşmenin ortasında, kulisteki şekerlerin belli bir renginin ayrılması da istenmiş. Gösteri müdürü gelir gelmez önce şeker kâsesine bakıyor. Yanlış rengi bulunca şekeri çöpe atıp geçmek yerine sahnenin ayrıntılı yeniden incelenmesini istiyor. Şekerler tehlikeli olmadığına göre neden?"
+  },
+  {
+    "id": "D6-C08",
+    "ad": "Saatin gösterdiği kanıt",
+    "mekanizma": "Taze tepkiyle erişimi doğrulamak; erişim, sahiplik ve işlem yetkisini birbirine karıştırmamak.",
+    "soru": "Bir koleksiyoner, uzakta satılan tek ve ayırt edilebilir bir masa saatinin fotoğraflarından kuşkulanıyor. Satıcıyla görüntülü bağlantı kurup o anda seçtiği saati söyleyerek ibreleri oraya getirmesini istiyor. Satıcı kamerayı kesmeden, gerçekten o saatin ibrelerini istenen yere getiriyor; görüntüde sahtecilik olmadığı da kabul ediliyor. Koleksiyoner 'Artık saatin ona ait olduğunu biliyorum' diyor. Arkadaşı, yapılan denemenin daha dar bir şeyi gösterdiğini söylüyor. Ne doğrulandı, hangi sonuç hâlâ çıkmıyor?"
+  },
+  {
+    "id": "D5-H20",
+    "ad": "Bulmaca çözmeyen kazananlar",
+    "mekanizma": "Güvenlik görevlerini farklı adlara bölmenin, bu adların arkasındaki kontrol aynıysa ayrılık yaratmaması.",
+    "soru": "Bir ajans aynı ödüllü bulmacayı birçok gazeteye satıyor. Hile olmasın diye cevapları gazetelere vermiyor; her gazetenin bildirdiği bir bankaya kapalı olarak yolluyor. Banka yarışma bitene kadar cevabı saklayacak. Bir grup insan farklı şehirlerdeki yarışmaları sürekli kazanıyor. Ne ajansın bir çalışanını satın almışlar ne de gerçek bir bankanın kasasına girmişler. Buna rağmen cevaplar kendilerine, ajansın olağan gönderme düzeniyle ulaşmış. Bunu nasıl sağlamış olabilirler?"
+  },
+  {
+    "id": "D5-S15",
+    "ad": "Dinlenen hatta gizli anlaşma",
+    "mekanizma": "Farklı özel bilgilerin kesişiminden, tamamı açık iletişim içinde ortak gizli yönelim oluşturma.",
+    "soru": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Dinleyenlerin komiserlerin özel kanıtları veya listeleri hakkında ek bilgisi yok. Komiserlerin önceden ortak şifresi yok; telefondaki bütün yöntem ve sözler dinleniyor. Listeleri farklı olduğunda ikisi de ortak tek kişiyi öğrenirken, dinleyenlerin en az iki kişi arasında kararsız kalmasını sağlayabilirler mi? Listeler aynıysa mevcut bilgiyle kişiyi ayıramayacaklarını fark edip durmaları yeterli."
+  },
+  {
+    "id": "D5-S19",
+    "ad": "Plaket istemeyen bağışçı",
+    "mekanizma": "İddiayı doğrulayacak bağımsız görünüşlü kaynak üzerinde önceden etkide bulunmak; güveni nesneden onu destekleyen kayıtlar ağına taşımak.",
+    "soru": "Bir resim tüccarı, pek ilgi görmeyen bir müze arşivine cömertçe yardım ediyor. Karşılığında ne sergi salonu ne de adının yazıldığı bir plaket istiyor; eski sergi kataloglarıyla çalışabilmek onu daha çok ilgilendiriyor. Bir süre sonra piyasaya, yıllardır görülmeyen ressamların bilinmeyen tabloları çıkıyor. Kuşkulanan alıcılar tüccarın sözüne güvenmiyor; müze arşivine gidip kataloglarda resimlerin eski fotoğraflarını buluyorlar ve rahatlıyorlar. Bu tüccar arşive neden bu kadar meraklı olabilir?"
+  },
+  {
+    "id": "D5-S20",
+    "ad": "Haritadaki yalanın gerçek adresi",
+    "mekanizma": "Kopyayı ele vermesi için yayımlanan sahte bilginin, insanların davranışı yoluyla doğrulanabilir gerçeğe dönüşmesi; kaynak ile dünyanın geri beslemesi.",
+    "soru": "Bir haritacı, rakiplerinin kopyasını yakalamak için boş bir yol kavşağına uydurma bir yer adı yazıyor: 'Kırlangıç Hanı'. Yıllar sonra aynı ad rakibinin haritasında beliriyor. Haritacı bunun açık bir kopya kanıtı olduğunu söylüyor. Rakibi ise gerçekten o kavşağa gidildiğinde çekilmiş bir han fotoğrafı ve işletme sahibinin verdiği adresi gösteriyor. Fotoğraf gerçek; işletme sahibi de bu tartışmaya karışmak istemiyor. Rakibin ilk haritadan doğrudan kopya çekmemiş olabileceği tutarlı bir açıklama bulabilir misin?"
+  },
+  {
+    "id": "D5-H05",
+    "ad": "Oteldeki tek ayak sesi",
+    "mekanizma": "İki grubun karşılıklı kimlik varsayımından yararlanarak aralarında görünmez kalmak.",
+    "soru": "Eski bir otelde özel yemek veriliyor. Konuklar da garsonlar da siyah takım elbise ve beyaz gömlek giyiyor. Vestiyer görevlisi, salonla personel bölümü arasındaki koridoru göremiyor; fakat aynı gıcırdayan ayakkabıyı tekrar tekrar duyuyor. Adımlar salona yaklaşırken hızlanıyor, personel bölümüne yaklaşırken ağırlaşıyor. Gece gümüş servis takımı kayboluyor. Garsonlar aralarında yabancı personel görmediklerini, konuklar da davetsiz bir misafir fark etmediklerini söylüyor. Bir hırsız kıyafet değiştirmeden iki grubun arasında nasıl dolaşmış olabilir?"
+  },
+  {
+    "id": "D5-S17",
+    "ad": "Sahtekârlığını kanıtlamaya çalışan ressam",
+    "mekanizma": "Bir iddianın hem daha küçük bir yanlışı kabul ettirmesi hem daha büyük bir suçlamanın gerekli koşulunu çürütmesi.",
+    "soru": "Bir savaşın ardından bir sanat taciri tutuklanıyor. Sattığı bir tablonun, ülkenin kayıp başyapıtlarından biri olduğu düşünülüyor; üstelik tablo işgal ordusunun bir yöneticisine gitmiş. Tacir, kendisini savunurken resmi değerinden düşürmeye çalışıyor: 'Büyük ustanın değil, benim elimden çıktı.' Uzmanlar itiraz edince gözetim altında aynı üslupta yeni bir resim yapmayı öneriyor. Neden kendisinin sahtekâr olduğunu kabul ettirmek için bu kadar uğraşıyor?"
+  },
+  {
+    "id": "D5-H21",
+    "ad": "Yazarın el yazısı",
+    "mekanizma": "Gerçek metni bağlamından koparıp sahte anlam üretmek; tek değişikliği benzer zararsız değişikliklerin içine gizlemek.",
+    "soru": "Bir iş yerinde para kayboluyor. Bir yazarın el yazısıyla 'Parayı kasadan ben aldım' yazan bir kâğıt bulunuyor; yazar o kelimeleri gerçekten kendisinin yazdığını kabul ediyor ama hırsızlığı reddediyor. Kâğıdın üstünden dar bir şerit kesilmiş. Aynı masadaki boş kâğıtların da üstleri aynı biçimde kesilmiş; kesik şeritler çöpte, fakat yazılı yaprağa ait şerit eksik. Birisi yalnız tek yaprağı değiştirmek istediyse neden bütün boş yaprakları da kesmiş olabilir?"
+  },
+  {
+    "id": "D5-S02",
+    "ad": "Oy hakkı olmayan sekreter",
+    "mekanizma": "Çoğunluk tercihlerinde döngü; oyu değil gündemi kontrol etmek.",
+    "soru": "Üç mahalle temsilcisi yeni kültür merkezini seçiyor: eski okul, han ya da istasyon. Ayla okulu hana, hanı istasyona tercih ediyor. Bora hanı istasyona, istasyonu okula tercih ediyor. Cem istasyonu okula, okulu hana tercih ediyor. Karar iki oylamada çıkacak: önce iki bina yarışacak, kazanan üçüncü binayla karşılaşacak. Herkes her oylamada gerçekten daha çok istediği binaya oy verecek. Sekreterin oy hakkı yok; yalnız ilk eşleşmeyi seçebiliyor. Sekreter, bu üç binadan istediği herhangi birini kazandırabilir mi?"
+  },
+  {
+    "id": "D5-S03",
+    "ad": "Otelcinin oda planı",
+    "mekanizma": "Bireysel olarak tutarlı tercihlerin birlikte istikrarlı bir eşleşme üretmemesi.",
+    "soru": "Dört arkadaş bir gezide ikişer kişilik iki odaya yerleşecek. Ali oda arkadaşı olarak Bora’yı Cem’den daha çok istiyor. Bora, Cem’i Ali’den; Cem de Ali’yi Bora’dan daha çok istiyor. Üçü de Deniz’i son sıraya koyuyor. Otelci öyle bir paylaşım arıyor ki farklı odalardaki iki kişi mevcut oda arkadaşlarını bırakıp birbirleriyle kalmayı karşılıklı olarak tercih etmesin. Deniz’in tercihlerini öğrenmeden bile böyle bir paylaşım bulunup bulunamayacağını söyleyebilir misin?"
+  },
+  {
+    "id": "D5-H04",
+    "ad": "Hiç yanılmayan yabancı",
+    "mekanizma": "Başarıyı tahminleri seçerek değil, başarısız alıcıları görünmez kılarak üretmek.",
+    "soru": "Derya’ya tanımadığı birinden beş hafta üst üste mesaj geliyor. Her mesaj, ertesi gün oynanacak ve beraberlikle bitmeyecek bir maçın kazananını söylüyor. Beşi de doğru çıkıyor. Mesajlar maçlardan önce okunmuş; sonradan değiştirilmemiş ve maçlar ayarlanmamış. Altıncı hafta yabancı, “Sistemimin çalıştığını gördün; bundan sonrası ücretli” diyor. Yabancı tek bir maçın sonucunu bile önceden bilmeden, Derya gibi bir alıcıya bu kusursuz geçmişi nasıl göstermiş olabilir?"
+  },
+  {
+    "id": "D5-H03",
+    "ad": "Kötü yazılmış kusursuz ilan",
+    "mekanizma": "Görünürdeki kusurun doğru hedefi kendiliğinden seçtiren bir süzgeç olması.",
+    "soru": "Bir dolandırıcı binlerce kişiye aynı bedava mesajı yolluyor. Mesajdaki servet hikâyesi öyle abartılı ki birçok kişi daha ilk satırda silip geçiyor. Arkadaşı, 'Bunu daha inandırıcı yazayım; sana çok daha fazla kişi döner' diyor. Dolandırıcı kabul etmiyor. Çünkü cevap veren herkesle günlerce tek tek uğraşması gerekiyor; şüphelenip son anda vazgeçenler ona hiç para kazandırmıyor. Mesajını daha iyi yazdırmamak nasıl bilinçli bir tercih olabilir?"
+  },
+  {
+    "id": "D5-S16",
+    "ad": "Matbaacının yeni müşterisi",
+    "mekanizma": "Yok edilmek istenen ürünün satın alınmasının, aynı ürünün yeniden üretimini finanse etmesi; stok ile üretim kapasitesinin farklı olması.",
+    "soru": "Bir kent yöneticisi, hoşlanmadığı bir kitabın bulunabilen bütün nüshalarını satın alıp meydanda yaktıracağını ilan ediyor. Kitabın matbaacısı haberi alınca kitapları saklamak yerine depodaki sandıkları alıcıya ulaştırıyor. Yakma törenine de üzülerek bakmıyor: masasına dönüp metindeki hataları düzeltmeye başlıyor. Matbaacı kitabından vazgeçmediğine göre bu davranışı nasıl açıklarsın?"
+  },
+  {
+    "id": "D5-H18",
+    "ad": "Ustanın gösterisi",
+    "mekanizma": "Rekor ve şöhret gibi görünen eylemi, engellenen kişisel haberleşmenin dolaylı aracı olarak kullanmak.",
+    "soru": "Savaş yüzünden memleketine dönemeyen bir satranç ustası, normal turnuvalarda da başarı kazanabilecekken kendini çok daha yorucu bir işe zorluyor: tahtalara bakmadan çok sayıda kişiyle aynı anda oynuyor. Gösteriden sonra para ve kupa konuşmak yerine, haberin hangi ülkelerin gazetelerine ulaşacağını soruyor; özellikle doğduğu ülkenin adını tekrar ediyor. O ülkeye gönderdiği mektupların ulaşıp ulaşmadığını bile bilmiyor. Bu olağanüstü gösteriyi, satranç dışındaki hangi amaçla yapmış olabilir?"
+  },
+  {
+    "id": "D5-H19",
+    "ad": "İki kusursuz kılık",
+    "mekanizma": "Karşılıklı sahte kimliklerin hatalı eşleştirmeyi doğru fail kümesine dönüştürmesi.",
+    "soru": "Birbirinden nefret eden iki hırsız aynı müzeyi, birbirinden habersiz iki ayrı gecede soyuyor. İkisi de tanınmamak için kusursuz bir kılığa bürünüyor. Güvenlik kameraları ikisini de çekiyor. Polis kılıkların sahte olduğunu fark etmiyor; görüntülerdeki yüzlerin sahiplerini gözaltına alınca gerçekten iki hırsızı da yakalamış oluyor. İki kılık da polisi yanıltmışsa, polis nasıl yine doğru iki kişiye ulaşmış olabilir?"
+  },
+  {
+    "id": "D5-H01",
+    "ad": "Korsan nüshanın iki izi",
+    "mekanizma": "Melez belgeden kaynakları saptama; belge kökeni ile insan failini birbirinden ayırma.",
+    "soru": "Bir romancı kitabının üç nüshasını üç yardımcısına veriyor. A’nın nüshasında gemi Güneş, kahraman Meral; B’ninkinde gemi Güneş, kahraman Selin; C’ninkinde gemi Yıldız, kahraman Meral adını taşıyor. Korsan baskıda gemi Yıldız, kahraman Selin. Korsan baskıyı hazırlayanların bu iki adı ellerine geçen nüshalardan değiştirmeden seçip kopyaladıkları biliniyor. Romancı, “B ile C birlikte sızdırmış; ikisinin de ihaneti kanıtlandı” diyor. Gerçekte kanıtladığı şey ne?"
+  },
+  {
+    "id": "D5-H02",
+    "ad": "Açılmayan teklif",
+    "mekanizma": "Görünen belge yerine yazma eyleminin bıraktığı ikinci fiziksel kaydı okumak.",
+    "soru": "Küçük bir marangoz atölyesi, yapacağı iş için fiyatını bir bloknotun üst yaprağına tükenmez kalemle yazıyor. Usta yaprağı koparıp zarfa koyuyor, kapatıyor ve cebine alıyor. Rakip atölyenin sahibi de odada; yazarken masanın öbür tarafında bekliyor, ne yazıyı görüyor ne zarfı eline alıyor. Usta çıkınca rakibi, masada bırakılan bloknottan boş bir yaprak koparıp götürüyor. Ertesi gün rakibi tam o fiyatın biraz altında teklif veriyor. Kapalı zarf açılmadığına göre fiyatı nasıl öğrenmiş olabilir?"
+  },
+  {
+    "id": "D5-H06",
+    "ad": "Boş sayfadaki tehdit",
+    "mekanizma": "İz ile nedenini karıştırma; soruşturmanın kendisinin ürettiği delil bulaşmasını fark etme.",
+    "soru": "Bir atölyeye gelen tehdit notu inceleniyor. İlk polis, usta ile konuşurken tutanağının altına masadaki sipariş bloknotunu koyuyor; tehdidin cümlesini tutanağa aynen geçirip kâğıdını alıyor. Daha sonra başka bir polis, bloknotun boş yaprağında aynı cümlenin kalem baskısıyla oluşmuş izlerini buluyor. “Asıl tehdit notu bu masada yazılmış” diyor. Bu iz neden sandığı sonucu kanıtlamıyor?"
+  },
+  {
+    "id": "D5-H07",
+    "ad": "Ucuz tokmak",
+    "mekanizma": "Ödemeyi kendi teklifinden ayırarak dürüst kişisel sınırı iyi bir stratejiye dönüştürme.",
+    "soru": "Bir saat koleksiyoncusu kapalı teklif topluyor. En yüksek teklifi veren saati alacak ama kendi yazdığı tutarı değil, ikinci en yüksek teklifi ödeyecek. Ece saati belli bir tutardan fazlaya istemiyor; yalnız kendi kazancını düşünüyor, başkasının zarar etmesinden hoşlanmak gibi başka amacı yok. Arkadaşı, 'Ödeyeceğin tutarı sen belirlemiyorsun; çok yüksek yaz, kesin kazan' diyor. Ece bu öğüdün neden tehlikeli olduğunu açıklayıp kendi sınırını yazıyor. Hangi olasılığı görüyor?"
+  },
+  {
+    "id": "D5-H08",
+    "ad": "Fiyatı sen koy",
+    "mekanizma": "Fiyat belirleme ile işlem yönünü seçme yetkilerini ayırma.",
+    "soru": "İki kardeş ortak bir atölyeyi ayıracak. İkisi de öbürünün payını ucuza kapatmak istiyor; dışarıdan değer biçen kimseyi kabul etmiyorlar. Arabulucu kardeşlerden birine, 'Ötekinin yarım payına bir fiyat koy; fakat sen fiyatı söyleyince o kişi ya kendi yarısını sana o fiyattan satacak ya da senin yarını aynı fiyattan alacak' diyor. Bu düzen, fiyatı koyanın işi neden zorlaştırır?"
+  },
+  {
+    "id": "D5-H09",
+    "ad": "Yarısı sende, yarısı bende",
+    "mekanizma": "Doğal kırık yüzeyiyle eşleşen iki parçalı kayıt.",
+    "soru": "Okuma yazma bilmeyen bir hancı ve müşterisi borcu ayrı ayrı çiziklerle kaydediyor ama her ödeme günü tartışıyorlar. İkisi de öbürünün gizlice yeni çizik ekleyebileceğini söylüyor. Güvendikleri bir şahit de yok. Bir tahta parçasıyla, tek kişinin sonradan yaptığı değişikliği öteki fark etsin diye nasıl ortak kayıt tutabilirler?"
+  },
+  {
+    "id": "D5-H10",
+    "ad": "Kimsenin görmediği görevli",
+    "mekanizma": "Beklenen hizmet rolünün dikkat filtresinden düşmesi.",
+    "soru": "Bir adamın atölyesi gözleniyor. Kapının karşısındaki esnaf, kapıcı ve kaldırımdaki işçi, aranan uzun boylu yabancının içeri girmediğini söylüyor. Yine de adam kayboluyor. O saatlerde kapıdan çıkan posta görevlisi ağır çantasını taşırken üçünün de önünden geçmiş. Tanıklar yalan söylemiyorsa aranan kişiyi nasıl gözden kaçırmış olabilirler?"
+  },
+  {
+    "id": "D5-H11",
+    "ad": "Saklanmayan mektup",
+    "mekanizma": "Arama yönteminin kendi kör noktasını kullanmak.",
+    "soru": "Bir şantajcının evindeki bütün gizli bölmeler, kitap içleri ve çekmeceler aranıyor ama çaldığı mektup bulunamıyor. Mektubu gerektiğinde hemen gösterebildiği biliniyor. Daha sonra bir ziyaretçi, kapının yanındaki açık mektuplukta buruşturulmuş sıradan bir zarf görüyor ve aranan şeyin orada olabileceğini düşünüyor. Neden en görünür yer en iyi saklanma yeri olmuş olabilir?"
+  },
+  {
+    "id": "D5-H12",
+    "ad": "Duyulmayan saat",
+    "mekanizma": "Birden fazla bağımsız ayrıntının birlikte tekrarlanmasından kayıt döngüsünü çıkarmak.",
+    "soru": "Bir genç odasında her akşam piyano çalıştığını söylüyor. Annesi kapıyı açmıyor ama koridordan bir saat boyunca müzik duyuyor. Üç akşam sonra annesi aynı yerde aynı öksürüğü, hemen ardından aynı yanlış notayı ve dışarıdan gelen aynı kornayı duyduğunu fark ediyor. Bu sesler oğlunun çalıştığını neden artık güvenilir biçimde göstermiyor?"
+  },
+  {
+    "id": "D5-H13",
+    "ad": "Yanlış odayı çalan adam",
+    "mekanizma": "Popüler dedektif çıkarımındaki zorunlu olmayan davranış varsayımını açığa çıkarmak.",
+    "soru": "Tek kişilik bir otelde bir yabancı kapıyı çalıp içerideki kadına, 'Kusura bakmayın, kendi odam sandım' diyor. Kadın adam gidince güvenliği arıyor. Kapıyı çalması onun hırsız olduğunu kanıtlar mı?"
+  },
+  {
+    "id": "D5-H14",
+    "ad": "Doğru çalışan fırın",
+    "mekanizma": "Eski duruma geri döndürülebilen izin geçmişi kesinleştirememesi.",
+    "soru": "Bir genç, ödevini gönderememesini evde iki saat elektrik kesilmesine bağlıyor. Annesi eve dönünce elektrik kesilince sıfırlanan fırının saatini doğru buluyor ve, 'Kesinti olmadı' diyor. Saatin doğru olması kesintinin olmadığını kanıtlar mı?"
+  },
+  {
+    "id": "D5-H15",
+    "ad": "Temiz kalan duvar",
+    "mekanizma": "Zamanla biriken izin bakım işlemiyle sıfırlanabileceğini görmek.",
+    "soru": "Bir koleksiyoncu, yıllardır aynı yerde duran tablosunun dün gece çalındığını söylüyor. Sigortacı duvarda tablo biçiminde açık renkli bir iz görmediği için yalan söylediğini ilan ediyor. Oysa koleksiyoncu gerçekten de doğruyu söylüyor olabilir. Hangi sıradan bakım işlemi sigortacının çıkarımını bozabilir?"
+  },
+  {
+    "id": "D5-H16",
+    "ad": "Sessiz kalan haber",
+    "mekanizma": "Önceden anlaşılmış düzenli güvencenin yokluğunu sinyal olarak kullanmak.",
+    "soru": "Bir gazeteci, ailesine gizli bilgileri açıklamayacağına söz vermiş. Ailesi ona baskı yapılırsa bunu haber vermesinin de yasaklanabileceğini biliyor. Gazeteci her pazar yalnızca doğru olduğu sürece 'Bu hafta bana böyle bir baskı yapılmadı' cümlesini kendi sitesine yazıyor. Bir pazar cümleyi yazmıyor. Hiçbir gizli olayı açıklamadan ailesinin kaygılanmasını nasıl sağlamış oluyor?"
+  },
+  {
+    "id": "D5-S01",
+    "ad": "Gizli bağışçı",
+    "mekanizma": "Gizli ikili paylaşımların halka boyunca birbirini götürmesi; açıklanmayan kimliğin ortak sonuca katılması.",
+    "soru": "Üç arkadaşın yemek hesabı gizlice ödenmiş. Garson, parayı ya masadakilerden yalnız birinin ya da dışarıdaki bir bağışçının verdiğini söylüyor. Arkadaşlar, ödeme içlerinden geldiyse kimin yaptığını öğrenmeden yalnızca 'bizden biri mi, dışarıdan biri mi?' sorusunu cevaplamak istiyor. Masada üç para ve üç menü var. Herkes yönteme dürüstçe uyacak; kimse sonradan diğerleriyle gizli bilgilerini birleştirmeyecek. Nasıl yapabilirler?"
+  },
+  {
+    "id": "D5-S04",
+    "ad": "Kendi fiyatını ödemeyen koleksiyoner",
+    "mekanizma": "Bedeli belirleyen mesaj ile kimin kazanacağını belirleyen mesajı ayırarak doğru beyanı teşvik etmek.",
+    "soru": "Bir koleksiyoner eski bir oyuncağı satıyor. Alıcılar gizlice tek teklif yazacak. En yüksek teklifi veren oyuncağı alacak ama kendi teklifini değil, ikinci en yüksek teklifi ödeyecek. Bir alıcının oyuncak için ödemeyi göze aldığı gerçek bir üst sınır var; başkasının teklifini bilmiyor ve anlaşmalı kimse yok. Teklifini küçültmek ona daha ucuza alma fırsatı verir mi? Yoksa gerçek üst sınırını yazmak neden daha güvenlidir?"
+  },
+  {
+    "id": "D5-S05",
+    "ad": "Satranç bilmeyen aracı",
+    "mekanizma": "Rakiplerin uzmanlığını birbirine karşı kullanmak; eşlenik iki yarışmayı tek yarışmaya indirmek.",
+    "soru": "Taşların nasıl hareket ettiğini bile bilmeyen bir adam, iki satranç ustasıyla ayrı odalarda aynı anda oynuyor. Bir ustaya karşı beyaz, diğerine karşı siyah taşlarla oynuyor. Saat kullanılmıyor; adam odalar arasında gidip gelebiliyor ve hamleleri kaydedebiliyor. Hileli taş, gizli bilgisayar veya dışarıdan yardım yok. Adam iki maçın toplamında en az bir puan alacağını söylüyor: galibiyet bir, beraberlik yarım puan. Bunu satranç öğrenmeden nasıl yapabilir?"
+  },
+  {
+    "id": "D5-S06",
+    "ad": "Son teyit",
+    "mekanizma": "Güvenilmez kanalda sonlu teyitlerin ortak kesinlik üretememesi.",
+    "soru": "İki tiyatro grubu ayrı binalarda aynı anda başlayacak bir gösteri hazırlıyor. Başlangıç saatini yalnız ilk grubun yöneticisi seçmiş. Gruplar haberciyle mesajlaşabiliyor ama herhangi bir mesaj kaybolabilir; gönderen teslim edildiğini göremiyor. Önceden ortak bir başlangıç planları yok. İkisi de, diğer grubun da başlayacağından kesin emin olmadan başlamayacak. 'Mesajını aldım' ve 'Teyidini aldım' mesajlarını ne kadar uzatırlarsa bu kesinliği elde ederler?"
+  },
+  {
+    "id": "D5-S07",
+    "ad": "Herkes duydu, yalnız iki kişi anladı",
+    "mekanizma": "Herkese aynı açıklama yapılırken kişisel başlangıç bilgisinin farklı olması; sonlu geometrik kod.",
+    "soru": "Birden yediye kadar numaralı yedi kart dağıtılıyor. Ada ve Bora üçer, Cem bir kart alıyor. Herkes yalnız kendi kartlarını görüyor. Ada ile Bora herkesin duyduğu açıklamalar yaparak birbirinin bütün kartlarını öğrenmek istiyor. Cem ise kendi kartı dışındaki hiçbir kartın kime ait olduğunu kesin öğrenmemeli. Önceden gizli şifreleri yok; kullanacakları yöntemi Cem de biliyor. Böyle bir konuşma mümkün mü?"
+  },
+  {
+    "id": "D5-S08",
+    "ad": "Kazandıran hamleyi bilmeden kazanılabileceğini bilmek",
+    "mekanizma": "Strateji çalma; çözümü yapıcı olarak bilmeden varlığını göstermek.",
+    "soru": "İki kişi karelere ayrılmış dikdörtgen çikolatadan sırayla parça koparıyor. Seçilen kareyle birlikte onun sağındaki, üstündeki ve sağ üst bölgesindeki bütün kareler alınır. Sol alt kare acıdır; onu almak kaybettirir. Başlangıçta birden fazla kare vardır. İlk oyuncu, kazanacağı ilk hamleyi henüz bulamamış olsa bile doğru oynarsa kazanabileceğinden nasıl emin olabilir?"
+  },
+  {
+    "id": "D5-S09",
+    "ad": "Hediyelerin yalnız uçları",
+    "mekanizma": "Görünürde yerel seçim yaparken başlangıçtaki konum sınıfını bütün oyun boyunca korumak.",
+    "soru": "Bir masada yan yana çift sayıda açık hediye çeki var. Değerleri farklı olabilir ama negatif değildir. İki kardeş sırayla yalnız sol veya sağ uçtaki çeki alabilecek. İlk başlayan, çeklerin dizilişi ne olursa olsun toplam değerin en az yarısını alacağı bir plan kurabilir mi?"
+  },
+  {
+    "id": "D5-S10",
+    "ad": "Geri alınan banknot",
+    "mekanizma": "Ödeme aracı ile serveti ayırmak; borç döngüsünü geçici likiditeyle kapatmak.",
+    "soru": "Bir yolcu, otele girmeden önce sahibine yüz lirasını birkaç dakikalığına ödünç veriyor. Otelci aynı banknotla fırıncıya olan yüz lira borcunu ödüyor. Fırıncı onu terziye borcunu ödemek için veriyor. Terzi de o banknotla otele olan borcunu ödüyor. Yolcu dönüp yüz lirasını geri alıyor. Kasabaya kalıcı para girmediği hâlde üç borç da gerçekten kapanmış olabilir mi?"
+  },
+  {
+    "id": "D5-S11",
+    "ad": "İtiraf etmeyen anket",
+    "mekanizma": "Bireysel cevaba gizli rastgelelik ekleyerek toplu ölçümü korumak.",
+    "soru": "Bir okul kopya çekenlerin genel oranını araştırıyor. Öğrencilerin isimleri görünürken cevapları kaydedilecek; buna rağmen tek bir 'evet' veya 'hayır' cevabı hiçbir öğrencinin kopya çektiğini ya da çekmediğini kanıtlamamalı. Herkes yönteme dürüstçe uyacak. Müdür her öğrenciye iki adil para verip sonuçları gizli tutmasını istiyor. Hem kişileri koruyup hem kalabalık gruptan işe yarar bilgi almak mümkün mü?"
+  },
+  {
+    "id": "D5-S12",
+    "ad": "Asistanın sakladığı beşinci kart",
+    "mekanizma": "Seçimin kendisini bilgi taşıyıcısı yapmak; kullanılabilir mesaj alanını önce daraltmak.",
+    "soru": "Seyirci normal desteden istediği beş kartı seçiyor. Sihirbaz bunları görmüyor. Asistan beş kartı görüyor; birini saklıyor, kalan dördünü sırayla açık veriyor. Sihirbaz hiçbir işaret, konuşma veya gizli cihaz olmadan saklanan kartı söylüyor. Kartlar işaretli değil; tek iletişim dört açık kartın hangileri olduğu ve sırası. Önceden nasıl bir yöntem kararlaştırmış olabilirler?"
+  },
+  {
+    "id": "D5-S13",
+    "ad": "Aç aslanların yemediği koyun",
+    "mekanizma": "Geriye doğru akıl yürütme ve rakibin gelecekteki teşvikini hesaba katma.",
+    "soru": "Bir masal adasında dört aç aslan ve bir koyun var. Bir aslan koyunu yerse kendisi hemen koyuna dönüşecek. Aslanlar önce hayatta kalmak, sonra yemek yemek istiyor; hepsi kusursuz düşünüyor ve diğerlerinin de öyle düşündüğünü biliyor. Koyun yenir mi?"
+  },
+  {
+    "id": "D5-S14",
+    "ad": "Finale kalmak için bıraktığı yarış",
+    "mekanizma": "Kazananın rakip tercihinden yararlanarak seçme hakkını bırakmak ve gücünü korumak.",
+    "soru": "Bir yarışmada Arda, Bora ve Cem kalmış. Son dayanıklılık etabını kazanan, öteki ikisinden birini finaldeki rakibi olarak seçecek. Bu etabı bırakmak yarışmadan tamamen çekilmek değil; bırakan kişi finalist seçilebiliyor. Bora ile Cem finalde birbirleri yerine Arda’yla karşılaşmayı kesin olarak tercih ediyor ve seçimlerini bu tercihe göre yapacaklar. Arda’nın amacı gücünü koruyarak finale kalmak. Daha yorulmamışken etabı bırakıyor. Seyirciler şansını harcadığını düşünüyor. Arda neyi fark etti?"
+  },
+  {
+    "id": "D5-Y01",
+    "ad": "İki çivi, tek düşüş",
+    "mekanizma": "Brunnian bağ / birbirine bağımlı tutunma",
+    "soru": "Bir çerçevecinin müşterisi iki sağlam çiviyi gösteriyor: “Tablo ikisine de bağlı dursun. Fakat hangisini sökersen sök, tablo öteki çivide asılı kalmasın; yere insin.” Tek parça esnek bir ip kullanılacak. Çiviler yerinde kalırken tablo düşmeyecek. İp kesilmeyecek, gevşek bir düğümün kendiliğinden çözülmesine güvenilmeyecek. Çerçeveci ipi nasıl dolayabilir?"
+  },
+  {
+    "id": "D5-Y02",
+    "ad": "Çarpışmalarla bitmeyen köprü",
+    "mekanizma": "Ayırt edilemeyen nesnelerde kimlikleri değiştirerek çarpışmayı silme",
+    "soru": "Bir sergide, tek sıra ilerleyen küçük robotlar dar bir rayın üzerindedir. Hepsi aynı hızla yürür. İki robot karşılaşınca duraksamadan ikisi de geri döner. Rayın ucuna gelen robot kendiliğinden raydan çıkar. Görevli, robotların birbirlerini geri gönderip duracağını, serginin kapanışına yetişemeyeceğini düşünüyor. Rayın bir ucundan öbürüne yürümek bir dakika sürdüğüne göre bütün robotlar bir dakikada raydan çıkmış olur mu?"
+  },
+  {
+    "id": "D5-Y03",
+    "ad": "Arşivde yalnız bir takas",
+    "mekanizma": "Permütasyon döngüsünü tek takasla bölme",
+    "soru": "Bir arşiv oyununda sekiz çalışanın dosyaları 1–8 numaralı sekiz çekmeceye birer tane konmuştur. Dosyalar da 1–8 numaralıdır. Her çalışan tek başına girip en çok dört çekmece açarak kendi dosyasını bulmalıdır; çıktığında her şeyi eski yerine koyar ve kimseye haber vermez. Öncesinde ortak bir plan yapabilirler. Bir yardımcı, oyun başlamadan bütün çekmeceleri görebilir ve yalnızca iki dosyanın yerini değiştirebilir. Yerleşim nasıl olursa olsun, bu tek takas herkesi kurtarabilir mi?"
+  },
+  {
+    "id": "D5-Y04",
+    "ad": "Üç tuşla bütün şifreler",
+    "mekanizma": "Örtüşmeli denemeler / De Bruijn dizisi",
+    "soru": "Bir oyuncak kasanın yalnız 1, 2, 3 tuşları var. Şifre iki haneli. Sistem her basışta yalnız son iki tuşu okuyor; yanlış denemeden sonra sıfırlanmıyor. Şifreyi bilmeden en çok on basışta kasayı nasıl açarsın?"
+  },
+  {
+    "id": "D5-Y05",
+    "ad": "Çitin hangi tarafındasın?",
+    "mekanizma": "Kapalı sınırda iç/dış durumunun geçişlerle değişmesi",
+    "soru": "Bir arkeolog, tepeler yüzünden tamamı görünmeyen uzun bir sınır ipinin yanında çalışıyor. İpin iki ucu birbirine bağlı; tek bir kapalı sınır oluşturuyor ve kendi üzerinden geçmiyor. Arkeolog sınırın içinde mi dışında mı kaldığını bilmiyor. Uzakta, bu sınırın kesinlikle dışında olduğu bilinen kampı görüyor. İpin tamamını dolaşmadan bulunduğu tarafı nasıl anlayabilir?"
+  },
+  {
+    "id": "D5-Y06",
+    "ad": "Kesişmeyen kablolar",
+    "mekanizma": "En iyi düzenin varsayımıyla kesişmeleri giderme / uç değiştirme",
+    "soru": "Bir açık hava sergisinde zemine sabitlenmiş altı lamba ve altı priz var. Her lambaya bir priz bağlanacak, her priz yalnız bir kez kullanılacak. Kablolar yerde dümdüz uzanacak; yerden kaldırılamayacak ve birbirinin üzerinden geçemeyecek. Yerleri yeniden seçmek yasak. Teknik sorumlu, yerleşimi henüz görmeden 'Her durumda bunu yapabiliriz' diyor. Üç bağlantı noktasının aynı doğru üzerinde bulunmadığı biliniyorsa sorumlu haklı mı?"
+  },
+  {
+    "id": "D5-Y07",
+    "ad": "Düğümü çözmeden ayrılmak",
+    "mekanizma": "Kapalı halka sanılan bilekliğin çevresindeki geçiş boşluğu",
+    "soru": "İki kampçı bir ip oyununa katılıyor. Her birinin iki bileğine, tek ipin iki ucundaki gevşek halkalar geçirilmiş. İpler birbirinin arkasından geçtiği için iki kişi birbirine bağlı görünüyor. Elleri halkadan çıkarmak, düğümleri çözmek ve ipi kesmek yasak. İplerde çift kat ipin geçebileceği boşluk var. Kampçılar yine de birbirlerinden ayrılabilir mi?"
+  },
+  {
+    "id": "D5-Y08",
+    "ad": "İpi bırakmadan düğüm",
+    "mekanizma": "İşlem öncesi başlangıç durumunu değiştirmek",
+    "soru": "Masada düz bir ip duruyor. Bir ucunu sağ elinle, öbür ucunu sol elinle tutacaksın. İpi eline aldıktan sonra iki ucunu da bırakmadan ortasına bir basit düğüm atman isteniyor. İpi el değiştirmek de yasak. Başlamadan önce ne yaparsan bu işi başarırsın?"
+  },
+  {
+    "id": "D5-Y09",
+    "ad": "Tamir ettiği zinciri parçalayan kuyumcu",
+    "mekanizma": "Bağlanacak parçalardan birini bağlayıcı malzemeye dönüştürme",
+    "soru": "Bir kuyumcunun önünde dörder değil, üçer halkalık dört küçük zincir parçası var. Müşteri bunların on iki halkalık tek bir kapalı kolye yapılmasını istiyor. Kuyumcu üç halkayı açıp yeniden kapatabilecek kadar işçilik ücreti alıyor. Müşteri, dört parçayı birleştirmek için dört bağlantı gerekeceğini söylüyor. Kuyumcu nasıl yapabilir?"
+  },
+  {
+    "id": "D5-Y10",
+    "ad": "Aşağı inerken ipini geri almak",
+    "mekanizma": "Geçici bağlantıyla kullanılan malzemeyi yeniden geri kazanmak",
+    "soru": "Bir dağcı yüksek bir duvarın üstünde kalmış. Yolun ortasında bir sahanlık ve bir bağlama halkası, en üstte de bir bağlama halkası var. Elindeki ip, duvarın dörtte üçü uzunluğunda. Kesebilir ve düğüm atabilir. İp uçlarında ve düğümlerde harcanan payı bu düşünce oyununda ihmal ediyoruz. Dağcı, ortadaki sahanlığa inip oradan yere nasıl ulaşır?"
+  },
+  {
+    "id": "D5-Y11",
+    "ad": "İki nöbet listesi",
+    "mekanizma": "Döngüleri dönüşümlü iki eşleştirmeye ayırma",
+    "soru": "Bir klinikte sekiz boş nöbet var. Her nöbet için gönüllü tam iki hemşire var; her hemşire de tam iki farklı nöbete gönüllü olmuş. Başhemşire iki ayrı çizelge hazırlamak istiyor. Her çizelgede her nöbete bir kişi yazılacak ve her hemşire tam bir nöbet alacak. Gönüllüler kim olursa olsun, bunu yapabilecek mi?"
+  },
+  {
+    "id": "D5-Y12",
+    "ad": "Topun dönmediği üçgen",
+    "mekanizma": "Sıkı yakınlık tercihinde uzun çevrimi en büyük kenarla bozma",
+    "soru": "Okul bahçesinde öğrenciler yerlerini değiştirmeden bir oyun oynuyor. Topu alan kişi, topu kendisine kimin attığına bakmadan, her seferinde kendisine en yakın öğrenciye atıyor. Bütün öğrenci çiftlerinin uzaklıkları birbirinden farklı. Bir çocuk, topun sonunda üç kişilik bir turda dönüp durduğunu anlatıyor: Ali'den Buse'ye, Buse'den Can'a, Can'dan Ali'ye. Öğretmen bunun olamayacağını söylüyor. Neden?"
+  },
+  {
+    "id": "D5-Y13",
+    "ad": "Çakışmayan iki kaçış koridoru",
+    "mekanizma": "Sınırdaki dönüşümlü uçların düzlemde ayrılması",
+    "soru": "Dikdörtgen biçimindeki bir bodrumun duvarlarında saat yönünde A, B, C, D adlı dört kapı var. Müteahhit, bodrumun sınırları içinde A'yı C'ye, B'yi D'ye bağlayan iki ayrı koridor yaptığını söylüyor. Koridorlar aynı seviyede, birbirine bağlanmıyor, kesişmiyor; biri ötekinin altından veya üstünden de geçmiyor. Bir mimar, çizimi görmeden bu anlatımın yanlış olduğunu söylüyor. Neden?"
+  },
+  {
+    "id": "D5-Y14",
+    "ad": "Dolum makinesinin sahte kaydı",
+    "mekanizma": "Dairesel sıranın dönmeyle korunması",
+    "soru": "Bir dolum makinesinde A, B, C etiketli üç şişe üç yuvalı bir döner tablaya sabitlenmiş. Tablanın hareketi yalnız birer yuvalık sağa veya sola dönüş. Şişeler sökülmezse soldan başlayıp çevre boyunca okunan sıra yalnız tablanın dönüşüyle değişiyor. Usta akşam raporuna, yüzlerce dönüşten sonra başlangıçtaki A-B-C sırasının A-C-B olduğunu yazıyor. Raporun hangi kısmı imkânsız?"
+  },
+  {
+    "id": "D5-Y15",
+    "ad": "Kesilmeyen taş yolu",
+    "mekanizma": "Bütün olası geçitleri tıkamak için gereken örtü sayısı",
+    "soru": "Bir usta, 6'ya 6 küçük kareden oluşan avluyu ikişer kare kaplayan 18 dikdörtgen taşla boşluksuz döşemiş. Belediye, avluyu boydan boya düz bir çizgiyle iki parçaya ayıracak; çizgi yalnız kare sınırlarından geçebilir. Usta, 'Taşları öyle kilitledim ki hangi yatay veya dikey hattı seçersen seç en az bir taşı kesersin' diyor. Bu iddia doğru olabilir mi?"
+  },
+  {
+    "id": "D5-Y16",
+    "ad": "Boş depoyla tam tur",
+    "mekanizma": "Sürecin en düşük noktasını yeni başlangıç seçme",
+    "soru": "Akaryakıt sıkıntısı sırasında bir adanın çevre yolunda tam tur atman gerekiyor. Yol üzerindeki istasyonlarda kalan yakıtların toplamı tam bir tura yetiyor. Depon boş; fakat yolculuğa hangi istasyondan başlayacağını seçebilirsin. Depo bir turluk yakıtı alabiliyor ve tüketim yol boyunca aynı. İstasyonların aralıkları ve yakıt payları nasıl dağılmış olursa olsun bir başlangıç noktası bulabilir misin?"
+  },
+  {
+    "id": "D5-Y17",
+    "ad": "Kopmamış uçların örgüsü",
+    "mekanizma": "Serbest tekil uç yerine ortak bağlantı ucunu geçirme / kapalı uçlu örgü",
+    "soru": "Bir derici, tek parça bir deri şeridin ortasına iki uzun yarık açıyor. Böylece ortası üç şeride ayrılıyor ama her iki uç da tek parça kalıyor. Deriyi kesmeden, uçlardaki bağlantıları sökmeden ve yapıştırma yapmadan ortayı bildiğimiz üçlü saç örgüsü biçimine getiriyor. Serbest uç yoksa bu örgüyü nasıl yapmış olabilir?"
+  },
+  {
+    "id": "D5-Y18",
+    "ad": "Kartpostalın içinden geçmek",
+    "mekanizma": "Alanı büyütmeden sınır uzunluğunu açığa çıkarma",
+    "soru": "Bir çocuk dedesine küçük bir kartpostal ve makas veriyor: “Bu kartpostalda bir delik aç. Sonra o delikten bütün gövdenle geç. Kâğıt tek parça kalacak; kesilmiş parçaları yeniden birleştirmek, yapıştırmak ve yırtmak yok.” Dede kartpostalı büyütmeden bunu nasıl yapabilir?"
+  },
+  {
+    "id": "D5-R01",
+    "ad": "Çatıdaki beş isimsiz kablo",
+    "mekanizma": "İki farklı eşleştirmenin birleşimini izleyerek belirsiz çiftleri sırayla çözme; bilgi uçların tekil özelliğinde değil bağlantı yapısında.",
+    "soru": "Bir elektrikçi çatıda, bodruma kadar inen beş kablonun uçlarını buluyor. Bodrumdaki beş uçla hangilerinin eşleştiği bilinmiyor. Kablolar sağlam, aynı renkte ve duvarın içinde izlenemiyor. Elektrik kapalı. Elektrikçi uçları geçici olarak birbirine bağlayabilir; elindeki test cihazı, aynı yerdeki iki uç arasında bir bağlantı yolu olup olmadığını gösteriyor. Çatıda başlayan elektrikçi yalnızca bir kez bodruma inip çatıya dönerek, aynı kablonun iki ucuna aynı etiketi yapıştırabilir mi? Yardımcı, telefon ve uzaktan kumandalı cihaz yok. İş yalnız etiketlemek; geçici bağlantıları sonradan sökmek bu sınava dahil değil."
+  },
+  {
+    "id": "D5-H17",
+    "ad": "Geri getirilen anahtarlar",
+    "mekanizma": "Nesneyi geri vermekle onun taşıdığı erişim bilgisini geri vermenin aynı şey olmaması; iki zararsız hizmet ayrıntısının birleşmesi.",
+    "soru": "Mahalleye yeni açılan kuru temizlemeci, tanışma kampanyasında paltoları evlerden ücretsiz alıp ertesi gün geri getiriyor. Ceplerde unutulan bozuk paraları, notları ve anahtarları da küçük bir poşette sahiplerine eksiksiz teslim ediyor. Haftalar sonra yalnız bazı müşterilerin evleri, kendileri dışarıdayken zorlanmadan açılıyor. Çalınan anahtar yok; üstelik herkes temizlemecinin ceplerden çıkan her şeyi geri verdiğini hatırlıyor. Aynı kişilerde iki ortak özellik bulunuyor: paltoları evden alınmış ve ceplerinde ev anahtarları unutulmuş. Geri verilen şeyleri gerçekten geri vermiş olması onu neden aklamaz?"
+  },
+  {
+    "id": "D5-H22",
+    "ad": "Komşunun kapısındaki çöp",
+    "mekanizma": "Dağınıklık ve işgal gibi görünen hareketleri, dışarıdan izlenen doluluk işareti olarak kullanmak.",
+    "soru": "Bir aile tatile gidince komşusu her akşam onların kapısına küçük bir çöp poşeti bırakıyor, ertesi sabah poşeti geri alıyor. Kendi arabasını da bazen onların park yerine koyup başka gün çekiyor. Kar yağdığı bir sabah evin kapısına kadar yürüyüp hiçbir şey almadan geri dönüyor. Aile döndüğünde bu yaptıkları için komşusuna teşekkür ediyor. Evin önünü kirletip park yerini işgal etmiş gibi görünen adam ne yapmaya çalışmış olabilir?"
+  },
+  {
+    "id": "D5-H23",
+    "ad": "Fotoğrafı sildiren dilekçe",
+    "mekanizma": "Bir bilgiyi gizletme girişiminin, önceden ayrı duran iki açık kaydı hassas bir kimlik eşleştirmesine dönüştürmesi.",
+    "soru": "Bir kıyı araştırması binlerce evin havadan fotoğrafını yayımlıyor. Fotoğraflar yalnız numaralı; ev sahiplerinin adları yazmıyor. Ünlü bir kişi, kendisine ait evin kimse tarafından bulunmasını istemediği için kamuya açık bir itiraz dilekçesinde kendi adıyla birlikte o fotoğrafın numarasını veriyor. Dilekçeden sonra fotoğrafın kopyaları çoğalıyor. Fotoğrafı savunan kimse yeni bir özel bilgi sızdırmadığı hâlde, ünlünün itirazı eskiden bilinmeyen hangi eşleştirmeyi herkese vermiş olabilir?"
+  },
+  {
+    "id": "D5-H24",
+    "ad": "Tamir edilirse ucuzlayacak araba",
+    "mekanizma": "Nesnenin kullanım değerinin düşerken belgelenmiş olayın özgün taşıyıcısı olma değerinin artması.",
+    "soru": "Eski ve sıradan bir araba, kimse içindeyken değil evin önünde park hâlindeyken ağır hasar alıyor. Sahibi önce üzülüyor. Ertesi gün arabayı almak isteyenler geliyor; motorun çalışıp çalışmadığından çok, kaportadaki deliğe ve arabanın yanında bulunan taşa bakıyorlar. Bir alıcı, deliğin hiç düzeltilmemesini istiyor. Olay, o gece gökyüzünde görülen ışık çizgisinin videolarıyla birlikte haber olmuş. Hasar nasıl arabanın sıradan bir tamir görmüş arabadan daha değerli olmasına yol açmış olabilir?"
+  },
+  {
+    "id": "D5-S18",
+    "ad": "Pazarlığa gelmeyen dükkân sahibi",
+    "mekanizma": "Önceden alınan kararı sonradan değiştirme olanağını azaltarak bir sınırı inandırıcı kılma.",
+    "soru": "Bir dükkân sahibi yıllarca işlettiği yerin kirasını yeniden görüşecek. Mal sahibi, onu yüz yüze sıkıştırdığında sonunda daha yüksek bedele razı olduğunu biliyor. Bu kez dükkân sahibi görüşmeye deneyimsiz yardımcısını gönderiyor; yardımcıya yalnız önceden hazırlanan teklif üzerinde anlaşma yetkisi veriyor. Kendisi de görüşme bitene kadar ulaşılamayacağı bir işe gidiyor. Neden pazarlık gücünü bilerek zayıflatıyor?"
+  },
+  {
+    "id": "D5-S21",
+    "ad": "Çalmayan adamın ayak sesleri",
+    "mekanizma": "Adil değerlendirmede doğrudan bilgi kanalını kapatmanın yetmemesi; yan ipucunu da maskeleme.",
+    "soru": "Bir keman seçmesinde jüri, adayları görmeden yalnız çalışlarını dinleyecek. İsimler okunmuyor; sahneyle jüri arasında bir perde var. Sırası gelen kadın, sahneye çıkmadan ayakkabılarını çıkarıyor. Görevli onun yanında ayakkabılarıyla yürüyor, kadın durunca o da duruyor; sonra tek nota çalmadan kenara çekiliyor. Kemanı kadın çalacağına göre görevlinin bu yürüyüşteki işi ne olabilir?"
+  },
+  {
+    "id": "D4-00",
+    "ad": "Sarayın iki kapısı",
+    "mekanizma": "",
+    "soru": "Bir gezgin sarayın altında iki kapıyla karşılaşır. Biri özgürlüğe, diğeri zindana açılır. İki muhafızdan biri daima doğru, diğeri daima yalan söyler. İkisi de kapıları ve birbirinin nasıl cevap verdiğini bilir. Gezgin yalnızca bir muhafıza tek soru sorabilir. Özgürlük kapısını nasıl bulur?"
+  },
+  {
+    "id": "D4-01",
+    "ad": "Sözünü tutan kral",
+    "mekanizma": "",
+    "soru": "Kral masaya bir bakır ve bir altın para koyar. 'Tek bir önerme söyle. Doğruysa bu paralardan tam birini vereceğim; yanlışsa hiçbirini vermeyeceğim.' Kral sözünü tutacaksa altını garanti eden cümle nedir?"
+  },
+  {
+    "id": "D4-02",
+    "ad": "Karanlıkta yüz sikke",
+    "mekanizma": "",
+    "soru": "Karanlıkta 100 sikkenin tam 10'u yazı tarafı yukarı duruyor. Dokunarak yüzlerini ayıramıyorsun; sayabilir ve çevirebilirsin. İki grupta eşit sayıda yazı olması nasıl garanti edilir? Grup büyüklükleri farklı olabilir."
+  },
+  {
+    "id": "D4-03",
+    "ad": "Dağdaki iki gün",
+    "mekanizma": "",
+    "soru": "Bir yolcu ilk gün 08.00'de dağın eteğinden çıkıp 17.00'de zirveye ulaşır. Ertesi gün aynı patikadan 08.00'de inip 17.00'de eteğe varır. Hızları ve molaları farklı olabilir. İki gün de saatin aynı anında aynı noktada bulunduğu bir yer mutlaka var mıdır?"
+  },
+  {
+    "id": "D4-04",
+    "ad": "Eşit sefer, eşit olmayan ziyaret",
+    "mekanizma": "",
+    "soru": "Bir yolcu iki arkadaşından hangisine gideceğini ilk gelen trene bıraksın. İki yönde de tren tam 10 dakikada bir gelir; yolcunun geliş anı zaman aralığına eşit olasılıkla dağılır. Bir tarafın seçilme ihtimali neden yüzde 90 olabilir?"
+  },
+  {
+    "id": "D4-05",
+    "ad": "Görmeyen bilgenin cevabı",
+    "mekanizma": "",
+    "soru": "Üç bilge sırada. Arkadaki iki şapkayı, ortadaki yalnız öndekini görür. Beş şapka 3 mavi ve 2 kırmızıdır; üçünün başına birer şapka takılır. Herkes bunu bilir. Arkadaki rengini bilmez, ortadaki de bilmez; öndeki ise bilir. Rengi nedir?"
+  },
+  {
+    "id": "D4-06",
+    "ad": "Soru soranlar adası",
+    "mekanizma": "",
+    "soru": "Adada evetçiler yalnız doğru cevabı evet olan, hayırcılar yalnız doğru cevabı hayır olan sorular sorar. Bir adam eşine 'İkimiz farklı türlerden miyiz?' diye sorar. Eşi hangi türdendir?"
+  },
+  {
+    "id": "D4-07",
+    "ad": "Beş yuva, bir tilki",
+    "mekanizma": "",
+    "soru": "Yan yana 1–5 numaralı yuvalarda bir tilki var. Her gece mutlaka hemen yanındaki yuvaya geçer. Her gündüz bir yuvayı kontrol edebilirsin. Altı günde yakalamayı garanti eden sıra nedir?"
+  },
+  {
+    "id": "D4-08",
+    "ad": "Davetin sessiz kaydı",
+    "mekanizma": "",
+    "soru": "Ev sahibi çift dahil beş çift bir davette. Kimse kendisi veya eşiyle tokalaşmaz; her çift kişi en fazla bir kez tokalaşır. Ev sahibi diğer dokuz kişiye kaç kişiyle tokalaştıklarını sorar; dokuz ayrı cevap alır. Eşi kaç kişiyle tokalaşmıştır?"
+  },
+  {
+    "id": "D4-09",
+    "ad": "Yalancıların anlaşması",
+    "mekanizma": "",
+    "soru": "Beş kişiden ikisi daima doğru, üçü daima yalan söyler; herkes birbirinin türünü bilir. Gezgin grupta iki türün de bulunduğunu bilir ama sayılarını bilmez. Herkese 'Aranızda kaç doğrucu var?' diye sorar. Yalancılar hangi ortak cevapla kimliklerinin kesin belirlenmesini engelleyebilir?"
+  },
+  {
+    "id": "D4-10",
+    "ad": "Kaptanın iki altınlık kurtuluşu",
+    "mekanizma": "",
+    "soru": "A–E kıdem sıralı beş korsan 100 altını bölecek. En kıdemli önerir; kendisi de oy verir. En az yarının eveti yeter. Ret halinde öneren elenir. Öncelik hayatta kalmak, sonra daha çok altın; eşit sonuçta ret. Hepsi kusursuz akıl yürütür. A en fazla kaç altın alır?"
+  },
+  {
+    "id": "D4-11",
+    "ad": "Tek ampulle haberleşmek",
+    "mekanizma": "",
+    "soru": "100 mahkûm önceden konuşabilir. Sonra görüşemezler; bir odaya sırayla tek tek alınırlar. Odanın başlangıçta sönük tek ampulünü açıp kapatabilirler. Herkes odaya tekrar tekrar girecektir. Birisi herkesin en az bir kez girdiğini kesin bilirse hepsi kurtulur. Plan nedir?"
+  },
+  {
+    "id": "D4-12",
+    "ad": "Saklanan doğum günü",
+    "mekanizma": "",
+    "soru": "Tarihler: Mayıs 15,16,19; Haziran 17,18; Temmuz 14,16; Ağustos 14,15,17. Biri yalnız ayı, diğeri yalnız günü bilir. Ayı bilen: 'Ben bilmiyorum ama onun da bilmediğini biliyorum.' Günü bilen: 'Önce bilmiyordum, şimdi biliyorum.' Ayı bilen: 'Öyleyse ben de biliyorum.' Tarih nedir?"
+  },
+  {
+    "id": "D4-13",
+    "ad": "Bilmiyorum diyerek çözmek",
+    "mekanizma": "",
+    "soru": "İki mantıkçıya birbirinden farklı, sıfır veya daha büyük birer tam sayı verilir; herkes yalnız kendininkini görür. Kimin sayısının büyük olduğunu sırayla yanıtlarlar: A bilmiyor; B bilmiyor; A hâlâ bilmiyor; B hâlâ bilmiyor; A artık hangisinin büyük olduğunu biliyor; B artık iki sayıyı da biliyor; A da ikisini biliyor. Sayılar nedir?"
+  },
+  {
+    "id": "D4-14",
+    "ad": "Üç tanrı, bilinmeyen dil",
+    "mekanizma": "",
+    "soru": "A,B,C'den biri doğrucu, biri yalancı, biri rastgele cevap verendir. Her evet/hayır sorusuna da veya ja derler; sözcüklerin anlamı bilinmez. Toplam üç soruyla kimlikleri bul. Aynı kişiye yeniden soru sorulabilir; sonraki soru önceki cevaba göre seçilebilir."
+  },
+  {
+    "id": "V01",
+    "ad": "Bayram kapısı",
+    "mekanizma": "kendini saymama tuzağı",
+    "soru": "Bayram sabahı Hikmet Bey'in kapısını iki kardeş çaldı; öbür kardeşleri aşağıda bekliyor. Hikmet Bey \"Kaç kardeşsiniz?\" diye sordu. Elif: \"Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\" Emir: \"Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\" Kaç kız, kaç erkek kardeşler?"
+  },
+  {
+    "id": "V02",
+    "ad": "Kaybolan şey",
+    "mekanizma": "metafor",
+    "soru": "Necmi, Defne'ye soruyor: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne \"Sır mı?\" diyor, \"Rüya mı?\" diyor. Necmi: \"Söyleyince kaybolur dedim, anlatınca değil.\" Nedir?"
+  },
+  {
+    "id": "U07",
+    "ad": "Yirmi yıllık yabancı",
+    "mekanizma": "2 (bakış açısı)",
+    "soru": "Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gitti, yüzüne uzun uzun baktı; çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\" Hikmet Bey bu adamı nereden tanıyor?"
+  },
+  {
+    "id": "Y02",
+    "ad": "Küs ustalar",
+    "mekanizma": "8. kanıt ve tasarım meydan okuması",
+    "soru": "Mahallenin iki dama ustası Hüsnü ile Cemal yıllardır küs; aynı masaya oturmuyorlar. Dama bilmeyen kahveci Rıza ikisine aynı akşam meydan okudu: \"İkinize birden yenilirsem bir ay çaylar benden.\" Hüsnü içeride, Cemal bahçede, birbirlerini görmeden oynadılar. Gece bitti, Rıza tek çay ısmarlamadı. Nasıl?"
+  },
+  {
+    "id": "U09",
+    "ad": "Kim âşık",
+    "mekanizma": "6 (yalnız biri yalan söylüyor)",
+    "soru": "Ofisin yılbaşı oyununda üç sanık efsane âşıklar: Kerem, Mecnun, Ferhat. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim: \"Üç sanıktan yalnız biri yalan söylüyor.\" Aralarında âşık olan var mı; varsa kim ya da kimler?"
+  },
+  {
+    "id": "U05",
+    "ad": "Dilekçe",
+    "mekanizma": "1 (yalnız suçlunun yapabileceği)",
+    "soru": "Hikmet Bey sabah masasına bir deste zarf koydu: oğlunun düğün davetiyeleri; hepsi aynı kalın krem zarf, üstleri henüz yazılmamış. Necmi girdi, kapıyı kapattı: \"Müdürüm, emeklilik dilekçem.\" Elindeki zarf da aynı krem zarftandı; utanıp destenin ortasına sıkıştırdı, çıktı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı İsmet, Defne ve Necmi girip çıktı. Döndüğünde zarfların hepsi kapalıydı; tek tek açtı: hepsi davetiye. Dilekçe yok. Hikmet Bey: \"Biri Necmi'nin gitmesini istemiyor.\" Dilekçeyi kim aldı?"
+  },
+  {
+    "id": "U02",
+    "ad": "Eski yıl",
+    "mekanizma": "4 (alışkanlığın izi)",
+    "soru": "Usta Fikret, Hikmet Bey'in mutfağını yenilemeye başlarken bir kâğıda kendi eliyle \"İşi altı ay içinde teslim edeceğim\" yazıp imzaladı; kâğıt mutfak duvarına asıldı. İş hâlâ bitmedi. Hikmet Bey: \"Süren doldu!\" Fikret kâğıdı gösterdi: tarih 15.07.2026. \"Temmuzda yazdım, daha vaktim var.\" Hikmet Bey: \"Sen bunu kışın yazdın.\" Kâğıtta kazıntı, silinti yok. Defne tarihe yakından baktı: yılın son rakamı önce 5 yazılmış, sonra üstünden geçilip 6 yapılmış. Defne: \"Hikmet Bey haklı.\" Defne, kâğıdın temmuzda yazılmadığını nereden anladı?"
+  },
+  {
+    "id": "U10",
+    "ad": "Kırık vazo",
+    "mekanizma": "6 (yalnız biri doğru söylüyor)",
+    "soru": "Hikmet Bey'in odasındaki dedesinden kalma vazo sabah kırık bulundu. Gece binada dört kişi vardı. İsmet: \"Vazoyu kıran ben değilim.\" Gülten Abla: \"Rıfat kırdı; gece onu gördüm.\" Cemal: \"Hayır, kıran Gülten Abla'nın kendisi.\" Rıfat: \"Gülten Abla koca bir yalancı!\" Dördünden yalnız biri doğru söylüyor. Vazoyu kim kırdı?"
+  },
+  {
+    "id": "U04",
+    "ad": "Duran saat",
+    "mekanizma": "4 (alışkanlığın izi)",
+    "soru": "Ofisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek. Saati kim onardı?"
+  },
+  {
+    "id": "Z02",
+    "ad": "Kahvede yemin",
+    "mekanizma": "3 Gizli varsayım (doğru yemin = borç ödenmiş)",
+    "soru": "Kerem, Cemil Bey'e borç verdiği beş yüz lirayı istiyor; Cemil Bey \"Ödedim\" diyor. Cemil Bey cimridir ama yalan yere yemin etmez, bunu bütün mahalle bilir. Kahveci Hasan \"Yemin et, iş bitsin\" deyince Cemil Bey katlı gazetesini Kerem'e uzattı: \"Şunu bir tut.\" Elini kaldırdı: \"Vallahi o parayı Kerem'in eline verdim.\" Gazetesini geri alıp kalkarken Hasan güldü: \"Dur Cemil Bey, o gazeteyi bir aç.\" Hasan neyi fark etti?"
+  },
+  {
+    "id": "U08",
+    "ad": "Vesikalık",
+    "mekanizma": "4 (alışkanlığın izi)",
+    "soru": "Mahallenin eski usul fotoğrafçısı Hikmet Bey'in vesikalığını getirdi. Hikmet Bey yüzünü buruşturdu: \"Bu ben değilim. Bir tuhaflık var ama ne olduğunu söyleyemiyorum.\" Defne ile Necmi: \"Tıpatıp sizsiniz.\" Fotoğrafçı: \"Elimi bile sürmedim.\" Fotoğrafta rötuş yok, hata yok. Fotoğraf doğruysa Hikmet Bey kendini neden tanımıyor?"
+  },
+  {
+    "id": "X01",
+    "ad": "Ötmeyen çaydanlık",
+    "mekanizma": "1, suçluyu kendi eylemi ele verir (tasarlanmış sınav; kanıt, izin yokluğunda)",
+    "soru": "Babaannenin komodinindeki bayram parası kayboldu; evde dört torun var. Babaanne, yıllar önce odun ocağında kullandığı eski düdüklü çaydanlığı karanlık kilerin rafından indirdi: \"Parayı alan dokunursa bu çaydanlık öter.\" Torunlar tek tek kilere girip çaydanlığı avuçladı, çıkıp sofraya oturdu. Çaydanlık bir kez bile ötmedi. Babaanne sofraya şöyle bir baktı: \"Parayı Emre aldı.\" Babaanne nasıl anladı?"
+  },
+  {
+    "id": "U01",
+    "ad": "Tıpatıp",
+    "mekanizma": "4 (alışkanlığın izi, tersinden)",
+    "soru": "Depo sorumlusu Sinan, Hikmet Bey'in masasına iki izin kâğıdı koydu; ikisinin altında da Hikmet Bey'in tükenmez kalemle atılmış imzası var. Hikmet Bey ikincisini hatırlamıyor. Defne inceledi: ikinci kâğıtta tarih başka kalemle yazılmış, ama tarihleri hep sekreter yazıyor. Kâğıt aynı, kaşe yerinde. İki kâğıdı üst üste koyup cama tuttu: imzalar çizgisi çizgisine, kıvrımı kıvrımına aynı. Sinan: \"Gördünüz mü, ikisi de sizin.\" Defne: \"Biri sahte.\" Defne neden emin?"
+  },
+  {
+    "id": "U11",
+    "ad": "Beş kapı",
+    "mekanizma": "6 (sıralama ipuçları)",
+    "soru": "Kaçış odasında yan yana beş kapı var: beyaz, kırmızı, mavi, sarı, siyah. Yalnız biri dışarı açılıyor. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\" Çıkış hangi renk kapıda?"
+  },
+  {
+    "id": "U03",
+    "ad": "Çok şekerli",
+    "mekanizma": "1 (bilmemesi gereken şeyi biliyor)",
+    "soru": "Hikmet Bey'in oğlu Emre, geçen ay tanıştığı Zeynep'i ilk kez eve getirdi; annesine önceden hiçbir şey anlatmamıştı. Nermin Hanım kahveleri sordu. Hikmet Bey \"sade\", Emre \"orta\" dedi; Zeynep çekindi: \"Fark etmez efendim.\" Hikmet Bey güldü: \"Hanım misafire hep orta yapar.\" Nermin Hanım dört kahveyle döndü: Hikmet Bey'e sade, Emre'ye orta, Zeynep'e çok şekerli. Zeynep ilk yudumda durdu, Nermin Hanım'a baktı; ikisi de gülümsedi. Hikmet Bey neyi anladı?"
+  },
+  {
+    "id": "U06",
+    "ad": "Geç gülen",
+    "mekanizma": "2 (bakış açısı)",
+    "soru": "Ofis hep birlikte sinemaya gitti; film yabancı bir komedi. Salon çoğu espride, oyuncu daha cümlesini bitirmeden kahkahayı basıyor. Kerem ise hep bir an sonra gülüyor. Necmi dalga geçti: \"Bizim Kerem'in jetonu geç düşüyor.\" Geçen hafta yerli filmde Kerem herkesle aynı anda gülmüştü. Defne: \"Bu salonda esprileri en iyi anlayan o.\" Kerem neden herkesten sonra gülüyor?"
+  },
+  {
+    "id": "U12",
+    "ad": "Haftada bir gün",
+    "mekanizma": "6 (günlere göre yalan)",
+    "soru": "Necmi'nin torunu Elif oyun oynuyor: \"Ben haftanın altı günü yalan söylerim, yalnız bir günü doğruyu.\" Üç gün art arda ofise uğruyor. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\" Elif haftanın hangi günü doğruyu söylüyor?"
+  },
+  {
+    "id": "D01",
+    "ad": "Kapı deliği",
+    "mekanizma": "",
+    "soru": "Rıza Bey'in yaşlı annesinin altın bileziği, evde kimse yokken komodinin üstünden kaybolmuş; kapı zorlanmamış. Evin anahtarı bir de borçları olduğu herkesçe bilinen yeğen Tolga'da, bir de çiçekleri sulayan kapıcı Hasan'da var; Tolga o gün eve hiç uğramadığını söylüyor. Kapıcı Hasan: \"Üçte faturayı getirdim, zile bastım, açan olmadı. Kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.\" Rıza Bey bileziği kimin aldığını o an anladı. Kim, nasıl?"
+  },
+  {
+    "id": "N02",
+    "ad": "Yarık değnek",
+    "mekanizma": "",
+    "soru": "Hikmet dede anlatıyor: \"Köyde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi. Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. Rıza 'Sen eksik sayarsın' derdi, Musa 'Sen fazla sayarsın.' İkisi ayrı ayrı çentik tutsa ay sonunda iki ayrı sayı çıkar, kimin haklı olduğu anlaşılmaz. Ortada güvendikleri kimse yoktu. Bir değnek, bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.\" Nasıl?"
+  },
+  {
+    "id": "C37",
+    "ad": "Solak kâtip",
+    "mekanizma": "",
+    "soru": "Dedem 1920'de on yaşında solak bir çocukmuş. Okulda kamış kalem ve mürekkeple yazarmış; eli hiç mürekkebe bulanmazmış. Ben de solağım. 1995'te okulda dolma kalemle yazarken elimin kenarı her gün lacivert olurdu. İkimiz de kalemi aynı biçimde tutuyoruz; mürekkeplerimiz de aynı çabuklukta kuruyor. Dedemin şansı neydi?"
+  },
+  {
+    "id": "S03",
+    "ad": "Derbi iddiası",
+    "mekanizma": "8, karşı tarafın inancıyla oynanan oyun",
+    "soru": "Necmi derbiden önce Galatasaraylı Defne'yle de Fenerbahçeli Kerem'le de birer çay iddiasına giriyor. İkisi de kendi takımına güveniyor ve Necmi'nin teklifini gülerek kabul ediyor. Maç nasıl biterse bitsin Necmi zarar etmiyor, bazen de iki çayı bedavaya içiyor. Necmi iddiaları nasıl kurdu?"
+  },
+  {
+    "id": "G01",
+    "ad": "Okuyamayan nine",
+    "mekanizma": "",
+    "soru": "Yıl 1994. Zeliha Nine okuma yazma bilmez; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okur. Nine her mektubu önce öper, zarfını da yastığının altında saklar. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi. Okuma bilmeyen Nine, mektup okunmadan neyi, nasıl anladı?"
+  },
+  {
+    "id": "U13",
+    "ad": "Sade mi sütlü mü",
+    "mekanizma": "6 (koşullu ifadeler)",
+    "soru": "Necmi, Hikmet Bey ve Defne her molada ya sade ya sütlü kahve içer. Necmi: \"Ben sade içersem, Hikmet Bey'le Defne ikisi de aynı kahveyi içer.\" Hikmet Bey: \"Ben sütlü içersem, Defne ile Necmi ikisi de aynı kahveyi içer.\" Defne: \"Ben sade içersem, Necmi ile Hikmet Bey'den biri sade, öbürü sütlü içer.\" Çaycı İsmet: \"Bu üçünden biri her molada hep aynı kahveyi içiyor.\" Hangisi, ve neyi?"
+  },
+  {
+    "id": "G08",
+    "ad": "Susmayan kuzu",
+    "mekanizma": "",
+    "soru": "Rabia Nine'nin yüz seksen koyunu var; hiçbirinde çan yok, ninenin gözleri de eskisi gibi görmüyor. Baharda koyunlar sabah dağa çıkar, o yıl doğan kuzular gün boyu ağılda kalır. Bir akşam çoban sürüyü ağıla soktu; nine kapının önünde oturuyordu, tek bir koyuna bakmadı. O bahar sürüdeki her koyun kuzulamıştı. Yarım saat sonra nine çobana \"Bir koyun eksik\" dedi. Çoban saydı: nine haklıydı. Nine nasıl anladı?"
+  },
+  {
+    "id": "U14",
+    "ad": "Bacanaklar",
+    "mekanizma": "6 (sıralama ve ızgara)",
+    "soru": "Dört kız kardeşin (Bedriye, Kadriye, Nuriye, Şükriye) yaşları 25, 26, 29, 31; eşlerinin (Atıf, Cüneyt, Kıraç, Taha) yaşları 27, 29, 30, 33, hepsi birbirinden farklı. Taha, Şükriye'den yaşlı. Kıraç'ın eşi, Taha'nın eşinden genç. Atıf, Cüneyt'ten genç ama Nuriye'nin eşinden yaşlı. Bedriye'nin eşi, Şükriye'den iki yaş küçük. Taha'nın eşi ile Cüneyt arasında dört yaş fark var. Kim kiminle evli, kaç yaşındalar?"
+  },
+  {
+    "id": "L03",
+    "ad": "Kardeş ziyareti",
+    "mekanizma": "",
+    "soru": "Yusuf köyde, ağabeyi Hasan şehirde yaşıyor. İkisinin de arabası yok. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmiyor, başka araç da işlemiyor. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Hasan ise köye her geldiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor. Nasıl olabilir?"
+  },
+  {
+    "id": "M08",
+    "ad": "Akşam pratiği",
+    "mekanizma": "",
+    "soru": "Ayşe kızı Nehir'e altı ay önce gitar aldı, ders parasını da veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor; kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sevdi, sonra sordu: \"Bu sesler telefondan mı geliyor?\" Ayşe nereden anladı?"
+  },
+  {
+    "id": "P05",
+    "ad": "Bayram sofrası sözleri",
+    "mekanizma": "6, ifade mantığı (koşullu ifadeler, hepsi tutuldu)",
+    "soru": "Annem bayram yemeğine dört akraba çağırdı. Hepsi bir söz verdi ve hepsi sözünü tuttu; sofra boş kalmadı.\nNurten Teyze: \"Hayri gelirse ben gelmem.\"\nHayri Enişte: \"Nurten gelmezse ben de gelmem.\"\nCemile Hala: \"Hayri gelmezse ben de gelmem.\"\nRasim (Cemile'nin oğlu): \"Annem gelmezse ben de gelmem.\"\nSofraya kim geldi?"
+  },
+  {
+    "id": "H01",
+    "ad": "Okul çıkışı ebesi",
+    "mekanizma": "",
+    "soru": "Hikmet dede torunlarıyla bahçede \"Heykel\" oynuyor: duvara döner, \"Bir, iki, üç!\" der, arkasını döner; kımıldarken yakalanan başa döner. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı. Dede okul çıkışı neden hep kazanıyor?"
+  },
+  {
+    "id": "E14",
+    "ad": "Ezbersiz numara",
+    "mekanizma": "",
+    "soru": "Hacer nine on iki torununun telefon numarasını ezbere bilir. Rehber kullanmaz, her numarayı tuşlayarak arar; telefon çalınca da ekrana bakmadan açar. Bir tek Emre'nin numarasını bilmez; sorsan ilk iki rakamdan öteye gidemez. Oysa Emre onun en sevdiği torunu, her gün konuşurlar. Emre numarasını yıllardır değiştirmedi. Hacer nine en çok konuştuğu torununun numarasını neden bilmiyor?"
+  },
+  {
+    "id": "P07",
+    "ad": "Esnaf lokantası",
+    "mekanizma": "7, bilgi mantığı (\"bilmiyorum\" bilgi taşır)",
+    "soru": "Hikmet Bey, duvardaki altı menüden birini ısmarladı. Necmi gürültüde yalnız çorbayı, Defne yalnız yemeği duydu.\nMenüler:\n- Mercimek + köfte\n- Mercimek + kuru fasulye\n- Ezogelin + tavuk\n- Ezogelin + kuru fasulye\n- Yayla + köfte\n- Yayla + kuru fasulye\n\nKonuşma:\n- Defne: \"Hangi menü olduğunu bilmiyorum.\"\n- Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\"\n\nHikmet Bey hangi menüyü ısmarladı?"
+  },
+  {
+    "id": "E03",
+    "ad": "Turp gibi kulaklar",
+    "mekanizma": "",
+    "soru": "Hatice nine \"Kulaklarım turp gibi\" der; doktora gitmeyi de reddeder. Gerçekten de sofrada kimse onu bir sözü kaçırırken görmedi. Ama yaz akşamları bahçede, güneş batıp lamba yakılana kadar sohbeti kaçırır, durmadan \"Ne dediniz?\" der. Lamba yanınca yine her şeyi duyar. Torunları önce akşam yorgunluğuna verdi. Ama sabah namazından sonra, ortalık daha aydınlanmadan da aynı şey oluyor. Hatice ninenin kulakları gerçekten turp gibi mi?"
+  },
+  {
+    "id": "A03",
+    "ad": "Karlı otopark",
+    "mekanizma": "",
+    "soru": "Ocak ayı. Pazartesi sabah Hikmet Bey arabasını iş yerinin otoparkına, öbür arabaların hizasına dümdüz park etti. Akşam komşusunun arabasıyla eve döndü, kendi arabası otoparkta kaldı. Salı öğlen otoparka gelince herkes gülüyordu: arabası iki park yerinin ortasına, çizgiye yamuk basıyordu. Arabaya kimse dokunmamıştı; çizgiler de yıllardır aynı yerde, kimse boya yapmadı. Ne olmuştu?"
+  }
+]

@@ -1,0 +1,184 @@
+{
+ "id": "131-bayram-sofrasi",
+ "num": 131,
+ "sira": 103,
+ "bpm": 120,
+ "slug": "bayram-sofrasi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#bayram",
+  "#bulmaca"
+ ],
+ "card": [
+  "Dört akraba, dört söz.",
+  "Bayram sofrasına kim geldi?"
+ ],
+ "caption": "Zeka sorusu: Defne'nin annesi bayram yemeğine dört akraba çağırdı. Hepsi bir söz verdi ve hepsi sözünü tuttu; sofra boş kalmadı.\nNurten Teyze: \"Hayri gelirse ben gelmem.\"\nHayri Enişte: \"Nurten gelmezse ben de gelmem.\"\nCemile Hala: \"Hayri gelmezse ben de gelmem.\"\nCemile Hala'nın oğlu Rasim: \"Annem gelmezse ben de gelmem.\"\n\nSofraya kim geldi?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Annem bayram yemeğine dört akraba davet etti."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Dördü de telefonda anneme birer söz verdi."
+   },
+   {
+    "id": "nr",
+    "who": "defne",
+    "gap": 0.5,
+    "rate": "-4%",
+    "pitch": "-8Hz",
+    "text": "Hayri gelirse ben gelmem.",
+    "not": "Nurten Teyze (yan karakter): sahnede who = b131_nurten; ses Emel -8 Hz, -4% (son işlem yok)"
+   },
+   {
+    "id": "hy",
+    "who": "hikmet",
+    "gap": 0.78,
+    "rate": "+2%",
+    "pitch": "-14Hz",
+    "text": "Nurten gelmezse ben de gelmem.",
+    "not": "Hayri Enişte (yan karakter): sahnede who = b131_hayri; ses Ahmet -14 Hz, +2%"
+   },
+   {
+    "id": "cm",
+    "who": "defne",
+    "gap": 0.52,
+    "rate": "+0%",
+    "pitch": "-18Hz",
+    "text": "Hayri gelmezse ben de gelmem.",
+    "not": "Cemile Hala (yan karakter): sahnede who = b131_cemile; ses Emel -18 Hz, +0%"
+   },
+   {
+    "id": "rs",
+    "who": "hikmet",
+    "gap": 0.65,
+    "rate": "+4%",
+    "pitch": "+10Hz",
+    "text": "Annem gelmezse ben de gelmem.",
+    "not": "Rasim (yan karakter, otuz yaşlarında): sahnede who = b131_rasim; ses Ahmet +10 Hz, +4%"
+   },
+   {
+    "id": "dt",
+    "who": "defne",
+    "gap": 0.55,
+    "text": "Hepsi de verdiği sözü tuttu."
+   },
+   {
+    "id": "hk",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "O zaman kimse gelmemiştir!"
+   },
+   {
+    "id": "dn",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Gelen oldu, sofra boş kalmadı."
+   },
+   {
+    "id": "dq",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Sizce sofraya kim geldi?"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Sofraya yalnız Nurten Teyze geldi."
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Hayri gelseydi Nurten gelmezdi, o zaman Hayri de gelmezdi."
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu bayramda bir akrabana gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "dq>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "d2-0.75"
+  ],
+  [
+   "pop",
+   "nr-0.16"
+  ],
+  [
+   "pop",
+   "hy-0.16"
+  ],
+  [
+   "pop",
+   "cm-0.16"
+  ],
+  [
+   "pop",
+   "rs-0.16"
+  ],
+  [
+   "swish",
+   "dt-0.75"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "yalnız Nurten",
+  "sadece Nurten",
+  "bir tek Nurten",
+  "Nurten geldi",
+  "Nurten Teyze geldi",
+  "Hayri gelemez",
+  "Hayri hiç",
+  "Hayri gelmedi",
+  "Cemile gelmedi",
+  "Rasim gelmedi",
+  "tek misafir",
+  "gelseydi"
+ ],
+ "cevapsiz": {
+  "kesim": 34.31,
+  "kart": 45.019,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "b84bf242",
+  "tarih": "2026-12-06",
+  "not": "Koordinatör göz denetimi 6 Ara: dört söz birebir, dört plan eşit, sofra boş, anne Nurten'den ayrışıyor; ikinci göz 6–9."
+ }
+}

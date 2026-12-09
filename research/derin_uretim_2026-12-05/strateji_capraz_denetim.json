@@ -1,0 +1,168 @@
+[
+  {
+    "id": "S01",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Protokolün tek-çift mantığı doğru ve bireysel kimliği açıklamadan ortak bir sonuç üretmesi zekice. Ancak mevcut soru garsonun yalnızca iç/dış demesini açıkça yasaklamıyor; ayrıca ödeyenin kendi kimliğini zaten bildiği ifade edilmeli. Kısa hikâye yerine bilgi güvenliği gösterisi tadı var.",
+    "objections": ["Garson ödeyeni biliyorsa yalnız iç/dış bilgisini doğrudan söyleyebilir; mevcut soru bunu kapatmıyor.", "'Kimin yaptığını öğrenmeden' sözü ödeyenin kendisini de kapsıyor gibi okunursa imkânsız bir hedef olur; ödemeyenlerin kimliği öğrenmemesi kastedilmeli.", "Paraların sonuçlarını gizlice paylaşma ve açıklamayı tersine çevirme kuralları metin uzunluğunu artırıyor. Tek-çift kanıtı kanalın matematik hissi sınırında.", "İki kişinin sonuçları birleştirmemesi ve paraların adil, bağımsız atılması gizlilik iddiası için önemli."],
+    "proposedFix": "Garsonun yalnız başlangıç bilgisini verip ayrıldığını, sonra yardım etmeyeceğini belirt. Hedefi 'Ödemeyenler, içlerinden biri ödediyse hangi arkadaşları olduğunu öğrenmesin' olarak daralt. Kısa bölüm için değil, masada gerçekten yapılabilecek bir mahremiyet oyunu olarak sun.",
+    "score": 3,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S02",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Üç oylama eşleşmesi de doğru hesaplanıyor. Tercih döngüsünün kararın gündemini belirleyen kişiye güç vermesi, oylama bağlamının doğal bir parçası; sırf dekor eklenmiş hesap sorusu değil. Bu kolun en güçlü kısa adaylarından.",
+    "objections": ["Üç kişinin dokuz tercih ilişkisini yalnız sesle izlemek güç olabilir; kısa bir tercih kartı gerekir.", "Stratejik oy verilmediği şartı vazgeçilmez. Gerçek temsilcilerin son sonucu düşünerek oy vermesi başka bir oyundur.", "Condorcet döngüsü bilinen mekanizmadır; dünya çapında yeni buluş diye sunulmamalı. Kaynak notu dürüst."],
+    "proposedFix": "Tercihleri üç paralel satırda göster: Ayla okul > han > istasyon; Bora han > istasyon > okul; Cem istasyon > okul > han. Hikâyede sekreterin işinin yalnız toplantı sırasını hazırlamak olduğunu başta sıradan bir görev gibi geçir. Cevapta her bina için tek eşleşme örneği ver; kavram adını ana anlatımda kullanmak gerekmez.",
+    "score": 4,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S03",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Üç olası oda paylaşımı için verilen karşılıklı değişim isteyen çiftler gerçekten var. Ancak metin, duygusal veya olay temelli bir gizemden çok üç sıralamayı kontrol etme alıştırması gibi duruyor. Doğru olması tek başına en iyi seçkiye girmesine yetmez.",
+    "objections": ["Ali/Bora/Cem'in uzun sıralamaları cevabın bütün yükünü taşıyor; sahne çıkarılınca küçük bir eşleşme problemi kalıyor.", "'Deniz'in sıralaması ne olursa olsun değişmiyor' cümlesinin öznesi/sonucu açık değil; Deniz'in tercihinin mi yoksa cevabın mı değişmediği belirsizleşiyor.", "Üç olası eşleştirmeyi sırayla denemek yeterli; çözümde kuvvetli bir ikinci bakıştan çok eksiksiz durum kontrolü var.", "S02 ile ikisi de tercih döngüsünden doğsa da somut çözüm adımları aynı değildir; sırf aynı üst aile diye birini tekrar saymıyorum."],
+    "proposedFix": "'Deniz'in tercihlerini öğrenmene bile gerek yok' biçiminde netleştir. Tercihleri anlatı yerine kısa kart olarak tut; soru 'Her seferinde oda değiştirmek isteyen bir çift çıkıyor; otelci neyi gözden kaçırıyor?' şeklinde kancalanabilir. İnsanların kesin sıralamaları yalnız verilen bulmaca koşulu olarak kalsın; gerçek arkadaş davranışının zorunlu yasası diye sunulmasın.",
+    "score": 3,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S04",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Vickrey mantığı doğru. Ana kanal seçkisi bakımından prosedür açıklaması ağır ve aynı mekanizma H07'de de var. Adayın kendisinin araştırma tohumu olarak elenmesi yerinde.",
+    "objections": ["H07 Ucuz tokmak ile aynı ikinci-fiyat çözümüdür; iki ayrı yeni bilmece diye sayılamaz.", "Koleksiyoncu hikâyesi çıkarılınca anlatım doğrudan bir ihale tasarımı dersine dönüşüyor.", "Gerçek üst sınırın doğru beyanı zayıf baskın stratejidir; tek ve her durumda benzersiz doğru teklif değildir. Metin son cümlede bunu doğru biçimde ayırıyor."],
+    "proposedFix": "Ana öneriden çıkar, kaynaklı strateji örnekleri arşivinde tut. H07'yle tek mekanizma kaydı altında birleştirilebilir.",
+    "score": 2,
+    "mechanismDuplicate": true,
+    "reasoningValid": true
+  },
+  {
+    "id": "S05",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Hamleleri aktarma çözümü doğru fakat kanalın 113-kus-ustalar.json bölümüyle tam somut mekanizma tekrarı. Dama yerine satranç, çaycı yerine adam kullanılması yeni kurgu değildir. archiveOverlap alanındaki 'tam aktarım bulunmadı' kaydı yanlıştır.",
+    "objections": ["113 Küs ustalar: Dama bilmeyen çaycı ayrı iki masadaki ustaların hamlelerini birbirine taşır; birine ilk hamleyi bırakır, ötekine kendi başlar ve ikisine birden yenilmez. Bu adayın çözüm adımlarının tamamı aynıdır.", "Sadece satranç kuralları, renkler ve puan hesabı eklenmiştir; mekanizma gelişmemiştir.", "Yazarın arşiv denetimi iddiası bu kayıtta düzeltilmeli."],
+    "proposedFix": "Kesin tekrar olarak işaretle. Kaynakça veya eski bölümün doğrulaması olarak saklanabilir; yeni seçkide yer almasın.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true
+  },
+  {
+    "id": "S06",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Güvenilmez haberleşmede ortak kesinlik problemi doğru bir olanaksızlık sonucuna dayanıyor. Tiyatro gösterisi, güvenilirlik modelinin üzerine giydirilmiş bir sahne; kısa hikâye bilmecesi için doğal gerilimden çok akademik ispat istiyor.",
+    "objections": ["Gerçek tiyatro grupları küçük riski kabul edebilir; kesinlik şartı bağlamı yapaylaştırıyor.", "Hiç başlamamak güvenlidir fakat başarı değildir; problem güvenlik ile sonuçta başlayabilme hedefini net ayırmalı.", "Son mesajın çıkarılması ispatında göndericinin aynı davranması ve yanlış tek taraflı başlamanın yasaklığı açık kurulmalı; yalnız 'gönderen anlayamaz' cümlesi bütün kanıtı tek başına vermiyor."],
+    "proposedFix": "Araştırma arşivinde uzun düşünce problemi olarak bırak. Anlatılacaksa başlangıçta ortak plan olmadığını ve hedefin hem hiç yalnız başlamamak hem de sonunda birlikte başlamak olduğunu ayrı iki koşul olarak yaz.",
+    "score": 2,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S07",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Fano üçlüleriyle verilen çözüm matematiksel olarak doğru. Örnek tablodaki dinleyici gizliliği bağımsız durum kontrolünde doğrulandı: Cem'in her kartı için dört olası Ada eli kalıyor ve kalan altı kartın her biri bu ellerin tam ikisinde bulunuyor. Bununla birlikte bu, sözel hikâye değil kodlama egzersizi.",
+    "objections": ["Yedi üçlü ve seçim kuralları hem soruyu hem cevabı uzmanlık gösterisine çeviriyor.", "Gerçek elin örnekteki 123 dışında olması için tabloyu yeniden kurma ve tarafsız seçme kuralı da açıklanmalı.", "Yöntemin seçilmesi ayrı bir bilgi sızdırma kanalı olabilir; rastgele ve herkesçe bilinen seçim kuralı notu doğru fakat yükü artırıyor."],
+    "proposedFix": "Ana seçkiden çıkar. Kartlarla yapılan uzun gösteri veya bilgi güvenliği ek dosyasında tam örnekle sakla: Ada=123, Bora=456, Cem=7 için verilen tabloyu adım adım açmak açıklamayı somutlaştırır.",
+    "score": 2,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S08",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Strateji çalma ispatı doğru, fakat kazandıran somut hamleyi vermeyen bir varlık ispatı. Zehirli çikolata, soyut bir oyunun kostümü; kullanıcının aradığı doğal hikâye ve açıklanınca yerine oturan eylemden uzak.",
+    "objections": ["Kullanıcı çözümün yöntemini istemişken yalnız bir yöntemin varlığını öğrenir.", "Çikolatanın koparılma kuralı yapay; kareler ve bölge kaldırma davranışı işin tamamıdır.", "Soru garanti ve genel durum ispatı istediği için yayın kurallarının matematik kapılarına birden fazla noktadan takılıyor."],
+    "proposedFix": "Yalnız araştırma tohumu olarak tut. Daha küçük somut bir oyun seçmek başka bir aday olur; kareye indirip aynalama yapmak ise 033 Altlık ailesine döner.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S09",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Başlangıçtaki tek/çift konumları koruyan uçtan alma planı doğru. Hediye çekleri yerine herhangi sayılar konduğunda problem aynı kalıyor; hikâye ve karakterin amacı bağımsız bir anlam taşımıyor.",
+    "objections": ["Toplam değerin yarısını garanti etme sorusu açık bir matematik oyunu.", "Daha büyük uç değeri yerine konum sınıfını korumak güzel olsa da bütün çözüm bir invariant dersidir.", "Birincil kaynak bulunmadığı açıkça yazılmış; kaynaklı yeni üretim olarak öne çıkarılmamalı."],
+    "proposedFix": "Araştırma arşivinde tut. Kullanıcı panelinde 'matematik oyunu / elendi' filtresi altında yer alabilir; en iyiler listesine girmez.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S10",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Ödünç banknotla kapalı borç zincirinin ödenmesi tutarlı. İlk ödüncü açık izinli yapmak eski otel hikâyesindeki izinsiz depozito sorununu düzeltmiş. Yine de yaygın bir muhasebe anlatısı, yeni bilmece üretimi olarak güçlü değil.",
+    "objections": ["Sayılar küçük olsa da sonuç nakit, borç ve alacak tablosunu izleyerek bulunuyor.", "Hikâyenin en önemli fikri döngüde net servet yaratılmaması; bir ekonomik açıklama hissi ağır basıyor.", "Bütün borçların gerçekten aynı tutarda ve döngünün kapalı olması zorunlu; gerçek genel borç sorunu hakkında daha geniş sonuç çıkarılamaz."],
+    "proposedFix": "Para bilmeceleri araştırma notunda tut; yeni kanal seçkisine alma. Gösterilecekse tek banknotun hareketiyle birlikte her ödeme anında hangi borcun kapandığını görselleştir.",
+    "score": 2,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S11",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "İki paralı rastgele yanıt düzeni her iki gerçek durumda her iki cevabı da mümkün kılıyor; gizlilik iddiası doğru ölçekte kurulmuş. Genel oranı kesin değil tahmini verdiği de dürüstçe belirtilmiş. Bu, iyi bir yöntem fakat bilmece kanalı için istatistik dersi.",
+    "objections": ["Tek kişinin cevabından kesin sonuç çıkmaması, cevabın hiç bilgi taşımadığı anlamına gelmez; olasılıksal bilgi hâlâ vardır.", "Kişilerin yönteme dürüstçe uyması ve adil bağımsız paralar gerekir; kimlik görünür kaldığından davranışsal itirazlar doğal.", "Sonuç tahmini olduğu için kısa cevaba kesin bir yüzde yazılması yanlış olur. Mevcut metin bunu yapmıyor."],
+    "proposedFix": "Elendi durumunu koru; mahremiyet araştırması ekinde dursun. S01 ile aynı gizlilik üst ailesinde olsa da somut çözüm aynı değil, sırf tematik yakınlıkla birleştirme.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S12",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Fitch Cheney yöntemi doğru ve gerçekten zekice; özellikle saklanacak kartı seçmenin de bilgi taşıması önemlidir. Ancak mekanizma yeni değil ve anlatım sıralama/kodlama öğretimine dönüşüyor.",
+    "objections": ["Aynı tür ikiliyi bulma, kısa yön seçme ve üç kartın altı sırasını kodlama ayrı açıklamalar gerektiriyor.", "Kalan üç kartın herkesçe bilinen toplam sıralaması ve altı permütasyonla bir–altı kod eşlemesi açıklanmazsa uygulama tamamlanmaz.", "Kullanıcının yeni kurgu isteğine yalnız sahne ve kişileri değiştirmekle cevap vermiş olur."],
+    "proposedFix": "Matematik sihirbazlığı araştırma kaydında tut. Uygulamalı gösteri yapılacaksa gerçek beş kartla tek örneği tam çöz; ana sözel seçkiye alma.",
+    "score": 2,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S13",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Yeme eylemleri sırayla ve tek aslan tarafından gerçekleşirse geriye doğru çıkarım klasik modelde çalışır. Mevcut soruda bu sıra/eşzamanlılık kuralı verilmemiş; aslanın koyuna dönüşmesi de doğal hikâye hedefini karşılamıyor.",
+    "objections": ["Aynı anda saldırma veya birlikte yeme ihtimali soruda kapanmıyor; cevap gizlice tek hamleli sıra varsayımı kullanıyor.", "Açlığın hayatta kalma açısından başka bir bedeli olup olmadığı tanımsız; gerçek hayvan davranışı sonucuna çevrilemez.", "Yeni isim veya başka hayvan koymak mekanizmayı yenilemez; zaten bilinen klasik."],
+    "proposedFix": "Elendi olarak bırak. Formal problemi doğrultmak için 'Her seferinde yalnız bir aslanın yeme eylemi olabilir; bu eylem bitmeden diğeri başlayamaz' şartı eklenmeli, fakat bu onarım kurguyu daha da yapaylaştırır.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": false
+  },
+  {
+    "id": "S14",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Bırakmanın finale geçişini azaltmadığı, iki rakibin de aynı kişiyi seçeceği açık koşulundan doğru çıkıyor. Sahne doğal fakat mevcut soru cevabı büyük ölçüde söylüyor; birkaç adımlı zekâ gereği zayıf.",
+    "objections": ["'Bora da Cem de kesin Arda'yı seçer' bilgisi verildikten sonra yapılacak çıkarım tek adımdır.", "Bu kesin tercih geçmiş bir yenilgiden veya zayıf görünmekten otomatik olarak çıkarılamaz; daha doğal yazarken psikolojiyi garanti diye satmamak gerekir.", "Gerçek Survivor hikâyesinin dostluk ve jüri etkileri bu sade modelde yok; gerçek olayın tam açıklaması diye sunulmamalı."],
+    "proposedFix": "Kesin garanti sorusu yerine açık uçlu 'Arda neye güvenmiş olabilir?' kurgusu denenebilir. İki rakibin birbirleriyle final oynamamak için daha önce yaptığı somut iki seçim gösterilip Arda'nın bunun sonucunu fark etmesi istenebilir. Bu değişiklik yeni metin ve yeniden denetim gerektirir.",
+    "score": 3,
+    "mechanismDuplicate": false,
+    "reasoningValid": true
+  },
+  {
+    "id": "S15",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Ana fikir çok güçlü. Ancak mevcut cevapta 'ilk/ikinci çift ve küçük/büyük isim biçiminde devam ederek' sözleri tam çözümün yerini tutmuyor. Yazardan bütün konuşma istendi; aşağıdaki somut onarım elde edildi ve bağımsız taramayla doğrulandı: 336 farklı-kesişen özel liste, 84 açık konuşma ve her konuşmada dinleyici için tam iki olası suçlu. Tam sürüm uzun bölüm seçeneği olarak değerlidir.",
+    "objections": ["Mevcut answer ortak gizli grubu kurduktan sonraki iki açık mesajı yazmıyor. Okuyucunun protokolün geri kalanını kendi bulması bekleniyor; bu yüzden mevcut metni eksiksiz çözüm saymıyorum.", "Sekiz isim için yedi ayrık eşleştirme satırı ve grupların içindeki çiftlerin herkesçe bilinen sırası açıklanmalı.", "Listeler aynıysa iki kişi arasından suçlu bulunamaz; bu daldaki hedefin yalnız eşitliği fark edip durmak olduğu netleştirilmeli.", "Polisler çok zeki olsa da bu uzun bir bilgi güvenliği protokolü. Kısa doğal gizem gibi satmak formatı yanıltır."],
+    "proposedFix": "Tam konuşmayı ekle. Ortak ilk satır AB, CD, EF, GH olsun. K1'in özel listesi AB, K2'ninki BC, suçlu B iken: (1) K1 'Çiftim birinci satırda.' (2) K2 'Benim iki ismim ya ABCD grubunda ya EFGH grubunda.' (3) K1 'Çiftim doğru grubun içindeki ilk çift', yani AB veya EF. (4) K2 'Suçlu, bu çiftin alfabetik ikinci ismi', yani B veya F. İki komiser kendi özel bilgisiyle B'yi bulur. Dinleyici aynı konuşmayı üreten K1=EF, K2=FG, suçlu F dünyasını dışlayamaz. Bütün farklı-kesişen çiftler için bu iki son mesajlı yöntem çalışır. K2'nin listesi aynı satırdaki bir çiftse gerçek suçlu ortak olduğundan iki liste aynıdır; 'Listelerimiz aynı' deyip durmak hangi çift olduğunu dışarıya söylemez.",
+    "score": 4,
+    "mechanismDuplicate": false,
+    "reasoningValid": false,
+    "validationNote": "reasoningValid mevcut yazılı cevabın tamamlanmışlığına göre false verildi. proposedFix'teki tam protokol bağımsız JavaScript durum taramasında doğru bulundu: 7 satırlı K8 eşleştirme tablosu, 336 özel liste çifti, 84 transkript, her transkriptte 2 olası suçlu. Bu onarım asıl aday metnine alındıktan sonra mantık geçerli sayılabilir."
+  }
+]

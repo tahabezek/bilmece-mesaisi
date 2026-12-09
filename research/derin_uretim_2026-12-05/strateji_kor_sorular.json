@@ -1,0 +1,22 @@
+[
+  {
+    "id": "S02",
+    "title": "Oyları değiştirmeden kazananı değiştirmek",
+    "question": "Üç mahalle temsilcisi yeni kültür merkezini seçiyor: eski okul, han ya da istasyon. Ayla okulu hana, hanı istasyona tercih ediyor. Bora hanı istasyona, istasyonu okula tercih ediyor. Cem istasyonu okula, okulu hana tercih ediyor. Karar iki oylamada çıkacak: önce iki bina yarışacak, kazanan üçüncü binayla karşılaşacak. Herkes her oylamada gerçekten daha çok istediği binaya oy verecek. Sekreterin oy hakkı yok; yalnız ilk eşleşmeyi seçebiliyor. Sekreter, bu üç binadan istediği herhangi birini kazandırabilir mi?"
+  },
+  {
+    "id": "S03",
+    "title": "Yerleşemeyen dört arkadaş",
+    "question": "Dört arkadaş bir gezide ikişer kişilik iki odaya yerleşecek. Herkesin oda arkadaşı tercihi belli. Ali önce Bora'yı, sonra Cem'i, en son Deniz'i istiyor. Bora önce Cem'i, sonra Ali'yi, en son Deniz'i istiyor. Cem önce Ali'yi, sonra Bora'yı, en son Deniz'i istiyor. Deniz'in sıralaması ne olursa olsun değişmiyor. Otelci öyle bir yerleşim arıyor ki farklı odalarda kalan iki kişi, mevcut eşlerini bırakıp birbiriyle aynı odaya geçmeyi karşılıklı olarak istemesin. Otelci bunu başarabilir mi?"
+  },
+  {
+    "id": "S14",
+    "title": "Finale kalmak için bıraktığı yarış",
+    "question": "Bir yarışmada üç kişi kalmış: Arda, Bora ve Cem. Son dayanıklılık yarışını kazanan, finalde karşılaşacağı kişiyi diğer ikisinden seçecek. Bora ile Cem, finalde birbirleri yerine Arda'yla karşılaşmayı kesin olarak tercih ediyor; bunu Arda da biliyor. Arda'nın şu anki amacı, gücünü koruyarak finale kalmak. Yarışın başında sağlam durmasına rağmen kendi isteğiyle bırakıyor. Seyirciler 'Final şansını çöpe attı' diyor. Arda neyi fark etti?"
+  },
+  {
+    "id": "S15",
+    "title": "Dinlenen hatta gizli anlaşma",
+    "question": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Listeleri farklıysa ortak tek kişiyi öğrenebilecekler. Ama telefonları, suçluyu onlardan önce bulursa zarar verecek kişilerce dinleniyor. Komiserler önceden tanışmıyor, ortak şifreleri yok; konuşulan yöntemi dinleyenler de duyuyor. Birbirlerine suçluyu öğretip dinleyenleri belirsizlikte bırakabilirler mi?"
+  }
+]

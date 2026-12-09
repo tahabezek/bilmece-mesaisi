@@ -1,0 +1,327 @@
+[
+  {
+    "id": "B-001",
+    "sourceAuditId": "B-001",
+    "contentHash": "654bf0a914124e7179921e17eb38658eb212fbeb82cd30d5397b9febffcd3fb1",
+    "decision": "kabul",
+    "reasoning": "Badana bir iş, Adana şehir, dana hayvan, ana anne anlamındadır; baştan birer b, a, d silinmesi dört ipucunu aynı sözcükte sağlar. Candan bir can şiirsel bir anne betimidir, tek başına kesin sözlük tanımı değildir; burada kalan üç halkayla birlikte zinciri destekliyor. Sadeleştirme badana cevabını önceden veren repliği kaldırmış, kurucu zincir koşullarını korumuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "badana[1: ]=adana; adana[1: ]=dana; dana[1: ]=ana.",
+      "Dört aşamanın iş/şehir/hayvan/ana kategorileri ayrı ayrı kontrol edildi; kaynak dışı yeni sözcük eklenmedi."
+    ]
+  },
+  {
+    "id": "B-010",
+    "sourceAuditId": "B-010",
+    "contentHash": "07ee7c9a40fd5c1f4e5d58b2f04fff0e42b6aedf1ea4daee4af1936763220166",
+    "decision": "kabul",
+    "reasoning": "Kerem bekârsa Necmi→Kerem, evliyse Kerem→Hikmet istenen evli→bekâr bakışıdır. İki durum bütün soruda verilen evli/bekâr seçeneklerini kapsıyor. Sadeleştirmede iki yön ve uç kişilerin durumları kaybolmamış.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kerem=evli veKerem=bekâr iki modelde de en az bir evli→bekâr bakışı var.",
+      "Kimin evli/bekâr olduğunu bütünüyle öğrenme ile böyle bir ilişkinin varlığını bilme ayrıldı."
+    ]
+  },
+  {
+    "id": "B-012",
+    "sourceAuditId": "B-012",
+    "contentHash": "1ae1f650e37a8ccb44d35a86618a27cc4d0b082c5a7753e36f1655e4a8361f28",
+    "decision": "duzelt",
+    "reasoning": "50 kg hesabı yalnız su eksilip başlangıçtaki 1 kg kuru maddenin korunması altında doğrudur. Sade soru bu korunum koşulunu söylemiyor; yanıt onu kuruma modeli diye ilk kez getiriyor. Günlük kuruma matematik modelinde bu doğal bir açıklık olabilir, fakat kesin sayı için kullanılan kurucu varsayım soruda açık olmalı. Kaynağın yanlış yüzdebir sözünü çıkarmak bu koşulu açıkça korumuyor.",
+    "counterexample": "Son su oranı%98 tek başına kuru maddenin miktarını vermez: kuru madde 1 kgise 50 kg, 0, 8 kgise 40 kgolur. İki oranın sayısal bilgisi bu durumları ayırmaz; 50 yi zorlayan ek koşul kuru maddenin sabitliğidir.",
+    "requiredEdit": "Yeni bir gizli olay eklemeden kuruma modelini soruda açıklaştır: Kuruma sırasında yalnız su eksiliyor, kuru madde miktarı değişmiyor. Kaynağın kuruma bağlamı bunun açıklık sayılmasına izin veriyorsa küçük model açıklaması olarak onaylanabilir; aksi hâlde 50 kgkesin yanıtı yayımlanmamalı.",
+    "confidence": "yuksek",
+    "tests": [
+      "Kuru madde 1 kgkorunursa 0, 02 M=1→M=50.",
+      "Kuru maddeyi sabitlemeden yalnız iki su yüzdesinden toplam kütle tekleşmiyor."
+    ]
+  },
+  {
+    "id": "B-015",
+    "sourceAuditId": "B-015",
+    "contentHash": "765fb3212dfc9612d01fa9d69a633908ca1ad14a72aae1de80cf1ae119066514",
+    "decision": "kabul",
+    "reasoning": "Kartlar aynıysa gördüğünü yazanDefne, farklıysa tersini yazanHikmet doğru yazar. Özel renkleri öğrenmek gerekmeksizin en az bir doğru garanti edilir. İki renk, tek yanıt, eşzamanlılık ve ön plan kaynakla aynı.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "KK, KM, MK, MMdört renk çiftinde tam bir kişi doğru yazar.",
+      "Plan kartlar takıldıktan sonra konuşma veya ek işaret gerektirmez.",
+      "Bağımsız program taramasında 4 renk çiftinin tamamında tam 1 kişi doğru yazdı."
+    ]
+  },
+  {
+    "id": "B-025",
+    "sourceAuditId": "B-025",
+    "contentHash": "f106518c4e9352c5e628a5be7fe0ef02eeced884f8e02801c923c92c658b55be",
+    "decision": "kabul",
+    "reasoning": "Net 270 ödemenin içinde 250 restoran+20 kurye vardır; 20 yi yeniden eklemek aynı parayı ikinci kez sayar. İlk 300 ün ayrık dağılımı 250+20+30 dur. Tüm tutarlar sade metinde korundu; kayıp miktarın bulunması değil yanlış toplamın teşhisi isteniyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "300=250+20+30 ve 270=250+20 eşitlikleri kontrol edildi.",
+      "90×3=270 yanlış değil; hata yalnız netödemeye içindeki kurye payını yeniden eklemek."
+    ]
+  },
+  {
+    "id": "B-128",
+    "sourceAuditId": "B-128",
+    "contentHash": "3dc12dc139689156b6ccaa2dcd28571a809e04dcdac378e4a8ab179782f2a356",
+    "decision": "kabul",
+    "reasoning": "Kenarları 1 molan uygun bir küp seçmek soru sınırına uyar. İnce 1, 5 mçıtayı uzay köşegeni boyunca yerleştirmek mümkün; √3≈1, 732>1, 5. Yüz köşegeni√2≈1, 414 yetmediği için gerçek keşif üçüncü boyuta geçmektir. Kaynak kutu ölçülerini daha küçük sabitlemiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "1²+1²+1²=3>1, 5²=2, 25; her kenar≤1.",
+      "Çıtanın kırılması, kısalması veya bükülmesi kullanılmadı; ince olma koşulu mevcut."
+    ]
+  },
+  {
+    "id": "B-029",
+    "sourceAuditId": "B-029",
+    "contentHash": "45cb1144a70b22dc1d83ec68aef09566957fdc7f5fa99562f76495abafef07b8",
+    "decision": "kabul",
+    "reasoning": "Hareketli paranın merkezi yarıçapı 2 rolan yörüngede 4πryol alır. Sabit çemberle temasta kayma yoksa merkez hızının büyüklüğü rωolur; toplam dönüş açısı 4π, yani 2 turdur. Sabit masa referansı sonucu belirsiz yerel temas çerçevesinden ayırıyor. Sade metin bu gerekli açıklığı korumuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dolanımaçıθiçin merkez 2 rθyol alır, dönüşaçısı 2θ; θ=2π→4π.",
+      "İçten yuvarlanma, kayma veya farklı yarıçap gibi başka modeller soruda dışlanmış."
+    ]
+  },
+  {
+    "id": "B-030",
+    "sourceAuditId": "B-030",
+    "contentHash": "f3134f61519af72078bd4ce834706c5ab5b77f412ce9f526409fd76fcb272af8",
+    "decision": "kabul",
+    "reasoning": "Yolculuklardaki kilit kümeleri sırasıyla{H}, {H, N}, {N}dir. Her adımda en az bir kilit kapalı ve anahtarlar sahiplerinde olduğundan, sorudaki kilitli kutuyu açamayan taşıyıcı listeyi göremez. İki kilidin birlikte takılması ve çoklu yolculuk kaynakta mevcut; yeni iletişim olanağı icat edilmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "H→N: {H}; N→H: {H, N}; H→N: {N}; sonundaNyerinde kendi anahtarıyla açar.",
+      "Anahtarın bir kez bile taşınmadığı ve açık kutunun taşıyıcıya verilmediği kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-032",
+    "sourceAuditId": "B-032",
+    "contentHash": "3fac29faad052769f0995638a2362e94fe92f43d2e09c4d459ae6d07519d6ac4",
+    "decision": "kabul",
+    "reasoning": "İki günlük konumları aynı zaman ekseninde üst üste koyunca 09.00 daki sıraları 17.00 de tersine dönmüş olur. Aynı yoldaki sürekli yürüyüşler arasındaki konum farkı işaret değiştirir; en az bir sıfır yani aynı saat/nokta vardır. Molalar sürekliliği bozmaz. Sade metin iki ortak saat ile aynı yolu korumuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "09.00 konumfarkı−L, 17.00 konumfarkı+L; ara değer ilkesi en az bir kesişim verir.",
+      "Sabit hız, aynı mola veya ortada karşılaşma gibi verilmeyen koşullar kullanılmadı."
+    ]
+  },
+  {
+    "id": "B-035",
+    "sourceAuditId": "B-035",
+    "contentHash": "1149051eabab3bb1243794acd0c042ff4bf1b872d8cee948dfd3eae13b6c6dbf",
+    "decision": "kabul",
+    "reasoning": "27 eşit küpün 3×3×3 ayrımında içte kalan küçük küpün başlangıç dış yüzünden gelen hiçbir yüzü yoktur. Altı yüzün her biri ayrı bir kesme düzlemi gerektirir; tek düz kesim bu kesilmeden kalacak tek parçanın iki farklı yüzünü birden yaratamaz. Parçaların yeniden dizilmesi yüz alt sınırını azaltmaz. Her eksende iki kesimle 6 yeter.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Alt sınır: merkez parçanın 6 yeni yüzü; üst sınır: üç yönde 2 şer düz kesim.",
+      "Üst üste koyma serbestliği özellikle korunmuş; cevabı daha kolay bir sabit blok sorusuna dönüştürmemiş."
+    ]
+  },
+  {
+    "id": "B-036",
+    "sourceAuditId": "B-036",
+    "contentHash": "cc1274626f01c5221b467141117a40fd19bca938fdd1a7015aacd8c10184796d",
+    "decision": "kabul",
+    "reasoning": "Doğrucu solundakini yalancı diye doğru tanımlar; yalancının aynı ifadesi yanlış olduğundan solu doğrucudur. Türler çember boyunca değişmek zorunda; tek 7 de ilk türe zıt dönüş çelişkisi çıkar. Yeni cevap yalnız sayı-kural uyumsuzluğunu söylüyor, kaynaktaki biri sayılmamış gibi yeni olay üretmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Alternasyon 7 kenardansonra ilk kişinin türünü tersine döndürür; 2 renkli tek çevrim olanaksız.",
+      "Gerçek sayının mutlaka 8 veya kesin bir kişinin unutulduğu sonucu çıkarılmamış."
+    ]
+  },
+  {
+    "id": "B-043",
+    "sourceAuditId": "B-043",
+    "contentHash": "ec7adc75d31b44f6138d02fd2b86d2acc03373d1cf006c49cfa3252e7b186ade",
+    "decision": "kabul",
+    "reasoning": "ÇÇçekilince çikolata 2 azalır; LLveÇLdurumlarında çikolata sayısı değişmez. Bu nedenle başlangıç 9 tekliği korunur ve 0 olamaz. Her tur toplam 1 azaldığından son 1 parça zorunlu çikolatadır. Bütün işlem kuralları sade soruda mevcut.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "ÇÇ: (C, L)→(C−2, L+1); LL→(C, L−1); ÇL→(C, L−1).",
+      "Her geçiş toplamı 1 azaltır veCmod 2=1 korur; 19 dan 1 e 18 turda ulaşılır.",
+      "Bağımsız programla başlangıçtan erişilen 65 durum tarandı; tek terminal(1 çikolata, 0 lokum)."
+    ]
+  },
+  {
+    "id": "B-045",
+    "sourceAuditId": "B-045",
+    "contentHash": "c7b9348a26e264dff72d5974bc6ddad1ddbb2e0a64b7c85b89b3e18b0d33c562",
+    "decision": "kabul",
+    "reasoning": "Doğru sayının tek olması, birbirinden farklı 10 cevap içinde en çok 1 doğrucu bırakır.0 doğrucu varsayımı 10 yalancı demektir; 10 cevabı bu durumda doğru çıkıp çelişir. Tam 1 doğrucu ve 9 yalancı zorunlu, 9 cevabı doğru kişidir. Sade metin bütün cevap kümesini korumuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "T≤1 veT≠0→T=1, L=9.",
+      "1..10 arasındaki hercevap bir kez verilmiş olduğundan 9 diyenin varlığı garanti."
+    ]
+  },
+  {
+    "id": "B-051",
+    "sourceAuditId": "B-051",
+    "contentHash": "fe4c867547df4dad3bf5044663275d6c94a8f4e96f2561fb51580eee1998b318",
+    "decision": "kabul",
+    "reasoning": "Defnenin ilk bilmiyorum sözü onun 1/5 olmasını eler. Necmi kendi sayısı 1, 2, 4, 5 ise Defnenin tek mümkün komşusunu ve dolayısıyla büyük-küçüğü bilirdi. Bilmiyorum dediği için Necmi 3 olur. Defne 2/4 ile artık yönü bilir; son söz tutarlıdır. Sıralı doğru konuşma açık verildiğinden ek gizli bilgi gerekmez.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç 8 sıralı ardışıkçift; ilk sözden sonraD∈{2, 3, 4}.",
+      "Nikinci sözünden sonra yalnız(D, N)=(2, 3), (4, 3)kalır; son söz ikisinde de doğru.",
+      "Sıralı bilgi süzmesi programla tekrarlandı; son dünyalar(Defne 2, Necmi 3)ve(Defne 4, Necmi 3)."
+    ]
+  },
+  {
+    "id": "B-054",
+    "sourceAuditId": "B-054",
+    "contentHash": "ec6ad6a5f02ff03cbdc5ef8b7dd7c1fd94e7946990e6495c131f9ab2791f590c",
+    "decision": "kabul",
+    "reasoning": "Karşılıklı tanışıklıkta derece 0 ve 29 birlikte bulunamaz; herkesi tanıyan 29 kişisi 0 kişisini de tanımış olurdu.30 kişiye en çok 29 farklı derece kalır ve güvercin yuvasıyla tekrar zorunludur. Kaynaktaki herkes birkaç kişiyi tanır yan repliğinin çıkarılması iddiayı bozmaz; hatta 0 aizin verilen daha genel durumu da kanıtlıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Derece kümesi{0, ..., 29}içinde 0 ve 29 aynı anda yok; en çok 29 değer.",
+      "Kişinin kendini saymaması ve tanışıklığın karşılıklılığı sade soruda açık."
+    ]
+  },
+  {
+    "id": "B-060",
+    "sourceAuditId": "B-060",
+    "contentHash": "d49aec05baa493be16e16930321c57148a80e29d07e3d8d92f87be53cb9812b3",
+    "decision": "duzelt",
+    "reasoning": "0/1 gizli seçim planı çalışır ancak Hikmetin seçimin 0 veya 1 olduğunu bilmesi gerekir. Mevcut cevap seçimi ondan gizli yapıyor; asıl soruda yalnız benim sayım diyor, aralığı kendisine bildirmiyor. Açık bilgi olmadan Hikmet 1/3 tutmuşken de toplamın eşiğin hangi yanında kaldığını bilemeyebilir. Aralığı tek sorunun içine koymak planı yeni özel bilgi olmadan tamamlar.",
+    "counterexample": "Hikmet yalnız kendi 1 sayısını bilip ötekinin gizli sayısının 0 veya 1 le sınırlı olduğunu bilmiyorsa, ötekinin 0 seçtiği toplam 1 ve 2 seçtiği toplam 3 durumlarını ayıramaz.1 tutmuşken de bilmiyorum cevabı doğrudur; yanıt kodu tekleşmez.",
+    "requiredEdit": "Tek soruyu Gizlice seçtiğim 0 veya 1 sayısıyla sizin tuttuğunuz sayının toplamı 2 den büyük mü biçiminde kur; Hikmet seçim değerini bilmiyor ama 0/1 aralığını biliyor diye açıklamayı tamamla. Ayrı ikinci soru gerekmez.",
+    "confidence": "yuksek",
+    "tests": [
+      "Aralık bilgisi verildiğindeH=1→hayır, H=2→bilmiyorum, H=3→evet.",
+      "Gizli seçim mutlaka adil/rastgele olmak zorunda değil; iki olasılığı karşı tarafın ayıramaması yeterli."
+    ]
+  },
+  {
+    "id": "B-063",
+    "sourceAuditId": "B-063",
+    "contentHash": "8c9b7480aa7e2a9f69e4e4fee954142388b95b167ee6ab95eefff025decefbb4",
+    "decision": "kabul",
+    "reasoning": "İşlemf(x)=x/2+1 dir; tersig(y)=2(y−1).3 ten 7 ters adım 4, 6, 10, 18, 34, 66, 130 verir. İleri yolda bütün sayılar çiftken yarılanır ve her iade bir simittir; gizli kesirli simit gerekmez. Sabit nokta 2 ye göre farkın yarılanması da aynı sonucu verir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "130→66→34→18→10→6→4→3 ileri 7 adım.",
+      "Sonfark 3−2=1; ilkfark 2⁷=128; ilkadet 130."
+    ]
+  },
+  {
+    "id": "B-067",
+    "sourceAuditId": "B-067",
+    "contentHash": "4a2ef6407dc7591b4a9ffffe06980ef2a3355b0f6b86c0a0f8ecf6af25cc8707",
+    "decision": "duzelt",
+    "reasoning": "Ana sonuç ve son gelenin geliş anı kanıtı sağlam: en geç giriş, maxbaşlangıç, tüm önceki tek ziyaret aralıklarıyla kesişir. Ancak cevap son cümlede en erken ayrılmadan hemen önceyi de her durumda öneriyor. Çiftlerin yalnız uç anda karşılaştığı kapalı-aralık modelinde ortaklık tek an olabilir; ondan hemen önce herkes içeride değildir. Gereksiz alternatif zaman ifadesi kaldırılırsa soru değişmeden doğru kalır.",
+    "counterexample": "Bir kişi 09.00–10.00, biri 10.00–11.00, diğerüçü 09.30–10.30 arasında odada olsun; geliş/çıkış uçanları içeride sayılırsa bütün çiftler karşılaşır ve beşi tam 10.00 da birliktedir. Ama en erken ayrılmadan hemen önce 10.00 dan önce ikinci kişi henüz gelmemiştir.",
+    "requiredEdit": "Son cümledeki en erken ayrılanın ayrılmadan hemen önceki anı da seçilebilir alternatifini çıkar. Son gelenin geliş anı kanıtı yeterli; pozitif ortak süre gibi yeni koşul ekleme.",
+    "confidence": "orta",
+    "tests": [
+      "Tek ziyaret aralıkları için maxgiriş≤minçıkış, ikişer kesişimden çıkar.",
+      "Uç noktada tek-an ortaklığı karşımodeli bütün ziyaretlerin tek ve pozitif süreli olmasını koruyor."
+    ]
+  },
+  {
+    "id": "B-079",
+    "sourceAuditId": "B-079",
+    "contentHash": "4153d0231748776e9e0b00342304bbb56287b4a83ceee20202afb7d630579ef3",
+    "decision": "duzelt",
+    "reasoning": "Necmi cevabı ancak her sözün kendi tamamlanma anından sonraki konuşmayı şart saydığı yorumda tekleşir. Metin sözlerin ne zamandan beri susma şartını başlattığını ve önceki konuşmanın sayılıp sayılmadığını açıkça vermiyor. Hikmetin hemen önce duyduğu Necmi cümlesini kendi konuşma şartını sağlamış sayan okumada ikisi de konuşabilir. Bu küçük dil tuzağı mevcut hâliyle matematiksel tek cevap kesinliğine sahip değil.",
+    "counterexample": "Hikmetin sen bana tek kelime etmedikçe ifadesi kendi cümlesinden hemen önceki Necmi konuşmasını da sayıyorsa onun şartı zaten sağlanmıştır. Necminin şartı da Hikmetin cevabıyla sağlanır; iki kişi de sözlerini bozmadan konuşabilir. Özel yeni geçmiş gerekmiyor; yalnız iki mevcut cümle kullanılıyor.",
+    "requiredEdit": "Tutulacaksa sözlerin her kişinin kendi cümlesi bittikten sonra yürürlüğe girdiğini ve yalnız o andan sonraki karşı konuşmanın şartı sağlayacağını açıklaştır. Bu açıklığın kaynak anlamı sayılıp sayılmadığı editörce onaylanmalı; varsayımı sessizce cevapta kullanma.",
+    "confidence": "yuksek",
+    "tests": [
+      "Cümle-sonrası başlatma yorumundaNecmi serbest, Hikmet bekler.",
+      "Hemen önceki konuşmayı sayan yorumda iki şart da sağlanır; aynı iki cümleden tek kişi zorunlu çıkmaz."
+    ]
+  },
+  {
+    "id": "B-084",
+    "sourceAuditId": "B-084",
+    "contentHash": "5fcb1bad7d86cf2c5b231f3e8e6d95425f09dc42eabfe5f50b98ad557b862038",
+    "decision": "kabul",
+    "reasoning": "Dokuz eşit ağırlıklı kullanıcının sıralı konumları 4 muhasebe, 2 insankaynakları, 3 bilgiişlemdir; 5.kişi insan kaynakları konumundadır. Ocağın solunda en az 5 kişiye yaklaşmak, en fazla 4 kişiden uzaklaşmaktan daha fazla kazanç; sağında en az 6 ya yaklaşmak en fazla 3 ten uzaklaşmaktan üstün. Toplam mutlak mesafe ağırlıklı medyanda minimize olur; yakınlık uzunluğunu bilmek gerekmez.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "MaliyetF(x)=4|x−a|+2|x−h|+3|x−b|, a<h<b.",
+      "a<x<hbölgesinde eğim−1; h<x<bbölgesinde+3; dışbölgelerde−9/+9; tek minimumh."
+    ]
+  },
+  {
+    "id": "B-094",
+    "sourceAuditId": "B-094",
+    "contentHash": "12347c82e52464b319f7d72c72ef4f17317b26f1c33e63a0c8a1caea4eaac676",
+    "decision": "kabul",
+    "reasoning": "Üç rakamla iki-haneli 9 aday var. Başlangıç boşken nbasışta en fazla n−1 pencere oluşur; en az 10 gereklidir.1121322331 tam 9 ikiliyi birer kez içerdiğinden alt sınıra ulaşır. Onay/sıfırlama/yanlışta kilitlenmeme ve tek tek basma koşulları kaynakla aynı ve açık.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Pencereler 11, 12, 21, 13, 32, 22, 23, 33, 31: bütün 3²adaylar.",
+      "En az 10 iddiası yalnız çalışan bir örneğe değil n−1 pencere alt sınırına dayanıyor; başta boş ekran koşulu korunmuş."
+    ]
+  },
+  {
+    "id": "B-095",
+    "sourceAuditId": "B-095",
+    "contentHash": "e99ecfed8b40d87adc03bf17158c40b837a138ff7bb9a1f5106bf4f7fc197b6e",
+    "decision": "kabul",
+    "reasoning": "Çevre 200 cmbeşe bölününce her dilime 40 cmdış kenar düşer. Kare merkezi her kenara 25 cmuzaktır; dilimin sınır yayı bir köşeyi dönse bile merkezle kurulan üçgenlerin yükseklikleri aynı 25 tir. Toplam alan 25×40/2=500 cm²olur. Merkezden ardışık sınır noktalarına kesilen sektörler bağlantılıdır. Tek parça ve aynı kalınlık koşullarıyla miktar/çıtır payı birlikte eşitlenir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıcı bir köşe seçilen 5 sektör çokgen alan formülüyle hesaplandı: 500, 500, 500, 500, 500 cm².",
+      "Köşe geçen sektörler ayrı üçgenlerin birleşimi olarak sayıldı; bir 40 cmçevre parçasının düz bir kenar olduğu varsayılmadı."
+    ]
+  },
+  {
+    "id": "B-124",
+    "sourceAuditId": "B-124",
+    "contentHash": "6227ca8aa4380f3052518682120a05caa255bc8e53b6d4f40aa8cb2f7cd106f4",
+    "decision": "kabul",
+    "reasoning": "Aynı ailede Elifin kendi dışındaki kız/erkek sayı eşitliğiK−1=E; Emirin erkek sayısının kızların yarısı olmasıE−1=K/2 verir. BuradanK=4, E=3 tekleşir ve sayımlar doğrudan doğrulanır. Sade metin kardeş grubunun aynı aile olması, kendini saymama ve iki ayrı alıntıyı koruyor. Güncel kâğıt aktarımı kaynağına sadık.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Elif: kızkardeş 3, erkekkardeş 3; Emir: erkekkardeş 2, kızkardeş 4.",
+      "İsimlerin cinsiyetini varsaymayı bile gerektirmeden 4 cinsiyet ataması ve 0..20 çocuk sayıları tarandı; yalnız Elifkız/Emirerkek, K=4, E=3 uyumlu. Cebir kalan atamalardaki negatif/yetersiz aileleri de eler."
+    ]
+  }
+]

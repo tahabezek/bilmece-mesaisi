@@ -1,0 +1,40 @@
+STRATEJİ, TEŞVİK VE BİLGİ PROTOKOLLERİ — 5 ARALIK 2026
+
+Kapsam: 15 ciddi aday/eleme kaydı. Bunların 15'inin de yayınlık yeni bilmece olduğu iddia edilmiyor. Kullanıcının son eleştirisi nedeniyle daha önce araştırılmış bir ilkeye yeni kişi adı eklemek, yeni üretim puanı getirmedi. YAYIN_KURALLARI.md okundu; matematik ve kitap klasiği kapıları uygulandı. Yeni üretim ile yeniden anlatılmış güçlü kaynaklı problem ayrı yazıldı.
+
+En güçlü kısa/orta aday: S02 Oyları değiştirmeden kazananı değiştirmek. Soru kendi sosyal bağlamında çalışıyor; hesap yok, yalancı yok, kendine gönderme yok. Üç tercih sırası sesle yorucu; görsel bir tercih kartı gerekli. Gündem seçme ilkesinin bilinen Condorcet mekanizması olduğu açıkça yazıldı.
+
+İkinci aday: S03 Yerleşemeyen dört arkadaş. Üç olası eşleşmenin her birini bozan insan tercihi, doğal oda yerleşimi sorununa bağlı. Yine de özgün bir mantık teoremi değildir; stable-roommates karşı örneğinin Türkçe kurgusudur. Bağımsız denetçi çizelge/matematik hissini ciddiye almalı.
+
+S14 Finale kalmak için bıraktığı yarış: sayısız ve anlaşılır, ancak kolay. Kesin tercih soruda verildiğinden cevap görünür olabilir. Tercihi gizleyip 'Bora/Cem mantıklı insanlardır' diyerek kesinlik satmak yasak; yeni zorlu sürüm sırf uzatmayla kurulmaz.
+
+S01 Gizli bağışçı: güçlü modern fikir. Ama 062 Maaş ile özel girdilerden ortak sonuç üretme akrabalığı ve tek-çift hesabı yüzünden öne itilmemeli.
+
+S05 Satranç bilmeyen aracı: temiz ve çekici, ancak bilinen mentalizm numarası. 'Yeni ürettim' diye sunulması kullanıcının eleştirdiği hatayı tekrarlardı.
+
+S15 İki komiser: belki bütün kolun en derin fikri. Açık konuşma, önceden ortak sır olmadan ortak sır üretebilir. Ancak tablo ve uzun açıklama gerektiren kaynaklı bir araştırma problemi. Uzun bölüm için saklandı; basitçe Türkçe isim koymak yeni bilmece değildir.
+
+Doğrudan elenenler:
+- S04 Vickrey: mekanizma tasarımı dersi, soru uzun koşul listesine muhtaç.
+- S06 Son teyit: mutlak kesinlik şartına dayanan teknik olanaksızlık; doğal kısa sahneye çevrilemedi.
+- S07 Russian Cards: Fano üçlülerini öğrenmeden çözümü anlamak zor; matematiksel kod.
+- S08 Chomp: yapıcı çözüm yerine varlık ispatı, soyut oyun.
+- S09 Uçtan çek seçimi: toplam/yarı/tek-çift; açık matematik.
+- S10 Otel banknotu: yaygın ekonomik anlatı, yeni değil.
+- S11 Rastgele yanıt: istatistiksel tahmini kesin bilgi gibi sunma riski.
+- S12 Beş kart: güçlü klasik ama kodlama matematiği ve uzun çözüm.
+- S13 Aslanlar: sırf soruyu çalıştırmak için kurulmuş büyülü dönüşüm; kesin ret.
+
+Tekrar taramasında bulunan önemli kayıtlar:
+- 033 Altlık Oyunu: merkezden başla ve simetriyi taklit et. Bu aileye yeni bir masa nesnesi koymak yeni fikir sayılmadı.
+- 062 Maaş: gizli maskeleme ve halka toplama zaten var.
+- 065 Zarflar: bir adım önden okuma zaten var.
+- 088 Çekiliş: gizli alıcı/verici eşleme zaten var.
+- 091 Makine: kesen/seçen fiyatlandırması matematik ve bilinirlik nedeniyle elenmiş.
+- 094 Kilit: 1,2,3 tuşlu iki haneli kod için örtüşen deneme dizisi zaten var. De Bruijn fikri yeniden üretilmedi.
+- Eski seçim panelindeki Üçlü Düello: bilerek ıskalama yeniden üretilmedi.
+
+Kaynak yaklaşımı:
+Özgün araştırma ve üniversite dersleri tercih edildi: Chaum 1988 (CMU aynası), Condorcet/gündem çalışması, CMU stable-matching ve Vickrey dersleri, Halpern'in ortak bilgi çalışması, Russian Cards araştırmaları, Kleber'in MIT'deki makalesi, Winkler'in DIMACS konuşma özeti. Gerçek gösteri için ChessBase'in çağdaş raporu kullanıldı; gerçek Survivor olayından yalnız teşvik fikri alındı ve gerçek olayın daha karmaşık olduğu açıklandı. Uygun birincil kaynağı doğrulanmayan S09/S13 için URL icat edilmedi.
+
+Bu dosya bağımsız alt ajan denetimi değildir. Üretici öz eleştirisidir. Her kayıt başka bir ajan tarafından ayrıca kontrol edilmeli.

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P01",
+    "reviewer": "Yapı kolu ikinci bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Çekirdek çözüm marangozluk bilgisine değil, yer belirleme ile kalıcı sabitlemenin ayrı aşamalar olduğuna dayanıyor. Yerinde ölçü alma gereği ile son boyadan önce delmenin bitmesi birlikte korunabiliyor: geçici yerleştir, işaretle, çıkar, del, boya, sonra kalıcı monte et. Normal bir mobilyanın sabitlenmeden önce yeniden çıkarılabilmesi özel gizli yetenek değil. Böylece iki bütünsel sıradan birini seçme zorunluluğu kalkıyor. Kendi küçük olay modeli olarak çalışıyor; gündelik montaj tecrübesi olanlar için kolay kalması ayrı bir kalite sınırı.",
+    "objections": [
+      "Sorudaki 'kitaplığın bağlantı delikleri' sözü, deliklerin kitaplıkta mı duvarda mı olduğunu ilk okumada belirsiz bırakıyor. Boyacı koşulundan duvar delikleri amaçlandığı anlaşılıyor; bunu doğrudan belirtmek daha temiz.",
+      "Mevcut cevap önce deliklerin açıldığını, sonra kitaplığın çıkarıldığını söylüyor. Oysa soru arkasına el girmediğini öne çıkardığı için bu sıra, delme işleminin kitaplık içerideyken nasıl yapılacağına dair gereksiz bir ustalık tartışması açıyor. İşaretledikten hemen sonra çıkarıp dışarıdayken duvarı delmek bütün kuralları koruyor ve teknik varsayımı azaltıyor.",
+      "İşaretleme ile delmeyi ayrı anlar olarak söylemek geçici yerleştirmeyi mümkün kılan ipucudur; cevabı tamamen vermiyor. Daha zor görünsün diye bu ayrımı silmek adilliği azaltır.",
+      "Çözüm normal bir kitaplığın henüz kalıcı bağlanmadan nişe girip çıkabildiği modele dayanır. Soru bir üniteyi anlatıyor ve ilk yerleştirmenin geri alınamaz olduğunu söylemiyor; özel olarak içeride örülen veya yapıştırılan bir yapı gibi görselleştirilmemeli.",
+      "Genel aşamalara bölme ilkesi yeni değildir; bütün somut süreci kendi kurmuş olması yeni bir teorem veya görülmemiş çözüm iddiasını haklı kılmaz. Metin böyle bir iddia yapmıyor."
+    ],
+    "proposedFix": "Soruda 'Kitaplığın duvardaki bağlantı deliklerinin yerleri...' diye hangi yüzeyin delineceğini açıklaştır. Cevabın hareket sırasını 'Kitaplık geçici olarak oturtulur, yerler işaretlenir; kitaplık geri çıkarılır; duvar delinir ve boyanır; kuruyunca kitaplık yeniden yerleştirilip hazır deliklere sabitlenir' olarak değiştir. Bu iki küçük anlatım düzeltmesinden sonra kaynak dışı bilgiyi gerektirmeyen tamamlanmış bir adaydır. Güçlüğünü 2–3 düzeyinde sunmak daha ölçülü.",
+    "duplicateNote": "C01 değişen dosya sürümüne bağlanmamış onaydı; B07 kontrol ile tahsis arasındaki araya girme hatasıydı. Burada onay, bilgi kaybı veya başkasının araya girmesi yok; bir kişinin hazırlığını kalıcı bitirişten ayırarak boya işini araya alması var. Y08'in önceden kolları çaprazlama hilesi, Y09'un bir zinciri bağlayıcı malzemeye dönüştürmesi veya C04'ün resmî yaprak zinciri aynen uygulanmıyor. İşlem sırası üst ailesi ortak; aynı hazır somut planın nesne adları değişmiş biçimi görünmedi.",
+    "needsVisual": false
+  }
+]

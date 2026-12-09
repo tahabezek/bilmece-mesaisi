@@ -26,10 +26,10 @@
     "id": "e1",
     "who": "defne",
     "gap": 0.3,
-    "rate": "+8%",
-    "pitch": "+28Hz",
-    "text": "Anne, ben çalışmaya başlıyorum!",
-    "not": "Nehir (Ayşe'nin kızı, 13 yaşında): sahnede who = b118_nehir; ses Emel +28 Hz, +8% (son işlem yok)"
+    "rate": "+0%",
+    "pitch": "-14Hz",
+    "text": "Hadi kızım, saat sekiz oldu!",
+    "not": "Ayşe (anne): sahnede who = b118_ayse; ses a1 ile aynı (Emel -14 Hz, +0%). Nehir gitarını kaldırıp odasına koşar, ağzı kapalı (6 Ara: çocuk seslendirilmez)"
    },
    {
     "id": "h1",
@@ -138,14 +138,14 @@
   "TEL İZİ"
  ],
  "cevapsiz": {
-  "kesim": 42.072,
-  "kart": 52.67,
+  "kesim": 42.202,
+  "kart": 52.8,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "ac63b8c8",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: ajan içi bağımsız göz + koordinatör kare kontrolü; parmak ucu yakın planı yok"
+  "sha": "44e87600",
+  "tarih": "2026-12-06",
+  "not": "6 Ara: çocuk sesi kaldırıldı (söz yetişkine geçti); koordinatör şeridi gözle kontrol etti"
  }
 }

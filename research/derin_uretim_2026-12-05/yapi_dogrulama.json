@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-05",
+  "checkedBy": "yapi_uretimi öz denetimi; bağımsız denetim değildir",
+  "Y01": {
+    "fullWord": "ABab",
+    "withoutA": "empty",
+    "withoutB": "empty",
+    "limit": "Sembolik bağ denetimi fiziksel sürtünmeyi veya bir dolama çiziminin doğruluğunu denetlemez."
+  },
+  "Y03": {
+    "allPermutations": 40320,
+    "neededSwap": 25584,
+    "failedAfterAtMostOneSwap": 0
+  },
+  "Y04": {
+    "distinctPairs": [
+      "11",
+      "12",
+      "21",
+      "13",
+      "32",
+      "22",
+      "23",
+      "33",
+      "31"
+    ],
+    "repeat": "094-kilit.json"
+  },
+  "unexecutedPhysicalChecks": [
+    "Y01 gerçek ip dolaması",
+    "Y07 bilek ipi kurulumunun fiziksel denemesi",
+    "Y17 kapalı uçlu deri örgüsünün örülmesi",
+    "Y18 kartpostal kesim şeması"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S03",
+    "sourceAuditId": "P-S03",
+    "contentHash": "13be7f47c71324233de65a1490d66b552acc95a5d76a8055816da3404ba3dd0b",
+    "decision": "kabul",
+    "reasoning": "Yeni cevap yalnız kurulan iki bahsi ve üç mümkün maç sonucundaki ödemeleri açıklıyor. Bir takım kazanırsa Necmi bir çay verip bir çay alır; beraberlikte iki bahis de ona birer çay getirir. Aynı değerli çaylar üzerinden net sonuçlar 0,0,+2 dir. Taraftarların beraberliği düşünmediği yönündeki çıkarımsız özel zihinsel durum paragrafı artık yok. Önceki düzeltme bütünüyle karşılanmış; yeni ipucu gerekmedi.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Galatasaray kazanır: Necmi−1+1=0; Fenerbahçe kazanır: +1−1=0; beraberlik: +1+1=+2 çay.",
+      "Kabul eden iki kişinin beraberliği bildiği karşımodel artık cevapla çelişmiyor; planın geçerliliği onların olasılık hesabına bağlanmıyor."
+    ]
+  },
+  {
+    "id": "B-008",
+    "sourceAuditId": "B-008",
+    "contentHash": "1ba7839a5d492d3683ddf7c927bd4c9613df02dbf7d36cb3c14d44572adee597",
+    "decision": "kabul",
+    "reasoning": "Yeni açık oyun kuralında her bölümün tek alevle tüketim süresi yöne ve öbür alevin varlığına bağlı değil. Bir tütsünün toplam yerel yanma-süresi bütçesi 60 dakikadır. İki uçtan başlayan her alev her dakikada bu bütçeden 1 dakikalık kısım tüketir; alevler buluşana kadar toplam 2 birim/dakika giderek 30 dakikada tütsü biter. İkinci tütsü aynı 30 dakikada tek uçla bütçenin 30 birimini tüketmiştir; kalan 30 birim iki uçla 15 dakikada biter. Böylece 45 garantisi doğrudan sorudaki modelden çıkar,gerçek ürünün evrensel fiziği varsayılmaz.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İlk tütsü: 60 yerel-süre birimi÷2 alev=30 dakika; ikinci tütsü: 60−30=30 kalanbirim÷2 alev=15 dakika; toplam 45.",
+      "Önceki yön-bağımlı 20/40 karşımodel yeni yanma yönü hızı değiştirmez kuralını ihlal eder; artık izinli dünya değildir.",
+      "Tütsülerin aynı uzunlukta veya aynı yerel hız profilinde olması gerekmez; her birinin toplam 60 süresi ve yeni yerel bağımsızlık kuralı yeterli.",
+      "Soru ve cevap modeli açıkça düşünce oyunu olarak sınırlıyor; gerçek tütsülerde her şartta tam 45 ölçümü iddia edilmiyor."
+    ]
+  }
+]

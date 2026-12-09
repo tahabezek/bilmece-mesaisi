@@ -1,0 +1,2332 @@
+[
+  {
+    "id": "B-001",
+    "questionHash": "94e6d6e4ab64bd5977c1afec455cda94ae44840a3f58e375e13ca36da8ca3b14",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Badana → Adana → dana → ana.",
+    "reasoning": "Baştan sırasıyla b, a ve d harfleri silinir. Badana bir iş, Adana şehir, dana hayvan, ana kişinin annesidir. Cevap öncesi badana konuşması doğrudan başlangıç sözcüğünü işaretliyor.",
+    "evidence": [
+      "İlk harf üç kez silinecek; badana konuşması başlangıç kelimesini gösteriyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bilinen sözcük zinciri; kör insan deneyi değil. Referans karşılaştırması: Referans zincir ilk çözümle birebir; bütün sözcükler istenen sınıflarda."
+  },
+  {
+    "id": "B-005",
+    "questionHash": "afcaba663c41f4155939f0141d00ea932c2ee3890b92aafcc37355beaed21fb7",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "A harfi.",
+    "reasoning": "D-a-k-i-k-a iki a; s-a-n-i-y-e bir a; y-ı-l sıfır a içerir. Saatler değil sözcüklerin yazımı sayılır.",
+    "evidence": [
+      "dakika'da2a,saniye'de1a,yıl'da0a."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sözcük düzeyine geçiş yeterli. Referans karşılaştırması: Referans yazım sayımını doğru yapıyor."
+  },
+  {
+    "id": "B-010",
+    "questionHash": "2ed6766e6de1a9e4579a71b1827046376f0bd75cde62e1d37dc33ba409ddf7eb",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet, kesinlikle.",
+    "reasoning": "Kerem bekârsa evli Necmi bekâr Kerem'e bakıyor. Kerem evliyse evli Kerem bekâr Hikmet'e bakıyor. İki olasılığın her birinde istenen ilişki var.",
+    "evidence": [
+      "Necmi evli; Hikmet bekâr; stajyer ya evli ya bekâr."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kerem'in tek tek durumunu bulmadan varlık iddiası kanıtlanır. Referans karşılaştırması: Referans iki tamamlayıcı durumu eksiksiz ele alıyor."
+  },
+  {
+    "id": "B-012",
+    "questionHash": "0a44c5af1d3610f07b4c08ac03ee514064bf8c3ba50de38ce68a181dd0886226",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "50 kilogram.",
+    "reasoning": "Başta kuru kısım 100×0,01=1 kg. Yalnız su kaybında bu miktar sabit kalır. Son kütlenin yüzde2'si 1 kg ise toplam 1/0,02=50 kg'dır.",
+    "evidence": [
+      "100kgda1kgkuru kısım; son oran yüzde2kuru."
+    ],
+    "hiddenAssumptions": [
+      "Kuruma sırasında yalnız su eksiliyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "'Sadece yüzde bir su gitti' yerine 'Su oranı bir yüzde puan düştü; yalnız su kaybı oldu' denmeli.",
+    "answerEdit": "50kg doğru; 'ne kadar kurursa kurusun kuru kısım aynı' yalnız su kaybı modeliyle sınırlandırılmalı.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kuru madde değişmezliği açıklaştırılabilir. Referans karşılaştırması: Referans sayısal olarak doğru; soru konuşmasındaki yüzde ifadesi su kaybı miktarıyla oran değişimini karıştırıyor."
+  },
+  {
+    "id": "B-014",
+    "questionHash": "ee354c0b5bb0646efef02aa5ad1133844ba613ff2588baa05ae64edb7ff1b1fd",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "gorsel-gerekli",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet; üstten alta azalan kaymalarla dengeli bir çıkma yapılır.",
+    "reasoning": "Eş, rijit ve homojen L uzunluklu parçalar için üstteki altındakine göre L/2, üst iki parça üçüncüye göre L/4, sonraki gruplar L/6,L/8 kadar kaydırılabilir. Her üst grubun kütle merkezi alt desteğin kenarında kalır. Dört parçanın toplam sınır çıkması L(1/2+1/4+1/6+1/8)>L olduğundan üst parça tümüyle masa dışında olabilir; küçük güvenlik payı veya ek parça kullanılabilir.",
+    "evidence": [
+      "1/2+1/4+1/6+1/8=25/24>1; her üst grubun kütle merkezi destek sınırında."
+    ],
+    "hiddenAssumptions": [
+      "Eş boylu,eş kütleli,rijit ve homojen kitap/levha modeli."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Klasör yerine eş,rijit,homojen kitap/levha ve yeterli adet belirt.",
+    "answerEdit": "Dört tabakanın göreli kaymalarını ve masa kenarını ölçekli çiz; eşitlik sınırı yerine küçük denge payı kullan.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "İdeal çubuk/kitap modeliyle çözülür; fiziksel gösteri yararlı, izlenmedi. Referans karşılaştırması: Referans ideal modelde doğru; gerçek klasör mekanizması ve basamakların neye göre kaydığı görsel olmadan hatalı uygulanabilir."
+  },
+  {
+    "id": "B-015",
+    "questionHash": "cde5ddcf66bdd60835da79c35ba06febfb1369116bf2f5e28b89695c4e44bda9",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Biri gördüğü rengi, diğeri gördüğünün tersini yazsın.",
+    "reasoning": "Kartlar aynıysa gördüğünü kopyalayan kişi doğru, farklıysa tersini yazan doğru olur. Aynı/farklı bütün olasılıkları kapsar.",
+    "evidence": [
+      "Aynı renklerde kopyalayan,farklı renklerde tersini yazan kişi doğru."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Roller kişiler arasında ters atanabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceden plan ve yalnız iki renk yeterli. Referans karşılaştırması: Referans izin verilen iletişimsiz planı bütün4renk çiftinde sağlıyor."
+  },
+  {
+    "id": "B-016",
+    "questionHash": "f17ffa5a59dd01bfbe3146f19cbe7f8c3c2e6fb65b20a9b1b81097cdbfa440d7",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Kabukları soyulmadan haşlanan yumurtaları yemiş olabilirler; tuz dıştaki suda kalmıştır.",
+    "reasoning": "Tuzlu suyun içinde pişen kapalı kabuklu yiyeceğin içi, dış sıvı kadar tuzlu olmak zorunda değildir. Portakal kabuğu konuşması dış yüzey ile yenilen iç arasındaki engeli özellikle işaret ediyor.",
+    "evidence": [
+      "Kabuklu yiyecek modeli dış tuz ile yenilen içi ayırır.",
+      "Bilimsel çalışma NaCl'nin sağlam yumurta kabuğundan difüze olabildiğini gösteriyor."
+    ],
+    "hiddenAssumptions": [
+      "Kısa haşlama sırasında yenilen iç kısmın belirgin tuz tadı kazanmaması."
+    ],
+    "counterexample": "Sağlam kabuklu yumurta tuzlu suda yeterince bekletilince tuzlanır; kabuk mutlak tuz engeli değildir.",
+    "validAlternatives": [
+      "Tuzlu suda dışı kapalı başka bir yiyecek/kap içinde pişirme."
+    ],
+    "questionEdit": "'Tuzsuz' yerine 'soyup yedikleri iç kısım belirgin tuz tadı almamıştı' de; kısa haşlama belirt.",
+    "answerEdit": "'Hiç geçmedi/hepsi suda kaldı' iddiasını kaldır; kabuğun kısa sürede doğrudan karışmayı sınırladığı olası açıklama olarak sun.",
+    "correctnessConfidence": "orta",
+    "selectionPriority": 3,
+    "needsIndependentCheck": true,
+    "sources": [
+      {
+        "title": "Diffusion of Sodium Chloride Through Chicken Eggshell",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0960308599701380",
+        "claim": "Sağlam yumurta kabuğundan tuz difüzyonu mümkündür; çalışma uzun süreli tuzlama üzerinedir,bu kısa haşlamanın tadını nicel doğrulamaz."
+      }
+    ],
+    "notes": "Nasıl olabilir hedefinde mekanizma destekli; tekil yiyecek teşhisi değil. Referans karşılaştırması: Referans sıradan yumurta fikrinde makul; 'tuzun tümü dışarıda kalır' biyolojik garantisi yanlış derecede güçlü."
+  },
+  {
+    "id": "B-018",
+    "questionHash": "46cc13197d6ad99fee3bde9186c4e9b84916ff38989245f9ea6d2e9e97b7d068",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "29 Şubat'ta doğmuştur; 4.,8. ve12. yaşlarında tam tarih gelmiştir.",
+    "reasoning": "Yalnız tam doğduğu tarihte para atılması normal yıldönümü yorumunu değiştirir. On iki yılda üç kez gelen 29 Şubat, üç adet1 lirayı açıklar.",
+    "evidence": [
+      "Para yalnız takvimde tam tarih geldiğinde atılıyor;4,8,12yaşlarda3kez29Şubat."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "'Sadece üç doğum günü' yerine '29Şubat tarihi üç kez tekrarlandı' de; her yıl yaşı büyür.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tam tarih koşulu konuşmada açık. Referans karşılaştırması: Referans temel modeli geçerli; dört-yılda-bir ifadesi olağan12yıllık aralık için yeterli,evrensel takvim teoremi diye kullanılmamalı."
+  },
+  {
+    "id": "B-025",
+    "questionHash": "a6c6a184d290ee3a020cae48cff9a9be42cb7f19b8dc59a56047764cadd79bf7",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Kayıp yok: 270=250 restoran+20 kurye; ayrıca30 müşterilere dönmüştür.",
+    "reasoning": "Net ödenen270 zaten kuryenin20'sini içerir. Onu yeniden eklemek çift sayımdır. İlk300=250+20+30 olarak eksiksiz bölünür.",
+    "evidence": [
+      "300=250restoran+20kurye+30iade;270zaten20yi içerir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Klasik kayıp para toplama hatası. Referans karşılaştırması: Referans çifte toplamayı doğru teşhis ediyor."
+  },
+  {
+    "id": "B-029",
+    "questionHash": "fa24c24dbd3d3867315b6b0fdea14d05eae69c3f9825aa5dfdb26bad72f41ec2",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Sabit masaya göre iki tam tur.",
+    "reasoning": "Yuvarlanan paranın merkezi sabit paranın merkezinden2r uzakta2π(2r) yol alır. Kaymasız dış yuvarlanmada yön açısı (r+r)/r kez dolanım açısıdır; bir dolanımda4π=iki dönüş eder. Yerel temas yönünün dönmesi düz yol hesabına bir tur ekler.",
+    "evidence": [
+      "Merkez2ryarıçaplı yol gider;dönüş açısı4π."
+    ],
+    "hiddenAssumptions": [
+      "Dönüşler sabit masaya göre ölçülüyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Bir tur yuvarlanma+bir tur yörünge sezgisini,merkezin2ryarıçaplı yörüngesiyle destekle.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "Wolfram MathWorld: Coin Paradox",
+        "url": "https://mathworld.wolfram.com/CoinParadox.html",
+        "claim": "Eş daire çevresinde kaymadan dolaşma iki tam dönüş üretir."
+      },
+      {
+        "title": "Scientific American: The SAT Problem That Everybody Got Wrong",
+        "url": "https://www.scientificamerican.com/article/the-sat-problem-that-everybody-got-wrong/",
+        "claim": "1982SATtarihsel bağlamı doğrulanıyor; sınavdaki daireler eş boyda değildi."
+      }
+    ],
+    "notes": "Geometrik şekil yararlı; video görülmedi. Referans karşılaştırması: İki dönüş doğru; tarihsel 'benzeri' ifadesi de kontrol edildi."
+  },
+  {
+    "id": "B-030",
+    "questionHash": "467ee5f447805e516f94bdd161009442083671be55ec42e30550e69d6fb552f7",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Hikmet kendi kilidiyle yollar; Necmi kendi kilidini ekleyip geri yollar; Hikmet kendi kilidini çıkarıp tekrar yollar; Necmi kendi anahtarıyla açar.",
+    "reasoning": "Her yolculukta en az bir alıcının anahtarı kendisinde kalan kilit kutuyu kapalı tutar. Hiçbir anahtar taşıyıcıya verilmez; iki halka iki kilidin aynı anda bulunmasına izin verir.",
+    "evidence": [
+      "Üç yolculuğun her birinde en az bir kapalı kilit var;anahtarlar sahiplerinde."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Klasik iki kilit protokolü; gerçek şifreli mesajlaşma güvenliğinin bütünü olduğu sonucu çıkmaz. Referans karşılaştırması: Referans plan sorudaki iki kilit halkasını ve birden fazla yolculuk serbestliğini doğru kullanıyor; verilmeyen aktif saldırılarla çürütülmedi."
+  },
+  {
+    "id": "B-032",
+    "questionHash": "fdf7c7c43c1f725ba1b5cb82ec6aa291d0db2d76eb5a25adc2771b8c8ac03736",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet, kesinlikle en az bir nokta vardır.",
+    "reasoning": "İki günkü yürüyüşü aynı gün biri ofisten biri depodan başlıyormuş gibi düşünürüz.9'da zıt uçlardalar,17'de yer değiştirmişlerdir. Aynı yol üzerinde sürekli hareket eden konumları arasındaki fark işaret değiştirir; bir saatte aynı noktada olurlar. Durmaları veya hız değiştirmeleri sonucu bozmaz.",
+    "evidence": [
+      "Aynı saatte iki zıt uçtan başlayan sürekli iki yol konumu işaret değiştirir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Karşılaşma modeli yeterli; tam noktayı hesaplamak gerekmiyor. Referans karşılaştırması: Referans karşılaşma kanıtı doğrudur; hız ve duraklamalar sonucu bozmaz."
+  },
+  {
+    "id": "B-035",
+    "questionHash": "31ae2b63fa4bc6d6232b68c88a996835267a91e7ab66ab79bf325716caefd8bd",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Hayır, en az6düz kesim gerekir.",
+    "reasoning": "3×3×3ayrımın ortasındaki küçük küpün6yüzünün hiçbiri ilk büyük küpün dış yüzü değildir. Altı yüzün her biri bir kesimle yaratılmalı; tek bir düzlem bu küpün farklı yüzlerini aynı anda oluşturamaz. Yeniden dizme bu alt sınırı değiştirmez. Her yönde iki kesim6ile yeterlidir.",
+    "evidence": [
+      "Ortadaki küpün6yüzü ilk küpün dış yüzlerinden hiçbiri değil;her düz kesim en fazla bir yüzünü yaratır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Ortadaki lokum ipucu merkez küpün yüzlerine yönlendiriyor. Referans karşılaştırması: Referans merkezi parça alt sınırını doğru kuruyor; yeniden dizme6yüz gereğini kaldırmaz."
+  },
+  {
+    "id": "B-036",
+    "questionHash": "c3416468478b61cfee8ccc952f473031db764287147fde47c9a8b46e61e3e4a1",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Bu koşullarda masadaki kişi sayısı tek olamaz;7kişilik anlatı tutarsızdır.",
+    "reasoning": "Doğrucunun solundaki yalancı olmalı. Yalancının 'solumdaki yalancı' sözü yanlış olduğundan onun solu doğrucu olmalı. Türler çevre boyunca sırayla değişir; kapalı çemberde başlangıca aynı türle dönebilmek için sayı çift olmalı.",
+    "evidence": [
+      "Sol komşu türü her adımda ters;tek sayılı çevrim kapanamaz."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "7yerine herhangi bir çift sayı olsaydı dönüşümlü oturma mümkün olurdu."
+    ],
+    "questionEdit": "",
+    "answerEdit": "'Biri sayılmamış' yerine 'Bu koşullarda sayı7olamaz;çift olmalı' de. Sayının6mı8mi olduğu çıkmaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Özel bir yalancının kimliği çıkmaz, tutarsızlık çıkar. Referans karşılaştırması: Parite kanıtı geçerli; tam bir kişinin sayılmadığı fazladan ve gereksiz sonuçtur."
+  },
+  {
+    "id": "B-043",
+    "questionHash": "12e174726f1a9f272c4444a12cce6296f49f9a54d3438cb4c8774bdd6972ff9d",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Çikolata sayısının tekliği korunur; son parça çikolata olmak zorundadır.",
+    "reasoning": "İki çikolata çekilirse çikolata sayısı2azalır; iki lokum veya karışık çekilişte değişmez. Başlangıçta9olan sayı hep tektir. Her işlem toplam parça sayısını1azalttığından sonunda1parça kalır; tek çikolata sayısı ancak1olabilir.",
+    "evidence": [
+      "Çikolata sayısı0veya2azalır;başlangıç9tek;toplam her tur1azalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Rastgeleliğe rağmen parite değişmezi. Referans karşılaştırması: Referans pariteyi doğru kullanıyor; son tek parçanın çikolata olması zorunlu."
+  },
+  {
+    "id": "B-045",
+    "questionHash": "53979a5d2fb7cac482c646a9a6334d6108d1d6b7827f3478d6209d2b9ad5761c",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "9yalancı,1doğrucu vardır;9diyen doğrucudur.",
+    "reasoning": "Tek doğru sayı olduğundan farklı cevap verenlerin en çok biri doğru söyleyebilir. Hiç doğrucu yoksa10yalancı olur, fakat10cevabı doğru çıkar. Öyleyse tam bir doğrucu ve9yalancı vardır.",
+    "evidence": [
+      "Farklı cevaplar en çok1doğrucu bırakır;10yalancı varsayımı10diyenin doğruluğuyla çelişir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Hepsi yalancı olsaydı10cevabı doğru olurdu cümlesini ekle.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Cevapların tam1..10olması sıfır doğrucu durumunu dışlıyor. Referans karşılaştırması: Referans doğru; 'hepsi yalancı olamaz' ara gerekçesi10cevabıyla açıklaştırılabilir."
+  },
+  {
+    "id": "B-051",
+    "questionHash": "4066793f7517711e3ec8a575732db0c372850271a55cbd4b6305c5085b98b700",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi'nin sayısı3.",
+    "reasoning": "Defne1veya5olsa komşusunun daha büyük/küçük olduğunu bilirdi; ilk sözü D=2,3,4bırakır. Bunu duyan Necmi1,2,4veya5ise Defne'nin tek mümkün komşusunu bilir. Yalnız N=3iken D=2veya4arasında kalır. Necmi'nin bilmiyorum sözü3ü belirler; Defne de kendi2veya4sayısına göre yönü bilir.",
+    "evidence": [
+      "İlk bilmiyorum D=2,3,4bırakır;bu bilgiden sonra yalnız N=3iken iki komşu kalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Defne2,Necmi3; Defne4,Necmi3."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki bilgi mantığı sorularıyla aile ortak; bu metin ilk kez burada okundu. Referans karşılaştırması: Referans Necmi=3sonucunu doğru ve yeterli eleme ile veriyor."
+  },
+  {
+    "id": "B-052",
+    "questionHash": "a58e799279fe219094183d03d7d3bb24b8cab46e6857571ba4266b30a81e3496",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "yanlis",
+    "solution": "Oyuncular yalnız en az bir olduğunu biliyorsa şerbetliler2.,temiz Kerem3.turda anlar. Mevcut konuşmada tam iki kişide olduğu açıklandığından üçü de ilk turda durumunu bilir.",
+    "reasoning": "Standart en-az-bir modelinde1.sayışta tepki olmaması tek şerbetliyi dışlar. Bir şerbetli gören şerbetliler2.sayışta kendi kirlerini çıkarır. İki şerbetli gören temiz kişi ise kendisi de şerbetli olsaydı başkaları2de bilemezdi diye2tepkiden temizliğini çıkarır;3te baş sallar. Bununla birlikte Hikmet'in 'Şerbet yine iki kişide' sözü herkesçe duyuluyorsa her kişi gördüğü sayıyı2den çıkararak kendi durumunu hemen bilir.",
+    "evidence": [
+      "Hikmet oyun başında 'Şerbet yine iki kişide' diyor.",
+      "Tam sayıyı bilen kişi gördüğü şerbetli sayısını2den çıkarır."
+    ],
+    "hiddenAssumptions": [
+      "Referans oyuncuların gerçek sayıyı bilmediği ve tepkilerin eşzamanlı turlarda verildiği modeli kullanıyor."
+    ],
+    "counterexample": "Kerem iki şerbetli görüp toplamın iki olduğunu duyarsa kendi temizliğini ilk sayıştan önce çıkarır;üçüncü turu beklemez.",
+    "validAlternatives": [
+      "Sadece okur gerçek sayıyı bilir ve oyuncular en-az-bir duyar:2ve3.",
+      "Oyuncular tamiki olduğunu duyar:üçü de1."
+    ],
+    "questionEdit": "Tamiki bilgisi yalnız anlatıcının seyirciye verdiği bilgi olsun;oyunculara yalnız 'en az bir' denmeli. Kerem'in temizliğini açıklayan çözüm öncesi sözü kaldır;eşzamanlı cevap turlarını belirt.",
+    "answerEdit": "Temizin2.tur tepkilerinden sonra neden3.turda yanıt verdiğini,oyuncuların exact sayıyı bilmediğini açıklayarak anlat.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Standart mekanizma çözüldü; mevcut birleşik metin bilgi protokolünü belirsizleştiriyor. İlk bölüm izlenmedi. Referans karşılaştırması: Referans standart modelde doğru fakat verilen konuşma o modelin bilgi sınırını bozuyor."
+  },
+  {
+    "id": "B-054",
+    "questionHash": "da0172710790b0e2ef77b6f0e32535629ffbae46325041a030c22a4c6dca73e4",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "En az iki yolcunun vapurdaki diğer yolcular arasında tanıdığı sayısı aynıdır.",
+    "reasoning": "Olası sayılar0..29. Fakat0tanıdığı olan biri varsa29tanıdığı olan olamaz; çünkü29herkesi tanır ve karşılıklılık0ı bozar. Bu yüzden30kişiye en çok29farklı sayı düşer; güvercin yuvası ilkesi eşitliği zorlar.",
+    "evidence": [
+      "Dereceler0..29;karşılıklılık0ve29un birlikte bulunmasını engeller;30kişi29aday."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Tanıdık sayısının diğer29yolcu arasında ve kendini saymadan hesaplandığını netleştir.",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Karşılıklı tanışıklık zorunlu koşul. Referans karşılaştırması: Referans güvercin yuvası ispatı doğru; tüm tanışıklıklar yalnız yolcular arasında sayılmalı."
+  },
+  {
+    "id": "B-059",
+    "questionHash": "ec5c8a1ac35be7d7f53424022f28ee90e62de0829c4e4407cb90b4686499e6d4",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "desteksiz",
+    "solution": "-di/-miş karşıtlığı Kerem'i dilsel olarak düşündürür;görgü tanığını kesin olarak tayin etmez.",
+    "reasoning": "Türkçede-miş duyulan/çıkarılan geçmişi,-di doğrudan anlatılan geçmişi sıkça işaretler. Bu gündelik ipucu Defne'yi görgü tanığı olarak düşünmeye yöneltir. Fakat-di ile duyduğumuz bir haberi aktarabilir,-miş ile kendi gördüğümüz şaşırtıcı bir olayı anlatabiliriz. Birinin tanık olduğunun bilinmesi hangi konuşmacı olduğunu mantıken belirlemiyor.",
+    "evidence": [
+      "Necmi 'yemiş',Defne 'yedi' diyor;tek ayrım kip/kanıtsallık ekleri."
+    ],
+    "hiddenAssumptions": [
+      "-dikullananın mutlaka görgü tanığı,-mişkullananın mutlaka duyum aktaran olduğu katı dil kuralı varsayılıyor."
+    ],
+    "counterexample": "Kişi duyduğu haberi 'Kerem yedi' diye-diile aktarabilir;gördüğü şaşırtıcı olayı 'Defne yemiş!' diye de anlatabilir.",
+    "validAlternatives": [
+      "Necmi olayı görüp 'Defne yemiş!' diye hayret etmiş; Defne Kerem hakkındaki haberi-diile aktarmış olabilir.",
+      "Defne gerçekten tanıktır ve Kerem yemiştir."
+    ],
+    "questionEdit": "Suçluyu kesin sormak yerine 'Hangi kişi görmüş gibi,hangisi duyum aktarıyormuş gibi konuşuyor;hangi ekler bunu düşündürüyor?' diye dil kullanımı sor.",
+    "answerEdit": "'Gören yedi der' evrenselini kaldır;bu bağlamda duyulan/görülen geçmiş çağrışımı olarak sun. Kesin Kerem dememeli.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Dilsel olasılık var; kesin kim sorusu için ek anlatım kuralı gerekir. Referans karşılaştırması: Referans eklerin sık kullanımını zorunlu bilgi kaynağına çeviriyor;kesin fail sonucu desteklenmiyor."
+  },
+  {
+    "id": "B-060",
+    "questionHash": "fcd023df4fffcacbc028d3acbb300ce01fdbfcfbd2a90451cbf7078c61ba7278",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Defne gizlice0veya1tutsun: 'Benim sayımla seninkinin toplamı2den büyük mü?' Hikmet1tuttuysa hayır,2tuttuysa bilmiyorum,3tuttuysa evet.",
+    "reasoning": "Önerme(n=1) veya((n=3) ve P)olsun. n=1ise Pne olursa olsun doğru; n=2ise yanlış; n=3ise yalnız soruyu soranın bildiği Pye eşdeğer. Böylece üç doğru cevap üç sayıya birebir karşılık gelir.",
+    "evidence": [
+      "1+{0,1}≤2;2+{0,1}iki tarafı kapsar;3+{0,1}>2."
+    ],
+    "hiddenAssumptions": [
+      "Defne'nin özel seçimini Hikmet bilmiyor;bildiği doğruya evet,bildiği yanlışa hayır,bilemediğine bilmiyorum diyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Özel renk yerine gizlice atılan paranın yazı olması kullanılabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Hikmet'in sayıyı bilmesi birleşik önermeyi bilmesini gerektirmez. Referans karşılaştırması: Referans benim ilk birleşik-önerme yöntemimden daha kısa ve doğru aynı3-çıktı kodunu veriyor."
+  },
+  {
+    "id": "B-061",
+    "questionHash": "193c20bdec00da93bca7ad60ec3b569a0db8cc4c8c655a716a485f0ff2240e86",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Necmi kalemleri gizlice yer değiştirip değiştirmesin; Defne her tur değişip değişmediğini söylesin. Çok sayıda doğru yanıt, ayırabildiğine güçlü kanıttır.",
+    "reasoning": "Necmi başlangıç konumunu gösterir, arkasında rastgele aynı bırakır/değiştirir ve yeniden gösterir. Farkları göremeyen birinin her bağımsız turda tutturması en fazla1/2; nturda tümünü tutturması2^-n. Renk adını açmadan farkı tanıma becerisi sınanır.",
+    "evidence": [
+      "Rastgele gizli değişim başına kör tahminin başarısı1/2;10tur hepsinde başarı şansı1/1024."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "İki kalem ayırt edilemese bile10rastgele seçimi şansla doğru tahmin etme olasılığı sıfır değildir.",
+    "validAlternatives": [
+      "İlk çözüm kaydından sonra kullanıcı örneği olarak iletildi: uygun kırmızı filtreyle iki mürekkep çizgisi farklı parlaklıklarda görülebilir. Necmi farkı doğrudan kendi gözüyle sınar; sıradan yardımcı araç kullanmak yasak değil.",
+      "İlk kayıttan sonra iletilen diğer fikir: uygun mürekkeplerin çizgilerini üst üste koyup ayrı ve birleşmiş alanları karşılaştırma; sonucun gözle ayırt edilir olması mürekkep özelliklerine bağlıdır."
+    ],
+    "questionEdit": "Kesin ispat isteniyorsa uygun filtreyle doğrudan görünür farklılık gibi sıradan araçlı deneylere izin ver;gizli-değişim sorusunda 'güçlü kanıt' de.",
+    "answerEdit": "'On kez bilirsem farklıdır' yerine 'On bağımsız gizli turda kör tahmin olasılığı1/1024tür;bu güçlü ama mantıksal kesin olmayan kanıttır' de.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İlk bağımsız metin denemesinde gizli-değişim yöntemini bulmuştum. Sonradan ebeveyn mesajıyla kullanıcının filtre/üst üste çizme ve aynı değişim örnekleri paylaşıldı; bu alternatifler sonradan maruziyet olarak ayrıldı. Olasılıksal yöntemin sınırı genel çözümsüzlük sayılmadı; kör insan deneyi iddia edilmiyor. Referans karşılaştırması: Deney yöntemi geçerli;referans sonlu örneklemden mutlak kesinliğe atlıyor. Filtre ve uygun çizgi deneyleri geçerli alternatif adaylar olarak korundu."
+  },
+  {
+    "id": "B-062",
+    "questionHash": "c8f260e582b561745818fb2a8a8d051043271b8712f44725c1902f99a47f7c2b",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Birinci kişi maaşına gizli rastgele R ekler; toplam sırayla fısıldanır, herkes kendi maaşını ekler. Sonuç ilk kişiye döner; Ryi çıkarıp toplamı ve dörde bölünmüş ortalamayı açıklar.",
+    "reasoning": "Ara değerleri yalnız komşular duyar. Rastgele maskeyi seçen kişi dışındaki hiç kimse başlangıç maaşını maskeden ayıramaz. Her kişi kendi maaşı ve toplamı öğrenir; diğer üçünün bireysel dağılımı genel durumda belirsiz kalır. İlk kişi de yalnız diğer üçünün toplamını çıkarır.",
+    "evidence": [
+      "Gizli maskeRara toplamları örter;sonda Rçıkarılınca maaş toplamı bulunur."
+    ],
+    "hiddenAssumptions": [
+      "Ara değerler yalnız sıradaki kişiye gizlice iletilir;katılımcılar dürüstçe toplar ve işbirliğiyle ara değerleri birleştirmez."
+    ],
+    "counterexample": "Maaş tahmin etmek her zaman mümkündür;ayrıca maaşların taban sınırı ve ortalamanın tam bu taban olması gibi herkese açık kısıtlar bireysel maaşları açabilir.",
+    "validAlternatives": [],
+    "questionEdit": "'Kimse tahmin bile edemeyecek' yerine 'Yalnız bu işlem ve ortalamadan diğer tekil maaşları kesin çıkaramayacak;özel maaş bilgisi ve ortak veri paylaşımı yok' de.",
+    "answerEdit": "Halkanın gizli fısıltı düzenini,ilk kişinin maskeyi gizli tuttuğunu ve koalisyonsuz sınırlı gizlilik hedefini açıkla.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Standart dar modelde plan var; mevcut sınırsız gizlilik vaadi fazla güçlü. Referans karşılaştırması: Referans standart güvenli-toplam fikrini veriyor;mutlak tahmin edilememe ve her ek bilgiye dayanıklılığı garanti etmiyor."
+  },
+  {
+    "id": "B-063",
+    "questionHash": "ea310dba6937807b0e6f1fef0f3102cfefcceaab5de94e9e2ee0d04f004a86e1",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "130simit.",
+    "reasoning": "Her aşama x→x/2+1. Geriye doğru x→2(x-1). Son3ten7adım geri gidince4,6,10,18,34,66,130elde edilir. Eşdeğer olarak x-2her adımda yarılanır;3-2=1,başta1×128+2=130.",
+    "evidence": [
+      "Ters işlem2(x-1):3→4→6→10→18→34→66→130."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Geriye çalışma ve sabit nokta2. Referans karşılaştırması: Referans sabit2üzerindeki fazlalığın yarılanmasını doğru yakalıyor."
+  },
+  {
+    "id": "B-065",
+    "questionHash": "3cb658becef63fa42e1008aced1602330ef1a27c3193655ebaae62b5f9af6d24",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kismi",
+    "solution": "Bir adım önden gitme hilesi: ilk söylediği soru Kerem'le önceden anlaşılmıştır; başka kişinin zarfını açıp içindekini öğrenir, sonraki okumada onu söyler; Kerem'in zarfı sona bırakılır.",
+    "reasoning": "Kerem ilk hazır soruyu sahiplenerek el kaldırır. Necmi ilk açtığı gerçek zarfın içeriğini seyirciye göstermeden 'aynen' der; artık bir sonraki gerçek soruyu bilir. Bu kaydırma son gerçek soruya kadar sürer, sonda bilinen Kerem zarfı açılır. Yardımcının ötekilerin sorularını bilmesi gerekmez.",
+    "evidence": [
+      "Yalnız Kerem yardımcı ve ilk sorudan sonra el kaldırıyor;Necmi zarfın içeriğini kendisi kontrol ettiğini söylüyor."
+    ],
+    "hiddenAssumptions": [
+      "Kerem'in önceden bilinen sorulu zarfı üç zarfın içinde sona ayrılıyor.",
+      "Açılmış içerikler yazarlarına/seyircilere hemen gösterilmiyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Kerem'in de soru yazan üç kişiden biri olduğunu ve açılan kâğıdı o anda yalnız Necmi'nin gördüğünü belirt;anlatıcı Necmi'nin her elindeki zarfı gerçekten doğru okuduğunu söylemesin.",
+    "answerEdit": "İlk hazır soruyu Kerem sahiplenir;Necmi ilk gerçek zarfı açıp SONRAKİ soruyu öğrenir. Kerem'in bilinen zarfı sona ayrıldığı için üçlü kaydırma kapanır. Bunu tüm üç zarf için anlat.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Toplama sırası ipucu bir-adım-kaydırma mekanizmasını destekliyor; ek koşullar açıklaştırılmalı. Referans karşılaştırması: Referans bir-adım kaydırmayı doğru yakalıyor fakat ilk kurmaca sorunun yardımı ve son zarfın nasıl kapandığını eksik bırakıyor."
+  },
+  {
+    "id": "B-067",
+    "questionHash": "879bbd869de420f8af7d82276f7bf3c9e865280d85cfcdc173e2c3a2f7456660",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet; en son gelen kişi geldiğinde beşi birlikteydi.",
+    "reasoning": "Son gelen kişi her diğer kişiyle odada karşılaşmış. Ondan önce ayrılmış birisi olsaydı ve geri dönmeseydi onunla karşılaşamazdı. Demek öteki dört kişi son geliş anında hâlâ odadaydı.",
+    "evidence": [
+      "Her ziyaret tek kesintisiz aralık;ilk ayrılan kişi herkesle karşılaşmış;ondan önce kimse ayrılmamış."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "En erken ayrılan kişinin ayrılmadan hemen önceki anı da ortak andır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tek ziyaret aralıkları için ikili kesişim ortak kesişimi zorlar. Referans karşılaştırması: Referans benim en-son-gelen kanıtımın eşdeğer en-erken-ayrılan sürümü;doğru."
+  },
+  {
+    "id": "B-072",
+    "questionHash": "ae20b740051788130960f2fe214455c1b8847bb6b7ea212bd140400afe43b28b",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Oyun sonuçları bağımsız ve rakibe karşı kazanma olasılığı sabitse Hikmet–Necmi–Hikmet daha iyidir.",
+    "reasoning": "İki ardışık galibiyet için ortadaki oyunu mutlaka kazanmak gerekir. Ustaya karşı p, acemiye karşı q ve0<p<q<1olsun. HNHbaşarısı q[1-(1-p)^2]; NHNbaşarısı p[1-(1-q)^2]. İlk eksi ikinci pq(q-p)>0. Ortadaki kolay oyun, iki zor denemeden en az birini kazanma fırsatı verir.",
+    "evidence": [
+      "HNHbaşarı=q(2p-p²),NHNbaşarı=p(2q-q²);fark=pq(q-p)."
+    ],
+    "hiddenAssumptions": [
+      "Rakibe karşı kazanma olasılıkları sabit ve oyunlar bağımsız;pusta<qacemi."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Her rakibe karşı kazanma şansının oyunlar arasında değişmediğini ve sonuçların bağımsızlığını belirt.",
+    "answerEdit": "Ortadaki kolay oyun gerekçesine yukarıdaki olasılık karşılaştırmasını veya eşdeğer tam durum açıklamasını ekle;kesin kazanma değil daha yüksek şans söyle.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sonuç koşullu olasılık modeliyle bulunuyor; her olası maç dizisinde kazanma garantisi değil. Referans karşılaştırması: Referans doğru standart tercihi veriyor;yalnız 'orta oyun zorunlu' olması iki düzenin bütün olasılıklarını tek başına karşılaştırmaz."
+  },
+  {
+    "id": "B-073",
+    "questionHash": "9cfe02bfb3122879e1d42f76ecde0331864f0d34c1d26b0aa6f9792f7e414a2f",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Ayseller ve Necmiler en az ikişer kişilik ayrı gruplarsa en az7tabak.",
+    "reasoning": "Aysel+en az bir yakını2, Necmi+en az bir yakını2, tek gelen Kerem1, Hikmet ve Defne2:2+2+1+2=7. Çoğul ad eklerinin aile/yanındakiler anlamı kullanılıyor.",
+    "evidence": [
+      "Aysel ve en az1yakını;Necmi ve en az1yakını;tekKerem;iki ev sahibi=7."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "'Üç misafirim var' yerine 'Üç kişiyi aileleriyle davet ettim/Üç davetli isim var' de;Ayseller/Necmilerin ayrı gruplar olduğunu koru.",
+    "answerEdit": "En az7olduğunu vurgula;yanındakilerin sayısı ikiden fazla olabilir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kesin kişi bilmecesinden çok çoğul ekine dayalı dil oyunu. Referans karşılaştırması: Referans gündelik çoğul ad okumasında geçerli;başlangıçtaki kesin üç misafir ifadesi toplamla çelişmesin."
+  },
+  {
+    "id": "B-079",
+    "questionHash": "f9da57babf259cc4edb417e09aa91ec9e6b231ad8f968d7a265284ad7a945040",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi konuşabilir.",
+    "reasoning": "Necmi'nin susma şartı Hikmet'in ona konuşmasına kadardı. Hikmet hemen ardından kendi sözünü Necmi'ye söyleyerek ilk şartı yerine getirdi. Hikmet'in sonraki susma sözü ise Necmi henüz ondan sonra konuşmadığı için sürer; Necmi'nin konuşması onu da serbest bırakır.",
+    "evidence": [
+      "Necmi sözünü verdikten sonra Hikmet ona doğrudan konuşuyor;ilk şart gerçekleşiyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Cümlelerin zaman sırası belirleyici. Referans karşılaştırması: Referans zaman sırasını doğru kullanıyor."
+  },
+  {
+    "id": "B-084",
+    "questionHash": "b9940c6444d7467e3c31cafb0bf38aef2d066e1c41deb18d47a830579c20e962",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "İnsan kaynaklarının önüne.",
+    "reasoning": "Soldaki4, ortadaki2ve sağdaki3kişiyi koridor boyunca sıralayınca dokuz kişinin medyanı5.kişidir; bu İK'dadır. İK'nın solundayken ocağı sağa kaydırmak5kişinin yolunu kısaltıp4kişinin uzatır; sağındayken sola kaydırmak6kişinin kısaltıp3kişinin uzatır. Minimum İK noktasıdır, mesafelerin tam değeri gerekmez.",
+    "evidence": [
+      "Muhasebe4sol,İK2orta,bilgi işlem3sağ;dokuz kişinin medyanı İK."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Gidiş-dönüş ve eşit çay sıklığı ortak çarpan olduğundan optimumu değiştirmez. Referans karşılaştırması: Referans doğru;İK'dan sola kaymada5kişi,sağa kaymada6kişi daha fazla yürür."
+  },
+  {
+    "id": "B-094",
+    "questionHash": "f04729ed9afe638ea0702cb9fdeac6e9125522c31ad02864f061e6a0d1c5c70f",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "En az10basış;1121322331dizisi tüm9şifreyi kapsar.",
+    "reasoning": "n basışta en fazla n-1ardışık iki haneli aday denenir;9aday için n≥10. Dizinin ikilileri11,12,21,13,32,22,23,33,31olup dokuz olasılığı da birer kez kapsar. Dolayısıyla alt sınır sağlanır.",
+    "evidence": [
+      "nbasışta en çok n-1ikili aday;örnek dizinin ikilileri11,12,21,13,32,22,23,33,31."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Tüm yönlü ikilileri bir kez içeren başka Euler/deBruijn dizileri de olur."
+    ],
+    "questionEdit": "",
+    "answerEdit": "Referansa açık10yanıtı ve geçerli basış sırası ekle. Her yeni tuşun her zaman YENİ aday oluşturmadığını,uygun dizi seçilirse böyle olduğunu söyle.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Ekranın boş olması ilk basışın henüz tam aday oluşturmamasını belirliyor. Referans karşılaştırması: Referans yalnız alt sınır fikrini söylüyor;istenen sıra yok ve tekrar eden basışta aday tekrarlanabileceğini atlıyor."
+  },
+  {
+    "id": "B-095",
+    "questionHash": "ce2873220ea19f70935382768d621d5d208c02e5311353ec5f341b04665c0868",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Kare çevresinde40arcm arayla5nokta işaretleyip hepsini kare merkezine birleştir.",
+    "reasoning": "Çevre200cm, kişi başı40cm. Merkezden her dış kenara dik uzaklık25cm. Her dilimin alanı, onun dış sınırındaki kenar parçalarından merkezde oluşan üçgenlerin toplamıdır:40×25/2=500cm². Köşeyi dönen dilim iki üçgenin birleşimidir; yine tek bağlantılı parçadır. Beş alan toplam2500cm²yi doldurur.",
+    "evidence": [
+      "Çevre200,kişi başına40cm;merkezden her kenara yükseklik25cm;alan40×25/2=500."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Çevredeki ilk nokta herhangi bir yerden seçilebilir."
+    ],
+    "questionEdit": "Orta şeritlere hiç kenar düşmez cümlesini kaldır;orta şeritlerin20cm,dışların70cmkenar aldığı için eşitsiz olduğunu söyle.",
+    "answerEdit": "Dört kenarın TOPLAM çevresinde40cmaralıklarla5nokta işaretle;merkezden bu noktalara kes. Köşeyi dönen dilimin de üçgen alanları toplamıyla500cm²olduğunu açıkla.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kesim şeması anlatımda yararlı; görsel izlenmedi. Referans karşılaştırması: Referans ana geometriyi doğru kuruyor;kenar sözcüğünün çevre olarak tanımı ve soru konuşmasındaki sıfır-kenar yanlışı düzeltilmeli."
+  },
+  {
+    "id": "B-100",
+    "questionHash": "668ee345768ac91614c52853c365a690198064383e28c6e1569b2dbc643ba3d9",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "ele",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "desteksiz",
+    "solution": "Yılın5ten6ya düzeltilmesi yeni yıl başı alışkanlığını düşündürür; temmuzda yazılmadığını kesin göstermez.",
+    "reasoning": "Ocak ayında eski yılı yanlış yazmak olağandır, bu yüzden kış iddiasına bir davranış ipucu vardır. Fakat aynı düzeltme temmuzda da dalgınlık, eski örneğe bakma veya kasıtla yapılabilir. Yalnız yıl üstüne yazımından ay belirlenmez; usta gerçekten15Temmuz2026da yazıp önce2025yazmış olabilir.",
+    "evidence": [
+      "Yalnız2025ten2026ya düzeltme görülüyor;ay belirleyen fiziksel veri yok."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Fikret15Temmuz2026da eski yılı dalgınlıkla yazıp5i6yapmış olabilir;aynı kâğıt görünümü çıkar.",
+    "validAlternatives": [
+      "Temmuzda dalgınlıkla eski yıl yazılıp hemen düzeltilmiştir."
+    ],
+    "questionEdit": "Korunacaksa 'Temmuz iddiasından neden şüphelendi?' diye olasılıksal davranış sorusuna dönüştür;kesin tarih bilmecesi olarak seçme.",
+    "answerEdit": "'Temmuzda kimse yılı şaşırmaz' evrenselini ve kesin ocak hükmünü kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda aynı metni görmüştüm; kör insan deneyi değil. Karakterin eminliği kanıt yerine geçmez. Referans karşılaştırması: Referans davranış eğilimini olanaksızlık kuralı yapıyor;mevcut ipucu temmuzu elemez."
+  },
+  {
+    "id": "B-103",
+    "questionHash": "4af965ff1539cf1856108fef2f6bd33b55eca9a026c428f4efe79f894365f563",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "ele",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "desteksiz",
+    "solution": "Verilenlerden onaranın kimliği kesin çıkmıyor. Necmi'nin doğru saat alışkanlığı onu diğerlerinden olasılıksal olarak ayırabilir ama elemez.",
+    "reasoning": "Duvar saatinin telefondan5dakika ileride olması Necmi ayarlamadı sonucunu gerektirmez: telefon yanlış olabilir, onaran ayarlamayı atlamış olabilir veya saat sonradan ileri gidebilir. Hikmet veya Defne'nin saati hep ileri ayarladığına dair kural da yok. Üç anahtar sahibinin her biri pilleri değiştirip inkâr edebilir.",
+    "evidence": [
+      "Anahtar üç kişide;duvar saati telefondan5dakika ileri;Hikmet'in kol saatinin5dakika ileri olduğu soruda yok."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Aynı üç kişi içinden Defne pili değiştirip saati5dakika ileri ayarlamış olabilir;verilen hiçbir olgu değişmez.",
+    "validAlternatives": [
+      "Saati seven Necmi onarıp saati ayarlamamıştır.",
+      "Defne ya da Hikmet onarıp5dakika ileri ayarlamıştır."
+    ],
+    "questionEdit": "Hikmet'in saatinin önceden5dakika ileri gösterdiği gibi bağımsız somut ipucu gerekse de bunun kimliği tekleştirmeye yetip yetmediği ayrıca sınanmalı. Mevcut metni güvenilir listeye alma.",
+    "answerEdit": "Soruda bulunmayan 'Hikmet'in kol saati5dakika ileri' bilgisini çözümde yeni kanıt olarak getirme.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görüldü; duygusal motivasyon ile zorunlu kimlik çıkarımı ayrı. Referans karşılaştırması: Referans fail için gerekli ayırt edici bilgiyi cevap anında icat ediyor."
+  },
+  {
+    "id": "B-109",
+    "questionHash": "084c89820bac92ac14ef98a4478929b878dd600d4ac1fb011ed9f9d80652be03",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Rıfat'ın sözü Gülten'in bu suçlamasının yanlış olduğu anlamındaysa İsmet.",
+    "reasoning": "Bu standart okumada Gülten 'Rıfat kırdı',Rıfat da bunun tersini söylüyor; ikisinden biri zorunlu doğru. Toplam tek doğru olduğundan İsmet ve Cemal yanlış konuşmalı. İsmet'in 'ben değilim'i yanlışsa kıran İsmet'tir; Cemal'in Gülten suçlaması da yanlış olur.",
+    "evidence": [
+      "Gülten'in suçlaması ile bunun açık değili arasında tam1doğru varsa İsmet'in sözü yanlış olmak zorunda."
+    ],
+    "hiddenAssumptions": [
+      "Rıfat'ın genel yalancılık ithamı yalnız 'Rıfat kırdı' önermesinin değili sayılıyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Rıfat'ın sözü açıkça 'Gülten'in Rıfat kırdı iddiası yanlış' yapılırsa standart sonuç kesinleşir."
+    ],
+    "questionEdit": "Gülten 'Vazoyu Rıfat kırdı' desin;Rıfat 'Gülten'in bu söylediği doğru değil' desin. 'Gördüm' yan iddiasını ve genel kişilik etiketini kaldır.",
+    "answerEdit": "Bu açık karşıt iki önermeden birinin doğru olduğunu söyleyip İsmet'in inkârının yanlışlığına geç.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda metni görmüştüm. Bulunan çözüm açık bir söz yorumuna koşullu; mevcut doğal dil kesinliği zayıflatıyor. Referans karşılaştırması: Referans formalize edilmiş suçlama modelinde doğru;doğal dilde 'koca yalancı' bunun zorunlu mantıksal değili değildir."
+  },
+  {
+    "id": "B-115",
+    "questionHash": "172c88e76092d7c07a5e6d6031a0918d616550a2d589baa9e7af7dd9f714b3a6",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kismi",
+    "solution": "Nine sakladığı zarflarla karşılaştırıp yeni zarfın yazısının oğlunun alışılmış el yazısı olmadığını fark etmiş;başkasının onun yerine yazdığı endişesi doğmuş olabilir.",
+    "reasoning": "Eski zarfları saklaması yeni zarfı biçim, el yazısı, pul veya işaret açısından karşılaştırabilmesini destekler; okuryazarlık bunun için şart değildir. Ancak olağandışı bir ayrıntı bile Yusuf'un başının dertte olduğuna tek başına zorunlu bağ kurmaz. Gizli kod, belirli posta uygulaması veya çocuğa özgü iz eklemeden kesin açıklama bulamadım.",
+    "evidence": [
+      "Her zarfı saklıyor;okuma bilmese de çizgi biçimlerini tanıyabilir;mesajın içeriğinden önce tepki veriyor."
+    ],
+    "hiddenAssumptions": [
+      "Yeni zarfın yazısı gerçekten farklı ve oğlunun yazamaması bu farklılığın olası nedeni."
+    ],
+    "counterexample": "Başkasının zarf üstünü yazması tek başına Yusuf'un başının dertte olduğunu kanıtlamaz;adres yazımına sıradan yardım edilmiş de olabilir.",
+    "validAlternatives": [
+      "Daha önce anlaşılan bir zarf işareti, değişen yazı veya zarf özelliği olabilir; bunlar yeni bilgi gerektirir."
+    ],
+    "questionEdit": "'Nereden kesin anladı?' yerine 'Mektup okunmadan neden endişelenmiş olabilir?' de;el yazısını tanımayı destekleyen eski zarf alışkanlığı kalsın.",
+    "answerEdit": "Yazıyı okuyamamakla yazı biçimini tanıyamamayı ayır;değişen yazıyı kesin felaket kanıtı değil endişe uyandıran mekanizma olarak anlat.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda metni görmüştüm; referans cevabı açılmadı, mektup geleneği uydurulmadı. Referans karşılaştırması: Referans zarf saklama/okuryazarlık ipuçlarına uygun el-yazısı mekanizması sunuyor;Yusuf'un tehlikede olduğuna kesin geçişi tek başına sağlamıyor."
+  },
+  {
+    "id": "B-118",
+    "questionHash": "bc09e3cf360208250492ff7dfac5938154d2a20d4d75e95354b691b3b956919b",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Parmak uçlarında gitar çalışmasına bağlı sertleşme/nasır bulunmadığını fark etmiş olabilir; bu şüphe sebebidir, kesin tespit değildir.",
+    "reasoning": "Altı ay her gün tellere basmanın parmak uçlarında iz bırakması beklenebilir; elini tutma bu mekanizmayı işaret ediyor. Fakat herkes aynı nasırı oluşturmaz, kullanılan tel/çalışma biçimi farklı olabilir. Pürüzsüz elden seslerin özellikle telefondan geldiği veya hiç çalmadığı kesin çıkmaz.",
+    "evidence": [
+      "Elini tutma ve altı ay günlük çalışma,parmak derisi uyumunu düşündürüyor.",
+      "AADtekrarlı sürtünmenin gitarcının parmak uçlarında nasır oluşturabileceğini doğruluyor;herkişide zorunlu birkaç-hafta eşiği vermiyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Teller,basma gücü,çalışma biçimi ve deri tepkisi farklı olabilir;belirgin nasır bulunmaması telefondan kayıt çalındığını zorunlu kılmaz.",
+    "validAlternatives": [
+      "Çok uzun tırnaklar basma tekniğiyle çelişebilir; tırnak uzunluğu metinde verilmemiş yeni kanıt olur.",
+      "Nehir gerçekten çalıyor ama annenin şüphesi yanlış olabilir."
+    ],
+    "questionEdit": "'Çalmadığını nereden anladı?' yerine 'Neden düzenli çalıştığından şüphelendi?' sor;elinde beklediği sertleşmeyi bulamadığını açıklamada belirt.",
+    "answerEdit": "'Her akşam çalanın birkaç haftada kesin sertleşir' yerine 'Düzenli basma çoğu kişide sertleşme oluşturabilir;bu eksiklik annede şüphe uyandırmış olabilir' de.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "American Academy of Dermatology: Corns and calluses",
+        "url": "https://www.aad.org/public/everyday-care/injured-skin/burns/treat-corns-calluses",
+        "claim": "Tekrarlı sürtünme gitar çalanların parmak uçlarında nasır oluşturabilir;zorunlu süre veya herkese aynı tepki iddiası yok."
+      }
+    ],
+    "notes": "Önceki havuzda görülmüş metin. 'Neden şüphelendi?' yapılırsa eldeki fiziksel ipucu makul olası mekanizma sunar. Referans karşılaştırması: Referans fiziksel mekanizmada makul,kesin teşhis ve süre garantisinde fazla güçlü."
+  },
+  {
+    "id": "B-124",
+    "questionHash": "22ed8560c52b6f1c4ed5b36de5bdf5e74675dcc77bdfad68e2324b312f1fe974",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "4kız,3erkek; toplam7kardeş.",
+    "reasoning": "Kız sayısı K,erkek Eolsun. Elif kendini saymadığından K-1=E. Emir için E-1=K/2. E=K-1yerine yazınca K-2=K/2,buradan K=4,E=3.",
+    "evidence": [
+      "K-1=E;E-1=K/2;tek çözümK4,E3."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzdaki aynı kardeş sorusunu görmüştüm. Referans karşılaştırması: Referans sayıları bütün iki kardeş sözünü de doğruluyor."
+  },
+  {
+    "id": "B-126",
+    "questionHash": "2ecadee8a17a2566018b103c2b3ad49d0aec30c5a9ee2475ad04d8fd26dcc64a",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "gorsel-gerekli",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Dokuzu Roma rakamıyla IXyazıp yatay ortasından kes; üst yarısı IVolarak okunabilir.",
+    "reasoning": "Dik Içizgisinin üst yarısı Iolarak kalır; Xçaprazlarının üst yarısı Vaçısı oluşturur. Bütünün değeri9,üst şeklin değeri4tür. Sayısal bölme değil yazılı şekli ikiye ayırma kullanılır; soru bunu açıkça serbest bırakmış.",
+    "evidence": [
+      "IXyatay kesildiğinde üstte IileVbiçimi kalır;IX9,IV4."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Blok Roma rakamıIXve yatay kesim çizgisini gerçek görselle göster;aritmetik bölme olmadığı açık olsun.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Matematikte9/2=4iddiası değil, glif oyunu. Referans karşılaştırması: Referans doğru biçim oyunu;uygun glif ve kesim görünmeden üst yarının nasıl okunduğu belirsiz kalır."
+  },
+  {
+    "id": "B-128",
+    "questionHash": "de4ce6bdffce9970e50663e78571b198bd51f7917ff5365ead8fac36cd8f8157",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Kenarları1metre olan küp kutunun uzay köşegenine yatır.",
+    "reasoning": "Yüzey köşegeni√2≈1,414m,ama zıt köşeler arasındaki üçboyutlu köşegen√3≈1,732m.1,5metrelik ince çıta bu doğru boyunca içeri sığar; her kenar yine1metredir.",
+    "evidence": [
+      "1×1×1küpün iç uzay köşegeni√3m≈1,732m>1,5m."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "a²+b²+c²≥2,25ve her a,b,c≤1olan uygun dikdörtgen prizma."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İki boyuttan üç boyuta geçiş. Referans karşılaştırması: Referans yüz köşegeni yerine uzay köşegenini doğru kullanıyor;ince çıta için pay yeterli."
+  },
+  {
+    "id": "P-C37",
+    "questionHash": "0a6e62d09afe65b85e6823b6a08599dc3d424f1b2a3ea7baf72217ecdd14d95f",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Dede1920de Osmanlı yazısıyla sağdan sola, torun1995te Latin yazısıyla soldan sağa yazıyordu.",
+    "reasoning": "Sol el sağdan sola ilerlerken yeni yazdığı ıslak satırın sağına sürtünmek yerine sola gider; soldan sağa yazarken el kenarı yeni mürekkebin üzerinden sürüklenebilir. Aynı tutuş ve kuruma hızına rağmen yazı yönü farkı lekelenmeyi açıklar.",
+    "evidence": [
+      "1920ve1995yazı sistemi değişiminin iki yanında;solak elin ilerleme yönü yeni yazılmış mürekkebe göre değişir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Ülke/dil bağlamını 'Türkiye'de Türkçe yazarken' diye netleştirmek yararlı;mevcut Türkçe tarih bağlamında çözüm güçlü.",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "Millî Eğitim Bakanlığı: Harf İnkılâbı",
+        "url": "https://www.meb.gov.tr/belirligunler/10kasim/makaleler/harf.htm",
+        "claim": "1Kasım1928de Türkçe yazımında Arap harfleri yerine Latin esaslı harfler kabul edildi."
+      }
+    ],
+    "notes": "Önceki havuzda görüldü; tarihsel olgu dış bilgi olarak işaretlendi, web aranmadı. Referans karşılaştırması: Referans yazı yönü mekanizmasını doğru veriyor;tarihsel alfabe değişimi resmî kaynakta kontrol edildi. Her solakta mutlak lekelenmeme garantisi gibi genişletilmemeli."
+  },
+  {
+    "id": "P-D4-00",
+    "questionHash": "e36c7f83bad8016c713c374d0e08c033d1857b734f9e950e2696a9f929320a55",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Birine 'Ötekine özgürlük kapısını sorsam hangi kapıyı gösterirdi?' diye sor; gösterdiğinin ötekini seç.",
+    "reasoning": "Doğrucu öteki yalancının yanlış kapısını dürüstçe bildirir. Yalancı öteki doğrucunun doğru cevabını tersleyerek yanlış kapıyı gösterir. İki durumda da gösterilen zindan kapısıdır.",
+    "evidence": [
+      "Doğrucu yanlış kapıyı bildiren yalancıyı doğru aktarır;yalancı doğru kapıyı ters aktarır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "'Sana bu kapı özgürlüğe açılır mı diye sorsam evet der miydin?' sorusuyla iç içe tersleme kullanılabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Klasik iki muhafız; önceki havuzda da okundu. Referans karşılaştırması: Referans iki durumda da zindanı gösterterek tek soruda doğru kapıyı buluyor."
+  },
+  {
+    "id": "P-D4-05",
+    "questionHash": "b4ed82a5455ae06f234e7f36d3c3f6e7a164045e104dbc7ac982a89b1820f533",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Öndekinin şapkası mavi.",
+    "reasoning": "Arkadaki iki kırmızı görse kendi şapkasının mavi olduğunu bilirdi. Bilmemesi öndeki ve ortadakinin ikisinin birden kırmızı olmadığını duyurur. Ortadaki önünde kırmızı görse bu bilgiyle kendisinin mavi olduğunu bilirdi. O da bilmediğine göre önündeki mavi olmalı.",
+    "evidence": [
+      "Arkada iki kırmızıyı dışlar;ortadaki kırmızı ön şapka görse kendi mavisini bilirdi."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bilgi eksikliğinin duyurulması veri olarak kullanılıyor. Referans karşılaştırması: Referans çıkarımı doğru;ilk iki bilmeme sözünün herkesçe sırayla duyulması korunmalı."
+  },
+  {
+    "id": "P-D4-09",
+    "questionHash": "12aa0769f722eb1ccc715d5317052e15bb1876354cafe592f98056ab844b96cf",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Üç yalancı hep3desin.",
+    "reasoning": "Gerçekte iki doğrucu2,üç yalancı3der. Gezgin için iki2diyenin doğrucu ve üç3diyenin yalancı olması tutarlı; ama tersine üç3diyenin doğrucu,iki2diyenin yalancı olması da tutarlı. İki grupta da iki tür bulunduğundan gezgin türleri kesin ayıramaz.",
+    "evidence": [
+      "Gerçekte2kişi2,3kişi3der;gezgin için bu iki grubun türlerini ters atamak da tutarlı."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Aynı ortak cevabın grup büyüklüğüyle eşleşmesi sahte ikinci dünyayı yaratır. Referans karşılaştırması: Referans ortak3cevabını doğru seçiyor;gezginin gerçek sayıları bilmediği önemli."
+  },
+  {
+    "id": "P-D4-14",
+    "questionHash": "7fc804e798a3ba1bf4e0aae30fc9920a787bb1673e6680e81cbf281838f84bf8",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "W(P)='Sana Pdiye sorsaydım da der miydin?' olsun.1)A'ya W(B rastgele mi?). da ise X=C,ja ise X=B seç.2)X'e W(A rastgele mi?).3)X'e W(X doğrucu mu?).",
+    "reasoning": "Rastgele olmayan kişide W(P)cevabı da ancak Pdoğruysa gelir; yalan ve bilinmeyen da/ja anlamı birbirini götürür. İlk cevap da ise A normal olduğunda B rastgele ve Cgüvenlidir; A rastgele olduğunda da Cgüvenlidir. ja durumunda aynı şekilde Bgüvenlidir. İkinci soruyla A'nın rastgeleliği belirlenir; değilse AileXdışındaki kişi rastgeledir. Üçüncü soru X'in doğrucu/yalan türünü ayırır; kalan normal kişinin türü tersidir.",
+    "evidence": [
+      "Rastgele olmayanda Q(P)=daancakPdoğruysa;ilk soru kesin normalXseçer;son iki soru rastgeleyi ve normal türü ayırır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Üç sorunun dalları belirtildi; yalnız klasik adını söylemekle geçilmedi. Referans karşılaştırması: Referans bütün dalları içeren geçerli üç-soru protokolü;ilk çözümle aynı. Doğrucu/yalancı karşıolgusal cevap kuralları açık korunmalı."
+  },
+  {
+    "id": "P-D5-H05",
+    "questionHash": "3f89f5fe76f807338642db358e7385363ff71d89d73683f3833baa4c95d3c4bc",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Konukların yanında aceleci bir garson, personelin yanında ağır ağır dolaşan bir konuk gibi davranmış olabilir.",
+    "reasoning": "Aynı kıyafet iki role de uyuyor. Salona hızlı yaklaşma iş yetiştiren personel izlenimi, personel alanına ağır yaklaşma ise yabancı misafir izlenimi verebilir. Böylece her grup kişiyi kendi üyesi olarak değil öteki grubun meşru üyesi olarak sınıflandırır; yabancı konuk/personel görmedik iddiaları hatalı rol varsayımıyla bağdaşır.",
+    "evidence": [
+      "Kıyafet iki role ortak;aynı ayakkabı sesinin yönle değişen temposu tek kişinin iki rol izlenimini destekler."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "İki grup arasında rol çağrıştıran sıradan davranışlar ve taşıdığı servis eşyası da aynı sınıflandırma hatasına katkı sağlayabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; sosyal rol mekanizması ipuçlarını birlikte açıklıyor, belirli fail atanmıyor. Referans karşılaştırması: Referans bütün ana ipuçlarını sosyal sınıflandırma mekanizmasıyla açıklar;kesin tek kişi/tek yöntem diye değil olası olay modeli olarak geçerli."
+  },
+  {
+    "id": "P-D5-H06",
+    "questionHash": "df6c20e28945e552ee542feaf1c50c4762c3b1da9a9eeff3924791924c0bdbd3",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "İzi ilk polis notu tutanağa kopyalarken bırakmış olabilir; asıl tehdidin orada yazıldığını kanıtlamaz.",
+    "reasoning": "Bloknot kopyalama sırasında tutanağın altındaydı. Kalem baskısı aynı cümleyi alttaki boş yaprağa geçirebilir. Dolayısıyla bulunan iz için soruda zaten mevcut masum bir ikinci kaynak var; özgün tehdidin yazılma yeri tekleşmez.",
+    "evidence": [
+      "İlk polis aynı cümleyi bloknot üstünde yeniden yazmış;bu ikinci bir açık iz kaynağıdır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Olası alternatif tek başına polisin kesinlik iddiasını çürütür; gerçek kaynak kesin belirlenmiyor. Referans karşılaştırması: Referans iddiayı çürütmek için yeterli mevcut alternatif kaynağı doğru gösteriyor;asıl notun yazarı veya yerini kesin bulmaya çalışmıyor."
+  },
+  {
+    "id": "P-D5-H07",
+    "questionHash": "5944e3412f8b62e031b62b0ad64351fa5326cc0753ba1c1bcac329524615eec0",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Başkasının teklifi kendi değer sınırından yüksek ama şişirilmiş teklifinden düşük olursa kazanır ve istemediği kadar yüksek tutar öder.",
+    "reasoning": "Ece'nin sınırı100,şişirilmiş teklifi1000,rakibin teklifi200olsun. Kazanıp200öder;100değer verdiği şeyde100zarar eder. Kendi100sınırını yazsa rakip yüksekken kaybeder, rakip düşükken kazanıp zaten rakibin tutarını öder.",
+    "evidence": [
+      "Sınır100,şişirilmiş teklif1000,rakip200olursa200ödervegerçek değerini aşar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İkinci fiyatın kendi teklifinden bağımsız olması kazanma kararının riskini kaldırmaz. Referans karşılaştırması: Referans ikinci-fiyat kuralının zararlı kazanma olasılığını doğru kuruyor;ek niyet varsayımı yok."
+  },
+  {
+    "id": "P-D5-H10",
+    "questionHash": "e92fdde75db34adf7b820e2de5e0fefb205fcb362a8371aa5d15afe5c59b728e",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Aranan kişi posta görevlisi gibi görünmüş olabilir; tanıklar onu yabancı ziyaretçi kategorisine almadıkları için bildirmemiştir.",
+    "reasoning": "Tanıkların sözü 'hiç kimse girmedi' değil, uzun boylu yabancının girmediğidir. Üniformalı/rutin hizmet görevlisi olarak görülen biri dikkat süzgecinden geçebilir. Ağır çanta taşımayı ve eşya/kanıt götürmeyi sıradanlaştırır; fiziksel görünürlük ile şüpheli olarak fark edilme ayrılır.",
+    "evidence": [
+      "Tanıklar 'kimse geçmedi' değil aranan yabancı girmedi diyor;posta görevlisi gerçekten önlerinden geçiyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Hırsız gerçek posta çalışanı olabilir; yabancı sandıkları kategoride aramadıkları için gözden kaçmıştır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Görünmezlik değil dikkat/kategori mekanizması; belirli tarihsel olay araştırılmadı. Referans karşılaştırması: Referans rol-temelli dikkat filtresiyle verilen tanıklıkları bağdaştırıyor;tanıkların yalanını veya yeni kişi gerektirmiyor. Ağır çantadan ceset hakkında zorunlu sonuç çıkarılmadı."
+  },
+  {
+    "id": "P-D5-H11",
+    "questionHash": "08791bce88cc45cdf974ae893516b1efecf7e598f874e42c0be6e480ba377c21",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Aranan mektup görünüşü sıradanlaştırılmış bir zarfla açıkta tutulmuş; arayanlar gizli bölme ve kıymetli belge görünümü bekledikleri için onu atlamış olabilir.",
+    "reasoning": "Buruşuk sıradan zarf değerli şantaj belgesi beklentisini karşılamaz. Açık mektupluk hem hemen erişim sağlar hem saklama yerlerini kurcalayan aramadan kaçabilir. Fiziksel saklama yerine arayanın dikkat varsayımı kullanılır.",
+    "evidence": [
+      "Arama gizli bölmelere odaklı;aranan kişi belgeye hemen ulaşabiliyor;açık mektuplukta sıradan zarf var."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Açıkta saklama edebî mekanizması tanıdık; kaynak metin/cevap aranmadı. Referans karşılaştırması: Referans açıkta,sıradanlaştırılmış saklama mekanizması ana ipuçlarını açıklıyor;her aramada başarı garantisi iddia etmiyor."
+  },
+  {
+    "id": "P-D5-H15",
+    "questionHash": "938b64b48b03d8c72db273831700fe88a4a1853a7d2b9101f65f59342fe11b88",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Duvar yakın zamanda tablo kaldırılarak bütünüyle boyanmış veya temizlenmiş olabilir.",
+    "reasoning": "Boya/temizlik eski gölgeli alan ile çevre arasındaki renk farkını sıfırlar. Tablo aynı yere yeniden asılmış ve sonra çalınmışsa yıllardır aynı yerde bulunmasına rağmen belirgin açık iz kalmayabilir. Sigortacının 'iz yoksa tablo yoktu' çıkarımı bakım geçmişini dışlamıyor.",
+    "evidence": [
+      "Yeni boya/temizlik tablo çevresi ile altındaki renk farkını kaldırabilir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Duvarın aynı tonda yeniden kaplanması."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Soru özellikle sıradan bakım istediğinden yeni bir gizli suç/niyet gerekmiyor. Referans karşılaştırması: Referans olağan bakım işlemiyle sigortacının çıkarımına yeterli karşıörnek veriyor;gerçek çalınma olgusunu reddetmiyor."
+  },
+  {
+    "id": "P-D5-H16",
+    "questionHash": "98df0cddf0db341c01f4daf7b6d58389f15dce3d04dc0b5f1cdf2deebc1c1163",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Düzenli bir baskı-yok bildiriminin yokluğu, yasağı çiğnemeden şüphe uyandıran işarete dönüşür.",
+    "reasoning": "Baskı varsa 'bu hafta baskı yapılmadı' doğru olmayacağı için yazamaz; ayrıca baskıyı açıkça bildirmesi yasaklanmış olabilir. Önceden tanınan düzenli olumlu bildirimin kesilmesi aileye tehlike olasılığını düşündürür. Sır ifşa edilmez, alışılmış kamu kaydı eksilir.",
+    "evidence": [
+      "Düzenli baskı-yok bildirimi yalnız doğruysa yenileniyor;yenilenmemesi kaygı sinyali."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kaygılanmasını sağlamak sorulduğu için alternatif nedenler çözümü bozmaz. Referans karşılaştırması: Referans kaygı ile kesin baskı kanıtını özellikle ayırdığı için geçerli ve dikkatli."
+  },
+  {
+    "id": "P-D5-H17",
+    "questionHash": "9c2504cfaeea7f2d0f9ddb6a612150b85574f87148985ad21d28d51ce3ebbc28",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Anahtarları geçici olarak elinde tutarken kopyalamış, evden alma hizmetiyle de hangi anahtarın hangi adrese ait olduğunu öğrenmiş olabilir.",
+    "reasoning": "Geri verme, anahtarın mülkiyetini geri getirir ama kopya çıkarılmasını geri almaz. İki ortak özellik birlikte işlevseldir: cepten anahtar kopyası, evden teslim almadan adres eşlemesi. Kopya anahtar kapıyı zorlamadan açmayı açıklar.",
+    "evidence": [
+      "Geçici anahtar erişimi kopyalama imkânı;evden alım aynı anahtarın adresini verir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Kopyayı işletmenin başka bir çalışanı çıkarmış olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İstenen sonuç suç isnadı değil geri vermenin neden kesin aklama olmadığı. Referans karşılaştırması: Referans eksiksiz iadenin kopya ihtimalini dışlamadığını doğru açıklıyor;temizlemeciyi kesin suçlu ilan etmiyor."
+  },
+  {
+    "id": "P-D5-H18",
+    "questionHash": "4e77cf7908ad757353958aa01b44cfc3fcd05a229d5dbb3d0767e56041530060",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Memleketindeki ailesine/yakınlarına gazeteler yoluyla hayatta ve bulunduğu yerde olduğunu duyurmak istemiş olabilir.",
+    "reasoning": "Normal mektupların ulaşıp ulaşmadığını bilmiyor; para/kupa yerine özellikle memleket gazetelerinde haber olmayı önemsiyor. Olağanüstü gösteri geniş ve sınır aşan haber değeri yaratır. Böylece şahsi bir mektup yerine kamusal haber iletişim kanalı olur.",
+    "evidence": [
+      "Mektupların ulaştığı bilinmiyor;özellikle memleket gazetelerinin habere erişimi önemseniyor;ödül ikincil."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Memleketinde unutulmadığını duyurmak veya yakınına güven verici yaşam haberi ulaştırmak."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Amaç çıkarımı birden çok somut davranışla destekli; belirli tarihsel usta adı gerekmez. Referans karşılaştırması: Referans uzak yakınlara kamusal haber ulaştırma amacını birden çok davranıştan çıkarıyor;keyfî motivasyon ataması değil."
+  },
+  {
+    "id": "P-D5-H20",
+    "questionHash": "2670067cca68d182e50a00516f9829895ff5f203e75c51cc1124133ccbd2c7a6",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Ajansa müşteri gazete gibi başvurup cevapların gönderileceği banka adresi olarak kendi denetledikleri sahte bir banka/emanet adresi bildirmiş olabilirler.",
+    "reasoning": "Gönderme adresini ajans değil müşteri gazete belirliyor. Grup bu güvenilen bildirimi kontrol ederse cevap zarfı olağan yolla doğrudan onlara gelir. Aynı bulmaca başka şehirlerde de yayımlandığından cevapla oralardaki yarışmalara katılabilirler; gerçek banka kasasını açmaları gerekmez.",
+    "evidence": [
+      "Ajansın cevabı yolladığı bankayı gazete seçiyor;aynı grup bu iki kurumsal kimliği denetleyebilir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Kendi kurdukları gerçek gazetenin bildirdiği, cevapları kendilerine ulaştıran denetledikleri bir kuruluş."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bir eylem planı kuruluyor; belirli bir tarihsel dolandırıcılık öyküsü aranmadı. Referans karşılaştırması: Referans gönderim güven zincirindeki açık seçeneği kullanıyor;ajans çalışanı satın alma veya gerçek kasa ihlali gerekmiyor."
+  },
+  {
+    "id": "P-D5-H21",
+    "questionHash": "8e30229d518ee16388947c99c01640d29ebb198e4574080daba2e32bfaba07e3",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Yazılı yaprağın üstündeki 'alıntı/kurmaca/örnek' bağlamını kesip cümleyi gerçek itiraf gibi göstermiş; tüm boş kâğıtları da aynı ölçüye indirerek o yaprağın özel kesildiğini gizlemiş olabilir.",
+    "reasoning": "Yazar kelimeleri yazdığını kabul etmekle o cümlenin gerçek öznesi olduğunu kabul etmiş olmaz. Dar üst şeritte bağlamı değiştiren bir başlık bulunabilir. Bir tek yaprak kısa kalsa müdahale görünürdü; hepsini kesmek normal kırtasiye boyutu izlenimi verir. Yazılı şeridin ayrıca yok edilmesi kayıp bağlama odaklanır.",
+    "evidence": [
+      "Yazılı üst şerit yok;diğer şeritler çöpte;hepsi aynı kesimle kamufle edilmiş."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "'Oyundaki karakterin repliği' başlığı; yazı alıştırması veya alıntının atıf satırı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Rastgele niyet atama değil, kesiklerin ortak boyutu ve eksik yazılı şeritle açıklanan bağlam silme mekanizması. Referans karşılaştırması: Referans bağlam silme ve müdahaleyi sıradanlaştırma mekanizmasıyla el yazısının gerçekliğini koruyarak suç isnadını boşa çıkarıyor;kesilen başlığın tek metin olması gerekmiyor."
+  },
+  {
+    "id": "P-D5-H22",
+    "questionHash": "1facc09aa030b45922899c87e48f136620bd31c6a6df5087c2285efcb3ebe998",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Ev doluymuş gibi günlük yaşam izleri oluşturarak hırsızlara tatilde olduğunu belli etmemeye çalışmış olabilir.",
+    "reasoning": "Akşam konup sabah alınan çöp düzenli tüketim, değişen araba konumu giriş çıkış, karda kapıya uzanan ayak izi kullanılan ev izlenimi yaratır. Birbirinden farklı üç davranış aynı doluluk göstergesi hedefini açıklar; teşekkür de koruma amacına uyar.",
+    "evidence": [
+      "Çöpün düzenli değişmesi,arabanın hareketi ve taze ayak izi ortak olarak dolu ev izlenimi yaratır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Somut ortak mekanizma bütün ipuçlarını birleştiriyor. Referans karşılaştırması: Referans üç eylemi aynı olağan güvenlik amacıyla birleştiriyor;gizli kişi veya anlaşma eklemiyor."
+  },
+  {
+    "id": "P-D5-S02",
+    "questionHash": "9f9097a9178a8989f6d9697761dd79f44694e71c63145fafd111853b84f460c7",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet. Okul için ilk han-istasyon; han için ilk istasyon-okul; istasyon için ilk okul-han oylansın.",
+    "reasoning": "İkili çoğunluklarda okul hanı2-1,han istasyonu2-1,istasyon okulu2-1yener. Bir çevrim vardır. Sekreter hedef binayı finale bırakarak ilk turda onun yenebildiği rakibin kazanmasını sağlar.",
+    "evidence": [
+      "Çoğunluk çevrimi:okul>han>istasyon>okul;hedefin yenebildiği rakip ilk turdan çıkarılır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Samimi oy kullanımı açık; stratejik oyla farklı model kurulmadı. Referans karşılaştırması: Referans üç hedefin her biri için doğru ilk eşleşmeyi somut veriyor."
+  },
+  {
+    "id": "P-D5-S04",
+    "questionHash": "ca9aee72ff4827a9431e046d4d34aa6ba123fcebc14dfd30cb969abee65b5dd8",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Kendi üst sınırını yazmalı; düşürmek kazandığı durumda ödeyeceği rakip teklifini azaltmaz, kârlı kazanma fırsatını kaybettirebilir.",
+    "reasoning": "En yüksek rakip teklifi r,kişisel değer volsın. r<viken gerçek değerle kazanıp röder; daha düşük teklif r'nin altına düşerse aynı uygun fiyatla alacağı oyuncağı kaybeder. r>viken kaybetmek doğru; fazla teklif etmek zararına aldırabilir. Gerçek değer her rdurumunda en az diğer teklifler kadar iyidir.",
+    "evidence": [
+      "Kendi teklifini düşürmek en yüksek rakip teklifini düşürmez;yalnız kazanma eşiğini değiştirir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "P-D5-H07ile aynı ikinci-fiyat mekanizmasının düşük teklif yönü. Referans karşılaştırması: Referans gerçek değer stratejisini ikinci-fiyat kuralından doğru çıkarıyor;diğerlerinin niyetlerini bilme gerekmiyor."
+  },
+  {
+    "id": "P-D5-S12",
+    "questionHash": "45b7edfd92ca5a9da285256203e294cddd13e87db403d4b5a3f8850b8ee2a823",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Aynı türden iki karttan biri ilk açık kart, öteki gizli kart olur; kalan üçünün sırası1..6uzaklığı kodlar.",
+    "reasoning": "Beş kart dört türe dağıldığından aynı türden iki vardır.13değeri çemberde düşünün; iki yöndeki pozitif farkların toplamı13olduğu için biri1..6dır. O yöndeki başlangıç kartını ilk gösterin, ilerideki kartı saklayın. Kalan üç kartı önceden ortak tam desteye göre küçük-orta-büyük diye sıralayın;123,132,213,231,312,321permütasyonları sırasıyla1..6kodlasın. Sihirbaz ilk kartın türünde değerini kod kadar mod13artırır.",
+    "evidence": [
+      "5kart4türde aynı tür ikili zorlar;13lük çemberde kısa yön1..6;3kartın6permütasyonu6mesaj."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Altı permütasyona başka ortak1..6eşlemesi de seçilebilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "Uygulama için kalan kartları ortak tam sıraya göre küçük-orta-büyük tanımlayıp123,132,213,231,312,321i1..6ile eşleştiren örnek kod eklenebilir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Tam kodlama ve her beşlide çalışmasının nedeni verildi; gizli cihaz gerekmiyor. Referans karşılaştırması: Referans tam varlık ve kodlama gerekçesiyle doğru;ilk çözümde somut permütasyon eşlemesi de sağlandı."
+  },
+  {
+    "id": "P-D5-S13",
+    "questionHash": "1f5912d6ba47297826fc603429ac70b920a9966bedcb404b47ceddb436f8490e",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Standart ardışık karar modelinde dört aslan varken koyun yenmez.",
+    "reasoning": "Bir aslan varsa yer,dönüşünce onu yiyecek aslan kalmaz. İki varsa yiyen koyun olur ve kalan tek aslan onu yiyeceğinden kimse başlamaz. Üç varsa yiyenin ardından iki aslan kalacağından yeni koyun güvendedir; biri yer. Dörtte yiyenin ardından üç aslan kalır ve yeni koyun yenir; hayatta kalma önceliği herkesi durdurur.",
+    "evidence": [
+      "1aslanda güvenli yeme;2de ölüm riski yüzünden yememe;3te güvenli;4te yeniden ölüm riski."
+    ],
+    "hiddenAssumptions": [
+      "Masalın eylemleri tek tek koyun yeme ve dönüşmeden oluşur;başka açlık ölümü/ortak yeme kuralı verilmez."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Geriye doğru akıl yürütme; tanımlı masal modeli içinde. Referans karşılaştırması: Referans verilen öncelikleri ve küçük durumlara indirgemeyi doğru kullanıyor;olağan kapalı masal modeli dışında tehdit icat edilmedi."
+  },
+  {
+    "id": "P-D5-S17",
+    "questionHash": "16e5cb1e1700f46c0d5dfebe94e33665ce7630b01edfedfc3979239ee70ee457",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Sahtecilik suçu, ülkenin gerçek kültür hazinesini işgalciye satma/işbirliği suçlamasından daha hafif olabilir; büyük ustanın eserini satmadığını kanıtlamak istiyor.",
+    "reasoning": "İşgal yöneticisine giden tablo gerçek kayıp başyapıtsa tacir ulusal hazineyi düşmana aktarmış sayılabilir. Kendi yaptığı sahteyse bu ağır iddianın konusu yoktur; aynı üslupta gözetimli resim yapması üretim yeteneğini somutlar. Daha küçük bir kusuru kabul ederek daha ağır suçlamanın dayanağını ortadan kaldırır.",
+    "evidence": [
+      "Gerçek başyapıtın işgal yöneticisine satılması ağır suçlamayı;gözetimli benzer resim üretimi sahtecilik savunmasını destekler."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "İşgalciyi kandırdığını göstermek, düşmana yardım etmiş görünmek yerine onu dolandırmış görünmesini sağlar."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bilinen tarihsel olay ailesi tanıdık; isim ve ayrıntı araması yapılmadı. Referans karşılaştırması: Referans neden daha küçük suçu kabul etmeye çalıştığını makul biçimde açıklar;belirli bir ülkenin kanunu veya kesin ceza hakkında iddia değil olası amaç modeli."
+  },
+  {
+    "id": "P-D5-S18",
+    "questionHash": "524b1146babe4f3de9bdc76ad43203ca0aaac4fbf35f52a90cfe6bca29398424",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Taviz verme yetkisini kapatarak yüksek kiraya razı olmama sözünü inandırıcı hâle getiriyor.",
+    "reasoning": "Mal sahibi asıl kişinin baskıyla arttırabileceğini biliyor. Yetkisiz yardımcı daha yüksek bedeli kabul edemez, asıl kişiye o anda ulaşılamaz. Böylece 'bundan fazlası olmaz' sadece pazarlık sözü değil fiilî sınır olur; mal sahibi mevcut teklifi kabul etme veya anlaşmasız kalma arasında seçim yapar.",
+    "evidence": [
+      "Yardımcının yetkisi tek teklifle sınırlı;sahibe görüşme sırasında ulaşılamıyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Yetkiyi azaltarak güvenilir taahhüt mekanizması; sorulan niyet açık davranışla destekleniyor. Referans karşılaştırması: Referans baskı altında taviz verme aracını kapatmayı açıklar ve anlaşmayı garanti etmediğini doğru söyler."
+  },
+  {
+    "id": "P-D5-S19",
+    "questionHash": "b9c3e674ab444938e931de762d121e9cd12168b8310614c7229eee0fa0f0da06",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Sahte tablolar için güvenilir görünen eski köken belgeleri üretmek üzere kataloglara fotoğraf/sayfa yerleştiriyor olabilir.",
+    "reasoning": "Alıcı tüccarı bağımsız arşivle doğruladığını sanıyor; tüccar bu arşiv kaydını önce değiştirdiyse iki kanıt aslında tek kaynaktan gelir. Bağışla kataloglara erişme isteği ve ardından bilinmeyen eserlerin arşivde eski fotoğrafla görünmesi, belge kaynağını kirletme planına birlikte uyar.",
+    "evidence": [
+      "Bağış karşılığı kataloglara erişim;ardından yeni eserler;alıcı doğrulamasının aynı erişilen arşive dayanması."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Gerçek eski katalog fotoğraflarını model alarak kayıp eserlerin sahte kopyalarını yapmış olabilir; eski fotoğraf görüntünün geçmişini doğrular ama satılan fiziksel tablonun özgünlüğünü doğrulamaz."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İki sıradan sahte-köken mekanizması da verilen arşiv merakını açıklar; tek cevap şartı aranmadı. Referans karşılaştırması: Referans bağımsız sanılan kanıtı önceden yerleştirme planı bütün ipuçlarını karşılar. İlk çözümdeki gerçek katalogdan sahte eser kopyalama alternatifi de geçerli olası model."
+  },
+  {
+    "id": "P-D5-Y04",
+    "questionHash": "2ab29e821211a8367912e91c89c9f3219dda80e3a88881298399fefde9cc4dfe",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "1121322331sırasıyla bas.",
+    "reasoning": "Ardışık ikililer11,12,21,13,32,22,23,33,31dir; üç rakamdan bütün9iki-haneli şifre kapsanır. İlk basış tek hane,sonraki9basış9aday oluşturur; toplam10yeterlidir.",
+    "evidence": [
+      "1121322331dokuz ardışık ikiliyi birer kez kapsar;10basış."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Aynı dokuz ikiliyi kapsayan başka diziler."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bu çalışma içinde B-094aynı modeli ve daha ayrıntılı alt sınırı verdi; bağımsız yeni keşif sayılmaz. Referans karşılaştırması: Referans eksiksiz doğru;bu gruptaki B094ün eksik sıra cevabının aksine burada gerçek dizi ve gerekçe var."
+  },
+  {
+    "id": "P-D5-Y07",
+    "questionHash": "1eca8883c7872ecaae319e7b7bb253ce8c9b238967a172fb646657d81511a66b",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "gorsel-gerekli",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Standart ip-kelepçe düzeninde evet: bir ipin ortasından büküm alıp ötekinin bilek halkasının altından geçir, yeni bükümü elin üzerinden aşırtıp geri çek.",
+    "reasoning": "Gevşek bilek halkasının altına tek ip ucu yerine çift kat bir büküm sokulur. Bu büküm elin etrafından dolandırılıp halkanın dışına çıkarılınca iki ipin başlangıçtaki çapraz geçişi çözülür. Kendi bilek halkası çıkarılmaz, düğüm çözülmez; yer değiştiren yeni oluşturulmuş bükümdür.",
+    "evidence": [
+      "Çift kat ipin bilek boşluğundan geçebilmesi açık;halkalar metal kapalı bağ gibi değil."
+    ],
+    "hiddenAssumptions": [
+      "Başlangıçtaki iki ipin standart çapraz-kelepçe düzeni;ek düğüm veya sarım yok."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "İplerin başlangıç yerleşimini tek anlamlı çizimle göster;hangi bilek halkasının ve hangi orta bükümün kullanıldığını işaretle.",
+    "answerEdit": "Bükümün halkadan geçişi,elin üzerinden aşırtılması ve geri çekilişini en az3adım çiz;öz bilek halkası çıkarılmadığını göster.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Başlangıç ve ara adımlar için görsel gerekli; bir video/şekil görmüş gibi davranılmadı. Referans karşılaştırması: Referans standart fiziksel hilede geçerli. Mevcut 'arkasından geçme' metni başlangıç topolojisini tekleştirmediğinden görselsiz garanti eksik."
+  },
+  {
+    "id": "P-D5-Y09",
+    "questionHash": "ddfe9c15bdd2bdd146747440ace971ad355dd308ecd76ab80b70abf7f8899517",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Üç halkalı bir parçanın üç halkasını da açıp kalan üç zinciri halka hâlinde birleştiren bağlantılar olarak kullanır.",
+    "reasoning": "Bir zinciri feda edince bağlanacak3sağlam parça kalır. Açılmış3tekil halkanın her biri iki sağlam parçanın uçlarını birleştirir; üçüncü bağlantı çemberi kapatır.9sağlam+3bağlayıcı=12halka, yalnız3açma-kapama.",
+    "evidence": [
+      "Bir üçlü zinciri3bağlayıcıya ayırınca3ana parça kalır;çember3bağlantıyla kapanır;12halka korunur."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda da görüldü; bütün parçaları bozmadan koruma varsayımı kaldırılıyor. Referans karşılaştırması: Referans izinli3aç-kapatla tam hedefi sağlıyor."
+  },
+  {
+    "id": "P-D5-Y12",
+    "questionHash": "b63ac9737cb725e35058f26d88133acaa84f0f673532d111347f1a1ef93853d6",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Üçlü en-yakın döngüsü imkânsız; yalnız karşılıklı iki kişilik döngü olabilir.",
+    "reasoning": "Ali Buse'yi seçiyorsa AB<AC. Buse Can'ı seçiyorsa BC<BA. Can Ali'yi seçiyorsa CA<CB. Birleştirince AB<AC<BC<ABçelişkisi çıkar. Uzaklıkların farklı olması eşitlik kaçışını kapatır.",
+    "evidence": [
+      "AB<AC,BC<AB,AC<BCsıkı eşitsizlikleri kapalı çelişik döngü oluşturur."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Sonlu öğrencilerde uzun döngüler de benzer sıkı azalma ile imkânsız; en sonunda karşılıklı en yakın iki kişi arasında gidip gelir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Üç eşitsizlik doğrudan yeterli. Referans karşılaştırması: Referans hem en-uzun-kenar hem eşitsizlik kanıtıyla doğru;eşit uzaklık kaçışı açıkça dışlanmış."
+  },
+  {
+    "id": "P-D5-Y18",
+    "questionHash": "27c519c05cd834b40bfc63be00d474804c947ed55015cda3c788941344417565",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "gorsel-gerekli",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Kartı katlayıp dönüşümlü dar paralel yarıklarla uzun bir zikzak halka oluşturur; açınca içinden geçecek büyük çevreye sahip olur.",
+    "reasoning": "Uzunlamasına ikiye katlanan kartta, bir kat kenarından öbür açık kenara doğru fakat sonuna varmayan; sonraki açık kenardan kat kenarına doğru fakat sonuna varmayan çok sayıda dönüşümlü yarık kesilir. Kat çizgisinin ortası da uç bağlantılar korunarak açılır. Böylece kâğıt uzun ince tek halka hâline açılır; alan artmaz ama iç deliğin çevresi artar.",
+    "evidence": [
+      "Dar şeritleri dönüşümlü kesmek tek parçanın iç çevresini uzatabilir;malzeme alanı büyümez."
+    ],
+    "hiddenAssumptions": [
+      "Sıradan kesilebilir kartpostal;gövdeye yetecek kadar dar ve çok kesik."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Malzeme sıradan kartpostal kalsın;kesik düzeninin çözümde çizileceğini belirt.",
+    "answerEdit": "Korunacak uç bağlantıları ve tam kesilecek kat çizgisini gösteren numaralı şema ekle;halkanın tek parça kaldığını fiziksel örnekle kontrol et.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Kesim çizimi gerekli; görsel görülmedi. Malzeme gerilmiyor veya parçalar yapıştırılmıyor. Referans karşılaştırması: Referans bilinen kesim mekanizmasını doğru tarif ediyor;şema olmadan hangi bağlantıların kesilmeyeceği hataya açık ve bu incelemede fiziksel prova yapılmadı."
+  },
+  {
+    "id": "P-D6-A06",
+    "questionHash": "76bac12fa72420fc39b4f8318b95bbebacbd69f4a8ac5ccefc82b18f831b6871",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Mevcut bant, ortak damga basılmadan önce yapıştırılmış olmalı. Bu satıcının işlem sırasını çürütür ama zarfın bütünüyle sahte olduğunu kanıtlamaz.",
+    "reasoning": "Tek baskının mürekkebi bandın üst yüzünde de varsa o yüzey basış sırasında oradaydı. Önce damga sonra yırtık sonra mevcut bant sırası aynı üst-yüz iziyle bağdaşmaz. Zarf damgalanmadan önce hasar görüp onarılmış gerçek bir posta zarfı olabilir.",
+    "evidence": [
+      "Aynı tek baskının mürekkebi mevcut bandın üstünde;dolayısıyla bant o baskıdan önce var."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Gerçek eski zarf önceden onarıldıktan sonra normal posta damgasını almıştır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuz incelemesinde okundu; bütün sahteliği ile tek yanlış hikâye ayrıldı. Referans karşılaştırması: Referans kesin verilen baskı olgusunu kabul ederek yalnız zaman hikâyesini çürütüyor;bütün zarfı veya satıcının kastını kanıtsız mahkûm etmiyor."
+  },
+  {
+    "id": "P-D6-A07",
+    "questionHash": "7ea1d7a4817f7f73dd8e178a0e41a6f77930b347684422814091cc87b71e25c4",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Yıllar boyunca döşeme aralarına biriken altın tozu ve küçük talaşları satın alıyor olabilir.",
+    "reasoning": "Altın işlenirken küçük parçalar yere ve çatlaklara dökülebilir; yıllarca birikim değer taşıyabilir. Tahtanın mobilya/antika değeriyle ilgilenmemesi ama süpürülme/yıkanma ve pisliğin atılmasını istememesi, asıl değerin tahtada değil birikintide olduğunu açıklar.",
+    "evidence": [
+      "Altın işlenen eski zemin;tahtaya değil aradaki toza ilgi;temizliğe karşı çıkış."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Döşeme çatlaklarında küçük altın kesikleri veya metal tozu karışımı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Özgül zemin ve temizlik davranışını birlikte açıklayan maddi mekanizma. Referans karşılaştırması: Referans özel kimya veya garantili kâr iddiası gerektirmeyen birikmiş değerli-metal mekanizmasını doğru sınırlar."
+  },
+  {
+    "id": "P-D6-B01",
+    "questionHash": "090701bccc208de91f6c6625ae6663bc3ab501fe63a751f27a55b2afb51e2398",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "İki koşulu ayrı ayrı oylatıp ikisinin de çoğunlukla sağlandığına göre ödülü versinler.",
+    "reasoning": "Özgünlükte Aylin+Bora2evet,teknikte Aylin+Cem2evet çıkar. Koşulların çoğunluk kararlarını birleştiren yöntem iki koşulu da karşılanmış sayar. Doğrudan 'ödül verilsin mi?' sorusunda ise yalnız Aylin evet derdi. Kimsenin kişisel görüşü değişmez; birleştirme seviyesi değişir.",
+    "evidence": [
+      "Özgünlük A+B,teknikA+Cçoğunluğu;ödül için iki koşulu birden kişisel kabul eden yalnızA."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bireylerin birleşik yargısı ile ayrı çoğunluk yargılarının birleşimi farklı. Referans karşılaştırması: Referans çoğunluğu koşullara ayrı uygulama ile sonuca uygulamanın farkını tam gösteriyor;görüş değiştirme veya hileli oy yok."
+  },
+  {
+    "id": "P-D6-B06",
+    "questionHash": "5e973f6c547b8d11c17e894373c562428ac819a72048c551e4f6cd2dd9c12163",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Kendi golüyle2–2yapıp uzatmada iki değerli gol şansı yaratıyor; sonra normal sürede iki kaleye de gol girip tek fark oluşmasını önlüyor.",
+    "reasoning": "2–1biterse Mavi tek farkla elenir.2–2uzatmaya gider ve Mavi'nin ilk golü skoru4–2yaparak tur getirir. Kırmızı ise kalan normal sürede Mavi kalesine atıp3–2kazanarak da kendi kalesine atıp2–3kaybederek de tur atlar. Bu yüzden Mavi hem kendi kalesini hem rakibin kendi kalesine gol atmasını engellemek için diğer kaleyi korur.",
+    "evidence": [
+      "Normal2–1Maviye yetmez;2–2uzatmada Mavi golü4–2yapar;Kırmızı normal sürede hangi kaleye gol atsa Mavinin iki fark hedefini bozar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda da görüldü; tuhaf davranışlar açık sıra ve skor kuralından çıkıyor. Referans karşılaştırması: Referans iki tuhaf hamleyi aynı açık skor kuralı ve karşı hamleyle tam açıklar;Mavinin kesin kazanacağını söylemiyor."
+  },
+  {
+    "id": "P-D6-B07",
+    "questionHash": "78c276cf79700a123ca13701b86371a078d2481fb1c845eec5f99758b03bc6a0",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "İkisi de kayıt yapılmadan önce boş odaya bakmış; sonra sırayla iki tahsisi kaydedip anahtarları vermiştir.",
+    "reasoning": "Olası sıra Aboşluğu okur,Bboşluğu okur,Ailk satırı yazar,Bikinci satırı yazar,AveBanahtarları teslim eder. Her ilk gözlem doğru,her kayıt anahtardan önce ve çizelge anında güncel olabilir. Fakat okuma ve tahsis tek bölünmez işlem olmadığı,ikinci satır da engellenmediği için çakışma olur.",
+    "evidence": [
+      "Aokur,Bokur,Ayazar,Byazar,anahtarlar verilir sırası tüm verilen kurallara uyar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Verilen iki kişi ve çizelgeyle somut altı-adımlı karşılaşma sırası. Referans karşılaştırması: Referans anlık ortak kayıtla eski gözlemi güncel sayma hatasını doğru ayırıyor;gizli veri kaybı gerekmez."
+  },
+  {
+    "id": "P-D6-C02",
+    "questionHash": "2d189936e8e0d4a792bbaf55c7c912aa63d1478c1153464852ce650ab74ec2bd",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Boş şeritler yazılı şeritlerden kolayca ayrılır; benzer yazılı sahte şeritler gerçek metnin hangi parçalardan oluştuğunu ve yan yana gelişini belirsizleştirir.",
+    "reasoning": "Toplam şerit sayısının artması tek başına aramayı zorlaştırmaz; beyaz parçalar içerik adayı değilse hızla elenir. Yazılı benzer parçalar birden çok olası devam/satır uyumu yaratır, gerçek teklifin yeniden kurulmasına sahte adaylar ekler.",
+    "evidence": [
+      "Boş şeritler içerik adaylarından görünüşle ayıklanabilir;benzer yazılı şeritler asıl-belge üyeliğini belirsizleştirir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; güvenli imhanın garantisi diye yorumlanmadı. Referans karşılaştırması: Referans kolay ön elemenin zorlaşmasını doğru sınırlar;yeniden kurmayı mutlak imkânsız kılma iddiası yok."
+  },
+  {
+    "id": "P-D6-C03",
+    "questionHash": "b723b6125f55ff0d1784e55ec757e147a45083f187c9b6147d1a6fd2e5b34c55",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Başarısızlık ödemesi katılmayı her durumda daha avantajlı yaparak bekleme kilidini çözer; başarısız olmak için katılmayan kişi bonus alamaz.",
+    "reasoning": "Diğer herkes katılmışsa kişinin katılması yararı payından fazla olan sundurmayı sağlar; katılmaması0getirir. Diğerlerinden biri katılmamışsa katılması tüm parasını geri almanın yanında pozitif bonus getirir; katılmaması yine0dır. İki durumda da katılmak daha iyi. Bonus sadece katılanlara verildiğinden tek taraflı başarısızlık yaratma kazanç sağlamaz.",
+    "evidence": [
+      "Diğer herkes katılırsa pozitif sundurma yararı;bir başkası katılmazsa geri ödeme+bonus;katılmama her durumda0."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Başarı ve başarısızlık dallarının somut getirileri karşılaştırıldı. Referans karşılaştırması: Referans bireysel iki tercih dalını doğru karşılaştırıyor;bonusun yalnız katılanlara verilmesi ve tüm imzaların gerekmesi kritik."
+  },
+  {
+    "id": "P-D6-C04",
+    "questionHash": "a483f845066e909422ab92eb8f0b757db11f9274c0edfe2bc874f65041c50b98",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Ressam ilk resmî kâğıda resim yapar; çocuk onu içeri götürüp teslim ederken girişte aldığı yeni boş resmî kâğıdı çıkarır. Ressam sonraki resmi bu yeni kâğıda yapar; döngü sürer.",
+    "reasoning": "Görevli yalnız mühür kontrol ettiği ve kişiye özel numara olmadığı için iki resmî kâğıdı ayıramaz. Her ziyaret bir çizilmiş kâğıdı teslim ederken bir boş mühürlü kâğıdı dışarı taşır; stok bir adet olarak yenilenir. Ressamın içeride bulunmasına veya sahte mühür üretmesine gerek yoktur.",
+    "evidence": [
+      "Bir hazırlanmış gerçek mühürlü kâğıt içeri girer;girişte verilen bir boş gerçek mühürlü kâğıt dışarı çıkar;stok1kalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tek başlangıç kâğıdı sürekli dolaşan yedek görevi görüyor. Referans karşılaştırması: Referans ardışık tampon döngüsünü eksiksiz kuruyor;mühür taklidi veya içeride dış kişinin bulunması gerekmiyor."
+  },
+  {
+    "id": "P-E14",
+    "questionHash": "492cf72a41fdc0a86da4d0a1c833dd64088ff0fa07e892918a45123845ed7e26",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Emre her gün kendisi arıyordur; nine onun numarasını tuşlamadan telefonu açıp konuşur.",
+    "reasoning": "Konuşma sıklığı ile aramayı başlatma farklı şeylerdir. Rehber/ekran kullanmaması numarayı gelen çağrıda bilmesini gerektirmez. Diğer torunları aradığı için numaralarını öğrenmiş,hep arayan Emre'ninkini öğrenmemiş olabilir.",
+    "evidence": [
+      "Her gün konuşmak aramayı kendisinin başlatmasını gerektirmez;ekrana bakmadan gelen aramayı açıyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Emre hep yanındayken başka bir cihazdan ninesini arayarak bağlantı başlatıyorsa yine numara ezberi gerekmeyebilir; daha sade açıklama doğrudan Emre'nin araması."
+    ],
+    "questionEdit": "",
+    "answerEdit": "'İnsan tuşladığı numarayı ezberler' evrenselini 'Diğerlerini sıkça kendisi aradığı için öğrenmiş olabilir' şeklinde yumuşat.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görüldü; ek gizli olay yerine açık gelen/giden çağrı ayrımı. Referans karşılaştırması: Referans Emre'nin hep aramasıyla bütün ana kısıtları karşılar;numara öğrenmeye dair genel deyiş çözümün zorunlu ilkesi değil."
+  },
+  {
+    "id": "P-G08",
+    "questionHash": "acf3569f8934390d4bb91e0de340ad6d24e48e0da03e43c122a089068780373f",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Annesine kavuşamayan kuzunun diğerleri yatıştıktan sonra da arayıp melemesini duymuş olabilir.",
+    "reasoning": "Kuzular bütün gün ayrı kalmış ve her koyunun kuzusu var. Sürü gelince annesine kavuşan kuzuların emme/rahatlama davranışıyla sesleri azalabilir; kayıp annenin kuzusu aramaya devam eder. Yarım saat bekleme ve hiç koyuna bakmama, dolaylı ses göstergesine uyar. Gözle saymak veya çan gerekmez.",
+    "evidence": [
+      "Kuzular gündüz annelerinden ayrı;her koyunun kuzusu var;yarım saat sonra işitsel ayrım mümkün.",
+      "Davranış araştırmaları anne-kuzu ayrılığında seslenme ve aramanın artmasını destekliyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Mevcut sürüde annesi bulunan bir kuzu da başka nedenle meleyebilir veya bir koyunun ikiz kuzuları olabilir;tek ses=kesin tek eksik anne genel kuralı değildir.",
+    "validAlternatives": [
+      "Annesini arayan kuzunun çağrısına annenin karşılığının gelmediğini sesinden fark etmiş olabilir."
+    ],
+    "questionEdit": "'Nasıl anlamış olabilir?' de;olayın gerçekten tek kayıp olduğu anlatıcı olgusu kalsın.",
+    "answerEdit": "Annelerini bulanların yatışmasından sonra annesini aramayı sürdüren kuzuyu fark etmiş OLABİLİR diye anlat;her kuzu mutlaka emip susar ve tek ses tam sayım verir evrensellerini kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "Frontiers in Animal Science: Weaning in Sheep",
+        "url": "https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2022.823188/full",
+        "claim": "Anne-kuzu ayrılığı arama ve seslenme davranışlarının sıklığını artırabilir;kesin birebir eksik koyun sayacı değildir."
+      }
+    ],
+    "notes": "Önceki havuzda görüldü; hayvan davranışı olası mekanizma olarak kabul edildi, matematiksel garantiye çevrilmedi. Referans karşılaştırması: Referans sıradan hayvan-davranışı mekanizması olarak geçerli;deterministik tek-kuzu sayımı gibi sunuşu daraltılmalı."
+  },
+  {
+    "id": "P-O6-P03",
+    "questionHash": "6c21bcb9f541780293118cbbb812e58a7395d04a22d16accd7cd299bf8f03a21",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Tabure müşterinin oturması için değil kapıyı açık tutan dayanak olarak kullanılıyordur.",
+    "reasoning": "Kendiliğinden kapanan kapı ve garsonun iki elinin dolu olması birlikte bir kapı tutacağı ihtiyacı yaratır. Tabure gidince garson tepsiyi bırakıp kapıyı açmak/tutmak zorunda kalır. Başka sandalyeyi müşteriye vermesi oturmayı esirgemediğini,taburenin o anda başka işte olduğunu gösterir.",
+    "evidence": [
+      "Kapı kendi kapanıyor;garsonun iki eli dolu;kapı dibindeki tabure gidince tepsiyi bırakması gerekiyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görülmüş; nesnenin adı ile anlık işlevi ayrılıyor. Referans karşılaştırması: Referans bütün ipuçlarını taburenin kapı dayanağı işlevine bağlayarak makul olası açıklamayı doğrudan destekliyor."
+  },
+  {
+    "id": "P-O6-P04",
+    "questionHash": "6f87a5e75f01bd7bb724d3e6ec6c765e36b7f055baef7696ea023fc7e847ab4b",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Kendi ücretsiz üstlendiği okul lastiklerini rakibin ücretsiz kampanyasına götürerek iş saatini ücretli müşterilerine ayırmış olabilir.",
+    "reasoning": "El arabası okulun birikmiş iç lastiklerini taşıyabilir. Rakibin miktar sınırı olmayan ücretsiz hizmeti okulun ihtiyacını karşılar; eski bisikletçi yine ücretsiz yükümlülüğü yerine getirmiş olur ama kendi emeğini başka işe ayırır. Bu onun kazancını artırabilir,rakibin kesin zarar edeceği gerekmez.",
+    "evidence": [
+      "Önceden ücretsiz okul taahhüdü;rakibin ücretsiz miktarsız kampanyası;sonra kendi ücretli işlerine dönüş."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görüldü; müşteriyi kaptırma ile ücretsiz iş yükünü devretme ayrılıyor. Referans karşılaştırması: Referans ücretsiz iş yükünü devretme planını açıklıyor;rakibin zorunlu zararı gibi desteklenmeyen sonuçtan kaçınıyor."
+  },
+  {
+    "id": "P-O6-Q04",
+    "questionHash": "fa43aacbd3581724316243411764571bc50dd95ef83c19843ed05a2da6a05d26",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "A'nın şapkalarını sandık kapağına al; boş Atezgâhını B'ye götür; B'nin şapkalarını ona aktar; boş Btezgâhını A'ya getir; A'nın şapkalarını sandıktan yeni tezgâhına koy.",
+    "reasoning": "Sandık geçici üçüncü yüzey olur. Her taşınan tezgâh o anda boştur; Aşapkaları bir arada sandıkta,Bşapkaları diğer tezgâha birlikte aktarılır. Yere koyma,şapka karıştırma veya yeni sehpa ödünç alma yoktur.",
+    "evidence": [
+      "Sandık ilk boş yüzeyi sağlar;Aşapkaları→sandık,Atezgâhı→B,Bşapkaları→Atezgâhı,Btezgâhı→A,Aşapkaları→Btezgâhı."
+    ],
+    "hiddenAssumptions": [
+      "Tezgâhlar hedef dükkân şapkalarının tümünü alacak büyüklükte;takası isteme hedefi bu olağan kapasiteyi varsayar."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "İstersen 'iki tezgâh da iki dükkândan herhangi birinin bütün şapkalarını alabiliyor' diyerek hedef kapasitesini kapat.",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda metni okudum; yardımcı yüzeyin sıradan kullanımı izinli. Referans karşılaştırması: Referans verilmiş sıradan sandığı geçici yüzey yaparak tüm yasaklara uyuyor;teknik kapasite netleştirmesi küçük ve yardımcı."
+  },
+  {
+    "id": "P-O6-Q05",
+    "questionHash": "6249bedea320abe011864bd0405ae42393c75061fe2c3c07d87be2928de329fa",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "İki değiştirilemez taslağı aynı anda alıp her ustaya rakibindekinden asla uymayan belirli bir yeri göstermesini söyler; gösterilen noktaları asıl desenle kendisi karşılaştırır.",
+    "reasoning": "Rakibin işi alamamasını isteyen ustanın hatayı gizleme değil ortaya çıkarma çıkarı vardır. Kafe sahibi uzun küresel kıyas yerine somut yerel karşıörneği denetler. Taslaklar teslimden sonra sabit olduğundan eleştiriye göre sonradan düzeltip kusuru yok etme imkânı kapanır.",
+    "evidence": [
+      "Taslaklar önce sabitlenir;rakipler somut yerel hata gösterir;sahip gösterilen yeri asıl desenle kontrol eder."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; sorunun 'yardımcı' hedefiyle uyumlu. Referans karşılaştırması: Referans rekabeti doğrulanabilir karşıörneğe dönüştürüyor;her hatanın mutlaka bulunacağı garantisi vermiyor."
+  },
+  {
+    "id": "P-O6-T06",
+    "questionHash": "122c3b33e4ad17c0d1d9f802e269928c43df0739f7c18bd9beb6ef35a348aa0a",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Üç odanın aynı anda yeterli sandalyeyle kullanılabilir olduğunu kanıtlamazlar; aynı sandalye fotoğraflar arasında taşınmıştır.",
+    "reasoning": "Tekil K17etiketi aynı fiziksel sandalyeyi işaretler. Farklı zamanlarda farklı odada görünmesi sandalye kaynaklarının dolaştırılabildiğini gösterir. Bu yüzden her fotoğrafta doğru olan yerel kapasiteyi aynı andaki toplam kapasite diye toplayamayız.",
+    "evidence": [
+      "Aynı tekilK17etiketi ayrı anlarda üçodada;aynı fiziksel sandalye zamanlar arasında taşınabilir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görüldü; doğrulanmamış daha büyük yetersizlik sonucu çıkarılmadı. Referans karşılaştırması: Referans eşzamanlı kapasitenin ispatlanmadığını doğru söyler;başka sandalye yok veya dolandırıcıdır gibi ek suçlama çıkarmaz."
+  },
+  {
+    "id": "P-U01",
+    "questionHash": "ad31eb990fbebd729d038ceada1fb10216c617288f72eb2942a8e029a68772ca",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "İmzaların üst üste tam çakışması kopyalama/üzerinden geçme şüphesi doğurur; tek başına birinin sahte olduğunu kesinleştirmez.",
+    "reasoning": "İnsanın iki doğal imzası genellikle küçük farklar taşır,bu yüzden çizgisi çizgisine benzerlik çoğaltmayı düşündürür. Fakat cama tutarak aynı görünme sınırlı çözünürlüklü gözlemdir. Ayrıca Hikmet kendi imzasını örnek üzerinden yetkili biçimde tekrar geçmiş olabilir; benzerlik izinsizliği göstermez. Hatırlamaması da sahteciliğin kanıtı değildir.",
+    "evidence": [
+      "İki görünen imzanın tam örtüşmesi kopyalama kuşkusu doğurur;izinsizliği ayrıca kanıtlamaz.",
+      "NISTçoklu örnek ve kişinin doğal değişkenlik aralığının incelenmesini gerekli görüyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Hikmet'in kendi önceki imzasını yetkili olarak izleyip yeniden atması kopya şekil yaratabilir;aynı biçim tek başına izinsiz sahtecilik değildir.",
+    "validAlternatives": [
+      "İki imza aynı şablon üzerinden Hikmet'in kendisince atılmış olabilir.",
+      "Normal iki imza camda bakıldığında aynı görünmesine rağmen küçük ölçekte farklı olabilir."
+    ],
+    "questionEdit": "'Defne neden emin?' yerine 'Hangi ayrıntı Defne'de kopyalama şüphesi uyandırdı?' de.",
+    "answerEdit": "Doğal imzaların küçük farklılıkları ve aşırı örtüşmenin izleme/kopyalama şüphesi verdiğini anlat;kesin kimse yapamaz ve biri mutlaka sahte evrensellerini kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "NIST: Handwriting Examiners in the Digital Age",
+        "url": "https://www.nist.gov/news-events/news/2021/06/handwriting-examiners-digital-age",
+        "claim": "Bir kişinin yazısındaki değişkenliği incelemek için birden çok bilinen örnek karşılaştırılır;basit iki-şekil eşitliği tek başına bütün köken hükmü değildir."
+      }
+    ],
+    "notes": "Önceki havuzda okundu; adli şüphe ile kesin ispat ayrıldı. Referans karşılaştırması: Referans geçerli bir adli şüphe mekanizmasını kesin sahtelik kuralı yapıyor;yetki ve köken ayrımı eksik."
+  },
+  {
+    "id": "P-U02",
+    "questionHash": "21031d5b3fac7c0ce75c6256620c8ea23375d3cdb527e99fc43790423242c1e1",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "ele",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "desteksiz",
+    "solution": "Eski yıldan yeni yıla düzeltme kışın yazma ihtimalini artırır ama temmuz olasılığını elemez.",
+    "reasoning": "2026başında alışkanlıkla2025yazmak makuldür. Aynı hata temmuzda da yapılabilir ve kâğıt üzerindeki görünüm aynıdır. Ay/gün rakamında kış tarihini açığa çıkaran veri yok; Hikmet'in iddiası dışında kışa zorunlu bağ bulunmuyor.",
+    "evidence": [
+      "Soruda yalnız yılın son rakamının düzeltilmesi var;ocak15veay hanesinde1→7gözlemi yok."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "15Temmuz2026da yanlışlıkla eski yılı yazıp hemen düzelten Fikret aynı fiziksel izleri bırakır;temmuzda bu hatanın imkânsız olduğu kuralı yok.",
+    "validAlternatives": [
+      "Fikret15Temmuz2026da yanlışlıkla2025yazıp son rakamı düzeltmiştir."
+    ],
+    "questionEdit": "Kesin tarih sorusu olarak çıkar. Olasılıksal yeni-yıl alışkanlığı sorusuna dönüştürülecekse bunun bir şüphe olduğu açık olsun.",
+    "answerEdit": "'Temmuzda kimsenin eli geçen yıla gitmez' ve soruda görülmeyen ay değiştirme iddialarını kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda ve bu grupta B-100sürümünde okundu; aynı mantık eksiği. Referans karşılaştırması: Referans yalnız yılı yanlış yazma eğilimini mutlaklaştırmıyor,ay hanesindeki farklı müdahaleyi de cevaba yeni kanıt olarak ekliyor."
+  },
+  {
+    "id": "P-U06",
+    "questionHash": "e698966c46f103d9b722d6f5230ed3581fe136c3f4c30b6b2afd819bec34002c",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Diğerleri altyazıyı önceden okuyup gülerken Kerem yabancı dili anlayıp repliğin gerçekten söylenmesini bekliyor olabilir.",
+    "reasoning": "Altyazı tam cümleyi oyuncu bitirmeden ekranda gösterebilir; okuyanlar esprinin sonunu erken öğrenir. Dili işiterek anlayan kişi doğal konuşma zamanında güler. Yerli filmde zaman farkının kaybolması işitsel anlama hızından çok çeviri/altyazı kanalını işaretler.",
+    "evidence": [
+      "Yabancı filmde diğerleri cümle bitmeden,Kerem bittikten sonra güler;yerli filmde fark yok."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Diğerleri repliklerin çevrilmiş metnini erken okuyor,Kerem ses/oyunculuk vurgusuyla birlikte takip ediyor olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; açık neden sorusuna ipuçlarıyla desteklenen sıradan açıklama. Referans karşılaştırması: Referans altyazının erken okunması ile sesli repliği anlama farkını bütün zaman ipuçlarıyla açıklar;olası dil-kanalı mekanizması olarak kabul."
+  },
+  {
+    "id": "P-U07",
+    "questionHash": "57760ae0527fea28ce02bdb480ac4a85ba06f417e62eb0472b567d06b46398b6",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Adam yıllardır birlikte sabah-akşam yolculuk ettiği servis şoförü olabilir; Hikmet arkadaki/yan-arkadaki koltukta oturuyor,şoför de onun gözlerini aynadan görüyordur.",
+    "reasoning": "Haftada5gün,sabah-akşam aynı yarım saat,işe gidiş-geliş düzenine uyar. Bir metrelik yakınlığa rağmen tam yüz aşinalığı gerekmeyen yerleşim yolcu-şofördür. Hikmet şoförün ense/arkadan görünüşünü,şoför de dikiz aynasındaki yolcu gözlerini tanır; düğünde yürüyen sırtı görmesi tanımayı tamamlar.",
+    "evidence": [
+      "Düzenli iş-günü sabah/akşam yolculuk süresi;arkadan bakınca tanıma;ötekinin gözlere aşinalığı."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Düzenli işe gidiş-gelişte aynı şoförün arkasındaki yolcu; isimlendirme değişse de arkadan/aynadan aşinalık aynı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Soru önceki havuzda görülmüştü. Ayrıca bu kaydı ilk çözmeden önce ebeveyn mesajında kullanıcının ense/servisşoförü örneği açıklandı; çözüm maruziyetli, tümüyle ipucusuz ilk deneme veya kör insan deneyi sayılmaz. Referans karşılaştırması: Referans servis yolcusu/şoför ve dikiz aynası modelini ipuçlarıyla birlikte karşılar. İlk deneme öncesi kullanıcı örneğine maruziyet notu korundu;bağımsız kör buluş sayılmadı."
+  },
+  {
+    "id": "P-U08",
+    "questionHash": "e5702564a51d24c2537c30963b6c4450519523abcd7b721750dd1e303452ce1a",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Kendini çoğunlukla aynada gördüğünden normal fotoğraftaki aynalanmamış yüzüne yabancılaşmış olabilir.",
+    "reasoning": "Yüz tam simetrik değildir. Kişinin alışık olduğu ayna görüntüsüyle başkalarının gördüğü normal fotoğraf farklı yönlenir; başkalarına aynı gelen yüz kişiye tuhaf gelebilir. Rötuş veya kamera hatası gerektirmez.",
+    "evidence": [
+      "Kendi alışılmış ayna yüzü ile başkalarının alışılmış doğrudan yüzü;normal fotoğrafta değişen yönlenme."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Alıştığı aynadaki saç ayrımı veya yüzün asimetrik ayrıntılarının fotoğrafta ters yönde görünmesi."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; açık olasılık sorusuna sıradan algı mekanizması yeterli. Referans karşılaştırması: Referans ayna aşinalığı mekanizması fotoğraf hatası olmadan farkı açıklar;psikolojik olası olay olarak geçerli,herkese zorunlu tepki değil."
+  },
+  {
+    "id": "P-U11",
+    "questionHash": "75b6297f1022978fa9cd10d9726bbe3d6ac21412735a013007fe8d96a864685f",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Bütün kapı yazıları doğruysa çıkış mavi kapıdadır.",
+    "reasoning": "Sarı en sağda5. Beyazla arasında bir kapı olduğundan beyaz3. Mavi hem beyazdan hem sarıdan en az iki konum uzakta olmalı; bu yüzden mavi1. Siyah beyazın solunda ve1dolu olduğundan siyah2,kırmızı4. Beyazın çıkışla arasında bir kapı varsa çıkış1veya5; kırmızı4ün çıkışla arasında en az bir kapı olması5i dışlar. Çıkış1,mavidir.",
+    "evidence": [
+      "Sarı5,beyaz3,mavi1,siyah2,kırmızı4;çıkış beyazdan2uzakta1veya5;kırmızı5i dışlar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "Renklerin sırasının bilinmediğini ve bütün kapı yazılarının doğru olduğunu açıkça belirt.",
+    "answerEdit": "Yalnız sonuç sırası yerine sarı-beyaz-mavi yerleştirme ve çıkış elemesini kısa gerekçeyle ekle.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görülmüş; çözüm için eksik doğruluk/sıra okuması açıkça koşullandırıldı. Referans karşılaştırması: Referans sonuçları doğru fakat doğruluk/sıra okumasına koşullu ve çözüm gerekçesi verilmemiş;ilk çözümde tamamlandı."
+  },
+  {
+    "id": "P-U12",
+    "questionHash": "a23d673f4eba43575a9ddfa9da5d4745cdd9ef50dd9138d7791919c4e56b0657",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Cuma günü doğru söyler; ziyaretler çarşamba,perşembe,cumadır.",
+    "reasoning": "Tek doğru gün Tolsun. İlk önerme Tperşembe/cuma dışında ise doğrudur ve o zaman ilk ziyaret Tde olmalıdır. Üçüncü önerme o ziyaretten iki gün sonra yanlış olmalı,bu da Tyi pazartesi/cumartesi yapar; bu iki durumda ikinci gün salı/pazar olduğundan ikinci söz doğru çıkar ve çelişir. Demek ilk önerme yanlış,Tperşembe veya cuma. Üçüncü önerme bu iki Tde doğru olduğundan üçüncü ziyaret Tdir. Tperşembe olursa ikinci ziyaret çarşamba ve doğru söz çelişkisi; Tcuma olursa ikinci ziyaret perşembe ve yanlış söz uygundur.7×7gün başlangıcını ayrıca kodla taradım; tek model bu.",
+    "evidence": [
+      "49(doğru gün,ilk ziyaret günü)modeli tarandı;yalnız doğruCuma,ziyaretÇarşamba-Perşembe-Cuma kalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Yalnız Cuma örneğini doğrulamakla kalma;öteki altı doğru-gün olasılığının elendiğini kısa durum analiziyle belirt.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda görüldü; burada49model bağımsız kontrol edildi. Referans karşılaştırması: Referans sonuç doğru;ilk çözümde tekliğe ilişkin akıl yürütme ve bütün model kontrolü var."
+  },
+  {
+    "id": "P-V02",
+    "questionHash": "54ba28557654bfec84b0fa1f164e21fcb002ee3eadf3219377ea10ebac2bd803",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Sessizlik.",
+    "reasoning": "'Sessizlik' sözcüğünü sesli söylemek o anda ses üretir ve ortamın sessizliğini keser. Bir sır veya rüya adını söylemek onların kendisini zorunlu ortadan kaldırmaz; adını söylemek/anlatmak ayrımı sessizlikle tam bağ kurar.",
+    "evidence": [
+      "Sessizlik adını sesli söylemek bir ses üretip o sessizliği keser."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceki havuzda okundu; metaforik ifade fiziksel sesle bağlanıyor. Referans karşılaştırması: Referans aranan özellik ile doğrudan ses bağlantısını kuruyor;kelime oyunu olarak yeterli."
+  },
+  {
+    "id": "P-Z6-S01",
+    "questionHash": "ac99c99337a92523fa766c799e8c620ce9e2bcff82a17632a2f65e9604203329",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Her dekor çalışınca bağlı güç kutusunu müdür hemen kendisi çıkarıp çantasında tutar; sonraki gösterilerde geri vermez.",
+    "reasoning": "Birinci çalışan kutu satıcının erişiminden çıkınca ikinci gösteride aynı kutuyu kullanamaz. İkincisi de alıkonunca üçüncü için başka çalışan kutu gerekir. Üç gösteri başarıyla bittiğinde müdürün elindeki üç ayrı kutu gerçekten kullanılmıştır.",
+    "evidence": [
+      "Her kullanılan güç kutusu müdürün çantasına alınarak sonraki gösteride yeniden kullanım dışı kalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bu aşamadan önce aynı S01metninin çözümü açık bağımsız denetimini yapmıştım; kesinlikle kör ilk deneme değil. Referans karşılaştırması: Referans tüm teslim hedefini kurallarla garanti eder. Önceki zor-havuzu düşük zorluk hükmü bu geniş güvenilirlik denetiminde mantık reddi sayılmadı."
+  },
+  {
+    "id": "P-Z6-S02",
+    "questionHash": "1810682c7184c616cf0b888c6c6e866160ffd5919af2d32faeeeadbe072571b5",
+    "reviewer": "Grup2 referans karşılaştırmalı mantık denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Sayfaları ön yüzlerinden dar şeritler açıkta kalacak şekilde basamaklı kaydırıp tek mühür baskısını bütün şeritlere paylaştırır.",
+    "reasoning": "Her sayfanın ön yüzünde aynı basıştan kalıcı bir parça iz kalırsa,tamamen yeni onaysız sayfa kendi yerinde bu izi taşımaz. Tek basışın tek yaprağa ayrılması zorunlu değil; farklı yaprakların küçük alanları aynı baskı bölgesine açılabilir. Fikir tüm altı ön yüze gerçek temas sağlandığı koşuluyla çalışır.",
+    "evidence": [
+      "Herön yüzde gerçek iz olursa yeni sayfa ikamesi belli olur;bu fikrin güvenlik mantığı doğru.",
+      "Soruda kesintisiz kenar izi veya basamak yüksekliklerine uyumlu mühür yüzeyi yok."
+    ],
+    "hiddenAssumptions": [
+      "Mühür deseni tüm altı açık şeridi kesiyor;esnek yüzey ince kâğıt basamaklarına tek basışta temas ediyor."
+    ],
+    "counterexample": "Cevabın şart koştuğu kesintisiz çerçevesi olmayan ve basamakların alt ön yüzlerine temas etmeyen sert bir mühür için tarif edilen bütün-şerit baskısı garanti edilmez.",
+    "validAlternatives": [
+      "Yeterince geniş dolu yüzeyli esnek mühür de her görünen şeride iz bırakacak şekilde kullanılabilir; dış çerçeve tek seçenek değil."
+    ],
+    "questionEdit": "Altı dar şeride sığan kesintisiz çerçeve izli,yumuşak lastik kaşe ve ince kâğıtlarla tek basışta temas koşulunu belirt.",
+    "answerEdit": "Her sayfada iz bırakan açık şeritleri ve baskı konumunu çiz;güvenceyi yalnız mühürsüz tam-sayfa ikamesiyle sınırla.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Bu aşamadan önce aynı S02nin çözümü açık denetimini yapmıştım. Burada çözüm koşullu olarak kaydedildi; görsel ve fiziksel prova gerekir,izlenmiş gibi davranılmadı. Referans karşılaştırması: Referans ortak baskı fikrinde doğru,fakat mevcut fiziksel mühür hakkında verilmemiş geometri kullanıyor. Şekil/prova tamamlanmadan yayıma hazır kabul edilmedi."
+  }
+]

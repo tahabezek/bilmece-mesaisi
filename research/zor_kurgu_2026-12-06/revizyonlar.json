@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Y01",
+    "title": "Perde arkasındaki iki liste",
+    "status": "SON YAPISAL REVİZYON",
+    "question": "Bir tiyatro sahnesinde soldan sağa 1, 2, 3, 4 diye işaretlenmiş dört yerde sırasıyla tahta kuş, kâğıt gül, bakır kupa ve maske duruyor. Perde kapanınca iki görevli şu işleri yapıyor:\n\nAylin önce 1 ile 2 numaralı yerlerdeki eşyaları, sonra 2 ile 3’tekileri, en son 3 ile 4’tekileri değiştirecek.\n\nBora ise önce kuşla gülün, sonra gülle kupanın, en son kupayla maskenin yerini değiştirecek; bu eşyaları o anda nerede bulursa bulsun.\n\nİkisi de kendi listesinin sırasını koruyor, ama birinin iki hareketi arasına ötekinin hareketleri girebiliyor. Aynı anda hareket yapılmıyor ve altı değişimin hepsi tam bir kez tamamlanıyor. Sahne amiri hareketlerin hangi sırayla iç içe geçtiğini kaybetmiş. Perde açılınca ne göreceğimizi yine de kesin söyleyebilir miyiz?",
+    "answer": "Evet: eşyalar yine kuş, gül, kupa, maske sırasında olur. Aylin’in herhangi bir hareketiyle Bora’nın herhangi bir hareketi, hangi sırada yapılırsa yapılsın aynı sonucu verir: biri belirli iki yeri, öteki belirli iki eşyayı değiştirir. Bu nedenle iki kişinin kendi iç sırasını bozmadan Aylin’in bütün hareketlerini önce, Bora’nınkileri sonra yapılmış gibi düşünebiliriz. Aylin tek başına bitirince sıra gül, kupa, maske, kuş olur. Bora’nın üç değişimi bunu kuş, gül, kupa, maske sırasına geri getirir. Araya girmelerin sayısı bu sonucu değiştirmez.",
+    "reasoning": "Kritik fark, yer numarasıyla eşya adının farklı türden adresler olmasıdır. Aylin’in iki yere uyguladığı değişim, Bora eşyaları önce değiştirse de sonra değiştirse de aynı son düzene varır. Her komşu Aylin/Bora hareketini bu nedenle sırada yer değiştirebiliriz. Tek tek bu değişikliklerle bütün Aylin hareketleri sola, bütün Bora hareketleri sağa toplanır; hiç kimsenin kendi listesindeki sıra ters dönmez. Bundan sonra yalnız iki kısa diziyi izlemek yeterlidir. Yalnız birkaç örnek hareket sırası denemek bütün izinli iç içe geçişler için kanıt olmaz.",
+    "mechanism": "Sabit yerleri değiştiren işlemlerle adı belli nesneleri değiştiren işlemlerin birbirinden bağımsız sıraya alınabilmesi; iki görev listesinin toplu etkisinin birbirini geri alması.",
+    "misdirection": "Hareketlerin birbirine karışmasının sonucun da belirsiz olması anlamına geldiğini sanmak; bir yerin numarasıyla o an orada duran eşyanın kimliğini özdeş görmek.",
+    "strongestObjection": "İlk Y01 yalnız iki sırayı izleyerek çözülebiliyordu. Bu revizyon, iki ayrı listenin sırası korunurken altı hareketin bütün iç içe geçişlerini soruyor; kritik adım birkaç durumu denemekten işlemleri neden yan yana getirebildiğini anlamaya geçmek. Yer ve eşya ayrımı soruda açık olmalı. Yeni matematik teoremi değil, bu tur için kurulan sahne ve işlem birleşimi. Somut bir dört eşya gösterimi anlatımı kolaylaştırabilir.",
+    "alternativeAnswers": [],
+    "sourceUrls": [],
+    "sourceNote": "Bu turdaki iki hareketli Y01 modelini ana ajan iki üç-hareketli listeye dönüştürdü. İki görevlinin kendi listeleri korunurken global sıra bilinmiyor; yer işlemi/nesne işlemi ayrımı ile geri alma birlikte kullanılıyor. Hazır bir hikâye uyarlanmadı; yer ve kimlik dönüşümlerinin genel ilkesi bilinen bir ilke, dünya çapında ilk olma iddiası yok.",
+    "originality": "Bu çalışma için ortak geliştirilmiş olay ve işlem modeli; genel sıralama ilkeleri yeni teorem olarak sunulmuyor.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Son bağımsız denetim bekleyen zorlaştırılmış kurgu; bütün yirmi iç içe geçişte aynı sonucun garantisi isteniyor.",
+    "archiveOverlap": "O6-T01 iki tersleme arasındaki bilinmeyen kesimi tek son kimlik bilgisiyle çözer. Y01’de gizli kesim veya sonradan gelen çapa yok; sabit konuma ve sabit eşya adına göre iki farklı işlem listesi birbirinden bağımsız sıraya alınabilir ve birlikte başlangıcı geri kurar. D5-Y14 dairesel döndürme değişmezliği değil, iki farklı adres türünün işlemleri ayrılıyor. Genel sıralama ailesi ortak; somut plan ve istenen çıkarım aynı değil.",
+    "stateModel": {
+      "initial": [
+        "tahta kuş",
+        "kâğıt gül",
+        "bakır kupa",
+        "maske"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "allowedInterleavings": 20,
+      "taskA": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "taskB": [
+        [
+          "tahta kuş",
+          "kâğıt gül"
+        ],
+        [
+          "kâğıt gül",
+          "bakır kupa"
+        ],
+        [
+          "bakır kupa",
+          "maske"
+        ]
+      ],
+      "constraint": "Her görevli kendi listesindeki sırayı korur; iki görevlinin hareketleri ayrı ayrı, keyfî biçimde iç içe geçebilir.",
+      "guarantee": "İzinli20sıranın tamamında başlangıç dizilişi geri gelir."
+    },
+    "verification": {
+      "method": "Bütün20izinli iç içe geçiş ayrı ayrı yürütüldü; genel neden iki farklı türde takasın yer değiştirebilmesiyle ayrıca gerekçelendirildi.",
+      "sourceFile": "Y01_dogrulama.json",
+      "cases": 20,
+      "allSame": true
+    },
+    "needsVisual": false
+  },
+  {
+    "id": "R01",
+    "title": "Korsan metnin susturduğu üç isim",
+    "question": "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.\n\nKitabı ya tek bir editör ya da birlikte hareket eden iki editör sızdırıyor. Korsan metni hazırlarken her işaretli noktada ellerindeki nüshalardan birindeki metni aynen seçmeleri gerekiyor; üçüncü bir seçenek uyduramıyorlar. Romancı bütün işaretleri ve hangi nüshaya ne yazdığını biliyor; elindeki tek kanıt korsan metin.\n\n“Yeterince işaret koyarsam, korsan metin nasıl birleştirilmiş olursa olsun, sızdıranlardan en az birinin adını masum birini suçlama riski olmadan kesin söyleyebilirim,” diyor.\n\nBunu garanti eden bir nüsha düzeni kurulabilir mi?",
+    "answer": "Hayır. İşaret sayısını artırmak bu garantiyi sağlayamaz. Her noktada üç nüshadan en az ikisi aynı seçeneği taşır. Şimdi her noktada o çoğunluk seçeneğini alan olası bir korsan metin düşün. Hangi iki editörü seçersen seç, bu iki kişinin elinde o noktadaki çoğunluk seçeneği mutlaka vardır. Dolayısıyla aynı korsan metin A ile B, A ile C veya B ile C tarafından hazırlanmış olabilir. Bu üç olasılığın hepsinde ortak olan tek bir editör yoktur. Herhangi bir isim söylersen, o kişinin masum kaldığı bir çift aynı metni üretebilir.",
+    "reasoning": "Önce tek noktaya bakılır: yalnız iki seçenek kullanıldığı için üçünün birbirinden farklı olması mümkün değildir; bir seçenek en az iki nüshada bulunur. Üç kişiden hangi ikisi alınırsa alınsın o seçeneği taşıyanlardan en az biri çifte girer. Bunu her noktada ayrı ayrı uygulayınca bütün çoğunluk metni her çiftin izinli seçimleriyle üretilebilir. Editörlerin üçüncü nüshayı görmesi veya çoğunluk metnini bilinçli tasarlaması şart değildir: gözlenen metnin bu üç ayrı çiftle de uyumlu olması kesin suçlamayı engeller. Soru bütün izinli birleştirmelerde garanti istediğinden, böyle bir ortak olasılığın varlığı yeterlidir.",
+    "mechanism": "Sınırsız sayıda ikili işaretin bile üç ayrı suçlu çifti için ortak bir çıktı bırakması; tek noktadaki çoğunluğu bütün metne taşıyıp ortak fail bulunmadığını göstermek.",
+    "misdirection": "Daha çok gizli farkın her zaman en az bir kişiyi kesin ele vereceğini sanmak; olası metnin iki kaynağını bilmenin bir ortak fail adı vereceğini varsaymak.",
+    "strongestObjection": "Konu önceki H01 nüsha işaretlerinden kaynak/kişi ayrımıyla akraba. Burada editörler birbirinin kopyasına erişemiyor; o eski açık kapı kapalı. Yeni soru herhangi sayıda iki seçenekli işaretle bütün olası karışımlara karşı tek kişi suçlaması garantisini soruyor. Çözüm, belirli bir iki-ad örneğine değil her düzen için çoğunluk metnine dayanıyor. Olasılık veya yüksek yakalama oranı değil kesinlik isteniyor. Üçüncü bir seçenek icat edebilen korsan veya üçlü sızıntı modeli kullanılmıyor.",
+    "alternativeAnswers": [],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce ikili işaretlerin bütün çiftlerde ortak kalabilecek metin üretmesi modeli kuruldu; ardından üç editörlü romancı öyküsü yazıldı. Önceki H01 referansının hangi iki nüshanın kullanıldığının kişi ihanetini kanıtlamaması konusundan ayrılıyor. Genel çoğunluk ve bilgi-belirsizliği ilkeleri bilinen ilkeler; yeni matematik teoremi veya dünyada ilk olduğu ileri sürülmüyor. Hazır bir tarihsel/edebî hikâye uyarlanmadı.",
+    "originality": "Bu çalışma için olay modeli ve kanıt kurgusu; genel belge parmak izi ailesi bilinen bir aile.",
+    "difficulty": 5,
+    "quality": 4,
+    "selfVerdict": "Son metin: yalnız metinden, her izinli karışıma karşı tek fail adı garanti edilmesi soruluyor. Tek noktanın çoğunluğunu bütün metne ve üç ayrı fail dünyasına taşıma gerekiyor.",
+    "needsVisual": false,
+    "archiveOverlap": "D5-H01 belirli iki ismin hangi nüshalardan gelebileceğini ve kişiye ihanet atfetmenin sınırını soruyordu. R01 tam özel erişimi kabul edip sınırsız sayıda ikili işarete rağmen her durumda bir fail adı garanti edilip edilemeyeceğini soruyor; çoğunluk metni bütün çiftler için ortak karşı örnek. S15 farklı özel listelerden açık iletişimle ortak sır üretme planı değil; burada bir gözlemin üç ayrı suçlu çiftini ayıramaması ispatlanıyor."
+  }
+]

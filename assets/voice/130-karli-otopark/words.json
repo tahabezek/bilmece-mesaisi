@@ -1,0 +1,430 @@
+{
+ "h1": {
+  "key": "9d61a5f96076",
+  "trimmed": "9d61a5f96076",
+  "wkey": "9d61a5f96076",
+  "heard": "Arabamı dün sabah dümdüz bırakmıştım.",
+  "words": [
+   {
+    "w": "Arabamı",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "dün",
+    "t0": 0.42,
+    "t1": 0.64
+   },
+   {
+    "w": "sabah",
+    "t0": 0.64,
+    "t1": 1.04
+   },
+   {
+    "w": "dümdüz",
+    "t0": 1.04,
+    "t1": 1.42
+   },
+   {
+    "w": "bırakmıştım!",
+    "t0": 1.42,
+    "t1": 2.06
+   }
+  ],
+  "dur": 2.21
+ },
+ "h2": {
+  "key": "5eaf909e0024",
+  "trimmed": "5eaf909e0024",
+  "wkey": "5eaf909e0024",
+  "heard": "Ocak ayıydı. Öbür arabaların hizasına park ettim.",
+  "words": [
+   {
+    "w": "Ocak",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "ayıydı.",
+    "t0": 0.34,
+    "t1": 1.02
+   },
+   {
+    "w": "Öbür",
+    "t0": 1.02,
+    "t1": 1.38
+   },
+   {
+    "w": "arabaların",
+    "t0": 1.38,
+    "t1": 1.98
+   },
+   {
+    "w": "hizasına",
+    "t0": 1.98,
+    "t1": 2.52
+   },
+   {
+    "w": "park",
+    "t0": 2.52,
+    "t1": 2.78
+   },
+   {
+    "w": "ettim.",
+    "t0": 2.78,
+    "t1": 3.2
+   }
+  ],
+  "dur": 3.319
+ },
+ "h2b": {
+  "key": "9f9d93f67d86",
+  "trimmed": "9f9d93f67d86",
+  "wkey": "9f9d93f67d86",
+  "heard": "Akşam eve komşumun arabasıyla döndüm. Benimki otoparkta kaldı.",
+  "words": [
+   {
+    "w": "Akşam",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "eve",
+    "t0": 0.46,
+    "t1": 0.66
+   },
+   {
+    "w": "komşumun",
+    "t0": 0.66,
+    "t1": 1.3
+   },
+   {
+    "w": "arabasıyla",
+    "t0": 1.3,
+    "t1": 1.9
+   },
+   {
+    "w": "döndüm.",
+    "t0": 1.9,
+    "t1": 2.36
+   },
+   {
+    "w": "Benimki",
+    "t0": 2.64,
+    "t1": 3.14
+   },
+   {
+    "w": "otoparkta",
+    "t0": 3.14,
+    "t1": 3.72
+   },
+   {
+    "w": "kaldı.",
+    "t0": 3.72,
+    "t1": 4.12
+   }
+  ],
+  "dur": 4.259
+ },
+ "h3": {
+  "key": "f7d70d8d91ea",
+  "trimmed": "f7d70d8d91ea",
+  "wkey": "f7d70d8d91ea",
+  "heard": "Bugün ölen geldim, herkes gülüyor.",
+  "words": [
+   {
+    "w": "Bugün",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "öğlen",
+    "t0": 0.3,
+    "t1": 0.72
+   },
+   {
+    "w": "geldim,",
+    "t0": 0.72,
+    "t1": 1.18
+   },
+   {
+    "w": "herkes",
+    "t0": 1.4,
+    "t1": 1.62
+   },
+   {
+    "w": "gülüyor.",
+    "t0": 1.62,
+    "t1": 2.16
+   }
+  ],
+  "dur": 2.31
+ },
+ "n2": {
+  "key": "6f4cbb0f9938",
+  "trimmed": "6f4cbb0f9938",
+  "wkey": "6f4cbb0f9938",
+  "heard": "biri itmiş herhalde.",
+  "words": [
+   {
+    "w": "Biri",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "itmiş",
+    "t0": 0.34,
+    "t1": 0.76
+   },
+   {
+    "w": "herhalde!",
+    "t0": 0.76,
+    "t1": 1.38
+   }
+  ],
+  "dur": 1.54
+ },
+ "d1": {
+  "key": "ca890efb8a44",
+  "trimmed": "ca890efb8a44",
+  "wkey": "ca890efb8a44",
+  "heard": "Ya da çekici kaydırmış.",
+  "words": [
+   {
+    "w": "Ya",
+    "t0": 0.0,
+    "t1": 0.14
+   },
+   {
+    "w": "da",
+    "t0": 0.14,
+    "t1": 0.28
+   },
+   {
+    "w": "çekici",
+    "t0": 0.28,
+    "t1": 0.64
+   },
+   {
+    "w": "kaydırmış.",
+    "t0": 0.64,
+    "t1": 1.16
+   }
+  ],
+  "dur": 1.32
+ },
+ "h4": {
+  "key": "ddf31aec7072",
+  "trimmed": "ddf31aec7072",
+  "wkey": "ddf31aec7072",
+  "heard": "Arabaya kimse dokunmadı.",
+  "words": [
+   {
+    "w": "Arabaya",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "kimse",
+    "t0": 0.42,
+    "t1": 0.7
+   },
+   {
+    "w": "dokunmadı!",
+    "t0": 0.7,
+    "t1": 1.32
+   }
+  ],
+  "dur": 1.54
+ },
+ "h4b": {
+  "key": "95e869f9ed3a",
+  "trimmed": "95e869f9ed3a",
+  "wkey": "95e869f9ed3a",
+  "heard": "çizgiler de yıllardır aynı yerde kimse boya yapmadı.",
+  "words": [
+   {
+    "w": "Çizgiler",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "de",
+    "t0": 0.56,
+    "t1": 0.7
+   },
+   {
+    "w": "yıllardır",
+    "t0": 0.7,
+    "t1": 1.28
+   },
+   {
+    "w": "aynı",
+    "t0": 1.28,
+    "t1": 1.5
+   },
+   {
+    "w": "yerde,",
+    "t0": 1.5,
+    "t1": 1.9
+   },
+   {
+    "w": "kimse",
+    "t0": 1.9,
+    "t1": 2.34
+   },
+   {
+    "w": "boya",
+    "t0": 2.34,
+    "t1": 2.78
+   },
+   {
+    "w": "yapmadı.",
+    "t0": 2.78,
+    "t1": 3.18
+   }
+  ],
+  "dur": 3.371
+ },
+ "h5": {
+  "key": "8edc108bfc51",
+  "trimmed": "8edc108bfc51",
+  "wkey": "8edc108bfc51",
+  "heard": "Sizce burada ne olmuştu?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "burada",
+    "t0": 0.48,
+    "t1": 0.72
+   },
+   {
+    "w": "ne",
+    "t0": 0.72,
+    "t1": 1.04
+   },
+   {
+    "w": "olmuştu?",
+    "t0": 1.04,
+    "t1": 1.54
+   }
+  ],
+  "dur": 1.69
+ },
+ "d3": {
+  "key": "e4ab756c25d9",
+  "trimmed": "e4ab756c25d9",
+  "wkey": "e4ab756c25d9",
+  "heard": "Buldum. O sabah otopark karla kaplaymış.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "O",
+    "t0": 0.54,
+    "t1": 0.84
+   },
+   {
+    "w": "sabah",
+    "t0": 0.84,
+    "t1": 1.18
+   },
+   {
+    "w": "otopark",
+    "t0": 1.18,
+    "t1": 1.56
+   },
+   {
+    "w": "karla",
+    "t0": 1.56,
+    "t1": 1.88
+   },
+   {
+    "w": "kaplıymış.",
+    "t0": 1.88,
+    "t1": 2.36
+   }
+  ],
+  "dur": 2.509
+ },
+ "d4": {
+  "key": "a0b1e9a62f52",
+  "trimmed": "a0b1e9a62f52",
+  "wkey": "a0b1e9a62f52",
+  "heard": "Çizgiler görünmeyince herkes yan yana dizilmiş.",
+  "words": [
+   {
+    "w": "Çizgiler",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "görünmeyince",
+    "t0": 0.48,
+    "t1": 1.08
+   },
+   {
+    "w": "herkes",
+    "t0": 1.08,
+    "t1": 1.44
+   },
+   {
+    "w": "yan",
+    "t0": 1.44,
+    "t1": 1.76
+   },
+   {
+    "w": "yana",
+    "t0": 1.76,
+    "t1": 2.02
+   },
+   {
+    "w": "dizilmiş.",
+    "t0": 2.02,
+    "t1": 2.48
+   }
+  ],
+  "dur": 2.6
+ },
+ "d6": {
+  "key": "82af173149c9",
+  "trimmed": "82af173149c9",
+  "wkey": "82af173149c9",
+  "heard": "Bunu kışın bir arkadaşına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "kışın",
+    "t0": 0.2,
+    "t1": 0.56
+   },
+   {
+    "w": "bir",
+    "t0": 0.56,
+    "t1": 0.7
+   },
+   {
+    "w": "arkadaşına",
+    "t0": 0.7,
+    "t1": 1.3
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.3,
+    "t1": 1.64
+   }
+  ],
+  "dur": 1.81
+ }
+}

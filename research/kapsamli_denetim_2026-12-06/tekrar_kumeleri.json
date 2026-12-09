@@ -1,0 +1,1846 @@
+{
+  "sourceVersions": 284,
+  "groups": 247,
+  "linkedGroups": 35,
+  "notes": "Elle doğrulanan aynı bilmece ve yakın sayısal/oyun varyantları birlikte tutulur. Salt ortak konu veya genel mantık tekniği eşitliğiyle iki farklı soru birleştirilmez. Hiçbir kaynak metin silinmez.",
+  "clusters": [
+    {
+      "id": "P-Z6-R01",
+      "members": [
+        "P-Z6-R01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-Y01",
+      "members": [
+        "P-Z6-Y01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T01",
+      "members": [
+        "P-O6-T01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T03",
+      "members": [
+        "P-O6-T03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-Q02",
+      "members": [
+        "P-O6-Q02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P04",
+      "members": [
+        "P-O6-P04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P01",
+      "members": [
+        "P-O6-P01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P02",
+      "members": [
+        "P-O6-P02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-Q01",
+      "members": [
+        "P-O6-Q01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-Q05",
+      "members": [
+        "P-O6-Q05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T05",
+      "members": [
+        "P-O6-T05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T06",
+      "members": [
+        "P-O6-T06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P03",
+      "members": [
+        "P-O6-P03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P05",
+      "members": [
+        "P-O6-P05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-P06",
+      "members": [
+        "P-O6-P06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-Q03",
+      "members": [
+        "P-O6-Q03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-Q04",
+      "members": [
+        "P-O6-Q04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T02",
+      "members": [
+        "P-O6-T02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-O6-T04",
+      "members": [
+        "P-O6-T04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B06",
+      "members": [
+        "P-D6-B06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A01",
+      "members": [
+        "P-D6-A01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A02",
+      "members": [
+        "P-D6-A02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B01",
+      "members": [
+        "P-D6-B01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B07",
+      "members": [
+        "P-D6-B07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A04",
+      "members": [
+        "P-D6-A04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A03",
+      "members": [
+        "P-D6-A03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A05",
+      "members": [
+        "P-D6-A05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A08",
+      "members": [
+        "P-D6-A08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B03",
+      "members": [
+        "P-D6-B03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B05",
+      "members": [
+        "P-D6-B05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-D01",
+      "members": [
+        "P-D6-D01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B04",
+      "members": [
+        "P-D6-B04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C01",
+      "members": [
+        "P-D6-C01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C03",
+      "members": [
+        "P-D6-C03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C04",
+      "members": [
+        "P-D6-C04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C05",
+      "members": [
+        "P-D6-C05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A06",
+      "members": [
+        "P-D6-A06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-A07",
+      "members": [
+        "P-D6-A07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B02",
+      "members": [
+        "P-D6-B02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-B08",
+      "members": [
+        "P-D6-B08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C02",
+      "members": [
+        "P-D6-C02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C06",
+      "members": [
+        "P-D6-C06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C07",
+      "members": [
+        "P-D6-C07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D6-C08",
+      "members": [
+        "P-D6-C08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H20",
+      "members": [
+        "P-D5-H20"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S15",
+      "members": [
+        "P-D5-S15"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S19",
+      "members": [
+        "P-D5-S19"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S20",
+      "members": [
+        "P-D5-S20"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H05",
+      "members": [
+        "P-D5-H05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S17",
+      "members": [
+        "P-D5-S17"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H21",
+      "members": [
+        "P-D5-H21"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S02",
+      "members": [
+        "P-D5-S02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S03",
+      "members": [
+        "P-D5-S03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H04",
+      "members": [
+        "P-D5-H04"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H03",
+      "members": [
+        "P-D5-H03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S16",
+      "members": [
+        "P-D5-S16"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H18",
+      "members": [
+        "P-D5-H18"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H19",
+      "members": [
+        "P-D5-H19"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H01",
+      "members": [
+        "P-D5-H01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H02",
+      "members": [
+        "P-D5-H02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H06",
+      "members": [
+        "P-D5-H06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H07",
+      "members": [
+        "P-D5-H07",
+        "P-D5-S04"
+      ],
+      "reasons": [
+        "İkinci en yüksek bedelin ödendiği aynı kapalı teklif mekanizması; gerçek değerin üstünde/altında teklif vermenin aynı iki yönlü riski."
+      ]
+    },
+    {
+      "id": "P-D5-H08",
+      "members": [
+        "P-D5-H08",
+        "B-091"
+      ],
+      "reasons": [
+        "Ortak malda birinin fiyat, diğerinin alım/satım yönü seçmesi; aynı fiyatı iki yönde uygulama."
+      ]
+    },
+    {
+      "id": "P-D5-H09",
+      "members": [
+        "P-D5-H09",
+        "P-N02",
+        "B-119"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi.",
+        "Bir tahta/değneğin eşleşen iki yarısına birlikte çentik açarak tek taraflı eklemeyi fark etme."
+      ]
+    },
+    {
+      "id": "P-D5-H10",
+      "members": [
+        "P-D5-H10"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H11",
+      "members": [
+        "P-D5-H11"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H12",
+      "members": [
+        "P-D5-H12"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H13",
+      "members": [
+        "P-D5-H13"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H14",
+      "members": [
+        "P-D5-H14"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H15",
+      "members": [
+        "P-D5-H15"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H16",
+      "members": [
+        "P-D5-H16"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S01",
+      "members": [
+        "P-D5-S01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S05",
+      "members": [
+        "P-D5-S05",
+        "P-Y02",
+        "B-113"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi.",
+        "İki ustanın hamlelerini birbirine taşıma; satranç/dama ve puan/çay bahsi varyantı."
+      ]
+    },
+    {
+      "id": "P-D5-S06",
+      "members": [
+        "P-D5-S06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S07",
+      "members": [
+        "P-D5-S07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S08",
+      "members": [
+        "P-D5-S08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S09",
+      "members": [
+        "P-D5-S09"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S10",
+      "members": [
+        "P-D5-S10"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S11",
+      "members": [
+        "P-D5-S11"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S12",
+      "members": [
+        "P-D5-S12"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S13",
+      "members": [
+        "P-D5-S13"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S14",
+      "members": [
+        "P-D5-S14"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y01",
+      "members": [
+        "P-D5-Y01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y02",
+      "members": [
+        "P-D5-Y02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y03",
+      "members": [
+        "P-D5-Y03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y04",
+      "members": [
+        "P-D5-Y04",
+        "B-094"
+      ],
+      "reasons": [
+        "Son iki tuşu okuyan üç tuşlu kilitte dokuz ikiliyi on basışta örtme."
+      ]
+    },
+    {
+      "id": "P-D5-Y05",
+      "members": [
+        "P-D5-Y05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y06",
+      "members": [
+        "P-D5-Y06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y07",
+      "members": [
+        "P-D5-Y07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y08",
+      "members": [
+        "P-D5-Y08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y09",
+      "members": [
+        "P-D5-Y09"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y10",
+      "members": [
+        "P-D5-Y10"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y11",
+      "members": [
+        "P-D5-Y11"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y12",
+      "members": [
+        "P-D5-Y12"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y13",
+      "members": [
+        "P-D5-Y13"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y14",
+      "members": [
+        "P-D5-Y14"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y15",
+      "members": [
+        "P-D5-Y15"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y16",
+      "members": [
+        "P-D5-Y16"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y17",
+      "members": [
+        "P-D5-Y17"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-Y18",
+      "members": [
+        "P-D5-Y18"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-R01",
+      "members": [
+        "P-D5-R01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H17",
+      "members": [
+        "P-D5-H17"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H22",
+      "members": [
+        "P-D5-H22"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H23",
+      "members": [
+        "P-D5-H23"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-H24",
+      "members": [
+        "P-D5-H24"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S18",
+      "members": [
+        "P-D5-S18"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D5-S21",
+      "members": [
+        "P-D5-S21"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-00",
+      "members": [
+        "P-D4-00"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-01",
+      "members": [
+        "P-D4-01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-02",
+      "members": [
+        "P-D4-02",
+        "B-011"
+      ],
+      "reasons": [
+        "Görülmeyen ters yüzleri eşitlemek için toplam ters sayısı kadar nesneyi ayırıp çevirme; sikke/dosya ve sayılar değişmiş."
+      ]
+    },
+    {
+      "id": "P-D4-03",
+      "members": [
+        "P-D4-03",
+        "B-032"
+      ],
+      "reasons": [
+        "İki farklı gündeki ters yönlü aynı yol yürüyüşlerini aynı anda yürüyen iki kişi gibi düşünme."
+      ]
+    },
+    {
+      "id": "P-D4-04",
+      "members": [
+        "P-D4-04",
+        "B-056"
+      ],
+      "reasons": [
+        "Eşit aralıklı iki ulaşım hattında faz farkının ilk geleni seçme olasılığını değiştirmesi."
+      ]
+    },
+    {
+      "id": "P-D4-05",
+      "members": [
+        "P-D4-05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-06",
+      "members": [
+        "P-D4-06"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-07",
+      "members": [
+        "P-D4-07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-08",
+      "members": [
+        "P-D4-08"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-09",
+      "members": [
+        "P-D4-09"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-10",
+      "members": [
+        "P-D4-10"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-11",
+      "members": [
+        "P-D4-11"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-12",
+      "members": [
+        "P-D4-12"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-13",
+      "members": [
+        "P-D4-13"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-D4-14",
+      "members": [
+        "P-D4-14"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-V01",
+      "members": [
+        "P-V01",
+        "B-124"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-V02",
+      "members": [
+        "P-V02",
+        "B-125"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U07",
+      "members": [
+        "P-U07",
+        "B-106"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U09",
+      "members": [
+        "P-U09",
+        "B-108"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U05",
+      "members": [
+        "P-U05",
+        "B-104"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U02",
+      "members": [
+        "P-U02",
+        "B-100"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U10",
+      "members": [
+        "P-U10",
+        "B-109"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U04",
+      "members": [
+        "P-U04",
+        "B-103"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-Z02",
+      "members": [
+        "P-Z02",
+        "B-116"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U08",
+      "members": [
+        "P-U08",
+        "B-107"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-X01",
+      "members": [
+        "P-X01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-U01",
+      "members": [
+        "P-U01",
+        "B-098"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U11",
+      "members": [
+        "P-U11",
+        "B-110"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U03",
+      "members": [
+        "P-U03",
+        "B-101"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U06",
+      "members": [
+        "P-U06",
+        "B-105"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U12",
+      "members": [
+        "P-U12",
+        "B-111"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-D01",
+      "members": [
+        "P-D01",
+        "B-114"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-C37",
+      "members": [
+        "P-C37",
+        "B-122"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-S03",
+      "members": [
+        "P-S03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-G01",
+      "members": [
+        "P-G01",
+        "B-115"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U13",
+      "members": [
+        "P-U13",
+        "B-112"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-G08",
+      "members": [
+        "P-G08",
+        "B-120"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-U14",
+      "members": [
+        "P-U14",
+        "B-123"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-L03",
+      "members": [
+        "P-L03",
+        "B-121"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-M08",
+      "members": [
+        "P-M08",
+        "B-118"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-P05",
+      "members": [
+        "P-P05"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-H01",
+      "members": [
+        "P-H01",
+        "B-117"
+      ],
+      "reasons": [
+        "Aynı bilmeceye ait panel ve bölüm anlatımı. Kaynak koşulları farklılaşabildiği için her sürüm ayrı denetlendi."
+      ]
+    },
+    {
+      "id": "P-E14",
+      "members": [
+        "P-E14"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-P07",
+      "members": [
+        "P-P07"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-E03",
+      "members": [
+        "P-E03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-A03",
+      "members": [
+        "P-A03"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-H01",
+      "members": [
+        "P-Z6-H01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-S02",
+      "members": [
+        "P-Z6-S02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-Y02",
+      "members": [
+        "P-Z6-Y02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-H02",
+      "members": [
+        "P-Z6-H02"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "P-Z6-S01",
+      "members": [
+        "P-Z6-S01"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-001",
+      "members": [
+        "B-001"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-002",
+      "members": [
+        "B-002"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-003",
+      "members": [
+        "B-003"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-004",
+      "members": [
+        "B-004"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-005",
+      "members": [
+        "B-005"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-006",
+      "members": [
+        "B-006"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-007",
+      "members": [
+        "B-007"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-008",
+      "members": [
+        "B-008"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-009",
+      "members": [
+        "B-009"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-010",
+      "members": [
+        "B-010"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-012",
+      "members": [
+        "B-012"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-013",
+      "members": [
+        "B-013"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-014",
+      "members": [
+        "B-014"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-015",
+      "members": [
+        "B-015"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-016",
+      "members": [
+        "B-016"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-017",
+      "members": [
+        "B-017",
+        "B-048"
+      ],
+      "reasons": [
+        "İkisi hariç hepsi balık türü biçimindeki sayımın iki ve üç tür varyantı."
+      ]
+    },
+    {
+      "id": "B-018",
+      "members": [
+        "B-018"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-019",
+      "members": [
+        "B-019"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-020",
+      "members": [
+        "B-020"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-021",
+      "members": [
+        "B-021"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-022",
+      "members": [
+        "B-022"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-023",
+      "members": [
+        "B-023"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-024",
+      "members": [
+        "B-024"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-025",
+      "members": [
+        "B-025"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-026",
+      "members": [
+        "B-026"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-027",
+      "members": [
+        "B-027"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-028",
+      "members": [
+        "B-028",
+        "B-128"
+      ],
+      "reasons": [
+        "Aynı1,5metrelik çıtanın1metrelik küpün uzay köşegenine yerleşmesi; iki ayrı video anlatımı."
+      ]
+    },
+    {
+      "id": "B-029",
+      "members": [
+        "B-029"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-030",
+      "members": [
+        "B-030"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-031",
+      "members": [
+        "B-031"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-033",
+      "members": [
+        "B-033"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-034",
+      "members": [
+        "B-034"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-035",
+      "members": [
+        "B-035"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-036",
+      "members": [
+        "B-036"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-037",
+      "members": [
+        "B-037"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-038",
+      "members": [
+        "B-038"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-039",
+      "members": [
+        "B-039"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-040",
+      "members": [
+        "B-040"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-041",
+      "members": [
+        "B-041"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-042",
+      "members": [
+        "B-042"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-043",
+      "members": [
+        "B-043"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-044",
+      "members": [
+        "B-044",
+        "B-052"
+      ],
+      "reasons": [
+        "Şerbetli yüzlerde ortak bilgi ve cevap turlarıyla kendini çıkarma; kişi sayısı ve soru farklılaşan varyantlar."
+      ]
+    },
+    {
+      "id": "B-045",
+      "members": [
+        "B-045"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-046",
+      "members": [
+        "B-046"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-047",
+      "members": [
+        "B-047"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-049",
+      "members": [
+        "B-049"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-050",
+      "members": [
+        "B-050"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-051",
+      "members": [
+        "B-051"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-053",
+      "members": [
+        "B-053"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-054",
+      "members": [
+        "B-054"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-055",
+      "members": [
+        "B-055"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-057",
+      "members": [
+        "B-057"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-058",
+      "members": [
+        "B-058"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-059",
+      "members": [
+        "B-059"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-060",
+      "members": [
+        "B-060"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-061",
+      "members": [
+        "B-061"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-062",
+      "members": [
+        "B-062"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-063",
+      "members": [
+        "B-063"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-064",
+      "members": [
+        "B-064"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-065",
+      "members": [
+        "B-065"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-066",
+      "members": [
+        "B-066"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-067",
+      "members": [
+        "B-067"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-068",
+      "members": [
+        "B-068"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-069",
+      "members": [
+        "B-069"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-070",
+      "members": [
+        "B-070"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-071",
+      "members": [
+        "B-071"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-072",
+      "members": [
+        "B-072"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-073",
+      "members": [
+        "B-073"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-074",
+      "members": [
+        "B-074"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-075",
+      "members": [
+        "B-075"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-076",
+      "members": [
+        "B-076"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-077",
+      "members": [
+        "B-077"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-078",
+      "members": [
+        "B-078"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-079",
+      "members": [
+        "B-079"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-080",
+      "members": [
+        "B-080"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-081",
+      "members": [
+        "B-081"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-082",
+      "members": [
+        "B-082"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-083",
+      "members": [
+        "B-083"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-084",
+      "members": [
+        "B-084"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-085",
+      "members": [
+        "B-085"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-086",
+      "members": [
+        "B-086"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-087",
+      "members": [
+        "B-087"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-088",
+      "members": [
+        "B-088"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-089",
+      "members": [
+        "B-089"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-090",
+      "members": [
+        "B-090"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-092",
+      "members": [
+        "B-092"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-093",
+      "members": [
+        "B-093"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-095",
+      "members": [
+        "B-095"
+      ],
+      "reasons": []
+    },
+    {
+      "id": "B-126",
+      "members": [
+        "B-126"
+      ],
+      "reasons": []
+    }
+  ]
+}

@@ -256,157 +256,157 @@
   "dur": 5.05
  },
  "a1": {
-  "key": "b8661d979c20",
-  "trimmed": "b8661d979c20",
-  "wkey": "b8661d979c20",
-  "heard": "Dede peki dedenin eli hiç mürekkebe neden bulanmıyordu.",
+  "key": "9c66edab83e8",
+  "trimmed": "9c66edab83e8",
+  "wkey": "9c66edab83e8",
+  "heard": "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı.",
   "words": [
    {
-    "w": "Dede,",
+    "w": "Ada,",
     "t0": 0.0,
-    "t1": 0.28
+    "t1": 0.52
    },
    {
-    "w": "peki",
-    "t0": 0.28,
-    "t1": 0.62
+    "w": "sence",
+    "t0": 0.52,
+    "t1": 0.82
    },
    {
-    "w": "dedenin",
-    "t0": 0.62,
-    "t1": 0.98
+    "w": "dedemin",
+    "t0": 0.82,
+    "t1": 1.22
    },
    {
     "w": "eli",
-    "t0": 0.98,
-    "t1": 1.3
+    "t0": 1.22,
+    "t1": 1.527
    },
    {
     "w": "hiç",
-    "t0": 1.3,
-    "t1": 1.46
+    "t0": 1.527,
+    "t1": 1.68
    },
    {
     "w": "mürekkebe",
-    "t0": 1.46,
-    "t1": 1.94
+    "t0": 1.68,
+    "t1": 2.24
    },
    {
     "w": "neden",
-    "t0": 1.94,
-    "t1": 2.12
+    "t0": 2.24,
+    "t1": 2.44
    },
    {
-    "w": "bulanmıyordu?",
-    "t0": 2.12,
-    "t1": 2.94
+    "w": "bulanmazdı?",
+    "t0": 2.44,
+    "t1": 3.28
    }
   ],
-  "dur": 3.11
+  "dur": 3.42
  },
  "d3": {
-  "key": "4049add95a50",
-  "trimmed": "4049add95a50",
-  "wkey": "4049add95a50",
-  "heard": "Buldum. Senin deden sağdan sola yazıyordu.",
+  "key": "a3ece4d3d3c8",
+  "trimmed": "a3ece4d3d3c8",
+  "wkey": "a3ece4d3d3c8",
+  "heard": "buldum. Dedem Sağdan Sola yazıyordu.",
   "words": [
    {
     "w": "Buldum!",
     "t0": 0.0,
-    "t1": 0.5
+    "t1": 0.58
    },
    {
-    "w": "Senin",
-    "t0": 0.78,
-    "t1": 1.0
-   },
-   {
-    "w": "deden",
-    "t0": 1.0,
-    "t1": 1.46
+    "w": "Dedem",
+    "t0": 0.86,
+    "t1": 1.38
    },
    {
     "w": "sağdan",
-    "t0": 1.46,
-    "t1": 1.84
+    "t0": 1.38,
+    "t1": 1.82
    },
    {
     "w": "sola",
-    "t0": 1.84,
-    "t1": 2.04
+    "t0": 1.82,
+    "t1": 2.18
    },
    {
     "w": "yazıyordu.",
-    "t0": 2.04,
+    "t0": 2.18,
     "t1": 2.7
    }
   ],
-  "dur": 2.868
+  "dur": 2.898
  },
  "d4": {
-  "key": "427bc9b6e8be",
-  "trimmed": "427bc9b6e8be",
-  "wkey": "427bc9b6e8be",
-  "heard": "Sol eli boş kağıda doğru gidiyor, ıslak satıra hiç demiyordu.",
+  "key": "74fe46f00d22",
+  "trimmed": "74fe46f00d22",
+  "wkey": "74fe46f00d22",
+  "heard": "Sol eli boş kağıda doğru gidiyor, ıslak satırın üstünden hiç geçmiyordu.",
   "words": [
    {
     "w": "Sol",
     "t0": 0.0,
-    "t1": 0.16
+    "t1": 0.2
    },
    {
     "w": "eli",
-    "t0": 0.16,
-    "t1": 0.48
+    "t0": 0.2,
+    "t1": 0.6
    },
    {
     "w": "boş",
-    "t0": 0.48,
-    "t1": 0.64
+    "t0": 0.6,
+    "t1": 0.8
    },
    {
     "w": "kağıda",
-    "t0": 0.64,
-    "t1": 1.02
+    "t0": 0.8,
+    "t1": 1.2
    },
    {
     "w": "doğru",
-    "t0": 1.02,
-    "t1": 1.26
+    "t0": 1.2,
+    "t1": 1.46
    },
    {
     "w": "gidiyor,",
-    "t0": 1.26,
-    "t1": 1.7
+    "t0": 1.46,
+    "t1": 1.98
    },
    {
     "w": "ıslak",
-    "t0": 1.92,
-    "t1": 2.32
+    "t0": 2.26,
+    "t1": 2.64
    },
    {
-    "w": "satıra",
-    "t0": 2.32,
-    "t1": 2.68
+    "w": "satırın",
+    "t0": 2.64,
+    "t1": 3.02
+   },
+   {
+    "w": "üstünden",
+    "t0": 3.02,
+    "t1": 3.52
    },
    {
     "w": "hiç",
-    "t0": 2.68,
-    "t1": 2.84
+    "t0": 3.52,
+    "t1": 3.72
    },
    {
-    "w": "değmiyordu.",
-    "t0": 2.84,
-    "t1": 3.44
+    "w": "geçmiyordu.",
+    "t0": 3.72,
+    "t1": 4.4
    }
   ],
-  "dur": 3.62
+  "dur": 4.59
  },
  "d6": {
-  "key": "9fedbaa758d2",
-  "trimmed": "9fedbaa758d2",
-  "wkey": "9fedbaa758d2",
-  "heard": "Bunu solak bir arkadaşına gönder.",
+  "key": "c0daba62156b",
+  "trimmed": "c0daba62156b",
+  "wkey": "c0daba62156b",
+  "heard": "Bunun solak bir arkadaşına gönder.",
   "words": [
    {
     "w": "Bunu",
@@ -416,24 +416,24 @@
    {
     "w": "solak",
     "t0": 0.22,
-    "t1": 0.64
+    "t1": 0.68
    },
    {
     "w": "bir",
-    "t0": 0.64,
-    "t1": 0.76
+    "t0": 0.68,
+    "t1": 0.84
    },
    {
     "w": "arkadaşına",
-    "t0": 0.76,
-    "t1": 1.42
+    "t0": 0.84,
+    "t1": 1.5
    },
    {
     "w": "gönder.",
-    "t0": 1.42,
-    "t1": 1.8
+    "t0": 1.5,
+    "t1": 1.88
    }
   ],
-  "dur": 1.96
+  "dur": 2.05
  }
 }

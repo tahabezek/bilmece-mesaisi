@@ -1,0 +1,114 @@
+[
+  {
+    "id": "T01",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Görevlilerin verenleri bilmemesi, bırakılış sırasını bilen gözlemcinin de onları bilememesini gerektirmiyor. Her aktarımın her adımında tek kitap üstten alınıp boş hedefin tepesine konuyorsa iki tam aktarım başlangıçtaki bütün sırayı geri getiriyor; Derya'nın kitabı yeniden en üstte. Mantık temiz, ancak çift ters çevirme soruda açıkça tarif edildiği için düşünme eşiği düşük. Kendi kurgu/geliştirme kaydı olabilir; kullanıcıya aranan güçlü yeni hikâyelerden biri diye sunmazdım.",
+    "objections": [
+      "Soru ilk yığının kurulmasında 'tek tek' diyor; görevlilerin aktarmasında 'yalnız en üstten' ifadesini kullanıyor. Doğal okuma birer kitap olsa da cevap ve alternativeAnswers alanındaki 'soru tek tek ... açıkça şart koşuyor' iddiası kadar doğrudan değil. Bir grup kitabı tepedeki blok olarak birlikte kaldırmak dışlanmak isteniyorsa aktarım cümlesinde de tek kitap denmeli.",
+      "Görevlilerin kimliği bilmediği bilgisi doğru ama gözlemciye karşı güvenlik sağlamıyor. Cevap bu iki bilgi sahibini doğru ayırıyor; 'görevli de Derya'yı kesin bilir' gibi bir sonuç çıkarılmamalı.",
+      "Gözlemcinin bütün bırakılış sırasını bilmesi gerekmiyor; yalnız Derya'nın en son bıraktığını bilmesi bu soru için yeterli. Fazla bilgi soru yükünü artırıyor.",
+      "Kulüp başkanının iki düzenli aktarmayı karıştırma sanması, olayın içinde biraz ders örneği hissi veriyor. İki kutu aktarımının doğal iş amacı ve neden anonimleştirdiği sanıldığı kısa sahnede yeterince güçlü bir gizem yaratmıyor.",
+      "İki görevli kuralı aynen uyguladığından sıra baştan deterministik. Üç ayrı kutu ve uzun aktarım açıklaması cevaptan daha zahmetli kalabilir. Koşulları saklayıp bunu zorlaştırmak ise adil olmaz."
+    ],
+    "proposedFix": "Ham kaydı koruyup revizyonda 'Her görevli, her seferinde yalnız bir kitap alıyor; yeni kutudaki yığının en üstüne koyuyor' diye netleştir. İstersen gözlemci bilgisini yalnız 'Derya'nın en son bıraktığını biliyor' biçiminde daralt. Mantık için başka düzeltme gerekmiyor. Kolay işlem/anonimlik örneği olarak tut; daha yaratıcı yapmak için sadece kutu veya kitap adlarını değiştirme. Güçlü ana seçki için gerçekten yeni bir somut olay adımı gerekir.",
+    "duplicateNote": "Önceki iki panel ve eski 33 kayıtta aynı iki doğrusal yığını üstten alta çevirip geri döndürme planı görülmedi. Y14 dairesel sırayı dönerek korumaydı; burada doğrusal sıranın iki tam ters çevirmeyle geri gelmesi var. S15'te farklı özel bilgiden ortak sır üretiliyordu; burada önceden bilinen konum ilişkisi hiç silinmiyor. Aynı geniş bilgi/sıra ailesi, birebir mekanizma tekrarı değildir. Yeni genel teorem iddiası da yok.",
+    "needsVisual": true,
+    "validationNote": "Dipten tepeye [A,B,C,Derya] örneği bağımsız olarak aktarıldı: ilk hedef [Derya,C,B,A], ikinci hedef [A,B,C,Derya]. Genelde ilk çıkan kitap hedefin dibinde, son çıkan tepesinde kaldığından her tam aktarım bütün sırayı tersine çevirir; ikinci aktarım aynı dönüşümü geri alır. Bu nedenle yalnız örnek için değil, belirtilen tek-kitap kuralıyla her uzunlukta son kişinin kitabı tepeye döner. İnceleme cevap açıkken yapılmıştır; gerçek izleyici veya kör test değildir."
+  },
+  {
+    "id": "T02",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Gerçek etiket kutu kimliğini doğrular; çıkıştaki içeriğini doğrulamaz. Çıkış denetimi yalnız eşya/etiket eşleşmesine bakıyorsa, aynı boş kutunun sonradan figürü taşıması mümkün. Fakat soru figürün alındığını, kutuya sığdığını ve yalnız etikete bakıldığını zaten açıkça söyleyerek cevabı neredeyse tamamlıyor. Doğru bir kapsam hatası örneği, güçlü yeni gizem değil.",
+    "objections": [
+      "Kutunun sanat nesnesi ve taşıma kabı olarak iki rolü anlaşılır; ancak kutu sözcüğü doğal olarak zaten kap olmayı çağrıştırıyor. Çok beklenmedik işlev dönüşümü yok.",
+      "Gerçek etiketin eski giriş kontrolünü yeni içeriğe yaymakta kullanılması, önceki onay/kontrol kapsamı adaylarının yayın hissine yakın. Belge sahteciliği yapılmaması tek başına yeni bir düşünme katmanı sağlamıyor.",
+      "İçeriği çıkışta yeniden kontrol eden gerçek güvenlik uygulaması varsayılmamalı; soru yalnız etikete bakma kuralını açık koyduğu için referans plan koşullarla uyumlu.",
+      "Soru kutunun içeriğinin değiştirilmediğini söylemediği için boş girmenin boş çıkmayı zorunlu kılmadığı hemen görülebilir."
+    ],
+    "proposedFix": "Ham kaydı koru; henüz ana seçkiye alma. Daha zor görünsün diye figürün alındığını saklamak tek başına iyileştirme değil. Eğer geliştirilecekse kutunun seçilmesinin yalnız sıradan bir cepten farklı, başka bir doğal avantajı da olmalı; bu avantaj baştan desteklenmeli. Mevcut haliyle kolay kontrol-kapsamı yedeği.",
+    "duplicateNote": "C01 eski onayın değişen sürümde kullanılmasıyla aynı geniş güvence-kapsamı ailesi. Somut taşıyıcı burada kap ve içerik; birebir plan değil. Buna rağmen önceki çok sayıdaki eski kontrol/güncel durum örneğine yeni büyük mekanizma diye eklenmemeli.",
+    "needsVisual": false,
+    "validationNote": "Başlangıçta boş ve gerçek etiketli K kutusu → aynı kutuya F figürünü koy → çıkışta yalnız aynı K etiketi denetle. İzin verilen geçişte ne kutu ne etiket değiştirilmek zorunda; koşullara uyan bir karşı senaryo kuruldu. Denetim çözüm açık yapılmıştır."
+  },
+  {
+    "id": "T03",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "İki doğru yerel eşleştirme farklı ilişkileri kullandığı için sonuç gerçekten çıkıyor: girişte şemsiye o an giyilen paltoya, çıkışta palto sahibine bağlanıyor. İki çocuk birbirinin paltosunu giyip kendi şemsiyesini getirirse paltolar doğru, şemsiyeler çapraz döner. Kendi küçük kurgu modeli olarak bu beşlide geliştirilmeye daha uygun adaylardan.",
+    "objections": [
+      "Palto ödünç almak yasak değil cümlesi, aranan geçmiş olayı fazla açık işaret ediyor. Bu gündelik olasılık ayrıca ilan edilmeden de adil bir cevap olabilir; metnin çocukların kendi paltolarını giydiğini söylememesi yeterli.",
+      "Girişte her çocuğun kendi şemsiyesini taşıdığı açık değil. Her çocuğun şemsiyesi doğal olarak sahiplik anlamına geliyor, fakat sadece elindekini de ifade edebilir. Referans çözümün dışında iki şemsiyeyi önceden değiştirmek de mümkün kalır.",
+      "Görevlinin kurallarını doğru uygulamasıyla bütün eşya eşleştirmesinin doğru olması ayrımı iyi; yine de uzun iki görevli tarifi kısa videoda düzenek dersi gibi hissedebilir.",
+      "İki isme ihtiyaç var ama başka gizli çocuk veya ad etiketi değişikliği eklenmemeli; mevcut doğru etiket ve dokunulmayan askılar şartı gerekli."
+    ],
+    "proposedFix": "Giriş kuralını her çocuğun elindeki kendi şemsiyesi diye netleştir. Palto ödünç alma iznini açıkça anlatan cümleyi kaldırıp bu sıradan olasılığı çıkarıma bırakmayı değerlendir; çocukların üzerlerindeki palto ifadesini kullan, kendi paltolarını giydiler deme. Sonra kısa soru/cevabı yeniden denetlet. Başlık şemsiyelerin yanlışlığını zaten olayın sonucu olarak söylüyor, referans çözümü vermiyor.",
+    "duplicateNote": "C06 sahipliği değiştirip sıra kazanıyordu; burada mülkiyet hiç değişmiyor, iki görevin kullandığı ilişki farklı. H19 birbirinin kılığına giren hırsızlarda görünüş ile kimlik çaprazlanıyordu; burada gerçek ödünç giyim ve ikinci eşyanın ilişki üzerinden taşınması var. Aynı somut plan saymıyorum.",
+    "needsVisual": true,
+    "validationNote": "İki çocuk/iki palto/iki şemsiye durumu bağımsız kuruldu: Deniz giyer paltoEfe, taşır şemsiyeDeniz; Efe giyer paltoDeniz, taşır şemsiyeEfe. Askılar değişmeden çıkış, Deniz→paltoDeniz+şemsiyeEfe ve Efe→paltoEfe+şemsiyeDeniz olur. Çözüm açık denetimdir."
+  },
+  {
+    "id": "T04",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Sahte tehlike altında sahibin ilk koruyacağı şeyi izlemek, verilen amaç için mümkün bir bilgi toplama planı. Ancak bu çekirdek A Scandal in Bohemia içindeki sahte yangınla Irene Adler’in değerli fotoğrafının yerini ele vermesini sağlama planına çok yakın. Tek sandıklık araba yeni bir kısıt ekliyor; kullanıcının aynı planın adlarını değiştirmeme ölçütü bakımından önerilen yeni kurguya alınmamalı.",
+    "objections": [
+      "Bu benzerlik üreticinin mutlaka kopyaladığı anlamına gelmez. Bağımsız bir modelle aynı eski çekirdeğe ulaşılmış olabilir; dürüst değerlendirme sonradan bulunan benzerliği kaydetmektir.",
+      "Küçük araba koleksiyoncuyu değerliyi seçmeye zorlamaz. Tehlikeye inanmayabilir, iki kez gidip gelebilir, önce ambalajı çıkarabilir veya yanıltıcı seçim yapabilir. Cevabın olabilir ve umar dili doğru; mechanism içindeki zorlayan ifadesi gereğinden güçlü.",
+      "Araba büyük olsa bile bir sandık önce yüklenebilir; küçük kapasite bilgi edinmeye yardımcı bir seçme baskısı yaratır ama tek bilgi alma yolu değildir.",
+      "Değerli eserin hangi sandıkta olduğu ile hangi sandığın dolu olduğu aynı şey değil: diğerinde de ambalaj var. Soru başındaki dolu ifadesi amaçlanan ayrımı bulanıklaştırıyor."
+    ],
+    "proposedFix": "Yeni önerilenler dışında tut; bağımsız yeniden bulunmuş tanıdık plan kaydı olarak sakla. SourceNote veya editoryal kararda, üretimden sonra A Scandal in Bohemia benzerliğinin bulunduğunu belirt; üreticiyi kaynak uyarlamasını gizlemekle suçlama. Sırf tehlike türünü ve sandığı değiştirmek yeterli gelişme değil. Yeni bir revizyon için sahibin karşı hamlesi veya arabanın kapasitesi bu eski çekirdeği aşan zorunlu bir adım üretmeli.",
+    "duplicateNote": "Birincil 1891 metnin sahte yangın ve değerli fotoğrafı koruma bölümü açılarak okundu. Güçlü çekirdek ortak: sahte tehlike → sahibin kendiliğinden değerliyi korumaya yönelmesi → saklı bilgi ortaya çıkar. Yeni arabanın tek-kutu sınırı bu turda ayrımı yeterli kılmıyor.",
+    "needsVisual": false,
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_7/A_Scandal_in_Bohemia"
+    ],
+    "validationNote": "Mümkün amaç olarak geçerli; garantili sandık teşhisi diye geçerli değil. Ham metin mümkün amaç sorduğundan reasoningValid true. Benzerlik kaynağı yalnız sonradan denetimde kullanıldı; ham üretimin kaynağı olduğu iddia edilmedi."
+  },
+  {
+    "id": "T05",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Verilen ters tabure başlangıcı tamamlanabilir. Tezgâh ve oturak henüz kirliyken temas eder; ayak tabanları ve zemin temizlenir; tabure temiz ayaklarla zemine iner; kalan oturak ve en son tezgâh temizlenir. Bu temas modelinde daha önce temizlenmiş bir yüzeyin yeniden kirlenmesi gerekmiyor. Gerçek nesnenin temas yüzünü sıradan temizlik işleminin içine yerleştiren küçük, tutarlı model.",
+    "objections": [
+      "Gerçek temizlikte kirin silinerek bezde toplanması ile yere akıtılması aynı değil. Soru silme diyerek uygulanabilir bir yol bırakıyor; cevap hiçbir damla ya da mikrop bulaşmadığı gibi fiziksel garantiye genişletilmemeli.",
+      "Temiz ayakları tutarak çevirip yeniden kirletmek zorunlu değil: tabure henüz kirli oturağından/kenarından tutulabilir. Ama animasyon böyle bir gereksiz temas göstermemeli.",
+      "Bir tabureyi baştan sona bir bütün halinde tamamlamak zorunlu sanılmazsa çözüm kısa. Kalite3, yüksek zorluk veya ustalık iddiasına yükseltilmemeli.",
+      "P01 ile ikisini yan yana sunmak aynı genel düşünme adımını tekrar ettirebilir: bir nesnedeki hazırlık/son aşamayı başka işlerin arasına yerleştirmek. Temas yüzleri ve kirli tezgâhın geçici destek işlevi somut fark yaratıyor ama yakınlık saklanmamalı."
+    ],
+    "proposedFix": "Mevcut mantık korunabilir. Silme bezinin kiri yere dökmediği doğal uygulamayı göster; ek sterilizasyon yasası veya çok sayıda fizik koşulu yazma. Ayak tabanlarını temizleme ile oturağı sonraya bırakma ayrımını kısa tut. P01 ile birlikte ana seçkiyi doldurma; hangisinin sahnede daha iyi çalıştığını karşılaştır.",
+    "duplicateNote": "P01 işaretleme ve kalıcı montaj arasına boya koyuyordu. T05 ise taburenin farklı temas yüzlerini ayırıyor ve henüz kirli tezgâhı geçici çalışma alanı yapıyor. Genel aşama bölme akrabalığı güçlü; sırf ad değiştirme düzeyinde birebir aynı plan değil. İz katmanlarından geçmişte suç çıkarma da yok.",
+    "needsVisual": true,
+    "validationNote": "Tezgâh, zemin, tabure tabanları ve oturak için temiz/kirli durumları bağımsız izlenerek kontrol edildi. Kirli oturak–kirli tezgâh; temiz ayak–temiz zemin temasları boyunca temizden kirliye zorunlu geçiş 0; sonunda ilgili dört bölümün hepsi temiz. Bu basit temas modelidir, fiziksel deney veya sterilizasyon kanıtı değildir."
+  },
+  {
+    "id": "T06",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Fotoğrafların gerçek olması, üç odanın eşzamanlı olarak aynı sandalye sayısıyla kullanılabildiğini kanıtlamıyor. K17 tekil sandalye olarak farklı anlarda taşınabilir. Cevap, bundan kesin yalan veya kesin kaynak eksikliği çıkarmadığı için sınırını doğru koruyor. Buna rağmen tekil numara, farklı saatler ve kanıtlayamazlar sorusu aynı çıkarımı çok açık kuruyor; güçlü gizemden çok kanıt okuma örneği.",
+    "objections": [
+      "Aynı sandalye farklı fotoğraflarda varsa fotoğraftaki üç tam sandalye kümesi aynı anda aynı yerlerde olamaz. Fakat depodaki başka sandalyelerle üç oda gerçekten aynı anda hazırlanabilir; bu karşı olasılık yanıttan çıkarılmamalı.",
+      "Sahip başka sandalyeler varken sırf görüntü için K17’yi taşımış da olabilir. Taşınma şüphesi tek başına müşteriyi dolandırma niyetini ortaya koymaz.",
+      "Üç fotoğrafın farklı saatlerde çekildiği zaten söylendiğinden eşzamanlılık baştan ispatlanmamış. K17 ayrıntısı somut bir karşı model sağlar; daha önce yeterli bir kanıtı tek başına çökertmiş gibi dramatize edilmemeli.",
+      "Eski/güncel durum veya kanıtın kapsamı ailesi önceki turlarda çok işlendi. Sandalye somut farkı olsa da bu turdaki çeşitlilik ihtiyacına sınırlı katkı veriyor."
+    ],
+    "proposedFix": "Kolay kanıt sınırı yedeği olarak koru veya daha güçlülerin arkasına al. Kaynakların kesin eksik olduğu iddiasına dönüştürme. Daha zor olsun diye K17’nin tekilliğini saklama; o zaman özdeşlik çıkarımı desteklenmez. Önce ayrı doğru görüntülerin niçin aynı anda doğru bir bütünü vermeyebileceği fikrinin kanalda ilgi çekip çekmediği değerlendirilsin.",
+    "duplicateNote": "B07 ortak kaynağın iki kişiye kontrol-kayıt aralığında verilmesiydi; burada eşzamanlı işlem yok, farklı anların toplamı var. A08 aynı camın yüzünü değiştirerek izin yönünü değiştiriyordu; burada fiziksel kaynak farklı konumlara taşınıyor. C08 erişimden sahiplik çıkarmayı eleştiriyordu. Birebir tekrar değil; genel kanıt sınırı tonu çok yakın.",
+    "needsVisual": true,
+    "validationNote": "Karşı model: yalnız bir K17’yi A→B→C odaları arasında taşı, her odanın fotoğrafını o anda çek; üç görüntü de gerçek olur. İkinci karşı model: ayrıca yeterli yedek sandalye bulundur; tüm odalar aynı anda hazırlanabilirken fotoğraflarda yine K17 dolaşabilir. İki model birlikte cevabın hem yetersiz kanıt sonucunu hem kesin sahtekârlık çıkarmama sınırını doğrular."
+  }
+]

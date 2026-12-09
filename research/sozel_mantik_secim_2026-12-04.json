@@ -1,0 +1,171 @@
+{
+  "tarih": "2026-12-04",
+  "amac": "Kullanıcının bilmece kanalı için hikâyeli, düşündüren, mantıklı örnekler seçmek. Yayın onayı değildir.",
+  "tercihler": {
+    "tek_cozum_zorunlu": false,
+    "aranan": [
+      "hikâye veya tutarlı kurgu",
+      "yanıltıcı sezgi veya düşünme gereği",
+      "zekice ve açıklanabilir çözüm"
+    ],
+    "istenmeyen": [
+      "zorlama cevap",
+      "mantık dışı açıklama",
+      "yalnızca anlatıcının sakladığı rastgele bilgi"
+    ]
+  },
+  "kullanici_begendi": [
+    {
+      "ad": "Sarayın iki kapısı",
+      "durum": "Kullanıcı açıkça beğendi; saklanmasını istedi.",
+      "soru": "Bir gezgin sarayın altında iki kapıyla karşılaşır. Biri özgürlüğe, diğeri zindana açılır. İki muhafızdan biri daima doğru, diğeri daima yalan söyler. İkisi de kapıları ve birbirinin nasıl cevap verdiğini bilir. Gezgin yalnızca bir muhafıza tek soru sorabilir. Özgürlük kapısını nasıl bulur?",
+      "cevap": "Birine 'Diğer muhafıza özgürlüğe açılan kapıyı sorsam hangisini gösterirdi?' diye sorar; gösterilenin tersini seçer.",
+      "kanit": "Doğrucu, yalancının göstereceği zindan kapısını bildirir. Yalancı, doğrucunun göstereceği özgürlük kapısını tersine çevirerek zindanı gösterir."
+    }
+  ],
+  "arastirma": {
+    "yontem": "Web kaynakları ve mevcut kanal araştırmaları tarandı. Kaynak metinleri Türkçe sunum için yeniden anlatıldı; özgün icat oldukları iddia edilmedi. Sonlu mantık örnekleri ayrıca durum taramasıyla kontrol edildi.",
+    "cikarilan_yayin_tekrarlari": [
+      "Atları değiştirme / en yavaş at yarışı",
+      "İki siyah taş"
+    ],
+    "sinir": "Bütün bölüm arşivi için eksiksiz mekanizma çakışması denetimi yapılmadı; seçki yayınlanmadan önce ayrıca değerlendirilir."
+  },
+  "secimler": [
+    {
+      "no": 1,
+      "ad": "Sözünü tutan kral",
+      "soru": "Kral masaya bir bakır ve bir altın para koyar. 'Tek bir önerme söyle. Doğruysa bu paralardan tam birini vereceğim; yanlışsa hiçbirini vermeyeceğim.' Kral sözünü tutacaksa altını garanti eden cümle nedir?",
+      "cevap": "Bana bakır parayı vermeyeceksiniz.",
+      "kanit": "Hiçbirini vermemesi cümleyi doğru yapar ve ödeme zorunluluğu doğurur. Bakırı vermesi cümleyi yanlış yapar ve ödeme yasağını çiğner. Yalnız altını vermek tutarlıdır.",
+      "kaynak": "https://www.futilitycloset.com/2018/11/12/truth-pays/",
+      "koken": "Raymond Smullyan, Logical Labyrinths; para türleri uyarlama.",
+      "kullaniciKarari": "reddedildi — mekanizma tekrarı"
+    },
+    {
+      "no": 2,
+      "ad": "Karanlıkta yüz sikke",
+      "soru": "Karanlıkta 100 sikkenin tam 10'u yazı tarafı yukarı duruyor. Dokunarak yüzlerini ayıramıyorsun; sayabilir ve çevirebilirsin. İki grupta eşit sayıda yazı olması nasıl garanti edilir? Grup büyüklükleri farklı olabilir.",
+      "cevap": "Herhangi 10 sikkeyi ayır ve bu 10'un hepsini çevir.",
+      "kanit": "Ayırdığın 10 sikkenin başlangıçta kaç tanesi yazıysa, geri kalan grupta toplam 10'dan o kadar eksik yazı vardır. Ayrılan grubu çevirmek de aynı sayıda yazı üretir.",
+      "kaynak": "https://www.math.ucla.edu/~colinni/"
+    },
+    {
+      "no": 3,
+      "ad": "Dağdaki iki gün",
+      "soru": "Bir yolcu ilk gün 08.00'de dağın eteğinden çıkıp 17.00'de zirveye ulaşır. Ertesi gün aynı patikadan 08.00'de inip 17.00'de eteğe varır. Hızları ve molaları farklı olabilir. İki gün de saatin aynı anında aynı noktada bulunduğu bir yer mutlaka var mıdır?",
+      "cevap": "Evet. İki yürüyüşü aynı gün yapan iki kişi olarak düşün; karşılaşmak zorundalar.",
+      "kaynak": "https://www.nicau.ro/?p=36"
+    },
+    {
+      "no": 4,
+      "ad": "Eşit sefer, eşit olmayan ziyaret",
+      "soru": "Bir yolcu iki arkadaşından hangisine gideceğini ilk gelen trene bıraksın. İki yönde de tren tam 10 dakikada bir gelir; yolcunun geliş anı zaman aralığına eşit olasılıkla dağılır. Bir tarafın seçilme ihtimali neden yüzde 90 olabilir?",
+      "cevap": "A treni 00,10,20...; B treni 01,11,21... dakikalarında gelsin. Döngünün 9 dakikasında bir sonraki tren A, yalnız 1 dakikasında B olur.",
+      "kaynak": "https://www.scientificamerican.com/game/math-puzzle-subway-conundrum/",
+      "koken": "Martin Gardner; ziyaret edilen kişiler uyarlama."
+    },
+    {
+      "no": 5,
+      "ad": "Görmeyen bilgenin cevabı",
+      "soru": "Üç bilge sırada. Arkadaki iki şapkayı, ortadaki yalnız öndekini görür. Beş şapka 3 mavi ve 2 kırmızıdır; üçünün başına birer şapka takılır. Herkes bunu bilir. Arkadaki rengini bilmez, ortadaki de bilmez; öndeki ise bilir. Rengi nedir?",
+      "cevap": "Mavi. Arkadaki iki kırmızı görmedi. Öndeki kırmızı olsaydı ortadaki kendi renginin mavi olduğunu bilirdi.",
+      "kaynak": "https://sites.math.washington.edu/~mathcircle/wms/Week2-Logic-Puzzles.pdf"
+    },
+    {
+      "no": 6,
+      "ad": "Soru soranlar adası",
+      "soru": "Adada evetçiler yalnız doğru cevabı evet olan, hayırcılar yalnız doğru cevabı hayır olan sorular sorar. Bir adam eşine 'İkimiz farklı türlerden miyiz?' diye sorar. Eşi hangi türdendir?",
+      "cevap": "Eşi hayırcıdır. Adam evetçiyse farklı türdendirler; adam hayırcıysa aynı türdendirler. Adamın türü belirlenemez.",
+      "kaynak": "https://mathcircle.berkeley.edu/sites/default/files/handouts/2019/Smullyans%20Revenge%20II_0.pdf",
+      "koken": "Smullyan uyarlamalarından soru 5."
+    },
+    {
+      "no": 7,
+      "ad": "Beş yuva, bir tilki",
+      "soru": "Yan yana 1–5 numaralı yuvalarda bir tilki var. Her gece mutlaka hemen yanındaki yuvaya geçer. Her gündüz bir yuvayı kontrol edebilirsin. Altı günde yakalamayı garanti eden sıra nedir?",
+      "cevap": "2, 3, 4, 2, 3, 4. İlk gün çift numaradaysa ilk üç kontrolde, tek numaradaysa son üç kontrolde yakalanır.",
+      "kaynak": "https://www.karlsims.com/puzzle-answers.html",
+      "not": "Kaynak 2,3,4,4,3,2 sırasını verir; sunulan farklı geçerli sıra tüm kaçış yolları taranarak doğrulandı."
+    },
+    {
+      "no": 8,
+      "ad": "Davetin sessiz kaydı",
+      "soru": "Ev sahibi çift dahil beş çift bir davette. Kimse kendisi veya eşiyle tokalaşmaz; her çift kişi en fazla bir kez tokalaşır. Ev sahibi diğer dokuz kişiye kaç kişiyle tokalaştıklarını sorar; dokuz ayrı cevap alır. Eşi kaç kişiyle tokalaşmıştır?",
+      "cevap": "4. Cevaplar 0–8'dir; eşler 0/8,1/7,2/6,3/5 biçiminde eşleşir. Geriye ev sahibinin eşi için 4 kalır.",
+      "kaynak": "https://alokgoyal1971.com/2013/11/09/solution-to-puzzle-38-famous-handshake-puzzle/"
+    },
+    {
+      "no": 9,
+      "ad": "Yalancıların anlaşması",
+      "soru": "Beş kişiden ikisi daima doğru, üçü daima yalan söyler; herkes birbirinin türünü bilir. Gezgin grupta iki türün de bulunduğunu bilir ama sayılarını bilmez. Herkese 'Aranızda kaç doğrucu var?' diye sorar. Yalancılar hangi ortak cevapla kimliklerinin kesin belirlenmesini engelleyebilir?",
+      "cevap": "Üçü de 3 der. Doğrucular 2 der. Gezgin için hem iki doğrucu-üç yalancı hem ters kimlik ataması tutarlıdır.",
+      "kaynak": "https://blog.tanyakhovanova.com/2023/05/cooperative-dedicated-liars/",
+      "not": "Kaynağın stratejisi beş kişiye uyarlandı. Gezgine en az bir doğrucu olduğu bildirilmezse herkesin yalancı olduğu üçüncü tutarlı olasılık da vardır; bu da kimliğin gizli kalmasını bozmaz."
+    },
+    {
+      "no": 10,
+      "ad": "Kaptanın iki altınlık kurtuluşu",
+      "soru": "A–E kıdem sıralı beş korsan 100 altını bölecek. En kıdemli önerir; kendisi de oy verir. En az yarının eveti yeter. Ret halinde öneren elenir. Öncelik hayatta kalmak, sonra daha çok altın; eşit sonuçta ret. Hepsi kusursuz akıl yürütür. A en fazla kaç altın alır?",
+      "cevap": "98. A=98,B=0,C=1,D=0,E=1. A elenirse B=99,C=0,D=1,E=0 düzeni geçer; C ve E bir altını buna tercih eder.",
+      "kaynak": "https://people.cs.umass.edu/~pthomas/LogicPuzzles.html",
+      "not": "Kaynak büyük sayılı biçimi verir; beş korsanlı varyant geriye doğru çözülür."
+    },
+    {
+      "no": 11,
+      "ad": "Tek ampulle haberleşmek",
+      "soru": "100 mahkûm önceden konuşabilir. Sonra görüşemezler; bir odaya sırayla tek tek alınırlar. Odanın başlangıçta sönük tek ampulünü açıp kapatabilirler. Herkes odaya tekrar tekrar girecektir. Birisi herkesin en az bir kez girdiğini kesin bilirse hepsi kurtulur. Plan nedir?",
+      "cevap": "Bir sayaç seçilir. Diğer 99 kişi hayatlarında yalnız bir kez, sönük buldukları ampulü yakarak sinyal bırakır. Ampul yanıyorsa beklerler. Yalnız sayaç ampulü söndürür ve her söndürüşü sayar. 99 sinyal tamamlanınca herkesin geldiği kesindir.",
+      "kaynak": "https://math.berkeley.edu/~tom_schang/my-website/course/math53_fa22/challenge.pdf"
+    },
+    {
+      "no": 12,
+      "ad": "Saklanan doğum günü",
+      "soru": "Tarihler: Mayıs 15,16,19; Haziran 17,18; Temmuz 14,16; Ağustos 14,15,17. Biri yalnız ayı, diğeri yalnız günü bilir. Ayı bilen: 'Ben bilmiyorum ama onun da bilmediğini biliyorum.' Günü bilen: 'Önce bilmiyordum, şimdi biliyorum.' Ayı bilen: 'Öyleyse ben de biliyorum.' Tarih nedir?",
+      "cevap": "16 Temmuz. İlk söz Mayıs-Haziranı, ikinci söz 14'ü, üçüncü söz Ağustosu eler.",
+      "kaynak": "https://math.nie.edu.sg/ame/buzz/MathsBuzz%202016.pdf",
+      "koken": "Joseph Yeo, Cheryl's Birthday."
+    },
+    {
+      "no": 13,
+      "ad": "Bilmiyorum diyerek çözmek",
+      "soru": "İki mantıkçıya birbirinden farklı, sıfır veya daha büyük birer tam sayı verilir; herkes yalnız kendininkini görür. Kimin sayısının büyük olduğunu sırayla yanıtlarlar: A bilmiyor; B bilmiyor; A hâlâ bilmiyor; B hâlâ bilmiyor; A artık hangisinin büyük olduğunu biliyor; B artık iki sayıyı da biliyor; A da ikisini biliyor. Sayılar nedir?",
+      "cevap": "A=3,B=4. İlk dört bilmiyorum cevabı A için 0,1,2'yi; B için 0,1,2,3'ü eler. A'nın büyüğü öğrenmesi A'nın 3 veya 4 olmasıyla mümkün. B, kendi sayısı en az 4 olduğundan, ikisini de ancak kendisi 4 ise ayırır.",
+      "kaynak": "https://jdh.hamkins.org/wp-content/uploads/2015/04/I-know-you-know-I-know-you-know.pdf"
+    },
+    {
+      "no": 14,
+      "ad": "Üç tanrı, bilinmeyen dil",
+      "soru": "A,B,C'den biri doğrucu, biri yalancı, biri rastgele cevap verendir. Her evet/hayır sorusuna da veya ja derler; sözcüklerin anlamı bilinmez. Toplam üç soruyla kimlikleri bul. Aynı kişiye yeniden soru sorulabilir; sonraki soru önceki cevaba göre seçilebilir.",
+      "cevap": "Q(P): 'Sana P diye sorsaydım da der miydin?' Rastgele olmayan için da, P'nin doğru olduğunu bildirir. A'ya Q(B rastgele mi?) sor. Da derse X=C, ja derse X=B olsun; X rastgele değildir. X'e Q(A rastgele mi?) sor; da ise A, ja ise X ve A dışındaki kişi rastgeledir. X'e Q(Sen doğrucu musun?) sor; da doğrucu, ja yalancı demektir. Kalan rol de belirlenir.",
+      "kaynaklar": [
+        "https://www.thebigquestions.com/boolos.pdf",
+        "https://files01.core.ac.uk/download/483979393.pdf"
+      ],
+      "koken": "Smullyan–McCarthy / George Boolos. İç içe soru biçimi sonraki çözüm geleneğindendir.",
+      "dogrulama": "6 rol sırası × 2 dil eşlemesi × 8 rastgele cevap dizisi = 96 durumun hepsinde kimlikler doğru bulundu."
+    }
+  ],
+  "editoryal_oncelik": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    9
+  ],
+  "uzun_bolum_icin": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "kullanici_geri_bildirimi": {
+    "tarih": "2026-12-05",
+    "madde": 1,
+    "karar": "Öneri reddedildi; yaratıcı yenilik sayılmadı.",
+    "gerekce": "Sözünü tutan kral, ölüme giden mahkûmun sözle hükmünü kilitlemesinin aynı mekanizması. Kelime değiştirmek yenilik değil.",
+    "yeni_talep": "Daha derin araştırma ve yaratıcı üretim; bütün adayları alt ajanlara denetlet ve panelde sun."
+  }
+}

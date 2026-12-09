@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-05",
+  "scope": "R01 ve önceki 14 örnek ile kullanıcı tarafından beğenilen iki kapı referansı. Doğruluk ile yeni/güçlü olma ayrı değerlendirildi.",
+  "reviews": [
+    {
+      "id": "D4-00",
+      "verdict": "öner",
+      "summary": "Kullanıcının gerçekten beğendiği referans olarak saklanmalı. Mantığı temiz, kısa ve anlatılabilir; yeni veya özgün üretim diye yeniden önerilmemeli.",
+      "objections": [
+        "Çok bilinen iki bekçi klasiğidir.",
+        "Muhafızların soruya cevap vereceği, iki kapının yerini ve ötekinin cevabını bildiği açık kalmalı."
+      ],
+      "proposedFix": "Panel etiketi: 'Kullanıcı beğendi · klasik referans'. Yeni üretim sayısına dahil etme.",
+      "score": 4,
+      "mechanismDuplicate": "Klasik iki bekçi bilmecesi; kullanıcı bu örneği bilerek beğendi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "R01",
+      "verdict": "geliştir",
+      "summary": "Beş kablo çözümü geçerli ve gerçek bir işi çözüyor; hikâye mekanizmanın kostümü olmaktan çok doğal bağlamı. Bununla birlikte eski elektrikçi probleminin küçültülmüş biçimi, yeni icat değil. Teknik ve uzun olduğu için doğrudan en iyi sözel bilmece saymam.",
+      "objections": [
+        "Eski kablo eşleştirme probleminin aynı mekanizması; bunu kaynaklı problem olarak dürüstçe sunmak gerekir.",
+        "Tek gidiş-dönüş yalnız etiketleme için yeterli. Bodrumdaki geçici bağları da kaldırıp çalışır tesisat teslimi istenirse ek iniş gerekir; mevcut metin bunu açıkça kapsam dışı bırakıyor.",
+        "Test cihazının anlamı iki aynı-yerdeki uç arasında yalnız duvar içindeki kablolar ve uzaktaki geçici bağlar üzerinden yol bulunması olmalı; dış elektrik bağlantıları olmamalı.",
+        "Beş kablonun eski çiftleri ve yeni çiftleri, uzun sözlü açıklamada kolay karışır."
+      ],
+      "proposedFix": "İki katlı beş kablo çizimiyle sun. 'Yalnız etiketleme' şartını soruda koru; yeni özgün etiketini kaldır. Çözümde eski çiftleri ince, yeni çiftleri kalın çizerek 1→2→3→4→5 zincirini göster.",
+      "score": 3,
+      "mechanismDuplicate": "Kaynaklı efficient electrician / 99 kablo zincir yöntemi. Y03 ve Y11 ile döngü-eşleştirme ailesi yakın; aynı seçkide hepsi birden öne çıkarılmamalı.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-01",
+      "verdict": "ele",
+      "summary": "Kullanıcının eleştirisi yerinde. Cevap mantıken tutarlı olsa da kişinin kendi gelecekteki ödülünü bildiren cümleyle kuralı kilitlemesi, mahkûm/çay ocağı mekanizmasının akrabasıdır. Yeni üretim sayılmaz.",
+      "objections": [
+        "009-cay-ocagi.json ile öz-gönderme üzerinden yaptırım kilitleme tekrarı.",
+        "Kullanıcı açıkça bu maddeyi reddetti; tekrar geliştirilmiş diye geri getirmek tercihini çiğner.",
+        "Gelecek zamanlı söz, yalnız bu oyunun sonucunu kapsayacak biçimde sınırlandırılmalı."
+      ],
+      "proposedFix": "Yalnız '4 Aralık · kullanıcı reddetti · mekanizma tekrarı' arşiv etiketiyle koru. Yeniden önerme.",
+      "score": 1,
+      "mechanismDuplicate": "bolumler/009-cay-ocagi.json; mahkûmun hükmünü kilitlemesi ailesi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-02",
+      "verdict": "ele",
+      "summary": "Güzel bir değişmez fikri fakat yeni değildir; kanalın 011-ters-dosya bölümünün yalnız nesne ve sayı değiştirilmiş hâli.",
+      "objections": [
+        "20 dosya/5 ters yerine 100 sikke/10 yazı: işlemler ve ispat birebir aynı.",
+        "Bu tekrar önceki seçkinin arşiv kontrolünün yetersiz olduğunu gösteriyor."
+      ],
+      "proposedFix": "Panelde 011 bağlantısıyla 'doğrudan mekanizma tekrarı' olarak işaretle; yeni havuzdan çıkar.",
+      "score": 1,
+      "mechanismDuplicate": "bolumler/011-ters-dosya.json",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-03",
+      "verdict": "ele",
+      "summary": "Aynı iki yürüyüşü aynı gün hayal ederek kesiştirme çözümü geçerli; fakat kanalda 032-iki-gun olarak zaten yer alıyor.",
+      "objections": [
+        "Yalnız yolcu, dağ ve saatler değişmiş; hikâye ve çözüm aynı.",
+        "Yeni ve derin araştırmanın ürünü diye tekrar sunulmamalı."
+      ],
+      "proposedFix": "032 ile bağlantılı eski referans olarak sakla; yeni seçkiye alma.",
+      "score": 1,
+      "mechanismDuplicate": "bolumler/032-iki-gun.json",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-04",
+      "verdict": "geliştir",
+      "summary": "Sefer sıklığı ile ilk gelme olasılığının ayrılması iyi bir sezgi kırılması. Çözüm doğru bir olası tarifedir. Bununla birlikte Gardner'ın çok bilinen metro sorusunun yalnız ziyaret edilen kişileri değişmiş biçimi.",
+      "objections": [
+        "Kaynaklı klasiğin aynısı; yeni kurgu diye öne sürülemez.",
+        "Yüzde 90, sonlu ziyaret sayısında tam yüzde 90 sonuç anlamına gelmez; soru olasılık olarak kalmalı.",
+        "Geliş anının on dakikalık döngü içinde eşit dağılması açık olmalı.",
+        "'Hangisinin şansı/olasılığı' ve zaman aralığı, kanalın matematik hissi süzgecinde risk."
+      ],
+      "proposedFix": "'Kaynaklı klasik · olasılık' etiketiyle arşivle. Yeni üretim hedefleniyorsa yalnız isimleri değiştirmek yetmez; aynı fikri tekrar kullanma.",
+      "score": 2,
+      "mechanismDuplicate": "Gardner Subway Conundrum ile birebir. Bölüm kartında aynı örneği görmedim.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-05",
+      "verdict": "geliştir",
+      "summary": "Çözüm geçerli ve izleyiciye aktarılabilir. Ancak üç bilge/beş şapka sorusu çok bilinen kaynaklı klasiktir; yeni ve özgün sayılmaz.",
+      "objections": [
+        "Önceki şapka/kart mekanizmalarıyla yüzey ve bilgi zinciri yakınlığı var.",
+        "Kısa JSON sürümünde herkesin doğru cevap verdiği ve diğerlerinin akıl yürüttüğünü bildiği açıkça yazılmalı.",
+        "Yalnız renk veya karakter değiştirmek yenilik oluşturmaz."
+      ],
+      "proposedFix": "Panelde '4 Aralık · kaynaklı şapka klasiği' olarak tut. Sorunun eksiksiz hâlinde konuşma sırası ve ortak kurallar açık olsun; yeni havuza alma.",
+      "score": 3,
+      "mechanismDuplicate": "Üç bilge/beş şapka klasiği. 015-yaka-kartlari aynı çözüm değil fakat şapka-bilgi ailesinde.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-06",
+      "verdict": "geliştir",
+      "summary": "Cevabı duymadan, soru sorma kuralından eşin türünü çıkarmak temiz bir fikir. İki bekçi çözümünün birebir tekrarı değil; fakat Smullyan sorusunun doğrudan uyarlaması ve yapay dünya kuralı taşıyor.",
+      "objections": [
+        "Gerçek bir insan hikâyesinden doğmuyor; türlerin yalnız belirli doğruluk değerli sorular sorabilmesi özel bir bilmece aksiyomu.",
+        "Kaynakla aynı soru ve aynı çözüm: 'daha az tanınıyor' olabilir ama yeni üretim sayılamaz.",
+        "Adamın türünün bulunamadığı açıklamada korunmalı; iki kişiyi de bulduk diye sunulmamalı."
+      ],
+      "proposedFix": "Eski seçkide kaynaklı, kısa mantık referansı olarak koru. Yeni seçkiye alınırsa 'özgün' etiketi koyma; mevcut hâliyle yeniden önermekten kaçın.",
+      "score": 3,
+      "mechanismDuplicate": "Berkeley/Smullyan Questioners soru 5 ile birebir. 010-bakis gibi iki-durumu-birleştir düşüncesiyle akraba ama tam tekrar değil.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-07",
+      "verdict": "geliştir",
+      "summary": "2–3–4 / 2–3–4 araması geçerli. Somut, hareketli, hesap istemeyen iyi bir strateji örneği; ancak beş yuva klasiği aynen kullanılmış.",
+      "objections": [
+        "Bilinen fox-in-holes/princess-in-castle probleminin doğrudan biçimi.",
+        "Metinde gece hareketinin zorunlu ve yalnız hemen yan yuvaya olduğu korunmalı.",
+        "Altı günün en az olduğu iddia edilecekse ayrı alt sınır kanıtı gerekir; mevcut soru yalnız altıda garanti istiyor ve bunda sorun yok."
+      ],
+      "proposedFix": "Panelde kaynaklı arama oyunu referansı olarak sakla. 'En iyi yeni üretim' sayma. Hareketleri göstermek için altı karelik bir çizim yeterli.",
+      "score": 3,
+      "mechanismDuplicate": "Kaynaklı beş yuva klasiği. Önceki bölüm kartlarında birebir görmedim.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-08",
+      "verdict": "ele",
+      "summary": "Tokalaşma ispatı doğru. Fakat bu, meşhur beş çift sorusunun yeniden anlatımı ve sosyal sayma/çizge problemleri kanalda zaten sık kullanılmış.",
+      "objections": [
+        "054-vapur-tanidik ve 050-bayramlasma ile aynı ispat değil; buna rağmen tanışıklık/tokalaşma yüzeyi ve sayma hissi tekrar ediyor.",
+        "Yeni hikâye mekanizması üretilmemiş.",
+        "Doğru bakışı bulduktan sonra eşleri kademeli ayırma işi devam ediyor; kısa anlatımda hesap hissi oluşuyor."
+      ],
+      "proposedFix": "Eski klasik kaydı olarak tut; yeni seçkiye alma.",
+      "score": 2,
+      "mechanismDuplicate": "Famous Handshake Puzzle ile birebir; 050/054 ile aile yakınlığı.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-09",
+      "verdict": "geliştir",
+      "summary": "İki karşıt kimlik atamasını aynı konuşmaya uygun tutma stratejisi geçerli. Çözücüye yalancıların yerinde düşünme görevi vermesi önceki listedeki daha ilginç açılardan biri; yine de kaynaklı stratejinin beş kişiye ölçeklenmesi yeni icat değil.",
+      "objections": [
+        "'İki doğrucu, üç yalancı' bilgisinin yalnız anlatıcı ve okurda olduğu, gezginde olmadığı açık kalmalı.",
+        "Gezginin en az bir doğrucu ve bir yalancı bildiği şartı korunmalı; yoksa herkesin yalancı olduğu üçüncü model de geçerli olur.",
+        "045-farkli-sayilar zaten yalancı sayısını sorgulama bağlamını kullanıyor; sonuç ve strateji farklı olsa da tekrar hissi var.",
+        "Ada yalancı dünyası gündelik hikâye yerine bilmece kuralı taşıyor."
+      ],
+      "proposedFix": "Panelde kaynaklı strateji / sınırlı yenilik olarak koru. Yeni üretimden ayrı dursun; iki olası kimlik tablosunu açıklamaya eklemek yeterli.",
+      "score": 3,
+      "mechanismDuplicate": "Khovanova Cooperative Dedicated Liars stratejisi; 045 ile aynı soru ailesi, farklı sonuç.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-10",
+      "verdict": "ele",
+      "summary": "98–0–1–0–1 dağılımı verilen oy kurallarıyla doğru. Ancak korsan altını paylaşımı çok bilinen geriye doğru akıl yürütme problemidir; güçlü yeni hikâye üretimi değildir.",
+      "objections": [
+        "Yarım oy yeter mi, çoğunluk mu; eşit payda ne yapılır gibi çok sayıda özel kural gerekiyor.",
+        "Yüz altın, beş korsan, kıdem ve oy hesabı doğrudan kitap klasiği.",
+        "Kurgu silinince matematiksel oyun aynı kalıyor; kanalın matematik/kostüm süzgecinde elenir."
+      ],
+      "proposedFix": "Kaynaklı klasik arşivinde tut. Yeni öneri listesinden çıkar; sayıları değiştirmek düzeltme sayılmaz.",
+      "score": 2,
+      "mechanismDuplicate": "Pirates and Gold klasiği.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-11",
+      "verdict": "geliştir",
+      "summary": "Başlangıçta sönük ampul ve herkesin tekrar tekrar ziyaret edeceği şartıyla sayaç yöntemi doğru. Ortak hafıza fikri değerli ama bilinen yüz mahkûm klasiği aynen aktarılmış.",
+      "objections": [
+        "Yeni bir mekanizma ya da yeni hikâye dönüşü yok.",
+        "Bilinmeyen başlangıç durumu için bu çözüm geçerli olmaz; sönük şartı vazgeçilmez.",
+        "Sayaç dışındaki bir kişi ampulü yanık bulursa onu söndürmemeli; 'diğerlerinde dokunmaz' kuralı açık olmalı.",
+        "Uzun süre ve yüz sayımı, kısa kanalda teknik protokol hissi verebilir."
+      ],
+      "proposedFix": "Eski kaynaklı protokol olarak tut; yeni üretimden ayrı göster. Ampul başlangıç ve tek sinyal kurallarını panel açıklamasında koru.",
+      "score": 3,
+      "mechanismDuplicate": "100 Prisoners and a Light Bulb klasiği.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-12",
+      "verdict": "ele",
+      "summary": "16 Temmuz sonucu doğru; standart Cheryl tarihleri ve standart konuşma sırası kullanılmış. Tam bir eski klasik uyarlaması.",
+      "objections": [
+        "Tarihler de diyalog da asıl problemle aynı; yalnız ad değiştirilmiş.",
+        "051-kimin-sayisi gibi 'bilmiyorum' diyaloğundan eleme ailesi kanalda zaten var.",
+        "Tabloyu izleme ve aşamalı eleme işi kısa videoda yoğunlaşır; yeni hikâye beklentisine cevap vermiyor."
+      ],
+      "proposedFix": "4 Aralık kaynaklı klasik kaydı olarak sakla. Yeni havuza ekleme; tabloyu değiştirerek özgünlük iddia etme.",
+      "score": 1,
+      "mechanismDuplicate": "Cheryl's Birthday birebir; 051 bilgi diyaloğu ailesi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-13",
+      "verdict": "ele",
+      "summary": "A=3 ve B=4 sonucu, sıfırdan başlayan sınırsız tam sayılar ve doğru/kusursuz mantıkçılar varsayımıyla geçerli. Fakat yeni hikâye yok, doğrudan sayı diyaloğu problemi.",
+      "objections": [
+        "Kusursuz akıl yürütme, doğru cevap verme ve tüm kuralların karşılıklı bilindiği açık olmalı.",
+        "051-kimin-sayisi ile aynı 'bilmiyorum' merdiveninde alt sınır eleme mekanizması; ardışıklık yerine farklılık koymak yeni düşünce ailesi oluşturmuyor.",
+        "Çözüm bir sayı sınırı tablosu izlemeyi gerektiriyor; kullanıcı matematik istemediğini belirtmiş."
+      ],
+      "proposedFix": "Eski sayı-mantık referansında tut; yeni hikâyeli seçkiye alma.",
+      "score": 1,
+      "mechanismDuplicate": "051-kimin-sayisi ve klasik epistemik sayı diyaloğu ile güçlü yapısal tekrar.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    },
+    {
+      "id": "D4-14",
+      "verdict": "geliştir",
+      "summary": "Üç soruluk strateji doğru. İki muhafız örneğinin aynısı değil; rastgele yanıtlayıcıyı önce ayırma ek bir bilgi stratejisi getiriyor. Fakat bilinmeyen dil iç içe soru kalıbı eski mekanizma ve problemin bütünü meşhur klasik.",
+      "objections": [
+        "Bütün tanrıların kimlikleri ve sözcüklerin anlamını bildiği, her soruya da/ja cevap vereceği açık olmalı.",
+        "Rastgele olmayan tanrı için iç içe karşıolgusal sorunun iki değerde cevaplanabilmesi şart.",
+        "Bir dakikalık doğal hikâye hedefiyle uyumsuz uzun teknik çözüm.",
+        "Kullanıcının sevdiği iki bekçinin 'daha zoru' olması, yaratıcı yeni üretim sayılmaz."
+      ],
+      "proposedFix": "Panelde '4 Aralık · çok zor kaynaklı klasik · uzun bölüm' olarak tut. Yeni özgün önerilerden ayrı göster; 96 durum kontrolü yalnız stratejinin doğruluğunu destekler, anlatım kalitesini ölçmez.",
+      "score": 3,
+      "mechanismDuplicate": "Smullyan–McCarthy–Boolos klasiği; iki bekçi ve iç içe soru mekanizmasıyla açık akrabalık.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; kör çözüm testi değildir."
+    }
+  ]
+}

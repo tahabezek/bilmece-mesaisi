@@ -1,0 +1,589 @@
+{
+  "ok": true,
+  "method": "Yalnız GraphQL query çağrıları: channel ve posts. Oluşturma, silme, planlama, defter onarma veya render yapılmadı.",
+  "channel": {
+    "name": "bilmecemesaisi",
+    "service": "instagram",
+    "timezone": "Europe/Istanbul"
+  },
+  "range": {
+    "from": "2026-11-04",
+    "through": "2026-12-08"
+  },
+  "counts": {
+    "sent": 66,
+    "error": 3,
+    "scheduled": 2
+  },
+  "posts": [
+    {
+      "id": "6aeb85728ee551b5aa773efc",
+      "status": "sent",
+      "dueAt": "2026-11-05T18:00:00.000Z",
+      "sentAt": "2026-11-05T18:06:14.109Z",
+      "text": "Zeka sorusu: Necmi stajyere bakıyor, stajyer de Hikmet Bey'e bakıyor. Necmi evli, Hikmet Bey bekâr. Stajyerin evli olup olmadığını bilmiyoruz. Evli biri, bekâr birine bakıyor mu?\n\nEvet, hayır, bilinemez? Çoğu kişi bu soruda yanılıyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfXohv2AYcl/"
+    },
+    {
+      "id": "6aeb8570f67f30658c53db2a",
+      "status": "sent",
+      "dueAt": "2026-11-05T09:30:00.000Z",
+      "sentAt": "2026-11-05T09:31:44.266Z",
+      "text": "Zeka sorusu: Yunanistan ile Bulgaristan'ın tam arasında ne var? İpucu: sınır da değil, Meriç de değil.\n\nHikmet Bey bir hafta izni ortaya koydu. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfWttyWCo7B/"
+    },
+    {
+      "id": "6aeb828709e5f61702c44f5f",
+      "status": "sent",
+      "dueAt": "2026-11-04T19:18:00.000Z",
+      "sentAt": "2026-11-04T19:19:02.032Z",
+      "text": "Zeka sorusu: Çay ocağında tencere kaynıyor. Necmi 5 avuç tuz atıyor, Kerem 5 avuç, Hikmet Bey de pişmesine yakın 2 avuç. Pişeni yiyorlar: tuzsuz! Kimse yalan söylemiyor, tuz da gerçekten tuz. Bu nasıl oldu?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfVMJOrlOf5/"
+    },
+    {
+      "id": "6aeb7d3b7631b8ab98bfe5ec",
+      "status": "error",
+      "dueAt": "2026-11-04T18:55:00.000Z",
+      "sentAt": null,
+      "text": "Zeka sorusu: Çay ocağında tencere kaynıyor. Necmi 5 avuç tuz atıyor, Kerem 5 avuç, Hikmet Bey de pişmesine yakın 2 avuç. Pişeni yiyorlar: tuzsuz! Kimse yalan söylemiyor, tuz da gerçekten tuz. Bu nasıl oldu?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": null
+    },
+    {
+      "id": "6aeb6fc2b60af5ca167b5588",
+      "status": "error",
+      "dueAt": "2026-11-04T18:00:00.000Z",
+      "sentAt": null,
+      "text": "Zeka sorusu: Çay ocağında tencere kaynıyor. Necmi 5 avuç tuz atıyor, Kerem 5 avuç, Hikmet Bey de pişmesine yakın 2 avuç. Pişeni yiyorlar: tuzsuz! Kimse yalan söylemiyor, tuz da gerçekten tuz. Bu nasıl oldu?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": null
+    },
+    {
+      "id": "6aecd20ca3dc12fb8013ee19",
+      "status": "sent",
+      "dueAt": "2026-11-07T18:00:00.000Z",
+      "sentAt": "2026-11-07T18:04:09.135Z",
+      "text": "Zeka sorusu: Arşivin kapısı kapalı, içerisi görünmüyor. Kapının dışında 3 şalter var, biri içerideki eski tip ampulü yakıyor. Arşive yalnızca bir kez girebilirsin. Hangi şalter olduğunu nasıl bulursun?\n\nCevap videonun sonunda. Gözünle bulamazsın.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/Dfcx6OqkgIm/"
+    },
+    {
+      "id": "6aec644cb79fec805d22a5be",
+      "status": "sent",
+      "dueAt": "2026-11-07T09:30:00.000Z",
+      "sentAt": "2026-11-07T09:31:17.837Z",
+      "text": "Zeka sorusu: Necmi köyden 100 kilo salatalık getirdi, salatalıkların %99'u su. Bir gün balkonda kalıp kurudular, artık %98'i su. Salatalıklar şimdi kaç kilo?\n\nİlk aklına gelen sayı büyük ihtimalle yanlış. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/Dfb3R9jmKzD/"
+    },
+    {
+      "id": "6aeb85756cbba97f5cbea1d8",
+      "status": "sent",
+      "dueAt": "2026-11-06T18:00:00.000Z",
+      "sentAt": "2026-11-06T18:04:48.386Z",
+      "text": "Zeka sorusu: \"İşi olmayan giremez\" tabelasını kapısına asamayacak tek kurum hangisi?\n\nHikmet Bey kapısına tabelayı çaktı, bahis cumartesi mesaisi. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfaNO5OiLYo/"
+    },
+    {
+      "id": "6aeb8574f67f30658c53dcf7",
+      "status": "sent",
+      "dueAt": "2026-11-06T09:30:00.000Z",
+      "sentAt": "2026-11-06T09:31:34.666Z",
+      "text": "Zeka sorusu: Elektrikler kesik, zifiri karanlık. Masada 20 dosya var, 5'i ters ama hangileri bilinmiyor; dokunarak da anlaşılmıyor. Dosyaları istediğin kadar çevirebilirsin. İki yığına ayır ki ikisinde de ters dosya sayısı eşit olsun.\n\nGörmeden mümkün mü? Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfZSh3zDdoM/"
+    },
+    {
+      "id": "6aef8f73229bf05daf72f071",
+      "status": "sent",
+      "dueAt": "2026-11-09T18:00:00.000Z",
+      "sentAt": "2026-11-09T18:04:42.716Z",
+      "text": "Zeka sorusu: Müdür torbaya iki taş koyuyor: beyazı çekersen iznin onaylı, siyahı çekersen iptal. Ama Defne gördü, iki taş da siyah! Müdürü yalancı çıkaramaz, çekmezse izin yanar. Defne iznini nasıl kurtarır?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/Dfh7nEYlUVT/"
+    },
+    {
+      "id": "6aef1fbbd6bbae6fa1894218",
+      "status": "sent",
+      "dueAt": "2026-11-09T09:30:00.000Z",
+      "sentAt": "2026-11-09T09:31:23.654Z",
+      "text": "Zeka sorusu: Müdür diyor ki \"Bir cümle söyle. Doğruysa seni arşive, yanlışsa çay ocağına göndereceğim.\" Ve sözünden asla dönmüyor. Öyle bir cümle kur ki seni hiçbir yere gönderemesin.\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfhA30YDU-y/"
+    },
+    {
+      "id": "6aee4f0a004e4879a719f6c5",
+      "status": "sent",
+      "dueAt": "2026-11-08T18:00:00.000Z",
+      "sentAt": "2026-11-08T18:08:54.727Z",
+      "text": "Zeka sorusu: Elinde iki tütsü var. Her biri tam 1 saatte yanıp bitiyor ama düzensiz yanıyor, yani yarısı yarım saatte bitmeyebilir. Saat yok, kesmek yok. Tam 45 dakikayı nasıl ölçersin?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DffXIShoIoj/"
+    },
+    {
+      "id": "6aede1e4e45c1855cb44b75c",
+      "status": "sent",
+      "dueAt": "2026-11-08T09:30:00.000Z",
+      "sentAt": "2026-11-08T09:31:30.308Z",
+      "text": "Zeka sorusu: Çantayı 5'e aldı 6'ya sattı, 7'ye geri aldı 8'e sattı, 9'a aldı 10'a sattı. Başta cebindekine göre şimdi kaç lira fazlası var?\n\nÇoğu kişi 1 diyor. Hikmet Bey de öyle sanıyordu. Doğrusu videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfecDbRlGrl/"
+    },
+    {
+      "id": "6af229660606df2887a2fa4f",
+      "status": "sent",
+      "dueAt": "2026-11-11T18:00:00.000Z",
+      "sentAt": "2026-11-11T18:07:10.710Z",
+      "text": "Zeka sorusu: Hikmet Bey'in yeğeni her doğum gününde kumbarasına 1 lira atıyor. 12 yaşına girdiği gün kumbarayı açıyor: içinden sadece 3 lira çıkıyor. Kimse para almamış, kumbara da sağlam. Nasıl?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfnFWsIFLGi/"
+    },
+    {
+      "id": "6af1f0f008578dcbeb63c9ef",
+      "status": "sent",
+      "dueAt": "2026-11-11T09:30:00.000Z",
+      "sentAt": "2026-11-11T09:31:29.269Z",
+      "text": "Zeka sorusu: Hikmet Bey yalnız lüfer, istavrit ve hamsi tuttu. İkisi hariç hepsi lüfer, ikisi hariç hepsi istavrit, ikisi hariç hepsi hamsi. Kaç balık tuttu?\n\nİlk akla gelen cevap genelde yanlış. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfmKeMDlFDx/"
+    },
+    {
+      "id": "6af0e492229bf05dafd5ddd8",
+      "status": "sent",
+      "dueAt": "2026-11-10T18:00:00.000Z",
+      "sentAt": "2026-11-10T18:07:10.780Z",
+      "text": "Zeka sorusu: Hikmet Bey ile Defne'nin sırtına kırmızı ya da mavi kart yapıştırılacak. Herkes yalnız ötekinin kartını görüyor, konuşmak yasak. İkisi aynı anda kendi rengini yazacak; en az biri doğru yazarsa kazanıyorlar. Önceden plan yapabilirler. Garanti bir plan var mı?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfkgfcAHDRp/"
+    },
+    {
+      "id": "6af076bb9214322f68558411",
+      "status": "sent",
+      "dueAt": "2026-11-10T09:30:00.000Z",
+      "sentAt": "2026-11-10T09:31:29.205Z",
+      "text": "Zeka sorusu: Aynı klasörleri masanın kenarına üst üste diziyorsun. Her katta tek klasör, yapıştırmak yok. En üstteki klasör tamamen masanın dışında, boşlukta durabilir mi?\n\nÇoğu kişi \"düşer\" diyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/Dfjlq3BlPnO/"
+    },
+    {
+      "id": "6af4df482b84624b7152f098",
+      "status": "sent",
+      "dueAt": "2026-11-13T18:00:00.000Z",
+      "sentAt": "2026-11-13T18:05:37.612Z",
+      "text": "Zeka sorusu: Zam listesi kutuyla depodaki Necmi'ye gidecek ama kutuyu meraklı Kerem taşıyor. Kutu açıksa listeyi okur, yola çıkan anahtarın kopyasını çıkarır, kilitli kutuyu açamaz. Hikmet Bey'in de Necmi'nin de kendi kilidi ve anahtarı var; kutunun kapağında iki kilit halkası var. Liste okunmadan nasıl gider?\n\nİnternette şifreli mesajlaşmanın arkasındaki fikirlerden biri de buna benziyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #mantık",
+      "externalLink": "https://www.instagram.com/reel/DfsO1Z_gDvQ/"
+    },
+    {
+      "id": "6af4ca08b459c6001d4b6f53",
+      "status": "sent",
+      "dueAt": "2026-11-13T09:30:00.000Z",
+      "sentAt": "2026-11-13T09:31:38.179Z",
+      "text": "Zeka sorusu: Rafta yan yana iki cilt duruyor: sırtları bize dönük, birinci cilt solda. Her cildin sayfaları 4 cm, her kapağı yarım cm. Bir güve birinci cildin ilk sayfasından ikinci cildin son sayfasına kadar düz delip geçti ama yalnızca 1 cm yol aldı. Nasıl?\n\nÇoğu kişi 9 cm diye hesaplıyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #kitap",
+      "externalLink": "https://www.instagram.com/reel/DfrUF7cGXSV/"
+    },
+    {
+      "id": "6af4c664cf36c484ae9368cd",
+      "status": "sent",
+      "dueAt": "2026-11-12T18:00:00.000Z",
+      "sentAt": "2026-11-12T18:05:27.264Z",
+      "text": "Zeka sorusu: İki aynı 1 lira var. Biri sabit duruyor, öbürü kaymadan onun çevresinde bir tur yuvarlanıyor. Kendi etrafında kaç tur döner?\n\n1982'de ABD'deki üniversite sınavında bunun benzeri bir soruda, soruyu hazırlayanlar bile yanıldı. Cebindeki iki bozuk parayla hemen deneyebilirsin.\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #matematik",
+      "externalLink": "https://www.instagram.com/reel/Dfpp-xvnH8i/"
+    },
+    {
+      "id": "6af4c0770e1aab0352b2a853",
+      "status": "sent",
+      "dueAt": "2026-11-12T09:30:00.000Z",
+      "sentAt": "2026-11-12T09:31:01.149Z",
+      "text": "Zeka sorusu: Kargo kuralına göre kutunun hiçbir kenarı 1 metreyi geçemez. 1,5 metrelik ince bir çıtayı kırmadan, kesmeden, bükmeden bu kutuya nasıl sığdırırsın?\n\nZengin Kız Fakir Oğlan'ın bilmecelerinden. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #ofis",
+      "externalLink": "https://www.instagram.com/reel/DfovPCsAdLu/"
+    },
+    {
+      "id": "6af75b2feea5d89b92e09921",
+      "status": "sent",
+      "dueAt": "2026-11-15T18:00:00.000Z",
+      "sentAt": "2026-11-15T18:04:37.374Z",
+      "text": "Zeka sorusu: Küp biçiminde bir kaşar kalıbı 27 eşit küçük küpe bölünecek. Düz kesimle bu iş 6 kesimde biter. Parçaları her kesimden sonra istediğin gibi üst üste dizebilirsen, 6'dan az kesimle yapabilir misin?\n\nİlk akla gelen cevap çoğu zaman yanlış. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #kahvaltı",
+      "externalLink": "https://www.instagram.com/reel/DfxYW_yAWKh/"
+    },
+    {
+      "id": "6af71f684f78da1d8baa67de",
+      "status": "sent",
+      "dueAt": "2026-11-15T09:30:00.000Z",
+      "sentAt": "2026-11-15T09:31:22.499Z",
+      "text": "Zeka sorusu: Kerem bir gün sabah 9'da yokuşu çıkmaya başladı, yolda istediği kadar oyalandı, akşam 5'te depoya vardı. Ertesi gün sabah 9'da aynı yoldan indi, akşam 5'te vardı. Yolda iki gün de aynı saatte geçtiği bir nokta kesin var mı?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #mantık",
+      "externalLink": "https://www.instagram.com/reel/DfwdntRArP-/"
+    },
+    {
+      "id": "6af60edc11a42cfbe89111af",
+      "status": "sent",
+      "dueAt": "2026-11-14T18:00:00.000Z",
+      "sentAt": "2026-11-14T18:04:18.360Z",
+      "text": "Zeka sorusu: Bir bardak çay ve aynı miktarda bir bardak süt var. Sütten bir kaşık alıp çaya koyuyor, iyice karıştırıyorsun. Sonra bu karışımdan bir kaşık alıp süte geri koyuyorsun. Şimdi çaydaki süt mü fazla, sütteki çay mı?\n\nİnsanlar bu soruda ikiye bölünüyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #çay",
+      "externalLink": "https://www.instagram.com/reel/DfuzbN4kYAO/"
+    },
+    {
+      "id": "6af5d6ed31d8b91b5459b761",
+      "status": "sent",
+      "dueAt": "2026-11-14T09:30:00.000Z",
+      "sentAt": "2026-11-14T09:31:05.342Z",
+      "text": "Zeka sorusu: Yuvarlak bir masaya iki kişi sırayla aynı boy altlıklar koyuyor. Altlıklar üst üste binemez, masadan taşamaz. Altlığını koyacak yer bulamayan kaybediyor. İlk başlayan her seferinde kazanabilir mi? Nasıl?\n\nÇay ocağında, kafede, evde masada hemen denenir. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #strateji",
+      "externalLink": "https://www.instagram.com/reel/Dft40OCCQ3-/"
+    },
+    {
+      "id": "6afc797d104bf3e6248ca3ac",
+      "status": "sent",
+      "dueAt": "2026-11-17T16:08:00.000Z",
+      "sentAt": "2026-11-17T16:10:56.215Z",
+      "text": "Zeka sorusu: Defne ile Necmi iki gün çöp kutusuna kâğıt top attı. Pazartesi de Salı da Defne'nin isabet oranı Necmi'ninkinden yüksekti. İkisi de toplam 10 atış yaptı ama toplamda Necmi 6, Defne 4 kez soktu. Bu nasıl olur?\n\nKimse hile yapmadı, hesap da doğru. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #mantık #matematik",
+      "externalLink": "https://www.instagram.com/reel/Df2U9xCAVu-/"
+    },
+    {
+      "id": "6afa27ef06e1675856a941a7",
+      "status": "sent",
+      "dueAt": "2026-11-17T18:00:00.000Z",
+      "sentAt": "2026-11-17T18:06:49.383Z",
+      "text": "Zeka sorusu: Bir oda 8x8 karodan oluşuyor. Karşılıklı iki köşe karoda kolon var, geriye 62 karo kalıyor. Her biri yan yana iki karoyu kaplayan 31 halıyla bu zemini kesmeden kaplayabilir misin?\n\n62 bölü 2, 31 eder. Ama... Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #mantık #matematik",
+      "externalLink": "https://www.instagram.com/reel/Df2iFpGkbB7/"
+    },
+    {
+      "id": "6af9b9b5e5a113497aeeb96b",
+      "status": "error",
+      "dueAt": "2026-11-17T09:30:00.000Z",
+      "sentAt": null,
+      "text": "Zeka sorusu: Defne ile Necmi iki gün çöp kutusuna kâğıt top attı. Pazartesi de Salı da Defne'nin isabet oranı Necmi'ninkinden yüksekti. İkisi de toplam 10 atış yaptı ama toplamda Necmi 6, Defne 4 kez soktu. Bu nasıl olur?\n\nKimse hile yapmadı, hesap da doğru. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #mantık #matematik",
+      "externalLink": null
+    },
+    {
+      "id": "6af8d23be86a5789a6d1fe74",
+      "status": "sent",
+      "dueAt": "2026-11-16T18:00:00.000Z",
+      "sentAt": "2026-11-16T18:05:38.071Z",
+      "text": "Zeka sorusu: Necmi, Hikmet Bey'e tek kelimelik, gerçek bir soru sordu. Hikmet Bey cevap vermek yerine dediğini yaptı ve odadan fırladı. Necmi ne sordu?\n\nSadece Türkçede olur. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #türkçe #kelimeoyunu #akıloyunları",
+      "externalLink": "https://www.instagram.com/reel/Dfz9R5CkmpS/"
+    },
+    {
+      "id": "6af86211b9a106584c489cd1",
+      "status": "sent",
+      "dueAt": "2026-11-16T09:30:00.000Z",
+      "sentAt": "2026-11-16T09:31:28.573Z",
+      "text": "Zeka sorusu: Yuvarlak bir masada oturan herkes ya her zaman doğru ya her zaman yalan söylüyor. Masadaki herkes aynı cümleyi kuruyor: \"Solumdaki kişi yalancı.\" Hikmet Bey masada 7 kişi olduğunu söylüyor. Bu hikâyede bir yanlış var. Ne?\n\nKimin yalancı olduğunu bulmaya çalışma, gerek yok. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #bulmaca #mantık",
+      "externalLink": "https://www.instagram.com/reel/DfzCb8AAITa/"
+    },
+    {
+      "id": "6afca1907ab2c2731e0b9e8c",
+      "status": "sent",
+      "dueAt": "2026-11-19T18:00:00.000Z",
+      "sentAt": "2026-11-19T18:06:16.245Z",
+      "text": "Zeka sorusu: Bir odada 10 kişi var; her biri ya hep doğru ya hep yalan söylüyor. Hepsine \"Bu odada kaç yalancı var?\" diye soruluyor ve on kişi on farklı cevap veriyor: 1, 2, 3 … 10. Odada kaç yalancı var?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #mantık #akıloyunları #bulmaca",
+      "externalLink": "https://www.instagram.com/reel/Df7rrHtDcUk/"
+    },
+    {
+      "id": "6afc79be0ec7d2b0822c53a4",
+      "status": "sent",
+      "dueAt": "2026-11-19T09:30:00.000Z",
+      "sentAt": "2026-11-19T09:33:32.253Z",
+      "text": "Zeka sorusu: Numaralı 10 çuval küp şekerin birinde bütün küpler 1 gram hafif. Normal küp 10 gram, sahte küp 9 gram. Dijital terazi yalnızca bir kez kullanılabilir. Tek tartıda sahte çuvalı nasıl bulursun?\n\nHer çuvaldan birer küp tartmak işe yaramıyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #akıloyunları #mantık #matematik",
+      "externalLink": "https://www.instagram.com/reel/Df6xFUvAe1t/"
+    },
+    {
+      "id": "6afb729c7ce1e67c469ea216",
+      "status": "sent",
+      "dueAt": "2026-11-18T18:00:00.000Z",
+      "sentAt": "2026-11-18T18:06:21.189Z",
+      "text": "Zeka sorusu: Doğum gününde Defne'nin de Necmi'nin de yüzüne baklava şerbeti bulaştı. Ayna yok, konuşmak ve dokunmak yasak; ikisi birbirinin yüzünü görüyor ama kendi yüzünü göremiyor. Hikmet Bey \"En az birinizin yüzünde şerbet var. Emin olan, ben üç deyince elini kaldırsın\" dedi. İlk sayışta kimse kıpırdamadı. İkinci sayışta ikisi aynı anda elini kaldırdı. Nasıl anladılar? Cevap videonun sonunda.\n\nBir sorumuz daha var: Herkes zaten bir şerbetli yüz görüyordu. Hikmet Bey'in \"en az biriniz\" demesi neden gerekliydi? Bu ikinci sorunun cevabı videoda yok; bir arkadaşına sor.\n\n#bilmece #zekasorusu #mantık #akıloyunları #bulmaca",
+      "externalLink": "https://www.instagram.com/reel/Df5G45qD-Fd/"
+    },
+    {
+      "id": "6afb23b848b687b0327bca4e",
+      "status": "sent",
+      "dueAt": "2026-11-18T09:30:00.000Z",
+      "sentAt": "2026-11-18T09:31:53.653Z",
+      "text": "Zeka sorusu: Ofiste 37 kişilik, eleme usulü bir tavla turnuvası var. Yenilen elenir, beraberlik yok. Bir turda kişi sayısı tek kalırsa biri maç yapmadan tur atlıyor. Şampiyon çıkana kadar toplam kaç maç oynanır?\n\nTurları tek tek hesaplamaya kalkan kayboluyor. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #tavla #mantık #matematik",
+      "externalLink": "https://www.instagram.com/reel/Df4MHl3DDcU/"
+    },
+    {
+      "id": "6aff438a58a5c010ac5cdf96",
+      "status": "sent",
+      "dueAt": "2026-11-21T18:00:00.000Z",
+      "sentAt": "2026-11-21T18:05:33.835Z",
+      "text": "Zeka sorusu: Hikmet Bey yalnızca lüfer ve istavrit tuttu. \"İkisi hariç hepsi lüfer, ikisi hariç hepsi istavrit\" diyor. Kaç balık tuttu?\n\nBu soruyu daha önce gördüğünü sanıyorsan bir daha düşün.\n\n#bilmece #zekasorusu #mantık #balık #bulmaca",
+      "externalLink": "https://www.instagram.com/reel/DgA1J_jE7Kp/"
+    },
+    {
+      "id": "6aff18ede03d69424b6cfa18",
+      "status": "sent",
+      "dueAt": "2026-11-21T09:30:00.000Z",
+      "sentAt": "2026-11-21T09:31:11.275Z",
+      "text": "Zeka sorusu: Bir kutuda 9 çikolata ve 10 lokum var. Gözü kapalı iki parça çekiliyor. İkisi aynıysa ikisi de yeniyor ve kutuya bir lokum ekleniyor. Farklıysa lokum yeniyor, çikolata geri konuyor. Kutuda tek parça kalınca o parça hep çikolata çıkıyor. Neden?\n\nŞansa bağlı değil. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #mantık #akıloyunları #lokum",
+      "externalLink": "https://www.instagram.com/reel/Df_6a3RAWZC/"
+    },
+    {
+      "id": "6afdee69025b095d64738322",
+      "status": "sent",
+      "dueAt": "2026-11-20T18:00:00.000Z",
+      "sentAt": "2026-11-20T18:05:48.485Z",
+      "text": "Zeka sorusu: Hikmet Bey'in üç zarı var: 2-2-4-4-9-9, 1-1-6-6-8-8 ve 3-3-5-5-7-7. \"Önce sen seç, ben sonra seçerim, büyük atan kazanır\" diyor. Hangi zarı seçersen seç, çoğu atışta Hikmet Bey kazanıyor. Zarlar hileli değil. Nasıl?\n\nCevap videonun sonunda.\n\n#bilmece #zekasorusu #mantık #olasılık #zar",
+      "externalLink": "https://www.instagram.com/reel/Df-QfJAGl50/"
+    },
+    {
+      "id": "6afdc630ff73344f88f67675",
+      "status": "sent",
+      "dueAt": "2026-11-20T09:30:00.000Z",
+      "sentAt": "2026-11-20T09:32:24.807Z",
+      "text": "Zeka sorusu: Elindeki tek para hileli: bir yüzü daha sık geliyor ama hangisi olduğunu bilmiyorsun. Karşındaki biliyor. Başka hiçbir şey kullanmadan bu parayla tam adil bir kura nasıl çekersin?\n\nBilgisayarların bile kullandığı bir yöntem. Cevap videonun sonunda.\n\n#bilmece #zekasorusu #yazıtura #mantık #olasılık",
+      "externalLink": "https://www.instagram.com/reel/Df9Vuzijv6a/"
+    },
+    {
+      "id": "6b01eb99d864a011056af9a6",
+      "status": "sent",
+      "dueAt": "2026-11-22T09:30:00.000Z",
+      "sentAt": "2026-11-22T09:31:06.068Z",
+      "text": "Zeka sorusu: Bayram sabahı ofiste herkes bazı arkadaşlarıyla bayramlaştı; iki kişi en fazla bir kez bayramlaşabiliyor. Hikmet Bey \"Tek sayıda kişiyle bayramlaşan tam 5 kişi var\" diyor. Defne hiçbir şey saymadan \"Olamaz\" diyor. Neden?\n\n#bilmece #zekasorusu #mantık #bayram #bulmaca",
+      "externalLink": "https://www.instagram.com/reel/DgCfN_2DhLm/"
+    },
+    {
+      "id": "6b01df798bd84d59660c4859",
+      "status": "sent",
+      "dueAt": "2026-11-23T18:00:00.000Z",
+      "sentAt": "2026-11-23T18:07:01.936Z",
+      "text": "Zeka sorusu: Necmi pazar günleri durağa rastgele bir saatte gelip ilk gelen otobüse biniyor. Kadıköy otobüsü de Üsküdar otobüsü de tam 10 dakikada bir geçiyor. Ama Necmi on pazarın dokuzunda Kadıköy'e gidiyor. Otobüsler dakikası dakikasına geliyor. Neden?\n\n#bilmece #zekasorusu #mantık #akıloyunları #istanbul",
+      "externalLink": "https://www.instagram.com/reel/DgF-8TrnFGU/"
+    },
+    {
+      "id": "6b01acb3142c9575191e9cf1",
+      "status": "sent",
+      "dueAt": "2026-11-23T09:30:00.000Z",
+      "sentAt": "2026-11-23T09:32:32.467Z",
+      "text": "Zeka sorusu: Hikmet Bey, Defne ile Necmi'ye 1'den 5'e kadar birer sayı fısıldadı ve \"Sayılarınız ardışık\" dedi. Defne: \"Kimin sayısı büyük, bilmiyorum.\" Necmi: \"Ben de bilmiyorum.\" Defne: \"Şimdi biliyorum!\" Necmi'nin sayısı kaç?\n\n#bilmece #zekasorusu #mantık #akıloyunları #bulmaca",
+      "externalLink": "https://www.instagram.com/reel/DgFEIhBko7T/"
+    },
+    {
+      "id": "6b008bbd861298c9b13fd3af",
+      "status": "sent",
+      "dueAt": "2026-11-22T18:00:00.000Z",
+      "sentAt": "2026-11-22T18:03:15.077Z",
+      "text": "Zeka sorusu: Anahtar 2x2 dolabın dört çekmecesinden birinde ve yerini yalnız Kerem biliyor. Tepside dört bardak var, bazıları ters, bazıları düz; bunları Kerem dizmedi. Kerem tam bir bardağı çevirip gidecek, sonra Necmi tepsiye bakıp doğru çekmeceyi söyleyecek. Önceden anlaşabiliyorlar ama Kerem konuşmuyor. Nasıl?\n\n#bilmece #zekasorusu #mantık #bulmaca #çay",
+      "externalLink": "https://www.instagram.com/reel/DgDZz8wjLJS/"
+    },
+    {
+      "id": "6b047f656dffe25404d1ab08",
+      "status": "sent",
+      "dueAt": "2026-11-25T18:00:00.000Z",
+      "sentAt": "2026-11-25T18:06:49.109Z",
+      "text": "Zeka sorusu: Eski iskelede 5 lamba var, hepsi sönük. Her gelen vapurun kaptanı tam iki lambanın düğmesine basar: yanan lamba söner, sönük lamba yanar. Lâl yılbaşı gecesi beş lambanın hepsinin yanmasını istiyor. Kaç vapur gelmesi gerekir?\n\nCevap kapakta: asla. Peki neden?\n\n#bilmece #zekasorusu #vapur #istanbul #akıloyunları",
+      "externalLink": "https://www.instagram.com/reel/DgLIfMRI2Ad/"
+    },
+    {
+      "id": "6b047f640720ccb673fd0d58",
+      "status": "sent",
+      "dueAt": "2026-11-25T09:30:00.000Z",
+      "sentAt": "2026-11-25T09:31:55.264Z",
+      "text": "Zeka sorusu: Son vapurda 30 yolcu var. Tanışıklık karşılıklıdır: sen onu tanıyorsan o da seni tanır. Kaptan bahse giriyor: \"Bu vapurda, vapurdaki tanıdığının sayısı aynı olan iki yolcu yoktur.\" Simitçi Lâl kimseye sormadan bahsi kazanıyor. Nasıl?\n\nCevap kapakta: kesin var. Peki neden?\n\n#bilmece #zekasorusu #vapur #mantık #akıloyunları",
+      "externalLink": "https://www.instagram.com/reel/DgKNro6NNIq/"
+    },
+    {
+      "id": "6b033731c72676f5e94fff3f",
+      "status": "sent",
+      "dueAt": "2026-11-24T18:00:00.000Z",
+      "sentAt": "2026-11-24T18:09:18.403Z",
+      "text": "Zeka sorusu: Bir yolcu 07.20'de Karaköy'de vapura bindi ve iki kol saatini ayarladı. Saatlerden biri saatte 1 dakika ileri gider, öbürü saatte 1 dakika geri kalır. Kadıköy'de inerken biri 08.21'i, öbürü 08.19'u gösteriyordu. Bir geçiş 20 dakika sürüyor. Vapur kaç kez karşıya geçti?\n\nCevap kapakta: üç kez. Peki neden?\n\n#bilmece #zekasorusu #vapur #istanbul #akıloyunları",
+      "externalLink": "https://www.instagram.com/reel/DgIj50wCXvd/"
+    },
+    {
+      "id": "6b02fcded864a01105cdf499",
+      "status": "sent",
+      "dueAt": "2026-11-24T09:30:00.000Z",
+      "sentAt": "2026-11-24T09:31:47.644Z",
+      "text": "Zeka sorusu: Hikmet Bey muhasebeden bilgi işleme geçti. Kimse yaş almadı, kimse işe girip çıkmadı. Ama iki birimin de yaş ortalaması yükseldi. Bu nasıl olur?\n\n#bilmece #zekasorusu #mantık #ortalama #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgHo1hTiuU-/"
+    },
+    {
+      "id": "6b077670b96dd8d351719a23",
+      "status": "sent",
+      "dueAt": "2026-11-27T18:00:00.000Z",
+      "sentAt": "2026-11-27T18:06:12.366Z",
+      "text": "Zeka sorusu: Necmi renk körü ve iki kalemin aynı olduğunu söylüyor. Defne, hangisinin hangi renk olduğunu söylemeden, kalemlerin farklı olduğunu ona nasıl kanıtlar?\n\n#bilmece #zekasorusu #mantık #renkkörü #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgQSAciBVhD/"
+    },
+    {
+      "id": "6b0775e207071a60673ad410",
+      "status": "sent",
+      "dueAt": "2026-11-26T18:00:00.000Z",
+      "sentAt": "2026-11-26T18:06:10.426Z",
+      "text": "Zeka sorusu: Necmi \"Baklavayı Defne yemiş\" diyor, Defne \"Baklavayı Kerem yedi\" diyor. Biri olayı gözüyle gördü, öbürü dedikoduyu aktarıyor. Baklavayı kim yedi?\n\n#bilmece #zekasorusu #türkçe #dedektif #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgNtKeKzImM/"
+    },
+    {
+      "id": "6b07169ddb153417ca120940",
+      "status": "sent",
+      "dueAt": "2026-11-27T09:30:00.000Z",
+      "sentAt": "2026-11-27T09:31:27.412Z",
+      "text": "Zeka sorusu: Hikmet 1, 2 ya da 3'ü tuttu. Ona tek bir soru sorabilirsin, cevabı yalnızca \"evet\", \"hayır\" ya da \"bilmiyorum\" olabilir. Sayıyı kesin olarak nasıl bulursun?\n\n#bilmece #zekasorusu #mantık #tekSoru #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgPXND9gluh/"
+    },
+    {
+      "id": "6b055ef4d289cd5f34774fec",
+      "status": "sent",
+      "dueAt": "2026-11-26T09:30:00.000Z",
+      "sentAt": "2026-11-26T09:31:24.556Z",
+      "text": "Zeka sorusu: Üç kişi aynı kelimelerle soru sormuş, ama \"mi\"nin yeri farklı. Biri olanı neredeyse tamamen biliyor; yalnızca ne yendiğini bilmiyor. Hangisi?\n\n#bilmece #zekasorusu #türkçe #dilbilgisi #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgMyZIPqK--/"
+    },
+    {
+      "id": "6b09d6d602e606c3af7867fe",
+      "status": "sent",
+      "dueAt": "2026-11-29T18:00:00.000Z",
+      "sentAt": "2026-11-29T18:04:05.295Z",
+      "text": "Zeka sorusu: Necmi kaç torunu olduğunu üç cümleyle söylüyor ve bunlardan yalnızca birinin doğru olduğunu ekliyor: \"En az on torunum var. Torun sayım ondan az. En az bir torunum var.\"\n\nNecmi'nin kaç torunu var?\n\n#bilmece #zekasorusu #mantık #torun #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgVbc2IBGIV/"
+    },
+    {
+      "id": "6b09b1b32137ad18e1dbca52",
+      "status": "sent",
+      "dueAt": "2026-11-29T09:30:00.000Z",
+      "sentAt": "2026-11-29T09:31:52.415Z",
+      "text": "Zeka sorusu: Necmi demiryolu köprüsünün 3/8'ündeyken arkasından tren geliyor; tren henüz köprüye girmemiş. Geri koşsa köprünün girişine, ileri koşsa çıkışına trenle aynı anda varacak. Necmi saatte 10 km koşuyor.\n\nTren saatte kaç km gidiyor?\n\n#bilmece #zekasorusu #mantık #tren #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgUg1VJof7x/"
+    },
+    {
+      "id": "6b0886b2ce64081689e7bd7e",
+      "status": "sent",
+      "dueAt": "2026-11-28T18:00:00.000Z",
+      "sentAt": "2026-11-28T18:05:22.783Z",
+      "text": "Zeka sorusu: Hikmet Bey kasasının şifresini bir kâğıda yazmıştı. Kâğıda çay döküldü, üç rakam da silindi. Okunabilen şu: \"Önce ●'u bul. Sonra ●'ya çevir. En son ●'ın üstünde bırak.\" Kadranda 0'dan 9'a on rakam var; her leke tek bir rakamı örtüyor.\n\nDefne kasayı ilk denemede açtı. Şifre ne?\n\n#bilmece #zekasorusu #türkçe #şifre #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgS2s-9BD3M/"
+    },
+    {
+      "id": "6b08639344b7a2afa8af3100",
+      "status": "sent",
+      "dueAt": "2026-11-28T09:30:00.000Z",
+      "sentAt": "2026-11-28T09:31:18.389Z",
+      "text": "Zeka sorusu: Dört iş arkadaşı maaş ortalamasını öğrenmek istiyor, ama kimse maaşını kimseye söylemeyecek ve kimse başkasının maaşını tahmin edemeyecek. Nasıl yaparlar?\n\n#bilmece #zekasorusu #mantık #maaş #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgR7_KtuSMa/"
+    },
+    {
+      "id": "6b0eee04699de8e30a9fcdbc",
+      "status": "sent",
+      "dueAt": "2026-12-01T20:00:00.000Z",
+      "sentAt": "2026-12-01T20:02:00.889Z",
+      "text": "Zeka sorusu: Dört iş arkadaşı lokantada her seferinde \"Ben ödeyeceğim!\" diye yarım saat hesap kavgası ediyor. Bu sefer Hikmet Bey bir kural koyuyor: herkes başka birinin hesabını ödeyecek, kimse kendi hesabını ödemeyecek, herkes yalnızca kimin hesabını ödeyeceğini bilecek ve kimse kendi hesabını kimin ödediğini bilmeyecek, Hikmet Bey dahil. Masada bir ekmek sepeti, peçeteler, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört boş hesap kılıfı var. Sepetten isim çekip kendini çekenin geri atması işe yaramıyor: son çeken kendini çekerse sepette başka isim kalmıyor.\n\nBunu nasıl yaparlar?\n\n#bilmece #zekasorusu #mantık #hesapkavgası #lokanta",
+      "externalLink": "https://www.instagram.com/reel/DgayiQqvUxm/"
+    },
+    {
+      "id": "6b0dfd65d7825bcd3c61cf0c",
+      "status": "sent",
+      "dueAt": "2026-12-01T18:00:00.000Z",
+      "sentAt": "2026-12-01T18:04:56.587Z",
+      "text": "Zeka sorusu: Üç kişi birer soru yazıp zarfı kendi eliyle kapattı. Necmi zarfları topladı, masaya koydu. En üstteki zarfı alnına dayayıp soruyu söyledi, sonra açıp \"Aynen böyle yazıyor\" dedi. Üç soruyu da bildi.\n\nTek yardımcısı Kerem'di; Kerem yalnızca el kaldırdı, başkalarının ne yazdığını bilmiyordu. Necmi bunu nasıl yaptı?\n\n#bilmece #zekasorusu #mantık #akılokuma #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgalH6_h4FP/"
+    },
+    {
+      "id": "6b0dfd2c72c127ea56f8466a",
+      "status": "sent",
+      "dueAt": "2026-12-01T09:30:00.000Z",
+      "sentAt": "2026-12-01T09:30:53.328Z",
+      "text": "Zeka sorusu: Ofiste dört kişi yılbaşı hediyeleşmesi yapacak; herkes bir kişiye hediye alacak. Geçen yıl biri kendini çekti, dört kez yeniden çektiler. Hikmet Bey bu yıl tek çekiliş istiyor: kimse kendini çekmeyecek, kimse kimin kimi çektiğini bilmeyecek, Hikmet Bey dahil. Masada bir torba, kâğıtlar, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört zarf var.\n\nÇekilişi nasıl yaparlar?\n\n#bilmece #zekasorusu #mantık #yılbaşı #çekiliş",
+      "externalLink": "https://www.instagram.com/reel/DgZqVtYKvbZ/"
+    },
+    {
+      "id": "6b0b270c6deb644351d086bf",
+      "status": "sent",
+      "dueAt": "2026-11-30T18:00:00.000Z",
+      "sentAt": "2026-11-30T18:08:04.203Z",
+      "text": "Zeka sorusu: Akşam yediden sonra derin vadinin üstündeki asma köprüden geçmek yasak. Köy tarafındaki yeni bekçi kimseyi tanımıyor; her üç dakikada bir kulübeden çıkıp köprüye bakıyor, hemen içeri giriyor. Köprüde birini görürse soru sormadan geldiği tarafa geri gönderiyor. Köprüyü yürüyerek geçmek beş dakika sürüyor, koşulamıyor.\n\nNecmi mesire tarafında kaldı. O akşam köye nasıl geçti?\n\n#bilmece #zekasorusu #mantık #köprü #köy",
+      "externalLink": "https://www.instagram.com/reel/DgYAkpzzXqK/"
+    },
+    {
+      "id": "6b0af354c2294c5dfcd72ba7",
+      "status": "sent",
+      "dueAt": "2026-11-30T09:30:00.000Z",
+      "sentAt": "2026-11-30T09:31:16.712Z",
+      "text": "Zeka sorusu: Çay ocağındaki kefeli terazinin kolları eşit değil, ama her dengede aynı yerde duruyor. Defne'nin elinde yalnızca 1 kiloluk tek bir ağırlık ve bir çuval şeker var, başka hiçbir şey yok. Helva tarifi tam 1 kilo şeker istiyor.\n\nDefne tam 1 kilo şekeri nasıl tartar?\n\n#bilmece #zekasorusu #mantık #helva #terazi",
+      "externalLink": "https://www.instagram.com/reel/DgXFljlP-Wo/"
+    },
+    {
+      "id": "6b1057394eac4bd15151a5ea",
+      "status": "sent",
+      "dueAt": "2026-12-03T18:00:00.000Z",
+      "sentAt": "2026-12-03T18:06:35.359Z",
+      "text": "Zeka sorusu: Depo sorumlusu Sinan, Hikmet Bey'in masasına iki izin kâğıdı koydu; ikisinin altında da Hikmet Bey'in tükenmez kalemle atılmış imzası var. Hikmet Bey ikincisini hatırlamıyor. Defne inceledi: ikinci kâğıtta tarih başka kalemle yazılmış, ama tarihleri hep sekreter yazıyor. Kâğıt aynı, kaşe yerinde. İki kâğıdı üst üste koyup cama tuttu: imzalar çizgisi çizgisine, kıvrımı kıvrımına aynı. Sinan: \"Gördünüz mü, ikisi de sizin.\" Defne: \"Biri sahte.\"\n\nDefne neden emin?\n\n#bilmece #zekasorusu #mantık #imza #dedektif",
+      "externalLink": "https://www.instagram.com/reel/Dgfu5aZgSed/"
+    },
+    {
+      "id": "6b0f09dabeceb189cf7ec5ff",
+      "status": "sent",
+      "dueAt": "2026-12-03T09:30:00.000Z",
+      "sentAt": "2026-12-03T09:32:01.644Z",
+      "text": "Zeka sorusu: Bayram sonrası ofiste Necmi bayram fotoğrafını gösteriyor; yanında kendi yaşında bir adam var, Rıza. Necmi: \"Bu Rıza; benim hem amcam hem dayım. Benden bir yaş da küçük.\" Amca babanın kardeşi, dayı annenin kardeşidir. Rıza'nın Necmi'nin babasıyla da annesiyle de kan bağı var. Necmi'nin annesiyle babası arasında ise kan bağı yok. Süt kardeşlik ya da evlatlık söz konusu değil.\n\nRıza, Necmi'nin hem amcası hem dayısı nasıl olabilir?\n\n#bilmece #zekasorusu #mantık #akrabalık #bayram",
+      "externalLink": "https://www.instagram.com/reel/Dge0BMShgmE/"
+    },
+    {
+      "id": "6b0f09a189c8f313a5257608",
+      "status": "sent",
+      "dueAt": "2026-12-02T09:30:00.000Z",
+      "sentAt": "2026-12-02T09:32:12.933Z",
+      "text": "Zeka sorusu: Necmi, Hikmet Bey'e dönüp \"Siz bana tek kelime etmedikçe ben de size tek kelime etmem!\" dedi. Hikmet Bey de hemen ona dönüp \"Ben de sen bana tek kelime etmedikçe sana tek kelime etmem!\" dedi. İkisi de sözünü harfiyen tutar.\n\nİçlerinden biri şu an ötekiyle konuşabilir. Hangisi?\n\n#bilmece #zekasorusu #mantık #küs #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgcPTIEJRzf/"
+    },
+    {
+      "id": "6b0dc8ec1a7dc710c3ec6de3",
+      "status": "sent",
+      "dueAt": "2026-12-02T18:00:00.000Z",
+      "sentAt": "2026-12-02T18:07:26.382Z",
+      "text": "Zeka sorusu: Doktor, Hikmet Bey'e günde yalnız yarım bardak çay izin verdi: ağzına kadar dolu bir çay bardağının tam yarısı, bir damla eksik olmasın. Çay ocağında bir demlik ve tepside altı ince belli bardaklık bir takım var; ölçü kabı, terazi, cetvel, kaşık yok.\n\nHikmet Bey'e tam yarım bardak çayı nasıl koyarsın?\n\n#bilmece #zekasorusu #mantık #çay #ofis",
+      "externalLink": "https://www.instagram.com/reel/DgdKKFCuqgT/"
+    },
+    {
+      "id": "6b11b9d5f0936f6ae694dfd6",
+      "status": "sent",
+      "dueAt": "2026-12-05T18:00:00.000Z",
+      "sentAt": "2026-12-05T18:08:19.761Z",
+      "text": "Zeka sorusu: Ofisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek.\n\nSaati kim onardı?\n\n#bilmece #zekasorusu #mantık #saat #dedektif",
+      "externalLink": "https://www.instagram.com/reel/Dgk4ejThjY3/"
+    },
+    {
+      "id": "6b1062e131ffad8380fb2be4",
+      "status": "sent",
+      "dueAt": "2026-12-05T09:30:00.000Z",
+      "sentAt": "2026-12-05T09:32:07.865Z",
+      "text": "Zeka sorusu: Ofisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek.\n\nSaati kim onardı?\n\n#bilmece #zekasorusu #mantık #saat #dedektif",
+      "externalLink": "https://www.instagram.com/reel/Dgj9mYEBY7m/"
+    },
+    {
+      "id": "6b105ed5d500e15f13646957",
+      "status": "sent",
+      "dueAt": "2026-12-04T18:00:00.000Z",
+      "sentAt": "2026-12-04T18:07:28.383Z",
+      "text": "Zeka sorusu: Hikmet Bey'in oğlu Emre, geçen ay tanıştığı Zeynep'i ilk kez eve getirdi; annesine hiçbir şey anlatmamıştı. Nermin Hanım kahveleri sordu. Hikmet Bey \"sade\", Emre \"orta\" dedi; Zeynep çekindi: \"Fark etmez efendim.\" Hikmet Bey güldü: \"Hanım misafire hep orta yapar.\" Nermin Hanım dört kahveyle döndü: Hikmet Bey'e sade, Emre'ye orta, Zeynep'e çok şekerli. Zeynep ilk yudumda durdu, Nermin Hanım'a baktı; ikisi de gülümsedi.\n\nHikmet Bey neyi anladı?\n\n#bilmece #zekasorusu #mantık #türkkahvesi #aile",
+      "externalLink": "https://www.instagram.com/reel/DgiTsv9ycIj/"
+    },
+    {
+      "id": "6b1057904eac4bd15151d136",
+      "status": "sent",
+      "dueAt": "2026-12-04T09:30:00.000Z",
+      "sentAt": "2026-12-04T09:31:13.885Z",
+      "text": "Zeka sorusu: Usta Fikret, Hikmet Bey'in mutfağını yenilemeye başlarken bir kâğıda kendi eliyle \"İşi altı ay içinde teslim edeceğim\" yazıp imzaladı; kâğıt mutfak duvarına asıldı. İş hâlâ bitmedi. Hikmet Bey: \"Süren doldu!\" Fikret kâğıdı gösterdi: tarih 15.07.2026. \"Temmuzda yazdım, daha vaktim var.\" Hikmet Bey: \"Sen bunu kışın yazdın.\" Kâğıtta kazıntı, silinti yok. Defne tarihe yakından baktı: yılın son rakamı önce 5 yazılmış, sonra üstünden geçilip 6 yapılmış. Defne: \"Hikmet Bey haklı.\"\n\nDefne, kâğıdın temmuzda yazılmadığını nereden anladı?\n\n#bilmece #zekasorusu #mantık #tadilat #usta",
+      "externalLink": "https://www.instagram.com/reel/DghYxMbCss3/"
+    },
+    {
+      "id": "6b155859917a597febc0502a",
+      "status": "sent",
+      "dueAt": "2026-12-06T12:53:00.000Z",
+      "sentAt": "2026-12-06T12:54:00.837Z",
+      "text": "Zeka sorusu: Hikmet dede torunları Ada ve Efe'yle bahçede \"Heykel\" oynuyor: duvara dönüyor, \"Bir, iki, üç!\" diyor, arkasını dönüyor; kımıldarken yakalanan başa dönüyor. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı.\n\nDede okul çıkışı neden hep kazanıyor?\n\n#bilmece #zekasorusu #hikaye #dede #cocukoyunlari",
+      "externalLink": "https://www.instagram.com/reel/Dgm5hQOAmNz/"
+    },
+    {
+      "id": "6b149f608f3fff7d729ceba0",
+      "status": "scheduled",
+      "dueAt": "2026-12-07T18:00:00.000Z",
+      "sentAt": null,
+      "text": "Zeka sorusu: Hikmet Bey'in dedesinden kalan vazo sabah kırık bulundu. Gece binada yalnız dört kişi vardı: İsmet, Gülten Abla, Rıfat ve Cemal. İsmet: \"Vazoyu kıran ben değilim.\" Gülten Abla: \"Rıfat kırdı; gece onu gördüm.\" Cemal: \"Hayır, kıran Gülten Abla'nın kendisi.\" Rıfat: \"Gülten Abla koca bir yalancı!\" Hikmet Bey: \"Dördünden yalnız biri doğru söylüyor.\"\n\nVazoyu kim kırdı?\n\n#bilmece #zekasorusu #mantık #vazo #dedektif",
+      "externalLink": null
+    },
+    {
+      "id": "6b149f5c1c202fc1dc347d54",
+      "status": "sent",
+      "dueAt": "2026-12-06T09:30:00.000Z",
+      "sentAt": "2026-12-06T09:31:25.597Z",
+      "text": "Zeka sorusu: Hikmet Bey sabah masasına oğlunun düğün davetiyelerini koydu; hepsi aynı krem zarfta, üstleri henüz yazılmamış. Necmi girdi, kapıyı kapattı: \"Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz.\" Dilekçenin zarfı da davetiyelerle aynı krem zarftı; davetiye zarflarını kırtasiyeden Necmi almıştı. Necmi utandı, zarfı destenin ortasına sıkıştırıp çıktı. Bunu Hikmet Bey'den başka gören olmadı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı İsmet, Defne ve Necmi girip çıktı. Hikmet Bey döndüğünde zarfların hepsi kapalıydı. Tek tek açtı: hepsi davetiye, dilekçe yok. Hikmet Bey: \"Biri Necmi'nin gitmesini istemiyor.\"\n\nDilekçeyi kim aldı?\n\n#bilmece #zekasorusu #mantık #dilekçe #dedektif",
+      "externalLink": "https://www.instagram.com/reel/DgmiTf9RIPF/"
+    },
+    {
+      "id": "6b15a79d53f3e69d92dbfc53",
+      "status": "scheduled",
+      "dueAt": "2026-12-08T18:00:00.000Z",
+      "sentAt": null,
+      "text": "Zeka sorusu: Ofisin yılbaşı oyunu \"Aşk Mahkemesi\"nin provası yapılıyor. Hâkim Hikmet Bey; sanıklar Ferhat rolünde Necmi, Mecnun rolünde Sinan, Kerem rolünde İsmet. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim Hikmet Bey: \"Üç sanıktan yalnız biri yalan söylüyor.\"\n\nAralarında âşık olan var mı; varsa kim ya da kimler?\n\n#bilmece #zekasorusu #mantık #aşk #bulmaca",
+      "externalLink": null
+    }
+  ],
+  "limits": "Bufferdan gönderilmiş görünmesi Instagramda bugün hâlâ görünür olduğu anlamına gelmez; kullanıcı elle silmiş olabilir. Bufferdışı doğrudan Instagram gönderileri bu sorguda yoktur."
+}

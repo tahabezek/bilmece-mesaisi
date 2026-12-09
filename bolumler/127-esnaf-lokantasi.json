@@ -1,0 +1,147 @@
+{
+ "id": "127-esnaf-lokantasi",
+ "num": 127,
+ "sira": 100,
+ "bpm": 120,
+ "slug": "esnaf-lokantasi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#lokanta",
+  "#bulmaca"
+ ],
+ "card": [
+  "Biri çorbayı, biri yemeği duydu.",
+  "Hikmet Bey ne ısmarladı?"
+ ],
+ "caption": "Zeka sorusu: Öğle arası, esnaf lokantası. Duvardaki tahtada altı menü var: mercimek + köfte, mercimek + kuru fasulye, ezogelin + tavuk, ezogelin + kuru fasulye, yayla + köfte, yayla + kuru fasulye. Hikmet Bey bunlardan birini ısmarladı. Gürültüde Necmi yalnız çorbayı, Defne yalnız yemeği duydu. İkisi de menü listesini ve öbürünün hangi yarıyı duyduğunu biliyor. Defne: \"Hangi menü olduğunu bilmiyorum.\" Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\" İkisi de doğru söylüyor ve doğru mantık yürütüyor.\n\nHikmet Bey hangi menüyü ısmarladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "+0%",
+    "text": "Bu tahtadaki altı menüden birini ısmarladım."
+   },
+   {
+    "id": "h1b",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+0%",
+    "text": "Garson çorbayı kazana, yemeği ocağa seslendi."
+   },
+   {
+    "id": "h2a",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+0%",
+    "text": "Gürültüde Necmi yalnız çorbayı duydu."
+   },
+   {
+    "id": "h2b",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+0%",
+    "text": "Defne de yalnız yemeği duydu."
+   },
+   {
+    "id": "h3a",
+    "who": "hikmet",
+    "gap": 0.5,
+    "rate": "+0%",
+    "text": "İkisi de menüleri ve öbürünün hangi yarıyı duyduğunu biliyor."
+   },
+   {
+    "id": "h3b",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "+0%",
+    "text": "İkisi de doğru söyler ve doğru düşünür."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.6,
+    "text": "Hangi menü olduğunu bilmiyorum."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Ben de bilmiyordum, şimdi biliyorum."
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.7,
+    "rate": "+0%",
+    "text": "Sizce ben ne ısmarladım?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Ezogelin duymuş olmalı."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Ezogelin ve kuru fasulye."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu öğle arasında arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h4>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "ezogelin ve kuru fasulye",
+  "ezogelin kuru fasulye",
+  "ezogelin ile kuru fasulye",
+  "kuru fasulyeli ezogelin",
+  "tavuk değil",
+  "tavuk olamaz",
+  "tavuk düşer",
+  "ezogelin duydu",
+  "ezogelin duymuş",
+  "tek ezogelin",
+  "tavuk bir kez"
+ ],
+ "cevapsiz": {
+  "kesim": 35.28,
+  "kart": 42.208,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "2209938c",
+  "tarih": "2026-12-06",
+  "not": "Koordinatör göz denetimi 6 Ara: tahta tam, satır vurgusu yok, garson sözü duyulmuyor; kadraj düzeltildi (yüz ≥120 px). İkinci göz puanları 3–6, en kötü iki bulgu düzeltildi; açılış hareketi zayıf."
+ }
+}

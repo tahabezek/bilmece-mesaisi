@@ -1,0 +1,12 @@
+{
+  "selected": 40,
+  "checks": [
+    "Varsayılan güncel seçki, cevapları kapalı ve kayıt düğmeleri etkin yüklendi.",
+    "Mantık türü, tüm seri ve arama filtreleri çalışıyor; eski Dilekçe elendi olarak işaretli.",
+    "Rapor284metni gösteriyor; eleme ve kimlik araması doğru.",
+    "390pxmobil görünümde yatay taşma yok; filtreler kapalı, kartlar okunabilir.",
+    "Test notu kilit altında yalnız kendi kimliğinden temizlendi; önceki kararlar değişmedi."
+  ],
+  "browserErrors": [],
+  "saveCheck": "Yeni kimlik API tarafından kabul edildi; karar ve not sayfa yenilemesinden sonra okundu."
+}

@@ -1,0 +1,109 @@
+{
+  "T01": {
+    "secki": "onerilen",
+    "sira": 1,
+    "tur": "mantik",
+    "not": "Bu turun önce bakılacak modeli. Basit iki tersleme, gizli ara kesim ve sonradan gelen tek kimlik bilgisiyle geliştirildi. Hem sıranın ne kadarının korunduğu hem tek açılışın neyi değiştirdiği düşünülüyor. Genel dairesel sıra ilkesi yeni değil; kurgu ve bilgi akışı burada kuruldu."
+  },
+  "T03": {
+    "secki": "onerilen",
+    "sira": 2,
+    "tur": "hikaye",
+    "not": "Girişte giyene, çıkışta sahibine göre iki doğru eşleştirme; yanlış şemsiyeler bu iki ilişkinin karışmasından doğuyor. Revizyonda kendi şemsiyelerini getirdikleri açık, hazır ödünç palto ipucu çıkarıldı. Orta zorlukta kendi kurgu."
+  },
+  "Q02": {
+    "secki": "onerilen",
+    "sira": 3,
+    "tur": "mantik",
+    "not": "Hiçbir gerçek ağırlığı bilmeden yönü bilinen müdahaleyle iki iddiayı karşılaştırma. Doğruluk sertifikası vermiyor; bağdaşmayan iki cevabı yakalama planı. Q01 ile genel sınama ailesi ortak olduğundan ikisi ayrı büyük yenilik gibi sunulmuyor."
+  },
+  "P04": {
+    "secki": "onerilen",
+    "sira": 4,
+    "tur": "hikaye",
+    "not": "Okulun ücretsiz onarımını sağlama yükü ile rakibin herkese açık kampanyası bu tur için birleştirildi. Kendi zamanı için yarar sağlamak, rakibin kesin kaybetmesini gerektirmiyor. Revizyonda işi mutlaka bizzat yapma sözü belirsizliği giderildi; orta zorlukta çıkar öyküsü."
+  },
+  "P01": {
+    "secki": "gelistir",
+    "sira": 20,
+    "tur": "mantik",
+    "not": "Tam ve doğal işlem sırası modeli; revizyonda kitaplık işaretlemeden sonra çıkarılıp öyle deliniyor. Ustalık deneyimi olan için hızlı çözülmesi nedeniyle yeni güçlü önerilerin arkasında tutuldu."
+  },
+  "P02": {
+    "secki": "gelistir",
+    "sira": 21,
+    "tur": "durum",
+    "not": "Karşılıklı kaynak bekleme mümkün açıklama, fakat kendi perde işini araya bırakmamak ile ütüyü ödünç vermemek aynı koşul değil. Daha doğal bir davranış düzeni gerektiriyor."
+  },
+  "Q01": {
+    "secki": "gelistir",
+    "sira": 22,
+    "tur": "mantik",
+    "not": "Bütün doğru cevapları bilmeden tekrar eden işaretlerin tutarlılığını sınama. Temiz fakat kolay; Q02 ile aynı ana sınama temasına yığılmamak için yedek tutuldu."
+  },
+  "Q05": {
+    "secki": "gelistir",
+    "sira": 23,
+    "tur": "durum",
+    "not": "İki taslağı sabitleyip yerel karşı örnek isteme yardımcı denetim sağlar; bütün hataları bulma veya tarafların kusursuz teşviki garantisi yok. Bilmece gerilimi artırılmalı."
+  },
+  "T05": {
+    "secki": "gelistir",
+    "sira": 24,
+    "tur": "mantik",
+    "not": "Yüzey temasına göre iş bölme modeli; gerçek temizliğin akma/bulaşma ayrıntıları ayrıca sınanmalı. P01 ile genel alt-aşama ailesi yakın; iki öykü farklı büyük buluş diye sayılmıyor."
+  },
+  "T06": {
+    "secki": "gelistir",
+    "sira": 25,
+    "tur": "hikaye",
+    "not": "Ayrı anlarda doğru görünen kaynaklar, aynı anda yeterli kaynak bulunduğunu kanıtlamaz. Tekil sandalye ve fotoğraf zamanları ilişkisi çalışıyor; mevcut açık anlatım yerine görsel ipucu kurulursa daha etkili olabilir. Kesin dolandırıcı teşhisi yapılmıyor."
+  },
+  "P03": {
+    "secki": "elenen",
+    "sira": 90,
+    "tur": "durum",
+    "not": "Açıklaması mümkün fakat kapanan kapı, dolu eller ve kapı dibindeki tabure cevabı çok doğrudan gösteriyor. İkinci işlev tek başına yeterli düşünme payı bırakmadı."
+  },
+  "P05": {
+    "secki": "elenen",
+    "sira": 91,
+    "tur": "durum",
+    "not": "Temel karşılıklı bakış farkı; doğru açıklama yaratıcı ikinci adım üretmiyor. Yeni isimler bu sadeliği gidermiyor."
+  },
+  "P06": {
+    "secki": "elenen",
+    "sira": 92,
+    "tur": "durum",
+    "not": "Siparişin oturma hakkı sağlaması sıradan gündelik amaç; soruda cevap yönü çok açık. Güçlü bilmece etiketi verilmedi."
+  },
+  "Q03": {
+    "secki": "elenen",
+    "sira": 93,
+    "tur": "mantik",
+    "not": "Tek kartın itiraz-var biti çalışır; anonimlik için yönetmenin ses/zaman gibi yan kanalları da öğrenmemesi gerekir. Bu sınır verilmemiş ve malzeme cevabı zaten çok yaklaştırıyor. Mantık/mahremiyet açıklığı giderilmeden seçilmedi."
+  },
+  "Q04": {
+    "secki": "elenen",
+    "sira": 94,
+    "tur": "mantik",
+    "not": "Öteki dükkânın şapkalarının gelen tezgâha sığacağı verilmemiş; referans plan kapasite ek kabulü istiyor. Bu tamamlansa bile geçici sandık yüzeyi çok kolay kalıyor."
+  },
+  "T02": {
+    "secki": "elenen",
+    "sira": 95,
+    "tur": "hikaye",
+    "not": "Girişte boş bakılan kutuya sonra eşya konması bu biçimde yeterli gizem üretmiyor. İşlev/scope farkı doğru olsa da kutu ve içine sığan figür cevabı doğrudan veriyor."
+  },
+  "T04": {
+    "secki": "elenen",
+    "sira": 96,
+    "tur": "hikaye",
+    "koken": "Bağımsız türetilen taslak; karşılaştırmada eski edebî planla belirgin benzerlik bulundu.",
+    "kaynaklar": [
+      "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_7/A_Scandal_in_Bohemia"
+    ],
+    "kaynakNotu": "Üretici kaynak kullanmadan bu modeli kurduğunu belirtti. Sonraki karşılaştırmada A. Conan Doyle, A Scandal in Bohemia (1891) birincil metni okundu: sahte yangınla kişinin değerli fotoğrafı korumaya yönelmesi, gizli yeri gözlemlemeyi sağlar. Tek sandıklık araç farklı bir kısıt eklese de aynı koruma tepkisini kullanıyor. Bu yüzden kendi kurguların önerilenlerine alınmadı; bağımsız yeniden buluş, dünya çapında yeni fikir demek değildir.",
+    "not": "Sahte tehlike yaratıp kişinin değer verdiğini korumasını izleme çekirdeği Holmes öyküsüyle fazla yakın. Bu turda uyarlama gibi hissedilecek sonucu öneriye taşımadım."
+  }
+}

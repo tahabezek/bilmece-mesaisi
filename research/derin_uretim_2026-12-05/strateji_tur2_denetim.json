@@ -1,0 +1,90 @@
+[
+  {
+    "id": "S16",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Stok ile yeniden üretme kapasitesini ayıran, davranışındaki tersliği doğal bir çıkarla çözen tutarlı öykü. Ücretli toplama ayrıntısı cevabı erişilebilir kılıyor; en zor bilmece olarak değil, kısa ve temiz bir düşünme öyküsü olarak öneriyorum. Tyndale finansman anlatısının tarihsel aktarım olduğu açıkça belirtilmiş; Waymark'taki 1848 girişinde de anlatı Foxe ve Hall üzerinden naklediliyor, doğrudan çağdaş hesap kaydı olarak sunulmuyor.",
+    "objections": [
+      "Satışın mutlaka daha fazla nüsha bastıracağı sorudan zorunlu çıkmaz; bedel, maliyet ve yeniden baskı imkânı bilinmiyor. Sorunun açıklama isteyen açık biçimi, bu koşulların mümkün olduğu yoruma izin veriyor.",
+      "Satın alıyor sözcüğü ve metni düzeltmeye başlaması çözümün önemli bölümünü zaten veriyor; güçlük puanı 3 iddialı olabilir.",
+      "Waymark metni modern dil temizliği yapıldığını bildiriyor. Tarihsel alıntı ya da kesin yaşanmışlık iddiası için bu aktarımın orijinal baskısı ayrıca kullanılmalı."
+    ],
+    "proposedFix": "Cevaptaki 'daha çok ve düzeltilmiş nüsha basabilecek' yerine 'bu toplu satıştan gelen parayı düzeltilmiş yeni baskıya ayırmayı planlıyor olabilir' denebilir. Böylece açık sorunun cevabı sonradan bir garantiye dönüşmez. Kaynak etiketi 'tarihsel anlatıdan esinli kurgu' olarak kalsın.",
+    "score": 3,
+    "reasoningValid": true
+  },
+  {
+    "id": "S17",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "İtirafın hangi suçlamanın karşısında savunma olabileceğini fark ettiren güçlü ve insani bir terslik. Kral/mahkûm öz göndermesinin kelime değişimi değil: maddi eserin sahte oluşu daha ağır suçlamanın gerekli koşuluna saldırıyor. Winterthur'un Van Meegeren anlatısı bu çıkar çatışmasını destekliyor; kurgu kesin ceza ve mahkeme salonunda resim yapma iddialarını taşımayarak kaynak sınırlarını makul koruyor.",
+    "objections": [
+      "Gözetim altında benzer bir eser yapabilmesi, tartışılan eski tabloyu da kendisinin yaptığını tek başına kanıtlamaz. Bu teklif becerisini gösterir ve savunmasını destekler; belirli eserin aidiyeti için başka inceleme gerekebilir.",
+      "Her savaş sonrası hukuk düzeninde sahtecilik daha hafif sayılır sonucu yok. Açık kurguya olası bir suçlama düzeni kurulduğu için cevap geçerli; gerçek davanın hukukunu genelleştirmemeli.",
+      "Güçlü olayın bilmeceye uyarlanmasıdır; yeni icat diye etiketlenirse yanıltıcı olur."
+    ],
+    "proposedFix": "Cevapta mevcut 'eserin sahte olduğunu kanıtlarsa' koşullu dili koru. Açıklamaya yalnız 'Yeni resim yapmak tek başına eski tablonun sahte olduğunu kanıtlamaz; bu gösteri savunmasını inandırıcı kılmak içindir' cümlesi eklenebilir. Soruya doğrudan 'daha ağır suçlama' ipucunu ekleyerek çözümü verme.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "S18",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Sınırlı yetki ve erişilemezlik, taviz vermemeyi inandırıcı kılan mantıklı bir bağlanma mekanizması. Ancak mevcut soruda çözüm neredeyse uygulama ayrıntılarının düz açıklaması; öykü güçlü bir keşif veya ikinci katman üretmiyor. Ana seçkiye zorla sokmama yönündeki öz değerlendirme isabetli. Nobel kaynağının PDF'si bu tur araçla açılamadığı için belge içindeki belirli temsilci örneğini bağımsız doğruladığımı iddia etmiyorum; genel mekanizma kendi başına tutarlı.",
+    "objections": [
+      "'Neden pazarlık gücünü bilerek zayıflatıyor?' sorusu açıklanması gereken yanlış bir önkabule dayanıyor; yetkisini daraltıyor ama pazarlık gücünü zorunlu olarak zayıflatmıyor.",
+      "Deneyimsizlik çözüm için gereksiz ve dikkat çekici bir süs; deneyimli, sınırlı yetkili bir temsilci de aynı işi görür.",
+      "Mal sahibi görüşmeyi erteleyebilir, yeni kiracı bulabilir veya teklifi reddedebilir. Cevap bunu garantiye çevirmediği için mantık hatası yok.",
+      "Kaynağın bibliyografik varlığı doğrulanabiliyor; PDF metninin özel ayrıntısı bu denetimde erişim nedeniyle kontrol edilemedi."
+    ],
+    "proposedFix": "Son soruyu 'Neden kendi adına taviz verebilecek kişiyi görüşmeden uzak tutuyor?' diye tarafsızlaştır. Fakat bu değişiklik birden fazla hamleyi keşfettiren yeni bir gerilim yaratmadığından, mevcut halinde yedek veya strateji açıklaması olarak tut. Kaynakta sınırlı yetkili temsilci pasajı erişilebilir kopyadan sayfa numarasıyla doğrulansın.",
+    "score": 2,
+    "reasoningValid": true
+  },
+  {
+    "id": "S19",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Alıcının bağımsız doğrulama hamlesinin de önceden hazırlanmış olabileceğini fark ettiren güçlü bir öykü. Bağış, arşiv erişimi ve katalogdaki eski görüntüler tek neden zincirinde birleşiyor. Archivaria 63'teki Carter incelemesi s.80–81, bağış/erişim ile arşive sahte belge ve görüntü koyma, katalogları kopyalarıyla değiştirme hareketlerini açıkça anlatıyor; kurgu bu mekanizmaya sadık. H01 ve H06 ile geniş kanıt-güven teması ortak olsa da aynı çözümün ad değiştirmesi değil.",
+    "objections": [
+      "Bağışçının gerçekten kayıp eserler bulan dürüst bir araştırmacı olması da mümkün. 'Olabilir' sorusu sayesinde bu eksik şart değil; suçluluk kanıtı olarak sunulursa hataya dönüşür.",
+      "Arşive erişmek kayıt değiştirme yetkisi demek değildir. Cevaptaki yerleştirme, normal bir kurumsal işlem değil gizlice yapılmış sahtecilik olarak anlaşılmalı.",
+      "Archivaria araştırması kendi tarihsel anlatısının önemli bölümünün haberler ve mesleki raporlardan geldiğini açıklar; doğrudan suç dosyasının tümü incelendi denmemeli.",
+      "Başlık 'geçmişini yapan' sahte provenans yönünü bir miktar önceden açıyor."
+    ],
+    "proposedFix": "Mantıksal onarım gerekmiyor. Başlığı daha az cevap veren 'Plaket istemeyen bağışçı' gibi bir başlıkla değiştirilebilir. Cevapta 'gizlice sahte sayfalar/fotoğraflar yerleştirmiş veya katalogları değiştirmiş olabilir' denerek gerçek hareket berraklaştırılabilir; kaynaklı kurgu ve çoklu açıklama etiketi korunsun.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "S20",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Güncel soru yalnız doğrudan kopya olmadan aynı sonucun doğabileceği tutarlı bir yol istiyor ve referans cevap bunu sağlıyor. Haritanın yalnız dünyayı kaydetmeyip ad verme davranışını etkileyebilmesi temiz bir ikinci bakış. H01'le sahte ayırt edici kayıt kullanma hamlesi akraba; burada asıl keşif kaydın dünyayı değiştirerek doğru hale gelmesi. Colchester'ın 2014 bülteninin popüler Agloe dükkân öyküsünü sorguladığı kaynak notuna dürüstçe taşınmış.",
+    "objections": [
+      "Gerçek bir hanın varlığı rakibin hiç kopya çekmediğini kanıtlamaz. Mevcut soru bu kesinliği istemediği için önceki sorun düzelmiş.",
+      "Han sahibinin ilk haritadan etkilenmesi soruda verilmemiş yeni bir olasılık; açık açıklama sorusunda kabul edilir ama zorunlu çözüm ya da tek tarihsel gerçek diye sunulamaz.",
+      "Agloe adı ve dükkân hikâyesinin popüler versiyonu tartışmalı. Soru gerçek olayın belgesel anlatımı gibi etiketlenirse kaynak sadakati bozulur.",
+      "'İşletme sahibi bu tartışmaya karışmak istemiyor' ayrıntısı ne temel açıklamanın gereği ne masumiyet kanıtı; yalnız başka tanıklıkla hemen çözülmesini engelleyen bir sahne ayrıntısı."
+    ],
+    "proposedFix": "Esas metin kullanılabilir. Kaynak bölümünde 'Agloe hakkındaki tartışmalı popüler anlatıdan esinli kurgu' ifadesini görünür tut. İsterse işletme sahibinin tartışmadan uzak kalma cümlesi kısaltılabilir; cevabı tüm kişilerin haklılığını kanıtlayan kesin sonuca çevirmeyin.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "S21",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Perdenin gizlediği bilginin yan kanaldan sızabileceğini gösteren doğal ve doğru kısa öykü. Goldin–Rouse'un American Economic Review makalesinin 19. dipnotu ayakkabı çıkarma ve görevlinin telafi edici adımlarını açıkça anlatıyor; kaynak sadakati bu tur bağımsız doğrulandı. Ancak verilen hareketler açıklamayı fazla daraltıyor; ana seçkinin en düşündürücü parçalarıyla aynı seviyede değil.",
+    "objections": [
+      "Ayak sesleri kimlik veya cinsiyet hakkında kesin teşhis sağlamaz; mevcut cevabın 'ipucu verebilir' sınırı doğru ve korunmalı.",
+      "Görevli ayak sesinin her adayı aynı ölçüde anonimleştireceği garanti değil. Amaç bazı ayırt edici ipuçlarını azaltmak olarak anlatılmalı.",
+      "Ayakkabı çıkarma, perde ve paralel yürüyüş bir araya gelince yanıt neredeyse tek adımda geliyor. Kullanıcının yüksek çıtası bakımından geliştime/yedek kararı daha dürüst.",
+      "Bir alternatifte 'görevlinin bilerek ayak sesi üretmesi' verilmiş sayılıyor; soru yalnız ayakkabılı yürüdüğünü söylüyor. Alternatifler değerlendirilirken sonradan verilen amaç öncül yerine konmamalı."
+    ],
+    "proposedFix": "Kaynaklı kısa düşünme öyküsü veya yedek olarak sakla. Cevabı 'topuk sesi kadının kimliği/cinsiyetiyle ilgili bir ipucu verebilir; görevlinin daha az ayırt edici sesi bunu maskelemek içindir' sınırında tut. Başlık, görevlinin erkek olduğu soru metninde belirtilmediğinden 'Keman çalmayan görevli' olarak sadeleştirilebilir.",
+    "score": 3,
+    "reasoningValid": true
+  }
+]

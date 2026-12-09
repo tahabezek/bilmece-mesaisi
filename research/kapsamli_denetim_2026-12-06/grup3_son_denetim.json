@@ -1,0 +1,2539 @@
+[
+  {
+    "id": "B-002",
+    "questionHash": "f80f88d50a7ad691fe524f6292a5442fef44ce7f0a4ce12b42caa19e69fa5922",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "İŞKUR / iş ve işçi bulma kurumu.",
+    "reasoning": "İş arayanın işi yoktur; işsizlere hizmet veren kurumun girişinde sözcüğün istihdam anlamıyla çelişir. Diyalogdaki iş arayan kişi bunu destekler.",
+    "evidence": [
+      "Açıklamadaki soru:\n\"İşi olmayan giremez\" tabelasını kapısına asamayacak tek kurum hangisi?",
+      "defne: Buldum! İŞKUR!\ndefne: Oraya gelen herkesin işi yok. Tabelayı asarsa kimse giremez!\nhikmet: Cumartesi ben gelirim o zaman…"
+    ],
+    "hiddenAssumptions": [
+      "İşi olmayan ifadesi ziyaret amacı olmayan da demektir; tabelayı hukuken ya da fiziksel olarak asamayan tek kurum olduğu çıkmaz."
+    ],
+    "counterexample": "İşi olan bir işveren veya iş değiştirmek isteyen çalışan da İŞKURa gidebilir.",
+    "validAlternatives": [
+      "İşsizlere hizmet veren başka kurumlar"
+    ],
+    "questionEdit": "Tek kurum/asamaz yerine tabelanın hangi kurumda iş sözcüğünün iki anlamıyla komik bir çelişki yaratacağını sor.",
+    "answerEdit": "İŞKUR işsizlere de hizmet verir; oraya gelen herkes işsiz değildir. Tabela hukuken/fiziken yasak değil, kelime oyunudur.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Teklik ve asamama mecazidir."
+  },
+  {
+    "id": "B-004",
+    "questionHash": "c03acd62af4d6611398fa0d233e3e9e50ee168059ea2b8a6a917d42ed32f9fd6",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "3 lira.",
+    "reasoning": "Net nakit değişimi -5+6-7+8-9+10=3. Üç alış satış çiftinin her biri bir lira kazandırır.",
+    "evidence": [
+      "Açıklamadaki soru:\nÇantayı 5'e aldı 6'ya sattı, 7'ye geri aldı 8'e sattı, 9'a aldı 10'a sattı. Başta cebindekine göre şimdi kaç lira fazlası var?",
+      "defne: Buldum! Üç lira!\ndefne: Eksi beş, artı altı: bir.\ndefne: Eksi yedi, artı sekiz: bir daha.\ndefne: Eksi dokuz, artı on: üç!\nhikmet: Ben kendi bilmecemi de mi bilemedim?"
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Diyalogdaki 1 sonucu yanlış öneridir."
+  },
+  {
+    "id": "B-006",
+    "questionHash": "667f788bfbe46ec05f5c8a7c3ad378542c26128479267051e57ff474415851ff",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "34.",
+    "reasoning": "Boşluksuz harf sayısı ikiyle çarpılır: AliEr 5→10, AyşeAk 6→12, MustafaKaya 11→22. Hikmet 6, Kalaycıoğlu 11; toplam17→34.",
+    "evidence": [
+      "Açıklamadaki soru:\nAli Er 10, Ayşe Ak 12, Mustafa Kaya 22 yaşında. Hikmet Kalaycıoğlu kaç yaşında?",
+      "defne: Buldum! Otuz dört!\ndefne: Yaş, ismin harf sayısının iki katı. Hikmet Kalaycıoğlu on yedi harf: otuz dört!\nhikmet: Otuz dört mü? Bu bilmeceyi kaybetmek bile güzelmiş."
+    ],
+    "hiddenAssumptions": [
+      "Sonlu örnekler tek matematiksel kural belirlemez; bu en basit ve harf ipucuyla desteklenen örüntüdür."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Üç örnek ve17harf ipucu basit harf×2 kuralını destekliyor; gerçek biyolojik yaş çıkarımı sayılmamalı."
+  },
+  {
+    "id": "B-009",
+    "questionHash": "a4d658ae60d5cb4be2df36641ec01c566f82fd26942c112edf144aaf666e659f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Beni çay ocağına göndereceksiniz.",
+    "reasoning": "Çay ocağına gönderirse cümle doğru olur ve arşiv gerekir; arşive gönderirse cümle yanlış olur ve çay ocağı gerekir. İki yerin tek ve birbirini dışlayan kararlar olması altında tutarlı gönderme yoktur.",
+    "evidence": [
+      "Açıklamadaki soru:\nMüdür diyor ki \"Bir cümle söyle. Doğruysa seni arşive, yanlışsa çay ocağına göndereceğim.\" Ve sözünden asla dönmüyor. Öyle bir cümle kur ki seni hiçbir yere gönderemesin.",
+      "defne: Buldum!\ndefne: Cümlem şu: \"Beni çay ocağına göndereceksiniz.\"\nhikmet: Çay ocağına gönderirsem…\ndefne: O zaman cümlem doğru çıkar. Doğruysa arşive göndermeniz lazım.\nhikmet: Arşive gönderirsem…\ndefne: O zaman cümlem yanlış olur. Yanlışsa, çay ocağına!\nhikmet: Ne arşive ne çay ocağına… Geç yerine."
+    ],
+    "hiddenAssumptions": [
+      "İki yere birden veya sırayla gönderme yasaklığı açık değil.",
+      "Hiç göndermemek de cümleyi yanlış yapar; bu durumda kuralın bütün vaatleri birlikte gerçekleştirilemez."
+    ],
+    "counterexample": "İki yere sırayla gönderme yasaklanmazsa cümle doğruyken arşive de göndererek doğru dalını sağlayabilir.",
+    "validAlternatives": [
+      "Bu cümle yanlıştır: klasik iki değerli mantıkta doğru/yanlış ataması yapılamayan öz gönderim."
+    ],
+    "questionEdit": "Yalnız tek bir yere gönderebileceğini ve tutarlı karar verememesi durumunda Defnenin masasına döneceğini açıkla.",
+    "answerEdit": "Cümle iki gönderme seçeneğini de kuralla çelişkiye sokar; hiç göndermemek de cümleyi yanlış yapar. Sonuç bütün vaatlerin birlikte uygulanamamasıdır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Paradoks kuralın tutarsızlığını gösterir; izin gibi yeni bir sonucu mantıken zorlamaz."
+  },
+  {
+    "id": "B-013",
+    "questionHash": "50785849bf5289ac1edeb11ee37e885de8a3b5d676a87d7a7934c6dd7b0cecb9",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Çektiği taşı göstermeden geri bulunamayacak şekilde düşürür; torbada kalan siyah taştan çekilenin beyaz sayılmasını ister.",
+    "reasoning": "Müdürün ilan ettiği bir beyaz bir siyah varsayımı korunursa kalan siyahın eşi beyaz sayılacaktır. Böylece hileyi doğrudan söylemeden kendi ilanıyla karşı karşıya bırakır.",
+    "evidence": [
+      "Açıklamadaki soru:\nMüdür torbaya iki taş koyuyor: beyazı çekersen iznin onaylı, siyahı çekersen iptal. Ama Defne gördü, iki taş da siyah! Müdürü yalancı çıkaramaz, çekmezse izin yanar. Defne iznini nasıl kurtarır?",
+      "defne: Buldum! Kalana bakarız!\ndefne: Taşı çekerim, \"Eyvah!\" deyip saksının çakıllarına düşürürüm. Hangisi olduğu artık bilinmez.\ndefne: Torbada kalana bakarız. Kalan siyahsa, benim çektiğim beyazdı!\nhikmet: Kalan… siyah. Yani seninki beyaz. İznin onaylı…"
+    ],
+    "hiddenAssumptions": [
+      "Taşı kaybetmesine izin verilmesi ve müdürün dolaylı çıkarımı kabul etmesi garanti değil."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Çekilen taşı gerçekten beyaz yapmaz; müdürün ilan ettiği dağılımı bozmadığını söylemek zorunda bırakan uygulanabilir sosyal plandır. Alternatif taktikler dışlanmamalı."
+  },
+  {
+    "id": "B-020",
+    "questionHash": "b59b69d4c5ac62f2db5a67d6f1489723607a2dba4a1934df440fe207ef3e06ba",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi.",
+    "reasoning": "Necmi ve Kerem sözleri birbirinin değili olduğundan tam biri doğrudur. Toplam yalnız bir doğru için Defnenin Necmi yemedi sözü yanlış olmalıdır; Necmi yemiştir. O durumda yalnız Kerem doğru söyler.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey'in baklavasını tek kişi yedi. Necmi \"Kerem yedi\" diyor, Kerem \"Ben yemedim\" diyor, Defne \"Necmi yemedi\" diyor. Üçünden yalnız biri doğru söylüyor. Baklavayı kim yedi?",
+      "defne: Buldum! Baklavayı Necmi Abi yedi!\ndefne: Necmi Abi yediyse yalnız Kerem'in sözü doğru kalıyor!\ndefne: Ben de yanılmışım. Yemez sanıyordum!\nhikmet: Necmi! O kalemi nerede görsem tanırım."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kaçma davranışına gerek yok."
+  },
+  {
+    "id": "B-021",
+    "questionHash": "26a749e2dfe654ce38ce577d634db9378f4bf42a0db7b747d95b3f69571bc6e8",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Sözlükte / alfabetik gün listesinde.",
+    "reasoning": "Türk alfabesinde C, Sden önce gelir; Cuma sözcüğü Salıdan önce sıralanır. Arşivde isim sırası ipucu aynı mekanizmadır.",
+    "evidence": [
+      "Açıklamadaki soru:\nBir yerde Cuma, Salı'dan önce gelir. Üstelik bu her hafta böyle olur. Cuma nerede Salı'dan önce gelir?",
+      "defne: Buldum! Sözlükte!\ndefne: Sözlükte kelimeler harf sırasıyla dizilir. Cuma, Salı'dan yüzlerce sayfa önce gelir!\nhikmet: Demek sözlükte de Defne benden önce geliyor."
+    ],
+    "hiddenAssumptions": [
+      "Her hafta ifadesi sözlükte haftalık bir olay değildir; sadece sıralamanın değişmezliğini mecazen anlatır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Cuma ile başlayacak biçimde düzenlenmiş takvim"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sözlük cevabı geçerli. Yüzlerce sayfa ifadesi baskıya bağlı süslemedir; kanıt yalnız alfabetik sıradır."
+  },
+  {
+    "id": "B-023",
+    "questionHash": "2a90a145f935395851f4f66c9daad92b69046589f084d72d479bb8e957ccdff4",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Beklenen cevap 4; yanan altı mum tamamen tüketilirse.",
+    "reasoning": "Sönen dördün mumu korunur, yanmaya devam eden altı mum zamanla tükenir. Bu koşulla sabah dört mum kalır.",
+    "evidence": [
+      "Açıklamadaki soru:\nDoğum günü pastasında 10 mum yanıyordu. Rüzgârda 4'ü söndü, kimse yeniden yakmadı. Pasta sabaha kadar masada kaldı. Sabah pastada kaç mum vardı?",
+      "defne: Buldum! Dört mum!\ndefne: Yanan altı mum sabaha kadar eriyip biter.\ndefne: Geriye sönen dört mum kalır!\nhikmet: İlk dilim senin. Ama biraz mumlu."
+    ],
+    "hiddenAssumptions": [
+      "Sabaha kadar altı mumun tamamen tükenmesi, mum diplerinin sayılmaması ve pasta üzerinde başka sönme olmaması belirtilmemiş."
+    ],
+    "counterexample": "On uzun ömürlü mumdan4ü sönse, diğer6sı sabah hâlâ yanıyor olabilir; pastada10mum kalır.",
+    "validAlternatives": [
+      "Uzun ömürlü mumlarla 10 mum da kalabilir.",
+      "Dipler de mum sayılırsa sayı yine 10 olabilir."
+    ],
+    "questionEdit": "Altı yanan mumun sabaha tamamen tükenip sayılamaz hâle geldiğini, sönenlerin kaldığını ekle; yahut nasıl4mum kalmış olabilir diye sor.",
+    "answerEdit": "Dört cevabı yanan altı mumun tamamen tüketilmesi koşuluyla geçerlidir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "6 kesin yanlış olsa bile 4 tek zorunlu sayı değil."
+  },
+  {
+    "id": "B-024",
+    "questionHash": "81e40262b66d27b9bb3193c482e3b87a11205f02dad707e963ce25077e709806",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Dün, bugün, yarın.",
+    "reasoning": "Üç ifade art arda üç günü belirtir ve yasak olan üç gün adını söylemez. Yasak günlerin kendisi değil adlarının ağza alınmasıdır.",
+    "evidence": [
+      "Açıklamadaki soru:\nArt arda üç gün say. Ama Salı, Perşembe ve Cumartesi demek yasak. Haftanın hangi üç gününü seçsen biri yasak çıkıyor. Nasıl sayarsın?",
+      "defne: Buldum! Dün, bugün, yarın!\ndefne: Üçü de art arda gün. Yasak adların hiçbirini söylemedim!\nhikmet: Yarın izinlisin. Ama bugün daha bitmedi!"
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Evvelsi gün, dün, bugün"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Diyalog açıkça üç adı söylemeyi yasaklıyor."
+  },
+  {
+    "id": "B-027",
+    "questionHash": "a2f8ea4b2adca23b8695a8b44d2415b412131659edfb1049797ededac92acbc2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Bugün 1 Ocak; doğum günü 31 Aralık.",
+    "reasoning": "Önceki 30 Aralıkta25, dün31 Aralıkta26, bu yılın31 Aralığında27, gelecek yıl31 Aralıkta28 olur.",
+    "evidence": [
+      "Açıklamadaki soru:\nKerem diyor ki: \"Evvelsi gün 25 yaşındaydım, seneye 28 olacağım.\" Kerem yalan söylemiyor, \"seneye\" de gelecek yıl demek. Bu nasıl olur?",
+      "defne: Buldum! Bugün bir Ocak!\ndefne: Kerem otuz bir Aralık doğumlu. Evvelsi gün yirmi beşti, dün gece yirmi altı oldu.\ndefne: Bu yılın sonunda yirmi yedi olacak. Seneye de yirmi sekizine basacak!\nhikmet: Bir Ocak mı? Bugün tatil! Neden buradayız?"
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Yıl değişimi iki doğum gününü geleceğe sığdırır."
+  },
+  {
+    "id": "B-033",
+    "questionHash": "fd023bfb26c6f2400855bc3280148fd1d81e97a3c011fd7009a25c9edfa9093c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "İlk altlığı masanın merkezine koyup rakibin her hamlesini merkez etrafında180 derece döndürerek eşler.",
+    "reasoning": "Merkezdeki altlık kendi simetri eşidir. Sonraki doluluk merkezi simetrik kaldığından rakibin yasal yerinin karşılığı da boştur ve masanın içindedir. Son hamle ilk oyuncuda olur.",
+    "evidence": [
+      "Açıklamadaki soru:\nYuvarlak bir masaya iki kişi sırayla aynı boy altlıklar koyuyor. Altlıklar üst üste binemez, masadan taşamaz. Altlığını koyacak yer bulamayan kaybediyor. İlk başlayan her seferinde kazanabilir mi? Nasıl?",
+      "defne: Buldum! İlk altlık tam ortaya gider!\ndefne: Sonra siz nereye koyarsanız, ben ortanın tam karşısına koyarım.\ndefne: Siz yer buldukça benim de yerim olur. Son yer benim!\nhikmet: Çaylar benden. Ama altlıkları sen topluyorsun."
+    ],
+    "hiddenAssumptions": [
+      "Altlıkların pozitif alanlı, özdeş ve merkez simetrili olduğu; merkeze bir altlığın sığdığı varsayılır. Şekil yalnız aynı boy ifadesiyle bütünüyle tanımlanmamış."
+    ],
+    "counterexample": "Altlık masadan büyükse ilk oyuncu ilk hamlede yer bulamaz. Merkez simetrili olmayan genel şekiller için belirtilen kısa ispat yeterli değildir.",
+    "validAlternatives": [],
+    "questionEdit": "Altlıkların özdeş daireler olduğunu ve masanın merkezine bir altlığın sığdığını belirt.",
+    "answerEdit": "Merkez hamlesi ve180derece eşleme, özdeş daire altlıklar için kazandırır; aynı boy bilgisi tek başına şekli tanımlamaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Standart yuvarlak altlık yorumunda kanıt geçerli."
+  },
+  {
+    "id": "B-039",
+    "questionHash": "0f1186d02944514865b00028cb8d8b48eabaf49a5e75aa7711310c9e5389f974",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Hayır.",
+    "reasoning": "Dama boyamasında her halı bir siyah bir beyaz örter. Karşı köşe karoları aynı renktir; iki kolon o renkten ikisini çıkarır.30 ve32 renk sayısı31 eş çiftle örtülemez.",
+    "evidence": [
+      "Açıklamadaki soru:\nBir oda 8x8 karodan oluşuyor. Karşılıklı iki köşe karoda kolon var, geriye 62 karo kalıyor. Her biri yan yana iki karoyu kaplayan 31 halıyla bu zemini kesmeden kaplayabilir misin?",
+      "defne: Buldum! Asla sığmaz!\ndefne: Her bir halı bir koyu, bir açık karo kaplar. İki kolon da koyu karoda.\ndefne: Otuz koyu, otuz iki açık kaldı. İki açık karo hep boşta kalır!\nhikmet: Necmi, kolonlardan birini taşıyalım."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Alan sayımı tek başına yeterli değildir."
+  },
+  {
+    "id": "B-041",
+    "questionHash": "e01ac610af6def62857ea643033460bf95a19caf20443873111b2e2177c005cf",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "i numaralı çuvaldan i küp al; toplamı tart.550 gramdan kaç gram eksikse sahte çuvalın numarası odur.",
+    "reasoning": "1+…+10=55 küp normalde550 gramdır. Sahte çuval j ise j tane birer gram eksik küp bulunur, sonuç550-j gramdır.",
+    "evidence": [
+      "Açıklamadaki soru:\nNumaralı 10 çuval küp şekerin birinde bütün küpler 1 gram hafif. Normal küp 10 gram, sahte küp 9 gram. Dijital terazi yalnızca bir kez kullanılabilir. Tek tartıda sahte çuvalı nasıl bulursun?",
+      "defne: Buldum! Her çuvaldan numarası kadar alırım!\ndefne: Birinciden bir, ikinciden iki küp.\ndefne: Onuncudan on. Hepsi normalse beş yüz elli gram.\ndefne: Eksik gram, sahte çuvalın numarasını verir!\nhikmet: Emin olmak için bir kez daha tartalım."
+    ],
+    "hiddenAssumptions": [
+      "Terazinin gram çözünürlüğü ve550 gram kapasitesi olduğu varsayılır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Dijital tartı ölçüm verir; eşit kollu terazi değildir."
+  },
+  {
+    "id": "B-042",
+    "questionHash": "70c460ddf167df31a238a0391e52c6074fde4f614d25533b109d64c7f845880f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "İkişer at: yazı-tura bir kişiye, tura-yazı diğerine; aynı yüz gelen çiftleri atıp yeniden dene.",
+    "reasoning": "Sabit yazı olasılığı p ve bağımsız atışlarda YT ile TY olasılıkları p(1-p) olarak eşittir. Karar verilen çiftin koşullu olasılığı yarı yarıyadır.",
+    "evidence": [
+      "Açıklamadaki soru:\nElindeki tek para hileli: bir yüzü daha sık geliyor ama hangisi olduğunu bilmiyorsun. Karşındaki biliyor. Başka hiçbir şey kullanmadan bu parayla tam adil bir kura nasıl çekersin?",
+      "defne: Buldum! Parayı iki kez atarız!\ndefne: Önce yazı sonra tura gelirse ben, önce tura sonra yazı gelirse siz.\ndefne: İkisi aynı gelirse yeniden atarız. Hile, iki sırayı da aynı etkiler!\nhikmet: Kazandım ama paranın uğuru kaçtı."
+    ],
+    "hiddenAssumptions": [
+      "Soru yalnız daha sık demekle bu varsayımları açıkça sağlamaz.",
+      "Bitiş süresine kesin bir üst sınır yoktur."
+    ],
+    "counterexample": "Atışlar bağımlıysa YT ve TY olasılıkları eşit olmak zorunda değildir; iki yüzü de aynı olan para ise yöntem hiç sonuç vermez.",
+    "validAlternatives": [],
+    "questionEdit": "Atışların bağımsız olduğunu, yazı olasılığının bütün atışlarda aynı0<p<1değeri olduğunu ekle.",
+    "answerEdit": "YT ve TY olasılıkları sabit ve bağımsız atışlarda p(1-p)eşittir; aynı yüz çiftlerini at. Sonlu sürede kesin bitiş sınırı yoktur.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Standart hileli para modeli altında tam adil."
+  },
+  {
+    "id": "B-049",
+    "questionHash": "f76d92f054a42d30dfd1eb5cd637c3d2a246772bb39c072010e1f8e79914ce0c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Hayır; en az105 bardak gerekir.",
+    "reasoning": "14 farklı pozitif tam sayının en küçük toplamı1+2+…+14=14×15/2=105tir;100 olamaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi bugün tam 100 bardak çay dağıttı. 14 kişilik ofiste herkes en az bir çay içti ve kimse bir başkasıyla aynı sayıda içmedi. Necmi doğru saymış mı?",
+      "defne: Buldum! Necmi yanlış saymış!\ndefne: Herkes farklıysa biri bir, biri iki, biri de on dört bardak içmiştir.\ndefne: Birden on dörde kadar toplarsan yüz beş çıkar. Yüz bardak yetmez!\nhikmet: Necmi, eksik beş bardak nerede?"
+    ],
+    "hiddenAssumptions": [
+      "Çay miktarı bardak tam sayısı olarak sayılıyor."
+    ],
+    "counterexample": "1..13 ve20de farklı pozitif sayılardır; son kişinin mutlaka14içtiği çıkmaz. Bu örnek100ü yine mümkün kılmaz.",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Farklı pozitif bardak sayılarının en küçük olası toplamı1+…+14=105tir. Gerçek sayılar mutlaka1..14değildir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Dağıtılan bütün çayların bu14 kişiye içirildiği anlatımından hareketle."
+  },
+  {
+    "id": "B-050",
+    "questionHash": "d383e16254f147d064c3a9dc4852691b8bbad90224a3863b62d7a3639992e0d5",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Tek sayıda kişiyle bayramlaşanların sayısı çift olmalıdır.",
+    "reasoning": "Her karşılıklı bayramlaşma toplam kişi sayılarına2 ekler; derece toplamı çifttir. Tek derecelilerin sayısı tek olursa toplam tek olur. Bu yüzden5 olamaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nBayram sabahı ofiste herkes bazı arkadaşlarıyla bayramlaştı; iki kişi en fazla bir kez bayramlaşabiliyor. Hikmet Bey \"Tek sayıda kişiyle bayramlaşan tam 5 kişi var\" diyor. Defne hiçbir şey saymadan \"Olamaz\" diyor. Neden?",
+      "defne: Buldum! Beş olamaz!\ndefne: Her bayramlaşma iki kişinin sayısına birer ekler. Herkesin sayısını toplarsan hep çift çıkar.\ndefne: Bu toplam çiftse, tek sayıların adedi de çift olmalı. Beş ise tek!\nhikmet: Defterde bir kişiyi eksik yazmışım."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Basit el sıkışma değişmezi."
+  },
+  {
+    "id": "B-053",
+    "questionHash": "8d856afae9c29d670eff491114788d3310a21660fbcc0f0bb02c617121cffd04",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Seyir aralıksızsa üç geçiş; yalnız verilen süre bilgisiyle bir geçiş ve40 dakika bekleme de mümkün.",
+    "reasoning": "Saatlerin ortalaması08.20dir; gerçek geçen süre60 dakikadır.60/20=3 ancak bütün sürenin geçişte harcanması halinde geçerli. Başlangıç ve bitiş karşı kıyılar olduğundan geçiş sayısı tektir; beklemeyle1 de mümkündür.",
+    "evidence": [
+      "Açıklamadaki soru:\nBir yolcu 07.20'de Karaköy'de vapura bindi ve iki kol saatini ayarladı. Saatlerden biri saatte 1 dakika ileri gider, öbürü saatte 1 dakika geri kalır. Kadıköy'de inerken biri 08.21'i, öbürü 08.19'u gösteriyordu. Bir geçiş 20 dakika sürüyor. Vapur kaç kez karşıya geçti?",
+      "defne: Buldum! Yolcu uyuyakalmış!\ndefne: İki saatin ortası sekiz yirmi: yani tam bir saat geçmiş.\ndefne: Vapur gitti, döndü, sonra yine gitti. Üç geçiş!\nhikmet: Eyvah, yine uyudu! Dördüncü sefer başlıyor."
+    ],
+    "hiddenAssumptions": [
+      "İskele beklemeleri ve ara duraklar dışlanmamış.",
+      "Kapaktaki üç yanıtı anlatıcı tarafından veriliyor fakat süre hesabının eksik varsayımını gidermez."
+    ],
+    "counterexample": "07.20debinip40dakika iskelede bekledikten sonra20dakikadaKadıköye ulaşmış olabilir. İki saat yine08.21ve08.19gösterir, yalnız1geçiş vardır.",
+    "validAlternatives": [
+      "1 geçiş+40 dakika bekleme"
+    ],
+    "questionEdit": "Yolculuk boyunca bütün sürenin20dakikalık geçişlerden oluştuğunu ve iskelede bekleme olmadığını belirt. Uyuduğu sonuç için gerekli değil.",
+    "answerEdit": "Saatlerden60dakika geçtiği bulunur; aralıksız üç20dakikalık geçiş varsayımıyla3çıkar. Uyuyakalma metinden çıkmaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 2,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Üç sayısını gerekçelendiren ek koşul açıklaştırılmalı."
+  },
+  {
+    "id": "B-055",
+    "questionHash": "468553e76e20eaa209228c7223182eedf5ef03e921c401110fa0c941d09867aa",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Asla.",
+    "reasoning": "Bir hamle yananların sayısını+2,0 veya-2 değiştirir. Başlangıç0 çift olduğundan hep çift kalır;5e ulaşamaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nEski iskelede 5 lamba var, hepsi sönük. Her gelen vapurun kaptanı tam iki lambanın düğmesine basar: yanan lamba söner, sönük lamba yanar. Lâl yılbaşı gecesi beş lambanın hepsinin yanmasını istiyor. Kaç vapur gelmesi gerekir?",
+      "defne: Buldum! Beşi asla yanmaz!\ndefne: Her vapur yanan sayıyı iki artırır, iki azaltır ya da değiştirmez.\ndefne: Sıfırdan başlayan sayı daima çift kalır. Beş ise tek!\nhikmet: El feneri sayılmaz! Kural üç lamba olsa, üç vapurda yanardı."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "0dan başlayıp her hamlede iki düğme çevrilirse3lambanın tümünün yanması da pariteyle imkânsızdır.",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Ana parite kanıtını koru; son replikteki3lamba3vapurda yanardı cümlesini çıkar. Üç lamba da tek sayıdır ve aynı kuralla hepsi yanamaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Düğmelerin iki farklı lamba olması doğal yorum; aynı lambaya iki basış da pariteyi değiştirmez."
+  },
+  {
+    "id": "B-056",
+    "questionHash": "9203bcaa6953191f540040959fe0be0b10b92c8e8fbb26431998f7e36eb2015f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "gecerli",
+    "solution": "Üsküdar otobüsü Kadıköyden1 dakika sonra geçiyor olabilir.",
+    "reasoning": "Örneğin Kadıköy00,10,20; Üsküdar01,11,21de gelsin. Her10 dakikalık dönemin9 dakikasında sıradaki otobüs Kadıköy,1 dakikasında Üsküdardır. Düzgün rastgele gelişte olasılıklar9/10 ve1/10 olur.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi pazar günleri durağa rastgele bir saatte gelip ilk gelen otobüse biniyor. Kadıköy otobüsü de Üsküdar otobüsü de tam 10 dakikada bir geçiyor. Ama Necmi on pazarın dokuzunda Kadıköy'e gidiyor. Otobüsler dakikası dakikasına geliyor. Neden?",
+      "defne: Buldum! Otobüsler arka arkaya geliyor!\ndefne: Üsküdar otobüsü, Kadıköy otobüsünden hep bir dakika sonra geçiyor.\ndefne: Üsküdar'a bir dakikalık şans kalıyor, Kadıköy'e dokuz dakikalık!\nhikmet: Necmi, kayınvalidene giderken saatine bak."
+    ],
+    "hiddenAssumptions": [
+      "Rastgele gelişin düzgün dağılımı belirtilmemiş.",
+      "On pazarın dokuzu gözlemi kesin olasılık değildir; eşit aralıklı fazlarda da tesadüfen görülebilir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Sonlu örneklemde tesadüfi9/10 dağılım"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bir dakikalık faz farkı bütün önemli bilgileri açıklar ve kabul edilebilir olası mekanizmadır. On pazar gözlemi tek başına faz farkını ölçmez;9/10ancak düzgün rastgele gelişte olasılıktır."
+  },
+  {
+    "id": "B-057",
+    "questionHash": "65b79bcee9685b5ebb75c758cc98f4f502d4bd0e8cc03b5c5c18dcb12f3013c3",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Hikmet muhasebe ortalamasından genç, bilgi işlem ortalamasından yaşlıdır.",
+    "reasoning": "Ortalamanın altındaki kişiyi çıkarınca kaynak ortalaması artar; hedef ortalamasının üstündeki kişiyi ekleyince hedef de artar. Örneğin muhasebe40,60; bilgi işlem20,30 olsun.40 yaşındaki geçerse50→60 ve25→30 olur.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey muhasebeden bilgi işleme geçti. Kimse yaş almadı, kimse işe girip çıkmadı. Ama iki birimin de yaş ortalaması yükseldi. Bu nasıl olur?",
+      "defne: Buldum! Siz ikisinin arasındasınız!\ndefne: Muhasebenin ortalamasından gençsiniz, bilgi işleminkinden yaşlısınız.\ndefne: Siz gidince muhasebe yaşlandı, gelince bilgi işlem yaşlandı!\nhikmet: Demek ki her yerde ortalamayı ben bozuyorum."
+    ],
+    "hiddenAssumptions": [
+      "Kimse girip çıkmadı ifadesi şirket kadrosu için okunmalı; birim için okunursa aktarımın kendisiyle çelişir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kaynak birimde aktarım sonrası en az bir kişi kalmalı."
+  },
+  {
+    "id": "B-068",
+    "questionHash": "f21b241a3cd0111f14f7b527337c5ff745f82e9b7dc191026c3b953e05db9eef",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Açık şekersiz.",
+    "reasoning": "Demli şekerli tam bir özellik eşleştiriyorsa kâğıt demli-şekersiz veya açık-şekerli yazıyordur. Açık şekersiz her iki ihtimalde de tam bir özellik eşleştirir; diğer iki bardak bir ihtimalde0 öbüründe2 eşleşir.",
+    "evidence": [
+      "Açıklamadaki soru:\nTezgâhta dört bardak çay var: demli şekerli, demli şekersiz, açık şekerli, açık şekersiz. Hikmet Bey bir kâğıda gizlice bir dem ve bir şeker durumu yazdı. Yazdığı iki özellikten yalnızca birine uyan çayı içiyor; ikisine de uyanı da hiçbirine uymayanı da içmiyor.",
+      "defne: Buldum! Açık ve şekersiz olanı.\ndefne: Kâğıtta ya demli şekersiz ya da açık şekerli yazıyor. İkisinde de açık şekersiz yalnızca birine uyar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İki olası gizli çift yeterlidir."
+  },
+  {
+    "id": "B-069",
+    "questionHash": "12dca71e389d4d87673c3a9723bc11aa0e5e472f935f489cbf54eca129935cd7",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Necmi daha fazla yürümüştür.",
+    "reasoning": "Defnenin satırı ile Necminin sütununun kesişimindeki sayı x olsun. Defne satır minimumu olduğundan Defne≤x; Necmi sütun maksimumu olduğundan x≤Necmi. Farklı kişiler ve herkesin sayısı farklı olduğundan Defne<Necmi.",
+    "evidence": [
+      "Açıklamadaki soru:\n12 kişi 3 sıra ve 4 sütun hâlinde oturuyor. Herkesin bugünkü adım sayısı farklı. Önce her sıranın en az yürüyeni ayağa kalkıyor; bu üç tembelin en çok yürüyeni Defne. Herkes oturuyor, sonra her sütunun en çok yürüyeni kalkıyor; bu dört şampiyonun en az yürüyeni Necmi.",
+      "defne: Buldum! Necmi daha çok yürüdü.\ndefne: Benim sıramla Necmi'nin sütununun kesiştiği koltuğa bakın. O kişi benden çok, Necmi'den az yürüdü."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "Defne ve Necmi aynı sıradaysa kesişimdeNecmi oturabilir; o kişi Necmiden az yürüdü sözü yanlış olur, ana sonuç yine doğrudur.",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Kesişimdeki kişi için Defne≤x≤Necmi yaz; kesişim Defne veya Necminin kendi koltuğu olabilir. İki kişinin farklı ve sayılarının farklı olmasından sonuç Defne<Necmidir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sayıları bilmek gerekmez."
+  },
+  {
+    "id": "B-070",
+    "questionHash": "35efc9a4c34c75d78444b4a3f19d3a2013862abec53b54629827830debe1b68c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Üç taş / XOX (tic-tac-toe).",
+    "reasoning": "Sayıları2-7-6 /9-5-1 /4-3-8 sihirli karesine yerleştir.15 eden8 üçlü tam olarak3 satır3 sütun2 köşegendir. Sayı seçmek hücreye işaret koymaya,15 yapmak üçlü dizmeye eşittir.",
+    "evidence": [
+      "Açıklamadaki soru:\nMasada 1'den 9'a dokuz taş var. İki kişi sırayla birer taş alıyor; elindeki herhangi üç taşın toplamı 15 olan kazanıyor. Yüz kez oynadılar, hepsi berabere bitti.",
+      "defne: Buldum! XOX.\ndefne: Dokuz taşı sihirli kareye dizin. On beş eden her üçlü bir sıra olur."
+    ],
+    "hiddenAssumptions": [
+      "Türkçede üç taş adı taşların taşınabildiği farklı oyun için de kullanılır; burada yerleştirmeli XOX kastedilir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "XOX eşlemesi doğru; sihirli kare örneği2-7-6/9-5-1/4-3-8verilerek8kazandıran üçlü somutlaştırılmalı."
+  },
+  {
+    "id": "B-075",
+    "questionHash": "1be2843748916ce952e68a99e6a4674f052029353db78f3a1cdcd922d1eccec2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "40 km/saat.",
+    "reasoning": "Köprü uzunluğu L, koşu hızı u=10, trenin başlangıçta girişe uzaklığı d olsun. Geri koşma süresi3L/(8u)=d/v. İleri koşma süresi5L/(8u)=(d+L)/v. Farkından L/v=2L/(8u), yani v=4u=40 çıkar.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi demiryolu köprüsünün 3/8'ündeyken arkasından tren geliyor; tren henüz köprüye girmemiş. Geri koşsa köprünün girişine, ileri koşsa çıkışına trenle aynı anda varacak. Necmi saatte 10 km koşuyor.",
+      "defne: Buldum! Saatte kırk kilometre.\ndefne: Tren girişe varınca Necmi sekizde altıda olurdu. Kalan sekizde ikiyi koşarken tren bütün köprüyü geçer."
+    ],
+    "hiddenAssumptions": [
+      "Necminin her iki yönde sabit10 hızla koştuğu varsayılıyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tren köprüye girerken Necmi ileri yönde köprünün6/8ine ulaşır."
+  },
+  {
+    "id": "B-080",
+    "questionHash": "4ac32ed3424572dff9fa0f5a7efee80bb33f4ab6aa9b414c1096b1d5f720366a",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "İdeal geometri hesabında0 metre; farklı konumlu iki gerçek direkle ölçüler bağdaşmaz.",
+    "reasoning": "Her tepeden en alçak noktaya düşey fark7,5 metredir. İki ip parçasının toplamı en az7,5+7,5=15tir; verilen15 ancak iki parçanın da tamamen düşey olmasıyla mümkündür. Dolayısıyla tepeler aynı düşey doğru üzerindedir.",
+    "evidence": [
+      "Açıklamadaki soru:\nEski elektrik direğinin yerine yenisi dikildi; eskisi yarın sökülecek. İkisi de dümdüz arsada, ikisi de 10 metre. Tepelerine 15 metrelik, esnemeyen bir ip bağlandı. İpin en alçak noktası yerden 2,5 metre yukarıda.",
+      "defne: Buldum! Sıfır metre. Direkler yan yana.\ndefne: Her tepeden iki buçuk metreye yedi buçuk metre iner. İki taraf on beş eder, ip dümdüz sarkıyor."
+    ],
+    "hiddenAssumptions": [
+      "İki ayrı fiziksel direğin tam aynı konuma dikilmesi olağan değildir; gerçek ip kalınlığı da sıfır mesafe modeline uymaz."
+    ],
+    "counterexample": "Yatay uzaklık pozitifse iki iniş parçasının toplamı düşey farklar toplamı15metreden kesin büyüktür;15metrelik ip yetmez.",
+    "validAlternatives": [],
+    "questionEdit": "İki ayrı gerçek direk anlatısı yerine ideal iki bağlantı noktasının yatay uzaklığını sor; ya da ölçülerin fiziksel tutarlılığını sorgula.",
+    "answerEdit": "İdeal modelde tepeler aynı düşey doğruda olmak zorundadır: mesafe0. Yan yana gerçek iki kalın direk0mesafeyle aynı konumda olamaz; verilen ölçülerin ayrı direklerle bağdaşmadığını belirt.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "0 mesafe matematiksel zorunluluk; anlatının fiziksel uygulanabilirliği ayrı."
+  },
+  {
+    "id": "B-081",
+    "questionHash": "123b957f3e0a70830db71dc837e364388dd714c027c79d4fdc99be5479841309",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi haklı.",
+    "reasoning": "W galibiyet L yenilgi için yüzde75 eşitliği W=3Ldir. W-3L başlangıçta negatif, sonda pozitiftir. Kazanılan maç bu tam sayıyı yalnız1 artırır; kayıp3 azaltır. Negatiften pozitife çıkarken0ı atlayamaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nKahvede Kerem, her tavla maçından sonra Hikmet Bey'in ilk maçından beri bütün maçlarındaki galibiyet oranını tahtaya yazıyor; tavlada beraberlik yok. Ocakta oran %75'in altındaydı, aralıkta üstünde.",
+      "defne: Buldum! Necmi haklı.\ndefne: Yüzde yetmiş beş, galibiyetin yenilginin üç katı olması. Üç katın altından üstüne bir galibiyetle atlanmaz; tam üç katına basılır."
+    ],
+    "hiddenAssumptions": [
+      "Oranlar tam değer olmalı; yuvarlanmış yüzde gösterimi aynı iddiayı desteklemez."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Genel sürekli oran varsayımı değil tamsayı adımı kanıtıdır."
+  },
+  {
+    "id": "B-083",
+    "questionHash": "f8b35258c80c0d86c56302ece1f959f2e66de977bb632f4592fd3d5580d211ba",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi7, Defne3 el kazanır.",
+    "reasoning": "Defnenin4 makasına Necminin en çok3 taşı ve1 kâğıdı karşılık gelebilir; dolayısıyla hepsi tam bu biçimde eşleşir. Necminin1 kâğıdı Defne makasına,3 taşı Defne makasına gider. Geriye Necminin6 makası ile Defnenin2 taşı4 kâğıdı kalır. Necmi3+4=7, Defne1+2=3 kazanır.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi ile Defne on el taş-kâğıt-makas oynadı. Kerem yalnızca kimin ne attığını yazdı: Necmi 3 taş, 6 makas, 1 kâğıt; Defne 2 taş, 4 makas, 4 kâğıt. Hiçbir elde ikisi aynı şeyi atmadı.",
+      "defne: Buldum! Necmi yedi, ben üç.\ndefne: Necmi'nin altı makası benim taşlarıma ve kâğıtlarıma geldi. Benim dört makasım da onun taşlarına ve kâğıdına."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "El sıralaması gerekmiyor."
+  },
+  {
+    "id": "B-086",
+    "questionHash": "37105935d2ab773b20b1bfcacc959dcb1b930ae4423038eaa3d866e96b380700",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Sırası belirlenemeyen14,14,0,0 yolcu.",
+    "reasoning": "Şoför toplam4×7=28 yolcu taşımış. Dolu her seferde en az bir tanık vardır ve o tanığın sözü o seferin14 yolculu olduğunu söyler.28/14=2 dolu, kalan2 boş sefer olmalıdır.",
+    "evidence": [
+      "Açıklamadaki soru:\nŞirket servisi bugün 4 sefer yaptı; duraksız, herkes bir kez bindi. Şoför \"Sefer başına ortalama tam 7 yolcu taşıdım\" diyor. Binen her yolcu tek tek aynı şeyi söylüyor: \"Benim seferimde, ben dahil, 14 yolcu vardı.\" Herkes doğru söylüyor.",
+      "defne: Buldum! On dört, on dört, sıfır, sıfır.\ndefne: Dört seferde toplam yirmi sekiz yolcu var; on dörtlük iki sefer eder. Boş seferi anlatacak kimse yok."
+    ],
+    "hiddenAssumptions": [
+      "Şoför yolcu sayısına dahil değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Bu sayıların bütün sıra permütasyonları"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Boş seferin yolcu tanığı yoktur."
+  },
+  {
+    "id": "B-088",
+    "questionHash": "c9388c1a7c9068fd4685fd90ea0f4fb823b9c4c48451aff70683d51dacba8cdc",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Her kişi gizlice farklı1..4numaradan birini alır; adını döngüde bir sonraki numaralı kılıfa gizlice koyar. Herkes kendi çektiği numaralı kılıftaki adı okuyup o kişinin hesabını gizlice öder.",
+    "reasoning": "Her numara bir kez alındığından her kılıfta tek ad vardır. Kişinin adı kendi kılıfına değil komşusuna gittiğinden öz ödeme yoktur. nnumaralı kişi n−1numarayı çekenin adını öğrenir; kendi hesabını ödeyen n+1numaranın sahibi kalan iki kişiden hangisi olduğunu bilemez.4lü döngünün hiçbir sahibi diğer numara eşleşmelerini görmemelidir.",
+    "evidence": [
+      "Açıklamadaki soru:\nDört iş arkadaşı lokantada her seferinde \"Ben ödeyeceğim!\" diye yarım saat hesap kavgası ediyor. Bu sefer Hikmet Bey bir kural koyuyor: herkes başka birinin hesabını ödeyecek, kimse kendi hesabını ödemeyecek, herkes yalnızca kimin hesabını ödeyeceğini bilecek ve kimse kendi hesabını kimin ödediğini bilmeyecek, Hikmet Bey dahil. Masada bir ekmek sepeti, peçeteler, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört boş hesap kılıfı var. Sepetten isim çekip kendini çekenin geri atması işe yaramıyor: son çeken kendini çekerse sepette başka isim kalmıyor.",
+      "defne: Buldum! İsim değil, numara çekeceğiz.\ndefne: Herkes gizlice bir numara çeker; adını bir sonraki numaranın kılıfına koyar, dördü çeken birinciye. Sonra herkes kendi kılıfını açar, okur, geri koyar."
+    ],
+    "hiddenAssumptions": [
+      "Numaralar tekrarsız çekilir; isim koyma ve ödemeler başkaları tarafından izlenmez.",
+      "Kendi kılıfı ifadesi kişinin çektiği numaralı kılıftır; önceden kimliğine bağlı kılıf değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "İsimleri gizlice çekip birisi kendini çekerse herkesin yeniden çekmesi; başarılı turda kimse ödeyenini belirleyemez."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referans ilk çözümden farklı ama4lü gizli döngüyle geçerli. Gizli koyma/okuma işlemi açıklamada somutlaştırılmalı."
+  },
+  {
+    "id": "B-090",
+    "questionHash": "6afd075738392776d929d318b3a85b06691694e5976065cc968fba998fceec7c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Necmi kendi değerlemesine göre üç eşit parça keser; Defne kendi gözünde en değerli iki parçayı alır, kalanNecminin olur.",
+    "reasoning": "Necminin kalan parçası kendi gözünde tam1/3tür. Defneye göre üç parçanın toplamı bütün pide değeridir; en az değerli parça toplamın en çok1/3ü olduğundan seçtiği diğer iki parça en az2/3eder. Farklı beğeniler garantiyi bozmaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nPide salonunda kesilmemiş, uzun bir kıymalı pide 300 lira. Defne 200, Necmi 100 lira verdi. Hikmet Bey: \"Herkes parası kadar alsın.\" Ama kimse kimsenin bıçağına güvenmiyor, terazi yok ve ikisinin pideden zevki farklı. Her biri, kendi gözünde parası kadarını aldığından emin olmalı. Necmi \"Biri keser, öbürü seçer: Defne ikiye kessin, ben seçeyim\" diyor. Defne kabul etmiyor: Necmi büyüğünü seçer, Defne'ye yarısı kalır.",
+      "defne: Buldum! Necmi üçe kessin, ben ikisini seçeyim.\ndefne: Necmi kendi gözünde üç eşit parça keser; ben iki parça seçerim, kalan onun. İkimiz de payımızdan emin oluruz."
+    ],
+    "hiddenAssumptions": [
+      "Parçalar mutlaka geometrik uzunluğa göre eşit değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Defne kendi gözünde üç eşit parça keser; Necmi en değerli birini seçer. Defne2/3ünü, Necmi kendi gözünde en az1/3ünü alır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İlk denemedeki kesen/seçen rolleri ters olan yöntem de geçerlidir; referansa uymuyor diye elenmemiştir."
+  },
+  {
+    "id": "B-091",
+    "questionHash": "7cafcd399a80874a5e525af941ccff0d26ec1499064f017fd3398d51ca0f4431",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Biri makinenin tamamına bir değer biçsin; öteki o değerin yarısını verip makineyi alma veya yarısını alıp hakkını satma seçeneğini seçsin.",
+    "reasoning": "Fiyatı koyan kendi değerinin yarısını fiyat yaparsa her iki sonucu da kendince adildir. Seçen kişi makinenin kendi değerinin yarısı ile teklif edilen parayı karşılaştırıp uygun seçeneği alır. Defne5000 derse yarı pay2500; Necmi2500 alıp ayrılır, Defne5000 değerli makine için2500 öder.",
+    "evidence": [
+      "Açıklamadaki soru:\nDefne ile Necmi, çay ocağına bir Türk kahvesi makinesini yarı yarıya almıştı. Şimdi Defne başka şubeye geçiyor ve makineyi ikisi de istiyor; satmak da sırayla kullanmak da olmaz. Biri makineyi alacak, öbürüne para verecek; ikisinin de ödeyecek parası var. Makinenin değeri ikisinin gözünde farklı: Defne 5.000 lira der, Necmi 1.000. İnternet fiyatı geçmiyor, aracı yok, kimse kimsenin söylediği fiyata güvenmiyor. Necmi yazı tura önerdi; Defne şansa bırakmak istemiyor. Her biri, kendi gözünde makinenin en az yarısı kadarını aldığından emin olmalı.",
+      "defne: Buldum! Necmi fiyatı söylesin, ben seçeyim.\ndefne: Ya makineyi o fiyattan alıp yarısını öderim, ya bırakıp yarısını alırım. Necmi dürüst fiyat söylemek zorunda kalır."
+    ],
+    "hiddenAssumptions": [
+      "Söylenen fiyatın stratejik olarak yanlış bildirilmesi seçenin garantisini bozmaz; fiyat koyan kendi garantisi için gerçek değerini seçmelidir."
+    ],
+    "counterexample": "Necmi kendi değeri1000iken4000derse Defne5000değerlediği için2000ödeyip alabilir. Necmi dürüst söylememiş, buna rağmen kendi yarı değerinden çok para almıştır.",
+    "validAlternatives": [
+      "Necmi1000 değer biçer, Defne500 ödeyip alır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "Fiyatı söyleyen dürüst değerini seçerse iki sonuçta da kendi gözünde yarı payını güvenceye alır; dürüst fiyat söylemek zorunda değildir. Diğer kişi seçme hakkıyla korunur.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Aracı veya dış piyasa fiyatı gerekmiyor."
+  },
+  {
+    "id": "B-098",
+    "questionHash": "c5860ed54cad310bd9969da5a38e20505a4b98a0206b91e10f4e9a0826003961",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "kesinligi-abartili",
+    "solution": "Birebir örtüşme kopyalama ihtimalini güçlendirir; bir imzanın sahte olduğu kesin çıkmaz.",
+    "reasoning": "Serbest elle atılan imzalar normalde değişir; tam örtüşme iz sürme/kopyalama belirtisidir. Ama yetkili şablonla/imza makinesiyle çoğaltma, aynı izinli imzanın suretleri veya ölçüm çözünürlüğünde örtüşme dışlanmamış. Hikmetin hatırlamaması da yetkisizliği kanıtlamaz.",
+    "evidence": [
+      "Açıklamadaki soru:\nDepo sorumlusu Sinan, Hikmet Bey'in masasına iki izin kâğıdı koydu; ikisinin altında da Hikmet Bey'in tükenmez kalemle atılmış imzası var. Hikmet Bey ikincisini hatırlamıyor. Defne inceledi: ikinci kâğıtta tarih başka kalemle yazılmış, ama tarihleri hep sekreter yazıyor. Kâğıt aynı, kaşe yerinde. İki kâğıdı üst üste koyup cama tuttu: imzalar çizgisi çizgisine, kıvrımı kıvrımına aynı. Sinan: \"Gördünüz mü, ikisi de sizin.\" Defne: \"Biri sahte.\"",
+      "defne: Buldum! Kimse aynı imzayı çizgisi çizgisine aynı atamaz.\ndefne: Elle atılan imza hep biraz ayrışır. Biri öbürünün altına konup cama tutularak çizilmiş."
+    ],
+    "hiddenAssumptions": [
+      "Tükenmez kalemle yapılmış olması serbest el veya izinsiz olmayı gerektirmez.",
+      "Birebir aynılık ile sahtelik aynı olgu değildir."
+    ],
+    "counterexample": "Hikmet kendi önceki imzasını cama tutup kendisi ikinci belgeye geçirmişse ikisi örtüşür ve ikisi de yetkilidir. Mevcut kişi/araçlar yeterlidir.",
+    "validAlternatives": [
+      "Bir imza diğerinden iz sürülmüş olabilir.",
+      "Yetkili mekanik imzalar olabilir."
+    ],
+    "questionEdit": "Defne neden kopyalama ihtimalinden şüphelendi diye sor; sahte olduğundan emin dili kaldırılmalı.",
+    "answerEdit": "Birebir örtüşme bağımsız serbest el imzaya karşı güçlü belirti olabilir; iz sürmeyi veya yetkisizliği tek başına kanıtlamaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": true,
+    "sources": [],
+    "notes": "Kesinlik dili mevcut ipucunun gücünü aşıyor; kimin sahtelediği de çıkmıyor."
+  },
+  {
+    "id": "B-101",
+    "questionHash": "d159d998932c950cddb84b17f2772dfe8148ed22eff8bb92d23e9a9e630fd1e2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Nermin ile Zeynepin önceden tanışıyor olması makul bir şüphe; Hikmetin kesin ne anladığı belirlenemez.",
+    "reasoning": "Zeynepin belirtmediği çok şekerli tercihini Nerminin bilmesi ve karşılıklı gülümseme önceden tanışıklığa uyumludur. Ancak çok şekerli sevdiği anlatıcı tarafından verilmemiş; şaşırmış da olabilir. Gülümseme tanışıklığın ya da akrabalığın kanıtı değildir.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey'in oğlu Emre, geçen ay tanıştığı Zeynep'i ilk kez eve getirdi; annesine hiçbir şey anlatmamıştı. Nermin Hanım kahveleri sordu. Hikmet Bey \"sade\", Emre \"orta\" dedi; Zeynep çekindi: \"Fark etmez efendim.\" Hikmet Bey güldü: \"Hanım misafire hep orta yapar.\" Nermin Hanım dört kahveyle döndü: Hikmet Bey'e sade, Emre'ye orta, Zeynep'e çok şekerli. Zeynep ilk yudumda durdu, Nermin Hanım'a baktı; ikisi de gülümsedi.",
+      "hikmet: Buldum! Hanım, sen Zeynep'i tanıyorsun.\nhikmet: Kahvesini sormadan bildin. Onları sen tanıştırdın!"
+    ],
+    "hiddenAssumptions": [
+      "Zeynepin kahve tercihi ve önceki iletişimleri belirtilmiyor.",
+      "Emrenin annesine anlatmamış olması başkalarından bilgi gelmesini dışlamaz."
+    ],
+    "counterexample": "Nermin çok şekerli kahveyi tesadüfen yapmış, Zeynep buna şaşırıp nezaketle gülümsemiş olabilir. Bütün anlatılanlar aynı kalır ve tanıştırma olmamıştır.",
+    "validAlternatives": [
+      "Nermin daha önce Zeyneple tanışmıştır.",
+      "Kahveyi yanlış hazırlamıştır; ikisi nezaketle gülümsemiştir.",
+      "Tercihi başka birinden öğrenmiştir."
+    ],
+    "questionEdit": "Zeynepin çok şekerli sevdiği ve Nerminin bunu bilmesini sağlayan belirli bir önceki ilişkiyi ayıran temel ipucu gerekir; mevcut soruyu kesin geçmiş bulmacası olarak kullanma.",
+    "answerEdit": "Kahve tercihini bildiği bile kesin değil; tanıştıranın Nermin olduğu sonucunu kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Annenin oğlundan hiçbir şey duymaması kabul edilir; referansın özel tanıştırma geçmişi yine çıkmaz."
+  },
+  {
+    "id": "B-104",
+    "questionHash": "a7e94a15e76d5253be11ee70bd6fc40a7954a8e57cf896d7f71dc22b4b33a366",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Necmi en güçlü aday; kesin alan kişi çıkarılamaz.",
+    "reasoning": "Zarfın yerini bilen ve sonra tekrar giren Necmi kendi dilekçesini alabilir. Ötekiler kapalı, aynı zarflardan hedefi ayırt edemez; fakat rastgele veya yanlışlıkla doğru zarfı almaları da verilen olgularla uyumludur. Bu yüzden Necmi güçlü aday olsa da rakipler kesin elenmez.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey sabah masasına oğlunun düğün davetiyelerini koydu; hepsi aynı krem zarfta, üstleri henüz yazılmamış. Necmi girdi, kapıyı kapattı: \"Müdürüm, emeklilik dilekçem. Müsait olunca okursunuz.\" Dilekçenin zarfı da davetiyelerle aynı krem zarftı; davetiye zarflarını kırtasiyeden Necmi almıştı. Necmi utandı, zarfı destenin ortasına sıkıştırıp çıktı. Bunu Hikmet Bey'den başka gören olmadı. Hikmet Bey öğlene kadar toplantıdaydı; odasına sırayla çaycı İsmet, Defne ve Necmi girip çıktı. Hikmet Bey döndüğünde zarfların hepsi kapalıydı. Tek tek açtı: hepsi davetiye, dilekçe yok. Hikmet Bey: \"Biri Necmi'nin gitmesini istemiyor.\"",
+      "defne: Buldum! Dilekçeyi Necmi'nin kendisi aldı.\ndefne: Aynı zarfların hangisi olduğunu yalnız onu koyan bilir. Necmi vazgeçmiş."
+    ],
+    "hiddenAssumptions": [
+      "Biri gitmesini istemiyor sözü Hikmetin yorumu; anlatıcı kanıtı değildir.",
+      "Açıp yeniden kapama, başka bilgilenme, kazara alma dışlanmıyor."
+    ],
+    "counterexample": "İsmet masadaki aynı krem zarflardan birini yanlışlıkla almış ve bu zarf dilekçe çıkmış olabilir. Zarfın desteye konduğu, odaya girenler ve kalan kapalı zarfların davetiye olması değişmez. Doğru zarfı bilmesi gerekmez.",
+    "validAlternatives": [
+      "Necmi vazgeçip kendi zarfını aldı.",
+      "Bir başkası yanlışlıkla o zarfı aldı."
+    ],
+    "questionEdit": "Kesin fail sorusunu korumak için aynı mevcut olgularla İsmet/Defnenin de alabileceğini dışlayan yeni temel kanıt gerekir; mevcut hâliyle seçme.",
+    "answerEdit": "Necmi hedef zarfı bilen güçlü adaydır; zarfı kesin onun aldığı veya vazgeçtiği söylenemez.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kullanıcının kötü örneği: doğru hedefi bilmek, alanın zorunlu kimliğini belirlemez. Necminin vazgeçmesi ayrı gizli niyet eklemesidir."
+  },
+  {
+    "id": "B-105",
+    "questionHash": "663e38fd4f743659c376e6eea8ebba67f655fef846f177fdce1a7fc0b8212c1a",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Kerem yabancı dili dinliyor; diğerleri ekrandaki altyazıyı cümle bitmeden okuyup erken gülüyor olabilir.",
+    "reasoning": "Altyazı esprinin sonunu konuşmadan önce gösterirse okuyanlar erken güler. Dili bilen ve doğal konuşma ritmini izleyen Kerem son sözü bekler; yerli filmde böyle bir zaman farkı olmaz. Bu mekanizma anlatılan farkları birlikte açıklar.",
+    "evidence": [
+      "Açıklamadaki soru:\nOfis hep birlikte sinemada; film yabancı bir komedi. Çoğu espride salon, oyuncu daha cümlesini bitirmeden kahkahayı basıyor; Kerem ise hep bir an sonra gülüyor. Necmi: \"Bizim Kerem'in jetonu geç düşüyor.\" Defne: \"Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü. Bu salonda esprileri en iyi anlayan o.\"",
+      "defne: Buldum! Kerem filmin dilini biliyor.\ndefne: Salon espriyi alttaki yazıdan okuyor; Kerem oyuncunun ağzından duyuyor."
+    ],
+    "hiddenAssumptions": [
+      "Filmde altyazı olduğu ve Keremin dili bildiği doğrudan verilmemiş; Defnenin en iyi anlayan yorumu olgu değil."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Kerem altyazıyı daha yavaş okuyor olabilir; bu Defnenin övgüsünü doğrulamaz."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Altyazı ve dinleme zaman farkı önemli ipuçlarını birlikte bağlayan olağan olası mekanizmadır; tek mümkün geçmiş diye sunulmamalı."
+  },
+  {
+    "id": "B-106",
+    "questionHash": "c788ed47e8ebb19af201b5597054387be25480254d8b9e1479bda0de917141d2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Her iş günü bindiği servisin/otobüsün şoförü olabilir.",
+    "reasoning": "Yolcu sabah akşam yarım saat şoförün hemen arkasındaysa uzun yıllar yakın bulunur ama çoğunlukla ensesini görür. Şoför yolcunun gözlerini aynadan tanır. Arkadan görünüş tanımayı tetikler; iş dışı kıyafet ve bağlam yüz yüze tanımayı zorlaştırır.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"",
+      "defne: Buldum! Adam, Hikmet Bey'in servis şoförü.\ndefne: Hikmet Bey yirmi yıldır onu arkadan görüyor; adam da onu yalnız dikiz aynasından."
+    ],
+    "hiddenAssumptions": [
+      "Araç ve oturma düzeni belirtilmemiş; bu bir mekanizma önerisidir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Aynı düzenli yolculukta yüzünü değil arkasını gördüğü başka bir yolcu"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Düzenli sabah/akşam yolculuk, arkadan tanıma ve göz aşinalığı servisşoförü/dikiz aynası mekanizmasına gider. Olası açıklama olarak kabul. İlk deneme kullanıcı örneğiyle ilgili sonraki mesaj gelmeden tamamlandı."
+  },
+  {
+    "id": "B-108",
+    "questionHash": "674b15aa61692fed36375d90a92802ce2824085994d4fb61b69ea2ab589dedf6",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Kerem ve Mecnun âşık; Ferhat değil.",
+    "reasoning": "F,K,M âşık olma değişkenleri olsun. Ferhatın sözü F ve değilK ve değilMdir; bu söz doğru olursa öteki iki söz de doğru olur, tek yalancı koşulu bozulur. Dolayısıyla Ferhat yalan, diğer ikisi doğrudur. F ile M farklı; K ile F de farklıdır. K=M=değilF. F doğru seçeneği Ferhat sözünü doğru yapacağından elenir; F yanlış K ve M doğru kalır.",
+    "evidence": [
+      "Açıklamadaki soru:\nOfisin yılbaşı oyunu \"Aşk Mahkemesi\"nin provası yapılıyor. Hâkim Hikmet Bey; sanıklar Ferhat rolünde Necmi, Mecnun rolünde Sinan, Kerem rolünde İsmet. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim Hikmet Bey: \"Üç sanıktan yalnız biri yalan söylüyor.\"",
+      "defne: Buldum! Ferhat doğru söyleseydi üçü de doğru olurdu.\ndefne: Yalancı Ferhat; Kerem de Mecnun da âşık."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Rollerin isimleri kullanıldı; gerçek kişiler İsmet ve Sinandır."
+  },
+  {
+    "id": "B-110",
+    "questionHash": "bc4d8f9d7265ec1d57522a14d922a3d021bb0d20af7c4c4b8c7b2ed0296a3224",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Mavi kapı.",
+    "reasoning": "Sarı5. Beyazla arasında bir kapı olduğundan beyaz3. Mavi hem3ten hem5ten en az2 uzaklıkta olmalı: yalnız1 olur. Siyah beyazın solunda olduğundan2, kırmızı4. Çıkış beyazdan2 uzakta1 veya5tir. Kırmızı4ten en az2 uzak olması5i eler,1 yani mavi kalır.",
+    "evidence": [
+      "Açıklamadaki soru:\nOfis, Hikmet Bey'in ısmarladığı kaçış odası oyununda. Son odada yan yana beş renkli kapı var: beyaz, kırmızı, mavi, sarı ve siyah; sıraları bilinmiyor. Yalnız biri dışarı açılıyor. Her kapının üstünde bir not var ve notların hepsi doğru. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\"",
+      "defne: Buldum! Sarı en sağda, beyaz ortada; mavi ancak en solda durur.\ndefne: Beyazdan iki kapı uzakta, kırmızıdan da uzak: çıkış mavi kapı."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sol-sağ sıra mavi,siyah,beyaz,kırmızı,sarı."
+  },
+  {
+    "id": "B-111",
+    "questionHash": "d6974644a206b0fe80e9c7e647b888ab0703033d6afd5fc32643af71a6df9ddd",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Cuma.",
+    "reasoning": "İlk sözün doğruluğu doğru günün perşembe/cuma dışında olmasına; üçüncü sözün doğruluğu pazartesi/cumartesi dışında olmasına bağlı. Doğru gün bu dört günün dışındaysa iki ayrı günde doğru söz olur, imkânsız. Perşembe veya cuma ise3.gün doğru gündür: perşembe seçilirse2.gün çarşamba ve ikinci söz doğru çıkarak bozar; cuma seçilirse günler çarşamba-perşembe-cuma olup yalnız son söz doğrudur. Pazartesi/cumartesi seçilirse1.gün doğru,2.gün salı/pazar olur ve ikinci de doğru çıkar. Yalnız cuma kalır.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi'nin torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"",
+      "defne: Buldum! Hiçbirinde doğruyu söylemeseydi birinci ile üçüncü söz çelişirdi.\ndefne: Günler çarşamba, perşembe ve cuma; doğru gün cuma."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Yalancı günlerde bütün cümlenin yanlış olduğu kullanıldı."
+  },
+  {
+    "id": "B-117",
+    "questionHash": "da90a7034251535fd754ecc9baa5a69baf9ba42c844c86eca4d72147841c723c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Okul çıkışı güneş çocukların arkasında olup hareketli gölgelerini dedenin baktığı duvara düşürüyor olabilir.",
+    "reasoning": "Dede yüzü duvardayken gölgeleri görerek çocukların hareket anını izler ve döner. Sabah güneş diğer yöndeyse gölgeler duvara düşmez; aynı bahçe, duvar, gözlük ve kulakla sonuç farkı açıklanır.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet dede torunları Ada ve Efe'yle bahçede \"Heykel\" oynuyor: duvara dönüyor, \"Bir, iki, üç!\" diyor, arkasını dönüyor; kımıldarken yakalanan başa dönüyor. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı.",
+      "defne: Buldum! Okul çıkışı gölgelerimiz dedemin duvarına düşüyor.\ndefne: Öğleden sonra ışık arkamızdan geliyor; dedem dönmeden kimin kımıldadığını görüyor."
+    ],
+    "hiddenAssumptions": [
+      "Bahçe yönü, mevsim, güneş açıklığı ve çocuk konumları verilmemiş.",
+      "Hep kazanma fiziksel mekanizmanın zorunlu sonucu değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Günün saati, sabit duvar ve dönmeden yakalama gölge mekanizmasını destekler. Olası açıklama olarak geçerli; görsel görülmüş sayılmadı."
+  },
+  {
+    "id": "B-121",
+    "questionHash": "c7fb5a647ab6243a2ddeb8fd433cc62ae8972a1167ac162bf06196f5bb309e2f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Minibüs sabah köyden şehre, akşam şehirden köye gidiyor.",
+    "reasoning": "Yusuf sabah biner ve akşam dönüşle eve gelir. Necmi şehirden ancak akşam köye gidebilir; aynı aracın sonraki şehir seferi ertesi sabahtır. Dolayısıyla ulaşım düzeni köylüye günübirlik şehir ziyareti, şehirliye gecelik köy ziyareti sağlar.",
+    "evidence": [
+      "Açıklamadaki soru:\nNecmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.",
+      "hikmet: Buldum! Minibüs geceyi köyde geçiriyor.\nhikmet: Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır."
+    ],
+    "hiddenAssumptions": [
+      "Yürüyerek gitme gibi araç dışı yollar fiilen dışlanmamış; zorunluluk minibüsle ulaşım bağlamındadır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Günde tek gidiş dönüşün başlangıç tarafı belirleyicidir."
+  },
+  {
+    "id": "B-122",
+    "questionHash": "a716dab97640695f36230cccdf25a4b088d57b3089e5ffe8a5ad0939c40f7230",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Dede1920de Osmanlı harfleriyle sağdan sola yazıyordu; Hikmet Latin harfleriyle soldan sağa.",
+    "reasoning": "Normal solak tutuşta soldan sağa ilerlerken sol el az önce yazılmış mürekkebin üstünden geçebilir. Sağdan sola ilerlerken el satırın henüz yazılmamış tarafında kalır. Aynı tutuş ve kuruma hızıyla farkı yazı yönü açıklar.",
+    "evidence": [
+      "Açıklamadaki soru:\nHikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: 1920'de on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.",
+      "defne: Buldum! Senin deden sağdan sola yazıyordu.\ndefne: Sol eli boş kâğıda doğru gidiyor, ıslak satıra hiç değmiyordu."
+    ],
+    "hiddenAssumptions": [
+      "Okulun yeri ve kullandığı alfabe belirtilmemiş; Türkçe tarih bağlamı destekler.",
+      "Her tutuşta sıfır bulaşma garanti edilmez."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [
+      {
+        "title": "MEB — Harf Devrimi Yıllarından Belgeler",
+        "url": "https://turkmasha.meb.gov.tr/seckiler/harf-devrimi",
+        "supports": "1Kasım1928de Arap harflerinden Latin esaslı Türk alfabesine geçiş."
+      },
+      {
+        "title": "TDK Güncel Türkçe Sözlük — Arap alfabesi",
+        "url": "https://sozluk.gov.tr/gts?ara=Arap+alfabesi",
+        "supports": "Arap alfabesinin sağdan sola yazılması."
+      }
+    ],
+    "notes": "Tarih ve yazı yönü güvenilir kurumsal kaynaklarla doğrulandı. Sağdan sola hareketle sol elin ıslak çizginin ardından sürüklenmemesi geometrik mekanizmadır; bütün solaklarda evrensel sonuç iddia edilmiyor."
+  },
+  {
+    "id": "B-125",
+    "questionHash": "e382310856e8ec3af838901e8d2808cc4f9b4f13a01a9ff979c62e7474f9a117",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kelime-kurali",
+    "referenceStatus": "gecerli",
+    "solution": "Sessizlik.",
+    "reasoning": "Sessizlik sözcüğünü sesli söylemek ses üretir ve o andaki sessizliği bozar. Sadece adını söylemek yeterlidir; sır gibi içeriğini anlatmak gerekmez.",
+    "evidence": [
+      "Açıklamadaki soru:\nMesai bitmek üzere, ofiste kimse kalmamış. Necmi çay molasında Defne'ye bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"",
+      "defne: Buldum! Bu sessizlik.\ndefne: Sessizlik dediğin an ses çıkarırsın; sessizlik bozulur."
+    ],
+    "hiddenAssumptions": [
+      "Mutlak sessizlik kastedilmeli; günlük sessizlik düşük sesleri içerebilir.",
+      "Diyalog zaten konuşulurken sessizlik mevcut değildir; bilmece koşullu okunur."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Sükût"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Adı yazmak değil sesli söylemek."
+  },
+  {
+    "id": "P-A03",
+    "questionHash": "bc9f81e7197b65356fa74aead32dc2d24b11b4476d0ffd1d430cf1aea69fc7f6",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Pazartesi kar çizgileri örtüyordu; diğer arabalar da çizgilere göre yanlış park etmişti. Kar eriyince gerçek sınırlar göründü.",
+    "reasoning": "Ocak ayı karı destekler. Hikmet mevcut araçları hizalayarak düz park edebilir fakat hepsi çizgilere göre kayık olabilir. Araca ve yıllardır yerindeki çizgilere dokunulmadan karın erimesi salı günü iki yeri işgal ettiğini açığa çıkarır.",
+    "evidence": [
+      "Ocak ayı. Pazartesi sabah Hikmet Bey arabasını iş yerinin otoparkına, öbür arabaların hizasına dümdüz park etti. Akşam komşusunun arabasıyla eve döndü, kendi arabası otoparkta kaldı. Salı öğlen otoparka gelince herkes gülüyordu: arabası iki park yerinin ortasına, çizgiye yamuk basıyordu. Arabaya kimse dokunmamıştı; çizgiler de yıllardır aynı yerde, kimse boya yapmadı. Ne olmuştu?",
+      "Pazartesi sabahı otopark karla kaplıydı, çizgiler görünmüyordu; herkes birbirinin yanına göre dizildi. Gün içinde kar temizlendi. Salı gelenler çizgilere göre park etti. Pazartesiden kalan tek araba Hikmet Bey'inki olduğu için eski \"kar düzeni\" yalnız onda göründü."
+    ],
+    "hiddenAssumptions": [
+      "Kar yağdığı açıkça söylenmiyor.",
+      "Komşuyla dönüş kendi aracını kullanmadığını açıklar; neden komşuyla döndüğü ayrıca verilmemiş."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referans karın temizlendiğini öneriyor, ilk çözüm erimeyi önerdi; ikisi de çizgileri görünür kılar ve verilen olgulara uyar. Özel kişisel niyet gerektirmeyen sıradan örtülme mekanizması."
+  },
+  {
+    "id": "P-D01",
+    "questionHash": "281983c04453c69b4a0d3d90f074f141e043ec2d19ad13d43a5d1d8e0f1c68dc",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Hasanın kapı deliğinden baktım sözü şüpheli olabilir; bileziği kimin aldığı kesin belirlenemez.",
+    "reasoning": "Standart kapı dürbünü içeriden dışarı bakış içindir; dışarıdan salon ve perde ayrıntısı gördüğü iddiası teknik kuşku yaratır. Fakat kapı deliğinin optiği anlatılmamış; Hasan kapıyı açmış olsa bile hırsız olduğu çıkmaz. Tolganın borcu da kanıt değildir. Yalan söylemek ile bileziği almak eşdeğer değildir.",
+    "evidence": [
+      "Rıza Bey'in yaşlı annesinin altın bileziği, evde kimse yokken komodinin üstünden kaybolmuş; kapı zorlanmamış. Evin anahtarı bir de borçları olduğu herkesçe bilinen yeğen Tolga'da, bir de çiçekleri sulayan kapıcı Hasan'da var; Tolga o gün eve hiç uğramadığını söylüyor. Kapıcı Hasan: \"Üçte faturayı getirdim, zile bastım, açan olmadı. Kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.\" Rıza Bey bileziği kimin aldığını o an anladı. Kim, nasıl?",
+      "Kapıcı. Kapı deliğinden dışarıdan bakınca içerisi görünmez, yalnızca küçük bir ışık noktası görünür. Salonun boş olduğunu, televizyonun açık kaldığını ancak içeri girmiş biri bilebilir."
+    ],
+    "hiddenAssumptions": [
+      "Kapı deliği sıradan anahtar deliği de olabilir.",
+      "Salonu görmesi, kapıyı açması veya yalanı altını aldığını kanıtlamaz."
+    ],
+    "counterexample": "Hasan anahtarıyla faturayı bırakmak için içeri girip bunu gizlemiş olabilir; bileziği ise o gün anahtarıyla girenTolga almış ve uğramadım diye yalan söylemiş olabilir. Mevcut iki kişi/anahtar yeterlidir.",
+    "validAlternatives": [
+      "Hasan içeri girip bakmıştır ama almamıştır.",
+      "Tolga anahtarla girmiş ve yalan söylemiştir."
+    ],
+    "questionEdit": "Kapıcının o gün içeri girdiğini hırsızlıkla ilişkilendiren ek somut kanıt olmadan kesin fail bulmacası olarak kullanma. Kapı deliğinin türü de tanımlanmalı.",
+    "answerEdit": "Referansın televizyon açık kaldı ayrıntısını çıkar; soruda televizyon yok. Kapıdaki görüş iddiası yalan olsa bile bileziği aldığını kanıtlamaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kapı dürbünü hakkındaki dış teknik iddia doğru kabul edilse bile fail çıkarımı geçersiz. Referans ayrıca soruda bulunmayan televizyon kanıtı ekliyor."
+  },
+  {
+    "id": "P-D4-01",
+    "questionHash": "b9921f2e58e8b87af779a52e21dc33759ad458ba4c6f8646c962849fbe2cf46f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Bana bakır parayı vermeyeceksiniz.",
+    "reasoning": "Önerme yanlışsa bakırı vermesi gerekir; ama yanlış önermede hiçbir para vermeyeceğine söz verdi, çelişki. Önerme doğruysa bakırı veremez ve tam bir para vermek zorunda olduğundan altını verir.",
+    "evidence": [
+      "Kral masaya bir bakır ve bir altın para koyar. 'Tek bir önerme söyle. Doğruysa bu paralardan tam birini vereceğim; yanlışsa hiçbirini vermeyeceğim.' Kral sözünü tutacaksa altını garanti eden cümle nedir?",
+      "Bana bakır parayı vermeyeceksiniz.\n\nHiçbirini vermemesi cümleyi doğru yapar ve ödeme zorunluluğu doğurur. Bakırı vermesi cümleyi yanlış yapar ve ödeme yasağını çiğner. Yalnız altını vermek tutarlıdır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [
+      "Bana altın parayı vereceksiniz veya hiçbir para vermeyeceksiniz."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tek para koşulu iki parayı birlikte vererek kaçışı kapatır."
+  },
+  {
+    "id": "P-D4-02",
+    "questionHash": "549d0dc6dba3750eeaf2b05b076898eaa47dfdb172e35640cda0b4b4775650a4",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Herhangi10 sikkeyi ayır ve bu10un tamamını çevir.",
+    "reasoning": "Ayrılan10da k yazı varsa kalan90da10-k yazı vardır. Ayrılan grubu ters çevirmek yazı sayısını10-k yapar. İki grup eşitlenir; yüzlerin dokunarak tanınması gerekmez.",
+    "evidence": [
+      "Karanlıkta 100 sikkenin tam 10'u yazı tarafı yukarı duruyor. Dokunarak yüzlerini ayıramıyorsun; sayabilir ve çevirebilirsin. İki grupta eşit sayıda yazı olması nasıl garanti edilir? Grup büyüklükleri farklı olabilir.",
+      "Herhangi 10 sikkeyi ayır ve bu 10'un hepsini çevir.\n\nAyırdığın 10 sikkenin başlangıçta kaç tanesi yazıysa, geri kalan grupta toplam 10'dan o kadar eksik yazı vardır. Ayrılan grubu çevirmek de aynı sayıda yazı üretir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Grup büyüklüklerinin eşit olması gerekmiyor."
+  },
+  {
+    "id": "P-D4-06",
+    "questionHash": "fa832b567ceba42bfdf7c723da2f6d939694fd1859512db2a880149127fedd5e",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Eşi hayırcıdır.",
+    "reasoning": "Adam evetçi ise sorduğu farklı mıyız sorusunun cevabı evet olmalı; eşi karşı tür yani hayırcıdır. Adam hayırcı ise cevap hayır olmalı; eşi aynı tür yani yine hayırcıdır.",
+    "evidence": [
+      "Adada evetçiler yalnız doğru cevabı evet olan, hayırcılar yalnız doğru cevabı hayır olan sorular sorar. Bir adam eşine 'İkimiz farklı türlerden miyiz?' diye sorar. Eşi hangi türdendir?",
+      "Eşi hayırcıdır. Adam evetçiyse farklı türdendirler; adam hayırcıysa aynı türdendirler. Adamın türü belirlenemez."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Konuşanların cevap vermesi değil soru seçme kuralı kullanıldı."
+  },
+  {
+    "id": "P-D4-08",
+    "questionHash": "995255ea3451856c026303c3021e35b6de0c93f30f9f6b0d4eaf847620a8b4c0",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "4 kişiyle.",
+    "reasoning": "Cevaplar0dan8e kadardır.8 diyen herkesle eşi dışında tokalaşır;0 diyen onun eşidir. Bu çifti çıkarınca kalan cevaplar1 azalır;1 ile7,2 ile6,3 ile5 eş çiftleri olur. Geriye4 diyen ev sahibinin eşidir.",
+    "evidence": [
+      "Ev sahibi çift dahil beş çift bir davette. Kimse kendisi veya eşiyle tokalaşmaz; her çift kişi en fazla bir kez tokalaşır. Ev sahibi diğer dokuz kişiye kaç kişiyle tokalaştıklarını sorar; dokuz ayrı cevap alır. Eşi kaç kişiyle tokalaşmıştır?",
+      "4. Cevaplar 0–8'dir; eşler 0/8,1/7,2/6,3/5 biçiminde eşleşir. Geriye ev sahibinin eşi için 4 kalır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Dokuz ayrı cevap tam0..8 aralığını doldurur."
+  },
+  {
+    "id": "P-D4-11",
+    "questionHash": "860875607851a3fe420fdb4c4c26112f348de73858b87095f0dd62cd009d3af3",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Bir sayıcı seçilir. Diğer99 kişi yalnız ilk fırsatlarında ampulü sönük bulunca yakar, sonrasında hiç dokunmaz. Sayıcı her yanık bulduğunda söndürür ve sayar;99da herkesin girdiğini ilan eder.",
+    "reasoning": "Her yakma farklı bir sayıcı dışı mahkûmun tek sinyalidir; sayıcı99 sinyal alınca99unu ve kendisini doğrular. Herkes tekrar tekrar girdiğinden açık sinyaller sonunda toplanır ve sinyalini vermeyenler sonunda sönük ampule rastlar.",
+    "evidence": [
+      "100 mahkûm önceden konuşabilir. Sonra görüşemezler; bir odaya sırayla tek tek alınırlar. Odanın başlangıçta sönük tek ampulünü açıp kapatabilirler. Herkes odaya tekrar tekrar girecektir. Birisi herkesin en az bir kez girdiğini kesin bilirse hepsi kurtulur. Plan nedir?",
+      "Bir sayaç seçilir. Diğer 99 kişi hayatlarında yalnız bir kez, sönük buldukları ampulü yakarak sinyal bırakır. Ampul yanıyorsa beklerler. Yalnız sayaç ampulü söndürür ve her söndürüşü sayar. 99 sinyal tamamlanınca herkesin geldiği kesindir."
+    ],
+    "hiddenAssumptions": [
+      "Ampulün başlangıçta sönük olduğu ve müdahale eden başka kimsenin olmadığı önemli."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Tekrar tekrar girme adalet koşulu sonlanmayı sağlar; süre sınırı çıkarılmaz."
+  },
+  {
+    "id": "P-D5-H04",
+    "questionHash": "561f6fe0383cca359b49abeea3a4ae5b6078eccd2fc6a270dbb468ec834528dc",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "En az32 alıcıya başlayıp her hafta grubu iki tahmin arasında bölerek yalnız doğru tahmini alanlara devam etmiş olabilir.",
+    "reasoning": "İki olası sonuç için32 kişiden16sına birini16sına diğerini yollar. Sonraki haftalarda doğru dal16→8→4→2→1 diye süzülür. Beş tahmini de doğru alan en az bir kişi kalır; Derya o kişi olabilir. Hiç maç sonucu bilinmek zorunda değildir.",
+    "evidence": [
+      "Derya’ya tanımadığı birinden beş hafta üst üste mesaj geliyor. Her mesaj, ertesi gün oynanacak ve beraberlikle bitmeyecek bir maçın kazananını söylüyor. Beşi de doğru çıkıyor. Mesajlar maçlardan önce okunmuş; sonradan değiştirilmemiş ve maçlar ayarlanmamış. Altıncı hafta yabancı, “Sistemimin çalıştığını gördün; bundan sonrası ücretli” diyor. Yabancı tek bir maçın sonucunu bile önceden bilmeden, Derya gibi bir alıcıya bu kusursuz geçmişi nasıl göstermiş olabilir?",
+      "İlk hafta çok sayıda kişiyi ikiye ayırıp karşıt tahminler yollar. Sonraki hafta yalnız doğru tahmin gönderdiği kişilere devam eder, onları da ikiye ayırır. Yanlış tahmin alanlara artık yazmaz. Derya sürekli doğru tahmin gelen dalda kalmıştır; öbür dalları görmez.\n\nGönderenin bütün tahminlerinin kaydı ile Derya’nın gördüğü kayıt aynı şey değildir. Başarısız alıcıların sessizce bırakılması, geleceği bilmeden hatasız görünen bir müşteri geçmişi oluşturabilir."
+    ],
+    "hiddenAssumptions": [
+      "Yabancının başka alıcılara mesaj göndermediği söylenmiyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Daha büyük havuzda aynı eleme"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Seçilmiş geçmiş gelecekteki tahmin gücünü kanıtlamaz."
+  },
+  {
+    "id": "P-D5-H12",
+    "questionHash": "896963509513fcdd7db3c0a8d47863390664a91b62f75175047a6dc189b4a733",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Müzik önceki bir çalışmanın kaydından çalıyor olabilir.",
+    "reasoning": "Öksürük, yanlış nota ve dış korna gibi bağımsız olayların aynı sırada aynı yerde tekrarı tekrar oynatılan kayıtta doğal olarak oluşur. Koridorda müzik duymak canlı piyano çalışıldığını artık ayırt ettirmez.",
+    "evidence": [
+      "Bir genç odasında her akşam piyano çalıştığını söylüyor. Annesi kapıyı açmıyor ama koridordan bir saat boyunca müzik duyuyor. Üç akşam sonra annesi aynı yerde aynı öksürüğü, hemen ardından aynı yanlış notayı ve dışarıdan gelen aynı kornayı duyduğunu fark ediyor. Bu sesler oğlunun çalıştığını neden artık güvenilir biçimde göstermiyor?",
+      "Duyulan şey canlı çalışmadan çok, aynı performans kaydının tekrar çalınmasına benziyor. Yanlış nota tek başına tekrar edebilir; aynı öksürük ve dış korna dizisinin onunla birlikte aynen tekrarlanması kayıt açıklamasını güçlendirir.\n\nYanlış notanın alışkanlıkla tekrarlanması mümkünken bağımsız çevre seslerinin aynı düzenle dönmesi başka bir nedene işaret eder. Bir ses kaydı, kapı arkasından duyulan performansı sanatçının o anda çaldığını göstermeden üretebilir."
+    ],
+    "hiddenAssumptions": [
+      "Kayıt hipotezi güçlüdür; canlı çalışma mantıken imkânsız değildir.",
+      "Kayıt çalarken gencin ayrıca çalışıp çalışmadığı çıkmaz."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Aynı yanlış notayı alışkanlık diye açıklamak mümkün; bağımsız öksürük ve korna dizisi birlikte kayıt mekanizmasını güçlendiriyor. Kesin canlı değil iddiası yok."
+  },
+  {
+    "id": "P-D5-H24",
+    "questionHash": "b022ec08579b2c6e0f78c0bf58f760d58142ceba8c31464a12589a39d7806752",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Bir göktaşı araca çarpmış; meteoritle birlikte belgelenen özgün olay nesnesi koleksiyon değeri kazanmış olabilir.",
+    "reasoning": "Kaportadaki delik ve yanındaki taş çarpma kalıntısıyla, gökteki ışık çizgisi ve videolar atmosferik geçişle uyumludur. Alıcı tamirli sıradan arabayı değil olayın dokunulmamış kanıtını almak ister; deliğin korunması bu özgünlük değerini açıklar.",
+    "evidence": [
+      "Eski ve sıradan bir araba, kimse içindeyken değil evin önünde park hâlindeyken ağır hasar alıyor. Sahibi önce üzülüyor. Ertesi gün arabayı almak isteyenler geliyor; motorun çalışıp çalışmadığından çok, kaportadaki deliğe ve arabanın yanında bulunan taşa bakıyorlar. Bir alıcı, deliğin hiç düzeltilmemesini istiyor. Olay, o gece gökyüzünde görülen ışık çizgisinin videolarıyla birlikte haber olmuş. Hasar nasıl arabanın sıradan bir tamir görmüş arabadan daha değerli olmasına yol açmış olabilir?",
+      "Arabaya bir göktaşı çarpmış olabilir. Değer artık yalnız arabanın ulaşım aracı olarak durumunda değil, belgelenmiş nadir olayın özgün parçası olmasındadır. Deliği onarmak, satın almak istedikleri olay izini bozabilir.\n\nTaşa gösterilen ilgi, gökyüzü videosu ve onarım istememeleri birlikte arabanın işlevinden farklı bir değer kaynağına işaret eder. Kötüleşen teknik durumla artan koleksiyon/tarihsel ilgi aynı anda mümkün olur."
+    ],
+    "hiddenAssumptions": [
+      "Taşın gerçekten göktaşı olduğunun uzman doğrulaması metinde yok.",
+      "Değer artışı kesin piyasa miktarı değil olası koleksiyon talebidir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Taş, gökyüzü videosu, delik ve onarım istememe birlikte özgün olay/koleksiyon değerine gider. Soru olası mekanizma soruyor; kesin meteor kimliği veya piyasa fiyatı ileri sürülmüyor."
+  },
+  {
+    "id": "P-D5-R01",
+    "questionHash": "aa986e5d1a1314af59a374f181837ac3b927e032b126c8a7d26f0dad72a62d05",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet: çatıda bir ucu yalnız, diğerlerini ikişer bağlı bırak; bodrumda bu1+2+2 gruplarını bul. Tekli A, çiftler X1-X2 ve Y1-Y2 diye etiketle. İlk bağlantılar yukarıda dururken bodrumda A-X1 ve X2-Y1 bağla, Y2yi yalnız bırak. Çatıya dön, yukarıdaki eski bağlantıları ayırıp yeni bağlantıları test et.",
+    "reasoning": "Çatıda başlangıç tekli ucun A olduğu bilinir. A ile bağlı uç X1dir; X1in ilk çatı grubundaki eşi X2dir. X2 ile bağlı öteki uç Y1, onun ilk çatı grubundaki eşi Y2dir. Böylece bütün uçlar bodrumdaki geçici etiketlerle eşleşir. Bodrum testleri başlangıçtaki çatı bağlantılarıyla grupları verir; dönüşte onları sökmek alttaki çapraz bağlantıların ayırt edilmesini sağlar.",
+    "evidence": [
+      "Bir elektrikçi çatıda, bodruma kadar inen beş kablonun uçlarını buluyor. Bodrumdaki beş uçla hangilerinin eşleştiği bilinmiyor. Kablolar sağlam, aynı renkte ve duvarın içinde izlenemiyor. Elektrik kapalı. Elektrikçi uçları geçici olarak birbirine bağlayabilir; elindeki test cihazı, aynı yerdeki iki uç arasında bir bağlantı yolu olup olmadığını gösteriyor. Çatıda başlayan elektrikçi yalnızca bir kez bodruma inip çatıya dönerek, aynı kablonun iki ucuna aynı etiketi yapıştırabilir mi? Yardımcı, telefon ve uzaktan kumandalı cihaz yok. İş yalnız etiketlemek; geçici bağlantıları sonradan sökmek bu sınava dahil değil.",
+      "Evet. Çatıda iki ayrı kablo çifti oluşturup bir kabloyu tek bırakır; hangi uçların ilk çiftler olduğunu not eder. Bodruma iner: test cihazıyla iki çifti ve tek ucu ayırt eder. Tek uca 1, çiftlerden birinin uçlarına 2 ve 3, öbür çiftin uçlarına 4 ve 5 etiketlerini takar. Bodrumda 1'i 2'ye, 3'ü 4'e bağlar; 5'i tek bırakır. Çatıya dönünce ilk bağlantıları söker. Başta tek bıraktığı kablo 1'dir. Testte ona bağlanan uç 2'dir. 2'nin ilk eşinin 3 olduğunu eski notundan bilir. Testte 3'e bağlanan uç 4'tür. Onun ilk eşi de 5'tir.\n\nİlk ve ikinci eşleştirmeler tek uzun zincir oluşturur. Başlangıçtaki tek kablo zincirin bilinen başlangıcıdır; eski çift ve yeni çift bilgilerini sırayla kullanmak bütün etiketleri belirler. Her kabloyu başlangıçta tek başına tanımak gerekmez."
+    ],
+    "hiddenAssumptions": [
+      "Bodrumdaki bağlantılar yapılırken geçici test kabloları dışında ek yollar kalmamalı.",
+      "Güvenli enerji kesimi soruda sağlanmış."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İki eşleştirmeyi aynı anda bağlantılı tek zincir gibi düşünmek açıklayıcıdır; testte ikinci düzeni okumadan önce ilk çatı bağlantıları sökülmelidir. Referans bunu sağlıyor."
+  },
+  {
+    "id": "P-D5-S05",
+    "questionHash": "c01773437da783c66df46724ab8d98ea8065f8786bdf63e10a934dcbe0733bf7",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Beyaz oynayan ustanın hamlelerini kendi beyaz oyununa, öbür ustanın siyah cevaplarını kendi siyah oyununa aynen aktarır.",
+    "reasoning": "İki odada aynı satranç konumu oluşur; ustalar fiilen birbirleriyle oynar. Sonuç kesin ise adam bir oyunda kazanıp ötekinde kaybeder; berabere ise ikisinden yarımşar alır. Toplam1 puan olur.",
+    "evidence": [
+      "Taşların nasıl hareket ettiğini bile bilmeyen bir adam, iki satranç ustasıyla ayrı odalarda aynı anda oynuyor. Bir ustaya karşı beyaz, diğerine karşı siyah taşlarla oynuyor. Saat kullanılmıyor; adam odalar arasında gidip gelebiliyor ve hamleleri kaydedebiliyor. Hileli taş, gizli bilgisayar veya dışarıdan yardım yok. Adam iki maçın toplamında en az bir puan alacağını söylüyor: galibiyet bir, beraberlik yarım puan. Bunu satranç öğrenmeden nasıl yapabilir?",
+      "Siyah oynadığı odadaki ustanın ilk hamlesini, beyaz oynadığı odada kendi hamlesi olarak yapar. Oradaki ustanın cevabını diğer odaya taşır. Böylece iki usta gerçekte birbirine karşı tek oyun oynar. Adam bir odada kazanırsa diğerinde kaybeder; oyun berabere biterse iki odada da berabere kalır. Toplam puanı bir olur.\n\nİki tahtadaki durumlar aynı tutulur. Adam ustaların kararlarını taşıyan bir aracı olduğu için kendi satranç becerisine ihtiyaç duymaz."
+    ],
+    "hiddenAssumptions": [
+      "Hamle kaydı ve taşı tanıma/yerini kopyalama becerisi gerekir; hareket kurallarını bilmesi gerekmez.",
+      "Sonsuz sürdürme yerine normal sonlanma/beraberlik kuralları uygulanmalı."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Saat olmaması odalar arası aktarımı mümkün kılar."
+  },
+  {
+    "id": "P-D5-S07",
+    "questionHash": "8eb7fe5582cc2085de4bc4e030e0561eb14d1f2ba1bd371bf78f99031a06100e",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet. Ada elinin bir doğru olduğu yeniden etiketlenmiş7 noktalı Fano düzleminin7 üçlüsünü duyurur. Bora bu listede kendi eliyle kesişmeyen tek üçlüyü bulur; bu Adanın elidir. Kalan tek kartı yani Cemin kartını açıklar. Ada da kendi eli ve bu karttan Boranın elini bulur.",
+    "reasoning": "Örnek Fano aile:123,145,167,246,257,347,356. Her iki üçlü kesişir; bu yüzden Boranın3 kartından kaçınan iki ayrı üçlü olamaz, yoksa kalan4 kart içinde iki üçlü en az2 ortak nokta taşır ve Fano özelliğini bozar. Gerçek Ada üçlüsü var olduğundan tek kalır. Cem kendi kartını içermeyen4 olası Ada üçlüsü görür; diğer her kart bu4 üçlünün tam2sinde bulunur. Böylece hiçbir kartın Ada/Bora sahibi kesinleşmez. Boranın duyurusu Cemin zaten bildiği karttır.",
+    "evidence": [
+      "Kamuya açık7üçlü:123,145,167,246,257,347,356; her kart çifti tam1kez birlikte.",
+      "Yerel tam sayım:30Fano ailesi×7Ada eli×4Bora seçimi=840dağılımda bütün bilgi/gizlilik koşulları geçti."
+    ],
+    "hiddenAssumptions": [
+      "Yöntem her ele uygulanacak biçimde yeniden etiketlenmeli; Ada hangi üçlünün gerçek olduğunu söylemez.",
+      "Önceden gizli şifre gerekmez; mümkün bütün etiketlemeler açık yöntemin parçasıdır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Fano ailesinin30yeniden etiketlenmiş çeşidinde bütün840uyumlu aile/el dağılımı hesapla denetlendi: Boranın tek ayrık eli bulması, Cemin4olası el görmesi ve her bilinmeyen kartın2/4kez yer alması doğrulandı. Referansın rastgele uygun aile seçimi ek sızıntıyı önlüyor."
+  },
+  {
+    "id": "P-D5-S08",
+    "questionHash": "fe3d076e43d8800c79800d0529352718943e1587d5c4aa211d4bca1974f1c8f1",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Strateji çalma kanıtıyla ilk oyuncunun bir kazanma stratejisi olduğunu bilir.",
+    "reasoning": "Sonlu, beraberliksiz oyunda her konum kazanan veya kaybedendir. Üst sağ tek kareyi alma hamlesini düşün. Bu hamle kazanıyorsa yeter. Kaybettiriyorsa rakibin onu kazanan konuma götüren bir cevabı vardır. İlk oyuncu bu cevaptaki kareyi en baştan alabilirdi: her yasal kesim üst sağ kareyi de içerdiği için aynı son konum elde edilir. Böylece rakibe kaybeden konum bırakır. Dolayısıyla bütün ilk hamlelerin kaybetmesi imkânsızdır.",
+    "evidence": [
+      "İki kişi karelere ayrılmış dikdörtgen çikolatadan sırayla parça koparıyor. Seçilen kareyle birlikte onun sağındaki, üstündeki ve sağ üst bölgesindeki bütün kareler alınır. Sol alt kare acıdır; onu almak kaybettirir. Başlangıçta birden fazla kare vardır. İlk oyuncu, kazanacağı ilk hamleyi henüz bulamamış olsa bile doğru oynarsa kazanabileceğinden nasıl emin olabilir?",
+      "Önce yalnız sağ üst kareyi aldığını düşünsün. Bu hamle kazandırıyorsa mesele bitti. Kaybettiriyorsa rakibin buna karşı kazandıran bir cevabı vardır. O cevap, ilk oyuncunun başlangıçta doğrudan yapabileceği bir hamledir; çünkü sağ üst kareyi de zaten kaldırır. İlk oyuncu o cevabı ilk hamlesi olarak kullanabilir. Dolayısıyla ilk oyuncunun en az bir kazandıran hamlesi mutlaka vardır.\n\nRakibin varsayılan kazanma planının ilk adımı başlangıçta da uygulanabilir; bu, ilk oyuncunun hiç kazanma yolu olmadığı varsayımını bozar."
+    ],
+    "hiddenAssumptions": [
+      "Dikdörtgenin en az2 kare olması ilk üst sağ karenin acı kare olmamasını sağlar."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Varlık kanıtı belirli bir dikdörtgen için hamleyi hesaplamaz."
+  },
+  {
+    "id": "P-D5-S09",
+    "questionHash": "88fd709ffaa4e4cf14665c11c7fca315f01eb56887826b9e67494fd36f7a6023",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Başlangıç sıra numaralarını tek/çift diye ayırıp toplamı büyük olan pariteyi seçsin; bütün hamlelerinde o paritenin uçta bulunan çekini alsın.",
+    "reasoning": "Başta uçlar zıt paritededir. Seçilen parite alınınca rakibe aynı öteki pariteden iki uç kalır; rakibin ardından tekrar zıt pariteli uçlar oluşur. İlk oyuncu seçtiği paritedeki bütün çekleri alır; bunların toplamı toplam değerin en az yarısıdır.",
+    "evidence": [
+      "Bir masada yan yana çift sayıda açık hediye çeki var. Değerleri farklı olabilir ama negatif değildir. İki kardeş sırayla yalnız sol veya sağ uçtaki çeki alabilecek. İlk başlayan, çeklerin dizilişi ne olursa olsun toplam değerin en az yarısını alacağı bir plan kurabilir mi?",
+      "Evet. Başlangıçtaki tek sıralı ve çift sıralı çekleri ayrı düşünür; toplamı daha büyük olan grubu hedefler. İlk uçtan doğru grubu alarak başladığında her kendi sırasında yine o gruptan bir uç bulur. Rakibin her hamlesi öteki gruptan olmak zorunda kalır. Böylece seçtiği başlangıç grubunun tamamını alır.\n\nÇift uzunluklu sıranın iki ucu farklı türdendir. İlk oyuncunun hamlesinden sonra kalan sıranın iki ucu aynı, rakibin zorunlu olarak alacağı türdendir; bu döngü sürer."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Çift sayıda çek şartı önemlidir."
+  },
+  {
+    "id": "P-D5-S14",
+    "questionHash": "fb49b4242d8247a5132a0640ade7ff158da38a6d790a4d4193a72a50ca0b610a",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Bora veya Cem etabı kazanırsa finalist olarak mutlaka Ardayı seçecektir.",
+    "reasoning": "Arda etabı bırakınca etabı kazanabilecekler Bora ve Cemdir. Her ikisi de diğerine karşı Ardayı tercih ettiğinden hangi sonuç gelirse gelsin Arda finale alınır. Böylece finalist olmayı koruyup yorulmayı önler.",
+    "evidence": [
+      "Bir yarışmada Arda, Bora ve Cem kalmış. Son dayanıklılık etabını kazanan, öteki ikisinden birini finaldeki rakibi olarak seçecek. Bu etabı bırakmak yarışmadan tamamen çekilmek değil; bırakan kişi finalist seçilebiliyor. Bora ile Cem finalde birbirleri yerine Arda’yla karşılaşmayı kesin olarak tercih ediyor ve seçimlerini bu tercihe göre yapacaklar. Arda’nın amacı gücünü koruyarak finale kalmak. Daha yorulmamışken etabı bırakıyor. Seyirciler şansını harcadığını düşünüyor. Arda neyi fark etti?",
+      "Yarışı Bora kazanırsa Arda'yı, Cem kazanırsa yine Arda'yı finale götürecek. Arda yarışı kazanmak zorunda değil; iki rakibinin de tercih ettiği finalist olduğu için yorulmadan aynı yere ulaşabilir.\n\nArda'nın finale geçişini kendi başarısı kadar kazananın seçeceği rakip belirler. Arda kendini seçilebilir rakip olarak tutup kazanma yükünü ötekilere bırakır."
+    ],
+    "hiddenAssumptions": [
+      "Bora veya Cemden birinin etabı tamamlayacağı ve kuralların belirtildiği gibi seçim yaptıracağı varsayılır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Finali kazanma garantisi değil finale seçilme garantisi."
+  },
+  {
+    "id": "P-D5-S21",
+    "questionHash": "fd92b1da56f4659065a7e574c3ae49a95bfd58e3e740ea905e857559cae65f66",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Görevli, kadının topuk/ayakkabı sesinden cinsiyetinin anlaşılmasını önlemek için sahneye gelişte duyulan ayak sesini kendisi sağlıyor olabilir.",
+    "reasoning": "Kadın ayakkabılarını çıkarınca onun ayak sesi kimlik/cinsiyet ipucunu azaltır. Görevlinin yanında ve onunla eş zamanlı yürümesi duyulan adımların adayın hareketi sanılmasına veya sabit bir standart giriş sesi oluşturmasına yarar; çalmadan ayrılması müzikle değil anonimlikle ilgili olduğunu açıklar.",
+    "evidence": [
+      "Bir keman seçmesinde jüri, adayları görmeden yalnız çalışlarını dinleyecek. İsimler okunmuyor; sahneyle jüri arasında bir perde var. Sırası gelen kadın, sahneye çıkmadan ayakkabılarını çıkarıyor. Görevli onun yanında ayakkabılarıyla yürüyor, kadın durunca o da duruyor; sonra tek nota çalmadan kenara çekiliyor. Kemanı kadın çalacağına göre görevlinin bu yürüyüşteki işi ne olabilir?",
+      "Kadının topuk sesleri, perdeye rağmen kimliği hakkında ipucu verebilir. Kadın sessiz yürürken görevli olağan ayak seslerini sağlıyor; böylece yalnızca 'birisi sahneye geldi' sesi duyuluyor. Amaç, görüntüde kapatılan bilginin yürüyüş sesinden geri sızmasını önlemek.\n\nPerde yalnız görsel bilgiyi kapatıyor; jüri salona giriş seslerini hâlâ duyuyor. Ayakkabıları çıkarma ile görevlinin eşzamanlı yürüyüşü birlikte düşünülünce bir sesin yok edilip daha az ayırt edici bir sesle değiştirilmesi açıklaması çıkar. Görevlinin performansa katılmaması bu ayrımı destekler."
+    ],
+    "hiddenAssumptions": [
+      "Kadının ayakkabı türü ve jürinin cinsiyet önyargısı açık verilmemiş.",
+      "Görevlinin sesinin cinsiyeti kesin gizleyeceği garanti değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Görevli adayı sesle yönlendiren bir refakatçi de olabilir; görme engeli verilmediğinden bunun için ek varsayım gerekir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Topuk sesini bastırma/sabit ayak sesi sağlama sahneye giriş, ayakkabı çıkarma, eşzamanlı yürüme ve çalmadan ayrılmayı birlikte açıklar. Belirli cinsiyetin sesle kesin anlaşıldığı veya jüri davranışına evrensel yasa iddiası gerekmez."
+  },
+  {
+    "id": "P-D5-Y02",
+    "questionHash": "cd4348a52fc8e0d5a8045a2550cbe0d061b1df38ab3df6e96baf9917cf0ca10c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet, en geç bir dakikada.",
+    "reasoning": "Aynı hızdaki iki robotun çarpışıp dönmesi, kimliklerini değiştirerek birbirinin içinden geçmelerine eşdeğerdir. Kimlikleri izlemezsek her hareket doğrusal olarak bir uca sürer ve en uzak uç bile bir dakikalıktır. Bu yüzden tüm çıkışlar bir dakikayı aşmaz.",
+    "evidence": [
+      "Bir sergide, tek sıra ilerleyen küçük robotlar dar bir rayın üzerindedir. Hepsi aynı hızla yürür. İki robot karşılaşınca duraksamadan ikisi de geri döner. Rayın ucuna gelen robot kendiliğinden raydan çıkar. Görevli, robotların birbirlerini geri gönderip duracağını, serginin kapanışına yetişemeyeceğini düşünüyor. Rayın bir ucundan öbürüne yürümek bir dakika sürdüğüne göre bütün robotlar bir dakikada raydan çıkmış olur mu?",
+      "Evet. Robotların kimliklerini bırakıp yalnız konumlarına bakınca, çarpışıp geri dönmeleri birbirlerinin içinden geçmeleriyle aynı manzarayı verir. İçinden geçtiklerini düşünürsek her hareket en geç bir dakika içinde bir uca ulaşır.\n\nEşit hızlı iki robotun çarpışmasından sonraki iki hareket, robotların adlarını değiştirirsek hiç çarpışmamış iki hareketle aynıdır. Bütün sistem bu kimlik değişimleriyle çarpışmasız yürüyüşe eşdeğerdir."
+    ],
+    "hiddenAssumptions": [
+      "Robotlar noktasal/ihmal edilebilir uzunlukta ve karşılaşmalar gerçekten duraksamasız varsayılır; sıkışan sonlu gövdeler modeli ayrı."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Kimliğin değişmesi çıkış zamanlarını değiştirmez."
+  },
+  {
+    "id": "P-D5-Y03",
+    "questionHash": "0f43337bc07748e611564d941db670d8ecc57ff9974d78ab3e8c52530ed734c0",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet. Herkes kendi numaralı çekmeceden başlayıp içindeki dosya numarasının çekmecesine ilerlesin. Yardımcı4ten uzun döngü varsa onu tek takasla ikiye bölsün.",
+    "reasoning": "Yerleşim bir permütasyondur; çalışan kendi döngüsünü izler ve döngü uzunluğu≤4se dört açışta bulur.8 elemanda4ten uzun en fazla bir döngü bulunur. Uzunluğu5..8 olan döngüde yaklaşık karşılıklı iki konumdaki dosyaları takas etmek döngüyü floor(k/2),ceil(k/2) uzunluklarında iki döngüye böler; ikisi de≤4tür. Uzun döngü yoksa takasa ihtiyaç yok.",
+    "evidence": [
+      "Bir arşiv oyununda sekiz çalışanın dosyaları 1–8 numaralı sekiz çekmeceye birer tane konmuştur. Dosyalar da 1–8 numaralıdır. Her çalışan tek başına girip en çok dört çekmece açarak kendi dosyasını bulmalıdır; çıktığında her şeyi eski yerine koyar ve kimseye haber vermez. Öncesinde ortak bir plan yapabilirler. Bir yardımcı, oyun başlamadan bütün çekmeceleri görebilir ve yalnızca iki dosyanın yerini değiştirebilir. Yerleşim nasıl olursa olsun, bu tek takas herkesi kurtarabilir mi?",
+      "Evet. Çalışan kendi numarasındaki çekmeceden başlar; içinden çıkan numaranın çekmecesine geçer ve bu zinciri izler. Yardımcı, dosyaların oluşturduğu numara döngülerini inceler. Dörtten uzun bir döngü varsa, döngüde aralarında dört adım bulunan iki çekmecenin içeriğini değiştirerek uzun döngüyü en çok dörderlik iki döngüye böler. Yoksa değişiklik yapması gerekmez.\n\nSekiz elemanda dörtten uzun iki ayrı döngü olamaz. Tek uzun döngü de bir takasla 4 ve kalan uzunluk olarak bölünür. Bundan sonra herkes kendi numarasını en çok dört adımda bulur."
+    ],
+    "hiddenAssumptions": [
+      "Yalnızca iki dosyanın yerini değiştirebilir ifadesi en çok bir takas diye okundu. Tam bir takas zorunluysa da uygun iki kısa döngü birleştirilerek veya≥2 döngü bölünerek sınır korunabilir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referans uzun döngüyü4ve(k−4)olarak, ilk çözüm yaklaşık yarıya bölüyor;5≤k≤8için ikisi de en çok4boylu döngüler verir. Takasın en fazla1olduğu olağan okuma."
+  },
+  {
+    "id": "P-D5-Y06",
+    "questionHash": "9a6ea4186cfcfdd17c47e149dfb77a5080f00076a87f8af6560ada90b6caf0a0",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet; toplam kablo uzunluğunu en aza indiren birebir eşleştirme kesişmesizdir.",
+    "reasoning": "Sonlu6! eşleştirmeden en kısa toplamlısını seç. İki kablo iç noktada kesişse, kesişen lamba-priz eşlerini çapraz değiştirince üçgen eşitsizliğiyle toplam uzunluk kesin azalır. Üç noktanın doğrusal olmaması eşitlik/üst üste gelme durumunu önler. Bu minimumluğa aykırıdır.",
+    "evidence": [
+      "Bir açık hava sergisinde zemine sabitlenmiş altı lamba ve altı priz var. Her lambaya bir priz bağlanacak, her priz yalnız bir kez kullanılacak. Kablolar yerde dümdüz uzanacak; yerden kaldırılamayacak ve birbirinin üzerinden geçemeyecek. Yerleri yeniden seçmek yasak. Teknik sorumlu, yerleşimi henüz görmeden 'Her durumda bunu yapabiliriz' diyor. Üç bağlantı noktasının aynı doğru üzerinde bulunmadığı biliniyorsa sorumlu haklı mı?",
+      "Evet. Bütün olası eşleştirmeler içinde toplam kablo uzunluğu en kısa olanı seç. İki kablo kesişseydi o ikisinin prizlerini çapraz biçimde değiştirerek toplam yolu kısaltabilirdin. Bu, en kısa seçildiğiyle çelişir. Dolayısıyla en kısa eşleştirmede kesişme yoktur.\n\nKesişme noktasında iki bağlantının uçlarını yeniden eşleştirmek, iki kırık yolu iki düz kirişe dönüştürür; üç nokta doğrusal olmadığından toplam uzunluk kesin azalır."
+    ],
+    "hiddenAssumptions": [
+      "Düzlemde başka engeller veya dış sınır kısıtları verilmemiş."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Önceden yerleşimi görmek varlık kanıtı için gerekmez."
+  },
+  {
+    "id": "P-D5-Y08",
+    "questionHash": "ddfd27b0e48713ed18d4f289343f326483e9b45665c846ec471238b78e45ae0f",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "İpi tutmadan önce kollarını çaprazla; her elinle bir ucu alıp kollarını çöz.",
+    "reasoning": "Başlangıçtaki kol çaprazı, uçları bırakmadan kolları açınca ipin üzerine bir basit düğüm olarak aktarılır. Uçlar aynı ellerde kalır; ilk çaprazlama henüz ip tutulmadan yapılır.",
+    "evidence": [
+      "Masada düz bir ip duruyor. Bir ucunu sağ elinle, öbür ucunu sol elinle tutacaksın. İpi eline aldıktan sonra iki ucunu da bırakmadan ortasına bir basit düğüm atman isteniyor. İpi el değiştirmek de yasak. Başlamadan önce ne yaparsan bu işi başarırsın?",
+      "İpi almadan önce kollarını çapraz bağlarsın. Kolların çaprazken iki ucu kavrar, sonra kollarını açarsın; kollarındaki çaprazlık ipin düğümüne aktarılır.\n\nİp tutulduktan sonraki yasak, başlangıçta kolların düz olması gerektiğini söylemez. Düğüm için gereken dolaşım, ipi almadan önce vücudun konumunda hazırlanır."
+    ],
+    "hiddenAssumptions": [
+      "İpin ve kolların hareketine yetecek uzunluk/boşluk olmalı."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Fiziksel olarak uygulanabilir standart düğüm yöntemi."
+  },
+  {
+    "id": "P-D5-Y11",
+    "questionHash": "5180193cca214626df08d4a6104c745b1b5aeafb113b1a0115d2d74d27b49e7d",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet. Gönüllülük ilişkilerinin oluşturduğu çevrimlerde dönüşümlü iki renkte eşleştirme kurulur.",
+    "reasoning": "Nöbetler ile hemşireleri iki taraflı çizgede bağla. Her düğümün derecesi2 olduğundan her bileşen çift uzunluklu çevrimdir. Çevrim kenarlarını dönüşümlü1. ve2. çizelgeye verince her nöbet ve hemşire her çizelgede tam bir kenara sahip olur. Toplam16 gönüllülük ilişkisi8 hemşire olduğunu da verir.",
+    "evidence": [
+      "Bir klinikte sekiz boş nöbet var. Her nöbet için gönüllü tam iki hemşire var; her hemşire de tam iki farklı nöbete gönüllü olmuş. Başhemşire iki ayrı çizelge hazırlamak istiyor. Her çizelgede her nöbete bir kişi yazılacak ve her hemşire tam bir nöbet alacak. Gönüllüler kim olursa olsun, bunu yapabilecek mi?",
+      "Evet. Bir nöbetten bir hemşire seçip ilk çizelgeye yaz; o hemşirenin öteki gönüllü olduğu nöbeti ikinci çizelgeye yaz. O nöbetteki öteki hemşireyi ilkine, onun öteki nöbetini ikinciye geçirerek zinciri sürdür. Zincir başlangıca döner. Kalan bağımsız zincirlerde de aynısını yap.\n\nHer nöbet ve her hemşire iki bağlantılı olduğu için yapı kapalı, nöbet-hemşire diye dönüşümlü döngülerden oluşur. Bağlantıları dönüşümlü iki listeye dağıtmak iki tarafta da birer bağlantı bırakır."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referansın kısa zincir tarifi nöbet-hemşire kenarlarının dönüşümlü renklenmesi olarak okunmalı. Gerekçe2düzenli iki taraflı çizgenin çift çevrimlerine dayanır."
+  },
+  {
+    "id": "P-D5-Y15",
+    "questionHash": "57a3be823e4b3c6f1ad3bb99a26e5c47c8be46c2035053fa957108c895e3ba5d",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Hayır; en az bir yatay veya dikey iç hat hiçbir taşı kesmez.",
+    "reasoning": "Beş yatay beş dikey10 iç hat vardır. Her hat bir tarafta6k kare bırakır; bu çift sayı olduğundan hattı geçen domino sayısı da çifttir. Her hattı en az bir taş kesse her hat en az2 taş keser ve toplam en az20 kesişme gerekir. Oysa her domino tam bir iç hattı geçer;18 domino yalnız18 kesişme sağlar. Çelişki.",
+    "evidence": [
+      "Bir usta, 6'ya 6 küçük kareden oluşan avluyu ikişer kare kaplayan 18 dikdörtgen taşla boşluksuz döşemiş. Belediye, avluyu boydan boya düz bir çizgiyle iki parçaya ayıracak; çizgi yalnız kare sınırlarından geçebilir. Usta, 'Taşları öyle kilitledim ki hangi yatay veya dikey hattı seçersen seç en az bir taşı kesersin' diyor. Bu iddia doğru olabilir mi?",
+      "Hayır. Her iç yatay veya dikey hat, kesişiyorsa en az iki taşı keser; bir taşın yalnız yarısı öte yana geçemez, yoksa kalan karelerin tekliği döşemeyi bozar. On iç hattın hepsini engellemek için en az 20 taş gerekirdi. Oysa 18 taş var. En az bir hat boştur.\n\nHer taş tam bir iç kare hattını örter. On çizgiyi en az ikişer taşla örtmek 20 ayrı taş gerektirir."
+    ],
+    "hiddenAssumptions": [
+      "İç hatlar kastedilir; dış kenarı seçmek zaten önemsizdir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Her hattı geçen taş sayısının çiftliği, hattın bir tarafında6kçift kare kalmasından gelir. Referanstaki kısa parite ifadesi bu açık hesapla tamamlanmıştır."
+  },
+  {
+    "id": "P-D5-Y16",
+    "questionHash": "e4ed5f86ef7f010559eefd3e513b8ad5d12c2706a3015951032e704c6ad4e55c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Evet; yakıt eksi sonraki istasyona tüketim farklarının birikimli toplamının en küçük olduğu noktanın hemen sonrasından başla.",
+    "reasoning": "İstasyon i yakıtı ai ve sonraki mesafenin tüketimi bi olsun. Toplam(ai-bi)=0. Bir turdaki kümülatif toplamın minimumundan başlayınca sonraki bütün kısmi toplamlar minimuma göre negatif olamaz; tur sonundan başa sarılan kısımda toplamın0 olması aynı sonucu verir. Depo negatif olmaz ve tüm yakıt bir turluk olduğundan kapasite de aşılmaz.",
+    "evidence": [
+      "Akaryakıt sıkıntısı sırasında bir adanın çevre yolunda tam tur atman gerekiyor. Yol üzerindeki istasyonlarda kalan yakıtların toplamı tam bir tura yetiyor. Depon boş; fakat yolculuğa hangi istasyondan başlayacağını seçebilirsin. Depo bir turluk yakıtı alabiliyor ve tüketim yol boyunca aynı. İstasyonların aralıkları ve yakıt payları nasıl dağılmış olursa olsun bir başlangıç noktası bulabilir misin?",
+      "Evet. Önce depoda fazladan yakıt varmış gibi bir tam tur hayal et; her istasyona varıştaki yakıtı izle. Yakıtın en düşük olduğu istasyonu başlangıç yap. Hayalî yolculukta onun altına hiç inilmediğine göre o noktayı sıfır kabul ederek gerçek yolculuğu tamamlayabilirsin.\n\nToplam alınan ve harcanan yakıt eşit olduğundan bir turdaki net değişim sıfırdır. Yakıt çizgisinin en düşük noktasından başlamak bütün kısmi toplamları sıfır veya pozitif yapar."
+    ],
+    "hiddenAssumptions": [
+      "İstasyon yakıtı başlarken alınabilir ve yakıt birimi yol tüketimiyle uyumludur."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Başarısız olunan noktadan sonraki istasyona başlangıcı taşıyan tarama yöntemi"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bulunacak başlangıcın benzersiz olması gerekmez."
+  },
+  {
+    "id": "P-D6-A01",
+    "questionHash": "16a86d33de49bc2b9e7dbfc6ac47b82b16044a202c285c9ef57ff9d9656e4726",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Sehpa, aynı yerde açılan tünel girişini perdeleyen hareketli bir örtü olabilir; spor ve çevrede bekleyenler kazıyı gizler.",
+    "reasoning": "Giriş sabit olduğu için sehpa aynı noktaya konur. Tünel uzadıkça kazı ve toprağı dışarı taşıma süresi artar; kondisyon artışı beklenmemesi gerçek etkinliğin spor olmamasına uyar. Kazıcı ve toprak her an sehpanın gövdesinde saklanmak zorunda değildir: kişi aşağıdaki tünelde, giriş de avlu zemininde olabilir. Sehpanın boş görülmesi bu işlevi çürütmez.",
+    "evidence": [
+      "Bir esir kampında mahkûmlar, tahtadan yaptıkları, kapalı kutu gövdeli büyük bir jimnastik sehpasını her gün toprak avluya taşıyor. Koca avlu boşken bile sehpayı aynı noktaya koyuyorlar. Bazıları üstünden atlarken ötekiler çevresinde bekliyor. Haftalar geçtikçe spor süresi uzuyor; sporcuların kondisyonu ise belirgin biçimde düzelmiyor. Akşam sehpa yine barakaya taşınıyor. Nöbetçiler bazen devrilen sehpanın içinin boş olduğunu da görmüş. Sonunda bu düzenin bir kaçış planının parçası olduğu anlaşılıyor. Sehpanın yeri neden değişmiyor, spor neden gittikçe uzuyor ve boş görülmesi planı neden çürütmüyor?",
+      "Sehpa, altından kazılan tünelin girişini örtüyor; içinde saklanan kazıcıyı da avluya taşıyabiliyor. Diğerleri spor yaparken kazıcı aşağıda çalışıyor. Tünel uzadıkça çalışmak ve kazılan malzemeyi geri taşımak için daha çok zaman gerekiyor; dışarıdaki gösteri de uzuyor. Kazı gününün sonunda giriş kapatılıp üstüne avlunun toprağı geri serilerek zemin eski görünümüne getirilir; sehpa ancak sonra barakaya döner. Sehpa her seferinde dolu olmak zorunda değil: boş taşındığı veya devrildiği günler de olabilir. Birkaç boş gösterim, hiç kullanılmadığını kanıtlamaz.\n\nSabit nokta, sehpanın yalnız spor aracı olmadığını; sürenin giderek uzaması ise altta büyüyen bir işi düşündürüyor. Taşınabilen kapalı gövde hem kazıcıyı hem girişi saklar. Nöbetçinin gördüğü boş seansla gizli çalışma yapılan seansın aynı olması gerekmiyor. Bu açıklama verilen üç tuhaf ayrıntıyı birlikte karşılıyor; her türlü kaçış planını tek tek dışlayan bir tekillik kanıtı değildir."
+    ],
+    "hiddenAssumptions": [
+      "Taban erişimi, girişin kapatılması ve toprağın uzaklaştırılması ayrıntıları belirtilmemiş."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referansın sehpa içinde kazıcı taşıma ayrıntısı olası bir ek kullanım; çözüm için şart değil. Giriş örtme, tünel uzaması ve farklı zamanlarda boş görülme bütün ipuçlarını birlikte açıklar. İlk çözümdeki yalnız giriş örtme alternatifi de geçerli."
+  },
+  {
+    "id": "P-D6-A03",
+    "questionHash": "15d90d230e52c364bc21a60c603e7d60d6c46f3aae4878358b75e1015dbf433c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Kontrollü sahte su arızası haberiyle o adanın düşman kodunda K9 olup olmadığını sınamıştır.",
+    "reasoning": "Komutan gerçek arıza olmadan yalnız bir adadan ayırt edici haber çıkarır. Düşman aynı bilgiyi K9 adıyla yinelerse açık haberin izlediği yer ile kod eşleştirilir. Özel emir ve sağlam düzenek, telsiz haberinin gerçek teknik durumdan değil kontrollü bilgi denemesinden kaynaklandığını gösterir.",
+    "evidence": [
+      "Bir donanma, düşmanın saldıracağı yer için kullandığı 'K9' adını çözmeye çalışıyor. Mesajın cümleleri okunabiliyor ama K9'un hangi ada olduğu bilinmiyor. Komutan, kendi adalarından birine yalnız özel hat üzerinden bir emir veriyor. Bir süre sonra o adadan şifresiz bir telsiz haberi çıkıyor: 'Su arıtma düzeneğimiz bozuldu.' Oysa düzenek sağlam. Düşman haberleşmesinde daha sonra 'K9'da su sıkıntısı var' cümlesi görülüyor. Komutan neyi sınamış olabilir ve son haber neden tek başına teknik bir arıza raporu değildir?",
+      "Komutan, düşmanın kendi seçtiği adaya K9 deyip demediğini sınamış olabilir. Gerçekte olmayan, kendisinin başlattığı su sıkıntısı haberi düşmanın dilinde K9'a bağlanınca iki ad arasında köprü kurulur. Amaç su istemek değil, bilinmeyen yer adını kontrollü bir haberle eşlemektir.\n\nAdanın kimliğini bilen taraf, düşmanın yer adını bilmiyor; düşman ise aynı yer hakkındaki haberi kendi adıyla tekrarlıyor. İki raporu bağlayan ayrıntının tesadüfî gerçek bir arıza olmaması, deneyi daha seçici kılar. Bu, bütün koşullarda kesin kimlik kanıtı değildir: düşmanın yanlış bilgi eşleştirmesi veya tuzağı fark edip karşı aldatma yapması mantıken mümkündür."
+    ],
+    "hiddenAssumptions": [
+      "Başka adada eş zamanlı su sıkıntısı veya düşman yanıltması dışlanmadığından son haber tek başına mutlak doğrulama değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bilgi kaynağı işaretleme deneyi; teknik arızayı rapor etmek amaç değil."
+  },
+  {
+    "id": "P-D6-A05",
+    "questionHash": "44ced2f6b6ce8c44ca718625396c79786f2326686237810a7ba5742a3b7ef323",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "En azından o cam parçaları, ayak izleri oluştuktan ve kuruduktan sonra bugünkü yerlerine gelmiş olmalı; vitrinin mutlaka en son kırıldığı çıkmaz.",
+    "reasoning": "Yerinde duran iri cam, taban altındaki bölgeye ayak tabanının basmasını engellerdi. Islak iz üzerine hemen düşse alt yüzüne boya geçmesi beklenirdi; temiz cam ve kuru kesintisiz izler camın daha sonra gelmesini destekler. Camlar önceden kırılmış ama çerçevede asılı kalıp sonra düşmüş olabilir; ya da taşınıp geri konmuştur. Bu nedenle önce kırıldı, sonra iz oluştu, sonra hiçbir parça oynamadı zinciri eksiktir.",
+    "evidence": [
+      "Bir atölye sahibi şu sırayı anlatıyor: 'Hırsız önce vitrini kırdı. İçeri girince yerdeki boya kutusunu devirdi. Boyaya basıp çıktı. Sonra kimse cam parçalarını yerinden oynatmadı.' Zemindeki boyalı ayak izleri, birkaç iri cam parçasının altında da kesintisiz devam ediyor. Camlar kaldırıldığında onların altına denk gelen izlerin de kuru boya olduğu görülüyor; camların alt yüzleri temiz. İncelemeci, anlatılan sırada bir eksik bulunduğunu söylüyor. Bu bulgu neyi gösterir; vitrinin mutlaka en son kırıldığını söyler mi?",
+      "En azından o cam parçaları mevcut yerlerine ayak izlerinden sonra gelmiş olmalı. Camlar önceden aynı noktada dursaydı ayak, onların kapattığı zemine kesintisiz iz basamazdı. Ama bundan vitrinin mutlaka en son kırıldığı çıkmaz: önceden kırılmış camlar sonradan izlerin üzerine taşınmış da olabilir. Atölye sahibinin anlatısındaki 'yerlerinden oynatılmadılar' kısmı veya verdiği sıra eksiktir.\n\nÖnce fiziksel üst üste binme okunur; sonra bunun hangi olayın sırasını belirlediği ayrılır. Bulgu, parçaların son yerleşiminin izlerden sonra olduğunu destekler. Kırılma ile son yerleşme aynı olay olmak zorunda değildir. Cevap sahibin hırsız veya sigorta dolandırıcısı olduğunu ilan etmiyor; yalnız anlatının mevcut haliyle bütün hareketleri açıklamadığını söylüyor."
+    ],
+    "hiddenAssumptions": [
+      "Kuruma/bulaşma koşulları yorumda önemlidir; kesin olan mevcut yerleşimin izden önce hep değişmeden kalamayacağıdır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "İlk kırılmadan sonra asılı kalan parçaların kurumuş izlere düşmesi",
+      "Camın sonradan taşınması"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Camın yerleşmesi ile vitrinin ilk kırılması ayrıldı. Mevcut kişinin hırsız/sigortacı olduğuna ilişkin desteklenmeyen niyet çıkarımı yapılmıyor."
+  },
+  {
+    "id": "P-D6-A08",
+    "questionHash": "d9dddd1f1f0a30914d5398cbed56011dfb9c6cd4eac312727a6b46ba632af0fc",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Cam dikey eksen etrafında ters çevrilip yeniden takılmış olabilir; dünkü dış yüz bugün iç yüz olmuştur.",
+    "reasoning": "Dikey eksen etrafında180 derece dönme üstü üstte tutar, sağı solla değiştirir ve yüzleri değiştirir. Üst oyuk üstte kalırken alt çatlağın sağdan sola geçmesi bu dönüşe uyar. Dıştan dokunan kuryenin izi böylece iç yüzde bulunabilir.",
+    "evidence": [
+      "Bir dükkânda gece hırsızlık oluyor. Kapının camındaki parmak izi, önceki gün gelen bir kuryeye ait çıkıyor. Kurye 'Dükkâna hiç girmedim, dışarıdan cama vurup görevliyi çağırdım' diyor. İzin bugün iç yüzde bulunması ona karşı kanıt sayılıyor. Oysa kapının iki fotoğrafında bir tuhaflık var: dün ve bugün dışarıdan çekilen, ters çevrilmemiş fotoğraflarda aynı camın üst ortasındaki küçük oyuk hep üstte; alt köşedeki belirgin çatlak ise sağdan sola geçmiş. Çerçeve değişmemiş. Bu ayrıntılar kuryenin açıklamasını nasıl mümkün kılar? Onu kesin aklar mı?",
+      "Cam çerçeveden çıkarılıp ön ve arka yüzü yer değiştirecek biçimde ters takılmış olabilir. Böyle bir çevirme üst kenarı üstte tutar, sağ ile solu değiştirir. Dün dışarıda bırakılan iz bu yüzden bugün içeride kalabilir. Bu, kuryenin açıklamasını mümkün kılar; hırsızlık yapmadığını kesin kanıtlamaz.\n\nFotoğrafların kendileri aynalanmadığı için sağ-sol değişikliğinin açıklaması yalnız resmin gösteriminde aranamaz. Aynı camın iki işareti, üst-altı değiştirmeden yüzlerin değişmesine uyar. Dolayısıyla izin bugünkü iç yüz konumu, iz bırakıldığı anda da iç yüz olduğu anlamına gelmez. Çatlağın aynı çatlak olması ve çerçevenin sabitliği koşullarda açık; salt hatalı tanıma üstüne sonuç kurulmaz."
+    ],
+    "hiddenAssumptions": [
+      "Camın gerçekten çevrilmesi anlatıcı olgusu değil geometrik açıklamadır.",
+      "Kuryenin izinin masumca bırakılabilmesi hırsızlık yapmadığını kanıtlamaz."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İzi tek başına suç delili olmaktan çıkarır, kesin aklama sağlamaz."
+  },
+  {
+    "id": "P-D6-B08",
+    "questionHash": "edc9735e35c9e460a7ddd01f5c64ff0d12e2bf395f9cd5a389b64115c6ef5910",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Rakibin aynı yöntemi yeni buluş diye tekeline alıp atölyeyi kullanım dışı bırakmasını önlemek için açık yayımlamıştır.",
+    "reasoning": "Öykünün kuralına göre yeterince açık önceki yayım yenilik iddiasını engeller. Atölye gizlilik avantajından vazgeçerek kendi kullanma özgürlüğünü güvenceye alır; satış veya reklam geliri gerekmeksizin gelecekte engellenme riskini azaltır.",
+    "evidence": [
+      "Küçük bir atölye, üretiminde işine yarayan yeni bir yöntemi ayrıntılı çizimleriyle yayımlıyor. Rakipler de metni ücretsiz alabiliyor. Atölye yöntemini satmıyor, bundan bir tanıtım kampanyası da yapmıyor. Yine de ustabaşı, 'Bundan sonra bu işi sürdürebilmek için daha rahatım' diyor. Öykünün geçtiği düzende, önceden yeterince açık biçimde yayımlanmış bir yöntem sonradan yeni buluş diye bir kişinin tekeline verilemiyor. Atölye kendi avantajını neden açığa çıkarmış olabilir?",
+      "Amacı yöntemi yalnız kendisinin kullanması değil, bir başkasının yönteme tekel hakkı alıp kendisinin kullanımını engellememesi olabilir. Yayımlayarak rakiplerin de kullanmasına izin veriyor; karşılığında bu bilginin sonradan kapatılmasını önleyecek açık bir önceki kayıt yaratıyor.\n\nKendi kullanım özgürlüğünü korumak ile başkalarını dışlama hakkı almak aynı şey değil. Yayın, ikinci imkândan vazgeçerken birinci amaç için işe yarayabilir. Ustabaşının sözü rakiplerin üretim yapamayacağı değil, kendisinin devam edebilmesi hakkındadır."
+    ],
+    "hiddenAssumptions": [
+      "Gerçek hukuk sistemlerinin bütün ayrıntıları değil, soruda verilen özel düzen kullanılıyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Gerçek patent hukukuna genellenmedi; soruda verilen açık önceki yayım kuralıyla çözülüyor. Dış hukuki doğrulama bu kurmaca düzen için gerekli değil."
+  },
+  {
+    "id": "P-D6-C01",
+    "questionHash": "436588617d4b8be1c86db4655767116ae09fb117c70047fbc566106aada257a5",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "İmzalar ayrı yaprakta kalırken dosyanın içerikleri onaylar arasında ve sonrasında değiştirilmiş olabilir; onaylar aynı son sürümü kapsamıyordur.",
+    "reasoning": "Başvuran dosyayı geri aldığı için birinci memura bütçesi uygun sürüm, ikinciye güvenliği uygun başka sürüm sunabilir. Sonra ayrı gerçek imza yapraklarını, pahalı ve güvenliği bozuk üçüncü sürümle birleştirebilir. Her memurun gerçekten gördüğü sürüm kendi alanında doğru kalır; son dosya iki denetimden birlikte geçmiş olmaz.",
+    "evidence": [
+      "Bir sergi için hem bütçe hem güvenlik onayı gerekiyor. Başvuran, çizimleri ve harcama listesini aynı dosyayla iki memura sırayla götürüyor. Her memur kendi alanını kontrol edip ayrı onay yaprağını imzalıyor; başvuru dosyası arada sahibine geri veriliyor. İmzalar gerçek. İki memur da önündeki dosyayı doğru değerlendirmiş, kendi görevini atlamamış. Buna rağmen son dosyada bütçe sınırı aşılmış ve güvenlik şartı da bozulmuş. Sahte imza, yanlış hesap veya dikkatsiz memur olmadan bu nasıl mümkün olabilir?",
+      "Memurlar dosyanın aynı sürümünü görmemiş olabilir. Başvuran bütçesi uygun bir planla bütçe onayı alır; sonra daha pahalı fakat güvenlik şartına uygun bir plan göstererek güvenlik onayı alır. Sonunda çizimi güvenli olmayan bir biçime de çevirmiş olabilir. İki ayrı onay yaprağını son sürümün yanına koymak, o sürümün iki kontrolden geçtiği anlamına gelmez.\n\nOnayların kime ve hangi başvuru başlığına ait olduğu biliniyor; hangi çizim ve listeye bağlı oldukları sabitlenmiş değil. Her kontrol kendi anında doğruyken, kontrol edilen içerik daha sonra değişebilir. Son dosyanın iki koşulu da kaybetmesi için ikinci onaydan sonra güvenlikle ilgili bir değişiklik daha gerekir; cevabın bu son adımı atlamaması önemlidir."
+    ],
+    "hiddenAssumptions": [
+      "Yaprakların sürüme kriptografik/fiziksel bağla sabitlenmediği veya paraflanmış bütünlük kontrolü olmadığı varsayılır; böyle kontrol soruda yok."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "İki onaydan sonra eklenen değişikliklerle son sürümün bozulması"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sahte imza veya memur ihmali gerekmiyor; içerik değişimi mekanizması."
+  },
+  {
+    "id": "P-D6-C05",
+    "questionHash": "ac123ca4ae46b9351b3c30dc92289c8f0beba7d00d0dd1d02cf9b575975a1af4",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Her ikilide bir okunmuş kontrol sözcüğü, bir bilinmeyen sözcük kullanır. Kontrolü yanlış yanıtlayanları ayıklar; kontrolü geçen bağımsız yanıtların bilinmeyen sözcükteki uzlaşmasını toplar.",
+    "reasoning": "Arşivci tüm yanıtları bilmek zorunda değildir: bildiği tek sözcük gelişigüzel yanıtın bir kısmını yakalar. Aynı bilinmeyeni farklı kontrol sözcükleriyle tekrar gösterip bağımsız aynı okumaların birikmesine bakmak yeni okumanın güvenini artırır.",
+    "evidence": [
+      "Bir arşivci, silinmiş yazıları okuyabilen gönüllüler arıyor. Gelenlere ikişer sözcük gösteriyor; ikilideki sözcüklerden birini kendisi de henüz okuyamıyor. Buna rağmen gelişigüzel cevapların bir bölümünü ayıklayabiliyor. Sonra aynı okunamamış sözcüğü, birbirinden habersiz başka gönüllülere farklı ikililer içinde yeniden gösteriyor. Arşivci bütün cevapları baştan bilmiyorsa hem gönüllüleri sınayıp hem yeni sözcükleri nasıl çözmeye çalışıyor olabilir?",
+      "Her ikilide bir kontrol sözcüğü vardır: arşivci onun doğru okunuşunu önceden bilir. Diğer sözcük gerçekten çözülememiştir. Bilinen sözcüğü yanlış okuyan kişinin yeni önerisini ayırabilir; doğru okuyanların bilinmeyen sözcüğe verdiği cevapları da bağımsız tekrarlarla karşılaştırabilir. Böylece bir görevi kişiyi sınamak, ötekini arşivi tamamlamak için kullanır.\n\nHer cevabı aynı anda değerlendirmek zorunda değildir. Cevabı bilinen görev kişinin o turdaki dikkatine/okuma yeteneğine dair süzgeç olur; bilinmeyen görevin cevabı ise başkalarının bağımsız okumalarıyla sınanacak bir adaydır. İlk kabul bir kesin doğruluk hükmü değil, sonraki aşamaya alınmış öneri olarak anlaşılmalı."
+    ],
+    "hiddenAssumptions": [
+      "Kontrolü geçmek her yanıtı doğru yapmaz; çoğunluk/uzlaşma ortak sistematik hatayı dışlamaz."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Soru çözmeye çalışıyor diyor; kusursuz doğruluk gerekmiyor."
+  },
+  {
+    "id": "P-D6-C07",
+    "questionHash": "c4b3472dbcc38deeda03108eb246d3d2639818ee0f52150d15db51eb26f096ee",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Şeker koşulu sözleşmenin dikkatle uygulanıp uygulanmadığını hızlı sınayan zararsız bir kontrol işaretidir.",
+    "reasoning": "Ayrıntılı teknik koşulları okuyan ekibin kolay ve görünür şeker talimatını da uygulaması beklenir. Yanlış renk, başka ve güvenlik açısından önemli ayrıntıların da atlanmış olabileceği sinyalidir; bu yüzden ayrıntılı yeniden inceleme ister.",
+    "evidence": [
+      "Gezici bir gösterinin sahnesi ağır donanımla kuruluyor. Teknik şartların bulunduğu uzun sözleşmenin ortasında, kulisteki şekerlerin belli bir renginin ayrılması da istenmiş. Gösteri müdürü gelir gelmez önce şeker kâsesine bakıyor. Yanlış rengi bulunca şekeri çöpe atıp geçmek yerine sahnenin ayrıntılı yeniden incelenmesini istiyor. Şekerler tehlikeli olmadığına göre neden?",
+      "Önemsiz görünen istek, uzun talimat listesinin dikkatle okunup uygulanıp uygulanmadığına dair küçük bir kontrol olabilir. Bu açık şart gözden kaçmışsa, güvenlikle ilgili daha önemli şartlar da atlanmış olabilir. Şeker kusuru sahnenin tehlikeli olduğunu kesin kanıtlamaz; yeniden inceleme istemek için bir uyarıdır.\n\nŞekerin kendisi ile onun yerine getirilmesinin gösterdiği süreç farklıdır. Müdür şekerden mekanik güvenlik ölçmüyor; uygulayıcının sözleşmeyi işleme disiplinine dair bir belirti arıyor."
+    ],
+    "hiddenAssumptions": [
+      "Şeker hatası sahnenin mutlaka güvensiz olduğunu kanıtlamaz; incelemeyi gerektiren uyarıdır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Şekerin kendisinin tehlikeli veya özel madde olması gerekmez."
+  },
+  {
+    "id": "P-D6-D01",
+    "questionHash": "ffaf7f64e505833fa41a0ec0bbf67d255f98ae800d576b16043018197eb1c9d2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Düşman aynı mevzileri zararsız maket diye sınıflandırdıktan sonra gece gerçek toplarla değiştirebilir.",
+    "reasoning": "Örtüleri onarmamak maket gözlemini pekiştirir. Gizli sevkiyat gerçek silahları aynı görüntüye yakın mevzilere taşırsa düşman eski güvenilir gözlemini güncellemeden tehdit olmadığını sanabilir. Böylece ilk aldatmanın açığa çıkması ikinci aldatmanın dayanağı olur.",
+    "evidence": [
+      "Bir ordunun sınırdaki topları aslında tahta maketler. Başlangıçta uzaktan gerçek sanılıyorlar; sonra brandaları yırtılınca düşman gözcüleri maket olduklarını fark ediyor. Komutan bunu öğrenince örtüleri onarmayı yasaklıyor. Birkaç gece sonra ise aynı mevzilere gizli bir sevkiyat yaptırıyor. Düşmanın maketleri tanımış olması komutanın bundan sonraki planına nasıl yarayabilir?",
+      "Komutan, düşmanın yaptığı doğru keşfi kullanıyor olabilir. Maketler bir gece gerçek toplarla değiştirilirse gözcüler aynı mevzilerdeki benzer görüntüyü görüp orayı hâlâ zararsız sayabilir. Eski maketleri onarmamak, düşmanın ilk teşhisinden kuşku duymamasına yardımcı olabilir; gece sevkiyatı da yerlerine gerçek silahları getirebilir. Bir kez doğru olan bilgi, durum değişince yanlış karara dayanak olabilir.\n\nÖnemli olan rakibin başlangıçtan beri yanılması değil, ilk doğru raporunu tekrar kontrol etmeden sürdürmesidir. Aynı mevzinin gözlenmesi, içindeki nesnelerin aynı kaldığını göstermez. Bu olası bir aldatma planıdır; fark edilmeden işleyeceği garantilenmez."
+    ],
+    "hiddenAssumptions": [
+      "Düşmanın sonraki gözetimi değişimi yakalarsa plan başarısız olabilir; kesin sonuç vaat edilmiyor."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Maketlerin arkasında gerçek silah veya birlik gizlemek"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Açıkça gelecek planın olası kullanımını soruyor."
+  },
+  {
+    "id": "P-G01",
+    "questionHash": "4be4022cefe3442fccb54421a90d28bd97ab35f228a1ae1117104c7fb351808b",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Zarfın hangi gözlenebilir özelliğinin değiştiği verilmediğinden çıkarılamıyor.",
+    "reasoning": "Okuma bilmemek zarfın görünüşünü, damgasını, biçimini tanımayı engellemez; ama metin olağan zarfla mart zarfı arasında hiçbir somut fark belirtmiyor. Aynı kışladan gelen zarf ve sağlıklıyım sözü, oğlun derdini annenin bildiğini açıklayan belirli bir mekanizma vermez. Özel aile işareti veya gizli geçmiş eklemek gerekir.",
+    "evidence": [
+      "Yıl 1994. Zeliha Nine okuma yazma bilmez; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okur. Nine her mektubu önce öper, zarfını da yastığının altında saklar. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi. Okuma bilmeyen Nine, mektup okunmadan neyi, nasıl anladı?",
+      "Mektubu Yusuf kendi eliyle yazmamıştı. Zarftaki adres başka bir elin yazısıydı. Nine harfleri okuyamaz ama yıllardır öpüp sakladığı zarflardan oğlunun yazısının şeklini bir resim gibi tanır. Yusuf'un annesine iki satırı bile kendisi yazamaması, eli yaralı ya da hastanede olduğunu gösteriyordu; \"çok iyiyim\" bunu saklamak içindi."
+    ],
+    "hiddenAssumptions": [
+      "Zarf rengi, mühür, pul, ağırlık, el yazısı ve önceki anlaşma bilgisi yok.",
+      "Öpme/saklama sevgi ve örnek zarfları koruma ipucu olabilir, neyi karşılaştırdığını belirlemez."
+    ],
+    "counterexample": "Adres kışlada kullanılan hazır bir baskıyla yazılmış olabilir; Yusuf sağlıklıdır. Okuma bilmeyen annenin zarfta bir şekil farkı tanıması, oğlunun hastanede olduğunu göstermez. Metin zaten yazı farkını bile söylemiyor.",
+    "validAlternatives": [
+      "Zarfta resimli bir uyarı/mühür bulunması mümkün ama soruda gözlenmiş değil.",
+      "El yazısı değişimi bile tek başına dertte olduğunu kesin göstermez."
+    ],
+    "questionEdit": "Zarftaki el yazısının gerçekten farklı olduğunu gözlenebilir temel ipucu olarak ekle; buna rağmen hastalık/yaralanma için ayrıca ayırt edici kanıt gerekir. Mevcut kesin anlama biçimini seçme.",
+    "answerEdit": "Başka el yazısı → Yusuf yazmadı → yazamıyor → yaralı/hastanede zincirindeki son iki adım zorunlu değil. Çok iyiyim sözünü örtbas niyetine dönüştürme.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "1994tarihi, aynı kışla ve zarfı saklama bağlamı el yazısı karşılaştırma fikrini çağrıştırır; referans ise hem gözlemi hem özel tıbbi geçmişi sonradan ekliyor."
+  },
+  {
+    "id": "P-H01",
+    "questionHash": "ed04c9074528be3d0f91751f41bc10b36946d2f6db7b87794b14e77f6974ec53",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Öğleden sonra çocukların gölgeleri dedenin baktığı duvara düşüyor; dede hareketi oradan görüyor olabilir.",
+    "reasoning": "Güneşin yönünün değişmesi sabah duvarda olmayan hareket ipucunu okul çıkışı oluşturur. Aynı duvar ve aynı konuma dönen dede gölge hareketine göre dönüp çocukları yakalar. Görme/işitme değişmesi gerekmez.",
+    "evidence": [
+      "Hikmet dede torunlarıyla bahçede \"Heykel\" oynuyor: duvara döner, \"Bir, iki, üç!\" der, arkasını döner; kımıldarken yakalanan başa döner. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı. Dede okul çıkışı neden hep kazanıyor?",
+      "Duvar bahçenin doğu ucunda, dede doğuya, duvara bakıyor; çocuklar batıdan, dedenin arkasından geliyor. Okul çıkışı güneş batıda ve alçak, yani çocukların arkasında. Alçak güneşte gölgeler boydan iki, üç kat uzundur; çocuklar yaklaştıkça gölgeleri dedenin önüne, duvara ve yere düşer. Dede arkasını dönmeden kimin kımıldadığını gölgelerden görür, \"üç\"ü tam o anda söyler, döner ve yakalar. Sabah güneş doğuda, dedenin karşısında: gölgeler çocukların arkasına düşer, dede hiçbir şey göremez ve kaybeder. Aynı bahçede, aynı oyunda değişen tek şey güneşin yönü. Bu yüzden ses, yansıma gibi her açıklama sabahki yenilgiyi açıklayamaz."
+    ],
+    "hiddenAssumptions": [
+      "Bahçenin yönü ve aydınlatma düzeni belirtilmiyor; mekanizma olasıdır, tek zorunlu açıklama değildir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Gölgelerin2-3kat uzunluğu yerine uygun güneş açısında duvara ulaşması de; ses/yansıma gibi diğer tüm açıklamaları elendi sayan son genellemeyi çıkar.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Doğu duvarı/batı ışığı tek bir somut mümkün yerleşimdir; metinden gözlenmiş kesin yön diye sunulmamalı. Farklı saatlerde aydınlatmanın değişmesiyle işleyen yansıma/başka olağan mekanizmalar ayrıca dışlanmaz."
+  },
+  {
+    "id": "P-L03",
+    "questionHash": "18bd4eef179db8e10044d28dc567e2f403acb63179e755c30e27709c6015161c",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "kismi",
+    "solution": "Minibüs sabah köyden şehre, akşam şehirden köye gider.",
+    "reasoning": "Yusuf sabah şehre inip akşam eve döner. Hasan köye ancak akşam ulaşır ve şehre dönüş minibüsü ertesi sabahtır. Aynı tek günlük gidiş dönüş iki yerleşim yeri için farklı konaklama sonucu doğurur.",
+    "evidence": [
+      "Yusuf köyde, ağabeyi Hasan şehirde yaşıyor. İkisinin de arabası yok. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmiyor, başka araç da işlemiyor. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Hasan ise köye her geldiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor. Nasıl olabilir?",
+      "Minibüsün şoförü köylü ve araç geceyi köyde geçiriyor. Sabah köyden şehre iniyor, akşamüstü şehirden köye dönüyor. Yusuf sabah minibüsle iniyor, akşam aynı minibüsle dönüyor. Hasan ise köye ancak akşam minibüsüyle varabiliyor. Köyden şehre giden ilk araç ertesi sabahki minibüs. Başka türlü olamaz: günde bir kez gidip gelen tek bir araç varsa, aynı gün gidip dönebilen yalnızca aracın yattığı yerde oturan kişidir."
+    ],
+    "hiddenAssumptions": [
+      "Başka araç yokluğu yürüme seçeneğini teknik olarak yasaklamaz; olağan ulaşım bağlamında gece bekleme açıklanır."
+    ],
+    "counterexample": "Şoförün ikametini değiştirmek, aynı minibüs saatleri ve iki kardeşin seyahat sonuçlarını değiştirmez; şoförün köylü olması çözüm koşulu değildir.",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Gerekli olan minibüsün sabah köyden, akşam şehirden hareket etmesidir. Şoförün köylü olduğu anlatıdan çıkmaz; bu gereksiz kişisel ayrıntıyı ve başkatürlüolamaz ifadesini kaldır.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "B-121 ile aynı mekanizma."
+  },
+  {
+    "id": "P-M08",
+    "questionHash": "09e11b0072e4c8a47c636079c1680159f8e99b4e0ab6ae0a56287dab4938760b",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Elde gitar çalışmasına bağlı nasır bulunmaması şüphe doğurabilir; annesinin ne hissettiği verilmediğinden kesin anlama çıkarılamaz.",
+    "reasoning": "Altı ay her gün tellerle çalışan kişinin basan parmaklarında sertleşme beklenebilir; elini tutmak böyle bir gözlem fırsatı verir. Ancak metin nasırsızlık/yaralanma gibi hiçbir dokunma sonucunu söylemiyor. Kızın hangi eli tutulduğu, tel türü ve çalışma biçimi de yok. Nasır olmaması dahi telefon kaydını tek açıklama yapmaz.",
+    "evidence": [
+      "Ayşe kızı Nehir'e altı ay önce gitar aldı, ders parasını da veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor; kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sevdi, sonra sordu: \"Bu sesler telefondan mı geliyor?\" Ayşe nereden anladı?",
+      "Nehir'in parmak uçları yumuşacıktı. Gitarda tellere basan parmakların uçları birkaç haftada sertleşir, nasır bağlar; altı ay her akşam bir saat çalışan birinin parmakları yumuşak kalmaz. Kapının arkasındaki ses, telefonda açılmış bir başlangıç dersi videosu."
+    ],
+    "hiddenAssumptions": [
+      "El tutulması gözlem fırsatı, gözlemin sonucu değil.",
+      "Sürekli acemi sesi bir kaydı kanıtlamaz."
+    ],
+    "counterexample": "Ayşe kızının pena tutan sağ elini tutmuş, tellere basan sol eline bakmamış olabilir; Nehir gerçekten çalışmıştır. Sorudaki aynı el tutma ve acemi sesleri olguları korunur.",
+    "validAlternatives": [
+      "Beklenen dokunsal ipucu parmak uçlarının yumuşaklığı olabilir; metne eklenirse mekanizma güçlenir.",
+      "Canlı ama az etkili çalışma da mümkündür."
+    ],
+    "questionEdit": "Nasır yokluğuna dayalı kesin suçlama yerine kayıt oynatıldığını ayıran gözlenebilir bir ipucu eklemek gerekir. Yalnız elini tuttu anlatımı yeterli değil.",
+    "answerEdit": "Parmak uçlarının yumuşak olduğu soruda yok; altıay çalışan herkesin aynı nasırı taşıması evrensel yasa değil. Sesin özellikle başlangıç dersi videosu olması da çıkmaz.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": true,
+    "sources": [
+      {
+        "title": "Fender — Surviving Guitar Fingers and Managing Finger Pain",
+        "url": "https://www.fender.com/articles/techniques/how-to-minimize-finger-pain-playing-guitar/",
+        "supports": "Gitar pratiğinde nasır oluşumu görülebilir; tel tipi ve çalgı ayarı parmak yükünü değiştirir."
+      },
+      {
+        "title": "Fender — Nylon Strings vs. Steel Strings",
+        "url": "https://www.fender.com//articles/instruments/nylon-strings-vs-steel-strings-which-works-best-for-you",
+        "supports": "Naylon teller parmaklara daha naziktir; tek tip zorunlu nasır varsayımına dayanak vermez."
+      }
+    ],
+    "notes": "Dış olgu hazır bilmece cevabı aranmadan üreticinin teknik kaynaklarından kontrol edildi. Kaynaklar altıayda herkişide yumuşaklığın imkânsızlığı gibi mutlak iddiayı sağlamıyor. Soru anlatıcısının çalışıyor ifadesi gerçek çalışma olgusu olarak alınırsa, bunu yalnız kayıt dinletme diye tersine çevirmek ayrıca anlatıcı olgusuyla çelişir; gözlemlenen yalnız ses ise bu ayrım soru metninde belirtilmeli."
+  },
+  {
+    "id": "P-N02",
+    "questionHash": "98af228ba61fc173af25c4615ca4c266e1cd23da63dc9f1405f66537b6d93bab",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Değneği boyuna iki eş parçaya ayırıp birini Rızaya birini Musaya versinler; her ekmekte iki yarıyı birleştirip ikisinin üzerinden aynı çentiği açsınlar.",
+    "reasoning": "Çentik sayıları ve düzensiz konumları iki parçada eşleşir. Birinin sonradan tek başına çentik eklemesi ya da silmesi öbür parçayla uyumu bozar. Böylece kayıt ortak oluşturulur ama iki taraf ayrı kanıt saklar; okuryazarlık veya üçüncü kişi gerekmez.",
+    "evidence": [
+      "Hikmet dede anlatıyor: \"Köyde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi. Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. Rıza 'Sen eksik sayarsın' derdi, Musa 'Sen fazla sayarsın.' İkisi ayrı ayrı çentik tutsa ay sonunda iki ayrı sayı çıkar, kimin haklı olduğu anlaşılmaz. Ortada güvendikleri kimse yoktu. Bir değnek, bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.\" Nasıl?",
+      "Değneği boyuna, ortadan ikiye yardılar. Her sabah iki yarıyı yan yana tuttular, tek bir çentik attılar; çentik ikisinin üstüne birden düştü. Sonra biri Rıza'da, öbürü Musa'da kaldı. Ay sonunda iki yarı yeniden birleştirildi. Rıza kendi yarısına gizlice çentik eklerse yarılar yan yana gelince karşısında eşi olmayan bir çentik çıkar. Musa kendi yarısındaki çentiği silemez: oyuk bir kez açıldı mı kapanmaz. Ucunu kesip kısaltsa ya da başka değnek getirse yarık yüzler birbirine oturmaz, çünkü her değnek kendi lifinde, kendi eğrisinde yarılır. Ötekiler işlemez. Değnek tek kişide durursa o kişi hile yapar. İki ayrı değnek olursa yine iki ayrı sayı çıkar. Musa her gün bir taş bıraksa Rıza taş ekleyebilir."
+    ],
+    "hiddenAssumptions": [
+      "İki parça her alışverişte birlikte tutulup tek kesikle işaretlenmeli; yalnız ayrı sayım güvence vermez."
+    ],
+    "counterexample": "Taşla tutulan alternatif bir ortak kayıt uygun eşleştirme/kontrol eklenirse çalışabilir; referans bütün başka yöntemleri incelemeden eliyor. Soru bir yöntem istiyor, benzersizlik değil.",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "İki eş yarının çentik ve yarık yüz uyumu kontrolünü koru; ötekiler işlemez ve çentik asla silinemez gibi genellemeleri çıkar. Tamir/oynama, eşleşme denetiminde fark edilir diye açıkla.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Çentiklerin sayısı yanında karşılıklı yeri de doğrulama sağlar."
+  },
+  {
+    "id": "P-O6-P01",
+    "questionHash": "af6acd387313771f4a322bb606505fefb655a316fcfb9f4f3ffaf1eda7888caa",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Kitaplığı geçici olarak yerleştirip delik noktalarını işaretleyin; geri çıkarın, delikleri açın ve duvarı boyayın. Boya kuruyunca kitaplığı son kez yerine oturtup hazır bağlantıları kullanın.",
+    "reasoning": "Yer tespiti için gereken yerleştirme ile son montaj aynı işlem olmak zorunda değildir. Geçici prova delik koşulunu; çıkarma arka duvara erişimi; delmeden sonra boya ise boyacının şartını sağlar.",
+    "evidence": [
+      "Dar bir nişe, arkasına sonradan el girmeyecek büyük bir kitaplık yerleştirilecek. Ev sahibi duvarın kitaplık arkasında kalan kısmının da boyanmasını istiyor. Duvardaki bağlantı delikleri, kitaplık nişe oturtulup gerçek yerleri işaretlendikten sonra delinebiliyor; boyacı ise duvardaki bütün delme işleri bitmeden son boyayı yapmak istemiyor. Ev sahibi 'Önce kitaplık tamamlansa arkasını boyayamazsınız; önce boya tamamlansa sonra duvarı deleceksiniz' diye işi durduruyor. Ölçüleri değiştirmeden ve kitaplığın arkasını boyasız bırakmadan bu çıkmazı nasıl çözersiniz?",
+      "Kitaplığın yerini belirlemekle kalıcı olarak yerine sabitlemek aynı iş adımı değildir. Kitaplık önce nişe geçici olarak oturtulur; duvardaki delik yerleri işaretlenir. Kitaplık yeniden dışarı alınır, delikler açılır. Sonra delme işi bitmiş duvar bütünüyle boyanır. Boya kuruyunca kitaplık hazır deliklere kalıcı olarak sabitlenir. Sıra yer belirleme ve işaretleme → çıkarma ve delme → boya → son montajdır.\n\nİki koşul gerçekten aynı anda korunuyor: duvar boyadan sonra delinmiyor; kitaplığın arkasına kalıcı montajdan sonra ulaşılmaya çalışılmıyor. Çıkmaz, kitaplığın nişe ilk oturtulmasını son montajla aynı ve geri alınamaz adım saymaktan doğuyor. Geçici yerleştirmeyi geri alma olanağı soru tarafından yasaklanmış değil; yeni bir alet, gizli geçit veya özel teknik gerekmiyor."
+    ],
+    "hiddenAssumptions": [
+      "Kitaplığın geçici çıkarılıp yeniden takılabildiği varsayılır; yasaklanmamış sıradan işlemdir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Ölçü veya arka yüz boyası feda edilmez."
+  },
+  {
+    "id": "P-O6-P06",
+    "questionHash": "1214adee46d1fa52a32e5359661d07c167bd85df69ee685beab3fa40f423eb60",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Çay siparişiyle yağmurdan korunan, otobüsü görebildiği masada bekleme hakkı almıştır.",
+    "reasoning": "Kafe yalnız sipariş verenlere oturma izni veriyor; en ucuz çay bu erişimi sağlar. Tadı sevmediği hâlde değiştirmemesi ve içmeden otobüs gelince kalkması, amacın içecek değil kuru bekleme yeri olduğu açıklamasına birlikte uyar.",
+    "evidence": [
+      "Otogarın kapalı bekleme salonu bakımda. Dışarıda yağmur yağıyor; hemen yanındaki küçük kafede ise yalnız sipariş verenler masada oturabiliyor. Bir yolcu otobüsünün henüz gelmediğini öğrenince en ucuz çayı alıyor. Çayın tadını sevmediğini de saklamıyor, ama değiştirilmesini veya parasının geri verilmesini istemiyor. Camın yanındaki yerine oturuyor, çaya dokunmuyor ve otobüsü görür görmez kalkıyor. Çayı içmediği hâlde bu alışveriş neden amacına ulaşmış olabilir? Bu açıklama için gizli bir haber, anlaşma veya hastalık eklemek gerekiyor mu?",
+      "Çayla birlikte o kafede müşteri olarak oturabilme imkânını satın almış olabilir. Asıl ihtiyacı yağmurdan korunarak otobüsü görebileceği yerde beklemekse, tadını sevmediği içeceği değiştirmeye uğraşması gerekmiyor. En ucuz sipariş bu ihtiyacı karşılıyor; otobüs görünce de bekleme amacı sona eriyor. Yeni bir sır veya özel hastalık gerekmiyor.\n\nKapalı bekleme salonu, yağmur, sipariş şartı ve otobüse bakan yer aynı amacı destekliyor. Çayı içmek, sipariş vermenin mümkün tek sonucu değil. İçeceğin niteliğiyle memnuniyet arasındaki görünür çelişki, alışverişin sağladığı ikinci imkân ayrılınca çözülüyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Gizli haber, hastalık veya özel anlaşma gerekmiyor; ortam kuralı yeterli."
+  },
+  {
+    "id": "P-O6-T01",
+    "questionHash": "b999a600373f40bebe3bfb04f0a0248580ede89362323b1e6b5457aae1679908",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "İki tekli aktarım sırayı iki kez ters çevirir; aradaki blok taşıma yalnız döngüsel kaydırır. Ece bildiği geliş sırasını üstteki kişinin kimliğiyle hizalar.",
+    "reasoning": "Başlangıç üst-alt sırası son gelen→ilk gelendir. İlk aktarım tersine çevirir. Üst bloğu alta koymak bir döngüsel kaydırmadır. İkinci ters çevirme başlangıç döngüsel yönünü geri verir. Son sıra, başlangıç sırasının yalnız bir dönmüş hâlidir; numarasız6 kimliğin birini üstte öğrenmek kaydırmayı ve kalan beşin sırasını belirler.",
+    "evidence": [
+      "Altı arkadaş aynı kâğıtla sardıkları birer kitabı kulübe getiriyor. Her kitabın içine onu veren kişinin kimliği yazılmış. Kitaplar geliş sırasıyla tek bir yığına konuyor; yeni gelen en üste bırakılıyor. Ece bu sırayı biliyor. Bir görevli bütün kitapları her seferinde yalnız en üsttekini alıp boş ikinci kutuya, aldıklarını üst üste koyarak aktarıyor. Sonra paravanın arkasında üstteki bir grup kitabı, kendi aralarındaki sırayı bozmadan blok hâlinde yığının altına alıyor; kaç tane aldığı bilinmiyor. İkinci görevli kitapları yine tek tek üstten alıp boş üçüncü kutuya, aldıklarını üst üste koyuyor. Başka hareket yapılmıyor. Son kutunun en üstündeki hediye açılıp kimin verdiği öğrenilince Ece, kalan beş paketin de kimden geldiğini söyleyebiliyor. Paketlerde dışarıdan ayırt edici işaret yoksa bunu nasıl yapıyor?",
+      "İlk ve son tek-kitap aktarımı sırayı iki kez tersine çevirir. Aradaki blok kesimi, aşağıdan yukarıya bakıldığında kişilerin dairesel olarak hangi sırayla birbirini izlediğini korur; yalnız dizinin başlangıcını kaydırır. Son yığın, ilk geliş sırasının bilinmeyen bir yerden başlamış hâlidir. İlk açılan kitap bu başlangıcı belirleyen bir çapa olur. Ece kalan paketleri bu sıraya göre eşler. Örneğin geliş sırası A, B, C, D, E, F ise ve en üstten B çıkarsa, aşağı doğru açılacak sonraki paketler A, F, E, D, C olur: üstten açılış yönü, dipten tepeye sıranın tersidir.\n\nGizlenen tek şey yığının başlangıç noktasıdır; görevliler kitapları gerçekten serbestçe karıştırmamıştır. İki ters çevirme araya giren blok hareketinin yönünü değiştirir, fakat ilk sıranın dairesel komşuluklarını korur. Bir kişinin yeri öğrenilince belirsiz başlangıç da belirlenir. Bu yüzden bir açılış, yalnız tek hediyenin kimliğini açıklamaz."
+    ],
+    "hiddenAssumptions": [
+      "Altı vericinin kimlikleri farklı ve geliş sırası biliniyor; soruda böyle kurulmuş."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referansın A..Fgeliş örneğinde üstteBçıktığında aşağı sıraA,F,E,D,Cdoğrudur; iki aktarım ve tek blok taşıma dairesel sırayı korur."
+  },
+  {
+    "id": "P-O6-T05",
+    "questionHash": "b6da679f7346cfa58c1d47bd767c43dfd10e8f68561602f39514830c711078f1",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Ters taburenin ayak altlarını kirli tezgâhtayken temizle. Tabureyi tezgâhta tutup zemini temizle; tabureyi temiz ayaklarıyla temiz zemine düz indir. Oturağı ve kalan yüzleri temizle. Boşalan kirli tezgâhı en son temizle.",
+    "reasoning": "Kirli oturak başta henüz temizlenmemiş tezgâha değebilir. Zemine inecek yüzler önceden temizlendiği için temiz zemin yeniden kirlenmez. Oturak düz konumda rahatça silinir; onun değmiş olduğu tezgâh henüz temizlenmediğinden son tek temizlik bu kiri de alır. Her yüz yalnız bir kez temizlenir.",
+    "evidence": [
+      "Bir atölyede çamurlu bir tabure, kirli bir tezgâh ve kirli bir zemin var. Temizlikçi üçünü de temizleyecek; temizlediği yüzeyleri yeniden kirletip ikinci kez silmek istemiyor. Tabure ayakta dururken oturağı rahatça silinebiliyor, fakat ayaklarının altı için tabureyi ters çevirmek gerekiyor. Usta 'Önce zemini silsen kirli ayakları yine basacak; önce tezgâhı silsen tabureyi ters koyup onu kirleteceksin' diyor. Temizlikçi buna rağmen işe tabureyi ters olarak kirli tezgâha koymakla başlıyor. Bir yüzeyi ikinci kez temizlemeden bu başlangıcı nasıl tamamlayabilir?",
+      "Tabure kirli tezgâhta ters dururken ayaklarını, özellikle yere değecek alt yüzlerini temizler. Tabure tezgâhtayken zemini siler. Sonra tabureyi temiz ayakları üzerinde temiz zemine indirir; şimdi yukarıda kalan oturağını ve kalan yüzlerini temizler. Tabure artık tezgâhta olmadığı için tezgâhı en son siler. Tabureyi tek seferde bütünüyle bitirmek yerine, temas edecek yüzleri önce, öteki kısmı sonra temizler.\n\nTaburenin kirli bir yüzeye geçici olarak değmesi, o yüzey henüz temizlenmemişse yapılmış işi bozmaz. Asıl korunması gereken, temiz zeminle ilk temas edecek tabure ayaklarıdır. Böylece tezgâh geçici çalışma alanı olur; taburedeki iş iki aşamaya ayrılınca tezgâhın kendi temizliği en sona kalabilir."
+    ],
+    "hiddenAssumptions": [
+      "Normal silmede kir bezde toplanır; temiz zemine çamur dökülmeden çalışılabilir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [
+      "Temiz ayakları elde tutulan/yardımcılı tabure planı da kısıtları sağlar; sıradan yardımcı araçlar yasak değil."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referans ilk denemeden daha sade ve yalnız verilen yüzeylerle çalışan geçerli plan sağlıyor. Taburenin tamamını tek seferde bitirmek şart değil."
+  },
+  {
+    "id": "P-P07",
+    "questionHash": "a5013b0c1b79f196f90be3d94685fd6b47064d7de3745e8d05c3eb28fe613953",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Ezogelin + kuru fasulye.",
+    "reasoning": "Yemek tavuk olsaydı yalnız bir menü bulunduğundan Defne bilirdi; demek ki tavuk değil. Necmi ezogelin duymuşsa iki seçeneğinden tavuğu eleyip kuru fasulyeyi bulur. Mercimek veya yayla duymuşsa köfte/kuru fasulye ikilisi hâlâ kalır ve bilemezdi.",
+    "evidence": [
+      "Hikmet Bey, duvardaki altı menüden birini ısmarladı. Necmi gürültüde yalnız çorbayı, Defne yalnız yemeği duydu.\nMenüler:\n- Mercimek + köfte\n- Mercimek + kuru fasulye\n- Ezogelin + tavuk\n- Ezogelin + kuru fasulye\n- Yayla + köfte\n- Yayla + kuru fasulye",
+      "Ezogelin ile kuru fasulye.\n- Tavuk tahtada bir kez geçiyor. Defne \"tavuk\" duysaydı menüyü bilirdi; bilmediğine göre yemek tavuk değil, \"ezogelin + tavuk\" düşüyor.\n- Her çorba iki kez geçtiği için Necmi başta bilemezdi.\n- \"Ezogelin + tavuk\" düşünce ezogelinin tek menüsü kalıyor. Necmi'nin şimdi bilebilmesi ancak böyle olur. Mercimek ya da yayla duysaydı hâlâ iki seçeneği olurdu."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "İlk bilmiyordum ifadesi her çorbanın başta iki seçeneği olmasına uygundur."
+  },
+  {
+    "id": "P-U04",
+    "questionHash": "a586f50242abdcd41a68698f679f11779e213c9a55f546963d8efe73874325e7",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "ele",
+    "solutionType": "deney-olasilik",
+    "referenceStatus": "desteksiz",
+    "solution": "Onaran kişi kesin belirlenemez.",
+    "reasoning": "Duvar saatinin telefondan5 dakika ileri olması onu kimin ayarladığını göstermiyor. Necmi saatini doğru ayarlasa da duvar saatini yanlış koyabilir, durmuş saat sonradan sapabilir veya telefonun zamanı yanlış olabilir. Hikmet ve Defnenin de anahtarı var; üç inkârın doğruluk sayısı verilmemiş. Duygusal bağlılık Necmiyi aday yapar ama fail kanıtı değildir.",
+    "evidence": [
+      "Ofisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek. Saati kim onardı?",
+      "Hikmet Bey. Saati kendi kol saatine bakarak kurdu; o saat beş dakika ileri olduğu için duvar saati de beş dakika ileri. \"Hurda\" dediği saati, Necmi üzülmesin diye kimse görmeden kendisi onardı. Necmi kursaydı, radyo sinyaline göre tam doğru olurdu."
+    ],
+    "hiddenAssumptions": [
+      "Duvar saatini pil değiştirenin ayarladığı ve saatlerin doğru/yanlış olmasıyla kişi arasında kural yok.",
+      "Telefon saatinin doğruluğu belirtilmemiş."
+    ],
+    "counterexample": "Defne pili değiştirip kadranı5dakika ileri ayarlamış ve ben yapmadım demiş olabilir; herkesin sözleri, anahtar erişimi ve iki saatin gösterdiği değerler aynıdır. Hikmetin gizli saati gerekmez.",
+    "validAlternatives": [
+      "Necmi pili değiştirip saati yanlış ayarlamış olabilir.",
+      "Hikmet veya Defne onarmış olabilir."
+    ],
+    "questionEdit": "Hikmetin saatinin5dakika ileri olduğu ve ayar yapılan saatin buna dayandığı gibi temel yeni kanıtlar gerekir. Mevcut kesin fail sorusunu seçme.",
+    "answerEdit": "Hikmetin kol saati,5dakikalık sapması ve Necmi üzülmesin niyeti soruda yok. Necminin her sabah doğru saat ayarlaması, başka hiçbirinin doğru/yanlış duvar ayarı yapamayacağını göstermez.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 1,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Referans eksik temel ipucunu ve özel niyeti çözümde icat ediyor; bu bir çıkarım değil."
+  },
+  {
+    "id": "P-U09",
+    "questionHash": "709fb594de3d11a7b48145b1026fbabe363d5ac0e20fa4db1cb74e6d8ea03672",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Kerem ve Mecnun âşık; Ferhat değil.",
+    "reasoning": "Ferhat doğru söylüyor olsaydı yalnızFerhat âşık olur ve Kerem ile Mecnunun sözleri de doğru çıkardı;3 doğru olamaz. Ferhat yalancı olduğundan diğer iki söz doğru. Ferhat-Mecnun zıt, Kerem-Ferhat zıt: Kerem=Mecnun=değilFerhat. Ferhatı doğru seçmek ilk elenen duruma döner; diğer ikisi âşıktır.",
+    "evidence": [
+      "Ofisin yılbaşı oyununda üç sanık efsane âşıklar: Kerem, Mecnun, Ferhat. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim: \"Üç sanıktan yalnız biri yalan söylüyor.\" Aralarında âşık olan var mı; varsa kim ya da kimler?",
+      "Ferhat yalan söylüyor; Kerem ve Mecnun âşık, Ferhat değil. Ferhat doğru söyleseydi üçü de doğru olurdu. Ferhat yalancıysa öbür ikisi doğrudur; buradan Ferhat'ın âşık olmadığı, Kerem ile Mecnun'un âşık olduğu çıkar."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "B-108 ile aynı mantıksal soru."
+  },
+  {
+    "id": "P-U10",
+    "questionHash": "130865b202d5c30c2f4d41a45545bb699c5ad34616e026d185f9c1f6c3707ee4",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "kismi",
+    "solution": "Rıfatın sözü Gültenin bu ifadesini yalanlıyorsa İsmet.",
+    "reasoning": "Gültenin Rıfat kırdı sözü ile Rıfatın onu yalanlaması birbirinin değiliyse aralarında tam bir doğru vardır. Yalnız bir doğru toplamı için İsmetin ben kırmadım sözü yanlış olmalı: İsmet kırmıştır. Cemalin Gülten kırdı sözü de bu durumda yanlıştır; yalnız Rıfat doğrudur.",
+    "evidence": [
+      "Hikmet Bey'in odasındaki dedesinden kalma vazo sabah kırık bulundu. Gece binada dört kişi vardı. İsmet: \"Vazoyu kıran ben değilim.\" Gülten Abla: \"Rıfat kırdı; gece onu gördüm.\" Cemal: \"Hayır, kıran Gülten Abla'nın kendisi.\" Rıfat: \"Gülten Abla koca bir yalancı!\" Dördünden yalnız biri doğru söylüyor. Vazoyu kim kırdı?",
+      "İsmet. Gülten Abla ile Rıfat'ın sözleri birbirinin tersi; biri mutlaka doğru. Doğru söyleyen tek kişi bu ikisinden biri olduğuna göre İsmet de Cemal de yalan söylüyor. İsmet'in \"ben kırmadım\"ı yalansa kıran odur. (Doğru söyleyen Rıfat.)"
+    ],
+    "hiddenAssumptions": [
+      "Koca bir yalancı sözü kişinin genel karakterine ilişkinse Gültenin tek ifadesinin mantıksal değili sayılmaz; bu okumada çözüm kesinleşmez.",
+      "Tek kıran kişi ve kıranın bu dört kişiden biri olduğu olağan okuma."
+    ],
+    "counterexample": "Gülten geçmişte sık yalan söyleyen biri olsa da bu kez Rıfat kırdı diyerek doğru söylemiş olabilir; genel yalancı nitelemesi ile bu ifade aynı anda doğru olabilir. Genel sözün doğruluk koşulu verilmemiştir.",
+    "validAlternatives": [],
+    "questionEdit": "Rıfatın Gülten Abla koca bir yalancı sözünü Gültenin Rıfat kırdı sözü yanlıştır diye değiştir.",
+    "answerEdit": "Tamamlayıcı önermeler ancak Rıfatın o tek ifadeyi reddetmesi hâlinde elde edilir. Genel karakter nitelemesi böyle bir mantık kuralı değildir.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 3,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Yerel yalanlama okumada İsmet kanıtı doğru; küçük metin düzeltmesiyle sağlam mantık sorusuna dönüşür."
+  },
+  {
+    "id": "P-Y02",
+    "questionHash": "c4a817fb5818c4ca4dededa99ab993c1166b4a507e91c2d26f8e0c38ba60e4df",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "gecerli",
+    "solution": "Rıza iki ustanın hamlelerini birbirine aktararak onları farklı odalarda fiilen birbirleriyle oynatmıştır.",
+    "reasoning": "Birinde ilk oynayan ustanın hamlesini öbür tahtada kendi taşıyla taklit eder; öbür ustanın cevabını geri taşır. Aynı oyun iki tahtada zıt taraflardan sürer. İki oyunu birden kaybetmesi imkânsızdır; biri kazanırsa bir oyun kazanır, berabereyse ikisi de berabere. Dolayısıyla bir ay çay şartı oluşmaz.",
+    "evidence": [
+      "Mahallenin iki dama ustası Hüsnü ile Cemal yıllardır küs; aynı masaya oturmuyorlar. Dama bilmeyen kahveci Rıza ikisine aynı akşam meydan okudu: \"İkinize birden yenilirsem bir ay çaylar benden.\" Hüsnü içeride, Cemal bahçede, birbirlerini görmeden oynadılar. Gece bitti, Rıza tek çay ısmarlamadı. Nasıl?",
+      "Rıza iki masada aynı oyunu oynadı. Bahçede Cemal'in yaptığı hamleyi içeride kendi hamlesi gibi Hüsnü'ye karşı oynadı, Hüsnü'nün cevabını da bahçeye taşıdı. Aslında küs ustalar birbirleriyle oynadı. Biri kazanırsa öbürü kaybeder, yani Rıza bir masayı mutlaka alır; oyun berabere biterse iki masada da berabere kalır."
+    ],
+    "hiddenAssumptions": [
+      "Kimin hangi renk/ilk hamleyi aldığı belirtilmemiş; plan bunu düzenleyebilir."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bir gizli dış yardımcı gerekmiyor; ustalar birbirinin hamlesini üretir."
+  },
+  {
+    "id": "P-Z02",
+    "questionHash": "ca5bf5c7940b29487c937619be1b2508bc51619f01920b8151bb72331b4da0f5",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "mekanizmali-olasi",
+    "referenceStatus": "gecerli",
+    "solution": "Gazetenin arasında500 lira vardır; gazeteyi uzatırken parayı da Keremin eline geçici olarak vermiş, geri alırken yine almıştır.",
+    "reasoning": "Yemin ödedim değil eline verdim biçimindedir. Katlı gazeteyi tam yeminden önce tutturması parayı paketin içinde teslim edip sözün dar anlamını doğru yapmasına yarar. Gazeteyi geri alma borcu kapatmış olmaz; açmak parayı ortaya çıkarır.",
+    "evidence": [
+      "Kerem, Cemil Bey'e borç verdiği beş yüz lirayı istiyor; Cemil Bey \"Ödedim\" diyor. Cemil Bey cimridir ama yalan yere yemin etmez, bunu bütün mahalle bilir. Kahveci Hasan \"Yemin et, iş bitsin\" deyince Cemil Bey katlı gazetesini Kerem'e uzattı: \"Şunu bir tut.\" Elini kaldırdı: \"Vallahi o parayı Kerem'in eline verdim.\" Gazetesini geri alıp kalkarken Hasan güldü: \"Dur Cemil Bey, o gazeteyi bir aç.\" Hasan neyi fark etti?",
+      "Para gazetenin içindeydi. Cemil Bey borcunu ödemek istemiyor ama yalan yere yemin etmekten de korkuyor. Parayı gazetenin arasına koyup gazeteyi Kerem'e tutturdu. Yemin ettiği anda para gerçekten Kerem'in elindeydi, yani yemini kelimesi kelimesine doğruydu. Sonra gazeteyle birlikte parayı geri aldı. Hasan, yeminden hemen önce verilip hemen sonra geri alınan gazetenin başka hiçbir işe yaramadığını gördü."
+    ],
+    "hiddenAssumptions": [
+      "Paranın gazetede olması doğrudan gözlem değil, olay sırasının desteklediği saklama mekanizmasıdır."
+    ],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Gazetenin tam yemin öncesi verilip sonra geri alınması fiziksel geçici teslim mekanizmasını destekler. Para gazetede olabilir açıklaması tüm önemli ayrıntıları bağlar; Hasan her niyeti kesin okumuş sayılmıyor."
+  },
+  {
+    "id": "P-Z6-H01",
+    "questionHash": "fa28ec7fad26dc0d63a2702a30d0c1127e81742928048434d7dca04dcb8d8397",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Bora Yde Cemin anahtarını görmüştür; Adanınki Zde, Boranınki Xtedir.",
+    "reasoning": "Ada Xte kendininkini görmediğinden X yalnızB veyaC olabilir. Bora Yde kendininkini görmemiştir. Yde A varsa X/Zde B,C iki sırayla mümkün olduğundan her şeyi bilemez. Yde C varsa A Xte olamayacağı için Zde, B Xte olur; tüm dağılım tekleşir. Dolayısıyla gördüğüC olmalıdır.",
+    "evidence": [
+      "Ada, Bora ve Cem'in ayırt edilebilir birer anahtarı, kapakları aynı görünen X, Y, Z kutularına karışık konuyor; her kutuda tek anahtar var. Üçü de bütün anahtarları tanıyor, fakat başlangıçta kimse dağılımı bilmiyor. Anahtarlar yerlerinden oynatılmayacak. Ada yalnız X'i açıp içine, kimseye göstermeden bakıyor: 'Benimki burada değil. Diğer iki kutudan hangisinde olduğunu da henüz bilmiyorum' diyor. Bora bu sözleri duyduktan sonra yalnız Y'ye, yine gizlice bakıyor: 'Benimki de baktığım kutuda değil. Ama şimdi üçünün de yerini kesin biliyorum' diyor. İkisi de doğru söylüyor ve yalnız anlatılanları biliyor. Bora Y'de hangi anahtarı görmüş olmalı; Ada'nın anahtarı nerede?",
+      "Bora Y'de Cem'in anahtarını görmüş olmalı; Ada'nınki Z'de, Bora'nınki X'tedir. Bora Y'de Ada'nınkini görseydi, kendi anahtarı X veya Z'de kalır; Ada'nın 'X'te benimki yok' sözü bu ikisini ayıramazdı. O zaman üçünün yerini bilemezdi. Y'deki anahtar Bora'nın da değil. Demek ki Y Cem'indir. Geriye Ada ile Bora kalır; Ada'nınki X'te olmadığı için Z'dedir, Bora'nınki de X'te.\n\nİlk çıkarım bir nesnenin kimliğinden değil, Bora'nın bilgisinin yeterli olabilmesi koşulundan geliyor: Y'de Ada'nın anahtarı olsaydı Bora iki olasılık arasında kalırdı. Bora bu kararsızlığı yaşamadığını doğru söylüyor. Böylece Y'de Cem'in anahtarı olduğu bulunur. İkinci çıkarım Ada'nın daha önce verdiği bağımsız olumsuz bilgiyle kalan ikisini yerleştirir. Hiç kimse gizlice ikinci kutuya bakmıyor; Bora Ada'nın gördüğü anahtarın hangisi olduğunu doğrudan öğrenmiyor."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Bilgi beyanı kalan olasılıkların sayısını kısıtlıyor."
+  },
+  {
+    "id": "P-Z6-R01",
+    "questionHash": "35f9b3640fca67dc640ab89bc5b9a83672d966634143f542e9e18e9ae5505eea",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Hayır; kaç ikili işaret eklenirse eklensin garanti edilemez.",
+    "reasoning": "Her noktada3 nüshadaki iki sembolden çoğunlukta olanı seçerek bir korsan metin oluştur. Her iki editör çiftinin elinde her noktada bu çoğunluk sembolü bulunur:3 kişinin2si çoğunluğu taşıdığı için hiçbir çift ikisini de dışlayamaz. Dolayısıyla aynı korsan metin AB,AC veBC çiftlerinin her birince üretilebilir. Bu üç şüpheli kümesinin ortak kişisi yoktur; kimin adı verilirse onu dışlayan bir çift mümkündür. Masumu suçlamadan bir isim garanti etmek imkânsızdır.",
+    "evidence": [
+      "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.",
+      "Hayır. İşaret sayısını artırmak bu garantiyi sağlayamaz. Her noktada üç nüshadan en az ikisi aynı seçeneği taşır. Şimdi her noktada o çoğunluk seçeneğini alan olası bir korsan metin düşün. Hangi iki editörü seçersen seç, bu iki kişinin elinde o noktadaki çoğunluk seçeneği mutlaka vardır. Dolayısıyla aynı korsan metin A ile B, A ile C veya B ile C tarafından hazırlanmış olabilir. Bu üç olasılığın hepsinde ortak olan tek bir editör yoktur. Herhangi bir isim söylersen, o kişinin masum kaldığı bir çift aynı metni üretebilir.\n\nÖnce tek noktaya bakılır: yalnız iki seçenek kullanıldığı için üçünün birbirinden farklı olması mümkün değildir; bir seçenek en az iki nüshada bulunur. Üç kişiden hangi ikisi alınırsa alınsın o seçeneği taşıyanlardan en az biri çifte girer. Bunu her noktada ayrı ayrı uygulayınca bütün çoğunluk metni her çiftin izinli seçimleriyle üretilebilir. Editörlerin üçüncü nüshayı görmesi veya çoğunluk metnini bilinçli tasarlaması şart değildir: gözlenen metnin bu üç ayrı çiftle de uyumlu olması kesin suçlamayı engeller. Soru bütün izinli birleştirmelerde garanti istediğinden, böyle bir ortak olasılığın varlığı yeterlidir."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Korsanların çoğunluk metnini hesaplayabilmesi değil bu metnin her çift için izinli bir olası çıktı olması imkânsızlık kanıtına yeter."
+  },
+  {
+    "id": "P-Z6-Y01",
+    "questionHash": "f5c2fabdfbc2f1ecc84262d4de8e5535c2c6ef7fe2e189f565a2026d2abe0a01",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "kabul",
+    "solutionType": "kesin-mantik",
+    "referenceStatus": "gecerli",
+    "solution": "Evet; başlangıçtaki gibi kuş,gül,kupa,maske.",
+    "reasoning": "Aylin konumları, Bora nesne adlarını permüte eder; bu iki işlem türü birbirleriyle değişmelidir, dolayısıyla iç içe sıra sonuç değiştirmez. Aylinin3 hareketi tek başına başlangıç sırasını gül,kupa,maske,kuş yapar. Boranın3 nesne değişimi bu sıralamayı tekrar kuş,gül,kupa,maske yapar. Her iki kişinin kendi iç sırası korunduğundan tüm iç içe geçişlerde aynı sonuç elde edilir.",
+    "evidence": [
+      "Bir tiyatro sahnesinde soldan sağa 1, 2, 3, 4 diye işaretlenmiş dört yerde sırasıyla tahta kuş, kâğıt gül, bakır kupa ve maske duruyor. Perde kapanınca iki görevli şu işleri yapıyor:",
+      "Evet: eşyalar yine kuş, gül, kupa, maske sırasında olur. Aylin’in herhangi bir hareketiyle Bora’nın herhangi bir hareketi, hangi sırada yapılırsa yapılsın aynı sonucu verir: biri belirli iki yeri, öteki belirli iki eşyayı değiştirir. Bu nedenle iki kişinin kendi iç sırasını bozmadan Aylin’in bütün hareketlerini önce, Bora’nınkileri sonra yapılmış gibi düşünebiliriz. Aylin tek başına bitirince sıra gül, kupa, maske, kuş olur. Bora’nın üç değişimi bunu kuş, gül, kupa, maske sırasına geri getirir. Araya girmelerin sayısı bu sonucu değiştirmez.\n\nKritik fark, yer numarasıyla eşya adının farklı türden adresler olmasıdır. Aylin’in iki yere uyguladığı değişim, Bora eşyaları önce değiştirse de sonra değiştirse de aynı son düzene varır. Her komşu Aylin/Bora hareketini bu nedenle sırada yer değiştirebiliriz. Tek tek bu değişikliklerle bütün Aylin hareketleri sola, bütün Bora hareketleri sağa toplanır; hiç kimsenin kendi listesindeki sıra ters dönmez. Bundan sonra yalnız iki kısa diziyi izlemek yeterlidir. Yalnız birkaç örnek hareket sırası denemek bütün izinli iç içe geçişler için kanıt olmaz."
+    ],
+    "hiddenAssumptions": [],
+    "counterexample": "",
+    "validAlternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 5,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Konum permütasyonu ile kimlik permütasyonu ayrımı yeterlidir. Ek hesap kontrolünde20izinli içiçegeçişin tamamı başlangıç sırasına döndü; genel kanıt işlem türlerinin değişmeli olmasıdır."
+  },
+  {
+    "id": "P-Z6-Y02",
+    "questionHash": "902f1ef35cdc4706875e6cd38a168bbdafc6df55580d129f5822c2cc7436a6e2",
+    "reviewer": "Grup3 bağımsız son denetçisi",
+    "decision": "duzelt",
+    "solutionType": "kuralli-plan",
+    "referenceStatus": "kismi",
+    "solution": "Yalnız belirtilen eleme hamleleri serbestse evet: Derya kırmızıda madalya varsa beyazı, yoksa kırmızıyı çıkarır. Emre mavide madalya varsa öteki kutuyu, yoksa maviyi çıkarır.",
+    "reasoning": "Derya ilk hamlede madalyayı asla atmaz. Emre mavinin dolu olup olmadığını zaten bilmektedir; doluysa onu tutar, boşsa kalan öteki kutuyu tutar. Böylece üç konumda da madalya kalır. Ancak bu plan Deryanın seçimi üzerinden Emreye kırmızı gözlemi hakkında dolaylı bilgi verir; son cümledeki birbirlerinin gördüğünü öğrenmeden şartı tam anlamıyla bilgi edinmeme yasağıysa aynı plan bu ek şartı sağlamaz.",
+    "evidence": [
+      "Bir sahne oyununda kırmızı, beyaz ve mavi üç kapalı kutudan yalnız birinde madalya var. Derya ile Emre aynı takımda. Oyun başlamadan plan yapabilirler. Sonra Derya yalnız kırmızı kutunun, Emre yalnız mavi kutunun içine gizlice bakıyor; gördüklerini birbirlerine söylemeleri veya işaretle anlatmaları yasak. Bundan sonra yalnız şu iki hamle yapılacak: Önce Derya kırmızı ile beyaz kutudan birini oyundan çıkaracak. Ardından Emre kalan iki kutudan birini çıkaracak. Çıkarılan kutular açılmayacak; Emre yalnız hangi renk kutunun kaldığını görebilecek. En son kalan kutuda madalya varsa takım kazanacak. Birbirlerinin gördüğünü öğrenmeden ve beyaz kutuyu hiç açmadan kazanmayı garanti eden bir planları var mı?",
+      "Var. Derya, kırmızı kutu boşsa kırmızıyı; madalyalıysa beyazı çıkarır. Böylece ilk hamlesinde kesinlikle boş bir kutuyu eler. Emre mavi kutuda madalya gördüyse öteki kalan kutuyu çıkarır; mavi boşsa maviyi çıkarır. İkinci durumda madalya, Derya'nın boş olmayanı korumuş olduğu kalan kutudadır. İkisi de bütün yerleşimi bilmek zorunda değildir; her biri yalnız kesin boş olduğunu bildiği kutuyu eleyebilir.\n\nMadalya kırmızıdaysa Derya beyazı, Emre maviyi çıkarır ve kırmızı kalır. Madalya beyazdaysa Derya kırmızıyı, Emre maviyi çıkarır ve beyaz kalır. Madalya mavideyse Derya kırmızıyı, Emre kalan beyazı çıkarır ve mavi kalır. En ilginç dalda ikisi de baktığı kutuyu boş bulur: tek başlarına beyazın dolu olduğunu bilmiyorlardı, fakat planlarına uygun iki eleme sonunda onu bırakabilirler. Emre'nin Derya'nın bildiği içeriği kesin öğrenmesi gerekmez; ilk hamlenin boş kutuyu elediğini bilmesi yeterlidir."
+    ],
+    "hiddenAssumptions": [
+      "İzin verilen hamlenin sonucundan bilgi edinmek işaretle anlatma yasağına dahil mi? Metin bu ayrımı netleştirmeli.",
+      "Hiçbirinin ötekinin gözlem sonucunu çıkaramaması gerçekten isteniyorsa garanti imkânsız: Emre mavi boşken kırmızı ve beyaz durumlarını ayırıp doğru rengi tutmalıdır; bu da kırmızının doluluğunu öğrenmesidir."
+    ],
+    "counterexample": "Emre maviyi boş görmüş ve Derya beyazı çıkarmışsa, plandan kırmızının dolu olduğunu ve Deryanın bunu gördüğünü kesin öğrenir. Dolayısıyla soru sonundaki bilgi edinmeme şartının lafzı sağlanmaz.",
+    "validAlternatives": [
+      "Tam bilgi edinmeme yorumunda cevap hayırdır."
+    ],
+    "questionEdit": "Birbirlerinin gördüğünü öğrenmeden yerine gözlemlerini ayrıca söylemeden veya işaret göndermeden de; izinli eleme hamlelerinden sonuç çıkarmak serbesttir diye netleştir.",
+    "answerEdit": "Üç durumlu eleme planı doğru ve kazanmayı garanti eder. Ancak Emre eleme renginden Deryanın kırmızıda ne gördüğünü çıkarabilir; bunu gerçek bilgi edinmeme diye sunma.",
+    "correctnessConfidence": "yuksek",
+    "selectionPriority": 4,
+    "needsIndependentCheck": false,
+    "sources": [],
+    "notes": "Sorunun somut hamle kurallarıyla plan uyumlu; sorun hamlelerin iletişim etkisini yasaklayan son ifadededir. Tam gözlem gizliliği gerçekten şartsa Emre mavi boşken kırmızı/beyazı doğru ayırmak için o bilgiyi öğrenmek zorundadır ve garanti imkânsızdır. Üç madalya konumunun tamamı yerel hesapla da doğrulandı; bu başarı tam gözlem gizliliği sorununu gidermiyor."
+  }
+]

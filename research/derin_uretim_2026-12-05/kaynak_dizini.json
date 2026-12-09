@@ -1,0 +1,756 @@
+{
+  "not": "Listelenen bağlantı sayısı okunan sayfa sayısı değildir. Erişim sınırlamaları ve kaynak niteliği adayların kaynak notlarında belirtilir.",
+  "kaynaklar": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Canary_trap",
+      "adaylar": [
+        "H01"
+      ],
+      "notlar": [
+        "Kanarya tuzağı eski bir yöntemdir ve kanal araştırmalarında daha önce geçer. Buradaki yeni kurgu denemesi, tuzağın çalışmasıyla hainin bulunduğunu ilan etmek yerine melez kopyanın niçin kişi sayısını kanıtlamadığını sordurur. Salt ad değiştirme iddiasıyla sunulmamalı."
+      ]
+    },
+    {
+      "url": "https://www.fbi.gov/investigate/how-we-investigate/laboratory-division",
+      "adaylar": [
+        "H02"
+      ],
+      "notlar": [
+        "FBI'nin sorgulanan belge birimi ve Mayıs 1948 tarihli Law Enforcement Bulletin, alttaki yapraklarda kalan yazı çöküntülerinin incelendiğini anlatır. Atölye ve teklif kurgusu bu çalışma için yazıldı; gerçek bir vaka olduğu ileri sürülmez."
+      ]
+    },
+    {
+      "url": "https://leb.fbi.gov/file-repository/archives/may-1948.pdf",
+      "adaylar": [
+        "H02"
+      ],
+      "notlar": [
+        "FBI'nin sorgulanan belge birimi ve Mayıs 1948 tarihli Law Enforcement Bulletin, alttaki yapraklarda kalan yazı çöküntülerinin incelendiğini anlatır. Atölye ve teklif kurgusu bu çalışma için yazıldı; gerçek bir vaka olduğu ileri sürülmez."
+      ]
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/why-do-nigerian-scammers-say-they-are-from-nigeria/",
+      "adaylar": [
+        "H03"
+      ],
+      "notlar": [
+        "Cormac Herley, Microsoft Research, WEIS 2012: Why Do Nigerian Scammers Say They are From Nigeria? Modelin koşulları hikâyenin içine açıkça kondu. Kötü dil bilgisinin tek başına kasıt kanıtladığı ileri sürülmedi."
+      ]
+    },
+    {
+      "url": "https://tv.apple.com/gb/show/derren-brown-the-specials/umc.cmc.1pcdpyp610s46p4bdupb2m7io",
+      "adaylar": [
+        "H04"
+      ],
+      "notlar": [
+        "Derren Brown'ın The System programı bu seçilim mekanizmasını at yarışları üzerinden gösterir. Apple TV, yapım ve bölüm bilgisini doğrular; ayrıntılı yöntem programı aktaran ikincil dökümden de okundu. İki sonuçlu maç kurgusu bu çalışma içindir. Bu kaynak bağımsız düşünmenin yerine geçirilmedi."
+      ]
+    },
+    {
+      "url": "https://www.rmjs.co.uk/derrenbrown/tv_specials_the_system.php",
+      "adaylar": [
+        "H04"
+      ],
+      "notlar": [
+        "Derren Brown'ın The System programı bu seçilim mekanizmasını at yarışları üzerinden gösterir. Apple TV, yapım ve bölüm bilgisini doğrular; ayrıntılı yöntem programı aktaran ikincil dökümden de okundu. İki sonuçlu maç kurgusu bu çalışma içindir. Bu kaynak bağımsız düşünmenin yerine geçirilmedi."
+      ]
+    },
+    {
+      "url": "https://www.gutenberg.org/files/204/204-h/204-h.htm",
+      "adaylar": [
+        "H05",
+        "H10",
+        "H21"
+      ],
+      "notlar": [
+        "G. K. Chesterton, The Queer Feet, The Innocence of Father Brown (1911). Bu, kaynaktaki temel çözümün açıkça belirtilen kısa uyarlamasıdır. Yeni keşif veya özgün mekanizma olarak sunulmamalı.",
+        "G. K. Chesterton, The Invisible Man. Kaynaktaki mekanizma araştırma tohumu olarak tutuldu; özgün üretim diye sunulmayacak.",
+        "G. K. Chesterton, The Wrong Shape. Kaynaktaki ölüm/intihar çerçevesi çıkarılıp para kaybı ve bağlamı kesilen alıntı kuruldu. Asıl öyküde eksik küçük köşe tırnak işaretini gizler; bu kurguda üst satır daha geniş tutuldu. Eski araştırma notlarında 'yazar böyle kesmezdi' zevk çıkarımı zayıf bulunduğu için burada hiçbir karakterin estetik tercihine dayanılmadı."
+      ]
+    },
+    {
+      "url": "https://www.fbi.gov/file-repository/laboratory/handbook-of-forensic-services-pdf.pdf",
+      "adaylar": [
+        "H06"
+      ],
+      "notlar": [
+        "FBI'nin belge paketleme kuralları ve IRS'nin belge inceleme yönergeleri delillerin üzerine başka kâğıt konup yazılmamasını, yeni çöküntü izi oluşturulmamasını özellikle söyler. Atölye kurgusu bu çalışma için yazıldı; hukuki sonuç iddiası değil delilin kaynağına dair bir mantık sorusudur."
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/irm/part9/irm_09-004-011",
+      "adaylar": [
+        "H06"
+      ],
+      "notlar": [
+        "FBI'nin belge paketleme kuralları ve IRS'nin belge inceleme yönergeleri delillerin üzerine başka kâğıt konup yazılmamasını, yeni çöküntü izi oluşturulmamasını özellikle söyler. Atölye kurgusu bu çalışma için yazıldı; hukuki sonuç iddiası değil delilin kaynağına dair bir mantık sorusudur."
+      ]
+    },
+    {
+      "url": "https://www.nobelprize.org/uploads/2020/09/advanced-economicsciencesprize2020.pdf",
+      "adaylar": [
+        "H07"
+      ],
+      "notlar": [
+        "Nobel 2020 ekonomi ödülünün bilimsel arka planı, ikinci fiyatlı müzayedede gerçek kişisel değeri teklif etmenin baskın strateji olduğunu açıklar. Koleksiyoncu hikâyesi bu çalışma için yazıldı."
+      ]
+    },
+    {
+      "url": "https://www.pon.harvard.edu/daily/business-negotiations/business-negotiation-skills-how-to-deal-with-a-failing-business-partnership/",
+      "adaylar": [
+        "H08"
+      ],
+      "notlar": [
+        "Harvard Program on Negotiation, ortaklık ayrılıklarında Texas shoot-out düzenini anlatır. Dürüstlüğün garantisi diye abartılmadı."
+      ]
+    },
+    {
+      "url": "https://www.bankofengland.co.uk/museum/whats-on/exhibitions/325-years-exhibition/payments-through-time",
+      "adaylar": [
+        "H09"
+      ],
+      "notlar": [
+        "İngiltere Merkez Bankası Müzesi ve Science Museum tally stick kayıtları. Kaynak yeniden doğrulandı fakat kanal tekrarı nedeniyle yeni öneri değildir."
+      ]
+    },
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60506/medieval-exchequer-tally-sticks-exchequer-tallies",
+      "adaylar": [
+        "H09"
+      ],
+      "notlar": [
+        "İngiltere Merkez Bankası Müzesi ve Science Museum tally stick kayıtları. Kaynak yeniden doğrulandı fakat kanal tekrarı nedeniyle yeni öneri değildir."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Purloined_Letter",
+      "adaylar": [
+        "H11"
+      ],
+      "notlar": [
+        "Edgar Allan Poe, The Purloined Letter. Araştırmada incelenen eski mekanizma; seçki önerisi değildir."
+      ]
+    },
+    {
+      "url": "https://puzzleaday.wordpress.com/2024/11/06/the-hotel-room-puzzle/",
+      "adaylar": [
+        "H13"
+      ],
+      "notlar": [
+        "Popüler otel bilmecesi bu oturumda tekrar bulundu; kaynağın kesin hırsızlık çıkarımı reddedildi."
+      ]
+    },
+    {
+      "url": "https://www.eff.org/deeplinks/2015/01/eff-joins-coalition-launch-canarywatchorg",
+      "adaylar": [
+        "H16"
+      ],
+      "notlar": [
+        "Warrant canary / düzenli güvencenin kaldırılması mekanizması. Yerel araştırmalarda da Susarak haber vermek adıyla zaten tohum olarak vardır; bu nedenle yeni mekanizma iddiası yok."
+      ]
+    },
+    {
+      "url": "https://users.ece.cmu.edu/~adrian/731-sp04/readings/dcnets.html",
+      "adaylar": [
+        "S01"
+      ],
+      "notlar": [
+        "David Chaum'un 1988 tarihli özgün Dining Cryptographers makalesi okundu. Özgün icat değil; bağımsız bir sosyal mahremiyet problemi olarak saklandı. Kaynak anlatımından doğrudan alıntı yok."
+      ]
+    },
+    {
+      "url": "https://academic.oup.com/restud/article/90/4/1865/6767834",
+      "adaylar": [
+        "S02"
+      ],
+      "notlar": [
+        "Agenda-Manipulation in Ranking araştırmasının Condorcet döngüsü ve gündem gücü açıklaması doğrulandı. Mahalle ve bina kurgusu bu çalışma için yazıldı; döngü ilkesi bilinen bir sonuç."
+      ]
+    },
+    {
+      "url": "https://academic.oup.com/restud/advance-article-pdf/doi/10.1093/restud/rdac071/47768747/rdac071.pdf",
+      "adaylar": [
+        "S02"
+      ],
+      "notlar": [
+        "Agenda-Manipulation in Ranking araştırmasının Condorcet döngüsü ve gündem gücü açıklaması doğrulandı. Mahalle ve bina kurgusu bu çalışma için yazıldı; döngü ilkesi bilinen bir sonuç."
+      ]
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~arielpro/15896s15/docs/896s15-14.pdf",
+      "adaylar": [
+        "S03"
+      ],
+      "notlar": [
+        "Stable roommates problemi ve istikrarlı eşleşmenin her durumda var olmadığı sonucu, üniversite dersi ve araştırma kaydından kontrol edildi. Dört kişilik döngü klasik karşı örnek ailesidir; yeni icat diye sunulmamalı."
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1137/0217048",
+      "adaylar": [
+        "S03"
+      ],
+      "notlar": [
+        "Stable roommates problemi ve istikrarlı eşleşmenin her durumda var olmadığı sonucu, üniversite dersi ve araştırma kaydından kontrol edildi. Dört kişilik döngü klasik karşı örnek ailesidir; yeni icat diye sunulmamalı."
+      ]
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~arielpro/15896/docs/notes13.pdf",
+      "adaylar": [
+        "S04"
+      ],
+      "notlar": [
+        "CMU Algorithms, Games, and Networks dersinin Vickrey ihalesi ispatı kontrol edildi."
+      ]
+    },
+    {
+      "url": "https://en.chessbase.com/post/the-magical-che-experiment",
+      "adaylar": [
+        "S05"
+      ],
+      "notlar": [
+        "Derren Brown'ın gösterisinde kullanılan eşleme yöntemi ChessBase'in çağdaş raporundan doğrulandı. Gösterinin dokuzuncu tahtasındaki ayrı iddialar bu probleme taşınmadı."
+      ]
+    },
+    {
+      "url": "https://www.cs.cornell.edu/info/people/halpern/papers/knowledge_prob_adversaries.pdf",
+      "adaylar": [
+        "S06"
+      ],
+      "notlar": [
+        "Halpern-Moses ortak bilgi / coordinated attack sonucu araştırıldı. Kaynaklı olanaksızlık problemi; tiyatro kurgusu bu çalışma için yazıldı."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.5216",
+      "adaylar": [
+        "S07"
+      ],
+      "notlar": [
+        "Russian Cards araştırma makalelerindeki bilgi saklama problemi incelendi. Fano düzlemi örneği yerleşik çözüm ailesidir."
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1301.4289",
+      "adaylar": [
+        "S07"
+      ],
+      "notlar": [
+        "Russian Cards araştırma makalelerindeki bilgi saklama problemi incelendi. Fano düzlemi örneği yerleşik çözüm ailesidir."
+      ]
+    },
+    {
+      "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15251-s09/Site/Materials/Lectures/lecture04.pdf",
+      "adaylar": [
+        "S08"
+      ],
+      "notlar": [
+        "Chomp'un strateji çalma ispatı ve karelere özel aynalama çözümü birbirinden ayrıldı."
+      ]
+    },
+    {
+      "url": "https://aeb.win.tue.nl/games/chomp.html",
+      "adaylar": [
+        "S08"
+      ],
+      "notlar": [
+        "Chomp'un strateji çalma ispatı ve karelere özel aynalama çözümü birbirinden ayrıldı."
+      ]
+    },
+    {
+      "url": "https://salaimartin.com/randomthoughts/item/58-here-is-an-economic-puzzle-for-economists-and-non-economists.html",
+      "adaylar": [
+        "S10"
+      ],
+      "notlar": [
+        "Xavier Sala-i-Martin'in iktisat bilmecesi yazısı ve yaygın otel banknotu anlatısı tarandı. Bu, ekonomi politikası hakkında bir sonuç kanıtlamaz; yalnız kurulan kapalı borç döngüsü için geçerlidir."
+      ]
+    },
+    {
+      "url": "https://python.quantecon.org/rand_resp.html",
+      "adaylar": [
+        "S11"
+      ],
+      "notlar": [
+        "Warner'ın randomized response ailesi, QuantEcon açıklaması ve sistematik derlemeden kontrol edildi. Kullanılan iki paralı varyant Warner'ın özgün soru seçimiyle bire bir aynı değildir."
+      ]
+    },
+    {
+      "url": "https://www.mdpi.com/2227-7390/11/7/1718",
+      "adaylar": [
+        "S11"
+      ],
+      "notlar": [
+        "Warner'ın randomized response ailesi, QuantEcon açıklaması ve sistematik derlemeden kontrol edildi. Kullanılan iki paralı varyant Warner'ın özgün soru seçimiyle bire bir aynı değildir."
+      ]
+    },
+    {
+      "url": "https://courses.csail.mit.edu/6.042/pub/Kleber-cardTrick.pdf",
+      "adaylar": [
+        "S12"
+      ],
+      "notlar": [
+        "Michael Kleber, The Best Card Trick (Mathematical Intelligencer, 2002), MIT'deki özgün makale okundu. Fitch Cheney klasik mekanizması."
+      ]
+    },
+    {
+      "url": "https://blogs.cornell.edu/info2040/2014/09/25/outwit-outplay-outlast-survivor-and-its-use-of-game-theory/",
+      "adaylar": [
+        "S14"
+      ],
+      "notlar": [
+        "Richard Hatch'in yarışmayı bırakması üzerine kaynak, ilham olarak incelendi. Gerçek olayda jüri, dostluk ve final tercihi ayrıntıları daha karmaşıktır; buradaki açık tercihler yeni kurguya aittir. Gerçek olayın birebir açıklaması olduğu iddia edilmiyor."
+      ]
+    },
+    {
+      "url": "https://www.cs.yale.edu/homes/jf/DIMACS-TR-1997-80.pdf",
+      "adaylar": [
+        "S15"
+      ],
+      "notlar": [
+        "Winkler'in 1997 DIMACS duyurusu ve Mathematical Puzzles: A Connoisseur's Collection içindeki The Two Sheriffs çözümü. İsimler ve örnek dünyalar burada yeniden kuruldu; protokol bilinen kaynaklı problem."
+      ]
+    },
+    {
+      "url": "https://djvu.online/file/NuzJoEY5s9uXQ",
+      "adaylar": [
+        "S15"
+      ],
+      "notlar": [
+        "Winkler'in 1997 DIMACS duyurusu ve Mathematical Puzzles: A Connoisseur's Collection içindeki The Two Sheriffs çözümü. İsimler ve örnek dünyalar burada yeniden kuruldu; protokol bilinen kaynaklı problem."
+      ]
+    },
+    {
+      "url": "https://erikdemaine.org/papers/PictureHanging_TOCS/paper.pdf",
+      "adaylar": [
+        "Y01"
+      ],
+      "notlar": [
+        "Birincil çalışma okundu. İki çivili örnek özgün icat değil, A. Spivak'ın 1997'de sorduğu kaynaklı problemdir."
+      ]
+    },
+    {
+      "url": "https://math.hmc.edu/funfacts/ants-on-a-stick/",
+      "adaylar": [
+        "Y02"
+      ],
+      "notlar": [
+        "Harvey Mudd Math Fun Facts metni ve çözümü okundu."
+      ]
+    },
+    {
+      "url": "https://www.math.dartmouth.edu/~pw/solutions.pdf",
+      "adaylar": [
+        "Y03"
+      ],
+      "notlar": [
+        "Winkler'in Names in Boxes döngü yöntemi ile bir takas varyantı ayrı kaynaklarda incelendi. Sekiz kişilik ölçek yeni icat sayılmıyor."
+      ]
+    },
+    {
+      "url": "https://applets.co.uk/prisoners/",
+      "adaylar": [
+        "Y03"
+      ],
+      "notlar": [
+        "Winkler'in Names in Boxes döngü yöntemi ile bir takas varyantı ayrı kaynaklarda incelendi. Sekiz kişilik ölçek yeni icat sayılmıyor."
+      ]
+    },
+    {
+      "url": "https://www.futilitycloset.com/2022/01/28/a-miserable-vacation/",
+      "adaylar": [
+        "Y05"
+      ],
+      "notlar": [
+        "Twine Island sorusu ve çözümü okundu. Arkeolog anlatımı yalnız yüzey uyarlamasıdır."
+      ]
+    },
+    {
+      "url": "https://www.gpeyre.com/blog/2026/11/02/noncrossing-matchings-catalan/",
+      "adaylar": [
+        "Y06"
+      ],
+      "notlar": [
+        "Optimal Planar Matching and Crossings başlıklı yazarın kendi açıklaması incelendi; kısa uç-değiştirme kanıtı yeniden kuruldu."
+      ]
+    },
+    {
+      "url": "https://www.scienceworld.ca/resource/rope-handcuffs/",
+      "adaylar": [
+        "Y07"
+      ],
+      "notlar": [
+        "Science World adımları ve Wisconsin Extension yönergesi karşılaştırıldı."
+      ]
+    },
+    {
+      "url": "https://4h.extension.wisc.edu/files/2020/08/ItsInTheBag.pdf",
+      "adaylar": [
+        "Y07"
+      ],
+      "notlar": [
+        "Science World adımları ve Wisconsin Extension yönergesi karşılaştırıldı."
+      ]
+    },
+    {
+      "url": "https://www.scienceworld.ca/resource/all-tied-knots/",
+      "adaylar": [
+        "Y08"
+      ],
+      "notlar": [
+        "Science World'un kaynak uygulaması okundu."
+      ]
+    },
+    {
+      "url": "https://u.osu.edu/odmp/2016/10/30/rich-math-problem-1180-42/",
+      "adaylar": [
+        "Y09"
+      ],
+      "notlar": [
+        "Ohio problem kaydı arama sonucunda, Dudeney 421 zincir ailesi tam metinde görüldü. Dört eşit parça klasik varyanttır."
+      ]
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/16713/pg16713-images.html",
+      "adaylar": [
+        "Y09"
+      ],
+      "notlar": [
+        "Ohio problem kaydı arama sonucunda, Dudeney 421 zincir ailesi tam metinde görüldü. Dört eşit parça klasik varyanttır."
+      ]
+    },
+    {
+      "url": "https://people.cs.umass.edu/~pthomas/LogicPuzzles.html",
+      "adaylar": [
+        "Y10"
+      ],
+      "notlar": [
+        "Mountain Climber başlıklı kaynaklı problem; farklı bir özgün kurgu iddiası yok."
+      ]
+    },
+    {
+      "url": "https://www.pme-math.org/journal/issues/PMEJ.Vol.9.No.3.pdf",
+      "adaylar": [
+        "Y11"
+      ],
+      "notlar": [
+        "Her satır/sütunda iki işaret bulunan tabloyu iki renge ayırma problemi ve Hess çözümü incelendi; nöbet hikâyesi bu çalışma için yazıldı."
+      ]
+    },
+    {
+      "url": "https://www.gutenberg.org/files/16713/16713-h/16713-h.htm",
+      "adaylar": [
+        "Y13"
+      ],
+      "notlar": [
+        "Dudeney'nin yol problemleriyle akraba; dört dönüşümlü uç özel durumu burada bağımsız olarak kuruldu. Birebir kaynağı olduğu iddia edilmiyor."
+      ]
+    },
+    {
+      "url": "https://faculty.ksu.edu.sa/sites/default/files/extraexamples_1_7.pdf",
+      "adaylar": [
+        "Y15"
+      ],
+      "notlar": [
+        "6x6 fault-line problemi ve iki-bağlantı sayımı doğrulandı."
+      ]
+    },
+    {
+      "url": "https://www.cut-the-knot.org/Curriculum/Combinatorics/DominoCovering.shtml",
+      "adaylar": [
+        "Y15"
+      ],
+      "notlar": [
+        "6x6 fault-line problemi ve iki-bağlantı sayımı doğrulandı."
+      ]
+    },
+    {
+      "url": "https://www.cut-the-knot.org/proofs/GasStations.shtml",
+      "adaylar": [
+        "Y16"
+      ],
+      "notlar": [
+        "Cut-the-knot başlığı ve Winkler'in Gasoline Crisis metni arama önizlemesinde görüldü; minimum-yakıt kanıtı bağımsız yeniden kuruldu."
+      ]
+    },
+    {
+      "url": "https://math.dartmouth.edu/news-resources/electronic/puzzlebook/book/book.pdf",
+      "adaylar": [
+        "Y16"
+      ],
+      "notlar": [
+        "Cut-the-knot başlığı ve Winkler'in Gasoline Crisis metni arama önizlemesinde görüldü; minimum-yakıt kanıtı bağımsız yeniden kuruldu."
+      ]
+    },
+    {
+      "url": "https://www.gathering4gardner.org/g4g10gift/puzzles/Uehara_Ryuhei-Impossible_Origami_Puzzles.pdf",
+      "adaylar": [
+        "Y17"
+      ],
+      "notlar": [
+        "Uehara'nın birincil makalesi ile deri işi uygulama yönergeleri karşılaştırıldı. Mystery Braid / Trick Braid olarak bilinir."
+      ]
+    },
+    {
+      "url": "https://leathercrafttools.com/contents/school.jsp?id=24",
+      "adaylar": [
+        "Y17"
+      ],
+      "notlar": [
+        "Uehara'nın birincil makalesi ile deri işi uygulama yönergeleri karşılaştırıldı. Mystery Braid / Trick Braid olarak bilinir."
+      ]
+    },
+    {
+      "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Leatherwork.pdf",
+      "adaylar": [
+        "Y17"
+      ],
+      "notlar": [
+        "Uehara'nın birincil makalesi ile deri işi uygulama yönergeleri karşılaştırıldı. Mystery Braid / Trick Braid olarak bilinir."
+      ]
+    },
+    {
+      "url": "https://chicagoacs.org/articles/441",
+      "adaylar": [
+        "Y18"
+      ],
+      "notlar": [
+        "American Chemical Society Chicago ve Scouts uygulama şemaları görüldü."
+      ]
+    },
+    {
+      "url": "https://prod-cms.scouts.org.uk/media/12696/scotland-spring-2016.pdf",
+      "adaylar": [
+        "Y18"
+      ],
+      "notlar": [
+        "American Chemical Society Chicago ve Scouts uygulama şemaları görüldü."
+      ]
+    },
+    {
+      "url": "https://www.worldradiohistory.com/INTERNATIONAL/QST/QST-1956-12.pdf",
+      "adaylar": [
+        "R01"
+      ],
+      "notlar": [
+        "QST Aralık 1956, Quist Quiz çözümü kaynak olarak tarandı; 99 kablolu zincirleme çözüm veriyor. Beş kablolu sade biçim bu çalışma için yeniden anlatıldı; yalnız ad değiştirilmiş klasik olduğu gizlenmiyor."
+      ]
+    },
+    {
+      "url": "https://alokgoyal1971.com/2015/11/28/solution-to-puzzle-120-the-efficient-electrician/",
+      "adaylar": [
+        "R01"
+      ],
+      "notlar": [
+        "QST Aralık 1956, Quist Quiz çözümü kaynak olarak tarandı; 99 kablolu zincirleme çözüm veriyor. Beş kablolu sade biçim bu çalışma için yeniden anlatıldı; yalnız ad değiştirilmiş klasik olduğu gizlenmiyor."
+      ]
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/1367816/an-interesting-wire-tying-problem-to-match-wire-ends-in-as-few-trips-as-possible",
+      "adaylar": [
+        "R01"
+      ],
+      "notlar": [
+        "QST Aralık 1956, Quist Quiz çözümü kaynak olarak tarandı; 99 kablolu zincirleme çözüm veriyor. Beş kablolu sade biçim bu çalışma için yeniden anlatıldı; yalnız ad değiştirilmiş klasik olduğu gizlenmiyor."
+      ]
+    },
+    {
+      "url": "https://en.chessbase.com/post/48-blindfold-boards-the-tale-behind-the-record",
+      "adaylar": [
+        "H18"
+      ],
+      "notlar": [
+        "Miguel Najdorf'un gösterileriyle ailesine hayatta olduğunu duyurmayı umması, ChessBase'in tarihsel anlatısı ve 2015 Najdorf anma turnuvasının resmî biyografisini aktaran haberden kontrol edildi. Birincil kişisel günlük bu oturumda görülmedi; kaynağın tarihsel yorumuna dayandığı açık. Soru doğrudan olaydan ilhamlıdır; yeni psikolojik keşif diye sunulmaz."
+      ]
+    },
+    {
+      "url": "https://en.chessbase.com/newsroom/post/the-najdorf-memorial-2015-begins?page=0",
+      "adaylar": [
+        "H18"
+      ],
+      "notlar": [
+        "Miguel Najdorf'un gösterileriyle ailesine hayatta olduğunu duyurmayı umması, ChessBase'in tarihsel anlatısı ve 2015 Najdorf anma turnuvasının resmî biyografisini aktaran haberden kontrol edildi. Birincil kişisel günlük bu oturumda görülmedi; kaynağın tarihsel yorumuna dayandığı açık. Soru doğrudan olaydan ilhamlıdır; yeni psikolojik keşif diye sunulmaz."
+      ]
+    },
+    {
+      "url": "https://github.com/bshepherdson/futility-closet-puzzles/blob/master/index.md",
+      "adaylar": [
+        "H19"
+      ],
+      "notlar": [
+        "Futility Closet podcastinin 20. bölümünde Eric Tressler kaynaklı benzer bilmece var; bağımsız dinleyici dökümünden okundu. Bu kaynak birincil podcast kaydı yerine ikincil transkripttir. Yeni icat olarak değil, az bilinen kaynaklı seçenek olarak saklanır."
+      ]
+    },
+    {
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/318/318.F2d.288.15093.15094_1.html",
+      "adaylar": [
+        "H20"
+      ],
+      "notlar": [
+        "United States v. Johnston, 318 F.2d 288 (1963) kararının tam metni bu turda açıldı. 35–36. paragraflar, bulmacaları gazetelere satan ajansların cevapları gazetelerin bildirdiği bankalara yolladığını ve sanıkların hayalî gazete ile hayalî banka adları üzerinden cevapları elde ettiğini açıkça anlatıyor. 1959 tarihli çağdaş gazete arşivleri de karşılaştırıldı. Kurgu kurum adlarını ve yargılamanın diğer ayrıntılarını taşımıyor; gerçek bir dava hakkında hukuki tavsiye vermiyor."
+      ]
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn99063813/1959-05-07/ed-1/seq-30.pdf",
+      "adaylar": [
+        "H20"
+      ],
+      "notlar": [
+        "United States v. Johnston, 318 F.2d 288 (1963) kararının tam metni bu turda açıldı. 35–36. paragraflar, bulmacaları gazetelere satan ajansların cevapları gazetelerin bildirdiği bankalara yolladığını ve sanıkların hayalî gazete ile hayalî banka adları üzerinden cevapları elde ettiğini açıkça anlatıyor. 1959 tarihli çağdaş gazete arşivleri de karşılaştırıldı. Kurgu kurum adlarını ve yargılamanın diğer ayrıntılarını taşımıyor; gerçek bir dava hakkında hukuki tavsiye vermiyor."
+      ]
+    },
+    {
+      "url": "https://dailyiowan.lib.uiowa.edu/DI/1959/di1959-03-24.pdf",
+      "adaylar": [
+        "H20"
+      ],
+      "notlar": [
+        "United States v. Johnston, 318 F.2d 288 (1963) kararının tam metni bu turda açıldı. 35–36. paragraflar, bulmacaları gazetelere satan ajansların cevapları gazetelerin bildirdiği bankalara yolladığını ve sanıkların hayalî gazete ile hayalî banka adları üzerinden cevapları elde ettiğini açıkça anlatıyor. 1959 tarihli çağdaş gazete arşivleri de karşılaştırıldı. Kurgu kurum adlarını ve yargılamanın diğer ayrıntılarını taşımıyor; gerçek bir dava hakkında hukuki tavsiye vermiyor."
+      ]
+    },
+    {
+      "url": "https://www.flexlaw.co/case/1184048/1963-united-states-v-johnston-318-f-2d-288",
+      "adaylar": [
+        "H20"
+      ],
+      "notlar": [
+        "United States v. Johnston, 318 F.2d 288 (1963) kararının tam metni bu turda açıldı. 35–36. paragraflar, bulmacaları gazetelere satan ajansların cevapları gazetelerin bildirdiği bankalara yolladığını ve sanıkların hayalî gazete ile hayalî banka adları üzerinden cevapları elde ettiğini açıkça anlatıyor. 1959 tarihli çağdaş gazete arşivleri de karşılaştırıldı. Kurgu kurum adlarını ve yargılamanın diğer ayrıntılarını taşımıyor; gerçek bir dava hakkında hukuki tavsiye vermiyor."
+      ]
+    },
+    {
+      "url": "https://www.libraryofshortstories.com/storiespdf/the-wrong-shape.pdf",
+      "adaylar": [
+        "H21"
+      ],
+      "notlar": [
+        "G. K. Chesterton, The Wrong Shape. Kaynaktaki ölüm/intihar çerçevesi çıkarılıp para kaybı ve bağlamı kesilen alıntı kuruldu. Asıl öyküde eksik küçük köşe tırnak işaretini gizler; bu kurguda üst satır daha geniş tutuldu. Eski araştırma notlarında 'yazar böyle kesmezdi' zevk çıkarımı zayıf bulunduğu için burada hiçbir karakterin estetik tercihine dayanılmadı."
+      ]
+    },
+    {
+      "url": "https://www.californiacoastline.org/streisand/lawsuit.html",
+      "adaylar": [
+        "H23"
+      ],
+      "notlar": [
+        "California Coastal Records Project'in Streisand davasına dair birincil taraf kaydı ve paylaştığı dava belgeleri incelendi. Kaynak taraflıdır; haklılık/hukuki sonuç savunulmadı. Numara-kimlik eşleştirmesi bu çalışma için daraltılmış düşünce kurgusudur; olayın bütün tarihi diye sunulmamalı."
+      ]
+    },
+    {
+      "url": "https://meteorites.asu.edu/meteorites/peekskill-car",
+      "adaylar": [
+        "H24"
+      ],
+      "notlar": [
+        "1992 Peekskill olayı Arizona State University Buseck Center for Meteorite Studies ve NASA'nın APOD kaydından kontrol edildi. Burada tam satış bedeli veya tüm sahiplik zinciri ileri sürülmüyor; tarihsel olayın değer değişimi düşüncesi kurguya alındı."
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2002-november-18-the-car-the-hole-and-the-peekskill-meteorite/",
+      "adaylar": [
+        "H24"
+      ],
+      "notlar": [
+        "1992 Peekskill olayı Arizona State University Buseck Center for Meteorite Studies ve NASA'nın APOD kaydından kontrol edildi. Burada tam satış bedeli veya tüm sahiplik zinciri ileri sürülmüyor; tarihsel olayın değer değişimi düşüncesi kurguya alındı."
+      ]
+    },
+    {
+      "url": "https://waymark.chat/library/william-tyndale/works-vol-1-doctrinal-treatises-and-introductions-parker-society-1848",
+      "adaylar": [
+        "S16"
+      ],
+      "notlar": [
+        "Tyndale baskılarının satın alınıp yakılması ile yeni baskıya para çıkması anlatısından esinli kurgu. 1848 Parker Society tarihsel girişinde bu anlatı var; daha eski kronik geleneğinin aktarımı, tartışmasız çağdaş muhasebe kaydı diye sunulmamalı. Library of Congress sayfası baskı ve yakılma bağlamını destekliyor, finansman ayrıntısını tek başına doğrulamıyor."
+      ]
+    },
+    {
+      "url": "https://www.loc.gov/item/prn-97-072/first-printed-english-new-testament-to-be-displayed-at-the-library-of-congress/1997-05-15/",
+      "adaylar": [
+        "S16"
+      ],
+      "notlar": [
+        "Tyndale baskılarının satın alınıp yakılması ile yeni baskıya para çıkması anlatısından esinli kurgu. 1848 Parker Society tarihsel girişinde bu anlatı var; daha eski kronik geleneğinin aktarımı, tartışmasız çağdaş muhasebe kaydı diye sunulmamalı. Library of Congress sayfası baskı ve yakılma bağlamını destekliyor, finansman ayrıntısını tek başına doğrulamıyor."
+      ]
+    },
+    {
+      "url": "https://treasuresontrial.winterthur.org/intent/van-meegeren/",
+      "adaylar": [
+        "S17"
+      ],
+      "notlar": [
+        "Han van Meegeren vakasından açıkça esinli. Winterthur müzesinin sergisi ile Hollanda Sanat Tarihi Enstitüsü RKD incelemesi suçlama/sahtelik savunması bağlantısını destekliyor. Kaynaklar resim yapma gösterisinin sahnesini farklı basitleştirebildiği için kurgu 'mahkeme salonunda yaptı' demiyor. Dönemin cezasına ilişkin sayısal ya da hukuki iddia kurguya taşınmadı."
+      ]
+    },
+    {
+      "url": "https://countingvermeer.rkdstudies.nl/2-the-use-of-x-radiographs-in-the-study-of-paintings/23-forgeries-of-vermeer-paintings/",
+      "adaylar": [
+        "S17"
+      ],
+      "notlar": [
+        "Han van Meegeren vakasından açıkça esinli. Winterthur müzesinin sergisi ile Hollanda Sanat Tarihi Enstitüsü RKD incelemesi suçlama/sahtelik savunması bağlantısını destekliyor. Kaynaklar resim yapma gösterisinin sahnesini farklı basitleştirebildiği için kurgu 'mahkeme salonunda yaptı' demiyor. Dönemin cezasına ilişkin sayısal ya da hukuki iddia kurguya taşınmadı."
+      ]
+    },
+    {
+      "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf",
+      "adaylar": [
+        "S18"
+      ],
+      "notlar": [
+        "2005 Ekonomi Nobel'i bilimsel arka planında Schelling'in bağlayıcı taahhüt fikri ve sınırlı yetkili temsilci örneği anlatılıyor. Kaynak yeni bir örnek olayın yaşandığını değil mekanizmayı destekliyor. Bu aday için söz konusu işyeri hikâyesi kuruldu."
+      ]
+    },
+    {
+      "url": "https://treasuresontrial.winterthur.org/proof/john-myatt/",
+      "adaylar": [
+        "S19"
+      ],
+      "notlar": [
+        "John Drewe/John Myatt olayındaki sahte provenans üretiminden esinli. Winterthur sergisi Drewe'nin arşivlere erişip kayıtları değiştirmesini açıklar. Archivaria'nın 'Tainted Archives: Art, Archives, and Authenticity' incelemesi arşiv güveni sorununu tartışır. Bağışın belirli tutarı, tarihleri ve kurum adları kurguya taşınmadı. Kaynak metninden alıntı yok."
+      ]
+    },
+    {
+      "url": "https://archivaria.ca/index.php/archivaria/article/download/13128/14369/15342",
+      "adaylar": [
+        "S19"
+      ],
+      "notlar": [
+        "John Drewe/John Myatt olayındaki sahte provenans üretiminden esinli. Winterthur sergisi Drewe'nin arşivlere erişip kayıtları değiştirmesini açıklar. Archivaria'nın 'Tainted Archives: Art, Archives, and Authenticity' incelemesi arşiv güveni sorununu tartışır. Bağışın belirli tutarı, tarihleri ve kurum adları kurguya taşınmadı. Kaynak metninden alıntı yok."
+      ]
+    },
+    {
+      "url": "https://www.colchesterhistoricalsociety.org/Newsletters/Colchester%20History%20Connections%20NewsletteSept2014-2.pdf",
+      "adaylar": [
+        "S20"
+      ],
+      "notlar": [
+        "Agloe adlı harita tuzağının gerçek yer adına dönüşmesi popüler anlatısından esinli kurgu. Colchester Historical Society'nin 2014 bülteni genel dükkân anlatısını sorgulayıp mevcut Springbrook yerleşimi ve Agloe Lodge konusunda farklı bir geçmiş sunuyor. Bu çelişki nedeniyle öykü Agloe'nun kesin tarihi olarak değil, benzer nedensel ihtimali kuran kurmaca olarak etiketlendi."
+      ]
+    },
+    {
+      "url": "https://www.gim-international.com/content/article/creative-traps-in-maps?output=pdf",
+      "adaylar": [
+        "S20"
+      ],
+      "notlar": [
+        "Agloe adlı harita tuzağının gerçek yer adına dönüşmesi popüler anlatısından esinli kurgu. Colchester Historical Society'nin 2014 bülteni genel dükkân anlatısını sorgulayıp mevcut Springbrook yerleşimi ve Agloe Lodge konusunda farklı bir geçmiş sunuyor. Bu çelişki nedeniyle öykü Agloe'nun kesin tarihi olarak değil, benzer nedensel ihtimali kuran kurmaca olarak etiketlendi."
+      ]
+    },
+    {
+      "url": "https://cos.gatech.edu/facultyres/Diversity_Studies/Goldin_Orchestrating%20Impartiality.pdf",
+      "adaylar": [
+        "S21"
+      ],
+      "notlar": [
+        "Goldin ve Rouse'un Orchestrating Impartiality makalesinde bazı orkestraların adım seslerini halıyla bastırdığı ve halı yoksa kadın adaydan ayakkabısını çıkarmasının istenip görevlinin telafi edici ayak seslerini sağlayabildiği anlatılır. Burada istatistiksel sonuçlardan riddle iddiası çıkarılmadı; yalnız kaynakta belgelenen düzenlemeye kısa sahne kuruldu."
+      ]
+    },
+    {
+      "url": "https://pubs.aeaweb.org/doi/10.1257/aer.90.4.715",
+      "adaylar": [
+        "S21"
+      ],
+      "notlar": [
+        "Goldin ve Rouse'un Orchestrating Impartiality makalesinde bazı orkestraların adım seslerini halıyla bastırdığı ve halı yoksa kadın adaydan ayakkabısını çıkarmasının istenip görevlinin telafi edici ayak seslerini sağlayabildiği anlatılır. Burada istatistiksel sonuçlardan riddle iddiası çıkarılmadı; yalnız kaynakta belgelenen düzenlemeye kısa sahne kuruldu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tarih": "2026-12-05",
+  "guncel_talep": "Çok kapsamlı araştırma ve üretim; üretilen bütün adayların alt ajanlarla kontrolü; mevcut ayıklama paneline yerleştirme; en iyi örnekleri sunma.",
+  "kullanici_duzeltmesi": "Sözünü tutan kral, mahkûmun kendi hükmünü kilitlemesinin aynı mekanizmasıdır. İsim, para veya mekân değişikliği yenilik değildir.",
+  "onceki_tercihlerle_birlikte": [
+    "Tek cevap şartı yok; birden fazla iyi çözüm kabul edilebilir.",
+    "Hikâye, tutarlı kurgu ve düşünme gereği aranıyor.",
+    "Okul matematiği, hesap yığını, mantık dışı veya tesadüfi açıklama istenmiyor.",
+    "Yayımlanan ve önceki paneldeki örnekler yeni üretim sayılmayacak."
+  ],
+  "yontemler": [
+    {"ad": "Mekanizma karşılaştırması", "uygulama": "Bilmeceler dekorlarına göre değil, çözümde yapılan somut zihinsel adıma göre karşılaştırılıyor."},
+    {"ad": "Kaynak üçgenlemesi", "uygulama": "Çağdaş yazarlar, erken derlemeler, birincil makaleler ve mevcut kanal arşivi birlikte taranıyor. Kaynağa erişilmediyse erişilmiş gibi gösterilmiyor."},
+    {"ad": "Geriye doğru kurgu", "uygulama": "Önce sağlam çözüm fikri belirlenip onu doğal olarak doğuran bir durum aranıyor. Sonradan ihtiyaç duyulan bir şart varsa soru metnine ekleniyor veya aday eleniyor."},
+    {"ad": "Rakip açıklama araması", "uygulama": "Referans cevabın yanı sıra en kuvvetli masum/alternatif açıklama yazılıyor; 'mümkün' olan, 'kesin' diye sunulmuyor."},
+    {"ad": "Karşı örnek ve sınır durumları", "uygulama": "Boş küme, tekrarlı ziyaret, eşitlik, başlangıç durumu, zaman sırası ve işbirliği gibi uç durumlar kontrol ediliyor."},
+    {"ad": "Biçim ve anlatım kontrolü", "uygulama": "Sorunun cevabı ilk okumada sızdırıp sızdırmadığı, gerekli gündelik bilginin sağlanıp sağlanmadığı ve hikâyenin doğal olup olmadığı değerlendiriliyor."},
+    {"ad": "Bağımsız çapraz denetim", "uygulama": "Her üretim kolunun adaylarını başka bir alt ajan inceliyor. Üreticinin kendi puanı bağımsız onay yerine sayılmıyor."},
+    {"ad": "Sonlu model doğrulaması", "uygulama": "Durumları sonlu ve açık olan problemlerde gerektiğinde bütün olasılıklar programla taranıyor. Bu doğruluk kontrolü kalite veya insan zorluk testi diye sunulmuyor."}
+  ],
+  "sinirlar": [
+    "Dünya çapında özgünlük kanıtlanamaz; yeni kurgu ile kaynaklı problem ayrılacak.",
+    "Alt ajan değerlendirmeleri gerçek izleyici deneyi değildir.",
+    "Havuzdaki bütün adaylar güçlü diye etiketlenmeyecek; zayıf veya elenen denemeler gerekçeleriyle panelde ayrı bulunacak."
+  ]
+}

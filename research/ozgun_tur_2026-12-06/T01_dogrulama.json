@@ -1,0 +1,33 @@
+{
+  "not": "İşlem modeli kontrolüdür; gerçek izleyici zorluğu veya dünya çapında özgünlük ölçümü değildir.",
+  "kitapSayilari": "2–12",
+  "kontrolEdilenKomsulukEslemeleri": 6732,
+  "sonuc": "Her izinli üst blok kesiminde iki tersleme sonrası ilk dairesel sıra korunuyor; bir kimlik bütün konumları belirliyor.",
+  "ornek": {
+    "baslangicDiptenTepeye": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "kesim": 2,
+    "sonDiptenTepeye": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "A",
+      "B"
+    ],
+    "usttenAcilma": [
+      "B",
+      "A",
+      "F",
+      "E",
+      "D",
+      "C"
+    ]
+  }
+}

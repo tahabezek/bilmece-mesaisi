@@ -1,0 +1,654 @@
+[
+  {
+    "id": "G6-004",
+    "sourceId": "P-Z6-R01",
+    "decision": "elendi",
+    "reason": "Çözüm doğru bir genel imkânsızlık kanıtı: her konumdaki çoğunluk kelimesini AB, AC ve BC ikililerinin hepsi üretebilir, fakat üçünün ortak kişisi yoktur. Bunun ötesinde olay değil ikili kod ve koalisyon problemi çözülüyor. Matematik testleri 2, 3, 4 ve 6 EVET; yeni stok kapısından geçmiyor.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Bir büyüklük bulunması istenmiyor."
+      },
+      {
+        "test": 2,
+        "yes": true,
+        "reason": "Koordinat çoğunluğu, kümeler ve ortak kesişim üzerinden bir kodlama/koalisyon kanıtı gerekiyor."
+      },
+      {
+        "test": 3,
+        "yes": true,
+        "reason": "Çoğunluk kelimesini kurduktan sonra üç ikilinin onu üretebildiğini ve ortak fail bulunmadığını ayrıca göstermek gerekiyor."
+      },
+      {
+        "test": 4,
+        "yes": true,
+        "reason": "Yazar ve editörler kaldırılınca aynı ikili dizilerden suçlu koalisyonunu belirleme problemi kalıyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış seçenek bir sayı değil, yanlış kişiyi kesin suçlamak."
+      },
+      {
+        "test": 6,
+        "yes": true,
+        "reason": "Her uzunluk ve her izinli sızıntıda suçlu adı garanti edip edememe soruluyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Sayısal hesap sonucu yok; ret gerekçesi diğer açık testler."
+      }
+    ],
+    "originStatus": "bilinen-yontem",
+    "originEvidence": [
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Provenance belgelere iz koyma, çoğunluk ve bilgi ayırt edilemezliği fikrinin bilindiğini; olayın bu çalışma için kurulduğunu ve yeni teorem iddiası olmadığını açıkça söylüyor."
+      }
+    ],
+    "searches": [],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Birebir eski bilmece kaynağı gösterilmedi; bu nedenle adı değişmiş kesin klasik olduğu ileri sürülmüyor. Matematik/CS tür kapısı tek başına yeterli."
+  },
+  {
+    "id": "O6-Q02",
+    "sourceId": "P-O6-Q02",
+    "decision": "onayli",
+    "reason": "Mutlak ağırlığı bilme hedefini bırakıp iki beyanın birlikte doğru olmasını sınamak somut ve temiz bir bakış değişimi. B'den A'ya yük aktarılınca ilk A-ağır iddiası doğruysa yön tersine dönemez. Ters cevap yalnız tutarsızlığı yakalar; aynı cevap doğruluk belgesi değildir ve metin bunu koruyor. Sayı, formül veya dış fizik dersi gerekmiyor. Yedi testten yalnız 6 koşullu güvence anlamında EVET; matematik kapısına takılmıyor. Türkçe ve İngilizce yapı/cevap aramalarında birebir karşılık bulunmadı.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Kaç kilo veya farkın değeri sorulmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Terazi denklemi, olasılık ya da ölçüm yöntemi gerekmiyor; ağır olduğu söylenene yük ekleme gündelik nedensellik."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "B'den A'ya bir parça aktar ve ters cevabın bağdaşmayacağını söyle; hesap/uzun uygulama kalmıyor."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Tahta parçalarının fiziksel aktarılabilirliği ve ikinci el yordamı deneyi çözümün kendisi; olay bir sayısal egzersize yalnız dekor olmuyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Çekici hata yanlış bir kilo değil, sonucu bilmeden sınama yapılamayacağını düşünmek veya tutarlılığı doğruluk sanmak."
+      },
+      {
+        "test": 6,
+        "yes": true,
+        "reason": "İlk beyan doğruysa bu müdahale altında ters yönlü ikinci beyanın doğru olamayacağı koşullu güvence veriliyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Cevap ağırlık hesaplamıyor; neyin bilinmeden sınanabildiğini gösteriyor."
+      }
+    ],
+    "originStatus": "karsilik-bulunamadi",
+    "originEvidence": [
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Kaynak bu sahneyi bu çalışma için kurulmuş karşılaştırma deneyi diye tanımlıyor; genel tutarlılık ve yönü bilinen değişim fikrinin yeni icat olmadığını ayrıca söylüyor."
+      },
+      {
+        "type": "sinirli-yapisal-arama",
+        "detail": "TR/EN kutu-ağırlık, yalan/tutarlılık ve parça aktarma sorgularında aynı deney örgüsüne rastlanmadı. Çıkan standart terazi ve boyut-ağırlık yanılsaması soruları bu mekanizma değil."
+      }
+    ],
+    "searches": [
+      {
+        "language": "tr",
+        "query": "bilmece iki kutu hangisi ağır yalan parça aktararak doğru söylediğini test",
+        "result": "Birebir aktarım-tutarlılık bilmecesi bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "puzzle test comparing weights without weighing move object lighter box heavier liar",
+        "result": "Standart tartım/yanılsama sonuçları; birebir karşılık bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "\"metamorphic\" \"heavier\" \"boxes\" puzzle",
+        "result": "Birebir karşılık bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "\"puzzle\" \"heavier\" \"truth\" \"transfer\"",
+        "result": "Birebir karşılık bulunmadı."
+      },
+      {
+        "language": "tr",
+        "query": "\"kutudan\" \"kutuya\" \"yalan\" \"ağır\" bilmece",
+        "result": "Birebir karşılık bulunmadı."
+      }
+    ],
+    "readyForProduction": true,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Onay içerik/stok uygunluğu içindir; dünya çapında özgünlük veya video yayın mührü değildir. Genel metamorfik sınama ailesiyle akrabalık, bu özel somut sahnenin eski bilmece olduğuna kanıt sayılmadı. İşçiyi yalancı diye kesin teşhis eden bir son cümle eklenmemeli; güvenilir ayırım iddiasının en az bir karşılaştırmada başarısız olduğu anlaşılır."
+  },
+  {
+    "id": "O6-T05",
+    "sourceId": "P-O6-T05",
+    "decision": "gelistirilebilir",
+    "reason": "Temasları kirletmeden sıralama mantığı çalışıyor: ters taburenin ayak altları, tabure yukarıdayken zemin, sonra temiz ayaklar üstünde tabure ve en son tezgâh. Bu gündelik fiziksel plan matematik diye elenmedi. Fakat tabure zaten ters konumda verildiği için ana hamle büyük ölçüde soruda hazır; kalan iş sıradan temizlik sıralaması. Mevcut metni güçlü yeni stok olarak onaylamıyorum.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Süre, uzunluk veya asgari sayı bulunmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Okul formülü değil temiz/kirli yüzeylerin temasını izlemek gerekiyor."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Bir fikirden sonra kalanlar planın uygulanması; ek matematik hesabı yok."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Ayak altı, oturak, tezgâh ve zemin arasındaki gerçek temaslar sorunun içeriği."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış cevap bir sayı değil yeniden kirleten temizlik sırası."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Bütün olası yüzey düzenleri için teorem değil verilen düzende bir yol isteniyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Hesap öğreten sonuç yok."
+      }
+    ],
+    "originStatus": "karsilik-bulunamadi",
+    "originEvidence": [
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Özel yüzey/temas modeli bu çalışma için kurulmuş; kaynak veya dünya-ilki iddiası yok."
+      },
+      {
+        "type": "sinirli-yapisal-arama",
+        "detail": "TR/EN tabure/tezgâh/zemini bir kez temizleme aramalarında birebir bilmece bulunmadı; temizlik önerileri aynı sorunun kaynağı sayılmadı."
+      }
+    ],
+    "searches": [
+      {
+        "language": "tr",
+        "query": "tabure tezgah zemin temizlemek bir kere temizleme bilmece ayakları",
+        "result": "Birebir bilmece karşılığı bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "\"clean\" \"stool\" \"table\" \"floor\" puzzle",
+        "result": "Birebir karşılık bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "riddle clean chair table floor only once cleaning order",
+        "result": "Birebir karşılık bulunmadı."
+      },
+      {
+        "language": "ru",
+        "query": "задача вымыть табурет стол пол не испачкать",
+        "result": "Birebir karşılık belirlenmedi."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Kökeni kanıtlanmış klasik diye etiketlenmedi. Ret matematik veya gündelik fizik yasağına değil mevcut keşfin zayıflığına dayanıyor. Yeni kurgu üretimi bu denetimin kapsamı dışında."
+  },
+  {
+    "id": "D6-B06",
+    "sourceId": "P-D6-B06",
+    "decision": "elendi",
+    "reason": "1994 Barbados–Grenada maçındaki kendi kalesine gol ve ardından iki kaleyi birden savunma mekanizması aynen taşınmış. Takım adlarının değiştirilmesi yeni bilmece değil. Ayrıca skor/oyun kuralı durumlarını tarayan bir oyun-teorisi egzersizi; testler 2, 3, 4 EVET.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Soru bir sayıyı buldurmak yerine davranışı açıklatıyor."
+      },
+      {
+        "test": 2,
+        "yes": true,
+        "reason": "Skor farkı ve kazandıran hamleler üzerinden oyun teorisi/durum hesabı yapılıyor."
+      },
+      {
+        "test": 3,
+        "yes": true,
+        "reason": "Kendi golünden sonra normal golün iki yönde de rakibe yarayacağını, uzatmanın çift gol etkisini ayrı ayrı izlemek gerekiyor."
+      },
+      {
+        "test": 4,
+        "yes": true,
+        "reason": "Mavi/Kırmızı ve saha kaldırılınca aynı özel puanlı oyun ağacı kalıyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış sezgi yanlış gol sayısı değil, rakibin kalesini korumamak."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Her olası maçta garanti değil belirli skor ve kurallar açıklanıyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Buradaki açık ret için skor hesabı testleri yeterli; izleyici tepkisi varsayılmadı."
+      }
+    ],
+    "originStatus": "tarihsel-uyarlama",
+    "originEvidence": [
+      {
+        "url": "https://www.cs.cornell.edu/courses/cs6840/2017sp/lecnotes/lec01pdf.pdf",
+        "detail": "Cornell algoritmik oyun teorisi dersinin ilk notlarında Barbados'un kendi kalesine gol atıp kalan sürede iki kaleyi savunması ve çift değerli altın gol kuralı aynı nedensellikle anlatılıyor."
+      },
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Provenance 1994 Barbados–Grenada uyarlaması olduğunu açıkça bildiriyor; yalnız takım adları yeni."
+      }
+    ],
+    "searches": [
+      {
+        "language": "en",
+        "query": "Kaynak doğrulaması: Cornell CS6840 lecture 1 Barbados Grenada",
+        "url": "https://www.cs.cornell.edu/courses/cs6840/2017sp/lecnotes/lec01pdf.pdf",
+        "result": "Aynı tarihsel mekanizma doğrulandı."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Tarihsel olayın ilginçliği kabul edilse de kullanıcı yeni stok istiyor."
+  },
+  {
+    "id": "D6-B01",
+    "sourceId": "P-D6-B01",
+    "decision": "elendi",
+    "reason": "Jüride koşulları ayrı çoğunluklarla kabul etmek ile kişilerin birleşik hükmünü çoğunluğa sunmak arasındaki fark, bilinen doktrinel paradoksun doğruluk tablosu. Sanat ödülü yalnız kostüm. Testler 2 ve 4 EVET; bilinen yargı birleştirme yönteminin açıklaması yeni bilmece sayılmıyor.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Bir nicelik sorulmuyor."
+      },
+      {
+        "test": 2,
+        "yes": true,
+        "reason": "İki mantıksal koşulun VE işlemi ile çoğunluk oylaması karşılaştırılıyor."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Verilen üç satırda birkaç basit kabul/ret okuması yeter; ayrıca uzun hesap gerekmiyor."
+      },
+      {
+        "test": 4,
+        "yes": true,
+        "reason": "Özgünlük/teknik sözcükleri yerine p/q yazılınca aynı doğruluk tablosu ve aynı soru kalıyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış sonuç yanlış sayı değil topluluğun birleşik kararı."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Somut üç oy profili inceleniyor; tüm profillere ilişkin teorem istenmiyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Sayı hesabı değil mantık tablosu; diğer iki açık kapı yeterli."
+      }
+    ],
+    "originStatus": "bilinen-yontem",
+    "originEvidence": [
+      {
+        "url": "https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf",
+        "detail": "List ve Pettit'in 2002 makalesinin Matrix 1 tablosunda aynı üç kişinin iki koşula oy profilleri ve birleşik hükmün ayrılması var; hukuk koşulları ödül koşullarına dönüştürülmüş."
+      }
+    ],
+    "searches": [
+      {
+        "language": "en",
+        "query": "Kaynak PDF içinde Matrix 1 ve doctrinal paradox kontrolü",
+        "url": "https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf",
+        "result": "Mekanizma ve oy yapısı eşleşiyor."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Tam sanat hikâyesinin daha önce basıldığı ileri sürülmüyor; aynı bilinen tabloyu adlandırma düzeyinde taşıması yeterli sorun."
+  },
+  {
+    "id": "D6-B05",
+    "sourceId": "P-D6-B05",
+    "decision": "gelistirilebilir",
+    "reason": "Her temsilcinin yalnız kendi engelinin giderildiğini bilmesi, öteki engelleri sürüyor sanması, kâğıtlar birleşince hepsinin razı olması makul. Rastgele niyet uydurulmuyor. Bununla birlikte üç engel/üç ayrı yazı örgüsü çözümü hemen işaret ediyor; mevcut metin bir ortak bilgi paylaşımı dersine yakın ve güçlü bir yeni keşif taşımıyor. Kaynaktaki hidden-profile ilkesi bilinen; bina sahnesinin birebir eski bir bilmece olduğu kanıtlanmış değil.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Herhangi bir miktar bulunmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Yeterli bilgiyi kimin gördüğünü izlemek gerekiyor; okul hesabı yok."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Yazıları bir araya getirmek açıklamayı tamamlıyor."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Ayrı resmî yazılar ve farklı kişilerdeki bilgi günlük bir mekanizma; bir sayı problemi süslenmiyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış sahne engellerin sürdüğünü sanmak; yanlış sayı yok."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Bütün topluluklar için garanti değil bu üç kişinin düşünce değişimi açıklanıyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "İstatistik araştırması ilhamı olsa da bu sorunun çözümü istatistik öğretmiyor."
+      }
+    ],
+    "originStatus": "bilinen-yontem",
+    "originEvidence": [
+      {
+        "type": "kaynak-dosyasi",
+        "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf",
+        "detail": "Provenance, Stasser–Titus 1985 paylaşılmamış bilgi/hidden-profile araştırmasını ilham olarak açıkça veriyor; yeni bina anlatısını birebir deney diye sunmuyor."
+      }
+    ],
+    "searches": [],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Çoklu makul açıklama serbestliği uygulandı; eleştiri tek cevap olmaması değil, mevcut ipucunun çözümü neredeyse vermesi ve yeni stokta güç yetersizliği."
+  },
+  {
+    "id": "D6-C01",
+    "sourceId": "P-D6-C01",
+    "decision": "gelistirilebilir",
+    "reason": "İmzaların ayrı sayfalarda bulunması ve dosyanın her kontrolden sonra geri verilmesi, güncel içeriğin daha önce onaylanan içerikle aynı olmayabileceğini somut olarak açıklıyor. Cevap için bütçe kontrolünden sonra bir değişim, güvenlik kontrolünden sonra bir değişim gerekiyor; anlatı buna izin veriyor. Ancak mevcut çözüm görünür 'dosya değiştirilebilir' boşluğunu kullanmaktan öte keşif taşımıyor; güvenlik açığı dersinin gündelik örneği gibi. Mantık geçerli, güçlü yeni stok henüz değil.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Bir miktar bulunmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Bilgisayar terimi bilmek gerekmiyor; ayrı kâğıtlardaki imzanın değişen içeriği güvencelememesi gündelik düşünce."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "İki içerik değişimini belirtmek bir açıklama; matematik hesap işçiliği değil."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Dosyanın geri verilmesi ve imzanın hangi kâğıtta olduğu somut nedensellik; sırf bir CS etiketine benziyor diye otomatik kostüm sayılmadı."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış sezgi sayı değil imza varlığını güncel onay sanmak."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Her belge sistemi için güvenlik kanıtı değil belirli bir olayın olasılığı soruluyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Hesap yöntemi öğretilmiyor."
+      }
+    ],
+    "originStatus": "bilinen-yontem",
+    "originEvidence": [
+      {
+        "url": "https://cwe.mitre.org/data/definitions/367.html",
+        "detail": "MITRE CWE-367 kontrol ile kullanım arasında kaynağın değişip kontrolü geçersiz kılması yöntemini tanımlıyor; bu temel ilke sahnede kullanılıyor. Bu sayfa bütçe/güvenlik dosyasının birebir eski bilmece olduğunu göstermez."
+      },
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Provenance yeni dosya sahnesi ile bilinen TOCTOU fikrini ayırıyor; gerçek kurum prosedürü diye sunmuyor."
+      }
+    ],
+    "searches": [
+      {
+        "language": "tr",
+        "query": "\"bütçe\" \"güvenlik\" \"dosya\" \"imza\" bilmece",
+        "result": "Birebir anlatı karşılığı bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "\"two approvals\" \"file\" \"changed\" puzzle signatures",
+        "result": "Birebir anlatı karşılığı bulunmadı."
+      },
+      {
+        "language": "en",
+        "query": "\"approval\" \"document substitution\" \"riddle\"",
+        "result": "Birebir anlatı karşılığı belirlenmedi; genel belge/güvenlik sonuçları var."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Bilinen yöntemi kullanmak ile aynı eski bilmecenin adını değiştirmek ayrı tutuldu. Mevcut sahne zayıflığı nedeniyle hazır onayı yok; bütün fiziksel/evraklı güvenlik fikirleri topluca CS diye reddedilmedi."
+  },
+  {
+    "id": "D6-C05",
+    "sourceId": "P-D6-C05",
+    "decision": "elendi",
+    "reason": "Bilinen kontrol kelimesiyle cevabı bilinmeyen tarama kelimesini birlikte sunmak, kontrol doğruysa öteki cevaba güven artırıp farklı insanlara tekrarlatmak, reCAPTCHA'nın aynı iş akışı. Arşiv görevlisi eklemek yeni mekanizma değil. Bu bir insan-hesaplama/denetim algoritmasının açıklaması; matematik/CS testleri 2 ve 4 EVET.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Bir miktar bulunması istenmiyor."
+      },
+      {
+        "test": 2,
+        "yes": true,
+        "reason": "Kontrol örneğiyle bilinmeyen veri toplama ve çoklu yanıt doğrulama bir insan-hesaplama/istatistiksel kontrol yöntemidir."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Kural anlatılınca nicel hesap devam etmiyor."
+      },
+      {
+        "test": 4,
+        "yes": true,
+        "reason": "Arşiv kurgusu çıkarılınca bilinen+bilinmeyen kelimeli reCAPTCHA iş akışı aynen kalıyor."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Çekici yanlış cevap yanlış sayı değil cevabı bilinmeyen şeyi hiç denetleyememek."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Her kelimenin kesin çözüldüğü garantisi yok; yalnız güvenilir aday elde etme anlatılıyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Doğrudan aritmetik yok; yöntem kopyası ve tür kapısı yeterli."
+      }
+    ],
+    "originStatus": "bilinen-yontem",
+    "originEvidence": [
+      {
+        "url": "https://www.cs.cmu.edu/~biglou/reCAPTCHA_Science.pdf",
+        "detail": "von Ahn ve arkadaşlarının Science 2008 reCAPTCHA makalesi s1466'da kontrol kelimesi+bilinmeyen kelimeyi beraber verme ve şüpheli kelimeyi birden çok kullanıcıya gönderme aşamalarını açıkça açıklıyor."
+      }
+    ],
+    "searches": [
+      {
+        "language": "en",
+        "query": "Kaynak reCAPTCHA Science PDF içinde known/control word ve multiple users kontrolü",
+        "url": "https://www.cs.cmu.edu/~biglou/reCAPTCHA_Science.pdf",
+        "result": "Aynı yöntem doğrudan doğrulandı."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Tek bir kontrol yanıtının bilinmeyen cevabın doğruluğunu kesinleştirmediği ayrım kaynak cevapta doğru; bu mantık doğruluğu yeni stok uygunluğu sağlamıyor."
+  },
+  {
+    "id": "D5-H20",
+    "sourceId": "P-D5-H20",
+    "decision": "elendi",
+    "reason": "Çözümleri gazetelerin belirlediği bankalara yollayan sistemde sahte gazete ve sahte banka kurup cevabı almak, kaynakta açıkça anlatılan tarihsel dolandırıcılığın aynısı. Yeni ad ve sahne özgün bir düşünce değişikliği eklemiyor. Matematik değil; tarihsel mekanizma kopyası olduğu için yeni stok değil.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Ödül miktarı veya kazanma oranı sorulmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Hesap değil cevabın dağıtım yolunu izlemek gerekiyor."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Aynı grubun gazete ve banka rollerini üstlenmesi tek açıklama."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Basılı yarışma ve cevap dağıtımı olayın mekanizması; soyut sayısal problem yok."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış sezgi yanlış sayı değil mutlaka bulmaca çözülmesi gerektiği."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Her yarışma sistemine ilişkin kesin güvenlik kanıtı istenmiyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Cevap bir hesap yöntemi değil sahte alıcı kanalı."
+      }
+    ],
+    "originStatus": "tarihsel-uyarlama",
+    "originEvidence": [
+      {
+        "url": "https://law.resource.org/pub/us/case/reporter/F2/318/318.F2d.288.15093.15094_1.html",
+        "detail": "United States v. Johnston, 318 F.2d 288 (1963) kararında yarışma bulmacalarının gazetelere satılması, cevapların onların belirlediği bankalara gönderilmesi ve sahte gazete/banka düzeni anlatılıyor. Kaynak dosyası da bu olayı açık köken sayıyor."
+      }
+    ],
+    "searches": [
+      {
+        "language": "en",
+        "query": "United States v Johnston 318 F2d288 crossword newspapers banks kaynak okuması",
+        "url": "https://law.resource.org/pub/us/case/reporter/F2/318/318.F2d.288.15093.15094_1.html",
+        "result": "Aynı dolandırıcılık yapısı kaynak olayda var."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Tarihsel olay bilmecesini yeni üretim diye kurtarmıyorum; kaynaklı olması yalnız kökeni doğrular."
+  },
+  {
+    "id": "D5-S20",
+    "sourceId": "P-D5-S20",
+    "decision": "elendi",
+    "reason": "Haritaya kasıtlı eklenen hayalî adın daha sonra gerçek bir işletmenin adı olması ve bu yüzden sonraki haritanın kopya kanıtı sayılmaması, Agloe anlatısının aynı omurgası. Han adı ve fotoğraf ayrıntısı yeni bağımsız bir mekanizma getirmiyor. Matematik değil; bilinen tarihsel anlatı uyarlaması olarak yeni stok sayılmıyor.",
+    "mathTriggers": [
+      {
+        "test": 1,
+        "yes": false,
+        "reason": "Bir nicelik sorulmuyor."
+      },
+      {
+        "test": 2,
+        "yes": false,
+        "reason": "Okul yöntemi değil haritadaki ismin gerçek dünyaya sonradan etkisini düşünmek gerekiyor."
+      },
+      {
+        "test": 3,
+        "yes": false,
+        "reason": "Haritayı gören işletmenin adı benimsemesi açıklamayı tamamlıyor."
+      },
+      {
+        "test": 4,
+        "yes": false,
+        "reason": "Harita, ad ve gerçek işletme arasındaki zaman yönü somut olayın içeriği."
+      },
+      {
+        "test": 5,
+        "yes": false,
+        "reason": "Yanlış cevap sayı değil gerçek adın yalnız haritadan kopya olabileceği çıkarımı."
+      },
+      {
+        "test": 6,
+        "yes": false,
+        "reason": "Kesin suçlu/genel kopya testi değil olası açıklama isteniyor."
+      },
+      {
+        "test": 7,
+        "yes": false,
+        "reason": "Hesap açıklaması yok."
+      }
+    ],
+    "originStatus": "tarihsel-uyarlama",
+    "originEvidence": [
+      {
+        "type": "kaynak-dosyasi",
+        "detail": "Provenance doğrudan Agloe'yu ilham kabul ediyor; Colchester kaynağındaki kronoloji itirazını da not edip tam tarihsel doğruluk iddiasından kaçınıyor."
+      },
+      {
+        "url": "https://www.kpbs.org/news/national/2015/07/29/with-paper-towns-author-john-green-reopens-search-for-agloe-n-y",
+        "detail": "Agloe'nun kâğıt üzerindeki yer adından gerçek yerdeki işletmeye dönüşmesi kamuya açık bilinen anlatı ailesi."
+      },
+      {
+        "url": "https://www.tpr.org/science-technology/2014-03-18/an-imaginary-town-becomes-real-then-not-true-story",
+        "detail": "Aynı hayalî harita adının gerçek yer/işletme üzerinden sonraki haritaya geçişi anlatılıyor; tarihsel ayrıntıların kesinliği ayrı konu."
+      }
+    ],
+    "searches": [
+      {
+        "language": "en",
+        "query": "Agloe fictional town general store map trap became real",
+        "result": "Aynı omurga için birden çok yayın bulundu; yeni bir anlatı omurgası değil."
+      }
+    ],
+    "readyForProduction": false,
+    "notes": "Bu hükümler metin ve kaynak incelemesidir; izleyici/süre testi yapılmadı. 7. testte tepki ölçümü değil, çözümün hesap öğretip öğretmediğine ilişkin editör değerlendirmesi yapıldı. Yaygın hikâyenin her tarihsel ayrıntısı doğrulandı iddiası yok. Tanıdık kurgu mekanizması olması hükmü, olayın bütün ayrıntılarının gerçekliğiyle karıştırılmadı."
+  }
+]

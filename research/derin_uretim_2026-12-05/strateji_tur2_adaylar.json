@@ -1,0 +1,151 @@
+[
+  {
+    "id": "S16",
+    "title": "Kendi kitaplarını ateşe gönderen matbaacı",
+    "question": "Bir kent yöneticisi, hoşlanmadığı bir kitabın bulunabilen bütün nüshalarını satın alıp meydanda yaktıracağını ilan ediyor. Kitabın matbaacısı haberi alınca kitapları saklamak yerine depodaki sandıkları alıcıya ulaştırıyor. Yakma törenine de üzülerek bakmıyor: masasına dönüp metindeki hataları düzeltmeye başlıyor. Matbaacı kitabından vazgeçmediğine göre bu davranışı nasıl açıklarsın?",
+    "answer": "Yönetici kitapları el koyarak değil satın alarak topluyor. Matbaacı, eski baskının toplu satışından gelen parayla daha çok ve düzeltilmiş nüsha basabilecek. Yakılacak kâğıtları teslim ediyor; metni, baskı araçlarını ve yeniden üretme imkânını teslim etmiyor.",
+    "reasoning": "Sandıkların gitmesi ilk bakışta kitabın yok oluşu. Ama matbaacının depodaki kâğıtlarla gelecekteki baskıyı ayırması gerekir. Düzeltmelere girişmesi, satış gelirinin sonraki baskıya çevrileceği açıklamasını destekler. Düşmanın satın alma yöntemi matbaacının asıl darboğazını, parayı, gideriyor.",
+    "mechanism": "Yok edilmek istenen ürünün satın alınmasının, aynı ürünün yeniden üretimini finanse etmesi; stok ile üretim kapasitesinin farklı olması.",
+    "misdirection": "Matbaacının amacını elindeki her nüshayı korumak sanmak; rakibin tek seferlik başarısını uzun vadeli başarıyla karıştırmak.",
+    "strongestObjection": "Matbaanın kapatılması veya yeniden baskı yasağı gibi şartlar eklenirse yöntem işlemez. Bu öykü bütün baskı rejimlerine garantili strateji değil, verilen satın alma davranışının mümkün ve tutarlı açıklaması. Satın alma sözcüğü çözümün önemli kısmını açığa vurduğu için çok zor değil.",
+    "alternativeAnswers": [
+      "Matbaacı ayrıca metni başka bir yerde saklamış ve yok etme girişimini tanıtıma çevirmiş olabilir; fakat bu açıklama düzeltme ayrıntısını satışla yeni baskı kadar iyi birleştirmez.",
+      "Rakip baskıyı basmış bir matbaacı farklı bir çıkar nedeniyle sevinebilir. Burada kendi kitabından vazgeçmediği bilgisi o yolu zayıflatır."
+    ],
+    "sourceUrls": [
+      "https://waymark.chat/library/william-tyndale/works-vol-1-doctrinal-treatises-and-introductions-parker-society-1848",
+      "https://www.loc.gov/item/prn-97-072/first-printed-english-new-testament-to-be-displayed-at-the-library-of-congress/1997-05-15/"
+    ],
+    "sourceNote": "Tyndale baskılarının satın alınıp yakılması ile yeni baskıya para çıkması anlatısından esinli kurgu. 1848 Parker Society tarihsel girişinde bu anlatı var; daha eski kronik geleneğinin aktarımı, tartışmasız çağdaş muhasebe kaydı diye sunulmamalı. Library of Congress sayfası baskı ve yakılma bağlamını destekliyor, finansman ayrıntısını tek başına doğrulamıyor.",
+    "originality": "Tarihsel anlatıdaki teşvik tersliğinin yeni, kısa kurguya uyarlanması. Mekanizmanın yeni olduğu iddia edilmiyor.",
+    "difficulty": 3,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI: Doğal çıkar çatışması ve davranışı açıklayan küçük ayrıntı var. Çok zor diye pazarlanmamalı.",
+    "estimatedReadSeconds": 35,
+    "archiveOverlap": "Mevcut bölüm dosyaları, önceki 14 ve H01–H16 üzerinde ad/eylem araması doğrudan tekrar göstermedi. Bu, bütün arşivde mekanik eşdeğer bulunmadığının kanıtı değil."
+  },
+  {
+    "id": "S17",
+    "title": "Sahtekârlığını kanıtlamaya çalışan ressam",
+    "question": "Bir savaşın ardından bir sanat taciri tutuklanıyor. Sattığı bir tablonun, ülkenin kayıp başyapıtlarından biri olduğu düşünülüyor; üstelik tablo işgal ordusunun bir yöneticisine gitmiş. Tacir, kendisini savunurken resmi değerinden düşürmeye çalışıyor: 'Büyük ustanın değil, benim elimden çıktı.' Uzmanlar itiraz edince gözetim altında aynı üslupta yeni bir resim yapmayı öneriyor. Neden kendisinin sahtekâr olduğunu kabul ettirmek için bu kadar uğraşıyor?",
+    "answer": "Sahte tablo satmış olmakla, ülkenin gerçek kültür mirasını işgalciye teslim etmiş olmak farklı suçlamalar. Tacir, eserin sahte olduğunu kanıtlarsa daha ağır olan ikinci suçlamanın dayanağını ortadan kaldırabilir. Dolandırıcılığı kabul etmek, karşısındaki daha ağır tehlikeden kurtulma girişimi.",
+    "reasoning": "Görünen terslik, bir kişinin kusurunu gizlemek yerine ispat etmeye çalışması. Ama masadaki seçenekler yalnız 'dürüst veya sahtekâr' değil. Tablonun işgalci yöneticide bulunması ve ulusal başyapıt sayılması birlikte düşünüldüğünde, sahtecilik itirafının savunmaya dönüşmesi anlaşılır.",
+    "mechanism": "Bir iddianın hem daha küçük bir yanlışı kabul ettirmesi hem daha büyük bir suçlamanın gerekli koşulunu çürütmesi.",
+    "misdirection": "İtirafın her durumda savunmayı zayıflatacağı; kişinin kendi eserinin değerini her durumda yükseltmek isteyeceği sezgisi.",
+    "strongestObjection": "Tacirin bütün davranışlarını temize çıkarmaz; sahtecilik kanıtı yalnız belirtilen kültür mirası aktarımı suçlamasını etkiler. Gerçek yargılama hukukunu soyut kurguya birebir taşımamak gerekir. Tarihi bilen için çözüm hemen gelir; tarih bilgisi bilmecenin önkoşulu olmamalı.",
+    "alternativeAnswers": [
+      "Eseri gerçekten kendi yapmış ve yalnız doğruluğu ortaya çıkarmak istiyor olabilir. Savaş ve alıcının kimliği ayrıntıları, daha ağır suçlamadan kurtulma açıklamasını özellikle kuvvetlendiriyor.",
+      "Bir sanatçı ün kazanmak için kendisini sahteci ilan edebilir; fakat burada tutuklama ve işgalciye satışla kurulan bağ daha iyi açıklama sunuyor."
+    ],
+    "sourceUrls": [
+      "https://treasuresontrial.winterthur.org/intent/van-meegeren/",
+      "https://countingvermeer.rkdstudies.nl/2-the-use-of-x-radiographs-in-the-study-of-paintings/23-forgeries-of-vermeer-paintings/"
+    ],
+    "sourceNote": "Han van Meegeren vakasından açıkça esinli. Winterthur müzesinin sergisi ile Hollanda Sanat Tarihi Enstitüsü RKD incelemesi suçlama/sahtelik savunması bağlantısını destekliyor. Kaynaklar resim yapma gösterisinin sahnesini farklı basitleştirebildiği için kurgu 'mahkeme salonunda yaptı' demiyor. Dönemin cezasına ilişkin sayısal ya da hukuki iddia kurguya taşınmadı.",
+    "originality": "Güçlü tarihsel olayın bilmece biçimi; özgün icat veya daha önce sorulmamış hikâye iddiası yok. Yalancı kralın öz gönderme mekanizması değil.",
+    "difficulty": 3,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI: Matematik gerektirmeyen, gerçek bir çıkar çelişkisini çözen temiz öykü. Cevabı tek cümleye indirgemeden suçlamaların farkını anlatmak gerekir.",
+    "estimatedReadSeconds": 39,
+    "archiveOverlap": "Kral/mahkûm öz gönderme tuzağından farklı: söz doğru/yanlış değerlendirmesini kilitlemiyor; maddi eserin kimliğini çürütüyor. İlk tur ve bölüm aramasında doğrudan eş yok."
+  },
+  {
+    "id": "S18",
+    "title": "Pazarlığa gelmeyen dükkân sahibi",
+    "question": "Bir dükkân sahibi yıllarca işlettiği yerin kirasını yeniden görüşecek. Mal sahibi, onu yüz yüze sıkıştırdığında sonunda daha yüksek bedele razı olduğunu biliyor. Bu kez dükkân sahibi görüşmeye deneyimsiz yardımcısını gönderiyor; yardımcıya yalnız önceden hazırlanan teklif üzerinde anlaşma yetkisi veriyor. Kendisi de görüşme bitene kadar ulaşılamayacağı bir işe gidiyor. Neden pazarlık gücünü bilerek zayıflatıyor?",
+    "answer": "Kendi adına yeni taviz verebilme imkânını ortadan kaldırıyor. Yardımcı daha yüksek bedeli kabul edemediğinde bu yalnız 'kabul etmek istemiyorum' sözü değil, gerçek bir yetki sınırı. Mal sahibi anlaşma istiyorsa mevcut teklifi değerlendirmek zorunda kalıyor; sahibini baskıyla son bir tavize ikna etme seçeneği kapanıyor.",
+    "reasoning": "İnsan genellikle daha çok seçeneğin pazarlıkta güç olduğunu düşünür. Burada karşı tarafın kullandığı araç, dükkân sahibinin o anda karar verebilmesi. Yetkiyi sınırlandırıp erişimi kesince mal sahibi bu karar esnekliğini kullanamaz. Bu davranış anlaşmayı garanti etmez; yalnız belirli bir baskı yöntemini etkisizleştirebilir.",
+    "mechanism": "Önceden alınan kararı sonradan değiştirme olanağını azaltarak bir sınırı inandırıcı kılma.",
+    "misdirection": "Yetkisiz bir temsilcinin her durumda daha zayıf pazarlık edeceği; sahibinin telefona açık olmasının her durumda avantaj sağlayacağı düşüncesi.",
+    "strongestObjection": "Mal sahibi anlaşmadan vazgeçebilir veya görüşmeyi erteleyebilir. Bu nedenle cevap 'istediği bedeli kesin kabul ettirir' olamaz. Deneyimsizlik gerekli değil; yetki sınırı ve gerçek erişilemezlik önemlidir. Fazla gündelik ve açıklaması tahmin edilebilir olduğu için ana seçki çıtasına çıkmayabilir.",
+    "alternativeAnswers": [
+      "Dükkân sahibi kendi duygusal tepkilerinden kaçınmak ya da yardımcısını yetiştirmek istiyor olabilir; bunlar tek başına dar yetkiyle ulaşılamazlığın birlikte seçilmesini açıklamaz.",
+      "Sahibin gerçekten başka bir işi olabilir. Soru davranışı bilinçli pazarlık tercihi olarak kuruyor."
+    ],
+    "sourceUrls": [
+      "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf"
+    ],
+    "sourceNote": "2005 Ekonomi Nobel'i bilimsel arka planında Schelling'in bağlayıcı taahhüt fikri ve sınırlı yetkili temsilci örneği anlatılıyor. Kaynak yeni bir örnek olayın yaşandığını değil mekanizmayı destekliyor. Bu aday için söz konusu işyeri hikâyesi kuruldu.",
+    "originality": "Bilinen taahhüt mekanizmasına gündelik kurgu; yeni strateji diye sunulamaz.",
+    "difficulty": 2,
+    "quality": 3,
+    "selfVerdict": "YEDEK: Doğal ve dürüst ama şaşırtıcılığı sınırlı. İlk seçkiye yalnız çeşitlilik için sokulmamalı.",
+    "estimatedReadSeconds": 36,
+    "archiveOverlap": "S14'teki bilerek çekilmeden farklı: orada diğerlerinin rakip tercihinden yararlanılır; burada taviz verme yetkisi kısıtlanır. Önceki Schelling araştırmalarıyla fikir ailesi yakın; mekanizma yenilik sayılmamalı."
+  },
+  {
+    "id": "S19",
+    "title": "Tablodan önce geçmişini yapan adam",
+    "question": "Bir resim tüccarı, pek ilgi görmeyen bir müze arşivine cömertçe yardım ediyor. Karşılığında ne sergi salonu ne de adının yazıldığı bir plaket istiyor; eski sergi kataloglarıyla çalışabilmek onu daha çok ilgilendiriyor. Bir süre sonra piyasaya, yıllardır görülmeyen ressamların bilinmeyen tabloları çıkıyor. Kuşkulanan alıcılar tüccarın sözüne güvenmiyor; müze arşivine gidip kataloglarda resimlerin eski fotoğraflarını buluyorlar ve rahatlıyorlar. Bu tüccar arşive neden bu kadar meraklı olabilir?",
+    "answer": "Sahte tabloların geçmişini üretiyor olabilir. Alıcıya doğrudan sahte belge vermek yerine belgeleri önceden güvenilir sayılan arşive yerleştiriyor. Alıcılar bağımsız doğrulama yaptıklarını sanırken, tüccarın daha önce kurduğu ikinci bir sahneye gidiyorlar.",
+    "reasoning": "Bağış, kataloglara özel ilgi ve sonra beliren tablolar aynı amacın parçaları olabilir. Belgenin güvenilir kurumda bulunması, belgenin kuruma nasıl girdiği doğrulanmadıysa tek başına bağımsız köken yaratmaz. Tuzağın hedefi tablonun boyası kadar alıcının doğrulama yöntemidir.",
+    "mechanism": "İddiayı doğrulayacak bağımsız görünüşlü kaynak üzerinde önceden etkide bulunmak; güveni nesneden onu destekleyen kayıtlar ağına taşımak.",
+    "misdirection": "Satıcının kendisinden bağımsız bir kurumda belge bulunmasını, belgenin satıcıdan gerçekten bağımsız olduğu sanmak.",
+    "strongestObjection": "Ayrıntılardan suçluluğu kesin çıkarmak mümkün değil. İyi niyetli bir uzman da arşive yardım edip kayıp eserler bulabilir. Soru özellikle 'olabilir' biçiminde açık kurgu; cevap zekice ve bütün ayrıntıları bağlayan olasılık olarak sunulmalı. Gerçek müzelere yönelik her belgenin şüpheli olduğu genellemesi yapılmamalı.",
+    "alternativeAnswers": [
+      "Tüccar gerçekten arşiv araştırmasıyla unutulmuş eserleri tanımlıyor olabilir. Bu masum açıklama mantıken açıktır.",
+      "Bağışçı eski kayıtlardaki kendi aile geçmişini arıyor olabilir; fakat piyasaya yeni çıkan tablolarla bağlantısı ayrıca açıklanmalıdır."
+    ],
+    "sourceUrls": [
+      "https://treasuresontrial.winterthur.org/proof/john-myatt/",
+      "https://archivaria.ca/index.php/archivaria/article/download/13128/14369/15342"
+    ],
+    "sourceNote": "John Drewe/John Myatt olayındaki sahte provenans üretiminden esinli. Winterthur sergisi Drewe'nin arşivlere erişip kayıtları değiştirmesini açıklar. Archivaria'nın 'Tainted Archives: Art, Archives, and Authenticity' incelemesi arşiv güveni sorununu tartışır. Bağışın belirli tutarı, tarihleri ve kurum adları kurguya taşınmadı. Kaynak metninden alıntı yok.",
+    "originality": "Bilinen dolandırıcılık mekanizmasının kurgu sorusu. H01'deki sızan belge sürümlerini ayırt etmekten ve H11'de nesneyi göz önünde saklamaktan farklı.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "AÇIK ÖYKÜ ADAYI: Kancası kuvvetli; soru 'kesin sahtekârı bul' değil 'bu davranışın karanlık ama tutarlı açıklaması ne olabilir?' biçiminde kalmalı.",
+    "estimatedReadSeconds": 43,
+    "archiveOverlap": "H01 belge sürümleri ve H06 kanıtın soruşturma sırasında kirlenmesiyle geniş kanıt-güven teması ortak. Burada somut hareket gelecekteki inceleyicinin başvuracağı geçmişi önceden üretmek; aynı çözüm adımı değil."
+  },
+  {
+    "id": "S20",
+    "title": "Haritadaki yalanın gerçek adresi",
+    "question": "Bir haritacı, rakiplerinin kopyasını yakalamak için boş bir yol kavşağına uydurma bir yer adı yazıyor: 'Kırlangıç Hanı'. Yıllar sonra aynı ad rakibinin haritasında beliriyor. Haritacı bunun açık bir kopya kanıtı olduğunu söylüyor. Rakibi ise gerçekten o kavşağa gidildiğinde çekilmiş bir han fotoğrafı ve işletme sahibinin verdiği adresi gösteriyor. Fotoğraf gerçek; işletme sahibi de bu tartışmaya karışmak istemiyor. Rakibin ilk haritadan doğrudan kopya çekmemiş olabileceği tutarlı bir açıklama bulabilir misin?",
+    "answer": "Daha sonra o kavşakta açılan hanın sahibi ilk haritayı görüp oranın adını gerçekten 'Kırlangıç Hanı' sanmış veya bu adı beğenmiş olabilir. İşletmesine o adı verince haritadaki uydurma kayıt gerçek dünyada bir ada dönüşür. Rakip, bu kez gerçek bir hanı bağımsız biçimde haritasına geçirmiş olabilir.",
+    "reasoning": "İlk haritanın dünyayı yalnız kaydettiğini varsaymak tuzağın kendisi. Harita insanların yer seçmesini ve ad vermesini de etkileyebilir. Sonraki doğru kayıt, önceki yanlış kayıttan dolaylı olarak doğmuş olabilir; bunun için rakibin ilk haritadan doğrudan kopya çekmesi gerekmez.",
+    "mechanism": "Kopyayı ele vermesi için yayımlanan sahte bilginin, insanların davranışı yoluyla doğrulanabilir gerçeğe dönüşmesi; kaynak ile dünyanın geri beslemesi.",
+    "misdirection": "Aynı ayırt edici yanlışın daha sonra bulunmasının her koşulda doğrudan kopyalama kanıtı olduğu düşüncesi.",
+    "strongestObjection": "Tek açıklama bu değil; rakip doğrudan kopyalayıp daha sonra var olan hana rastlamış da olabilir. Soru bunu garantiyle çürütmeyi değil, aynı adın doğrudan kopya olmadan ortaya çıkabileceği tutarlı bir yol bulmayı istiyor. İlk haritacının kopya suçlaması dürüst fakat yanlış bir çıkarım olabilir. Kaynak Agloe'nun popüler anlatısı tartışmalı; kurgu gerçek olayı eksiksiz anlattığı iddiasıyla yayımlanmamalı.",
+    "alternativeAnswers": [
+      "Han sahibi yolcuların sürekli bu adı sormasından haberdar olup mevcut işletmesini bu adla yeniden adlandırmış olabilir.",
+      "Han adı bağımsız bir tesadüfle de oluşabilir; bu açıklama mümkün ama ilk haritanın etkisi kadar anlamlı bir neden zinciri kurmaz."
+    ],
+    "sourceUrls": [
+      "https://www.colchesterhistoricalsociety.org/Newsletters/Colchester%20History%20Connections%20NewsletteSept2014-2.pdf",
+      "https://www.gim-international.com/content/article/creative-traps-in-maps?output=pdf"
+    ],
+    "sourceNote": "Agloe adlı harita tuzağının gerçek yer adına dönüşmesi popüler anlatısından esinli kurgu. Colchester Historical Society'nin 2014 bülteni genel dükkân anlatısını sorgulayıp mevcut Springbrook yerleşimi ve Agloe Lodge konusunda farklı bir geçmiş sunuyor. Bu çelişki nedeniyle öykü Agloe'nun kesin tarihi olarak değil, benzer nedensel ihtimali kuran kurmaca olarak etiketlendi.",
+    "originality": "Bilinen harita tuzağı fikrine geri besleme katmanını kullanan kurgu. Dünyada ilk olduğuna dair iddia yok.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI: İlk varsayımı ikinci aşamada tersine çeviriyor. Kanıtla kesin fail çıkarmayı değil alternatif tutarlı dünya kurmayı istiyor.",
+    "estimatedReadSeconds": 40,
+    "archiveOverlap": "H01'deki kanarya tuzağıyla ilk hamle akraba. Asıl çözüm kopya sürümünü ayırmak değil, yayımlanan yanlışın gerçekliği değiştirmesi. Birbirinin hemen arkasından yayımlanmamalı."
+  },
+  {
+    "id": "S21",
+    "title": "Çalmayan adamın ayak sesleri",
+    "question": "Bir keman seçmesinde jüri, adayları görmeden yalnız çalışlarını dinleyecek. İsimler okunmuyor; sahneyle jüri arasında bir perde var. Sırası gelen kadın, sahneye çıkmadan ayakkabılarını çıkarıyor. Görevli onun yanında ayakkabılarıyla yürüyor, kadın durunca o da duruyor; sonra tek nota çalmadan kenara çekiliyor. Kemanı kadın çalacağına göre görevlinin bu yürüyüşteki işi ne olabilir?",
+    "answer": "Kadının topuk sesleri, perdeye rağmen kimliği hakkında ipucu verebilir. Kadın sessiz yürürken görevli olağan ayak seslerini sağlıyor; böylece yalnızca 'birisi sahneye geldi' sesi duyuluyor. Amaç, görüntüde kapatılan bilginin yürüyüş sesinden geri sızmasını önlemek.",
+    "reasoning": "Perde yalnız görsel bilgiyi kapatıyor; jüri salona giriş seslerini hâlâ duyuyor. Ayakkabıları çıkarma ile görevlinin eşzamanlı yürüyüşü birlikte düşünülünce bir sesin yok edilip daha az ayırt edici bir sesle değiştirilmesi açıklaması çıkar. Görevlinin performansa katılmaması bu ayrımı destekler.",
+    "mechanism": "Adil değerlendirmede doğrudan bilgi kanalını kapatmanın yetmemesi; yan ipucunu da maskeleme.",
+    "misdirection": "Bir müzik seçmesinde bütün seslerin yalnız müziksel beceriyle ilgili olduğunu sanmak; görünmezliğin anonimlik için yeterli olduğu varsayımı.",
+    "strongestObjection": "Topuk sesi cinsiyeti kesin göstermez; görevlinin sıradan ayak sesleri de kusursuz anonimlik sağlamaz. Açıklama jürinin bilgi çıkarmasını zorlaştırmakla sınırlı. Verilen hareketler çözümü fazla daralttığından zor bir bilmece değil; incelikli kısa öykü.",
+    "alternativeAnswers": [
+      "Kadın gürültüden kaçınıp görevlinin desteğiyle yürüyen bir sakatlık yaşıyor olabilir; ancak bu, görevlinin bilerek ayak sesi üretmesini açıklamak zorunda.",
+      "Ayakkabı tabanı zemini çizecek veya kayacak olabilir. Perde ve anonim değerlendirme ayrıntıları ana açıklamayı daha kuvvetli kılar."
+    ],
+    "sourceUrls": [
+      "https://cos.gatech.edu/facultyres/Diversity_Studies/Goldin_Orchestrating%20Impartiality.pdf",
+      "https://pubs.aeaweb.org/doi/10.1257/aer.90.4.715"
+    ],
+    "sourceNote": "Goldin ve Rouse'un Orchestrating Impartiality makalesinde bazı orkestraların adım seslerini halıyla bastırdığı ve halı yoksa kadın adaydan ayakkabısını çıkarmasının istenip görevlinin telafi edici ayak seslerini sağlayabildiği anlatılır. Burada istatistiksel sonuçlardan riddle iddiası çıkarılmadı; yalnız kaynakta belgelenen düzenlemeye kısa sahne kuruldu.",
+    "originality": "Birincil araştırmada aktarılan uygulamanın öyküleştirilmesi; yeni anonimlik yöntemi değil.",
+    "difficulty": 2,
+    "quality": 3,
+    "selfVerdict": "YEDEK: Doğal, sayısız ve gerçek ayrıntıya dayanıyor. Ana seçkinin en zoru veya en yaratıcı bulmacası diye sunulmamalı.",
+    "estimatedReadSeconds": 35,
+    "archiveOverlap": "S01/S15 gizlilik temasıyla akraba ama somut çözüm ne şifreleme ne ortak sır: işitsel yan ipucunu kapatmak. Bölüm dosyalarında adım sesi/kör seçme araması doğrudan eş göstermedi."
+  }
+]

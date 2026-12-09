@@ -1,0 +1,114 @@
+[
+  {
+    "id": "P01",
+    "title": "İki ustanın sırası",
+    "question": "Dar bir nişe, arkasına sonradan el girmeyecek büyük bir kitaplık yerleştirilecek. Ev sahibi duvarın kitaplık arkasında kalan kısmının da boyanmasını istiyor. Duvardaki bağlantı delikleri, kitaplık nişe oturtulup gerçek yerleri işaretlendikten sonra delinebiliyor; boyacı ise duvardaki bütün delme işleri bitmeden son boyayı yapmak istemiyor. Ev sahibi 'Önce kitaplık tamamlansa arkasını boyayamazsınız; önce boya tamamlansa sonra duvarı deleceksiniz' diye işi durduruyor. Ölçüleri değiştirmeden ve kitaplığın arkasını boyasız bırakmadan bu çıkmazı nasıl çözersiniz?",
+    "answer": "Kitaplığın yerini belirlemekle kalıcı olarak yerine sabitlemek aynı iş adımı değildir. Kitaplık önce nişe geçici olarak oturtulur; duvardaki delik yerleri işaretlenir. Kitaplık yeniden dışarı alınır, delikler açılır. Sonra delme işi bitmiş duvar bütünüyle boyanır. Boya kuruyunca kitaplık hazır deliklere kalıcı olarak sabitlenir. Sıra yer belirleme ve işaretleme → çıkarma ve delme → boya → son montajdır.",
+    "reasoning": "İki koşul gerçekten aynı anda korunuyor: duvar boyadan sonra delinmiyor; kitaplığın arkasına kalıcı montajdan sonra ulaşılmaya çalışılmıyor. Çıkmaz, kitaplığın nişe ilk oturtulmasını son montajla aynı ve geri alınamaz adım saymaktan doğuyor. Geçici yerleştirmeyi geri alma olanağı soru tarafından yasaklanmış değil; yeni bir alet, gizli geçit veya özel teknik gerekmiyor.",
+    "mechanism": "Bütün işlerden birini önce bitirmeye zorlanmak yerine, bir işin yer belirleme ile kalıcı uygulama aşamalarını ayırarak işlemleri iç içe geçirmek.",
+    "misdirection": "Kitaplığın içeri ilk konduğu anı kalıcı son montaj saymak; iki usta için yalnız iki bütünsel sıra olduğunu varsaymak.",
+    "strongestObjection": "Gündelik montaj tecrübesi olan biri bunu hızlı çözer. Kurgu doğal bir işlem sırası bilmecesi, zor bir ustalık iddiası değil. Delik yerini kâğıt şablonla belirleme gibi başka yöntemler de düşünülebilir; soru gerçek yerinde işaretlemeyi koşul yaptığı için referans çözümün buna ihtiyacı yok. Kitaplık dışarı alınamıyorsa çözüm çalışmaz; metin henüz sabitlenmeden girip çıkabilen bir üniteyi anlatıyor.",
+    "alternativeAnswers": [
+      "Kitaplığın arkasını açık veya sökülebilir yapmak işi kolaylaştırabilir; fakat mevcut kitaplığın tasarımını değiştirir. Referans cevap böyle bir ek özelliğe dayanmıyor.",
+      "Duvarı önce boyayıp delme sonrası rötuş yapmak pratikte mümkün olabilir; verilen 'son boyadan önce delme bitsin' isteğini aynı biçimde korumaz."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Hazır bir olay veya bilmece araştırılarak uyarlanmadı. Önce iki doğal iş koşulu — bağlantı yerini gerçek konumda belirleme ve montajdan önce duvar arkasına erişme — birleştirildi; ardından bütün iş sırası yerine alt adımları değiştiren bu kurgu yazıldı. Dünya çapında ilk olma iddiası yok.",
+    "originality": "Bu çalışma için olay modeli ve kurgu; genel iş bölme/geri alınabilir hazırlık ilkesi yeni icat sayılmıyor.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "Revize edilmiş orta zorlukta kendi kurgu: işaretleme ile kalıcı uygulama ayrılıyor; kitaplık delmeden önce çıkarılıyor. Yüksek zorluk veya yeni iş tekniği iddiası değil.",
+    "estimatedReadSeconds": 42,
+    "benzerlerindenFarki": "Önceki panellerdeki A05/A06 üst üste izden geçmişi okuma değil; gelecekte yapılacak işin iki aşamasını ayırma. B07'de kontrol ile tahsis arasındaki ayrım kaza üretiyordu; burada hazırlık ile kalıcı işlem ayrımı bilinçli bir çözüm üretiyor. C04'ün resmî kâğıt taşıma zinciri veya Y08'in önceden kolları çaprazlama hilesi aynen uygulanmıyor.",
+    "archiveOverlap": "5 Aralık ve 6 Aralık panel_adaylar.json dosyaları ile eski 33 kayıt karşılaştırıldı; aynı kitaplık/delme/boya üç aşamalı planı görülmedi. Genel olarak işlem sırası akrabalığı bulunması saklanmıyor."
+  },
+  {
+    "id": "T01",
+    "title": "İlk açılan hediye",
+    "question": "Altı arkadaş aynı kâğıtla sardıkları birer kitabı kulübe getiriyor. Her kitabın içine onu veren kişinin kimliği yazılmış. Kitaplar geliş sırasıyla tek bir yığına konuyor; yeni gelen en üste bırakılıyor. Ece bu sırayı biliyor. Bir görevli bütün kitapları her seferinde yalnız en üsttekini alıp boş ikinci kutuya, aldıklarını üst üste koyarak aktarıyor. Sonra paravanın arkasında üstteki bir grup kitabı, kendi aralarındaki sırayı bozmadan blok hâlinde yığının altına alıyor; kaç tane aldığı bilinmiyor. İkinci görevli kitapları yine tek tek üstten alıp boş üçüncü kutuya, aldıklarını üst üste koyuyor. Başka hareket yapılmıyor. Son kutunun en üstündeki hediye açılıp kimin verdiği öğrenilince Ece, kalan beş paketin de kimden geldiğini söyleyebiliyor. Paketlerde dışarıdan ayırt edici işaret yoksa bunu nasıl yapıyor?",
+    "answer": "İlk ve son tek-kitap aktarımı sırayı iki kez tersine çevirir. Aradaki blok kesimi, aşağıdan yukarıya bakıldığında kişilerin dairesel olarak hangi sırayla birbirini izlediğini korur; yalnız dizinin başlangıcını kaydırır. Son yığın, ilk geliş sırasının bilinmeyen bir yerden başlamış hâlidir. İlk açılan kitap bu başlangıcı belirleyen bir çapa olur. Ece kalan paketleri bu sıraya göre eşler. Örneğin geliş sırası A, B, C, D, E, F ise ve en üstten B çıkarsa, aşağı doğru açılacak sonraki paketler A, F, E, D, C olur: üstten açılış yönü, dipten tepeye sıranın tersidir.",
+    "reasoning": "Gizlenen tek şey yığının başlangıç noktasıdır; görevliler kitapları gerçekten serbestçe karıştırmamıştır. İki ters çevirme araya giren blok hareketinin yönünü değiştirir, fakat ilk sıranın dairesel komşuluklarını korur. Bir kişinin yeri öğrenilince belirsiz başlangıç da belirlenir. Bu yüzden bir açılış, yalnız tek hediyenin kimliğini açıklamaz.",
+    "mechanism": "İki ters çevirme arasındaki bilinmeyen blok kesimiyle sıra ilişkisini korumak; daha sonra gelen tek kimlik bilgisini bütün diziyi eşleyen çapa olarak kullanmak.",
+    "misdirection": "Kaç kitap yer değiştirdiğinin bilinmemesini bütün hediye sırasının bilinmemesi sanmak; araya kimlikleri bilmeyen görevliler girince ilişkinin de kaybolduğunu varsaymak.",
+    "strongestObjection": "Uzun işlem tarifini yalnız sözle izlemek zor olabilir; kısa bir altı-paket gösterimi yardımcı olur. Dairesel sıra ve çapa ilkeleri yeni matematik buluşları değildir. Bu metin, ilk taslağın basit iki terslemesini belirsiz ara kesim ve sonradan gelen kimlik bilgisiyle geliştiren bu tura ait kurgu. Başka bir paket değiş tokuşu yapılırsa veya kitaplar tek tek yerine bloklarla aktarılırsa sonuç garanti değildir; soru bunları dışlıyor.",
+    "alternativeAnswers": [
+      "Kutudaki paketlerin dış görünüşünü veya içeriğini tanımaya gerek yoktur. Ece yalnız baştaki geliş sırasını ve ilk açılanın gerçek vericisini kullanır.",
+      "Ece bir görevlinin gizli kesimini bilseydi ilk açılıştan önce de eşleme yapabilirdi. Referans yöntem bu ek bilgiye dayanmıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tura ait T01 yığın modelini ana ajan geliştirdi: iki ters çevirmenin arasına bilinmeyen blok kesimi ve en sona tek kimlik açıklaması eklendi. Hazır bir öyküden alınmadı. 5 Aralık Y14 dairesel sıra ilkesiyle akrabalık açık; yeni matematik ilkesi veya dünya çapında ilk olma iddiası yok. T01 ilk ham soru/cevabı ayrıca korunuyor.",
+    "originality": "Bu çalışma için ortaklaşa geliştirilen olay modeli ve kurgu; genel sıralama ilkeleri bilinen ilkeler.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "SON DENETİME ADAY: Belirsiz ara işlem ve tek son bilgi iki aşamalı çıkarım gerektiriyor; basit iki terslemeden daha güçlü model. Yayın kalitesi için bağımsız görüş bekleniyor.",
+    "estimatedReadSeconds": 61,
+    "archiveOverlap": "Y14 dairesel düzenin yalnız döndürmeyle bozulmaması genel ilkesiyle akraba. Burada iki doğrusal ters çevirme arasında saklı kesim var; başlangıç bilinmediğinden sonradan gelen tek isim tüm anonim ilişkiyi açıyor. İlk T01 bütün sırayı zaten biliyordu; revizyonda yeni belirsizlik ve onu çözen bilgi gerekiyor. Salt nesne/kişi adı değişimi değil, bilgi yapısı değişti.",
+    "stateModel": {
+      "objects": "Aynı dış görünüşlü altı paket; her birinin içindeki kimlik tek bir vereni belirler.",
+      "startKnowledge": "Ece ilk geliş sırasını bilir; aradaki blok kesiminin sayısını bilmez.",
+      "operations": [
+        "Kaynak yığının en üstünden tek paket al, boş hedef yığının en üstüne koy; kaynak bitene kadar sürdür.",
+        "İkinci yığının üstündeki bitişik bir grubu kendi sırasını bozmadan altına taşı; sayı Ece için bilinmiyor.",
+        "İkinci yığından üçüncüye yine tek tek üstten alıp üste koyarak tamamını aktar."
+      ],
+      "finalKnowledge": "Üçüncü yığının en üstündeki paketin gerçek vericisi açıklanır.",
+      "claim": "Son dip-tepe sırası başlangıçtaki dip-tepe sırasının bir döndürmesidir. Aynı doğrusal sıra veya en son verenin en üstte kalması iddia edilmez. Bir kimlik, bu bilinmeyen döndürmeyi belirler."
+    },
+    "needsVisual": true
+  },
+  {
+    "id": "P04",
+    "title": "Rakibin önündeki araba",
+    "question": "Bir bisikletçi, mahalle okulunun birikmiş patlak iç lastiklerinin her ay ücretsiz onarılmasını üstlenmiş; bunu şimdiye kadar kendisi yapıyormuş. Bu iş ona kazanç getirmiyor ama iş saatini alıyor. Karşı sokağa yeni bir tamirci açılıyor ve bütün hafta, getirilen her iç lastiğe ücretsiz yama yapacağını ilan ediyor; miktar sınırı koymuyor. Eski bisikletçi ilanı görünce kendi dükkânını kapatmıyor, fiyatlarını da indirmiyor. Ertesi sabah okulun el arabasını iterek yeni tamircinin önüne gidiyor; sonra kendi dükkânına dönüp para ödeyen müşterilerinin işlerini yapıyor. Rakibinin kampanyasına neden katkıda bulunmuş olabilir? Bunu rakibinin mutlaka zarar edeceğini söylemeden açıkla.",
+    "answer": "Zaten bedelsiz yapacağı, kendi zamanını alan işi rakibinin açık kampanyası kapsamında oraya aktarmış olabilir. Okulun lastikleri onarılır; eski bisikletçinin de ücretli işleri için zamanı açılır. Yeni tamircinin ücretsiz iş kuyruğu uzayabilir, fakat onun mutlaka zarar ettiği veya kampanyanın başarısız olduğu sonucu çıkmaz. Aynı işlem okula ücretsiz onarım, eski dükkâna zaman ve yeni dükkâna tanıtım ya da iş yükü getirebilir.",
+    "reasoning": "Okulun işi için önceden verilmiş ücretsiz söz ve kampanyada miktar sınırı bulunmaması, arabayı rakibe götürmeyi rastgele iyilik olmaktan çıkarıyor. Eski bisikletçi para ödeyen müşterilerini göndermiyor; geliri olmayan yükünü açık koşulları sağlayan başka bir hizmete yönlendiriyor. Planın olası kazancı rakibin kesin kaybına bağlı değil.",
+    "mechanism": "Rakibin müşteri kazanmak için açtığı ücretsiz hizmeti, kendindeki ücretsiz iş yükünü devretmek için kullanmak; rakibe giden her işin kendi kaybın olmadığını ayırmak.",
+    "misdirection": "Rakibe iş götürmeyi mutlaka ona ticari destek, kendine müşteri kaybı saymak; iki rakibin aynı işlemden farklı türde sonuç alamayacağını varsaymak.",
+    "strongestObjection": "Okulun ücretsiz onarımını sağlama yükümlülüğü, işi mutlaka bizzat yapma sözü değildir; revizyonda bu ayrım netleştirildi. Kampanyanın miktar sınırı olmaması kurgu koşulu. Rakibin mutlaka zarar edeceği veya uzun vadede kimin kazanacağı çıkarılmıyor. Çözüm bazı izleyiciler için hızlı gelebilir; orta zorlukta bir çıkar öyküsü.",
+    "alternativeAnswers": [
+      "Eski bisikletçi iki dükkân arasında ileride işbirliği kurmak istiyor olabilir; ancak ücretli işlere dönmesi ve ücretsiz okul yükü, zaman kazanma açıklamasını özellikle destekliyor.",
+      "Kampanyayı kendi müşterileri adına kullanarak onlara iyilik de yapmış olabilir. Soruda araba okulun birikmiş ücretsiz işi olduğundan referans çözüm sıradan ücretli müşteri sevki değil."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Kendi olay modeli: rekabet için açılan koşulsuz ücretsiz kapasite ile bir rakibin önceden taşıdığı ücretsiz iş yükü birleştirildi. Sonra okul ve bisiklet tamiri sahnesi kuruldu. Hazır olay, edebî plan veya işletme vakası aranmadı; bir benzerinin bulunamayacağı iddia edilmiyor.",
+    "originality": "Bu çalışma için kurgu; ücretsiz kapasitenin farklı amaçla kullanılması genel ilkesi yeni keşif sayılmıyor.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "Revize edilmiş kendi kurgu: ücretsiz okul yükü ile rakibin sınırsız kampanyası birleşiyor; işi bizzat yapma yükümlülüğü belirsizliği giderildi. Orta zorluk, yeni ekonomik yasa iddiası değil.",
+    "estimatedReadSeconds": 45,
+    "benzerlerindenFarki": "S16'da rakip kitap satın alarak yeni üretimin parasını sağlıyordu. Burada para aktarımı veya üretim çoğalması yok; ücretsiz hizmet mevcut ücretsiz iş yükünün yerini değiştiriyor. H03 mesaj süzgecinde müşteri seçimi vardı; bu model talebi açık bir hizmete yönlendiriyor.",
+    "archiveOverlap": "Bu ham evrede arşiv yeniden taranmadı. Bilinen iki paneldeki belirli para/üretim veya yanlış ilan planı aynen taşınmadı; işletme teşviki üst ailesi ortak olabilir."
+  },
+  {
+    "id": "T03",
+    "title": "Doğru paltolar, yanlış şemsiyeler",
+    "status": "HAM TASLAK",
+    "question": "Bir çocuk şenliğinde Deniz ile Efe'nin birer paltosu ve birer şemsiyesi var. Paltoların içindeki adlar gerçek sahiplerini gösteriyor. İkisi de girişte kendisine ait şemsiyeyi taşıyor. Giriş görevlisi her çocuğun şemsiyesini, o anda üzerinden çıkardığı paltoyla aynı askıya asıyor. Çıkış görevlisi ise her paltoyu içindeki adı okuyarak sahibine veriyor ve aynı askıdaki şemsiyeyi de yanına ekliyor. İki görevli de bu kuralları eksiksiz uyguluyor; askılarda sonradan hiçbir değişiklik yapılmıyor. Deniz ile Efe çıkarken kendi paltolarını alıyor ama ikisinin şemsiyesi de ötekinin elinde. Bu nasıl olmuş olabilir?",
+    "answer": "İçeri girerken birbirlerinin paltosunu giymişlerdir. Deniz'in şemsiyesi Efe'nin paltosuyla, Efe'ninki Deniz'in paltosuyla aynı askıya asılır. Çıkışta paltolar gerçek sahiplerine dönünce, onlara eşlik eden şemsiyeler ters kişilere gider. İlk görevli şemsiyeyi paltoyu giyene göre, ikinci görevli paltoyu onun sahibine göre eşleştirmiştir.",
+    "reasoning": "İki eşleştirme kendi kuralı içinde doğrudur, fakat aynı ilişkiyi kullanmaz: 'o anda giyen' ile 'sahibi' farklı olabilir. Girişteki borç ilişkisi, çıkışta paltoların doğru sahiplerine dönmesiyle görünmez hale gelir; yanlışlık şemsiyelerde kalır.",
+    "mechanism": "Bir işin ilk yarısında taşıyıcıya, ikinci yarısında asıl sahibe bağlanan eşyaların iki doğru yerel eşleştirmeyle yanlış kişiye ulaşması.",
+    "misdirection": "Her palto sahibine doğru verildiyse yanında duran şemsiyenin de aynı sahibin olması gerektiğini sanmak; giymekle sahip olmayı özdeş saymak.",
+    "strongestObjection": "Çocukların kendi şemsiyelerini getirdiği revizyonda açıklaştırıldı; paltoları ödünç almaya dair hazır ipucu çıkarıldı. Ödünç giyme sıradan bir mümkün eylem; yeni araç veya gizli kural gerekmiyor. İki doğru yerel eşleştirme ile yanlış sonuca ulaşma kısa bir düşünme adımı; yüksek zorluk iddiası yok. H19 karşılıklı kılık planıyla geniş kimlik/taşıyıcı teması ortak, fakat burada aldatılan görevli veya sahte kimlik yok; iki iş farklı ilişkilere göre doğru yapılıyor.",
+    "alternativeAnswers": [],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce iki ilişki modeli kuruldu: eşyanın o andaki taşıyıcısı ve gerçek sahibi. Sonra bunları kullanan iki görevli ve palto/şemsiye sahnesi yazıldı. Kaynak araması yapılmadı; dünyada ilk olduğu iddia edilmiyor.",
+    "originality": "Bu çalışma için somut olay; sahiplik ile taşıma ilişkilerinin farklılığı yeni bir genel fikir değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "Revize edilmiş kendi kurgu: şemsiye sahipliği girişte sabit, paltoların kimin üstünde olduğu çıkarılacak. Doğru işlemlerin farklı ilişkilerle birleşmesi üzerine orta zorlukta aday.",
+    "estimatedReadSeconds": 49,
+    "archiveOverlap": "C06'da sıra hakkına erişmek için bisikletin sahibi değişiyordu. Burada hiçbir mülkiyet değişmiyor ve sıra satın alınmıyor; iki görev farklı ilişkilere göre eşleştiriyor. H19'da insanlar birbirinin görünümüne girip yanlış olay eşleştirmesiyle yakalanıyordu; burada kılık veya aldatma yok. S03 tercih uyumu/eşleşme istikrarı yerine iki farklı aidiyet ölçütü kullanılıyor.",
+    "stateModel": {
+      "people": [
+        "Deniz",
+        "Efe"
+      ],
+      "ownership": "Her kişinin bir palto ve bir şemsiyesi var; mülkiyet süreç boyunca değişmez.",
+      "entryRule": "Şemsiyeyi, o anda giyilen paltoyla eşleştir.",
+      "exitRule": "Paltoyu gerçek sahibine, şemsiyeyi ise paltoyla birlikte ver.",
+      "candidateState": "İkisi girişte ötekinin paltosunu giyer; kendi şemsiyesini taşır.",
+      "claim": "Çıkışta palto eşleşmesi doğru, şemsiye eşleşmesi çapraz olur."
+    },
+    "needsVisual": false
+  }
+]

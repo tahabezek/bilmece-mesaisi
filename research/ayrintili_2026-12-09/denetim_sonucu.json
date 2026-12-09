@@ -1,0 +1,28 @@
+{
+  "durum": "tamamlandı",
+  "eklenen": 16,
+  "numaralar": [
+    176,
+    191
+  ],
+  "kapsam": {
+    "son_on_genisletme": 10,
+    "onceki_iki_genisletme": 2,
+    "yeni_arastirma": 4
+  },
+  "eski_kayitlar": {
+    "yayinlanan": 66,
+    "siradaki": 25,
+    "bekleyen": 41,
+    "korundu": true
+  },
+  "kararlar": {
+    "stok-panel-kararlar.json": "önceden yoktu, oluşturulmadı",
+    "bilmece-panel-kararlar.json": "değişmedi"
+  },
+  "bagimsiz_mantik_incelemesi": "16 dosya incelendi, bildirilen düzeltmeler uygulandı",
+  "fiziksel_deney": "yapılmadı; gerekli prop ve geometri denemeleri dosyalarda belirtiliyor",
+  "izleyici_zorluk_testi": "yapılmadı; zorluk notları editoryal değerlendirme",
+  "tarayici_kontrolu": "panel_kontrol_sonucu.json",
+  "calisma_kopyalari": "panel_once.json ve varsa once_*.json başlangıç yedekleridir; kullanıcı karar kaynağı değildir"
+}

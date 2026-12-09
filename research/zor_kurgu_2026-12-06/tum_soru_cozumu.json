@@ -1,0 +1,77 @@
+[
+  {
+    "id": "H01",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Bora Y'de Cem'in anahtarını görmüştür. Ada'nın anahtarı Z'dedir; Bora'nınki X'tedir.",
+    "reasoning": "Ada'nın ilk cümlesi X'te Ada'nın anahtarının bulunmadığını bildirir. X'te Bora'nınki veya Cem'inki varsa Ada'nınki kalan iki kutudan herhangi birinde olabilir; Ada'nın henüz bilememesi ek bir dağılımı elemez. Bora Y'de kendi anahtarını görmediğine göre Y'de Ada'nınki ya da Cem'inki vardır. Y'de Ada'nınkini görse X ve Z arasında Bora ile Cem'in anahtarlarının iki olası dağılımı kalır ve üçünün yerini bilemez. Y'de Cem'inkini görürse Ada'nınki X'te olamayacağından Z'dedir; geriye Bora'nınki için X kalır. Bu dağılım iki konuşmayla da tutarlıdır.",
+    "foundSolution": true,
+    "ambiguities": [],
+    "notes": "Çözüm soru içindeki bilgiyle elde ediliyor; dış bilgi gerektirmiyor. Ada'nın ikinci cümlesi bu üç anahtarlı kurulumda ek eleme sağlamıyor. Doğru ve tek çözümlü olması, tek başına yüksek insan zorluğu kanıtı değildir. Birinci bilgi durumunu ve Bora'nın iki olası gözlemini ayırmak yeterli; herhangi bir insan çözüm süresi veya zorluk ölçümü yapmadım."
+  },
+  {
+    "id": "H02",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Avucundaki sıradan bilye karışıklık sırasında halıya bırakılmış olabilir. Görevli sıradan bir bilyeyi sergiye, imzalı bilyeyi ise ziyaretçinin kesesine koymuştur. Böylece kese yine başlangıçtaki sayıya ulaşır, fakat içeriği değişmiştir.",
+    "reasoning": "Başlangıçta kesede N sıradan bilye ve ayrıca sergide bir imzalı bilye vardır. Avuçta tutulan sıradan bilye de sonradan halıya katılırsa görevlinin önünde toplam N+1 bilye bulunur. Görevli bunlardan sıradan olan birini sergiye ayırınca keseye kalan N bilyenin içinde imzalı bilye bulunur. Sayı kontrolü kimlik kontrolü değildir. Ziyaretçinin sergi bilyesine dokunması gerekmez; onu keseye koyan görevli olabilir. Avuçtaki bilyenin bırakılması, karıştırma düzeninin kasıtlı bir parçası olabilir; ancak soru bunun kasıtlı olduğunu kanıtlamaz.",
+    "foundSolution": true,
+    "ambiguities": [
+      "Avuçtaki bilyenin nasıl ve ne zaman avuçtan çıktığı anlatılmıyor. Soru 'nasıl olmuş olabilir' dediği için halıya bırakılması tutarlı bir tamamlama; tek zorunlu açıklama değil.",
+      "Bilyeyi önceden avuca alma zorunlu bir hamle değil. Ziyaretçi N sıradan bilyenin tümünü keseden dökse, imzalı bilye de bunlara karışsa ve görevli yanlış bilyeyi sergiye koysa aynı sayı ve sonuç elde edilir.",
+      "Metin kasıtlı hırsızlığı veya avuçtaki bilyenin gösteri dışı amacını kesinleştirmiyor; yalnızca böyle bir ihtimale izin veriyor."
+    ],
+    "notes": "Tutarlı bir olasılık kurulabiliyor, fakat avuç ayrıntısı mevcut koşullarda çözümü zorunlu kılan mekanizma değil. Sayı ile kimlik farkı temel fikir; ayrıntılı sahneleme bunun üzerine gereksiz bir zorunluluk izlenimi verebilir. Bilgi eksikliği nedeniyle tek olay örgüsü seçilemiyor."
+  },
+  {
+    "id": "S01",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Müdür her dekorun çalışmasını gördüğü anda, o dekoru çalıştıran güç kutusunu kendisi çıkarıp çantasında tutar. İlk iki kutuyu satıcıya geri vermez; üçüncü dekorun çalıştığını gördükten sonra onun kutusunu da alır.",
+    "reasoning": "İlk gösteride çalışan kutu müdürün çantasına girince satıcı ikinci odada onu kullanamaz. İkinci gösteri için başka çalışan bir kutu gerekir ve müdür onu da alıkoyar. Böylece üçüncü gösteri de üçüncü bir çalışan kutuyu gerektirir. Her kutu doğrudan çalıştırdığı dekordan çıkarılarak teslim alındığı için sonradan başka kutuyla değiştirme boşluğu da kapanır. Dekorların eşzamanlı izlenmesine veya bir ölçüm aracına ihtiyaç yoktur.",
+    "foundSolution": true,
+    "ambiguities": [
+      "Çözüm, 'çantasında tutmak' hakkının kutuları sonraki gösteriler bitene kadar satıcıya geri vermeden saklamayı kapsadığı doğal okumasına dayanır."
+    ],
+    "notes": "Sorunun sunduğu hak doğrudan çözümü de veriyor: çalışan parçayı her gösteriden sonra elde tutmak. Koşullar yeterli ve mekanizma açık; güçlü bir bilmece olabilmesi için yalnızca doğru çözümün bulunması yeterli değil. Bilgi eksikliği kaynaklı bir güçlük yok."
+  },
+  {
+    "id": "S02",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Kâğıtları, altı ön yüzden de dar bir şerit görünecek biçimde basamaklı olarak üst üste kaydırır. Tek mühür izinin mürekkepli bölümleri bu altı görünür şeridin tamamına gelecek şekilde basar. Böylece her sayfa aynı basıştan bir iz parçası taşır.",
+    "reasoning": "Altı eş boy kâğıdın her birini alttakine göre az miktarda yana kaydırmak, mühür alanı içinde altı ayrı sayfaya ait açıkta ön yüz şeritleri oluşturabilir. Kaydırma aralığı mühür genişliğine göre yeterince küçük seçilir. Mühür altı şeride de mürekkep bırakırsa herhangi bir sayfanın bütünüyle değiştirilmesi o sayfada bulunması gereken mühür parçasını yok eder. Taşıyıcı yeni izi üretemediği ve eski mühürlü parçayı aktaramadığı için değiştirme fark edilir. Matbaa sayfaları aynı düzende yeniden bir araya getirerek iz parçalarının bütünlüğünü de kontrol edebilir.",
+    "foundSolution": true,
+    "ambiguities": [
+      "Her sayfanın üzerinde gerçekten mürekkep bırakan bir iz parçası bulunmalı; yalnızca mührün boş veya mürekkepsiz alanının altında kalmak koruma sağlamaz.",
+      "Sayfa diziliminin veya beklenen iz parçalarının matbaaca bilinmesi, bütün mühür desenini doğrulamayı açıklaştırır. Yalnızca her sayfada taklit edilemeyen bir iz aranması da sorudaki sayfa değiştirme tehdidine karşı yeterlidir."
+    ],
+    "notes": "Çözüm fiziksel bir ortak mühür izi düzeni; dış bilgi gerekmiyor. Mührün esnekliği ve kâğıt kalınlığı günlük mühürleme koşullarıyla ele alındı. Metin çözümü destekliyor, fakat tek basışın birçok sayfayı kısmen kapsaması fikri yakalandığında ek bir akıl yürütme katmanı kalmıyor."
+  },
+  {
+    "id": "Y01",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Evet. Perde açıldığında başlangıçtaki düzen görülür: 1'de tahta kuş, 2'de kâğıt gül, 3'te bakır kupa, 4'te maske.",
+    "reasoning": "Aylin'in bir hamlesi yerleri, Bora'nın bir hamlesi eşya kimliklerini değiştirir. Herhangi iki eşyanın adlarını bütün düzende değiştirmek ile herhangi iki konumdaki içerikleri değiştirmek hangi sırada yapılırsa yapılsın aynı sonucu verir. Bu nedenle Aylin ile Bora'nın birbirine komşu hamleleri yer değiştirilebilir; her kişinin kendi iç sırası korunarak bütün Aylin hamleleri başa, bütün Bora hamleleri sona taşınabilir. Aylin'in üç hamlesi başlangıçtaki [kuş, gül, kupa, maske] dizisini [gül, kupa, maske, kuş] yapar. Ardından Bora kuş ile gülü değiştirince [kuş, kupa, maske, gül], gül ile kupayı değiştirince [kuş, gül, maske, kupa], kupa ile maskeyi değiştirince başlangıç dizisi oluşur. Sonuç bütün izinli iç içe geçişlerde aynıdır.",
+    "foundSolution": true,
+    "ambiguities": [],
+    "notes": "Koşullar net ve sonuç zorunlu. Konuma göre takas ile kimliğe göre takas ayrımı işe yarayan bir kavrayış katmanı oluşturuyor. Çok sayıda hareket sırasını tek tek denemek gerekmiyor. Bir insan zorluk veya süre ölçümü yapmadım."
+  },
+  {
+    "id": "Y02",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "İzin verilen kutu çıkarma hamlesinin bilgi iletmesine izin varsa garanti planı vardır: Derya kırmızıda madalya görürse beyazı, görmezse kırmızıyı çıkarır. Emre mavide madalya görmüşse diğer kalan kutuyu çıkarır; görmemişse maviyi çıkarır. Ancak 'birbirlerinin gördüğünü öğrenmeden' koşulu kelimesi kelimesine isteniyorsa garanti mümkün değildir; bu planda Emre Derya'nın gözlemini öğrenir.",
+    "reasoning": "Madalya kırmızıdaysa Derya beyazı çıkarır, Emre mavinin boş olduğunu bildiğinden maviyi çıkarır ve kırmızı kalır. Madalya beyazdaysa Derya kırmızıyı çıkarır, Emre yine boş maviyi çıkarır ve beyaz kalır. Madalya mavideyse Derya kırmızıyı çıkarır, Emre mavinin dolu olduğunu bildiğinden beyazı çıkarır ve mavi kalır. Bununla birlikte garanti veren bir stratejide Derya kırmızıyı dolu gördüğünde zorunlu olarak beyazı çıkarmalıdır. Kırmızıyı boş gördüğünde de beyazda madalya olma olasılığını korumak için zorunlu olarak kırmızıyı çıkarmalıdır. Emre hangi renklerin kaldığını görebildiğinden bu iki durumun hangisinin gerçekleştiğini kesin anlar. Dolayısıyla garanti sağlayan hamle zorunlu olarak Derya'nın gördüğü dolu/boş bilgisini Emre'ye iletir; bu gözlemin hiç öğrenilmemesi şartıyla bir çözüm yoktur.",
+    "foundSolution": true,
+    "ambiguities": [
+      "'Söylemeleri veya işaretle anlatmaları yasak' ifadesinin, zaten izin verilen kutu çıkarma eylemini de kapsayıp kapsamadığı belirsiz. Eylemi iletişim kanalı olarak kullanmak çözümün özüdür.",
+      "Son cümledeki 'birbirlerinin gördüğünü öğrenmeden' ifadesi standart kazandıran planla çelişir. Emre Derya'nın kutuda ne gördüğünü kalan renklerden öğrenir. 'Ek söz veya işaret kullanmadan' denmesi istenen kurala daha uygun olurdu."
+    ],
+    "notes": "Mantıksal plan açık, fakat mevcut metnin iki farklı bilgi kuralı farklı yanıtlar doğuruyor. Burada foundSolution=true, hem izin verilen hamleler için kazandıran planın hem de son şart katı okunursa imkânsızlık kanıtının bulunmasını ifade ediyor; metnin koşulsuz olarak sorunsuz olduğu anlamına gelmiyor. Zorluğu belirsiz iletişim yasağından üretmemek gerekir."
+  },
+  {
+    "id": "R01",
+    "solver": "Bağımsız soru-metni çözücüsü",
+    "proposedAnswer": "Hayır. İki seçenekli işaretler ve en fazla iki kişilik işbirliği altında, ne kadar işaret konulursa konulsun masumu suçlamadan en az bir kişiyi kesin adlandırma garantisi kurulamaz.",
+    "reasoning": "Editörlere A, B ve C diyelim. Her işaret noktasında üç nüshada yazan iki seçenekten en az ikisinin aynı olduğu bir çoğunluk metni vardır. Korsan metin her noktada bu çoğunluk seçeneğini kullansın. Herhangi bir iki editörün oluşturduğu ikili, çoğunluğu taşıyan en az bir nüshaya o noktada mutlaka sahiptir: üç kişinin en az ikisi çoğunlukta olduğundan ikili çoğunluğun tamamını dışarıda bırakamaz. Dolayısıyla AB, AC ve BC ikililerinin üçü de aynı çoğunluk korsan metnini bütün noktalarda üretebilir. Bu üç olası suçlu grubunun ortak bir editörü yoktur. A'yı adlandırmak BC olasılığında, B'yi adlandırmak AC olasılığında, C'yi adlandırmak AB olasılığında masumu suçlar. Romancının elindeki kanıt bu olasılıkları ayırmadığından istenen kesinlik imkânsızdır. İşaret sayısını artırmak bu karşıörneği ortadan kaldırmaz.",
+    "foundSolution": true,
+    "ambiguities": [],
+    "notes": "İmkânsızlık, soru içindeki kurallardan doğrudan kanıtlanabiliyor; dış kaynak veya alan terimi gerekmiyor. Çoğunluk metni karşıörneği bütün nüsha düzenlerine uygulandığı için yalnızca belirli bir başarısız kod örneğine dayanmıyor. Tek editör olasılığı da üç ikilinin aynı metni üretebilmesi sorununu çözmüyor. Garanti ile olasılıksal tahmini ayıran, kendi içinde tamam bir mantık sorusu; insan zorluğu ölçümü yapmadım."
+  }
+]

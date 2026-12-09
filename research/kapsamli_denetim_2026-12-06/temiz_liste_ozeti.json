@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "reviewedSourceVersions": 284,
+  "reviewedGroups": 247,
+  "reviewedByMerit": {
+    "zayif": 51,
+    "orta": 110,
+    "guclu": 103,
+    "belirsiz": 1,
+    "uygun-degil": 19
+  },
+  "eligibleVersions": 177,
+  "checkedCandidates": 159,
+  "reusedExactChecks": 33,
+  "cleanCount": 150,
+  "selectedSources": {
+    "panel": 90,
+    "bolum-metni": 59,
+    "son-taslak": 1
+  },
+  "excludedAfterFinalCheck": 9,
+  "notes": "Bütün284kaynak sürümü yeniden editöryel değerlendirildi. Son listede bir tekrar kümesinden yalnız bir anlatım var; soru ve gerekçeli cevap son kontrolle eşleşiyor. Kalite sınıfları ve elenenler okuyucu paneline taşınmaz. Bu çalışma zorluk veya beğeniye ilişkin insan deneyi değildir. Sayı hedefi uygulanmadı."
+}

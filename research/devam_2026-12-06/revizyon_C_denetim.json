@@ -1,0 +1,19 @@
+[
+  {
+    "id": "A01",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Son revizyon, ilk denetimdeki gerekli açıklıkları tamamlıyor: gövdenin içeriyi saklayan kutu biçimi ve kazılabilir toprak zemin soruda; günlük giriş kapatma/toprağı eski görünümüne getirme rutini cevapta. Böylece akşam sehpa götürülünce planın neden hemen açığa çıkmadığı da açıklanıyor. Sabit nokta, uzayan çalışma örtüsü ve bazı boş gösterimlerin bütün kullanımı çürütmemesi aynı tutarlı planın parçaları. Kaynaklı tarihsel uyarlama olarak tutulabilir; zorunlu tek çözüm veya garantili kaçış iddiası gerekmiyor.",
+    "objections": [
+      "Kapalı kutu gövde sözünü fiziksel olarak her yüzü kalıcı mühürlü bir kutu diye görselleştirmeyin. Kazıcının içine girip zemindeki girişe geçebilmesi gerekir; normal bir kapak veya alttan geçiş bu mümkün planda yeterlidir, gizli bir ileri teknoloji gerekmiyor.",
+      "Tünel uzadıkça seansın her gün zorunlu olarak uzaması gibi matematiksel iddia kurulmasın. Günlük çalışma düzeninin bu biçimde seçilebilmesi, verilen genel eğilimi açıklamak için yeterli.",
+      "Kondisyonun iyileşmemesi planın zorunlu sonucu veya bağımsız kanıtı değildir; öyküde görünen sporun asıl işlevine kuşku uyandıran destekleyici ayrıntı olarak kalmalı.",
+      "archiveOverlap alanındaki '85 kayıtlık panel' sayısı güncel runtime sayısıyla eşleşmiyor olabilir. Bu, bilmece mantığı değil araştırma metadata düzeltmesidir."
+    ],
+    "proposedFix": "Yeni gerekli bir gizli koşul görmüyorum. Üretimde sehpanın içine/altına geçişi ve akşam üst toprağın yerine konmasını birer sade hareketle göster; soru metnine ayrıntılı kazı planı ekleyip cevabı verme. Kaynaklı tarihsel plan etiketi ve mümkün açıklama sınırı korunsun. Arşiv sayı bilgisini dosyadan güncelle.",
+    "duplicateNote": "İlk ham denetimdeki geliştir kararı bu açıklıklarla tut'a yükseldi. H22/H18 ile geniş örtü etkinliği teması ortak olsa da üç somut ayrıntıyı birleştiren plan aynı çözüm değil; Wooden Horse olayının kendisinden uyarlama olduğu açık.",
+    "needsVisual": true
+  }
+]

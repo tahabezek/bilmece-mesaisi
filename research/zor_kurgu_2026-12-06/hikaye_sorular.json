@@ -1,0 +1,12 @@
+[
+  {
+    "id": "H01",
+    "title": "Bora'nın görmediği anahtarlar",
+    "question": "Ada, Bora ve Cem'in ayırt edilebilir birer anahtarı, kapakları aynı görünen X, Y, Z kutularına karışık konuyor; her kutuda tek anahtar var. Üçü de bütün anahtarları tanıyor, fakat başlangıçta kimse dağılımı bilmiyor. Anahtarlar yerlerinden oynatılmayacak. Ada yalnız X'i açıp içine, kimseye göstermeden bakıyor: 'Benimki burada değil. Diğer iki kutudan hangisinde olduğunu da henüz bilmiyorum' diyor. Bora bu sözleri duyduktan sonra yalnız Y'ye, yine gizlice bakıyor: 'Benimki de baktığım kutuda değil. Ama şimdi üçünün de yerini kesin biliyorum' diyor. İkisi de doğru söylüyor ve yalnız anlatılanları biliyor. Bora Y'de hangi anahtarı görmüş olmalı; Ada'nın anahtarı nerede?"
+  },
+  {
+    "id": "H02",
+    "title": "Kesedeki sayı",
+    "question": "Bir sergide sanatçının imzalı mavi cam bilyesi, sıradan süs bilyeleriyle dışarıdan aynı görünüyor; ayırt etmek için küçük imzasına yakından bakmak gerekiyor. Bir ziyaretçi gösteri için bir kese sıradan mavi bilye getiriyor. Girişte hepsi sayılıyor. Kamera, adamın daha sonra kendi kesesinden bir bilye alıp kapalı avucunda tuttuğunu gösteriyor. Gösteri sırasında kese devriliyor, sergi sehpası da sarsılıyor; bilyeler halının üstünde birbirine karışıyor. Görevli etrafı topluyor: bir bilyeyi sergi yerine, kalanlarını ziyaretçinin kesesine koyuyor. Ardından kesedekileri yeniden sayıyor: girişteki sayı tam. Ziyaretçinin avucu artık boş; sergi bilyesine eli hiç değmemiş. Adam ayrıldıktan sonra sergi yerine konan bilyenin imzasız olduğu anlaşılıyor. Başka bilye eklenip atılmadıysa bu nasıl olmuş olabilir? Avucundaki bilye neden yalnız gösterinin bir parçası olmayabilir?"
+  }
+]

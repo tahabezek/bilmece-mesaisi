@@ -1,0 +1,72 @@
+{
+  "tarih": "2026-12-05",
+  "uretimKaydi": 64,
+  "oncekiKayit": 15,
+  "paneleEklenen": 79,
+  "denetlenen": 64,
+  "eksikDenetim": [],
+  "secim": {
+    "onerilen": 14,
+    "gelistir": 14,
+    "elenen": 36
+  },
+  "onerilenler": [
+    {
+      "id": "D5-H20",
+      "ad": "Bulmaca çözmeyen kazananlar"
+    },
+    {
+      "id": "D5-S15",
+      "ad": "Dinlenen hatta gizli anlaşma"
+    },
+    {
+      "id": "D5-S19",
+      "ad": "Plaket istemeyen bağışçı"
+    },
+    {
+      "id": "D5-S20",
+      "ad": "Haritadaki yalanın gerçek adresi"
+    },
+    {
+      "id": "D5-H05",
+      "ad": "Oteldeki tek ayak sesi"
+    },
+    {
+      "id": "D5-S17",
+      "ad": "Sahtekârlığını kanıtlamaya çalışan ressam"
+    },
+    {
+      "id": "D5-H21",
+      "ad": "Yazarın el yazısı"
+    },
+    {
+      "id": "D5-S02",
+      "ad": "Oy hakkı olmayan sekreter"
+    },
+    {
+      "id": "D5-S03",
+      "ad": "Otelcinin oda planı"
+    },
+    {
+      "id": "D5-H04",
+      "ad": "Hiç yanılmayan yabancı"
+    },
+    {
+      "id": "D5-H03",
+      "ad": "Kötü yazılmış kusursuz ilan"
+    },
+    {
+      "id": "D5-S16",
+      "ad": "Matbaacının yeni müşterisi"
+    },
+    {
+      "id": "D5-H18",
+      "ad": "Ustanın gösterisi"
+    },
+    {
+      "id": "D5-H19",
+      "ad": "İki kusursuz kılık"
+    }
+  ],
+  "not": "Aday sayısı yeni/özgün/iyi bilmece sayısı değildir. Öneri etiketleri editöryel değerlendirmedir; kullanıcı kararı değildir."
+}

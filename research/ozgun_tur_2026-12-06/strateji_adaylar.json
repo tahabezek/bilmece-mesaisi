@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q01",
+    "title": "Ustanın ikinci listesi",
+    "question": "Bir koleksiyonerin elinde eski seramik atölyelerinin damgalarını gösteren fotoğraflar var. Bu koleksiyonda her damga tek bir atölyenin sabit işareti; koleksiyoner hiçbirinin adını bilmiyor. Bir uzman damgaları tanıdığını söyleyip ilk fotoğraf listesindeki her işaretin yanına ait olduğu atölyeyi yazıyor. Koleksiyoner bu yanıtları elinde tutarak uzmana ikinci bir liste verebiliyor; elinde aynı fotoğrafların fazladan baskıları ve makas var. İkinci güvenilir uzman veya bildiği tek bir doğru ad olmadan, iki çalışma arasında bazı yanlışları ortaya çıkarabilecek bir sınamayı nasıl kurabilir?",
+    "answer": "İlk listedeki damgalardan bazılarını fazladan baskılardan kesip başka damgaların arasına, başka sıraya yerleştirir. Tekrarlanan işaretler için iki listede yazılan atölyeleri karşılaştırır. Uzman aynı sabit damgayı birinde bir atölyeye, ötekinde onunla bağdaşmayan başka bir atölyeye bağladıysa ikisinin birden doğru olamayacağını anlar. Hangi adın doğru olduğunu bilmesi gerekmez.",
+    "reasoning": "Koleksiyoner gerçek eşleştirmeyi bilmiyor, ama ikinci listenin hangi kısımlarının ilk listeyle aynı işaretleri taşıdığını biliyor. İki bağımsız bilinmeyen cevabın her ikisini doğrulamaya çalışmıyor; kendi kurduğu değişmezlik ilişkisinin ihlalini arıyor. İlk cevapların ikinci liste verilmeden önce elinde olması geçmiş yanıtın sonradan değiştirilmesine karşı karşılaştırma sağlar.",
+    "mechanism": "Gerçek cevabı bilmeden, aynı sabit soruyu başka düzen içinde yeniden sunarak cevaplar arasında bilinen değişmezlik ilişkisi kurmak.",
+    "misdirection": "Uzmanlık iddiasını sınamak için sınayıcının en az bir doğru eşleştirmeyi önceden bilmek zorunda olduğunu düşünmek.",
+    "strongestObjection": "Bu sınama her yanlış yanıtı veya her yetersiz uzmanı yakalamaz. Uzman aynı yanlış eşleştirmeyi tutarlı biçimde sürdürürse geçer; hatta ikinci listedeki tekrarları fark edebilir. Soru yalnız bazı bağdaşmaz yanıtları saptama imkânı ister. Farklı yazılmış iki ad aynı atölyenin takma adlarıysa çelişki yoktur; karşılaştırma yazım farkına değil birbirinden farklı atölye iddialarına dayanmalı. Basit tekrar tutarlılığı sınaması olduğu için zor bilmece veya büyük yeni yöntem değildir.",
+    "alternativeAnswers": [
+      "Bütün ilk listeyi başka sırayla yeniden vermek de aynı sınamayı sağlar; yalnız birkaç damgayı yeni maddeler arasına yerleştirmek zorunlu değil.",
+      "Aynı damgayı ilk çalışma içinde iki ayrı yere koyup iki atölye iddiasını karşılaştırmak da mümkündür. İki aşama, ilk yanıtları sabit bir karşılaştırma kaydı haline getirir; doğruluk garantisi eklemez.",
+      "Uzmanın gerekçelerini istemek yararlı olabilir, fakat bu gerekçelerin doğruluğunu bilmeyen koleksiyoner için tek başına aynı mantıksal çelişki kanıtını sağlamaz."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Koordinatörün 'hiçbir gerçek cevabı bilmeden iki bilinmeyen işi bilinen ilişkiye sokma' çekirdeğinden ortak çalışma olarak kuruldu. Önce bağlama göre okunuşu değişebilen eski yazı taslağı denendi; bu gizli dil kabulünü kaldırmak için sabit damga–atölye eşleştirmesine geçildi. Hazır bir olay veya bilmece uyarlanmadı; genel tutarlılık/yeniden sınama düşüncesinin yeni olduğu ileri sürülmüyor.",
+    "originality": "Bu çalışma için kısa olay modeli ve metin; dünyada ilk olma garantisi yok. Bilinen kontrol sorusu ile bilinmeyen üretim görevi düzeninin aynısı değil.",
+    "difficulty": 2,
+    "quality": 3,
+    "selfVerdict": "GELİŞTİRME TASLAĞI: Mantığı kısa ve temiz, fakat çözüm temel tekrar tutarlılığına dayanıyor. Kullanıcının istediği güçlü ikinci hamle/sürpriz çıtasına ulaştığı iddia edilmiyor.",
+    "estimatedReadSeconds": 43,
+    "benzerlerindenFarki": "C05'te sınayıcı iki sözcükten birinin doğru cevabını bilir ve onun başarısına göre diğer öneriyi toplar. Q01'de hiçbir atölye adı bilinmez; yalnız iki bilinmeyen cevabın aynı sabit işarete ait olmasının getirdiği ilişki bilinir. B04'te sınayıcının bilgisi istemsiz ipucu olur; burada cevap bilgisi yok, kendi oluşturduğu tekrarın yeri bilgisi var.",
+    "archiveOverlap": "Önceki iki panel ve eski33'te aynı damga listesini farklı düzende yeniden vererek bağdaşmaz atölye iddiası yakalama somut adımı görülmedi. C05/B04 ile genel sınama ailesi ortak; dünyadaki bütün benzer öyküler taranmış değil."
+  },
+  {
+    "id": "Q02",
+    "title": "İkinci karşılaştırma",
+    "question": "Bir depoya alınacak işçi, dolu kolilerin hangisinin daha ağır olduğunu el yordamıyla güvenilir biçimde ayırabildiğini söylüyor. Depo yöneticisi ağır kolileri kaldıramıyor ve o gün elinde bir tartı yok. İşçi iki koliyi kaldırıp A'nın B'den ağır olduğunu söylüyor. Yönetici bunun doğru olup olmadığını bilmiyor. Kolilerde çıkarılıp ötekine konabilen tahta parçaları var; kapağı açmak veya bir parçayı taşımak için işçinin dışarıda beklediği sırada yardımcıdan yararlanabiliyor. Gerçek ağırlıkları hiç öğrenmeden, işçinin ikinci karşılaştırmasında ilk iddiasıyla bağdaşmayan bir sonuç verip vermediğini sınayacak nasıl bir değişiklik yapabilir?",
+    "answer": "Yardımcıya B'den bir tahta parçasını alıp A'ya koydurur; kolilerin adlarını ve yerlerini değiştirmez. Ardından işçiye ikisini yeniden karşılaştırır. İlk iddia doğruysa A zaten ağırdı; şimdi A'ya yük eklenmiş, B'den yük çıkarılmıştır. Bu yüzden ikinci kez B'nin daha ağır olduğunu söylerse iki iddiasından en az biri yanlıştır. Hangisinin yanlış olduğunu bilmesi gerekmez.",
+    "reasoning": "Gerçek değerler bilinmiyor; yönetici yalnız iki durum arasında kendi oluşturduğu değişimin yönünü biliyor. A'nın ağır olduğu ilk iddia ile sonradan B'nin ağır olduğu iddiası, B'den A'ya gerçekten yük aktarılmışsa birlikte doğru olamaz. İkinci iddia A'nın ağır olduğu yönündeyse sınamayı geçer, fakat iki cevabın da doğru olduğu kanıtlanmaz.",
+    "mechanism": "Bilinmeyen iki karşılaştırmayı, etkisinin yönü bilinen bir aktarım üzerinden birbirine bağlamak; mutlak ölçüm yerine bağdaşmaz iddia aramak.",
+    "misdirection": "Bir tartım iddiasını sınamak için gerçek ağırlıklardan en az birini ölçmenin zorunlu olduğunu düşünmek.",
+    "strongestObjection": "Bu bir ham model; doğal hikâye kadar karşılaştırma mantığı alıştırması gibi görünebilir. İşçinin ikinci kez A demesi doğruluk veya ustalık kanıtı değildir; tutarlı biçimde yanlış cevaplayan biri geçer. İşçi kasıtlı hile yapıyorsa aktarımın yönünü tahmin ederek uyum sağlayabilir. Yönetici yalnız bir tutarsızlık yakalama imkânı elde eder. Tahta parçasının gerçekten B'den A'ya taşındığı, başka yük veya kutu değişimi olmadığı korunmalı.",
+    "alternativeAnswers": [
+      "A'ya dışarıdan bir yük eklemek de benzer yön ilişkisi yaratır; soru yalnız mevcut iki kolinin içeriğini verdiği için B'den A'ya aktarma ek araç gerektirmez.",
+      "A'dan B'ye yük taşımak bu sınama için uygun değil: gerçek fark bilinmediğinden B'nin ağırlaşması da A'nın ağır kalması da mümkün olabilir.",
+      "Bütün içeriği veya koli adlarını takas etmek başka bir ilişki sınaması yaratabilir; fakat kutuların kendi ağırlıkları eşit verilmediğinden yalnız içerik takası doğrudan ters sonuç garantilemez."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Koordinatörün gerçek cevabı bilmeden iki işi bilinen ilişkiye sokma çekirdeğinden bu tur için kurulan ham model. Hazır bir olay veya bilmece araştırılmadı. Q01'deki aynılığı korumak yerine burada yönü bilinen değişimle bağdaşmazlık aranıyor.",
+    "originality": "Bu çalışma için olay ve soru; genel karşılaştırma ve tutarlılık mantığı yeni icat değil, dünya çapında ilk olma garantisi yok.",
+    "difficulty": 3,
+    "quality": 2,
+    "selfVerdict": "HAM TAM TASLAK: Erken eleme ertelenerek yazıldı. Güçlü olduğu iddia edilmiyor; karşılaştırma dersi hissi ve doğal meslek bağlamı denetlenecek.",
+    "estimatedReadSeconds": 49,
+    "benzerlerindenFarki": "Q01 aynı sabit işarete verilen cevapların değişmemesini sınar; burada nesnelerin yükü bilerek değiştirilir ve hangi yönde bir tersliğin imkânsız olduğu kullanılır. C05'teki bilinen kontrol cevabı yoktur.",
+    "archiveOverlap": "Bu ham üretim evresinde yeniden arşiv veya web taraması yapılmadı; önceki okumalara göre aynı somut koli aktarımı sahnesi kullanılmamıştı. Bağımsız tekrar denetimi bekliyor."
+  },
+  {
+    "id": "Q03",
+    "title": "Prova çantasındaki kart",
+    "question": "Bir tiyatro ekibi yeni bir sahneyi ancak bütün oyuncular kendilerini rahat hissediyorsa oynayacak. Yönetmen kimin çekindiğini öğrenmek istemiyor; yalnız en az bir kişinin itirazı olup olmadığını bilmek istiyor. İsimli formlar veya ayrı ayrı yanıt kâğıtları toplanmayacak. Eldeki malzeme, içinde köşesi önceden çizgi boyunca kolayca kopacak tek bir kart bulunan opak bir bez çanta. Her oyuncu sırayla yalnız bir odaya girecek, çantaya elini sokup dışarı çıkacak; yönetmen çantayı ancak herkes geçtikten sonra açacak. Oyuncular yönteme dürüstçe uyacak. Kartın üzerinde el yazısı veya kişiye özgü bir iz oluşturmadan istenen tek sonucu nasıl bildirebilirler?",
+    "answer": "İtirazı olan, kartın önceden koparılabilir köşesini koparıp parçayı da çantada bıraksın; köşe zaten kopmuşsa başka bir şey yapmasın. İtirazı olmayan kartı değiştirmesin. Sonunda köşe yerindeyse kimse itiraz etmemiştir; kopmuşsa en az bir kişi itiraz etmiştir. Kart tek olduğu ve koparma hep aynı çizgide yapıldığı için son hali kimin yaptığına dair kişisel bir imza taşımaz.",
+    "reasoning": "Ayrı yanıtlar biriktirmek yerine herkes aynı geri alınamayan duruma katkıda bulunur. İlk itiraz kartın durumunu değiştirir; sonraki itirazların ayrıca farklı iz üretmesi gerekmez. İtiraz sahibi bilinmeden itiraz varlığı kaydedilir. Yönetmen ara durumları görmediği için kopmanın hangi oyuncudan sonra gerçekleştiğini belirleyemez.",
+    "mechanism": "Birden çok kişinin özel yanıtını, ilk olumlu eylemden sonra değişmesi gerekmeyen tek ortak fiziksel duruma yazmak.",
+    "misdirection": "Kimliği gizlemek için çok sayıda yanıtı karıştırmak veya herkesin farklı bir işaret bırakması gerektiğini düşünmek.",
+    "strongestObjection": "Bu ham modelde çanta ve koparılabilir kart çözümü fazla belirgin kılabilir. Yönetmenin ara kontroller yapmadığı, oyuncuları dinlemediği ve odada gizli gözlem bulunmadığı verilen gizlilik düzeninin parçası olmalı. Yöntem itirazın kimden geldiğini yönetmenden gizler; oyuncuların birbirleri hakkında hiçbir çıkarım yapamayacağı daha güçlü mahremiyet iddiası yok. Sonraki bir oyuncu köşenin önceden koptuğunu hissedebilir. Biri kurala uymaz, kartı değiştirir veya bilerek itiraz üretirse yöntem gerçek tercihleri doğrulamaz.",
+    "alternativeAnswers": [
+      "Aynı kartta önceden belirlenmiş tek yere herkesin aynı damgayı basması da ortak durum yaratabilir; fakat damga ve mürekkep soruda yok, çözümde eklenmemeli.",
+      "Numarasız ayrı oyları bir torbada karıştırmak olağan anonim yöntemdir; bu sahnede ayrı yanıtlar toplanmaması ve yalnız tek kart olması nedeniyle mevcut malzemeyi kullanmaz.",
+      "İtirazı olanın kartı tümüyle ikiye ayırması da varlık bilgisini taşıyabilir; kişisel kesim izi bırakmamak için önceden belirlenmiş kopma çizgisi daha uygun."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için kurulmuş ham fiziksel iletişim modeli. Kaynak veya yaşanmış olay aranmadı. Tek fiziksel durumun yalnız itiraz varlığını taşıması üzerine düşünülerek yazıldı; anonimlik yöntemi olarak yeni icat iddiası yok.",
+    "originality": "Kendi kısa kurgu denemesi; genel ortak durum/özel tercih fikri yeni değil.",
+    "difficulty": 2,
+    "quality": 2,
+    "selfVerdict": "HAM TAM TASLAK: Malzemeler cevabı fazla tarif ediyor olabilir. Mahremiyetin yalnız yönetmene karşı olduğu sınırı özellikle korunmalı; en iyi diye sunulmuyor.",
+    "estimatedReadSeconds": 46,
+    "benzerlerindenFarki": "S01'de gizli ikili para sonuçları ve tek-çift açıklamalar ödeyenin kimliğini saklıyordu. Burada hesap veya gizli ikili ortaklık yok; tek kartın bir kez değişebilen durumu kullanılıyor. Ayrı oyların karıştırılması da kullanılmıyor.",
+    "archiveOverlap": "Bu ham evrede yeniden tarama yapılmadı. Ortak bellek ve anonim bildirim önceki genel ailelerle akraba; aynı somut koparılabilir kart planı ayrıca denetlenecek."
+  },
+  {
+    "id": "Q04",
+    "title": "İki dükkânın değiş tokuşu",
+    "question": "Yan yana iki şapkacı, farklı yükseklikteki geniş teşhir tezgâhlarını birbirleriyle değiştirmek istiyor. Tezgâhlar boşaltılmadan taşınamıyor; iki dükkân da bütün şapkalarını ezilmeden ve yere koymadan tutmak zorunda. Taşımaya yardım edecek kişiler var, ama başka bir tezgâh veya sehpa ödünç alamıyorlar. Bir dükkânda son sevkiyattan kalmış geniş bir ahşap sandık duruyor; düz kapağı kapatıldığında o dükkânın şapkalarının hepsi üzerine yan yana sığabiliyor. Sandığı parçalamadan ve iki dükkânın şapkalarını birbirine karıştırmadan tezgâh değişimini nasıl yapabilirler?",
+    "answer": "Sandığı ilk dükkânda geçici tezgâh olarak kullanırlar: ilk dükkânın şapkaları kapağa alınır ve boş tezgâh ikinci dükkâna taşınır. İkinci dükkân kendi şapkalarını gelen tezgâha aktarınca onun eski tezgâhı boşalır. Bu tezgâh ilk dükkâna götürülür; sandıktaki şapkalar üzerine alınır. Sandık yeniden boşalır; hiçbir şapka yere konmamış ve dükkânlar arası taşınmamıştır.",
+    "reasoning": "İki tezgâhı doğrudan takas etmek için önce birinin boşalması gerekir. Sandığın taşıma kabı olmasının yanında düz bir geçici yüzey sunması ilk boşluğu yaratır. Ondan sonra tezgâhların yer değiştirmesi sırayla sürdürülebilir; şapkalar kendi dükkânlarında kaldığı için karışmaz.",
+    "mechanism": "Sırf taşıma ambalajı sayılan bir nesneyi geçici çalışma yüzeyi yaparak, iki dolu kaynağın değiş tokuşunu başlatmak.",
+    "misdirection": "Tezgâhın yerine yalnız başka bir tezgâh konabileceğini; ambalajın yalnız içine eşya konularak kullanılabileceğini sanmak.",
+    "strongestObjection": "Bu ham model çok kolay olabilir: düz kapak ve bütün şapkaların sığması aynı cümlede verilince sandığı tezgâh yapmak doğrudan akla geliyor. Bu bilgiyi kaldırmak ise çözümde gizli bir uygunluk şartı ekler. Dükkânlardan birinde sandığa yer olması ve ikinci dükkânın gelen boş tezgâhın yanında eski tezgâhı kısa süre tutabilmesi olağan mekân varsayımları; soru darsa açıklaştırılmalı. Özgün olay olarak yazılması tek başına güçlü bilmece yapmaz.",
+    "alternativeAnswers": [
+      "Şapkaları başka raflara veya insanların ellerine almak, yeterli kapasite varsa başka çözümler üretir. Soruda bunların imkânsız olduğu söylenmedi; tek çözüm iddiası kurulmadı.",
+      "Sandığın kapağını ayırıp ayaklarla geçici masa yapmak ek ayak ve sökme işi gerektirir; kapalı sandığın kendi yüzeyi bunlara ihtiyaç bırakmaz.",
+      "İlk dükkânın şapkalarını ikinci dükkâna gönderip orada tutmak karışmayı önleyecek ek düzen isteyebilir; referans yöntem şapkaları hiç dükkân dışına çıkarmıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için iki dolu teşhir yüzeyinin değişimini kendi küçük olay modeli olarak kurma denemesi. Hazır bir hikâye alınmadı; geçici tampon ve bir nesnenin ikinci işlevi genel düşünme araçlarıdır.",
+    "originality": "Kendi sahnesi ve malzeme düzeni; geçici yüzeyle değiş tokuş başlatmanın yeni olduğu iddia edilmiyor.",
+    "difficulty": 1,
+    "quality": 2,
+    "selfVerdict": "HAM TAM TASLAK: Tamamlanmış ama büyük ihtimalle fazla kolay model. Erken eleme yapılmadan, somut eylem akışı görülebilsin diye saklandı.",
+    "estimatedReadSeconds": 39,
+    "benzerlerindenFarki": "P01'de aynı kitaplık geçici konumdan geri alınıp nihai montaja hazırlanır. Burada iki farklı dolu nesne yer değiştirir ve ambalajın ikinci işlevi üçüncü geçici yüzey sağlar. C04/065'te ardışık sahtecilik veya bilgi devri değil, görünür eşya değişimi var.",
+    "archiveOverlap": "Bu ham evrede yeniden arşiv taraması yapılmadı. Genel tampon/döngü çözme ailesinin ortaklığı açık; somut şapka–sandık–iki tezgâh planı bağımsız denetlenecek."
+  },
+  {
+    "id": "Q05",
+    "title": "İki kopyanın toplantısı",
+    "question": "Bir kafe sahibi duvardaki büyük ve ayrıntılı süs desenini yeni bir panoya aynen kopyalatmak istiyor. İki usta aynı ücretle işi istiyor ve her biri kendi çiziminin doğru olacağını söylüyor. Kafe sahibinin bütün çizgileri tek tek karşılaştıracak zamanı yok; ama biri belirli bir yeri gösterirse asıl desenle o küçük bölümü karşılaştırıp gerçekten farklı olup olmadığını görebiliyor. İki usta da işi ötekinin almasını istemiyor. Kafe sahibi taslakları tek toplantıda teslim alıp orada inceleyecek; teslimden sonra kimse kendi taslağını değiştiremeyecek. Bu rekabeti, taslaklardaki hataların ortaya çıkmasına yardımcı olacak biçimde nasıl kullanabilir?",
+    "answer": "İki taslağı da önce teslim alıp değiştirilmeyecek şekilde masaya koyar; ancak bundan sonra her ustaya ötekinin taslağını gösterir. Her biri itiraz ettiği yerleri asıl desendeki karşılığıyla somut olarak işaretlesin. Kafe sahibi yalnız bu yerleri karşılaştırır; uydurma itirazı doğrulamadan kabul etmez. İlk teslimi rakibin çizimini görmeden yapmak, ikinci aşamadaki eleştiriyi kendi taslağını gizlice düzeltmek için kullanmayı da engeller.",
+    "reasoning": "Kendi işinin doğru olduğunu söylemenin yerine, rakibinin somut bir yanlışını gösterme fırsatı verilir. Yarışı kazanma isteği incelemeye ek bir amaç yaratabilir. Kafe sahibi uzmanlığın bütününü devralmıyor; yalnız işaretlenen küçük uyuşmazlığı bağımsız denetleyebildiği için iki iddiayı yerel kanıtla karşılaştırabiliyor. Her iki taslak önce sabitlenirse eleştirilerden öğrenilen bilgiler teslim edilmiş taslakları değiştirmez.",
+    "mechanism": "Rakibin eleştirisini somut ve yerel olarak denetlenebilir karşı örneğe dönüştürmek; eleştiri aşamasından önce iki iddiayı sabitlemek.",
+    "misdirection": "Her ustanın yalnız kendi işini anlatmasının en iyi denetim olduğunu; rekabetin yalnız incelemeyi bozabileceğini düşünmek.",
+    "strongestObjection": "Bu ham tasarım bütün hataların bulunacağını garantilemez. İki usta da aynı yeri atlayabilir, anlaşabilir veya ikisi de kusurluysa rakibin kusurunu açıklamanın kendisine fayda sağlamadığını düşünebilir. Verilen rekabet yalnız olası teşvik, kusursuz denetim kanıtı değil. Kafe sahibi gösterilen küçük farkı gerçekten ayırt edebilmeli; 'uzman sözünü doğrulayamaz' denirse düzen çöker. Çözüm gündelik çapraz kontrol kadar basit algılanabilir.",
+    "alternativeAnswers": [
+      "Kafe sahibi örnek bölgeleri kendisi seçip ikisini aynı yerde karşılaştırabilir. Bu da hata arar, fakat ustaların rakibin kusurunu bulma bilgisinden aynı ölçüde yararlanmaz.",
+      "Ustalara taslakları teslimden önce karşılıklı gösterip düzeltme izni vermek daha iyi son ürün sağlayabilir; fakat ilk iddiaların hangilerinin hatalı olduğunu göstermek yerine ortak düzeltme çalışmasına dönüşür.",
+      "Bir üçüncü uzmana bütün denetimi yaptırmak mümkündür ama soruda böyle bir kişi veya imkân verilmemiştir; referans plan buna ihtiyaç duymaz."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için, iki rakibin iddialarını önce sabitleyip sonra karşılıklı itirazları küçük doğrulanabilir noktalara indirme modeli kuruldu. Hazır olay veya yayımlanmış bir bilmeceye dayanılarak yazılmadı. Genel karşı inceleme ve taahhüt düşüncesi yeni icat olarak sunulmuyor.",
+    "originality": "Kendi kısa olay ve süreç taslağı; yeni doğrulama teoremi veya dünya çapında benzersizlik iddiası yok.",
+    "difficulty": 2,
+    "quality": 2,
+    "selfVerdict": "HAM TAM TASLAK: Yararlı süreç fikri olabilir, fakat güçlü gizem ve tam teşvik yapısı olduğu iddia edilmiyor. Özellikle iki tarafın da kusurlu olduğu dal bağımsız eleştiride sınanmalı.",
+    "estimatedReadSeconds": 45,
+    "benzerlerindenFarki": "C05 bir bilinen cevabı kontrol olarak kullanır; Q05'te kafe sahibi hiçbir tam taslağın doğruluğunu bilmez, yalnız gösterilen yerel farkı denetleyebilir. Q01/Q02 aynı kişinin iki cevabının bağdaşmasını sınar; burada iki rakip ayrı iddialarını dondurduktan sonra birbirlerine karşı örnek arar.",
+    "archiveOverlap": "Bu ham evrede yeniden web veya arşiv taraması yapılmadı. Genel karşı inceleme önceki denetim süreçlerine akraba; aynı iki taslak–önce teslim–sonra yerel itiraz sahnesinin kaydı görülmedi, kesin tekrar garantisi verilmiyor."
+  }
+]

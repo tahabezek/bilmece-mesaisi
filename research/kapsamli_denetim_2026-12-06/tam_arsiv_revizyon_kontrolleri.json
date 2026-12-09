@@ -1,0 +1,46 @@
+[
+  {
+    "id": "B-012",
+    "sourceAuditId": "B-012",
+    "contentHash": "b8ca67af7b3b78e6377b41943cbf346c8cba5e48d06f2f6373cec0c27a3634a1",
+    "decision": "kabul",
+    "reasoning": "Yalnız su eksilmesi artık soru koşulu; başlangıçtaki yüzde 1 kuru madde yani 1 kgkorunur. Son su oranı yüzde 98 olunca kuru kısmın oranı yüzde 2 dir.0,02 M=1 denklemindenM=50 kgtekleşir. Önceki değişken kuru madde karşımodeli yeni açık koşulu ihlal eder; gizli ek kayıp varsaymaya gerek kalmıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başta 99 kg su+1 kg kuru; sonda 49 kg su+1 kg kuru=50 kg ve su oranı 49/50=%98.",
+      "Yüzdebir su gitti yanlış yan repliği kaldırılmış; oran değişimi ile kaybedilen 50 kgkütle karıştırılmıyor."
+    ]
+  },
+  {
+    "id": "B-060",
+    "sourceAuditId": "B-060",
+    "contentHash": "502b2cb95e0ea100f840ca97e4667106b56eb91b03dd07663a4758c0e007595e",
+    "decision": "kabul",
+    "reasoning": "Tek soru artık gizli sayının 0 veya 1 olduğu aralığını da bildiriyor. Hikmet aralığı bilir ama seçimi bilmez: kendi sayısı 1 ise toplam 1/2 olup hayır,3 ise 3/4 olup evet,2 ise 2/3 olup bilmiyorum cevabı gerekir. Üç çıktı üç sayıyla birebir eşleşir. Önceki aralığı bilmeme karşımodeli kapanmış; ikinci soru veya gizli geçmiş eklenmemiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "(Hikmet,gizli)=(1,0),(1,1)→hayır; (3,0),(3,1)→evet.",
+      "Hikmet 2 tuttuğunda kendi bilgisiyle uyumlu gizli 0 ve 1 toplamı eşiğin iki tarafında bırakır; bilmiyorum dalı gerçekten var.",
+      "Aralık açıklaması tek soru cümlesinin içindedir; gizli seçim değeri açıklanmaz."
+    ]
+  },
+  {
+    "id": "B-067",
+    "sourceAuditId": "B-067",
+    "contentHash": "65048911edc2433dfe303a5837900eec309d565526012c920c7be24259dfb623",
+    "decision": "kabul",
+    "reasoning": "En geç gelen kişinin geliş anında diğerlerinin hepsi içeride olmalıdır. Daha önce ayrılan biri geri dönmediği için son gelenle hiç karşılaşamazdı; bu bütün çiftlerin karşılaşması koşuluna aykırıdır. Tek ziyaretler kesintisiz aralıklar olduğundan kanıt tamdır. Yanlış olabilen hemen önce alternatifi kaldırılmış; tek-an ortaklık durumunda da önerilen son-geliş anı geçerlidir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Her ziyaret aralığı[a_i,b_i]için ikili kesişim max(a_i)≤min(b_i)verir; seçilen an en geç giriş anıdır.",
+      "Önceki 09–10,10–11 ve diğerleri 09.30–10.30 sınır örneğinde ortak an 10.00 dır; yeni cevap bunu doğru kapsar.",
+      "Ortaklığın pozitif süreli olması veya aynı anda gelme gibi yeni kural eklenmemiş."
+    ]
+  }
+]

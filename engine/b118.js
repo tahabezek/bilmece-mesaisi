@@ -2,7 +2,8 @@
 // Logline: Ayşe kızı Nehir'e altı ay önce gitar aldı, ders parasını da veriyor. Nehir her akşam odasına kapanıp bir saat
 // çalışıyor; kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sever, gülümseyerek
 // sorar: "Bu sesler telefondan mı geliyor?" Ayşe nereden anladı? (Cevap arşivde kalır, kesilir.)
-// Anlatıcı: Hikmet Bey'in sesi (ekranda yok, balon kuyruksuz). Konuşanlar yalnız Nehir (e1) ve Ayşe (a1).
+// Anlatıcı: Hikmet Bey'in sesi (ekranda yok, balon kuyruksuz). Konuşan yalnız Ayşe (e1, a1). Nehir çocuk, seslendirilmez
+// (6 Ara, YAYIN_KURALLARI §4): açılışta annesi "Hadi kızım, saat sekiz oldu!" der, Nehir başını sallayıp odasına koşar.
 // GÖSTERME: parmak uçlarına yakın plan yok (el tutma orta planda, avuç/bilek düzeyinde; Ayşe'nin eli Nehir'in elinin
 // üstünü örter). Gitar temiz ve tam telli; odada değil, yalnız Nehir'in elinde ya da hediye olarak görünür. Odanın içi
 // pratik sırasında hiç görünmez (kapı kapalı). Gitar sesi (engine/b118_gitar.mjs) normal bir gitar; ses kalitesi oynanmaz.
@@ -251,7 +252,7 @@ export function build(ep, tl) {
   }
   const tm = {
     cd, cd0, sayac: cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05, cevap: T('d3>') + 0.15,
-    e1: T('e1'), e1s: T('e1>'),
+    e1: T('e1'), kizim: T('e1:1'), sekiz: T('e1:3'), e1s: T('e1>'),
     h1: T('h1'), tam: T('h1:5'), h1s: T('h1>'),
     h2: T('h2'), ayse2: T('h2:3'), h2s: T('h2>'),
     h3: T('h3'), parasi: T('h3:3'), h3s: T('h3>'),
@@ -300,7 +301,7 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom/.test(w)) console.error('sahne uyarısı: ' + w);
-  const KIM = { e1: NE, a1: AY };
+  const KIM = { e1: AY, a1: AY };
   const tlS = { ...tl, lines: tl.lines.map(l => KIM[l.id] ? { ...l, who: KIM[l.id] } : l) };
   return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tlS };
 }
@@ -399,10 +400,12 @@ function korSahne(K, t, S, B, isik) {
   let np, nO = { heads }, g = null;
   if (t < tm.gir) {
     np = ayakta(NE, X.nehirKapi, { expr: IF.nese });
-    const kalk = ease.enter(seg(t, 0.3, 0.4)) * (1 - ease.state(seg(t, tm.gir - 0.3, 0.3)));
+    // annesinin "Hadi kızım"ına gitarı kaldırarak karşılık verir, "saat sekiz"de başını sallar (ağzı kapalı)
+    const kalk = ease.enter(seg(t, tm.kizim, 0.4)) * (1 - ease.state(seg(t, tm.gir - 0.3, 0.3)));
     const el = [X.nehirKapi + 92, 1500 - 2 - (GIT.alt - GIT.sap) * GIT.k - 26 * kalk];
     nO.R = [el, 1, 'B']; g = { p: el, rot: 0.04 - 0.05 * kalk };
     np.head.look = t < 0.3 ? [0.3, 0] : bak(NE, np, H.eklem(AY, ap, 'head'));
+    H.onayla(np, t, tm.sekiz + 0.05, 1, 0.36);
     ap.head.look = bak(AY, ap, H.eklem(NE, np, 'head'));
   } else {
     np = H.yuru(NE, t, { t0: tm.gir, x0: X.nehirKapi, x1: X.kapiIci, t1: tm.gir + 0.36, s: SC[NE] });

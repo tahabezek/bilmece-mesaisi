@@ -1,0 +1,70 @@
+[
+  {
+    "id": "P01",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Revizyon önceki pratik belirsizliği gideriyor: duvardaki yerler kitaplık geçici konumdayken işaretleniyor; kitaplık dışarı alındıktan sonra deliniyor. Böylece arkaya matkap veya el uzatma varsayımı gerekmiyor. Delme boyadan önce, kalıcı montaj boyadan sonra yapıldığı için iki koşul birlikte korunuyor.",
+    "objections": [
+      "Çözüm hâlâ kolay/orta düzeyde bir iş sırası farkına dayanıyor. Revizyonun mantığı temizlemesi yüksek zorluk veya yüksek yaratıcılık kanıtı değil.",
+      "Kitaplığın nişe ilk oturtulmasının geri alınabilir olduğu olağan kabulü korunuyor. Yerinde büyütülen, yapıştırılan veya çıkarılması engellenen bir ünite bu sorunun modeli değil; öyle yeni bir koşul eklenmemeli.",
+      "Şablon hazırlama veya boyadan sonra rötuş gibi başka pratik işler akla gelebilir. Kullanıcı tek çözüm şartı istemediği için bunlar kusur değil; referans yöntem verilen gerçek yerde işaretleme ve son boyadan önce delme şartlarını doğrudan karşılıyor."
+    ],
+    "proposedFix": "Yeni zorunlu mantık düzeltmesi görmedim. Güncel soru ve eylem sırasını koruyun; özel bağlantı tekniği eklemeyin. Panelde kendi kurgu/kaynak aktarımı değil ve kolay–orta işlem sırası etiketi uygun.",
+    "duplicateNote": "İlk denetimdeki fark değişmedi: B07'nin iki eski kontrole dayanan çakışması, C04/065'in ardışık nesne/bilgi devri ve Y08'in önceden çapraz kolları aynı somut çözüm değil. P01 bir bütün işin geri alınabilir konumlandırma ile kalıcı uygulamasını ayırıyor.",
+    "needsVisual": false,
+    "sourceCheck": "Kaynaklı gerçek olay iddiası eklenmemiş; sourceUrls=[] ve dünya çapında ilk olmadığı sınırı açık. Fiziksel marangozluk deneyi yapılmış gibi sunulmadı.",
+    "reviewType": "Çözümü açık bağımsız yeniden mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json"
+  },
+  {
+    "id": "T01",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Yeni model ilk iki-tersleme taslağından anlamlı biçimde daha güçlü. Ece artık doğrusal sıralamayı baştan bilmez; gizli blok kesimi başlangıç noktasını saklar. İlk açılanın kimliği geldikten sonra korunmuş dairesel komşulukları kullanarak tüm konumları eşleyebilir. Ana soru ve örnek doğru; metnin yön anlatımı ve eski stateModel alanı düzeltilmeli.",
+    "objections": [
+      "Cevapta 'son yığın ilk geliş sırasının bilinmeyen bir yerden başlamış hali' denirken yön açık değil. Dipten tepeye okunduğunda geliş sırasının bir döndürmesi elde edilir; üstten açılışta geliş sırasının ters yönü izlenir. B ile başlayan B,A,F,E,D,C örneği doğru, fakat sözel kural da bunu söylemeli.",
+      "stateModel alanı önceki taslaktan kalmış: 'dört kitap' diyor ve iki aktarım sonunda başlangıç sırasının aynen geri geldiğini, en son bırakılanın üstte olduğunu iddia ediyor. Gizli kesimden sonra bunlar genel olarak yanlış. Bu yardımcı model güncel soru/cevapla tutarlı hale getirilmeli.",
+      "Tek kimlik açıklamasının çapa olması için hangi arkadaş olduğunun ayırt edilmiş olması gerekir. Soru gerçek adı okuyor; aynı adı taşıyan kişiler olasılığını bir kural listesiyle uzatmak yerine 'verenin kimliği anlaşılınca' demek yeterli olur.",
+      "Üç kutu, iki tek-tek aktarım ve aradaki blok kesimini yalnız sözle izlemek dikkat ister. Zorluk bir ölçüde işlem tarifini takip etmekten geliyor; 'her şey karıştı' izlenimi yaratan görsel gerçekte başka paket takası göstermemeli.",
+      "Bu, genel dairesel sıra ilkesini aşan yeni bir matematik mekanizması değil. Yaratıcı katkı belirsiz ara işlem ile sonradan gelen kimliği aynı küçük öyküde iki aşamalı bilgiye dönüştürmesi."
+    ],
+    "proposedFix": "Cevapta açık yön kullanın: 'Son yığının dipten tepeye sırası ilk geliş sırasının bir yerden başlayarak dolaşılmış halidir. Üstten açarken ilk okunan kişiden geliş sırasının ters yönünde ilerler.' stateModel'i altı kitap, iki tersleme arasındaki sayısı bilinmeyen sıra-koruyan üst blok kesimi ve tek kimlikten eşleme olarak tamamen güncelleyin. İlk kimliğin gerçekten ayırt edildiğini kısa ifadeyle netleştirin. Mantık için başka gizli nesne veya bilgi gerekmiyor.",
+    "duplicateNote": "Y14'te dairesel düzenin döndürmeyle bozulmaması zaten temel ilkeydi. T01 revizyonu aynı ilkeyi kullanıyor; bu yakınlık açık kalmalı. Fakat Y14'te hedef verilen dairesel sırayı değiştirememe çıkarımıydı. Burada araya giren gizli kesim doğrusal sıralamayı gerçekten belirsiz bırakıyor ve ancak sonradan gelen tek kimlik onu çözüyor. Dolayısıyla yalnız isim/nesne değiştirme değil, bilinen ve sonradan öğrenilen bilgi düzeni farklı. Genel ilke ortaklığı bu modeli otomatik eleme nedeni sayılmadı.",
+    "needsVisual": true,
+    "verification": {
+      "method": "Bağımsız işlem modeli kontrolü: kitaplar dipten tepeye dizilerle tutuldu; aktarım tek tek tepeden alıp hedef tepesine eklenerek uygulandı. Her olası üst blok kesimi ardından ikinci aktarım yapıldı; her çapa için üstten devam geliş sırasının ters yönüyle karşılaştırıldı.",
+      "bookCounts": "2–12",
+      "anchorCases": 726,
+      "checkedPositions": 6732,
+      "errorCount": 0,
+      "scope": "İzinli kesimler ve çapa ilişkileri doğrulandı. Etiket değişimi sonucu etkilemediğinden tekil başlangıç isimleri kullanıldı. Gerçek insan zorluğu, fiziksel video deneyi veya dünya çapında özgünlük testi değildir."
+    },
+    "sourceCheck": "sourceUrls=[] ve bu turdaki ortak model geliştirmesi notu yerinde. Hazır bir tarihsel olay iddiası eklenmemiş.",
+    "reviewType": "Çözümü açık bağımsız mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json"
+  },
+  {
+    "id": "T03",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Son metindeki koşullar referans çözümü destekliyor. İki çocuk kendi şemsiyelerini taşırken birbirinin paltosunu giyerse girişteki palto–şemsiye çiftleri çıkışta doğru palto sahiplerine taşınır ve şemsiyeler çapraz gider. Görevliler kimseyi yanlış tanımadan kurallarını doğru uygulayabilir. Orta ya da kolay–orta kendi kurgu olarak tutulmasını uygun buluyorum; yüksek zorluk iddiası gerekmez.",
+    "objections": [
+      "Çözümde gereken tek verilmemiş geçmiş eylem karşılıklı palto giymedir. Bu sıradan bir mümkün eylem, yeni meslek/araç/özel anlaşma gerektirmiyor. Buna rağmen önceki sürümdeki hazır ödünç ipucunun çıkarılması yerinde; o bilgi verilirse çıkarımın önemli kısmı hazır olur.",
+      "Kurallar hayli açık anlatıldığı için dikkatli okuyucu iki görevlinin farklı ölçüt kullandığını hızlı görebilir. Zorluk 3/5 makul üst sınır; bunu çok zor veya büyük stratejik plan diye sunmak doğru olmaz.",
+      "alternativeAnswers alanındaki askılara müdahale ve yanlış ad etiketi, güncel koşullara uyan alternatifler değil; metin bunları zaten açıkça dışlıyor. Alan gerçekten geçerli başka çözümler gösterecekse bunlar orada durmamalı; alternatif olmadığı için boş dizi kullanmak daha temiz.",
+      "Birbirinin paltosunu giymeleri bilerek kurdukları bir plan olmak zorunda değil. Yanlışlıkla veya önceden ödünç alma sonucunda da aynı son durum oluşur. Cevap, çocukların kasıtlı biçimde görevliyi aldattığını eklememeli; güncel cevap bunu gerektirmiyor."
+    ],
+    "proposedFix": "Ana soru ve cevap için zorunlu mantık düzeltmesi görmedim. alternativeAnswers'daki kurallara aykırı iki yolu 'dışlanan açıklamalar' notuna taşıyın veya diziyi boş bırakın. 'HAM TASLAK' status alanı öneri grubuna alınırken değiştirilecekse bunun yalnız editoryal durum olduğunu belirtin; kaynak araması veya kör çözüm testi yapılmış gibi sunmayın.",
+    "duplicateNote": "H19'da iki hırsız birbirinin görünümüne girer; polis görüntüdeki kişiyi yanlış tanır, suç–kişi eşlemesi ters olurken yakalanan fail kümesi doğru kalır. T03'te yüz/kimlik taklidi ve yanlış tanıma yok: giriş görevlisi giyene, çıkış görevlisi gerçek sahibe göre doğru işlem yapar; çapraz sonuç ikinci eşya olan şemsiyede ortaya çıkar. Karşılıklı başkasının eşyası/görünümü çekirdeği akraba, fakat aynı somut çözümün yalnız adları değişmiş hali saymıyorum. İki yerel doğru ilişkiyi birleştirme bu modelin ayrı çıkarımıdır.",
+    "needsVisual": false,
+    "sourceCheck": "sourceUrls=[] ve bu turdaki kendi olay modeli notu uygun. Dünya çapında ilk olduğu veya önce benzerinin hiç sorulmadığı iddia edilmiyor.",
+    "reviewType": "Çözümü açık bağımsız yeniden mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json"
+  }
+]

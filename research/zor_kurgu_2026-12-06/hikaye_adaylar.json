@@ -1,0 +1,69 @@
+[
+  {
+    "id": "H01",
+    "title": "Bora'nın görmediği anahtarlar",
+    "status": "HAM TAM TASLAK",
+    "question": "Ada, Bora ve Cem'in ayırt edilebilir birer anahtarı, kapakları aynı görünen X, Y, Z kutularına karışık konuyor; her kutuda tek anahtar var. Üçü de bütün anahtarları tanıyor, fakat başlangıçta kimse dağılımı bilmiyor. Anahtarlar yerlerinden oynatılmayacak. Ada yalnız X'i açıp içine, kimseye göstermeden bakıyor: 'Benimki burada değil. Diğer iki kutudan hangisinde olduğunu da henüz bilmiyorum' diyor. Bora bu sözleri duyduktan sonra yalnız Y'ye, yine gizlice bakıyor: 'Benimki de baktığım kutuda değil. Ama şimdi üçünün de yerini kesin biliyorum' diyor. İkisi de doğru söylüyor ve yalnız anlatılanları biliyor. Bora Y'de hangi anahtarı görmüş olmalı; Ada'nın anahtarı nerede?",
+    "answer": "Bora Y'de Cem'in anahtarını görmüş olmalı; Ada'nınki Z'de, Bora'nınki X'tedir. Bora Y'de Ada'nınkini görseydi, kendi anahtarı X veya Z'de kalır; Ada'nın 'X'te benimki yok' sözü bu ikisini ayıramazdı. O zaman üçünün yerini bilemezdi. Y'deki anahtar Bora'nın da değil. Demek ki Y Cem'indir. Geriye Ada ile Bora kalır; Ada'nınki X'te olmadığı için Z'dedir, Bora'nınki de X'te.",
+    "reasoning": "İlk çıkarım bir nesnenin kimliğinden değil, Bora'nın bilgisinin yeterli olabilmesi koşulundan geliyor: Y'de Ada'nın anahtarı olsaydı Bora iki olasılık arasında kalırdı. Bora bu kararsızlığı yaşamadığını doğru söylüyor. Böylece Y'de Cem'in anahtarı olduğu bulunur. İkinci çıkarım Ada'nın daha önce verdiği bağımsız olumsuz bilgiyle kalan ikisini yerleştirir. Hiç kimse gizlice ikinci kutuya bakmıyor; Bora Ada'nın gördüğü anahtarın hangisi olduğunu doğrudan öğrenmiyor.",
+    "mechanism": "Bir kişinin gördüğü şeyi, o şeyin kendisine sağlamış olması gereken kesin bilgiden geriye doğru çıkarmak; ardından başka bir kişinin olumsuz bilgisini kullanmak.",
+    "misdirection": "Bora yalnız Y'ye baktığı için öteki iki kutuyu mutlaka bilemeyeceğini veya tam tersine Ada'nın anahtarını görmüş olmasının ona bütün bilgiyi sağlayacağını düşünmek.",
+    "strongestObjection": "Bilgi mantığı ve 'biliyorum/bilmiyorum' aileleri önceki havuzda da var. Bu yeni bir epistemik ilke değil; farklı kutulara yapılan iki özel bakışın ve biri kendi anahtarını görmediği halde kesin bilmenin birlikte kullanıldığı somut model bu tur için kuruldu. Kısa bir olasılık ayırımıyla çözülebileceği için gerçek zorluğu bağımsız çözüm denemesi belirlemeli. Kimsenin başlangıçta fazladan bilgisi olmaması ve Bora'nın Ada'yı duyması zorunlu; ikisi soruda açık.",
+    "alternativeAnswers": [
+      "Bora kendi anahtarını Y'de görmüş olsaydı Ada'nın olumsuz bilgisi kalanları ayırırdı; fakat 'Benimki de baktığım kutuda değil' cümlesi bu geçerli fakat farklı dünyayı açıkça dışlıyor.",
+      "Y'de Ada'nın anahtarı bulunduğu ve Bora'nın kendi anahtarını başka bir yoldan bildiği senaryolar kurulabilir; sorunun yalnız anlatılanları bilme koşulu bunları dışlıyor.",
+      "Bir anahtarın iki kutuda bulunması veya iki anahtarın aynı kutuda olması çözümü bozar; her kutuda tek anahtar ve üç farklı anahtar koşulu bunları dışlıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Önce üç nesnenin kutulara yerleşebildiği küçük olay modeli kuruldu. Ardından birinci özel bakışın olumsuz bilgisinin ikinci kişinin farklı kutudaki bakışına nasıl yardımcı olabileceği sınandı; soru bu modelden yazıldı. Hazır bir öykü, tarihsel olay veya bilmece kaynağı aranmadı. Dünya çapında aynı modelin daha önce kurulmadığı iddia edilmiyor.",
+    "originality": "Bu çalışma için olay modeli ve kurgu. Genel bilgi mantığı ailesi bilinen bir aile; yeni teorem iddiası yok.",
+    "difficulty": 4,
+    "quality": 3,
+    "selfVerdict": "HAM TAM MODEL: İki ardışık çıkarım var ve kapalı koşullarla doğrulanabilir. Şimdilik güçlü yayın adayı olduğu iddia edilmiyor; başka kol cevap dosyasını açmadan çözmeyi denemeli.",
+    "estimatedReadSeconds": 48,
+    "benzerlerindenFarki": "Esnaf lokantası ve Saklanan doğum günü gibi örneklerde iki kişi aynı gizli cevabın farklı bileşenlerini baştan duymuştu. Burada üç somut nesnenin sabit dağılımında, birbirinden farklı kutulara yapılan iki özel bakış var; ikinci kişi kendi anahtarını bulmadan bütün yerleri biliyor. S15 gizli ortak bilgiyi açık konuşmayla kuruyordu; burada gizlilik korunmaya çalışılmıyor, bir bilgi iddiasının hangi gözlemle mümkün olduğu çıkarılıyor. Yine de genel biliyorum/bilmiyorum yakınlığı nedeniyle yenilik puanı bağımsız denetimde sert tutulmalı.",
+    "archiveOverlap": "Önceki mekanizma haritası üzerinden epistemik aile akrabalığı kaydedildi. Bu turda hazır klasik soru arayıp isimlerini değiştirme yapılmadı; belirli üç kutu/iki özel bakış modeli ayrı kuruldu.",
+    "stateModel": {
+      "objects": ["Ada anahtarı", "Bora anahtarı", "Cem anahtarı"],
+      "locations": ["X", "Y", "Z"],
+      "initial": "Her dağılım mümkün kabul edilir; hiç kimse ilk anda tek bir anahtarın yerini bilemez.",
+      "adaObservation": "X'teki anahtarı özel görür; X'te Ada'nın anahtarı yoktur ve Y/Z arasında kendi anahtarı için belirsizlik sürer.",
+      "boraObservation": "Ada'nın açık sözünü duyduktan sonra Y'dekini özel görür. Y Bora'nın anahtarı değildir; bu bilgi ve duyduğu söz bütün yerleri belirlemeye yeter.",
+      "candidateWorld": {"X": "Bora", "Y": "Cem", "Z": "Ada"},
+      "claim": "Bu açık sözler ve belirtilen özel bilgiyle uyumlu tek dağılım X=Bora, Y=Cem, Z=Ada olur."
+    }
+  },
+  {
+    "id": "H02",
+    "title": "Kesedeki sayı",
+    "status": "HAM TAM TASLAK",
+    "question": "Bir sergide sanatçının imzalı mavi cam bilyesi, sıradan süs bilyeleriyle dışarıdan aynı görünüyor; ayırt etmek için küçük imzasına yakından bakmak gerekiyor. Bir ziyaretçi gösteri için bir kese sıradan mavi bilye getiriyor. Girişte hepsi sayılıyor. Kamera, adamın daha sonra kendi kesesinden bir bilye alıp kapalı avucunda tuttuğunu gösteriyor. Gösteri sırasında kese devriliyor, sergi sehpası da sarsılıyor; bilyeler halının üstünde birbirine karışıyor. Görevli etrafı topluyor: bir bilyeyi sergi yerine, kalanlarını ziyaretçinin kesesine koyuyor. Ardından kesedekileri yeniden sayıyor: girişteki sayı tam. Ziyaretçinin avucu artık boş; sergi bilyesine eli hiç değmemiş. Adam ayrıldıktan sonra sergi yerine konan bilyenin imzasız olduğu anlaşılıyor. Başka bilye eklenip atılmadıysa bu nasıl olmuş olabilir? Avucundaki bilye neden yalnız gösterinin bir parçası olmayabilir?",
+    "answer": "Adamın baştan avucunda tuttuğu sıradan bilye sergi yerine konmuş; gerçek sergi bilyesi de yerden toplananlarla birlikte keseye girmiş olabilir. Keseden önceden bir sıradan bilye ayırması tam da buna yer açar: kesenin yere dökülen kısmı başlangıçtakinden bir eksiktir. Gerçek bilye o gruba eklenince kesedeki eski sayı geri gelir. Görevli sayıyı doğru kontrol etmiştir, ama aynı parçaların geri döndüğünü kontrol etmemiştir. Ziyaretçi gerçek bilyeye hiç dokunmadan, sıradan bilyeyi sergininkiymiş gibi geri verilmek üzere uzatmış olabilir.",
+    "reasoning": "İlk çıkarım, sergi yerine sonradan sıradan bir bilye konduğudur; imzanın yokluğu bunu açıklar. İkinci çıkarım, kesenin sayısı değişmediği hâlde gerçek bilyeyi alabilmesi için bir sıradan bilyenin keseden ayrılmış olmasıdır. Kamera bunu sergi karışmadan önce gösterir: avuçtaki nesne başlangıçtan beri sıradan bilyedir, kurtarılmış sergi bilyesi olamaz. Bu nesne sergiye dönünce gerçek bilye kesedeki açığı doldurur. Dökülme hem gerçek bilyeyi sıradanların arasına karıştırır hem görevliye hepsini toparlamak için doğal bir iş çıkarır.",
+    "mechanism": "Sayı denetimini bir nesneyi diğerinin yerine koyarak aşmak; önceden ayrı tutulan sıradan nesneyi sonradan kurtarılmış asıl nesne gibi sunup taşımayı başka kişiye yaptırmak.",
+    "misdirection": "Bir şey çalındıysa kesedeki nesne sayısının artması gerektiğini ve çalınanı yanında götüren kişinin ona mutlaka dokunmuş olacağını düşünmek; avuçtaki bilyeyi sonradan kurtarılmış eser sanmak.",
+    "strongestObjection": "HAM MODEL: Sayı ile kimliği ayırma ve bir yedekle değiştirme genel olarak tanıdık fikirler. Çok dikkatli okur avuçta önceden ayrılan bilyeden hemen çözüme ulaşabilir. Ayrıca görevlinin imzayı yeniden incelemeden, kendisine sunulan sıradan bilyeyi geri koyması gerekir; bu bir güvenlik kusuru, her görevlinin kesin yapacağı davranış değildir. Metin olmuş bir karışıklığın mümkün açıklamasını soruyor, kusursuz işleyen bir soygun yöntemi garanti etmiyor. Ziyaretçi ile görevlinin gizli işbirliğini eklemek gerekmiyor; eklenirse gereksiz bir alternatif olur.",
+    "alternativeAnswers": [
+      "Görevli avuçtaki sıradan bilyeyi değil yerden aldığı başka sıradan bilyeyi sergi yerine koymuş olabilir. Bu durumda da gerçek bilye keseye gider ve avuçtaki sıradan bilye keseye geri konarak sayı tutabilir. Böyle bir olay avuçtaki ön ayırmanın kasıtlı hile olduğunu zorunlu kılmaz; bu yüzden referans cevap mümkün plan olarak veriliyor.",
+      "Gerçek sergi bilyesi başka bir yerde bırakılmışsa, kesedeki sayının aynı kalması başka bir yer değiştirmeyle açıklanabilir. Soru başka bilye eklenip atılmasını dışlıyor; gerçek bilyenin nerede kaldığını tek başına sayım değil, bütün toparlama düzeni belirler.",
+      "Başlangıçtaki sayım yanlış olsaydı nesne değişmeden de sayı tutmuş görünebilirdi. Soru iki sayımın da gerçekten aynı sonucu verdiği ve başka bilye eklenip atılmadığı kapalı olay modelini kullanıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Önce şu küçük olay modeli kuruldu: N nesneden biri önceden ayrılır; yere dökülen N−1 nesneye bir asıl nesne karışır; ayrılmış sıradan nesne asıl konuma dönerken N nesnelik grup dışarı çıkar. Sonra fiziksel işlevler, aynı görünüşlü sergi bilyesi ve toparlama sahnesine dönüştürüldü. Kaynak öyküsü aranmadı veya bir tarihsel olay uyarlanmadı. N gösterimi yalnız üretici modelidir; sorunun çözümü sayı hesaplaması istemiyor. Dünya çapında aynı planın daha önce kurulmadığı iddia edilmiyor.",
+    "originality": "Bu çalışma için olay modeli ve kurgu. Nesne değiştirip sayıyı koruma ve başkasının toparlama eyleminden yararlanma genel aileleri yeni icat sayılmıyor.",
+    "difficulty": 4,
+    "quality": 3,
+    "selfVerdict": "HAM TAM MODEL: Ön ayırmanın işlevi ile dokunmadan taşımanın nasıl gerçekleştiği iki ayrı adımda açıklanıyor. Yeni büyük buluş veya kesin suç planı iddiası yok; bağımsız çözüm denemesi ipucu dozunu ve özgünlük hissini belirlemeli.",
+    "estimatedReadSeconds": 59,
+    "benzerlerindenFarki": "T02'de eski boş kutu denetimi yeni içeriği doğrulamıyordu; burada çıkıştaki sayı da yeniden ve doğru kontrol ediliyor, fakat iki nesnenin yer değiştirmesi sayıdan görünmüyor. C04'te bir resmî boş yaprak çok kişilik teslim zincirini başlatıyordu; burada tek olayda bir asıl ve bir sıradan nesne çaprazlanıyor, meşru yaprak üretme zinciri yok. H19'da insanlar birbirinin kılığına giriyordu; burada insan kimliği değişmiyor. Yine de nesne kimliği/sayısı ailesinin arşivde kalabalık olması nedeniyle yakınlık puanı sert tutulmalı.",
+    "archiveOverlap": "Önceki mekanizma haritası üzerinden sayı ile tekil nesneyi ayırma ve doğru kontrolün kapsamı akrabalığı kaydedildi. Bu turda hazır sergi/soygun öyküsü aranmadı; belirli avuçta ayırma → karışma → görevlinin geri yerleştirmesi modeli kendi başına kuruldu.",
+    "stateModel": {
+      "initial": "Kesede sıradan nesneler var; tek asıl bilye sergi yerinde. Giriş sayısı doğru.",
+      "preparation": "Ziyaretçi kesedeki sıradanlardan birini avucunda ayrı tutar.",
+      "mixing": "Kesenin geri kalan sıradanları ve sergi bilyesi aynı yerde karışır.",
+      "candidateTransfer": "Avuçta ayrı tutulan sıradan sergi yerine konur; karışmış grubun tamamı keseye döner.",
+      "final": "Kesenin toplam sayısı ilk sayıya eşit; sergi yerine sıradan nesne, keseye ise asıl bilye geçmiştir. Ziyaretçi asıl bilyeye doğrudan dokunmaz.",
+      "claimScope": "Bu akış mümkün ve sayıyla uyumlu; görevlinin her izinli davranışında zorunlu sonuç veya ziyaretçinin kasıtlı suçluluğunun tek açıklaması iddia edilmez."
+    }
+  }
+]

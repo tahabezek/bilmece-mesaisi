@@ -1,0 +1,54 @@
+{
+  "questionAndAnswerChanged": false,
+  "metadataOnlyChanges": [
+    {
+      "id": "B-108",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-110",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-111",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-112",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-118",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-119",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-121",
+      "keys": [
+        "hashtags"
+      ]
+    },
+    {
+      "id": "B-124",
+      "keys": [
+        "hashtags"
+      ]
+    }
+  ],
+  "notes": "Sekiz bölümde eşzamanlı hashtag değişiklikleri görüldü; denetlenen soru/cevaplar aynı. Güncel dosyaların üzerine yazılmadı."
+}

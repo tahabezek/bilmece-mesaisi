@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "176",
+    "ad": "Ödüllü kuşlar",
+    "soru": "Bir okul etkinliğinde çocuklar, tek yüzü kullanılmış kâğıtların boş yüzü dışarıda kalacak şekilde kuşlar katlıyor. Farklı sınıflardan gelen kuşlar birlikte sergileniyor. Öğretmen dışarıdan görünen yüzlerini fotoğraflıyor, çocukları ödüllendiriyor. Sonra bir veli kuşlardan birinin kanadını açıp öğretmene gösteriyor. Öğretmen, çocuklardan izin aldıktan sonra yalnız bazı kuşları, kâğıtları okunamayacak biçimde parçalıyor. Öteki kuşlara, ödüllere ve çektiği fotoğraflara dokunmuyor. Beğendiği işlerin bir kısmını neden yok etmiş olabilir?",
+    "cevap": "Bazı kuşlarda kullanılan kâğıtların içe katlanan yüzlerinde öğrencilerin notları, veli telefonları veya benzeri özel bilgiler vardır. Veli kanadı açınca öğretmen sorunu fark eder. Yok edilen kuşları belirleyen şey katlama başarısı değil, kâğıtlarının taşıdığı bilgidir. Çocukların emeğini ödüllendirmiş olması bu bilgileri koruma ihtiyacını ortadan kaldırmaz. Dış yüzleri gösteren fotoğraflarda içteki yazılar görünmediği için fotoğraflar aynı bilgiyi açığa çıkarmaz; bu nedenle onları silmesi gerekmez.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Etkinliğin amacı kullanılmış kâğıtları yeniden değerlendirmektir. Kullanılmış yüzler katların içinde, boş yüzler dışarıda kalır. Farklı sınıfların işleri aynı sergide bulunduğundan kuşlar aynı görünse de bütün kâğıtların aynı kaynaktan geldiği söylenemez.",
+        "Öğretmen kuşları henüz açıp içlerini incelemeden, görünen katlama işlerini değerlendirir ve çocukları ödüllendirir. Çekilen fotoğraflarda yalnız dışarıdan görülebilen yüzler vardır; içte kalan yazılar fotoğraflarda seçilemez. Bu, kuşun içini gösteren başka görüntülerin bulunmadığını veya dünyadaki bütün kayıtların güvenli olduğunu iddia etmez.",
+        "Veli bir kanadı açıp iç yüzü öğretmene gösterir. İzleyiciye yazının içeriği henüz açıklanmaz. Öğretmen kâğıtları kontrol eder, yalnız bir bölümünün yeniden sergilenmesini sakıncalı bulur ve çocukların iznini alarak onları okunamayacak hâle getirir. Diğer kuşlar ve daha önce verilen ödüller kalır. Çocukların yeniden kuş yapmasına engel olan bir durum anlatılmaz."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Öğretmenin önce ödüllendirip sonra bazı işleri parçalaması, değerlendirmesinden vazgeçtiği anlamına gelir mi?",
+          "Yanıt": "Hayır. Ödül katlama işine, parçalama kararı kullanılan kâğıttaki bilgiye ilişkin olabilir. Bir nesne bir ölçüte göre başarılı, başka bir ölçüte göre sakıncalı olabilir."
+        },
+        {
+          "Soru": "Yalnız bazı kuşları seçebilmesi için neyi karşılaştırması gerekir?",
+          "Yanıt": "Kuşların iç yüzlerini ve taşıdıkları bilgiyi. Sınıf veya kâğıt kaynağı kontrolü yönlendirebilir; ancak yalnız aynı sınıftan gelmek, bütün kâğıtların hassas bilgi içerdiğini kanıtlamaz."
+        },
+        {
+          "Soru": "Kuşlar yok edilirken fotoğrafların kalması tutarlı mı?",
+          "Yanıt": "Verilen fotoğraflarda içteki yazılar görünmüyorsa tutarlıdır. Kuşun kendisi açılarak okunabilir; dış görünüşünün fotoğrafı aynı erişimi sağlamaz. Başka bir fotoğrafta yazı görünüyorsa onun ayrıca değerlendirilmesi gerekir."
+        }
+      ],
+      "Çözümün adımları": [
+        "Ödül ile sonradan verilen karar arasında yeni bir bilgi geldiği saptanır: veli kapalı duran bir yüzü açmıştır.",
+        "Yeni bilginin kuşun dış görünüşünde değil, katların arasında aranması gerekir. Veli yalnız sonucu beğenmediğini söylememiş; fiziksel olarak başka bir yüzü göstermiştir.",
+        "Kuşların bir kısmının seçilmesi, bütün katlamalarda ortak olan biçimden çok kâğıtların değişen bir özelliğine işaret eder.",
+        "Tek yüzü kullanılmış kâğıtların iç yüzleri bilgi taşıyabilir. Öğrenci notları veya veli telefonları, katlama için uygun görünse bile sergide elden ele dolaşması istenmeyecek örneklerdir.",
+        "Okunamayacak biçimde parçalama, nesneyi cezalandırmak yerine içindeki bilgiye erişimi önleme amacıyla uyumludur. Çocuklardan izin alınması da emeğe ilişkin ayrı bir karar bulunduğunu gösterir.",
+        "Fotoğraflarda bu yazılar görünmediği için aynı amaçla fotoğrafları yok etmek gerekmez. Bu açıklama bütün gözlemleri bağlar; hassas bilginin kesin olarak hangi tür olduğunu tekleştirmez."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "İç yüzlerde not listesi yerine bir öğrencinin özel mektubu, aileye ait bir belge veya kişisel bir sağlık bilgisi bulunabilir.",
+          "Uyan ipuçları": "İç yüzün açılmasıyla sorunun anlaşılması, yalnız bazı kuşların seçilmesi ve dış yüz fotoğraflarının kalması bu açıklamayla da uyumludur.",
+          "Ayrıştırma yolu": "Kâğıdın kaynağını sorumlu kişiyle kontrol etmek yeterlidir; bilmecenin çözümü için özel içeriği izleyiciye okutmak gerekmez.",
+          "Çıkarımın sınırı": "İzlerden yalnız bilgi türünü kesin olarak çıkaramayız. Referans çözüme aynı nedenle uyan gerçek bir alternatif olarak kabul edilmelidir."
+        },
+        {
+          "Açıklama": "Kâğıtların bir kısmı henüz uygulanmamış bir sınavın soru veya cevap taslağı olabilir; öğretmen içeriğin yayılmasını önlemek istiyordur.",
+          "Uyan ipuçları": "Kaynağa göre seçme, açılınca fark etme ve okunamayacak biçimde parçalama açıklanır. Çocukların el işi başarısı değişmez.",
+          "Ayrıştırma yolu": "Kâğıdın hangi çalışma veya basımdan arttığı kontrol edilir. Öğrenci bilgileriyle gelecekte kullanılacak sınav içeriği böyle ayrılabilir.",
+          "Çıkarımın sınırı": "Bu açıklama kişisel veriyle aynı şey değildir; ortak çekirdek, kullanılan yüzün başkalarınca okunmasının istenmemesidir."
+        },
+        {
+          "Açıklama": "İç yüzlerde çocuklar arasında tartışma çıkarabilecek hakaret veya incitici bir yazı bulunabilir.",
+          "Uyan ipuçları": "Yalnız yazıyı taşıyan kâğıtların kaldırılması ve eserlerin ödüllerinin korunması tutarlıdır.",
+          "Ayrıştırma yolu": "İlgili yetişkin kâğıtların içeriğini özel olarak değerlendirir; sınıfta herkese okutarak kontrol etmek aynı zararı yeniden üretir.",
+          "Çıkarımın sınırı": "Bir yazının katın içinde bulunması onu çocuğun yazdığını göstermez. Kullanılmış kâğıdın önceki sahibine ilişkin de ek bilgi gerekir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Öğretmen kuşları parçaladıysa ödül verirken yanılmıştır.",
+          "Düzeltme": "Biçimsel başarı ile kâğıdın taşıdığı bilginin korunması farklı kararlardır."
+        },
+        {
+          "Yanlış çıkarım": "Yalnız bazı kuşlar yok edildiğine göre o çocuklar yanlış bir şey yapmıştır.",
+          "Düzeltme": "Sorun, çocukların fark etmeden aldığı kullanılmış kâğıtlardan kaynaklanabilir."
+        },
+        {
+          "Yanlış çıkarım": "Fotoğraflar kaldıysa hiçbir mahremiyet sorunu yoktur.",
+          "Düzeltme": "Fotoğrafın göstermediği iç yüz kuş açılarak okunabilir."
+        },
+        {
+          "Yanlış çıkarım": "Fotoğraflar kaldığına göre mutlaka yalnız telefon numarası vardı.",
+          "Düzeltme": "Veriler bilgiye erişim sorununu destekler; içeriğin türünü tekleştirmez."
+        },
+        {
+          "Yanlış çıkarım": "Katlanmış olmak bilgiyi zaten güvenli biçimde saklar.",
+          "Düzeltme": "Veli kanadı açabildiğine göre katlama okunmayı zorlaştırmış, erişimi ortadan kaldırmamıştır."
+        }
+      ],
+      "İpucu sırası": [
+        "Öğretmenin kararını değiştiren şey, kuşun dış görünüşünde değildi.",
+        "Veli yeni bir kuş getirmedi; daha önce kapalı duran bir yüzü gösterdi.",
+        "Bütün kuşların biçimini değil, kullanılan kâğıtların geçmişini düşünün.",
+        "Ödüllendirilen şey ile yok edilmek istenen şey aynı özellik olmayabilir.",
+        "Bir kuş açıldığında okunabilen bir içerik, yalnız dış yüzünün fotoğrafında bulunmayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Bir masada farklı katlamalara sahip beyaz dış yüzlü kuşlar; çocukların elleri ve ödül kartları.",
+          "Amaç": "Eserlerin beğenildiğini ve çeşitli kaynaklardan geldiğini kurmak.",
+          "Çözümü erken açıklamamak için": "Kâğıtların iç yüzlerindeki yazılar görünmez; öğrenci adı, not ve telefon kullanılmaz."
+        },
+        {
+          "Aşama": "İlk dönüm",
+          "Görüntü": "Veli bir kanadı hafifçe açar; kamera öğretmenin yüzüne geçer.",
+          "Amaç": "Yeni bilginin kapalı bir yüzle ilişkisini göstermek.",
+          "Çözümü erken açıklamamak için": "İçte yazı bulunduğunu açıkça okutacak yakın plan yapılmaz."
+        },
+        {
+          "Aşama": "Çelişki",
+          "Görüntü": "Çocuklardan izin istendiğini belirten kısa konuşma; bazı kuşlar ayrılırken diğerleri ve ödüller masada kalır.",
+          "Amaç": "Seçimin bütün eserlere uygulanmadığını görünür kılmak.",
+          "Çözümü erken açıklamamak için": "Seçilen kuşlar başarısız veya farklı renkte gösterilerek sahte bir kalite ölçütü oluşturulmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Dış yüzleri gösteren aynı fotoğrafın yanında eksilmiş sergi.",
+          "Amaç": "Fiziksel nesne ile dış görünüş kaydını karşılaştırmak.",
+          "Çözümü erken açıklamamak için": "Sorudan önce çözüm çağrıştıran karartılmış belge veya gizli bilgi simgesi kullanılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Gerçek kişiye ait olmayan, açıkça temsili bir kâğıdın katlanmadan önceki ve sonraki hâli.",
+          "Amaç": "İçeriğin nasıl gizlendiğini ve açılınca erişilebilir olduğunu açıklamak.",
+          "Çözümü erken açıklamamak için": "Örnek bilgiler kurmacadır; çözüm öncesi plana eklenmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta. Tek yüzü kullanılmış kâğıt ayrıntısı erken fark edilirse ana cevap hızla bulunur. Esas ikinci katman, eser ile taşıdığı bilgiyi ve nesne ile fotoğrafını ayırmaktır.",
+        "Güçlü yanı": "Ödül verme ile parçalama görünüşte çatışır; açıklama iki kararın farklı gerekçelerini doğal biçimde birleştirir.",
+        "Kurgu riski": "Öğretmeni sebepsiz yere emeği yok eden biri gibi göstermek hikâyeyi haksızlaştırır. İzin alınması ve yalnız ilgili kâğıtların seçilmesi korunmalıdır.",
+        "Açık kalan olasılıklar": "Bu öncüller hangi özel bilginin bulunduğunu kesinleştirmez. Not listesi, telefon listesi, mektup ve benzeri tutarlı cevaplar kabul edilebilir.",
+        "Yayında korunacak çıkarım sınırı": "Fotoğrafların yalnız görünür dış yüzleri gösterdiği belirtilmeli; bütün dijital kopyaların güvenli olduğu iddia edilmemelidir."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 176,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/ilk_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": []
+  },
+  {
+    "id": "177",
+    "ad": "Kahve halkası",
+    "soru": "Bir sahaf, satış defterindeki bir tutarın sonradan değiştirildiğini düşünüyor. Çalışan, deftere yapıştırılmış küçük notu gösteriyor: Kahve halkasının bir yarısı notta, öbürü defterde ve iki parça tam birleşiyor. Kahveyi, dükkândan ayrılmadan önce sahafın kendisi dökmüş. Çalışan, 'Bu not siz gitmeden önce buradaydı,' diyerek kendini savunuyor. Tutarın yazılı olduğu bölüme ise kahve hiç değmemiş. Halka çalışanın söylediğinin hangi kısmını destekler? Not kâğıdının o sırada orada olması, üzerindeki tutarın da o sırada yazılmış olduğunu gösterir mi?",
+    "cevap": "Halka, doğal açıklamasıyla not kâğıdının kahve dökülürken aynı konumda bulunduğunu destekler. Fakat not o anda boş olabilir; tutar daha sonra yazılmış olabilir. Leke yazıya değmediği için bu izden yazıyla kahvenin sırası da çıkarılamaz. Böylece çalışan kâğıdın konumuna ilişkin güçlü bir açıklama sunmuş, tutarın yazılma zamanını veya doğruluğunu kanıtlamamıştır. Sonradan yazmak da tek başına hile değildir: çalışan gerçek tutarı makbuzdan tamamlamış olabilir.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Bir satışın yanında küçük bir yapışkan not vardır. Dükkân sahibi nottaki tutarı kendi hatırladığı tutarla bağdaştıramaz ve çalışanın, kendisi ayrıldıktan sonra bir değişiklik yaptığından kuşkulanır. Bu kuşku olayın başında doğrulanmış bir suç değildir.",
+        "Kahve halkası notun kenarından defter sayfasına geçer. Lekenin iki bölümü aynı eğriyi tamamlar. Sahaf kahveyi kendi döktüğünü, bunun dükkândan ayrılmadan önce olduğunu hatırlamaktadır. Bu hatırlama, hikâyede bilinen olayın zamanını verir; yazının zamanını kendiliğinden vermez.",
+        "Çalışan bu fiziksel uyumu göstererek not kâğıdının daha önce de orada bulunduğunu savunur. Tutar, lekenin kaplamadığı bir bölgede yazılıdır. Yazının kahvenin altında veya üstünde olduğuna dair ek bir iz sunulmaz. Makbuzun içeriği de soru aşamasında açıklanmaz."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Kahve halkası bir tarihleme yapıyorsa, tam olarak neyi tarihlendiriyor?",
+          "Yanıt": "En doğal açıklamada iki kâğıdın kahve dökülürken birbirine göre konumunu. Notun üzerindeki bütün içeriklerin aynı anda mevcut olduğunu göstermez."
+        },
+        {
+          "Soru": "Tutarın daha sonra yazıldığını öğrenseydik, sahafın hile suçlaması doğrulanmış olur muydu?",
+          "Yanıt": "Hayır. Zaman ile doğruluk ayrı meselelerdir. Unutulmuş gerçek bir tutar sonradan eklenebilir; yanlış bir tutar ise kahveden önce de yazılmış olabilir."
+        },
+        {
+          "Soru": "Tutarı çözmek için hangi başka kayıt daha yararlı olur?",
+          "Yanıt": "Satışın müşteri nüshası, fişi veya bağımsız ödeme kaydı. Bunlar tutarın doğruluğunu sınar. Yazının hangi dakikada yazıldığını mutlaka göstermeleri gerekmez."
+        }
+      ],
+      "Çözümün adımları": [
+        "İlk iddia parçalara ayrılır: not kâğıdının bulunma zamanı, yazının yazılma zamanı ve tutarın doğruluğu aynı iddia değildir.",
+        "Birleşen halka, notun sonradan hiçbir bağlantısı olmayan rastgele bir yere konduğu açıklamasına karşı güçlü bir izdir.",
+        "Bu iz için yeterli olan basit bir geçmiş kurulabilir: not boşken defterdeydi; kahve döküldü; çalışan daha sonra tutarı yazdı.",
+        "Bu geçmişte halka kusursuz birleşir ama yazı sahaf ayrıldıktan sonra eklenmiştir. Dolayısıyla halkadan yazının eskiliği zorunlu olarak çıkmaz.",
+        "Yazı lekeye değmediğinden, yalnız bu sahnede mürekkep ile kahvenin hangisinin önce geldiğini söyleyen bir kesişim de yoktur.",
+        "Referans geçmişte tutar gerçek makbuzdan tamamlanmış olabilir. Aynı fiziksel iz hem dürüst bir tamamlamayla hem yanlış bir eklemeyle uyumludur.",
+        "Sonuç, çalışanı suçlu veya masum ilan etmek değil, eldeki izin hangi iddiaya ilişkin olduğunu sınırlamaktır."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Notta tutar baştan beri yazılıdır; sahaf tutarı veya notu yanlış hatırlamaktadır.",
+          "Uyan ipuçları": "Notun kahve dökülürken yerinde olması ve halkanın birleşmesi doğrudan açıklanır.",
+          "Ayrıştırma yolu": "Satış kaydı tutarı doğrulayabilir; eski bir fotoğraf veya o sırada notu okumuş bağımsız biri yazının önceden varlığına ek destek verebilir.",
+          "Çıkarımın sınırı": "Yalnız kahve halkası, sahafın belleğinin yanlış olduğunu kanıtlamaz."
+        },
+        {
+          "Açıklama": "Not kahve dökülürken yerindedir; sonra çıkarılmış, üzerine yazılmış veya başka işlem yapılmış ve aynı yere yeniden yapıştırılmıştır.",
+          "Uyan ipuçları": "Önceki konuma dikkatle geri konulduğunda halka yine birleşebilir.",
+          "Ayrıştırma yolu": "Yapışkanın veya kenarların durumu yeniden kaldırılmayı düşündürebilir; eski konumu gösteren kayıt daha değerlidir. Bu incelemeler yazının içeriğini tek başına doğrulamaz.",
+          "Çıkarımın sınırı": "Birleşme, notun hiç hareket etmediğinin kesin ispatı değildir. Ancak yeniden yapıştırma ek bir olay gerektiren açıklamadır."
+        },
+        {
+          "Açıklama": "Çalışan gerçekten yanlış bir tutarı daha sonra yazmıştır; eski not kâğıdı ile kahve halkasını eksik bir savunma olarak kullanmaktadır.",
+          "Uyan ipuçları": "Bu senaryo da fiziksel izle bütünüyle uyumludur; hileyi dışlayamamak ile hileyi kanıtlamak farklıdır.",
+          "Ayrıştırma yolu": "Tutar bağımsız satış ve ödeme kayıtlarıyla karşılaştırılır. Kayıt uyuşmazlığı bulunsa bile kasıt için ayrıca açıklama ve bağlam gerekir.",
+          "Çıkarımın sınırı": "Sahafın kuşkusu bu olasılığı gündeme getirir, halka ise onu ne doğrular ne dışlar."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Kâğıt eskiyse üzerindeki yazı da eskidir.",
+          "Düzeltme": "Bir yüzeyin ve ona sonradan eklenen bilginin geçmişleri ayrı olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Halka tam birleştiğine göre not hiç kaldırılmamıştır.",
+          "Düzeltme": "Aynı yere geri konma olasılığı vardır; iz sürekli yerinde kalmaya ilişkin kesin bir kayıt değildir."
+        },
+        {
+          "Yanlış çıkarım": "Tutar sonradan yazıldıysa dolandırıcılık vardır.",
+          "Düzeltme": "Geç ekleme dürüst bir tamamlama da olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Halka suçlamayı kanıtlamadığına göre çalışan kesin masumdur.",
+          "Düzeltme": "Bir delilin yetersizliği karşıt iddianın doğruluğunu kanıtlamaz."
+        },
+        {
+          "Yanlış çıkarım": "Kahvenin kimin döktüğünü bilmek tartışmayı çözer.",
+          "Düzeltme": "Bu yalnız kahve olayının zamanına bağ verir; yazının ve satışın doğruluğu için başka bağlar gerekir."
+        }
+      ],
+      "İpucu sırası": [
+        "Çalışanın tek bir cümlesiyle sahafın kuşkusu aynı iddiayı tartışmıyor olabilir.",
+        "Bir kâğıt, üzeri boşken de masada durabilir.",
+        "Kahvenin yazıyla kesişmediği bilgisi neden verilmiş?",
+        "Kâğıdın oraya konması, yazının yazılması ve tutarın doğru olması için üç ayrı soru sorun.",
+        "Eski bir not kâğıdına sonradan doğru bir bilgi eklemek, bütün fiziksel izleri açıklayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Sahafın satış defteri, not ve tartışan iki kişinin elleri.",
+          "Amaç": "İki tarafın kuşkusunu göstermek; suçluyu baştan işaretlememek.",
+          "Çözümü erken açıklamamak için": "Çalışana sinsi bakış, para saklama veya suç ima eden ek hareket verilmez."
+        },
+        {
+          "Aşama": "İz",
+          "Görüntü": "Halkanın not kenarında kesintisiz devam ettiği yakın plan.",
+          "Amaç": "Fiziksel uyumu açık ve anlaşılır kılmak.",
+          "Çözümü erken açıklamamak için": "Tutarın bölgesinde kahve bulunmaz; görsel yanlışlıkla mürekkep-leke sırası üretmez."
+        },
+        {
+          "Aşama": "İkinci katman",
+          "Görüntü": "Bir yanda kâğıt kenarı, öbür yanda lekenin uzağındaki yazı.",
+          "Amaç": "İz ile tartışılan içeriğin farklı bölgelerde olduğunu göstermek.",
+          "Çözümü erken açıklamamak için": "Sorudan önce notun boş hâline ait geriye dönüş verilmez."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Defter açık kalır; 'Kâğıt ne zamandır orada?' ve 'Yazı ne zaman yazıldı?' ayrı ayrı belirir.",
+          "Amaç": "Birleşmiş iddiaları ayırmak.",
+          "Çözümü erken açıklamamak için": "Doğru geçmiş henüz canlandırılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Boş not, kahve olayı, daha sonra yazılan tutar; ardından farklı olası geçmişler.",
+          "Amaç": "Aynı son görüntüye ulaşan birden çok yol olduğunu açıklamak.",
+          "Çözümü erken açıklamamak için": "Referans geçmiş, gerçekten kanıtlanmış tek geçmiş gibi etiketlenmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta; ikinci ve üçüncü sorular birlikte sorulduğunda orta-üst düzey bir çıkarım tartışması olur. Zorluk özel bilgiden değil, üç ayrı iddiayı ayırmaktan gelir.",
+        "Güçlü yanı": "Basit bir nesne üzerinden güçlü görünen kanıtın kapsamını sınırlar; hem acele suçlamayı hem acele aklamayı engeller.",
+        "Kurgu riski": "Yazı lekenin içine çizilirse izleyici mürekkep ve kahve sırasını aramaya başlar. Bu, onaylanan bilmeceden farklı ve teknik bir inceleme sorusu yaratır.",
+        "Açık kalan olasılıklar": "Referans çözüm mümkün bir geçmiştir. Eldeki bilgiler gerçek geçmişi tekleştirmez; burada doğru cevap delilin sınırını belirtmektir.",
+        "Yayında korunacak çıkarım sınırı": "Halka 'güçlü destek' olarak sunulmalı, kâğıdın kesintisiz orada kaldığının veya yazının yaşının kesin ispatı diye sunulmamalıdır."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 177,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/ilk_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": []
+  },
+  {
+    "id": "178",
+    "ad": "Çizmeden büyüyen ağaç",
+    "soru": "Bir ressam, önceden çizilmiş büyük bir ağaç resminin yanına telefonunu sabitliyor. Gün boyunca resme tek çizgi eklemiyor; yalnız küçük parçalar siliyor. Her silmeden sonra elini çekip biraz bekliyor. Akşam tahta boşalıyor. Buna rağmen teslim ettiği filmde boş tahtada önce küçük bir gövde beliriyor, sonra dallar uzuyor ve ağaç tamamlanıyor. Görüntüde ressamın eli de kalem de yok. Çizmeden böyle bir film nasıl hazırlamış olabilir? Dal uçlarından başlayarak silmesi, filmin anlattığı şeyi nasıl değiştirir?",
+    "cevap": "Ressam önce tamamlanmış ağacın bir fotoğrafını çekmiş, ardından her küçük silmeden sonra eli kadrajdan çıkınca yeni bir kare almış ve bütün kareleri ters sırada göstermiş olabilir. En son çekilen boş tahta ilk görünür; silinen parçalar ters sırayla geri geldiği için ağaç oluşur. Önce dal uçlarını, sonra daha kalın dalları, en son gövdeyi silmişse filmde önce gövde, ardından dallar belirir. Böylece rastgele beliren şekiller yerine büyümeyi çağrıştıran bir sıra oluşur. Bu, gerçek bir ağacın biyolojik büyümesinin kaydı değil, onun görsel anlatımıdır.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Günün başında tahtada tamamlanmış bir ağaç resmi vardır. Film için ilk kez o gün çizilmiş olması gerekmez. Ressam telefonu aynı yere bakacak biçimde sabitler; izleyici onun resim eklemediğini, yalnız var olan çizgileri kaldırdığını görür.",
+        "Silme tek hamlede bitmez. Ressam küçük bir bölüm siler, elini ve silgiyi görüntü alanından çeker, kısa süre bekler, sonra başka bir bölümü siler. Gün sonunda tahta boştur. Bu beklemeler, elin görünmediği durumları kaydetmek için elverişlidir; telefonun mutlaka fotoğraf modunda olduğunu kanıtlamaz.",
+        "Teslim edilen kısa filmde boş tahta giderek tamamlanmış ağaca dönüşür. Elde kalem, kendi kendine yürüyen bir araç veya görünür bir ressam yoktur. Filmdeki olay sırasının atölyedeki olay sırasıyla aynı olduğu söylenmemiştir. Sorunun dayandığı açık alan budur."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Kamera günün sonunda boş tahta görmüşken film neden boş tahtayla başlayabilir?",
+          "Yanıt": "Son kaydedilen görüntü ilk sıraya konmuş olabilir. Kayıt zamanı ile gösterim sırası aynı olmak zorunda değildir."
+        },
+        {
+          "Soru": "Dal uçlarından gövdeye doğru silmek neden anlamlıdır?",
+          "Yanıt": "Ters sırada gövde önce, dallar sonra, uçlar en son geri gelir. Rastgele silme ise tersinde ağacın farklı yerlerinde bağımsız parçaların belirmesine yol açar. İkisi de görüntü üretir; yalnız biri daha kolay büyüme olarak okunur."
+        },
+        {
+          "Soru": "Elin görünmemesi, çizgilerin kendiliğinden oluştuğunu veya hiç insan müdahalesi olmadığını gösterir mi?",
+          "Yanıt": "Hayır. Müdahale görüntüler arasında gerçekleşmiş olabilir. Gösterilen karelerin dışında kalan işlem, sonuçta görünmeyebilir."
+        }
+      ],
+      "Çözümün adımları": [
+        "Günün başı ile sonu arasında ağacın silindiği görülür; teslim edilen filmdeyse ters yönde değişim vardır.",
+        "Filmin zamanı yeniden düzenlenebilen bir kayıt olduğu hatırlanır. Olayın ters gösterilmesi, sonucun başa alınmasını mümkün kılar.",
+        "Silme başlamadan önce tamamlanmış ağacın da bir karesi alınır. Bu başlangıç karesi olmazsa ters film tam ağaca ulaşmadan biter.",
+        "Her silmeden sonra ressamın elini çekmesi, değişmiş ama elin bulunmadığı bir tahta görüntüsü sağlar.",
+        "Bu görüntüler son durumdan ilk duruma doğru sıralanır: boş tahta, kalan küçük gövde, daha fazla gövde ve dal, tamamlanmış ağaç.",
+        "Çekimler arasındaki silme işlemleri gösterilmez. Bu yüzden filmde çizgileri yapan veya kaldıran bir el bulunması gerekmez.",
+        "Silme sırası büyüme izlenimini tasarlar. Önce kaldırılan uçlar, ters gösterimde en son görünür; en son silinen gövde ilk görünür.",
+        "Filmdeki ağaç oluşumu bir temsil olarak tutarlıdır. Ne gerçek bir ağacın büyüdüğü ne de çekim sırasında tahtaya çizgi eklendiği sonucu çıkar."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Telefon tek tek fotoğraf çekmek yerine kesintisiz video kaydetmiştir. Ressamın elini çektiği anlar seçilmiş ve ters sırayla birleştirilmiştir.",
+          "Uyan ipuçları": "Beklemeler temiz görüntüler sağlar; elin filmde bulunmaması ve ağacın oluşması yine açıklanır.",
+          "Ayrıştırma yolu": "Ham kayıtta el ve silme hareketleri görünüyorsa video seçme yöntemi desteklenir. Bir dizi ayrı fotoğraf varsa kare kare çekim yöntemi desteklenir.",
+          "Çıkarımın sınırı": "Son film tek başına bu iki kayıt yöntemini kesin ayırmaz. İkisi aynı zaman sıralaması ilkesinin farklı uygulamalarıdır."
+        },
+        {
+          "Açıklama": "Ressam tamamlanmış ağacın bir görüntüsünü almış, filmde bu görüntünün kapalı bölümlerini aşamalı olarak açmıştır. Atölyedeki silme işlemi filmin doğrudan kaynağı olmayabilir.",
+          "Uyan ipuçları": "Filmde el olmadan aynı ağacın bölümleri belirebilir; gözlenen silme etkinliği bu yöntemi mantıken dışlamaz.",
+          "Ayrıştırma yolu": "Kaynak karelerin gerçek tahta yüzeyleriyle eşleşmesi ve çalışma dosyasındaki katmanlar incelenebilir. Sonuç filmi, atölyedeki işlemin kaynağını tek başına belgelemeyebilir.",
+          "Çıkarımın sınırı": "Bu alternatif ek bir görüntü işleme aşaması gerektirir; referans çözüm mevcut davranışları daha az ek varsayımla açıklar."
+        },
+        {
+          "Açıklama": "Teslim edilen film, önceden hazırlanmış başka bir çizim kaydından oluşmuştur; ressam o gün aynı resmi yalnız silmiştir.",
+          "Uyan ipuçları": "Sahnede filmin mutlaka o günkü telefon kaydından üretildiği doğrulanmamıştır.",
+          "Ayrıştırma yolu": "Tahtadaki küçük izler, çizimin ayrıntıları, kaynak dosyalar ve çekim kayıtları karşılaştırılır. Güncel süreçle filmin bağını kuran kayıt aranır.",
+          "Çıkarımın sınırı": "Yalnız 'mümkün' olması bu alternatifin gerçekleştiğini göstermez. Ek kaynak varsaydığı için ilk açıklama kadar ekonomik değildir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Filmin başında olan, çekimde de önce olmuştur.",
+          "Düzeltme": "Gösterim sırası kayıt sırasından farklı olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Çizgi eklemediyse çizgi oluşan bir film yapamaz.",
+          "Düzeltme": "Kaldırma işlemi ters sırayla gösterilerek ekleme görünümü üretilebilir."
+        },
+        {
+          "Yanlış çıkarım": "El görünmüyorsa müdahale yoktur.",
+          "Düzeltme": "Müdahale gösterilmeyen zaman aralıklarında yapılabilir."
+        },
+        {
+          "Yanlış çıkarım": "Her rastgele silme, tersinde doğal büyüme gibi görünür.",
+          "Düzeltme": "Parçaların görünme sırası anlatıyı belirler; rastgele belirme ile gövdeden dallanma farklı izlenimler verir."
+        },
+        {
+          "Yanlış çıkarım": "Ağaç dallanıyorsa gerçek büyüme kanıtlanmıştır.",
+          "Düzeltme": "Şeklin oluşması büyüme fikrini temsil eder; biyolojik sürecin kaydı değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "Telefonun kaydettiği sıra ile filmin gösterdiği sıra aynı olmak zorunda mı?",
+        "Ressamın her işlemden sonra elini çekmesi hangi görüntüyü elde etmeyi sağlar?",
+        "Boş tahta günün sonunda vardı; neden filmin başında bulunamasın?",
+        "Silinmiş parçaları ters sırada geri getirirseniz ne görürsünüz?",
+        "Önce dal uçları silinirse, ters gösterimde ağacın hangi kısmı önce ortaya çıkar?"
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Tamamlanmış ağaç ve karşısında sabit telefon.",
+          "Amaç": "Günün başlangıç durumunu açıkça kurmak.",
+          "Çözümü erken açıklamamak için": "Telefonda ters oynatma simgesi veya düzenleme çizelgesi gösterilmez."
+        },
+        {
+          "Aşama": "İşlem",
+          "Görüntü": "Ressam küçük bir alan siler, eli kadrajdan çıkar; birkaç farklı ara durum görülür.",
+          "Amaç": "Eklemek yerine kaldırdığını ve durakladığını göstermek.",
+          "Çözümü erken açıklamamak için": "Ekran üstünde kare numaraları geriye saydırılmaz."
+        },
+        {
+          "Aşama": "Çelişki",
+          "Görüntü": "Boş tahta ile teslim edilen filmin ağaç oluşan bölümünden kısa bir kesit.",
+          "Amaç": "Gerçek süreç ile sonuç görüntü arasındaki farkı kurmak.",
+          "Çözümü erken açıklamamak için": "Soru öncesi silme görüntüsü göz önünde ters oynatılmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Boş tahta, telefon ve silgi aynı sabit planda.",
+          "Amaç": "İzleyicinin çekim, seçim ve sıra ihtimallerini düşünmesine alan vermek.",
+          "Çözümü erken açıklamamak için": "Ağaç büyümesini olağanüstü güç gibi sunan efekt eklenmez."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Üç veya dört örnek kare önce silme, sonra ters sırada oluşma yönünde yan yana gösterilir.",
+          "Amaç": "Sıra mantığını anlaşılır kılmak; ardından dal uçları ile gövde sırasını açıklamak.",
+          "Çözümü erken açıklamamak için": "Çözüm öncesindeki görsel plana dâhil edilmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "İlk cevap kolay-orta; video düzenlemeye aşina izleyici ters sıralamayı erken bulur. Silme sırasının anlatıyı nasıl kurduğu ikinci soruyu daha değerli yapar.",
+        "Güçlü yanı": "Yaratmak için silmek görsel ve anlaşılır bir tersliktir. Fiziksel süreç ile onun kaydı açıkça ayrılır.",
+        "Kurgu riski": "Ters oynatma bilinen bir yöntemdir. Bilmecenin değeri tekniği dünyada ilk kez kullanmasında değil, iki zaman sırası ile düzenli görünme sırasını ilişkilendirmesindedir.",
+        "Açık kalan olasılıklar": "Son film, tek tek fotoğraf ile seçilmiş video karelerini tekleştirmez. Bunlardan biri zorunlu cevap diye dayatılmamalıdır.",
+        "Yayında korunacak çıkarım sınırı": "Filmdeki sıralı belirme, gerçek ağaç büyümesinin birebir modeli diye anlatılmamalı; bu bir görsel anlatım olarak kalmalıdır."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 178,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/ilk_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": [
+      {
+        "baslik": "Adobe — Kare animasyonu ve kare sırasını ters çevirme",
+        "url": "https://www.adobe.com/cz/learn/photoshop/web/stop-motion-photo-animation",
+        "not": "Tek tek karelerin sıralanması ve ters çevrilmesi tekniğini destekler. Ağaç silen ressam sahnesi bu oturumda kurulmuştur; kaynakta aynı bilmece bulunduğu söylenmez."
+      }
+    ]
+  },
+  {
+    "id": "179",
+    "ad": "Doğru numara, yanlış kapı",
+    "soru": "Derya'nın paketlerinde adresi doğru yazdığı hâlde farklı kuryeler, bazı sabahlar paketleri aynı komşunun kapısına bırakıyor. Derya her defasında komşudan alıyor. Bir süre sonra, yanlış teslimat yapılan sabahlarla başka bir olayın sık sık çakıştığını fark ediyor: Üzerine kendi ev numarasını yazdığı tekerlekli çöp kovası, o sabahlar komşunun kapısına yakın duruyor. Kova kendi evinden nasıl uzaklaşmış olabilir ve doğru bir numara neden yanlış kapıya götürmüş olabilir? Bu örüntü, komşunun paketleri bilerek kendisine yönlendirdiğini gösterir mi?",
+    "cevap": "Çöp toplama sırasında yerinden alınan kova, işlemden sonra komşunun kapısına yakın bırakılmış olabilir. Derya'nın kovanın kime ait olduğunu belirtmek için dışına yazdığı ev numarası, bazı kuryelerce yakındaki kapının numarası sanılmıştır. Doğru numara yanlış nesne üzerinde, yanlış yerde görüldüğü için yanlış adres göstergesine dönüşmüştür. Derya numarayı kapağın iç yüzüne taşırsa sahiplik bilgisi korunur ama uzaktan kapı numarası gibi görünmez. Böyle bir denemeden sonra yanlış teslimatlar azalırsa bu açıklama desteklenir; tek başına kesin nedensellik veya komşunun niyeti kanıtlanmaz.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "İlk aşamada yalnız teslimat sorunu anlatılır. Paket etiketlerindeki adres doğrudur; hata bir kez ve tek bir kuryeyle sınırlı değildir. Yanlış teslim edilen yer de rastgele değişmez: paketler aynı komşunun kapısında bulunur. Bu durum ortak bir yönlendirme veya görsel işaret ihtimalini düşündürür, ancak nedenini tek başına vermez.",
+        "İkinci aşamada kova örüntüsü açıklanır. Derya, kovaların karışmaması için kendi ev numarasını kovasının dışına yazmıştır. Yanlış teslimat yapılan sabahların bir bölümünde bu kova komşunun kapısına yakın görülür. Kovalar çöp toplama sırasında yer değiştirebilen eşyalardır; bunu yapan kişinin mutlaka komşu olduğu söylenmez.",
+        "İlk soru çözüldükten sonra üçüncü aşama olarak şu ek olay açıklanır: Derya dışarıdan görünen numarayı kaldırıp aynı bilgiyi kapağın iç yüzüne yazar. Kova açıldığında sahipliği anlaşılabilir; uzaktan bakıldığında numara kapı adresi gibi görünmez. Bundan sonraki yanlış teslimatlar azalır. Hataların tamamen bittiği, bütün teslimat koşullarının aynı kaldığı veya başka hiçbir değişiklik olmadığı iddia edilmez."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Derya, kovasını tanınır bırakıp uzaktan yanlış adres işareti olmasını nasıl engelleyebilir?",
+          "Yanıt": "Numarayı kapağın iç yüzüne taşıyabilir. Böylece kovayı kontrol eden kişi sahiplik bilgisini bulabilir; yoldan bakan bir kurye aynı numarayı yakındaki kapıya mal etmez. Numaranın nerede durduğu, ne anlama geldiğini etkiler."
+        },
+        {
+          "Soru": "Numara iç yüze taşındıktan sonra hata azalırsa ne öğrenmiş oluruz?",
+          "Yanıt": "Dıştaki işaretin etkili olduğu açıklaması güçlenir. Ancak teslimat sayısı, kurye güzergâhı, kullanılan uygulama veya adres bilgisinin başka yerde düzelmesi de değişmiş olabilir. Tek bir önce-sonra karşılaştırması kesin ispat değildir."
+        },
+        {
+          "Soru": "Paketlerin aynı komşuya gitmesi ve kovanın orada bulunması kimi suçlamaya yeter?",
+          "Yanıt": "Bu bilgiler tek başına bir kişiyi kasıtla suçlamaya yetmez. Kova çöp toplama sırasında taşınmış, komşu da paketin yanlış geldiğini sonradan fark etmiş olabilir. Paketlerin orada bulunması ile oraya bilerek yönlendirilmesi ayrı olaylardır."
+        }
+      ],
+      "Çözümün adımları": [
+        "Etiketteki adresin doğruluğu, kuryenin kapıyı doğru tanıdığını garanti etmez. Adres yazısı ile fiziksel kapıya eşleme arasında ayrı bir karar vardır.",
+        "Kuryelerin değişmesine rağmen hatanın aynı kapıda tekrarlanması, kişisel bir hatanın yanında ortak bir işaret veya ortak veri kaynağı ihtimalini doğurur.",
+        "Kovanın üstündeki numara doğru olabilir ama kapının üzerinde değildir. Numara, Derya'nın sahiplik işaretiyken kovanın konumu yüzünden komşu kapısının adresi gibi yorumlanabilir.",
+        "Kova çöp toplamada yerinden alınır ve yakına geri bırakılırsa, yanlış işaret özellikle bazı sabahlarda ortaya çıkabilir. Bu, sabah örüntüsüne gündelik bir neden sağlar.",
+        "Numarayı iç yüze taşımak bilgiyi tamamen silmez. Bilgiyi farklı bir mesafeden ve farklı bir bağlamda erişilebilir hâle getirir.",
+        "Sonraki azalma, görsel işaret açıklamasıyla uyumludur. Etkiyi daha sağlam değerlendirmek için benzer teslimatlar ve diğer değişkenler de kontrol edilmelidir.",
+        "Hiçbir adım komşunun kovayı bilerek taşıdığını, paketi istediğini veya bir eşya çalmayı amaçladığını zorunlu kılmaz."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Teslimat uygulamasında veya ortak adres verisinde konum işareti komşunun kapısındadır. Farklı kuryeler aynı hatalı noktayı izliyordur.",
+          "Uyan ipuçları": "Birden fazla kuryenin aynı kapıya gitmesini açıklar. Kova ile sabah örüntüsü eşlik eden ama doğrudan neden olmayan bir olay olabilir.",
+          "Ayrıştırma yolu": "Adresin uygulamadaki konumu, teslimat fotoğrafları ve kuryelerin hangi işareti kullandığı karşılaştırılır. Kovadaki numara görünmezken de aynı kapı seçiliyorsa bu alternatif güçlenir.",
+          "Çıkarımın sınırı": "Numara taşınınca hataların azalmasını tek başına açıklamak için teslimat koşullarında başka bir değişiklik veya doğal dalgalanma gerekir."
+        },
+        {
+          "Açıklama": "Komşu ya da çevredeki başka biri, kuryeleri o kapıya sözlü olarak yönlendirmektedir; bu iyi niyetli bir teslim alma alışkanlığı da olabilir.",
+          "Uyan ipuçları": "Aynı kapıda toplanan paketler ve farklı kuryeler açıklanabilir. Kovanın numarası bu yönlendirmeyi kolaylaştıran bir işaret olarak da rol oynayabilir.",
+          "Ayrıştırma yolu": "Kuryelerin teslim notları veya kendi anlatımlarıyla, birinin yönlendirme yapıp yapmadığı sorulur. Varsa Derya'nın böyle bir teslim talimatı verip vermediği ayrıca kontrol edilir.",
+          "Çıkarımın sınırı": "Birinin teslim alması kötücül amaç kanıtı değildir. Sözlü yönlendirme olduğuna dair veri de mevcut sahnede verilmemiştir."
+        },
+        {
+          "Açıklama": "Birden fazla etken birlikte çalışıyordur: hatalı konum veya eski teslim notu sürerken dıştaki kova numarası da bazı sabahlarda yanlışı pekiştiriyordur.",
+          "Uyan ipuçları": "Numara kaldırılınca hataların azalması ama tümüyle bitmemesi böyle bir birleşik nedenle uyumludur.",
+          "Ayrıştırma yolu": "Hatalı ve doğru teslimatlar, kovanın görünürlüğü ve kullanılan yönlendirme kaynağıyla birlikte değerlendirilir. Geriye kalan hataların aynı nedenle oluştuğu varsayılmaz.",
+          "Çıkarımın sınırı": "Bir müdahalenin işe yaraması, bütün olayların yalnız tek nedenden kaynaklandığını göstermez."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Adres doğruysa kurye yanlış kapıya gidemez.",
+          "Düzeltme": "Yazılı adresi fiziksel kapıyla eşlerken yanlış görsel işaret kullanılabilir."
+        },
+        {
+          "Yanlış çıkarım": "Numara doğruysa gösterdiği kapı da doğrudur.",
+          "Düzeltme": "Sahiplik numarası başka bir yere taşınan eşyanın üzerinde durabilir."
+        },
+        {
+          "Yanlış çıkarım": "Kova komşunun önündeyse onu mutlaka komşu taşımıştır.",
+          "Düzeltme": "Çöp toplama sırasında veya başka gündelik bir işlemde yer değiştirmiş olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Numara içeri taşınınca azaldı; başka açıklama kalmadı.",
+          "Düzeltme": "Önce-sonra örüntüsü destek sağlar, bütün eşzamanlı değişiklikleri dışlamaz."
+        },
+        {
+          "Yanlış çıkarım": "Paketleri teslim alan komşu onları bilerek kendine yönlendirmiştir.",
+          "Düzeltme": "Yanlış teslimatın alıcısı olmak ile nedeni olmak aynı şey değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "Etiketteki adresle, kuryenin o adresi gördüğünü sandığı yer ayrı olabilir.",
+        "Aynı hatayı farklı insanların yapmasına hangi ortak işaret neden olabilir?",
+        "Bir ev numarası yalnız evin üzerinde mi bulunur?",
+        "Numaranın doğru olması, üzerinde bulunduğu nesnenin doğru yerde durduğu anlamına gelir mi?",
+        "Kovanın sahipliğini gösteren yazıyı koruyup uzaktan kapı numarası sanılmasını önlemek için yazının yerini değiştirin."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Doğru adresli paket etiketi ve farklı zamanlarda aynı komşu kapısına bırakılan paketler.",
+          "Amaç": "Yazılı adres ile gidilen kapı arasındaki uyuşmazlığı kurmak.",
+          "Çözümü erken açıklamamak için": "İlk planda kovanın numarasına yakın çekim yapılmaz; etiketlerde gerçek adres kullanılmaz."
+        },
+        {
+          "Aşama": "Örüntü",
+          "Görüntü": "Derya'nın fark ettiği sabahlarda kapıya yakın duran kova; ardından çöp toplama sırasında kovaların yer değiştirmesi.",
+          "Amaç": "Taşınabilir bir nesnenin konumunun değişebildiğini göstermek.",
+          "Çözümü erken açıklamamak için": "Komşu gizlice kova sürüklerken gösterilmez; kasıt sahneye eklenmez."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Kapı, kova ve numara tek geniş planda.",
+          "Amaç": "Doğru işaretin yanlış yere mal edilmesi ihtimalini izleyiciye bırakmak.",
+          "Çözümü erken açıklamamak için": "Numaradan kapıya yönelen ok, çözüm öncesi kullanılmaz."
+        },
+        {
+          "Aşama": "Alt aşama",
+          "Görüntü": "Numaranın dışarıdan iç kapağa taşındığı işlem; ardından daha az yanlış teslimatı temsil eden kısa sıra.",
+          "Amaç": "Bilgiyi silmekle görünme bağlamını değiştirmeyi ayırmak.",
+          "Çözümü erken açıklamamak için": "Hataların sıfırlandığına veya bunun kontrollü deney olduğuna dair sayaç gösterilmez."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Bir kuryenin kova numarasını kapıya bağlayan olası görüş çizgisi; yanında uygulamadaki olası yanlış konum.",
+          "Amaç": "Referans nedeni ve geçerli alternatif kaynağı karşılaştırmak.",
+          "Çözümü erken açıklamamak için": "Kurgu açıklaması, gerçek bir kurye itirafı veya doğrulanmış olay kaydı gibi sunulmaz."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta. Kova-numara ayrıntısı verildiğinde ana mekanizma bulunabilir; iç yüze taşıma ve önce-sonra sonucunun sınırı asıl ikinci katmanı oluşturur.",
+        "Güçlü yanı": "Doğru bilgi yanlış bağlamda yanıltıcı olur. Taşınabilir nesne ile sabit adresin karıştırılması gündelik bir nedensellik sağlar.",
+        "Kurgu riski": "İç kapak müdahalesi ilk cümlede verilirse çözüm fazla açık olur. Önce teslimatlar, sonra kova örüntüsü, en son müdahale verilmelidir.",
+        "Açık kalan olasılıklar": "Kovanın ne zaman ve kim tarafından taşındığı her teslimatta aynı olmayabilir. Aynı izleri tek bir kasıtlı kişiye bağlamak gerekmez.",
+        "Yayında korunacak çıkarım sınırı": "Yanlış teslimatların azalması açıklamayı destekler; nedeni kesin ispatlamaz ve komşunun niyetine ilişkin hüküm kurdurmaz."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 179,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/ilk_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": []
+  },
+  {
+    "id": "180",
+    "ad": "Rengi değişen buket",
+    "soru": "Bir gelin, çiçekçiye aynı buketin iki fotoğrafını gönderiyor. Öğleden sonra çekilende çiçekler krem rengi, düğün salonunda çekilende pembe görünüyor. Sapın düğümü ve kırık yaprak aynı yerde; arada buket değiştirilmemiş. Fotoğraflar ayrıca düzenlenmeden gönderilmiş. Çiçekçi, 'Önce çiçeğe değil, yanındaki şeylere bakalım,' diyor. Gerçekten de gelinin beyaz danteli ve masadaki beyaz peçete ikinci fotoğrafta pembeye dönmüş. Buket boyanmadan bu fark nasıl oluşabilir? Yanındaki beyazların da pembe görünmesi, çiçekçinin sipariş edilen rengi gönderdiğini kesin olarak kanıtlar mı?",
+    "cevap": "Salondaki pembe dekor ışığı hem buketi hem beyaz kumaşları pembe gösterebilir. Bir nesnenin fotoğrafta görünen rengi, yalnız yüzeyine değil üzerine düşen ışığa ve kameranın görüntüyü nasıl kaydettiğine de bağlıdır. Bu yüzden aynı buket boyanmadan farklı renkte görünebilir. Fakat beyaz dantel ile peçetenin de pembe olması, buketin gerçek rengini veya siparişe uygunluğunu tek başına kanıtlamaz. Yanlış renkteki bir buket de aynı ışık altında durabilir; sipariş, buketin uygun aydınlatmadaki görünümü ve mümkünse başka kayıtlar ayrıca karşılaştırılmalıdır.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "İlk fotoğraf öğleden sonra, ikinci fotoğraf düğün salonunda çekilmiştir. Fotoğraflarda sap düğümünün ve kırık yaprağın aynı yerde olması süreklilik işaretidir. Bu sahnede ayrıca buketin değiştirilmediği bilinir; mesele gizlice başka buket getirilmesi değildir.",
+        "İlk görüntüde çiçekler krem, ikinci görüntüde pembe görünür. Bu ifadeler fotoğraftaki görünüşü bildirir; ilk fotoğrafın gerçek rengi kusursuz kaydettiği henüz kurulmuş değildir. Fotoğrafların ayrıca düzenlenmeden gönderilmesi de telefonun otomatik renk ve parlaklık işlemlerini dışlamaz.",
+        "İkinci fotoğrafta yalnız çiçekler değil, beyaz olduğu bilinen dantel ve peçete de pembe görünür. Çiçekçi bu ortak değişime dikkat çeker. Bu karşılaştırma çiçeklere özgü bir değişiklik yerine ortak aydınlatma veya kayıt koşulu ihtimalini güçlendirir. Beyaz nesnelerin de renginin kayması, çiçekçinin siparişe doğru cevap verdiğinin bağımsız kaydı değildir.",
+        "Alt soruda iki ayrı tartışma ayrılır: Aynı buketin farklı görünmesi nasıl mümkün olur ve teslim edilen buket gerçekten istenen renkte midir? Birincisinin açıklanması ikincisini otomatik olarak çözmez."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Buketle birlikte beyaz dantel ve peçete de pembe görünüyorsa, neden yalnız çiçeklerde bir değişim aramak eksik kalır?",
+          "Yanıt": "Farklı yüzeyler aynı yönde değişmişse, ortak ışık veya kamera koşulu daha geniş bir açıklama sağlar. Çiçek boyasının danteli ve peçeteyi etkilemesini varsaymak gerekmez."
+        },
+        {
+          "Soru": "Fotoğrafların düzenlenmemiş olması, renklerinin gözle görülene kusursuz uyduğunu gösterir mi?",
+          "Yanıt": "Hayır. Telefon çekim sırasında otomatik renk dengesi, pozlama ve benzeri işlemler yapabilir. Sonradan elle düzenleme yapılmaması bu işlemleri dışlamaz."
+        },
+        {
+          "Soru": "Ortamın pembe göstermesi kabul edilirse çiçekçi bütün itirazları çürütmüş olur mu?",
+          "Yanıt": "Hayır. Bu, farkın nasıl oluşabileceğine ilişkin bir açıklamadır. Gönderilen ürünün siparişe uygun gerçek rengini belirlemek için sipariş ve ortak, uygun aydınlatmadaki görünüm ayrıca karşılaştırılmalıdır."
+        }
+      ],
+      "Çözümün adımları": [
+        "Önce nesnenin devamlılığı ile görünüşünün değişmesi ayrılır: aynı buket farklı görüntüler verebilir.",
+        "Renk değişiminin yalnız çiçeklerde olmadığı fark edilir. Beyaz olduğu bilinen iki farklı yüzey de aynı fotoğrafta pembedir.",
+        "Buket, dantel ve peçetenin ortak olarak maruz kaldığı koşullar düşünülür: salondaki ışık ve görüntüyü oluşturan kamera.",
+        "Referans açıklamada pembe dekor ışığı üç yüzeyi de etkiler. Böylece çiçeklere boya eklenmesine gerek kalmadan pembe görünüş oluşur.",
+        "İlk fotoğrafın krem görünmesi bu açıklamayla uyumludur; ışık ve kayıt koşulları iki çekimde farklıdır.",
+        "Fotoğrafların elle düzenlenmemiş olması yalnız belirli bir işlemin yapılmadığını söyler. Otomatik kamera işlemlerinin veya renkli aydınlatmanın bulunmadığını söylemez.",
+        "Son olarak uygunluk iddiası ayrılır. Beyazlardaki renk kayması ortam etkisini destekler ama çiçekçinin gönderdiği asıl rengi doğrulamaz. Çiçekçinin haklı veya haksız olduğu ayrı veri gerektirir."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "İkinci fotoğrafta telefonun otomatik renk dengesi veya genel renk işlemesi görüntüyü pembeye kaydırmıştır; etkinin tamamı doğrudan pembe spot ışığından kaynaklanmıyor olabilir.",
+          "Uyan ipuçları": "Çiçek, dantel ve peçetenin birlikte renk kayması ve fotoğrafın elle düzenlenmemiş olmasıyla uyumludur.",
+          "Ayrıştırma yolu": "Aynı sahneye gözle bakmak, farklı telefonla benzer açıdan çekmek veya çekim koşullarını karşılaştırmak kamera payını araştırır. Başka bir telefonun da otomatik işlem yapabileceği unutulmaz.",
+          "Çıkarımın sınırı": "Fotoğraftaki renklerden tek başına kameranın hangi ayarı kullandığı kesin çıkarılamaz."
+        },
+        {
+          "Açıklama": "Doğrudan pembe lamba yerine yakındaki pembe dekor veya kumaştan yansıyan renkli ışık yüzeyleri etkilemiştir.",
+          "Uyan ipuçları": "Buket ve yakındaki beyaz nesneler ortak bir renkli aydınlığa maruz kalabilir; çiçekler boyanmadan pembeleşir.",
+          "Ayrıştırma yolu": "Sahnede renkli yüzeylerin ve ışık yönlerinin konumu incelenir. Aynı buketin o yüzeylerden uzaktaki görünümü, dolaylı renk katkısını değerlendirmeye yardım eder.",
+          "Çıkarımın sınırı": "Bu, aynı genel ışık ilkesinin farklı bir kaynağıdır. İpuçları doğrudan lamba ile renkli yansımayı tekleştirmez."
+        },
+        {
+          "Açıklama": "Çiçekler gerçekte çok açık pembe olabilir; ilk fotoğrafın aydınlatması veya fazla parlak kaydı onları krem göstermiş, ikinci çekimdeki ışık da beyazları pembeye kaydırmış olabilir.",
+          "Uyan ipuçları": "Buket değişmeden kalır, her iki görünüş ve ikinci fotoğraftaki beyaz yüzeylerin kayması birlikte açıklanabilir.",
+          "Ayrıştırma yolu": "Buket aynı, uygun ve renkli dekor etkisinden uzak aydınlatmada siparişteki örnekle karşılaştırılır. İlk fotoğraf başlangıç renginin tartışılmaz ölçüsü sayılmaz.",
+          "Çıkarımın sınırı": "Bu alternatif daha fazla koşul içerir, fakat 'ilk görüntü doğru, ikinci yanlış' varsayımının zorunlu olmadığını gösterir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Aynı buket farklı görünüyorsa mutlaka boyanmıştır.",
+          "Düzeltme": "Işık ve kamera koşulları görünüşü değiştirebilir."
+        },
+        {
+          "Yanlış çıkarım": "Düzenlenmemiş fotoğraf gerçek rengi doğrudan gösterir.",
+          "Düzeltme": "Çekim anındaki aydınlatma ve otomatik kamera işlemleri zaten görüntüyü biçimlendirir."
+        },
+        {
+          "Yanlış çıkarım": "Beyazlar da pembe olduğuna göre çiçekçi kesin doğru ürünü göndermiştir.",
+          "Düzeltme": "Bu bulgu ortak renk kaymasını destekler; ürünün asıl rengi ve sipariş uygunluğu ayrı konudur."
+        },
+        {
+          "Yanlış çıkarım": "İlk fotoğraf gündüz çekildiği için mutlaka kusursuz renk ölçüsüdür.",
+          "Düzeltme": "Gündüz çekimi de ışık, gölge ve pozlama koşullarından etkilenir."
+        },
+        {
+          "Yanlış çıkarım": "Bütün görüntüdeki her yüzey aynı derecede pembe olmalıdır.",
+          "Düzeltme": "Işık yönü, yüzeyin konumu ve yansıma özellikleri farklıdır. Ortak etki, her noktada birebir aynı renk demek değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "İki fotoğrafta değişen yalnız çiçekler mi?",
+        "Rengi önceden bilinen başka yüzeyleri karşılaştırın.",
+        "Buket, dantel ve peçetenin ortak olarak değişebilen koşulu nedir?",
+        "Bir nesnenin görünen rengi, yalnız nesnenin kendisine mi bağlıdır?",
+        "Renk farkını açıklamakla siparişin doğruluğunu kanıtlamak için aynı bilgi yeterli olmayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Aynı buketin iki fotoğrafı; düğüm ve kırık yaprak seçilebilecek kadar görünür.",
+          "Amaç": "Nesnenin aynı kaldığını ve görünüşün değiştiğini kurmak.",
+          "Çözümü erken açıklamamak için": "İlk sunumda pembe spot lambaya veya kamera ayarına dikkat çeken yakın plan yapılmaz."
+        },
+        {
+          "Aşama": "Şikâyet",
+          "Görüntü": "Gelin ile çiçekçinin konuşması ve iki görüntü yan yana.",
+          "Amaç": "Renk farkını anlaşılır biçimde sunmak.",
+          "Çözümü erken açıklamamak için": "Taraflardan biri yalancı, beceriksiz veya suçlu gibi oynanmaz."
+        },
+        {
+          "Aşama": "İkinci ipucu",
+          "Görüntü": "İkinci fotoğraftaki dantel ve peçete vurgulanır.",
+          "Amaç": "Ortak renk kaymasını görünür kılmak.",
+          "Çözümü erken açıklamamak için": "Beyaz nesnelerin pembeleşmesi yalnız anlatıda söylenip görselde beyaz bırakılmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "İki buket görüntüsü ile iki küçük nötr yüzey detayı.",
+          "Amaç": "Nesne değişikliği, ortam etkisi ve kamera etkisini düşünmeye alan açmak.",
+          "Çözümü erken açıklamamak için": "Sorudan önce ışık rengini değiştiren bir gösterim yapılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Aynı kurmaca buket ile beyaz kumaş, farklı ışık altında yan yana gösterilir; ardından sipariş kartı ayrı tutulur.",
+          "Amaç": "Görünüş açıklamasıyla ürün uygunluğu iddiasını ayırmak.",
+          "Çözümü erken açıklamamak için": "Gösteri, hikâyedeki gerçek çiçekçinin haklılığının kanıtı gibi sunulmaz."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Ana soru kolay-orta. Üç farklı yüzeyin aynı yöne kayması ışık cevabını çağırır. İkinci ve üçüncü sorular kesinlik, kamera kaydı ve ürün uygunluğunu ayırdığı için daha güçlüdür.",
+        "Güçlü yanı": "Gündelik bir anlaşmazlığı, gözlemin neyi gösterdiği tartışmasına dönüştürür. Çiçekçiyi veya gelini otomatik olarak haksız çıkarmaz.",
+        "Kurgu riski": "Görselde yalnız buket pembe, bilinen beyaz nesneler nötr bırakılırsa kurgu kendi ipucunu bozar. Tersine ilk kare kusursuz renk ölçüsü diye etiketlenirse geçerli alternatifler haksız yere kapatılır.",
+        "Açık kalan olasılıklar": "Ortak renk kayması doğrudan pembe ışık, dolaylı renkli yansıma, kamera işlemesi veya bunların birleşimi olabilir. Son görüntüler kaynağı tek başına kesinleştirmez.",
+        "Yayında korunacak çıkarım sınırı": "Beyazların renk kayması, gönderilen buketin sipariş rengine uygun olduğunu kanıtlamaz. Açıklama ile aklama birbirine karıştırılmamalıdır."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 180,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/ilk_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": [
+      {
+        "baslik": "Nikon — Setting White Balance",
+        "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/setting-white-balance?Sid=1",
+        "not": "Işık ve beyaz dengesi, beyaz nesneler dâhil fotoğraftaki renkleri etkileyebilir. Buketin kimliği veya siparişin yerine getirilmesi bu teknik yazıdan çıkarılmaz; düğün sahnesi kurgudur."
+      }
+    ]
+  },
+  {
+    "id": "181",
+    "ad": "Hiç teslim alınmadan dönen mektup",
+    "soru": "Necmi, Derya’ya pencere zarflı bir mektup gönderdi. Birkaç gün sonra aynı kapalı zarf kendi posta kutusundan çıktı. Üzerinde iade açıklaması yoktu; yeni bir adres de yazılmamıştı. Derya, mektubu hiç teslim almadığını söyledi. Postacı ise zarfın penceresinde gördüğü adrese getirdiğini belirtti. Necmi zarfı birkaç kez sallayınca sorunun nerede olabileceğini anladı. Mektup gerçekten Derya’nın evine gidip geri dönmüş olmak zorunda mıydı? Sallamak Necmi’ye ne göstermiş olabilir; aynı kâğıdı kullanarak bunun tekrarını nasıl önleyebilirdi?",
+    "cevap": "Mektubun Derya’ya ulaşmış olması gerekmiyor. Bu zarfta, gevşek katlanan kâğıdın üzerinde hem Derya’nın alıcı adresi hem Necmi’nin gönderici adresi bulunuyordu. Kâğıdın hareket payı ile iki adresin yerleşimi, kâğıt kaydığında pencereye sırayla farklı adreslerin gelmesine elverişliydi. Necmi zarfı hazırlarken Derya’nın adresini görmüş, taşıma sırasında kâğıt kayınca pencerede kendi adresi belirmiş olabilir. Postacı da o sırada görünen adresi doğru okuyarak mektubu Necmi’ye getirmiştir. Necmi sallayınca adres bloklarının yer değiştirdiğini fark eder. Aynı kâğıdı yeniden düzgün katlayıp hareketini sınırlayabilir ya da pencereyi kapatıp alıcı adresini zarfın dışına açıkça yazabilir. Bu açıklama her pencere zarfının böyle davranacağını söylemez; bu özel yerleşimin fiziksel olarak mümkün olması gerekir.",
+    "detaylar": {
+      "Ayrıntılı sahne ve öncüller": {
+        "Sahne": "Necmi, iki adres bloğunun da bulunduğu bir mektup kâğıdını pencere zarfa koymuştur. Kâğıt zarfın içinde sıkı oturmaz. İlk hazırlıkta pencereden Derya’nın adresinin göründüğünü hatırlamaktadır. Zarf geri geldiğinde açılmamıştır. Derya ile konuşması, mektubun onun elinden dönmediğini düşündürür; postacının açıklaması da görünen adres ile teslim yeri arasında bir uyumsuzluk olmadığını gösterir.",
+        "Sabit öncüller": [
+          "Pencere zarfı olduğu ilk cümlede açıklanır; çözümde yeni bir zarf türü icat edilmez.",
+          "Gönderilen ve Necmi’ye gelen zarf aynıdır; ikinci bir benzer mektup karışıklığı yoktur.",
+          "Necmi ile Derya farklı adreslerde yaşamaktadır. Soruda görünen adres ile postacının teslim yeri uyumludur; aynı evde yaşama çözümü kullanılmaz.",
+          "Zarfa sonradan yeni bir adres yazılmamış veya yeni bir adres etiketi yapıştırılmamıştır.",
+          "Mektubun açılmaması, kâğıdın zarfın içinde kayamayacağı anlamına gelmez.",
+          "Necmi’nin sallama hareketi, okunabilir adresin kâğıdın konumuna bağlı olup olmadığını araştırmaya yarar."
+        ],
+        "Açık bırakılan noktalar": [
+          "Kâğıdın tam olarak hangi taşıma anında kaydığı bilinmez.",
+          "Posta yolunun tüm aşamaları verilmez; çözüm için Derya’nın adresine mutlaka uğradığı kabul edilmez.",
+          "Adreslerin ölçüleri ve aralarındaki uzaklık sayısal bir görev oluşturmaz; kurulacak fiziksel örnekte pencereyle uyumlu olmalıdır."
+        ]
+      },
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Bir zarfın gönderene ulaşması, alıcı tarafından geri gönderildiğini kanıtlar mı?",
+          "Cevap çerçevesi": "Hayır. Yolculuğun başından itibaren göndericinin adresi görünmüşse zarf doğrudan ona yönelmiş olabilir. Son konum, aradaki bütün durakları göstermez."
+        },
+        {
+          "Soru": "Postacı doğru adresi okuduysa hata yine de nasıl oluşabilir?",
+          "Cevap çerçevesi": "Doğru okunan bilgi, yanlış kişi için görünür hâle gelmiş olabilir. Okuma hatası ile bilginin yanlış yerde sunulması ayrı olasılıklardır."
+        },
+        {
+          "Soru": "Zarfı açmadan hangi küçük gözlem açıklamayı güçlendirir?",
+          "Cevap çerçevesi": "Kâğıdın konumu değiştirildiğinde pencerede görünen adresin de değişmesi. İki konumda iki okunur adres gösterilebiliyorsa hareket mekanizması somutlaşır."
+        },
+        {
+          "Soru": "Aynı kâğıt korunacaksa ne değiştirilmelidir?",
+          "Cevap çerçevesi": "Adresin görünmesini kâğıdın rastlantısal konumundan bağımsız kılmak gerekir: uygun katlama ve yerleştirme veya dışarıda sabit bir alıcı adresi."
+        }
+      ],
+      "Adım adım çözüm": [
+        "‘Geri geldi’ ifadesini yorumdan ayır: kesin gözlem zarfın artık Necmi’de olmasıdır.",
+        "İade notunun bulunmaması ve Derya’nın teslim almaması, olağan bir alıcıdan iade zincirini zayıflatır.",
+        "Postacının penceredeki adrese uyduğunu kabul ederek gözünü adresin nasıl görünür olduğuna çevir.",
+        "Pencere üzerinde sabit bir yazı bulunmadığını; adresin içerideki kâğıttan okunduğunu fark et.",
+        "Sallama hareketini bir haberleşme işareti değil, konum değiştirme denemesi olarak yorumla.",
+        "Kâğıttaki iki adresin uygun iki konumda pencereye gelebileceği açıklamasını kur.",
+        "Aynı kâğıt ve zarfla iki konumu dene. Gerçekte ikinci adres görünmüyorsa bu kurgu için başka ölçü veya yerleşim gerekir.",
+        "Çözümü ‘postacı dikkatsizdi’ diye bitirme; yanlış kişiye ait doğru bilginin nasıl öne çıktığını anlat."
+      ],
+      "Alternatif açıklamalar ve nasıl ayrılır": [
+        {
+          "Açıklama": "Necmi ilk hazırlıkta yanlış adres bloğunu pencereye yerleştirmiş olabilir.",
+          "Öncüllerle uyumu": "Derya’nın mektubu almamasını ve postacının Necmi’nin adresine gelmesini açıklar.",
+          "Sınırı": "Necmi’nin başlangıçta Derya’nın adresini gördüğü hatırasını yanlış saymayı gerektirir. Sallayınca adresin gerçekten değişmesi, sonradan kayma ihtimalini ayrıca destekler.",
+          "Ayırıcı gözlem": "Göndermeden önce çekilmiş bir fotoğraf veya zarfı kapatırken yanında bulunan birinin gözlemi başlangıç konumunu daha iyi belirler. Böyle bir kayıt yoksa ilk yerleştirme hatası tamamen elenmez."
+        },
+        {
+          "Açıklama": "Bir posta çalışanı, alıcı ve gönderici adreslerinin rollerini karıştırmış olabilir.",
+          "Öncüllerle uyumu": "Bir mektubun gönderene ulaşması için olası başka bir yoldur.",
+          "Sınırı": "Bu sahnede son postacı pencerede Necmi’nin adresini gördüğünü söylemektedir. İki adresin aynı anda okunup okunmadığına da bakılmalıdır.",
+          "Ayırıcı gözlem": "Pencereden her konumda yalnızca tek bir adresin mi, yoksa iki bloğun birden mi göründüğünü kontrol et. Sallama sonucunda görünür adresin değişmesi, yalnız okuma hatasıyla yetinmeyi gereksiz kılar."
+        },
+        {
+          "Açıklama": "Kâğıt kaydığında iki adres tam olarak sırayla görünmek yerine, alıcının adresi kısmen kesilmiş ve göndericinin adresi daha okunur kalmış olabilir.",
+          "Öncüllerle uyumu": "Yeni yazı olmadan görünür bilginin değişmesini ve Necmi sallayınca sorunu anlamasını açıklayabilir.",
+          "Sınırı": "Bu, kâğıdın hareketi açıklamasının farklı bir yerleşimidir. Her iki tam adresin ayrı konumlarda okunması gözlenirse daha basit olan ana kurgu yeterli olur.",
+          "Ayırıcı gözlem": "Kâğıt hareket ettirilirken pencere kesintisiz izlenir: iki blok bütünüyle mi yer değiştiriyor, yoksa yalnız bir adresin okunabilir kısmı mı değişiyor? Fiziksel örnek hangi yerleşimi gerçekten destekliyorsa çözüm o ölçüde anlatılır."
+        }
+      ],
+      "Yanlış çıkarımlar": [
+        {
+          "Çıkarım": "Zarf Necmi’ye geldiğine göre Derya onu geri yollamıştır.",
+          "Neden yetersiz": "Sonuçtan tek bir yolculuk geçmişi çıkarır; Derya’nın hiç teslim almaması bu yoruma karşıdır."
+        },
+        {
+          "Çıkarım": "Kapalı zarfta adres değişemez.",
+          "Neden yetersiz": "Adresin yazısı değişmeden, pencerenin arkasındaki konumu değişebilir."
+        },
+        {
+          "Çıkarım": "Postacı doğru okuyorsa bütün işlem doğru olmalıdır.",
+          "Neden yetersiz": "Okuyucunun doğruluğu, ona gösterilen adresin alıcıya ait olmasını garanti etmez."
+        },
+        {
+          "Çıkarım": "Bütün pencere zarflarının içinde iki adres sırayla görünür.",
+          "Neden yetersiz": "Hareket alanı, katlama, pencere yeri ve adres düzeni buna elverişli olmalıdır."
+        }
+      ],
+      "İpucu sırası": [
+        "Zarfın Necmi’de olmasıyla, Derya’dan geri gelmesi aynı iddia mı?",
+        "Adres zarfın üstüne mi yazılı, içerideki bir şeyden mi okunuyor?",
+        "Sallamak yazıyı değiştirmez; neyi değiştirebilir?",
+        "Aynı kâğıtta alıcının adresinden başka hangi adres bulunabilir?",
+        "İki adresin farklı konumlarda pencereye gelebildiğini düşün; sonra bunun bu zarfta gerçekten mümkün olup olmadığını dene."
+      ],
+      "Spoiler vermeyen çekim planı": [
+        {
+          "Plan": "Kurulum",
+          "Görüntü": "Necmi’nin mektubu pencere zarfa koyduğu yakın plan. Pencere zarfı olduğu açıkça anlaşılır; içerideki bütün sayfa gösterilmez.",
+          "Dikkat": "İlk görünen alıcı adresi kısa süre okunabilir. Gönderici bloğunun ikinci olası konumunu henüz açığa çıkarma."
+        },
+        {
+          "Plan": "Beklenmedik teslim",
+          "Görüntü": "Aynı kapalı zarf Necmi’nin posta kutusunda. Zarfı tanıtan küçük bir kat izi veya el yazısı ayrıntısı korunur.",
+          "Dikkat": "İade damgası ekleme; sorunun özellikle vermediği bir iade işlemini görselleştirme."
+        },
+        {
+          "Plan": "Bağlı bilgiler",
+          "Görüntü": "Derya’nın teslim almadığını bildiren kısa konuşma ve postacının görünür adrese baktığı dış çekim.",
+          "Dikkat": "Postacıyı dalgın veya suçlu gösterecek oyunculuk kullanma; izleyicinin yanlış kişiyi suçlamasını yönetme."
+        },
+        {
+          "Plan": "Soru anı",
+          "Görüntü": "Necmi zarfı hafifçe sallar; bakışı pencereye gider ve görüntü donar.",
+          "Dikkat": "İkinci adresi tamamen gösteren kareyi çözüm bölümüne sakla. Çözümde aynı gerçek örneğin iki konumunu kesintisiz göster."
+        }
+      ],
+      "Dürüst kurgu ve zorluk değerlendirmesi": {
+        "Zorluk": "Orta. Pencere zarfı ipucu biliniyorsa ana hareket bulunabilir; ikinci katman doğru adresin yanlış kişiye ait olabileceğini fark etmektir.",
+        "Kurgu durumu": "Olağan bir nesneyle kurulmuş olası bir durumdur. Fiziksel örnek yapılmadan her ölçüde çalıştığı iddia edilmemelidir.",
+        "Bilgi yükü": "Uzman posta bilgisi gerekmez. Pencerenin içindeki kâğıdın okunması ve gevşek kâğıdın kayması yeterlidir.",
+        "Güçlü yan": "Zarf açılmadan aynı yazının farklı bir işlev kazanması ve ‘doğru okuma’ ile ‘doğru hedef’ arasındaki ayrım.",
+        "Zayıf yan": "Adres yerleşimi fazla elverişsiz çizilirse çözüm hileli görünür. Sırf son cümlede ikinci bir adres icat etmek yerine ayrıntılı çözümde iki bloğun başlangıçtan beri aynı kâğıtta olduğu gösterilmelidir.",
+        "Kesinlik sınırı": "Öncüller bu açıklamayı destekler; gerçek bir gönderinin her ara durağını tek başına kanıtlamaz."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 181,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/son_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": [
+      {
+        "baslik": "USPS — Window Envelope",
+        "url": "https://about.usps.com/publications/pub25/pub25_ch3_009.htm",
+        "not": "Zarf içindeki kâğıdın tüm hareket aralığında teslimat adresinin görünür kalmasını isteyen kılavuz, kaymanın gerçek bir tasarım konusu olduğunu doğrular. İki adresin sırayla aynı pencereye gelmesi, bu hikâyeye özel kâğıt/zarf yerleşimidir; standart zarfların hepsine atfedilmez. Türkiye için posta mevzuatı iddiası yapılmaz."
+      }
+    ]
+  },
+  {
+    "id": "182",
+    "ad": "Kaşıkları kim götürüyor",
+    "soru": "Küçük bir lokantada çay kaşıkları sık sık eksiliyordu. Eksilme, paket servis günlerinden çok salonda tatlı yenilen günlerde artıyordu. İşletmeci kimsenin çantasını aramadı. Bir hafta kâğıt peçete yerine bez peçete kullandı; kirli bezlerin ayrı toplanmasını ve yıkamaya gitmeden önce tek tek açılıp kontrol edilmesini istedi. Aynı personel çalışırken kaşık eksilmesi neredeyse durdu. Kaşıklar gerçekten biri tarafından lokantadan götürülüyor olmak zorunda mıydı? Peçeteyle birlikte değişen hangi işlem bu sonucu açıklayabilir; deney neden tek başına bir hırsızı belirlemezdi?",
+    "cevap": "Kaşıkların bir kısmı, kâğıt peçetelerin altında kalıp tatlı tabakları sıyrılırken çöpe gidiyor olabilir. Küçük kaşığı örten veya ona dolanan peçete, tabaktaki diğer artıklarla birlikte fark edilmeden atılır. Bez peçeteye geçildiğinde peçetelerin ayrı toplanıp tek tek açılması, içeride kalan kaşıkların yeniden bulunmasını sağlar. Sonucu açıklayan şey yalnız bezin cinsi değildir; toplama ve kontrol süreci de değişmiştir. Bez peçeteler de kontrol edilmeden çamaşır torbasına atılsaydı kaşıklar başka bir yerde kaybolmaya devam edebilirdi. Eksilmenin azalması, yanlışlıkla çöpe gitme açıklamasını güçlendirir; tek başına hırsızlığın hiç yaşanmadığını veya belirli bir kişinin suçlu olduğunu göstermez.",
+    "detaylar": {
+      "Ayrıntılı sahne ve öncüller": {
+        "Sahne": "İşletmeci, kapanışta kullanılan kaşıkların yıkanmış olanlarla birlikte sayılmasından sonra bir eksilme fark etmiştir. Olayı belirli bir çalışanla eşleştirmeden, hangi servis türünde arttığına bakar. Salonda yenen tatlılar küçük tabak, küçük kaşık ve peçeteyi aynı yerde buluşturur. Deneme haftasında peçetenin malzemesi kadar geri toplama yolu da değişir.",
+        "Sabit öncüller": [
+          "Eksilenler yeniden kullanılabilir küçük kaşıklardır; paket servisin tek kullanımlık kaşıkları sayıya karıştırılmaz.",
+          "Aynı personel çalışmaktadır; bu bilgi tek başına müşterilerin, siparişlerin ve dikkatin tamamen aynı kaldığını söylemez.",
+          "Bez peçeteler ayrı toplanır ve açılarak kontrol edilir. Bez kullanmak tek başına kaybı önleyen sihirli bir değişiklik değildir.",
+          "Denemede eksilme neredeyse durur; hiç kayıp kalmadığı veya bütün eski kayıpların sebebinin bulunduğu söylenmez.",
+          "Personelin çantasının aranmaması, çöp ve bulaşık akışını incelemeye engel değildir."
+        ],
+        "Açık bırakılan noktalar": [
+          "Kaşıkların daha önceki kayıplarının ne kadarı aynı nedene bağlıdır, henüz bilinmez.",
+          "Müşterilerin yanlışlıkla veya bilerek kaşık götürme ihtimali öncüllerle tamamen elenmez.",
+          "Deneme haftasında daha dikkatli çalışılması da sonuç üzerinde etkili olabilir; bu, malzemeyle işlem değişikliğini ayırmayı gerekli kılar."
+        ]
+      },
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Salonda tatlı yenmesiyle kaşık kaybının artması kime işaret eder?",
+          "Cevap çerçevesi": "Önce bir kişiye değil, küçük tabakların temizlenme yoluna işaret edebilir. Aynı ilişki, kaşıkları tatlı müşterilerinin almasıyla da oluşabileceği için tek başına suçlu seçtirmez."
+        },
+        {
+          "Soru": "Bir eşyayı lokantadan çıkaran kişi mutlaka onu almak istemiş midir?",
+          "Cevap çerçevesi": "Hayır. Çöpü taşıyan kişi, peçeteyle birlikte atıldığını fark etmediği kaşığı da dışarı çıkarmış olabilir."
+        },
+        {
+          "Soru": "Bez peçete kullanmakla bezleri açıp kontrol etmek aynı değişken mi?",
+          "Cevap çerçevesi": "Değildir. Malzeme değişikliği görünürlüğü etkileyebilir; kontrol süreci ise kaçan kaşığı yeniden yakalayabilir. Sonucu yalnız malzemeye bağlamak eksik olur."
+        },
+        {
+          "Soru": "Hangi ek bulgu ana açıklamayı en doğrudan destekler?",
+          "Cevap çerçevesi": "Servisten yeni kaldırılan peçetenin kıvrımından veya çöpe gidecek tabak artıklarının arasından kaşık çıkması. Bu, en azından o kaşığın izlediği yolu gösterir."
+        }
+      ],
+      "Adım adım çözüm": [
+        "‘Eksik kaşık’ gözlemini ‘çalınan kaşık’ yorumundan ayır.",
+        "Kaybın hangi servis biçiminde arttığına bak; tatlı tabağı, küçük kaşık ve peçetenin ortak yolunu düşün.",
+        "Masadan kaldırma, tabak sıyırma, bulaşık ayırma ve çöp atma aşamalarını sırayla izle.",
+        "Peçetenin altında görülemeyen bir kaşığın artık sanılarak atılabileceğini kur.",
+        "Bez denemesinde sadece nesnenin değil, peçetenin çöpten ayrılıp açılarak kontrol edilmesinin de değiştiğini fark et.",
+        "Bulunan kaşıkların hangi aşamada çıktığını kaydet. Kontrolde çıkan kaşık ile yalnız genel sayının düzelmesini farklı güçte bulgular olarak değerlendir.",
+        "Sonucu bütün eski kayıplara ve belirli bir kişinin niyetine yaymadan, önce gözlenen süreç için kullan."
+      ],
+      "Alternatif açıklamalar ve nasıl ayrılır": [
+        {
+          "Açıklama": "Bazı müşteriler kaşıkları kâğıt peçeteye sarıp yanlışlıkla veya bilerek götürüyor olabilir.",
+          "Öncüllerle uyumu": "Tatlı servisi ile artışı ve toplanan bez peçeteler dönemindeki azalmayı açıklayabilir.",
+          "Sınırı": "Sadece sayım sonucu, müşterinin niyetini veya kimliğini göstermez. Peçete içinden lokantada bulunan kaşıklar bu yola çıkmamış olur.",
+          "Ayırıcı gözlem": "Masadan kaldırılır kaldırılmaz tabak ve peçeteleri kontrol et. Kaşıkların daha müşteri dışarı çıkmadan atık akışında bulunması, en azından bu örnekler için dışarı götürme açıklamasını gereksiz kılar."
+        },
+        {
+          "Açıklama": "Kaşıklar çöpe değil, kirli bezlerin arasına veya bulaşık alanındaki başka bir kaba karışıyor olabilir.",
+          "Öncüllerle uyumu": "Daha düzenli ayırma işleminin kaybı azaltmasını açıklar.",
+          "Sınırı": "Bu açıklama için kaşığın bulunduğu son yer önemlidir; tüm kayıplar otomatik olarak çöpe bağlanamaz.",
+          "Ayırıcı gözlem": "Çöp, peçete kabı ve bulaşık kaplarını servis akışının sonunda ayrı incele. Kaşık hangi kapta çıkıyorsa o yol üzerinde düzeltme yapılır."
+        },
+        {
+          "Açıklama": "Deneme nedeniyle personel daha dikkatli davranmış veya bilinçli bir götürme davranışı durmuş olabilir.",
+          "Öncüllerle uyumu": "Aynı çalışanlar varken eksilmenin azalması bu olasılığı mantıken elemez.",
+          "Sınırı": "Kayıp azalması, nedenin mutlaka peçetenin fiziksel yapısı olduğunu göstermez; aynı şekilde birini suçlamaya da yetmez.",
+          "Ayırıcı gözlem": "Kontrol sürecini koruyarak kâğıt peçeteye dönüldüğünde de kayıp azalıyorsa süreç değişikliği öne çıkar. Deneme kimseyi suçlamak için değil, nesnenin izlediği yolu görmek için yapılır."
+        }
+      ],
+      "Yanlış çıkarımlar": [
+        {
+          "Çıkarım": "Eşya sayısı azalıyorsa biri çalıyordur.",
+          "Neden yetersiz": "Yanlış ayırma, çöpe atma, başka kapta birikme veya sayım zamanı da eksik görünüm yaratabilir."
+        },
+        {
+          "Çıkarım": "Aynı personel çalıştığına göre insan davranışı değişmemiştir.",
+          "Neden yetersiz": "Denemeyi bilmek, kontrol edilmek ve yeni iş akışı aynı kişilerin davranışını değiştirebilir."
+        },
+        {
+          "Çıkarım": "Bez peçete kaşık yutmaz; sorun kesin çözülür.",
+          "Neden yetersiz": "Bez kıvrımlarında da kaşık kalabilir. Ayrı açıp kontrol etme adımı çıkarılırsa çözüm eksik kalır."
+        },
+        {
+          "Çıkarım": "Eksilme durduğuna göre geçmişte hırsızlık hiç olmamıştır.",
+          "Neden yetersiz": "Yeni bulgu belirli bir kayıp yolunu açıklayabilir; geçmişteki bütün olayların tek nedeni olduğunu kanıtlamaz."
+        }
+      ],
+      "İpucu sırası": [
+        "Kayıp bir eşya, bina dışına mutlaka birinin cebinde mi çıkar?",
+        "Tatlı tabağı kaldırıldıktan sonra peçete ve kaşık hangi aşamalardan geçiyor?",
+        "Küçük kaşığın görünmesini ne engelleyebilir?",
+        "Bez peçete kadar, bezlerin ne yapıldığına da bak.",
+        "Kontrolde bulunan bir kaşıkla, haftalık toplamın düzelmesi aynı güçte kanıt değildir."
+      ],
+      "Spoiler vermeyen çekim planı": [
+        {
+          "Plan": "Eksilme",
+          "Görüntü": "Kapanışta kaşıklık ve işletmecinin kısa sayım notu. Çalışanların sıradan işlerine devam ettiği geniş plan.",
+          "Dikkat": "Bir kişiyi gizlice cebine uzanırken gösterme; çekim hırsızlık açıklamasını baştan doğru ilan etmemeli."
+        },
+        {
+          "Plan": "İlişki",
+          "Görüntü": "Bir gün paket servis hazırlığı, başka bir gün salondaki tatlı masaları. Kaşık ve peçeteler doğal biçimde masada görünür.",
+          "Dikkat": "Kaşığın peçetenin altına girip çöpe düştüğü anı henüz gösterme."
+        },
+        {
+          "Plan": "Deneme",
+          "Görüntü": "Bez peçeteler ve ayrı toplama kabı. İşletmeci, bezlerin yıkamaya gitmeden açılıp kontrol edileceğini söyler.",
+          "Dikkat": "Ayrı kontrol adımı görsel veya sözlü olarak mutlaka yer alsın; yalnız peçete rengini değiştirmekle yetinme."
+        },
+        {
+          "Plan": "Soru",
+          "Görüntü": "Kapanışta yeniden dolu görünen kaşıklık ve işletmecinin düşünceli yüzü.",
+          "Dikkat": "Peçete kıvrımındaki kaşığı çözüm bölümüne sakla. Çözümde ise aynı iş akışını kesintisiz göstererek nesnenin yolunu görünür kıl."
+        }
+      ],
+      "Dürüst kurgu ve zorluk değerlendirmesi": {
+        "Zorluk": "Orta. Çöpe gitme açıklaması çabuk bulunabilir; asıl ikinci katman bunun kimin suçlu olduğunu belirlemediğini ve birden fazla işlemin değiştiğini ayırmaktır.",
+        "Kurgu durumu": "Bilinen bir lokanta kayıp mekanizması üzerine kurulu yeni bir sahnedir. Yeni bir fiziksel buluş olarak sunulmaz.",
+        "Bilgi yükü": "Uzman mutfak bilgisi gerekmez; küçük nesnenin peçete altında görünmeyebilmesi ve iş akışında farklı kaplara gitmesi yeterlidir.",
+        "Güçlü yan": "Kişi aramaktan süreç aramaya geçiş, aynı sonuca götüren farklı niyetler ve somut bir nesne yolu.",
+        "Zayıf yan": "Bez peçete tek başına çözüm gibi anlatılırsa nedensellik eksik kalır. Fazla kontrol ayrıntısı verilirse ana cevap kolaylaşır; sunumda süreç açık ama sonuç gizli tutulmalıdır.",
+        "Kesinlik sınırı": "Azalan kayıp bir hipotezi destekler. Belirli bir peçetede kaşık bulunması o örneğin yolunu daha doğrudan gösterir; hiçbiri bütün geçmişi tek başına açıklamaz."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 182,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/son_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": [
+      {
+        "baslik": "US20070204888A1 — Discarded flatware",
+        "url": "https://patents.google.com/patent/US20070204888A1/en",
+        "not": "Patent başvurusunun arka planı çatal-kaşıkların yiyecek atığıyla ve kirli masa tekstiliyle kaybolabilmesini anlatır. Bu bir kayıp oranı araştırması değildir; lokanta deneyi ve sonucu kurgudur. Bez peçete tek başına çözüm garantisi sayılmaz."
+      }
+    ]
+  },
+  {
+    "id": "183",
+    "ad": "Sahnede olmayan saat",
+    "soru": "Bir editöre aynı oyun hakkında iki eleştiri yazısı geldi. Yazarlar birbirini tanımıyordu. İkisi de sahnenin solundaki saatin bütün oyun boyunca aynı dakikayı gösterdiğini yazmış, bunu ailede hayatın durmasına bağlamıştı. Editör de o gösteriyi izlemişti: Sahnenin solunda saat yoktu. İki yazarın o akşam salonda bulunduğu da biliniyordu. Editör hemen kopya suçlaması yapmadı; önce oyun başlamadan dağıtılan kitapçıkları istedi. Orada ne arıyor olabilir? Bulacağı şey benzerliği açıklasa bile, yazarların hangi iddiasını yine de doğrulamayacaktı?",
+    "cevap": "Kitapçıkta, saatin hâlâ bulunduğu eski bir prova dekorunun fotoğrafı yer alıyor olabilir. İki yazar aynı görüntüyü hatırlatıcı kaynak olarak kullanıp fotoğraftaki ayrıntıyı o akşamki sahnede gördüklerini sanmış veya öyle aktarmış olabilir. Bu ortak kaynak, aynı yanlış ayrıntının doğrudan birbirlerinden kopyalamadan da yazılabileceğini gösterir. Fakat kitapçıkta bir saat görmek, saatin o gösteride sahnede bulunduğunu veya bütün oyun boyunca aynı dakikayı gösterdiğini kanıtlamaz. Prova fotoğrafı, gösterinin tamamında ne bulunduğunu ve saatin ilerleyip ilerlemediğini göstermez. Öte yandan ortak fotoğrafın bulunması, yazarların kesinlikle birbirlerinden kopyalamadığını da göstermez; biri ötekinden almış, ilk yazar da fotoğraftan yanılmış olabilir.",
+    "detaylar": {
+      "Ayrıntılı sahne ve öncüller": {
+        "Sahne": "Yerel gazetenin editörü, aynı akşam izlediği oyun hakkında gönderilen iki metni karşılaştırmaktadır. Metinler bütünüyle aynı değildir; dikkat çeken şey aynı somut sahne ayrıntısının ve ona dayalı benzer bir yorumun bulunmasıdır. Editör o akşamki dekorda bu saatin bulunmadığını bilmektedir. İki yazarın seyirciler arasında bulunmuş olması, oyuna hiç gitmeden yazdıkları şeklindeki kolay açıklamayı zayıflatır.",
+        "Sabit öncüller": [
+          "Saatin durmuş olmasıyla yer değiştirmemesi değil, zaman göstergesinin ilerlememesi kastediliyor. O gösteride bu saatin bulunduğu iddiası da yanlıştır.",
+          "O akşamki sahnenin solunda saat bulunmadığı kurgunun sabit gözlemidir. Çözüm bunu unutkan editör varsayımıyla iptal etmez.",
+          "İki yazarın birbirini tanımaması, aynı kaynaklara erişemeyeceklerini veya birbirlerinin metinlerini hiçbir yoldan göremeyeceklerini tek başına kanıtlamaz.",
+          "Kitapçık bütün seyircilere gösteriden önce dağıtılabilen ortak bir kaynaktır.",
+          "Eski prova fotoğrafı bir çözüm olasılığıdır; soru sorulurken kitapçığın içeriği henüz açıklanmaz."
+        ],
+        "Açık bırakılan noktalar": [
+          "Yazarların benzer ayrıntıya hangi aktarım yoluyla ulaştığı başlangıçta bilinmez.",
+          "Kitapçıkta fotoğrafın yanı sıra tanıtım metni bulunup bulunmadığı çözüm araştırmasına bırakılır.",
+          "Benzer yorumun bağımsız kurulmuş mu, konuşmayla paylaşılmış mı, doğrudan alınmış mı olduğu ek kanıt gerektirir."
+        ]
+      },
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Aynı nadir yanlış, tek başına birinin ötekinden kopyaladığını gösterir mi?",
+          "Cevap çerçevesi": "Ortak bir bilgi kökeni aramayı anlamlı kılar; bu köken diğer yazar olmak zorunda değildir. Kitapçık, fotoğraf, tanıtım metni veya üçüncü bir konuşmacı olabilir."
+        },
+        {
+          "Soru": "Salonda bulunmak ile doğru sahne ayrıntısı aktarmak neden aynı şey değildir?",
+          "Cevap çerçevesi": "Kişi gösteride bulunup sonradan notlarını veya fotoğrafları yanlış kullanabilir. Katılım, her cümlenin doğrudan gözleme dayandığını garanti etmez."
+        },
+        {
+          "Soru": "Tek bir fotoğraftan zaman içinde ne çıkarılamaz?",
+          "Cevap çerçevesi": "Bir saatin aynı dakikayı göstermeye devam ettiği veya bütün oyun boyunca sahnede kaldığı çıkarılamaz. Bunun için farklı zamanları kapsayan gözlem gerekir."
+        },
+        {
+          "Soru": "Yanlış gözlem ile edebî yorum nasıl ayrılmalıdır?",
+          "Cevap çerçevesi": "‘Saat şu dakikada kaldı’ somut bir iddiadır; ‘ailede zaman durmuş gibiydi’ yorumdur. Yorumun mümkün olması, dayandığı yanlış sahne bilgisini doğru yapmaz."
+        }
+      ],
+      "Adım adım çözüm": [
+        "İki metindeki ortak noktayı ayır: aynı somut yanlış ve ona bağlı benzer yorum.",
+        "‘Birbirini tanımıyorlar’ öncülünü tam bağımsızlık kanıtı sayma; ortak malzemeyi düşün.",
+        "Editörün istediği nesneyi ipucu kabul et: kitapçık, yazarların ikisinin de gösteriden önce görmüş olabileceği bir kaynaktır.",
+        "Kitapçıktaki görselin o akşamki dekoru değil, önceki bir prova düzenini gösterebileceğini kur.",
+        "Saatin fotoğrafta bulunmasının yanlış ayrıntının kaynağını açıklayabileceğini fark et.",
+        "Görüntü kaynağını bulmayı aktarım yolunu kesin bulmakla karıştırma; doğrudan kopyalama ihtimali hâlâ ayrı incelenebilir.",
+        "Son olarak fotoğrafın süre iddiasını neden karşılamadığını belirt: tek kare, bütün gösteri boyunca değişmeme kanıtı değildir."
+      ],
+      "Alternatif açıklamalar ve nasıl ayrılır": [
+        {
+          "Açıklama": "Yazarlardan biri diğerinden kopyalamış, ilk yanlış ise kitapçıktan gelmiş olabilir.",
+          "Öncüllerle uyumu": "Ortak yanlışın kitapçıkta bulunmasıyla çelişmez; bilgi zinciri iki aşamalı olabilir.",
+          "Sınırı": "Sadece ortak yanlış ve benzer yorum, bu zincirin hangi yönde işlediğini göstermez.",
+          "Ayırıcı gözlem": "Tarihli taslaklar, gönderim sırası ve kitapçıkta bulunmayan özgün cümlelerin de aynı olup olmadığı incelenir. Taslak tarihi tek başına her türlü ortak kaynağı elemez."
+        },
+        {
+          "Açıklama": "İki yazar aynı tanıtım metninden veya gösteri sonrası aynı konuşmadan etkilenmiş olabilir.",
+          "Öncüllerle uyumu": "Hem yanlış saati hem benzer sembolik yorumu ortaklaştırabilir.",
+          "Sınırı": "Kitapçıkta yalnız fotoğraf bulunursa benzer yorumun kaynağını ayrıca açıklamak gerekir; aynı yoruma bağımsız varmak da mümkündür.",
+          "Ayırıcı gözlem": "Fotoğrafın alt yazısı, basın metni ve kitapçığın diğer sayfaları karşılaştırılır. Aynı sıra dışı cümlenin kaynakta bulunması, söz benzerliğinin başka bir ortak kökenini gösterir."
+        },
+        {
+          "Açıklama": "Yazarlar eski bir gösteriye ilişkin notlarını o akşamın eleştirisine taşımış olabilir.",
+          "Öncüllerle uyumu": "Eski dekorda saat varsa, salonda bulunmuş olmalarıyla birlikte yanlış ayrıntıyı açıklayabilir.",
+          "Sınırı": "İkisinin de aynı eski düzeni görmüş olmasını veya aynı eski not kaynağını kullanmasını gerektirir; mevcut bilgiler bunu doğrulamaz.",
+          "Ayırıcı gözlem": "Daha önce izledikleri tarihler, eski notları ve farklı dekorların görüntüleri karşılaştırılır. Bu yolda da yalnız benzerlikten niyet çıkarılmaz."
+        }
+      ],
+      "Yanlış çıkarımlar": [
+        {
+          "Çıkarım": "Aynı yanlış varsa kesinlikle biri ötekinden almıştır.",
+          "Neden yetersiz": "Aynı yanlışın ortak kaynağı üçüncü bir malzeme olabilir."
+        },
+        {
+          "Çıkarım": "Kitapçıkta saat çıkarsa kopyalama ihtimali tamamen biter.",
+          "Neden yetersiz": "Ortak kaynak doğrudan kopyalamanın gerekli olmadığını gösterir; yaşanmadığını kanıtlamaz."
+        },
+        {
+          "Çıkarım": "İkisi de salondaymış; yazdıkları gözlem doğrudur.",
+          "Neden yetersiz": "Katılmak, gözlemlemek ve yazarken doğru kaynak kullanmak farklı aşamalardır."
+        },
+        {
+          "Çıkarım": "Fotoğraftaki saatin akrebi ve yelkovanı görünüyorsa, saatin durmuş olduğu anlaşılır.",
+          "Neden yetersiz": "Çalışan bir saat de tek fotoğrafta tek bir zamanı gösterir. Duruş için zaman içinde karşılaştırma gerekir."
+        },
+        {
+          "Çıkarım": "Edebî yorum öznel olduğu için sahnede saat bulunması önemsizdir.",
+          "Neden yetersiz": "Yorum özgürlüğü, gerçekleşmemiş bir sahne olayını gözlem diye aktarmanın doğruluğunu sağlamaz."
+        }
+      ],
+      "İpucu sırası": [
+        "İki kişinin aynı şeyi yanlış bilmesi için birbirini tanıması şart mı?",
+        "Salona giren herkesin eline geçebilen ortak nesneye bak.",
+        "Tanıtım görseli her zaman izlediğin geceyle aynı dekoru mu gösterir?",
+        "Bir fotoğrafın gösterdiği an ile ‘bütün oyun boyunca’ ifadesi arasındaki fark nedir?",
+        "Ortak kaynak bulununca hem benzerliğin kökenini hem aktarım yolunu ayrı değerlendir."
+      ],
+      "Spoiler vermeyen çekim planı": [
+        {
+          "Plan": "İki metin",
+          "Görüntü": "Editör masasında iki farklı başlıklı eleştiri. İkisinde de saatin aynı dakikayı gösterdiğine ilişkin cümle vurgulanır.",
+          "Dikkat": "Metinleri bütünüyle aynı göstermeyerek doğrudan kopya izlenimini kesinleştirme."
+        },
+        {
+          "Plan": "Gerçek sahne",
+          "Görüntü": "O akşamki dekorun sahne solunu anlaşılır gösteren geniş plan.",
+          "Dikkat": "Kadraj dışında saat varmış gibi bir açık bırakma; söz konusu sahne bölgesinde saat bulunmadığı net olsun."
+        },
+        {
+          "Plan": "Ortak malzeme",
+          "Görüntü": "Fuayede herkese aynı kapaklı kitapçığın verilmesi ve editörün iki nüshayı istemesi.",
+          "Dikkat": "İç sayfadaki eski prova fotoğrafını henüz açma; kitapçık ipucunu gizleyerek değil, içeriğini erteleyerek koru."
+        },
+        {
+          "Plan": "Soru ve çözüm ayrımı",
+          "Görüntü": "Editör kitapçığı açmak üzereyken soru sorulur. Çözümde eski prova fotoğrafı ile o geceki dekor yan yana gösterilir.",
+          "Dikkat": "Fotoğraftaki saatin tek kare olması, durduğu iddiasını görselleştirmek için hareketli veya donmuş bir saat animasyonuna çevrilmesin."
+        }
+      ],
+      "Dürüst kurgu ve zorluk değerlendirmesi": {
+        "Zorluk": "Orta ile zor arası. Ortak kaynak bulunabilir; asıl güçlük aynı yanlışın neyi kanıtlayıp neyi kanıtlamadığını ve fotoğrafın süreyi gösteremediğini ayrı tutmaktır.",
+        "Kurgu durumu": "Editoryal bir olasılık hikâyesidir. İki yazarın aynı hatayı yapması elverişli bir kurgu tesadüfüdür; psikolojik bir yasa gibi anlatılmaz.",
+        "Bilgi yükü": "Tiyatro veya yayıncılık uzmanlığı gerekmez. Prova fotoğrafının son gösteriden farklı olabileceği ve herkesin aynı kitapçığı görebileceği anlaşılır bilgilerle çalışır.",
+        "Güçlü yan": "Suçlama yerine ortak köken araştırması, katılım ile doğru aktarımın ayrılması, anlık görüntü ile süre iddiasının çatışması.",
+        "Zayıf yan": "Kitapçık soruda hiç görünmezse çözüm sonradan kaynak icat ediyor gibi olur. Çok erken açılırsa ana cevap kolaylaşır.",
+        "Kesinlik sınırı": "Kitapçıkta eski saat fotoğrafının bulunması güçlü bir ortak kaynak ihtimali verir; iki metnin bütün üretim geçmişini kesin olarak belirlemez."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 183,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/son_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": []
+  },
+  {
+    "id": "184",
+    "ad": "Eski kayıplar temiz dolapta",
+    "soru": "Aynur’un evinde yıkamadan sonra sık sık tek çorap kalıyordu. Makinenin kapak lastiğine, filtreye ve sepetin altına bakılmış; eksikler bulunamamıştı. Kızı bir süre hangi gün ne yıkandığını not etti. Tek kalan çoraplar, küçük çamaşırların nevresimlerle birlikte yıkandığı günlerde artıyordu. Sonraki yıkamada makinenin ayarını değiştirmedi; yalnız nevresimlerin düğmelerini kapattı. O gün yeni bir eksik çıkmadı. Buna rağmen eski kayıpları aramak için kirli sepetini değil, temiz çamaşır dolabını açtı. Neyi düşünmüş olabilir? Son yıkamanın sorunsuz geçmesi hangi açıklamayı destekler, hangisini tek başına kanıtlamaz?",
+    "cevap": "Açık nevresimlerin içine yıkama sırasında küçük çamaşırlar girmiş olabilir. Nevresim bir torba gibi davranır; çorap köşede veya katın içinde kalır. Nevresim bu hâliyle kurutulup katlanırsa çorap da temiz dolaba taşınır. Bu yüzden eski kayıplar makinenin içinde değil, daha önce yıkanmış nevresimlerin içinde aranmalıdır. Düğmeleri kapatmak yeni girişleri azaltabilir; fakat her açıklığı kesin kapatmaz ve tek sorunsuz yıkama bu sebebin bütün eski kayıpları açıkladığını göstermez. Temiz nevresimleri tamamen açıp ters çevirmek, köşelerini kontrol etmek ve içlerinden eksik çorap çıkması açıklamayı daha doğrudan destekler. Düğme denemesi bir hipotez kurdurur; içeride bulunan çorap ise en azından kendi yolculuğuna somut iz sağlar.",
+    "detaylar": {
+      "Ayrıntılı sahne ve öncüller": {
+        "Sahne": "Evde kullanılan nevresimler, içleri boşaltıldıktan sonra diğer çamaşırlarla aynı makineye atılmaktadır. Kuruyan büyük parçalar bazen köşeleri tek tek kontrol edilmeden katlanır. Kız, her tek çorabı görünmez bir makine arızasına bağlamak yerine, hangi yüklerle birlikte eksik çıktığına bakar. Bir sonraki yükte yalnız nevresimin açıklığını değiştirmek, dikkatini makineden çamaşırların birbirleriyle ilişkisine taşır.",
+        "Sabit öncüller": [
+          "Nevresim, yorganın geçirildiği içi boş bir kılıftır; yorganla birlikte yıkanması varsayılmaz.",
+          "Eski eksiklerin makinenin erişilen bölümlerinde bulunmaması, bütün mekanik kaçış yollarının kesin elendiği anlamına gelmez.",
+          "Çorapların nevresim günleriyle ilişkisi gözlenmiştir; sadece bir kez birlikte olmaları gerekçe yapılmaz.",
+          "Denemede düğmeler kapatılmıştır. Düğmeler arası boşluklar ve farklı nevresim biçimleri nedeniyle içeri girişin her durumda imkânsız olduğu söylenmez.",
+          "Temiz dolapta hâlâ önceki yıkamalardan katlanmış nevresimler bulunmaktadır; arama için gerekli nesneler ortadan kaldırılmamıştır."
+        ],
+        "Açık bırakılan noktalar": [
+          "Kaybolduğu sanılan her çorap gerçekten o yıkamaya girmiş midir, her örnek için bilinmeyebilir.",
+          "Aynı evde birden fazla kayıp yolu bulunabilir.",
+          "Düğme kapatma ile birlikte daha dikkatli yükleme veya katlama yapılmış olması sonucu etkileyebilir."
+        ]
+      },
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Bir eşyanın yıkamadan sonra görünmemesi, makineden çıkmadığı anlamına gelir mi?",
+          "Cevap çerçevesi": "Hayır. Başka bir çamaşırın içinde makineden çıkmış, kurumuş ve dolaba kaldırılmış olabilir."
+        },
+        {
+          "Soru": "Neden kirli sepeti yerine temiz dolap?",
+          "Cevap çerçevesi": "Önerilen yol kaybı geçmiş yıkamalardan sonra da sürdürür: çorap, onu taşıyan temiz nevresimle birlikte depolanmıştır."
+        },
+        {
+          "Soru": "Düğmeleri kapatmak neden makinenin ayarını değiştirmekten daha ilgili bir deneme olabilir?",
+          "Cevap çerçevesi": "Şüphe yıkama programının yok etmesi değil, kılıfın açıklığından içeri girilmesidir. Müdahale önerilen mekanizmanın giriş noktasına yönelir."
+        },
+        {
+          "Soru": "Dolaptan tek bir eksik çorap çıkarsa ne öğrenilir?",
+          "Cevap çerçevesi": "O çorabın temiz çamaşırla saklandığı öğrenilir. Bütün öteki kayıpların aynı yerde olduğu veya makinede hiç başka sorun olmadığı sonucu çıkmaz."
+        }
+      ],
+      "Adım adım çözüm": [
+        "‘Makine çorap yiyor’ sözünü açıklama olarak değil, kaybolma hissinin tarifi olarak ele al.",
+        "Eksiklerin nevresimle birlikte yıkanan yüklerde artmasını, nesneler arası ilişki ipucu say.",
+        "Büyük içi boş kılıfın küçük bir parçayı içine alıp gizleyebileceğini düşün.",
+        "Yıkamayı bitiş noktası yapma; kurutma, katlama ve dolaba kaldırma aşamalarını da izle.",
+        "Bu zincir çorabı temiz dolaba taşıdığı için arama yerini değiştir.",
+        "Katlanmış nevresimleri tamamen aç, köşeleri ve iç yüzü kontrol et; yalnız dolabın rafına dışarıdan bakmak yetmez.",
+        "Düğme denemesini yeni girişleri azaltan bir destek olarak değerlendir; aynı ölçüdeki sonraki yüklerde benzer ilişkinin sürüp sürmediğine bak.",
+        "Bulunan nesneyi kendi örneği için kanıt say; tüm kayıpları tek nedene zorla bağlama."
+      ],
+      "Alternatif açıklamalar ve nasıl ayrılır": [
+        {
+          "Açıklama": "Çoraplar nevresimin içine değil, büyük çamaşırların katları veya başka giysilerin kolları arasına sıkışıyor olabilir.",
+          "Öncüllerle uyumu": "Makinede bulunmamalarını ve temiz dolaba taşınmalarını açıklar.",
+          "Sınırı": "Yalnız nevresimin düğmelerini kapatmanın etkisini daha dolaylı açıklar. Yeni yükteki dikkat artışı ayrıca rol oynamış olabilir.",
+          "Ayırıcı gözlem": "Çorabın bulunduğu konumu kaydet: kılıfın iç köşesinde mi, dış katında mı, başka bir giysinin içinde mi? Bulunduğu yer mekanizmayı ayırır."
+        },
+        {
+          "Açıklama": "Çiftlerin bir teki yıkamadan önce yatak altında, sepette veya başka çekmecede kalmış olabilir.",
+          "Öncüllerle uyumu": "Bazı yüklerden sonra tek çorap kalmasını açıklayabilir.",
+          "Sınırı": "Yükteki iki eşin başlangıçta gerçekten bulunduğu doğrulanmışsa bu örnek için zayıflar. Nevresim günleriyle düzenli ilişkinin de ayrıca açıklanması gerekir.",
+          "Ayırıcı gözlem": "Bir sonraki yükün eşlerini yüklemeden önce birlikte görmek ve sonrasında kontrol etmek, gerçek kayıp ile baştan eksik çifti ayırır."
+        },
+        {
+          "Açıklama": "Makinenin erişilmeyen bir bölümünde bazı küçük parçalar birikiyor olabilir.",
+          "Öncüllerle uyumu": "Filtre ve kapak lastiğinin boş çıkması bu olasılığı mantıken tamamen elemez.",
+          "Sınırı": "Temiz nevresimin içinden çıkan belirli çorabı bu yol açıklamaz. Bütün kayıpları tek bir mekanik soruna bağlamak gereksizdir.",
+          "Ayırıcı gözlem": "Önce açılabilen temiz kılıflar ve giysiler kontrol edilir. Bu bilmece makineyi sökme gereği doğurmaz; somut bir iç bulgu olmadan arıza kesinleştirilmez."
+        }
+      ],
+      "Yanlış çıkarımlar": [
+        {
+          "Çıkarım": "Filtre boşsa çorap evde yoktur.",
+          "Neden yetersiz": "Filtre arama alanlarından yalnız biridir; çorap başka bir parçanın içinde dolaşıyor olabilir."
+        },
+        {
+          "Çıkarım": "Temiz dolapta kirli çorap aranmaz.",
+          "Neden yetersiz": "Çorap yıkanmış olabilir; aranan şeyin kayıp olması kirli kalmasını gerektirmez."
+        },
+        {
+          "Çıkarım": "Düğmeleri kapattık, bir kez kayıp olmadı; bütün sorun kanıtlandı.",
+          "Neden yetersiz": "Tek sonuç rastlantı, yük farkı veya artan dikkatle de oluşabilir."
+        },
+        {
+          "Çıkarım": "Düğmeli bir nevresimin içine hiçbir küçük parça giremez.",
+          "Neden yetersiz": "Düğmeler arasındaki açıklık ve kılıfın biçimi değişebilir; müdahale riski azaltabilir, mutlak engel olmayabilir."
+        },
+        {
+          "Çıkarım": "Bir çorap bulunduysa bütün eşler aynı nevresimdedir.",
+          "Neden yetersiz": "Aynı evde farklı yıkamalardan ve farklı nedenlerden kalan eksikler bulunabilir."
+        }
+      ],
+      "İpucu sırası": [
+        "Kaybolan şeyin yalnız başına hareket ettiğini varsaymak zorunda mısın?",
+        "Nevresim, çarşaf gibi tek bir yüzey mi, içine bir şey girebilen bir kılıf mı?",
+        "Kurutma ve katlamadan sonra bu kılıf nereye gidiyor?",
+        "Düğmeyi kapatmak hangi olası giriş yolunu değiştirir?",
+        "Yeni yıkama için kurduğun açıklama eski kayıpların arama yerini de değiştiriyor mu?"
+      ],
+      "Spoiler vermeyen çekim planı": [
+        {
+          "Plan": "Tek kalan eş",
+          "Görüntü": "Masada birkaç tek çorap, boş filtre ve kontrol edilmiş sepet altı.",
+          "Dikkat": "Makine içindeki gizli bir bölmeyi tehditkâr biçimde gösterme; arıza yorumunu doğrulanmış gibi sunma."
+        },
+        {
+          "Plan": "Gündelik kayıt",
+          "Görüntü": "Kızın kısa yük notları ile nevresimlerin asılı olduğu çamaşırlık.",
+          "Dikkat": "Notta gerçekçi, az sayıda gözlem olsun; sayısal bir minimum veya hesap sorusuna dönüştürme."
+        },
+        {
+          "Plan": "Küçük müdahale",
+          "Görüntü": "Kızın nevresimin düğmelerini kapatması. Makine programı önceki çekimle aynı kalır.",
+          "Dikkat": "Kılıfın içine giren çorabı henüz gösterme. Düğmelerin kapandığını anlaşılır göster."
+        },
+        {
+          "Plan": "Eski kayıp sorusu",
+          "Görüntü": "Kız kirli sepete uzanmak yerine temiz çamaşır dolabını açar; katlı nevresimlerin önünde görüntü durur.",
+          "Dikkat": "Çözümde gerçek kılıf tamamen açılarak çorap çıkarılır. Kurguda sonradan gizli bir cep veya çift kat eklenmez."
+        }
+      ],
+      "Dürüst kurgu ve zorluk değerlendirmesi": {
+        "Zorluk": "Kolay ile orta arası. Ana mekanizma tanıdık olabilir; ikinci katman geçmiş kayıpların neden temiz dolapta aranacağı ve denemenin ne kadarını kanıtladığıdır.",
+        "Kurgu durumu": "Bilinen bir ev işi sorunundan kurulmuştur. Özgünlük iddiası çorabın nevresime girebilmesinde değil, şüphe ve arama yerinin aşamalı değişmesindedir.",
+        "Bilgi yükü": "Uzman cihaz bilgisi gerekmez. Kılıfın açıklığı, katlama ve depolama zinciriyle çözülebilir.",
+        "Güçlü yan": "Şüpheli makineden taşıyıcı çamaşıra geçiş; yeni kaybı önleme ile eski kaybı bulmanın aynı açıklamada birleşmesi.",
+        "Zayıf yan": "Nevresim düğmesi ayrıntısı cevabı bilen kişiye çok hızlı yol gösterir. Ayrıntı gizlenmemeli; zorluk, kesinlik ve alternatifleri ayırma bölümünde kurulmalıdır.",
+        "Kesinlik sınırı": "Sorunsuz tek yük hipotezi destekler. Kılıf içinde bulunan çorap daha somut bir bulgudur; bütün evdeki kayıpların ortak sebebi olduğu sonucuna otomatik geçilmez."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 184,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/son_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": [
+      {
+        "baslik": "Miele — Çamaşır makinesi kullanım kılavuzu, s.20",
+        "url": "https://media.miele.com/downloads/51/59/01_C7F12828BF8E1EEF8D892054141B5159.pdf#page=20",
+        "not": "Küçük parçaların içeri sarılmasını önlemek için nevresim ve yastık kılıflarının kapatılmasını önerir. Kayıp çorapların temiz dolaba taşınması bu fiziksel olasılıktan kurulmuş hikâyedir; bütün evlerdeki kayıplar için genel açıklama değildir."
+      }
+    ]
+  },
+  {
+    "id": "185",
+    "ad": "Aynı eşyaların eski fotoğrafları",
+    "soru": "Derya her seyahatinden önce evin aynı birkaç yerini telefonuyla fotoğraflıyordu. Yolda bu karelere bakınca rahatlıyor, onları kimseyle paylaşmıyordu. Bir yolculukta yanlışlıkla eski seyahatinin fotoğraflarını açtı. Aynı eşyalar aynı yerlerde görünmesine rağmen bu kez rahatlamadı. Sonraki çıkışında her karenin köşesine, o yolculuğun tarihi okunabilen biletini de koydu. Derya eşyaların varlığını kanıtlamaya çalışmıyorsa neyi hatırlamak istiyor olabilir? Eski görüntü neden yetmiyor; bilet neyi ayırmaya yardım ediyor, neyi tek başına kanıtlamıyordu?",
+    "cevap": "Derya’nın amacı, eşyanın evde bulunduğunu değil, o çıkış anında belirli bir durumda bırakıldığını hatırlamak olabilir: ütünün fişinin çekili olması, ocağın düğmesinin kapalı konumda bulunması veya musluğun kapalı olması gibi. Yolda ‘Bunu yapmış mıydım?’ diye düşündüğünde o çıkıştan aldığı görüntüye bakar. Eski karede aynı eşyanın aynı yerde durması bugünkü durumunu göstermez. Tarihi okunabilen bilet, fotoğraf grubunu o yolculukla eşleştirmesi için pratik bir işarettir. Çekim tarihi veya tarihli bir not da bu görevi görebilir. Bilet, fotoğrafın o gün çekildiğinin sahteciliğe dayanıklı kanıtı değildir; eski bir bilet yeniden kadraja konabilir. Fotoğraf da ancak gösterdiği durumu destekler: örneğin kapının kapalı görünmesi, kilidin gerçekten çevrildiğini tek başına göstermez.",
+    "detaylar": {
+      "Ayrıntılı sahne ve öncüller": {
+        "Sahne": "Derya, seyahate çıkmadan önce birkaç alışılmış son kontrol yapmaktadır. Görüntülerini başkasına raporlamak veya sosyal medyada paylaşmak için değil, yolda kendi hatırlaması için çekmektedir. Telefonunda önceki yolculuklardan kalan kareler hâlâ bulunduğundan, benzer kadrajlar arasından yanlış grubu açabilir. Eski fotoğrafları yolculuk dönüşünde sildiği söylenmez; eski kareye erişimin nasıl mümkün olduğu açık kalır.",
+        "Sabit öncüller": [
+          "Aynı nesnenin aynı yerde bulunması ile o nesnenin aynı anda aynı durumda bırakılması farklı bilgilerdir.",
+          "Fotoğraflar yola çıkmadan önce çekilir ve yolda açılır. Derya o görüntüleri kimseyle paylaşmaz.",
+          "Eski fotoğraf grubuna gerçekten erişebilir; daha önce bütün eski kareleri sildiği biçiminde çelişkili bir öncül yoktur.",
+          "Yeni karelerde biletin yalnız kenarı değil, yolculuk tarihi okunur biçimde görünür.",
+          "Biletin amacı Derya’nın benzer grupları ayırmasını kolaylaştırmaktır; mutlak tarih doğrulama sistemi kurmak değildir.",
+          "Fotoğrafın hangi eşya durumunu gösterebildiği ayrıca kontrol edilir. Ütü görüntüsünde fiş ve priz anlaşılmıyorsa fişin çekili olduğu iddiasına yeterli değildir."
+        ],
+        "Açık bırakılan noktalar": [
+          "Kısa soruda çekilen bütün noktalar sayılmaz. Ocak, ütü, musluk veya pencere gibi örnekler olası alt çözümlerdir.",
+          "Derya’nın tam olarak hangi son kontrolü en sık unuttuğu kesinleştirilmez.",
+          "Yoldaki rahatlama psikolojik bir gözlemdir; fotoğrafın bütün evin sonraki güvenliğini garanti ettiği anlamına gelmez.",
+          "Bir nesnenin çekimden sonra başka biri tarafından değiştirilip değiştirilmediği ayrı bir olasılıktır."
+        ]
+      },
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Bir eşyanın fotoğrafını çekmek, yalnız onun varlığını kaydetmek midir?",
+          "Cevap çerçevesi": "Hayır. Konum, düğme ayarı, fiş bağlantısı, açık veya kapalı oluşu ve üzerindeki gösterge gibi duruma ait bilgiler de kaydedilebilir."
+        },
+        {
+          "Soru": "Nesne ve yer değişmediyse eski kare neden işe yaramaz?",
+          "Cevap çerçevesi": "Sorulan şey bugün yapılan bir eylemdir. Önceki yolculukta çekilmiş fiş, bu çıkışta da çekildiğini göstermez."
+        },
+        {
+          "Soru": "Biletin hangi kısmı kadrajda işe yarar?",
+          "Cevap çerçevesi": "Derya’nın o yolculukla ilişkilendirebildiği okunur tarih. Tarihi görünmeyen rastgele bir kâğıt benzer fotoğraf gruplarını ayırmaya daha az yardımcı olur."
+        },
+        {
+          "Soru": "Bilet olmasa başka ne kullanılabilir?",
+          "Cevap çerçevesi": "Telefonun okunur çekim tarihi, açıkça ayrılmış bir fotoğraf grubu veya tarihli bir not pratik ayırıcı olabilir. Aynı işi yapabilmek için nesnenin mutlaka bilet olması gerekmez."
+        },
+        {
+          "Soru": "Kapı fotoğrafı ile kilit fotoğrafı aynı şeyi kanıtlar mı?",
+          "Cevap çerçevesi": "Kapının kapalı görünmesi yalnız bu görünüşü kaydeder. Kilidin çevrildiği ayrıca görülemiyorsa ‘kilitliydi’ sonucu fotoğraftan tek başına çıkmaz."
+        }
+      ],
+      "Adım adım çözüm": [
+        "Fotoğraf çekme davranışına otomatik olarak hatıra, paylaşım veya eşya listesi amacı yükleme.",
+        "Yolda bakınca rahatlamasını, çıkıştan önceki bir işi yapıp yapmadığını hatırlama ihtiyacıyla ilişkilendir.",
+        "Eski karede nesnelerin aynı kalmasına rağmen rahatlamamasını ana ayrım say: aranan bilgi nesnenin kimliği değil, bu çıkıştaki durumudur.",
+        "Görüntülenebilir bir örnek kur: ütü fişi prizden ayrı biçimde aynı karede görünür. Bu kare geçen ay çekildiyse bugünkü fiş için cevap vermez.",
+        "Biletin tarihini, benzer görüntüleri farklı yolculuk gruplarına ayıran bir işaret olarak yorumla.",
+        "Bilet veya fotoğraf tarihiyle yapılan pratik ayırmayı, değiştirilemez tarih kanıtı iddiasından ayır.",
+        "Son kontrolü kadrajın gerçekten gösterdiği ölçüde ifade et. Fiş görünüyorsa fiş hakkında; yalnız kapalı kapı görünüyorsa kapalı kapı hakkında konuş.",
+        "Kısa sorunun tek bir cihazı seçtirmediğini kabul et; o çıkışa özgü durum kaydı ana cevaptır, cihaz örnekleri onun alt olasılıklarıdır."
+      ],
+      "Alternatif açıklamalar ve nasıl ayrılır": [
+        {
+          "Açıklama": "Derya, ayrılmadan önce başka bir işi tamamladığını kaydediyor olabilir: bitkiye su koymak, hayvanın kabını doldurmak veya gerekli bir eşyayı çantaya yerleştirmek gibi.",
+          "Öncüllerle uyumu": "Eski karelerin bugünkü eylem için yetmemesini ve yolculuk tarihinin önemini açıklar.",
+          "Sınırı": "Bu da aynı genel mekanizmanın başka bir örneğidir; kısa öncüller yalnız ‘ütü’ veya yalnız ‘ocak’ cevabını zorunlu kılmaz.",
+          "Ayırıcı gözlem": "Karelerde tam olarak hangi durum göstergesinin özellikle görünür tutulduğuna bakılır: priz, düğme, dolu kap veya çantanın içi."
+        },
+        {
+          "Açıklama": "Fotoğraflar o günkü sayaç veya gösterge değerlerini daha sonra karşılaştırmak için tutuluyor olabilir.",
+          "Öncüllerle uyumu": "Aynı eşya ve konumun yeterli olmamasını, yeni tarihin önemini ve paylaşmama davranışını açıklayabilir.",
+          "Sınırı": "Görüntüler sırf oda ve eşya değil, okunur değerler içermelidir. Yolda rahatlaması da bir günlük işi tamamladığını bilmekle bağlantılı olmalıdır.",
+          "Ayırıcı gözlem": "Kadrajın rakamları mı, bağlantıları ve açık-kapalı durumlarını mı okunur kıldığına bakılır. Derya’nın bu fotoğrafları hangi soruya cevap vermek için açtığı sorulabilir."
+        },
+        {
+          "Açıklama": "Görüntüler, dönüşte evde bir değişiklik olup olmadığını karşılaştırmak için başlangıç kaydı olabilir.",
+          "Öncüllerle uyumu": "Her çıkışa ait yeni görüntü istemeyi ve tarih ayrımını açıklayabilir.",
+          "Sınırı": "Yolda hemen rahatlaması son kontrol açıklaması kadar doğrudan değildir; ayrıca karşılaştırılacak küçük konum veya durum ayrıntıları bulunmalıdır.",
+          "Ayırıcı gözlem": "Fotoğrafların özellikle son kontrol noktalarını mı, çok sayıda eşyanın ayrıntılı yerleşimini mi kapsadığına ve dönüşte yeniden karşılaştırma yapılıp yapılmadığına bakılır."
+        }
+      ],
+      "Yanlış çıkarımlar": [
+        {
+          "Çıkarım": "Aynı eşyalar aynı yerdeyse eski fotoğraf da aynı bilgiyi verir.",
+          "Neden yetersiz": "Açık veya kapalı olma, fişin bağlantısı ve güncel gösterge değeri nesnenin kimliğinden bağımsız değişebilir."
+        },
+        {
+          "Çıkarım": "Tarihli bilet görünüyorsa fotoğraf kesin o gün çekilmiştir.",
+          "Neden yetersiz": "Bilet bir ilişkilendirme işaretidir; başka gün yeniden kullanılabilir. Kurgu böyle bir sahtecilik varsaymayı gerektirmez ama onu mantıken imkânsız da yapmaz."
+        },
+        {
+          "Çıkarım": "Telefon zaten tarih kaydeder; bilete hiçbir anlam verilemez.",
+          "Neden yetersiz": "Derya aynı kadrajların arasında tarihi görüntünün içinde görmeyi daha pratik bulabilir. Birden fazla çözümün bulunması biletin işlevini ortadan kaldırmaz."
+        },
+        {
+          "Çıkarım": "Kapı kapalı görünüyorsa kilitlidir.",
+          "Neden yetersiz": "Görünür kanat konumu ile kilidin durumu farklı özelliklerdir."
+        },
+        {
+          "Çıkarım": "Bir fotoğraf rahatlatıyorsa evdeki her şeyin yolculuk boyunca aynı kaldığını gösterir.",
+          "Neden yetersiz": "Fotoğraf belirli bir anı ve kadrajı kaydeder; daha sonraki değişiklikler veya görünmeyen ayrıntılar için genel garanti değildir."
+        },
+        {
+          "Çıkarım": "Eski fotoğraflar dönüşte silinmiştir ama Derya yine de onlardan birini açmıştır.",
+          "Neden yetersiz": "Bu iki ifade açıklamasız birlikte kullanılamaz. Bu sürüm eski fotoğrafların telefonda kaldığını kabul eder."
+        }
+      ],
+      "İpucu sırası": [
+        "Fotoğraf çekerken nesnenin kendisini mi, o anki bir özelliğini mi kaydediyor olabilir?",
+        "Yolda insan en çok ‘Evde var mı?’ diye mi, ‘Çıkmadan yaptım mı?’ diye mi düşünür?",
+        "Geçen yolculuktaki kapalı düğme bugünkü düğme hakkında ne söyler?",
+        "Biletteki tarih, aynı görünen kareleri hangi gruplara ayırır?",
+        "Ana cevabı tek bir cihaz adıyla daraltmadan önce, görüntünün gerçekten neyi gösterebildiğine bak."
+      ],
+      "Spoiler vermeyen çekim planı": [
+        {
+          "Plan": "Alışkanlık",
+          "Görüntü": "Derya farklı çıkışlarda evin aynı birkaç köşesini telefonuyla çeker. İlk aşamada ekranın içeriği genel siluet veya dar açıyla verilir.",
+          "Dikkat": "Teknik çözümü saklamak için var olmayan bir nesne ekleme; ayrıntılı fiş ve düğme görüntülerini çözüm bölümüne saklamak yeterlidir."
+        },
+        {
+          "Plan": "Yolda bakış",
+          "Görüntü": "Derya yolculuk sırasında telefonunda benzer kareler arasında gezinir. Bir gruba bakınca rahatlar, eski bir gruba denk geldiğinde duraksar.",
+          "Dikkat": "Eski gruba erişebildiği anlaşılır olsun; önce bütün fotoğrafları sildiği bir sahne kullanma."
+        },
+        {
+          "Plan": "Yeni ayırıcı",
+          "Görüntü": "Sonraki çıkışta bilet fotoğrafın köşesine girer. Biletin yolculuk tarihi ekranda gerçekten okunur.",
+          "Dikkat": "Sadece bilet kenarını gösterme. Çekimde kurgu için üretilmiş bilet kullan; tarihi nesnenin kontrol edilecek bölümünü kapatmasın."
+        },
+        {
+          "Plan": "Soru ve çözüm",
+          "Görüntü": "Aynı eşyaların bulunduğu eski ve yeni iki küçük görüntü yan yana gelir; soru sorulur. Çözümde fiş-priz veya düğme konumu ile tarih alanı birlikte yakın planda gösterilir.",
+          "Dikkat": "Eski ile yeni kare arasındaki asıl farkı yalnız dekor değişimine bağlama. Çözüm, tarihe bağlı durum bilgisini açıkça göstermelidir."
+        }
+      ],
+      "Dürüst kurgu ve zorluk değerlendirmesi": {
+        "Zorluk": "Orta. Seyahat öncesi kontrol alışkanlığı tanıdık gelebilir; ikinci katman kimlik, konum, durum ve zaman bilgilerinin ayrı tutulmasıdır.",
+        "Kurgu durumu": "Gündelik bir hatırlama yöntemine dayanan olası sahnedir. Derya’ya bir sağlık tanısı konmaz ve herkesin böyle bir kayıt tutması gerektiği söylenmez.",
+        "Bilgi yükü": "Uzman kamera bilgisi gerekmez. Eski görüntünün bugünkü eylemi kaydetmediğini anlamak yeterlidir.",
+        "Güçlü yan": "Hiçbir eşya yer değiştirmeden fotoğrafın yararlılığı değişir; aranan bilginin nesne değil zamanla ilişkili durum olduğu fark edilir.",
+        "Zayıf yan": "Kısa soru tam cihazı seçtirmez. Bu açıklık kusur diye gizlenmek yerine ocak, ütü ve musluk gibi eşdeğer alt cevaplara alan tanınmalıdır.",
+        "Kesinlik sınırı": "Fotoğraf grubu ve okunur tarih, Derya’nın kişisel karışıklığını azaltabilir. Gerçek çekim zamanı, görünmeyen kilit durumu veya sonradan yapılan değişiklikler için mutlak kanıt oluşturmaz."
+      },
+      "Kontrol kapsamı": "Ana soru, referans açıklama, bağlı sorular ve alternatifler ayrı bir mantık editörü tarafından incelendi. Fiziksel çekim veya izleyiciyle süre/zorluk testi yapılmadı. Kaynaklar varsa yalnız belirtilen mekanizmayı destekler; kurgu olayın gerçekten yaşandığını belgelemez. Bu durum sorusunda en kısa sefer hesabı uygulanmaz; birden fazla tutarlı açıklama kabul edilebilir."
+    },
+    "no": 185,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/son_bes.json",
+    "koken": "Son konuşmadaki 10 bilmeceden genişletilen yeni kurgu. Temel gündelik yöntemlerin bilinen örnekleri olabilir; dünya çapında benzersizlik iddiası yok.",
+    "kaynaklar": []
+  },
+  {
+    "id": "186",
+    "ad": "Sokaktan okunmayan kampanya",
+    "soru": "Derya, yeni açtığı fotoğraf stüdyosunun kampanya yazısını vitrin camına içeriden bakınca düzgün okunacak biçimde yazar. Sokaktan bakınca bütün yazı terstir. Necmi düzeltmesini söyler; Derya değiştirmez. İlk gün kampanyadan gelen birkaç müşterinin saçı yeni kesilmiştir. Hiçbiri yazıyı okumak için stüdyoya girmemiştir; yine de hepsi yazıyı düz görmüştür. Bunu nasıl açıklarsın? Derya, ilk bakışta hata gibi görünen bu yerleşimi neden özellikle seçmiş olabilir?",
+    "cevap": "Sokağın karşısında bir berber vardır. Koltukta oturan müşterilerin baktığı aynada, müşterilerin arkasındaki, sokağa bakan camdan stüdyonun vitrini görünür. Sokaktan ters görünen yazı aynada yeniden terslenince okunur hâle gelir. Saçını yeni yaptıran kişiler fotoğraf çektirmek için uygun müşterilerdir; Derya kampanyayı onların beklerken baktığı yere yöneltmiştir. Bu, verilenlerle uyumlu bir açıklamadır; yeni kesilmiş saç tek başına berberin tam yerini kanıtlamaz.",
+    "koken": "Önceki konuşmada geliştirilen hikâyenin genişletilmiş dosyası. Ayna tekniği bilinen bir fiziksel ilkedir; dünyada ilk kez kullanıldığı iddiası yok.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Derya vesikalık ve portre çeken küçük bir stüdyo açmıştır. Vitrin yazısını içeriden yazarken harfleri kendine göre normal yerleştirir. Necmi kaldırımdan bakınca yazının ters olduğunu fark eder. Derya yazıyı kontrol eder ama silmez. Günün ilerleyen saatlerinde birkaç kişi aynı kampanyayı sorar. Hepsi yeni tıraş olmuş ya da saçını yaptırmıştır. Yazıyı bir fotoğraftan, telefondan veya içeriden okuduklarını söylemezler. İlk aşamada karşı dükkânın ne olduğu anlatılmaz; bunun bulunması bilmecenin ilk parçasıdır.",
+      "Aşamalı sunum": [
+        "Önce ters vitrin ve buna rağmen kampanyayı soran müşteriler anlatılır. Soru: Yazı hangi bakış noktasından düz okunabilir?",
+        "Çözücü takılırsa yeni kesilmiş saç ayrıntısı verilir. Soru: Bu insanlar stüdyoya gelmeden az önce nerede oturmuş olabilir?",
+        "İkinci düğüm, aynayı bulduktan sonra gelir: Derya neden bütün sokağa okunur yazı yerine bu insanlara okunur bir yazı istemiştir?"
+      ],
+      "Çözümün adımları": [
+        "Dışarıdan görülen yazı, camın öbür yüzünden bakıldığı için ters okunmaktadır.",
+        "Bir düz ayna, bu görüntüyü okuma yönü bakımından yeniden ters çevirir. Yazıyı düz görmek için camın yerini değiştirmeye gerek yoktur.",
+        "Taze tıraş ayrıntısı, müşterilerin ortak bir önceki durağı olabileceğini düşündürür. Berberde aynaya bakan ve bir süre aynı koltukta oturan müşteriler bu açıklamaya uyar.",
+        "Berber aynası ile stüdyonun vitrini arasında açık görüş hattı bulunmalıdır. Bu yerleşimde müşteri aynada kendi arkasındaki pencereyi ve onun ötesindeki stüdyo yazısını görebilir.",
+        "Pazarlama amacı hikâyenin ikinci katmanıdır: yeni saçını beğenen bir kişi portre çektirmeye daha istekli olabilir. Bu olası motivasyondur; bütün tıraş olanların fotoğraf isteyeceği gibi bir kural değildir."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Yakındaki bir kuaför veya güzellik salonunun aynası da aynı işi görür. Bunlar ayrı bir hile değildir; aynı optik açıklamanın farklı mekânlarıdır ve kabul edilir.",
+        "Yazıyı karşıdaki bir başka aynadan okuyan kişiler olabilir. Tıraş ayrıntısını tesadüf saydığı için daha az ekonomik bir açıklamadır ama diğer öncüllerle çatışmıyorsa mantıken dışlanmaz.",
+        "Derya gerçekten yazıyı yanlış yazmış, berber müşterileri bunu tesadüfen doğru okumuş olabilir. Bu, olayın nasıl olduğunu açıklar; bilinçli müşteri hedefleme niyetini kanıtlamaz. Niyeti ayırmak için Derya'nın hazırlık notu ya da berberle önceden yaptığı konuşma gerekir."
+      ],
+      "Yanlış çıkarımlar": [
+        "‘Camdan dışarı bakınca harfler kendiliğinden düzelir’ yeterli değildir. Sokaktaki görüntünün ikinci kez yansıması gerekir.",
+        "‘Telefonun ön kamerasıdır’ tek başına yetmez. Görüntünün nasıl gösterildiği ve müşterilerin buna neden baktığı ayrıca açıklanmalıdır; ön kamera uygulamaları aynı davranışı göstermeyebilir.",
+        "‘Hepsinin saçı kısa, demek aynı berberden çıktı’ kesin sonuç değildir. Saç ayrıntısı olasılığı yönlendirir; bireysel bir kimlik ispatı oluşturmaz."
+      ],
+      "İpucu sırası": [
+        "Yazı sokaktaki birine değil, oturduğu yerde başka bir şeye bakan birine hazırlanmış olabilir.",
+        "Müşterilerin ortak yeni yaptırdığı şey ne?",
+        "Dışarıdan ters görünen bir yazı, bir aynada nasıl görünür?"
+      ],
+      "Görsel ve çekim planı": [
+        "Başlangıçta vitrini sokaktan ve ters harfleriyle göster. Karşıdaki berber tabelasını henüz gösterme.",
+        "Müşterilerin yeni kesilmiş saçını doğal bir yakın planda ver; makas ve ayna ekleyerek cevabı erkenden söyleme.",
+        "Çözümde üstten bir yerleşim ve müşterinin gözünden gerçek ayna görüntüsü kullan. İki yansıma varmış gibi uydurma bir efekt üretme; cam burada geçirgendir, ek ayna değildir."
+      ],
+      "Fiziksel denetim ve açık sınırlar": "Optik yol tutarlıdır: vitrin yazısının arkadan okunması ve ardından ayna görüntüsü. Gerçek çekim yapılmadı. Berber aynasının açısı, pencerenin açıklığı, karşı dükkânın konumu ve harflerin büyüklüğü gerçek mekânda denenmelidir. Aynada görünmeyen bir vitrini kurgu gereği görünüyormuş gibi çizmek çözümü bozar.",
+      "Kurgu ve zorluk değerlendirmesi": "Gücü iki ayrı düşünceyi bağlamasındadır: yeni saçtan önceki mekâna, ters yazıdan aynaya gitmek. Ayna bilmecelerini bilen biri erken çözebilir; Hatice Nine kadar uzun bir arama problemi değildir. Kısa ve akılda kalıcı bir durum bilmecesi olarak daha uygundur."
+    },
+    "gosterme": "İlk soru bölümünde karşı dükkânın berber olduğunu, aynayı ve müşteriden vitrine görüş hattını gösterme.",
+    "no": 186,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/onceki_iki.json"
+  },
+  {
+    "id": "187",
+    "ad": "Nine gittikten sonra uzayan mektup",
+    "soru": "Meliha Nine, küçük Elif'e bir etek diker. Nine öldükten sonraki ilk bayram, eteğin dış yüzünde onun el yazısıyla kısa bir not görünür. Sonraki bayramda bir not daha, sonraki yıl bir tane daha ortaya çıkar. Aynı etektir; kumaş eklenmemiş, ölümünden sonra üzerine yeni bir şey yazılmamıştır. Elif büyüdükçe eteği giymeye devam ettiğine göre bu nasıl olabilir? Notların hangi sırayla görüneceğini nine nasıl önceden ayarlamış olabilir?",
+    "cevap": "Nine eteğin altına geniş bir boy payı bırakmıştır. Kumaşın içe kıvrılıp saklanacak dış yüzüne, farklı yüksekliklerde notlar yazmıştır. Elif büyüdükçe etek ucu sökülüp daha aşağıdan yeniden kıvrılır; önceden içeride kalan kumaşın bir şeridi dışarı çıkar. Her şeritteki not o yıl görünür olur. İlk açılacak banda ilk mesajı, daha aşağıda saklanacak bantlara sonraki mesajları yazar. Yazıların görünmesi için yeni yazı ya da kumaş gerekmemiştir; mevcut kumaşın görünür bölümü değişmiştir.",
+    "koken": "Önceki konuşmada geliştirilen duygusal durum hikâyesinin genişletilmiş dosyası. Boy payı bırakmak bilinen bir terzilik uygulamasıdır; not düzeni bu hikâyenin kurgusudur.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Elif, ninesinin diktiği sevdiği eteği bayramlarda giyer. Etek başlangıçta beli lastikli veya ayarlanabilir bir modeldir; hikâye çocuğun yıllarca hiç değişmeyen dar bir bele sığmasını gerektirmez. İlk not dışarı çıktığında aile el yazısını tanır. Sonraki yıllarda notların çoğaldığını gören biri, ninenin ölümünden sonra kimsenin yazmadığını öğrenir. Kumaş ve yazı hep vardı; görünen bölüm aynı değildi. Duygusal neden, ninenin Elif büyürken ona küçük mesajlar bırakmak istemesidir. Bu niyet, fiziksel çözümden ayrı bir hikâye tercihidir.",
+      "Aşamalı sunum": [
+        "İlk aşamada yalnız yeni yazı ve kumaş eklenmeden notların görünmesi anlatılır.",
+        "İkinci aşamada eteğin yıllar içinde boyunun uzatıldığı bilgisi verilebilir. Buradan sonra asıl soru, yazıların nerede ve hangi sırayla saklandığıdır.",
+        "Son aşamada çözücüden terzinin yapacağı işlemi ve ilk notun yerini bir kumaş şeridi üzerinde göstermesi istenir; sözlü ‘içinde saklıymış’ cevabı böyle somutlaşır."
+      ],
+      "Çözümün adımları": [
+        "Yeni görünen bir yazının yeni yazılmış olması gerekmez. Önceden kapalı olan bir yüzey açılmış olabilir.",
+        "Eteğin geniş alt kıvrımı, kullanılmayan bir kumaş payını içeride saklar. Elif büyüdüğünde bu payın bir kısmı açılır ve alt kenar daha aşağıdan dikilir.",
+        "Notlar kumaşın ters yüzüne değil, kıvrılınca içeride kalacak olan doğru yüzüne yazılmalıdır. Böylece açılan bantta yazı eteğin dışından okunur.",
+        "Açılma sırası, kumaşın alt kenarından gelişigüzel seçilmez. Nine, ilk boy uzatmada görünür olacak üst banda ilk mesajı, sonraki uzatmalarda ortaya çıkacak daha alt bantlara sonraki mesajları yerleştirir.",
+        "Ailede boyu uzatan kişi notları önceden görebilir. Soru yalnız Elif'in ve dışarıdan bakanların onları ne zaman gördüğünü anlatır; hiçbir yetişkinin daha önce görmediği iddia edilmez."
+      ],
+      "Somut uygulanabilir örnek": "Etek kumaşını açık ve dış yüzü yukarı bakacak biçimde düşün. İlk not, başlangıçtaki etek kıvrım çizgisine en yakın banda; sonraki notlar ham alt kenara doğru sıralanır. Başlangıçta bütün bu pay arkaya kıvrılır. Her boy uzatmada kıvrım çizgisi biraz daha aşağı taşınır ve kalan pay yeniden arkaya katlanır; böylece önce A bandı, sonra B, sonra C dış yüzeyde kalır. Kâğıt şerit üzerinde yapılacak denemede de kıvrımı yalnız gelişigüzel açmak yerine yeni kıvrım çizgileri aşağıya taşınmalıdır. Ölçüler hikâyenin kuralı değildir; eteğin modeline ve büyüme miktarına göre değişir.",
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Dıştaki geçici bir örtü veya aplike zamanla sökülüp önceden yazılmış notları açığa çıkarabilir. Ana sorunun genel hâline uyar; ayrıntılı sürümde boy uzatma gözlemi verildiğinde geniş etek payı daha güçlü açıklamadır.",
+        "Üst üste katlı bir kıvrımın birer kat açılması da mümkün bir tasarımdır. Bunun nasıl dikildiği gösterilmeli; kumaşın iç yüzündeki yazının bir anda dış yüzüne geçtiği varsayılmamalıdır.",
+        "Sonradan işlemeyle yazı eklenmesi, görünmez mürekkebin belirli tarihlerde belirmesi veya kumaşın kendi kendine uzaması referans çözüm değildir. İlk seçenek öncülle çatışır; ötekiler gereksiz ve açıklanmamış bir mekanizma ekler."
+      ],
+      "İpucu sırası": [
+        "Bir şeyin yeni görünmesi ile yeni yapılması aynı şey midir?",
+        "Çocuk büyüdüğünde terzi eteğin hangi payını kullanır?",
+        "Yazıların doğru yüzünde bulunduğu bir kumaşı içeri kıvırıp açmayı düşün."
+      ],
+      "Görsel ve çekim planı": [
+        "Soru bölümünde eteğin dışından görülen bir kısa not ve sonraki yıllardaki yeni notlar gösterilir. İlk karede iç kıvrımın tamamı açılmaz.",
+        "Nineyi ölümünden sonra yazarken gösteren bir çağrışım kullanılmaz. Hatıra sahnesinde eteği dikerken görmek yeterlidir.",
+        "Cevap bölümünde aynı kumaşın önce kıvrılmış sonra kısmen açılmış hâli yakın planda gösterilir. Notların yanlış yüzde kalmaması için prop üzerinde gerçek bir deneme gerekir."
+      ],
+      "Fiziksel denetim ve açık sınırlar": "Açıklama kumaş geometrisi bakımından tutarlıdır. Gerçek etek dikilip yıkanmadı; kalemin yıkama dayanıklılığı ve baskının diğer yüzeye geçmemesi üretimde denenmelidir. Notları çocuğun tam hangi yaşında göreceğini nine kesin bilemez; sırayı ayarlayabilir. Her bayram aynı miktarda büyüme bir doğa kuralı gibi yazılmamalıdır.",
+      "Kurgu ve zorluk değerlendirmesi": "Duygusal sonu kuvvetlidir ve açıklaması tek cümlede anlaşılır. Etek payını bilenler için kolaylaşır; terzilik bilmeyenlere ikinci ipucu gerekir. Bunu çok zor bir mantık problemi diye sunmak doğru olmaz. İkinci soru, mesajların görünme sırasını tasarlatınca düşünme payı artar."
+    },
+    "gosterme": "Soru bölümünde eteği ters çevirip geniş boy payını ve içeride bekleyen bütün notları gösterme.",
+    "no": 187,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/onceki_iki.json"
+  },
+  {
+    "id": "188",
+    "ad": "Markasını sildiren uncu",
+    "soru": "Bez çuvalla un satılan bir dönemde üretici, çuvallarının üstüne çiçek desenleri bastırır. Marka yazısının ise evde kolayca çıkarılmasını özellikle ister; desenler kalacaktır. Bir müşteri, unu aynı kalitede olan başka bir çuvalı reddedip önceki alışverişindeki çiçeklerden ister. Üretici markasının silinmesine rağmen bu davranıştan memnundur. Müşteri neyi tamamlamaya çalışıyor olabilir? Marka yazısının silinmesi üreticiye nasıl yarar sağlar?",
+    "cevap": "Müşteri, un bittikten sonra bez çuvalları söküp elbise veya başka bir tekstil işi yapacaktır. Daha önce aldığı kumaşın devamını aradığı için aynı deseni ister. Büyük marka yazısı giysi üzerinde istenmediğinden çıkarılabilmesi ambalajı daha kullanışlı kılar. Böylece üretici yalnız un satmaz; kullanılabilir kumaş da sunar. Deseni tamamlamak isteyen müşteri aynı ürünün çuvalını arayabilir. Bu davranış hikâyede kurulmuş makul bir örnektir; bütün tarihî müşterilerin böyle davrandığı iddia edilmez.",
+    "koken": "Yeni araştırma adayı · Belgelenmiş un/yem çuvalından giysi yapma uygulamasından kurulmuş soru. Tarihsel yöntemin özgün icadı olarak sunulmaz.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Hikâye, ambalajın tek kullanımlık plastik olmadığı bir dönemde geçer. Bakkalda aynı boy ve kaliteye yakın iki un çuvalı vardır. Müşteri desenlerden birinin önceki aldıklarıyla eşleşmediğini söyler. Satıcı başta unun tadını tartıştıklarını sanır; müşteri ise ambalajın kumaşıyla ilgilenmektedir. Üreticinin talimatı iki ayrı baskıyı ayırır: dekoratif desen kalıcı, marka ve ağırlık gibi ambalaj yazıları ise çıkarılabilir olmalıdır. İkisinin aynı anda silindiği bir baskı, bu çözümün amacını zayıflatır.",
+      "Bilmece içindeki ikinci soru": [
+        "İlk düğüm: Gıda alırken görünmeyen bir sonraki kullanım neden belirleyici olur?",
+        "İkinci düğüm: Bir şirket neden üzerinde kendi adı bulunmayan bir ürün görünümü ister?",
+        "Üçüncü düğüm: Her çuvalın deseni bambaşka olsa bu müşterinin davranışı nasıl değişirdi? Aynı desenli parçaları birleştirme ihtiyacı, onu farklı bir bakkalda aynı çuvalı aramaya yöneltebilir."
+      ],
+      "Çözümün adımları": [
+        "Çuvalı yalnız taşıma kabı olarak görmek yerine, içindeki un bittikten sonra kalan bir malzeme olarak düşün.",
+        "Kumaşın yeniden kullanılabilmesi, desenin kalmasını değerli kılar. Giysi için marka yazısı çoğu zaman istenmeyen bir görüntüdür.",
+        "Müşterinin önceki desenle eşleşme isteği, tek küçük çuvaldan daha büyük bir parça hazırladığını düşündürür.",
+        "Elbise, önlük, yorgan yüzü veya başka bir tekstil işi birden fazla kumaş parçasını gerektirebilir; soru tek bir giysi modelini zorlamaz.",
+        "Üretici, ambalajın ikinci kullanım değerini artırarak kendi ununu daha tercih edilir hâle getirebilir. Markanın nihai giyside görünmesi ile unun satın alınması aynı ticari hedef değildir."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Müşteri elbise yerine perde, yastık yüzü ya da yama işi tamamlıyor olabilir. Bunlar aynı temel mantığa uyar; elbise tek kabul edilen cevap değildir.",
+        "Sadece aynı desenli saklama çuvalları topluyor olabilir. Ana soruyla çatışmaz, fakat marka yazısının özellikle silinmesini açıklamak için ek bir estetik tercih gerekir."
+      ],
+      "İpuçları": [
+        "Un bitince geriye ne kalır?",
+        "Müşteri aynı renkten değil, aynı desenden devam parçası arıyor.",
+        "Üreticinin adı giyside kalsaydı, o kumaşı kullanmak daha mı cazip olurdu?"
+      ],
+      "Yanlış çıkarımlar ve sınırlar": [
+        "Markayı silmek bütün reklamlara karşı olmak anlamına gelmez; satın alma sırasında marka hâlâ görünür.",
+        "Her çuvaldan tek bir yetişkin elbisesi çıkacağı iddia edilmez. Kumaş miktarı giysiye ve çuvala bağlıdır.",
+        "Kolay çıkan her marka yazısı bilinçli bir müşteri stratejisi değildir. Burada niyet üreticinin açık talimatıyla verilmiştir.",
+        "Aynı deseni arama davranışı, kaynakta bütün müşteriler için ölçülmüş bir sonuç değildir; bu kurgunun ikinci basamağıdır."
+      ],
+      "Senaryo ve görsel plan": [
+        "Başlangıçta un çuvalları ve müşterinin desen karşılaştırması gösterilir. Dikiş makinesi ya da elbise ilk karede görünmez.",
+        "Üreticinin talimatında ‘marka kolay çıksın, çiçekler kalsın’ ayrımı duyulur.",
+        "Çözümde boşaltılmış çuvalın dikişi açılır, kumaş parçaları yan yana konur; marka alanı temizlenmiş giysi gösterilir. Tarihî fotoğraf kullanılacaksa kullanım hakkı ayrıca kontrol edilir."
+      ],
+      "Kurgu ve zorluk değerlendirmesi": "Kurallar olayın ekonomik ihtiyacından çıkar; sayma veya keyfî yasak yoktur. Ambalajın ikinci hayatını bulan kişi ilk düğümü çabuk açabilir. Asıl hoş tarafı, markanın kaybolmasının üreticiye yarar sağlayabilmesidir. Orta düzey bir durum bilmecesidir; saatlerce uğraştırma iddiası taşımamalıdır.",
+      "Denetim kaydı": "Mantık editörü temel çözümü tutarlı buldu. Desen ile marka baskısı ayrıldı; müşteri sadakati kaynakta ispatlanmış evrensel sonuç gibi yazılmadı. En kısa sefer hesabı bu tür soruya uygulanmaz; çözüm nesnenin iki ayrı işlevini bulmaya dayanır."
+    },
+    "kaynaklar": [
+      {
+        "baslik": "Canada's History — Flour Sack Dress",
+        "url": "https://www.canadashistory.ca/explore/women/flour-sack-dress",
+        "not": "Çuval kumaşından giysi yapılması, üreticilerin desenli kumaşa yönelmesi ve çıkarılabilir/yıkanabilir marka yazıları belgeleniyor. Buradaki bakkal konuşması ve belirli müşterinin aynı deseni araması bizim kurgu ekimizdir."
+      },
+      {
+        "baslik": "Smithsonian — Dorothy Overall'ın 1959 tarihli çuval kumaşı elbisesi",
+        "url": "https://americanhistory.si.edu/collections/search/object/nmah_1105750",
+        "not": "Uygulamanın somut bir müze nesnesiyle karşılığı. Bu elbisenin yapımcısı, bilmecedeki müşteri olarak gösterilmez."
+      }
+    ],
+    "gosterme": "Başlangıçta giysi, terzi veya boş çuvaldan açılmış kumaş gösterme; ipucu olarak çuvalın bez olduğu mutlaka anlaşılmalı.",
+    "no": 188,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/arastirma_dort.json"
+  },
+  {
+    "id": "189",
+    "ad": "Kitapları ters dizen kütüphaneci",
+    "soru": "Eski bir okuma salonunda kitapların sırtları duvara, sayfa kenarları okuyucuya dönüktür. Her kitabın ön kapağının açılan kenarına yakın bir zincir bağlıdır; zincirin öteki ucu rafın altındaki çubuktadır. Rafın hemen önünde okuma masası vardır. Yeni görevli başlıklar görünsün diye kitapları ters çevirir. Kütüphaneci, ‘Okumayı zorlaştırdın’ diyerek eski yönlerine döndürür. Başlıkları saklayan bu düzen okumayı nasıl kolaylaştırabilir? Zinciri biraz uzatmak aynı sorunu neden bütünüyle çözmeyebilir?",
+    "cevap": "Bu yerleşimde sayfa kenarı dışarı bakarken kitap raftan masaya alınabilir ve çevrilmeden açılabilir. Sırt dışarıya bakacak şekilde dizildiğinde açılan kenara bağlı zincirin yönü, kitabı okuma konumuna getirmek için yapılan dönüşte değişir; zincir dolaşabilir veya gereksizce dolanacak bir yol izler. Daha uzun zincir biraz hareket payı sağlayabilir, fakat kitabın her kullanımda çevrilmesi ihtiyacını ortadan kaldırmaz. Zincirin ayrı güvenlik işlevi kitabın yakındaki masada okunmasına izin verip raftan uzaklaştırılmasını sınırlandırmaktır.",
+    "koken": "Yeni araştırma adayı · Hereford zincirli kütüphanesinde belgelenmiş yerleşimin durum sorusu olarak anlatımı. Tarihî çözümden uyarlama; yeni mekanizma icadı değildir.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Kitaplar raftan alınıp masada okunabilmektedir; kapakları kilitli ve açılmaz değildir. Zincir kitabın sırtında değil, ön kapağında açılan kenara yakın yerdedir. Öteki uç, raf boyunca giden bir çubukla bağlantılıdır. Okuyucu başka bir odaya değil, önündeki masaya geçer. Görevlinin yaptığı değişiklik kitabın başlığını görünür kılar ama kitapla zincirin masaya alınma sırasındaki yönünü değiştirir. Soru, her zincirli sistemin tek mümkün yerleşimi olduğunu iddia etmez; verilen düzenin neden böyle kurulduğunu sorar.",
+      "Aşamalı sorular": [
+        "İlk soru: Rafta kolay tanınan kitap, masada neden daha zahmetli açılabilir?",
+        "İkinci soru: Kitabı döndürme ihtiyacını azaltmak ile zincire boşluk vermek arasındaki fark nedir?",
+        "Üçüncü soru: Kitabı masada okumak serbestken raftan uzağa taşımak nasıl sınırlandırılır?"
+      ],
+      "Çözümün adımları": [
+        "Kitap sırtının görünmesi tanımayı kolaylaştırır; bu, kitabın açılma yönünün uygun olduğu anlamına gelmez.",
+        "Sayfa kenarı dışarı bakarken ön kapağa yakın zincir bağlantısı, kitabın masaya indirilip açılacağı yöne uygun kalır.",
+        "Kitap rafta çevrildiğinde okuyucunun onu okuma yönüne getirmek için yeniden çevirmesi gerekir. Bağlantı noktası da bu dönüşü izler.",
+        "Sabit bağlantılı bir nesneyi çevirmek, yalnız nesnenin yerini değiştirmez; bağlı zincirin geçtiği yolu da değiştirir. Yerleşimi baştan uygun kurmak bu ek hareketi önler.",
+        "Biraz daha zincir eklemek bazı sıkışmaları hafifletebilir. Bu yüzden ‘uzatmak hiçbir işe yaramaz’ denmez. Ama dönerek dolaşma sorununu, dönmeye gerek bırakmayan yerleşim kadar doğrudan kaldırmaz."
+      ],
+      "Alternatif çözümler ve bedelleri": [
+        "Zinciri sökmek veya bağlantısını yeniden tasarlamak başka bir düzen oluşturabilir. Böyle bir çözüm sorudaki mevcut düzenin nedenini açıklamaz; yeni bir tasarım önerir.",
+        "Dönen bir bağlantı halkası bazı dolanma sorunlarını azaltabilir. Bu, bütün kitapların başlıklarının duvara dönmesi gerektiği gibi bir evrensel zorunluluk olmadığını gösterir.",
+        "Kitapları daha uzun zincirlerle farklı bir masada okutmak mümkün olabilir. Güvenlik ve dolaşma sınırları yeni yerleşimde ayrıca incelenir; ‘biraz uzarsa mutlaka çalınır’ sonucu çıkmaz."
+      ],
+      "İpuçları": [
+        "Kitabı raftan alırken yalnız kitabı mı hareket ettiriyorsun?",
+        "Zincirin sırt yerine açılan kapağa bağlandığını unutma.",
+        "Aynı kitabı iki yönde masaya indirip kapağını açmayı gözünde canlandır."
+      ],
+      "Yanlış çıkarımlar": [
+        "Amaç kitapların adını gizlemek değildir. Başlığın görünmemesi, pratik yerleşimin bir sonucudur.",
+        "Zincirin uzunluğunu tek başına hırsızlık kaygısı belirler denmez; masa mesafesi, kullanım ve bağlantı düzeni de önemlidir.",
+        "Bütün tarihî kitaplar aynı biçimde dizildi veya zincirlendi iddiası yapılmaz.",
+        "Zincirin yalnızca çizimde kitabın içinden geçmesiyle çalışan bir açıklama kabul edilmez; zincir gerçek bir dış yol izlemelidir."
+      ],
+      "Görsel ve çekim planı": [
+        "Soruya eşlik eden çizimde bağlantı noktası, raf çubuğu ve masa birlikte görünmeli. Bunlar gizlenirse bulmaca tarih bilgisi tahminine dönüşür.",
+        "Cevapta aynı kitap ve aynı bağlantı iki yönde denenir. Önce doğal indirme ve açma, sonra başlık dışarıdayken gereken dönüş gösterilir.",
+        "Gerçek tarihi esere müdahale edilmez; maket kitap ve ip kullanılır. İpin uzunluğu ve masa konumu çekimden önce ayarlanır."
+      ],
+      "Kurgu ve zorluk değerlendirmesi": "Görsel geometriyi kafada çevirmeyi ister ve bütün kurallar nesnenin kullanımından çıkar. Bağlantılar görünür verildiğinde orta düzey bir mekanik durum bilmecesidir. Sadece sözlü hızlı anlatımda karışabilir; çizim veya masa üstü maketiyle daha etkilidir.",
+      "Denetim kaydı": "Mantık editörü uzun zincir iddiasını düzeltti: uzatma hareket payı verebilir ama dönüşü ortadan kaldırmaz. Referans açıklama, Hereford'un kendi anlatımıyla uyumlu. Fiziksel maket çekimi henüz yapılmadı. En kısa hareket sayısı sorulmaz; amaç yerleşimin işlevini kavramaktır."
+    },
+    "kaynaklar": [
+      {
+        "baslik": "Hereford Cathedral — Chained Library",
+        "url": "https://www.herefordcathedral.org/chained-library",
+        "not": "Katedralin resmî açıklaması: ön kapaktaki zincir, raf çubuğu, masada okuma ve sırt yerine sayfa kenarının dışarı bakması. Metin arama sonucunda okunabildi; doğrudan açma isteği araçta erişim hatası verdi."
+      },
+      {
+        "baslik": "Ernest A. Savage — Old English Libraries (1911)",
+        "url": "https://www.gutenberg.org/files/1615/1615-h/1615-h.htm",
+        "not": "Zincirin kapak ön kenarına tutturulması ve masada kullanım nedeniyle kitapların ön kenarlarının dışarı dönük durmasına tarihî destek. Kamu malı eserin dijital metni."
+      }
+    ],
+    "gosterme": "Zincirin bağlantı noktası soruda saklanmamalı. Cevap öncesinde kitabın masaya tek harekette açıldığı gösterilmemeli.",
+    "no": 189,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/arastirma_dort.json"
+  },
+  {
+    "id": "190",
+    "ad": "Dolu mektuba sığan ikinci mektup",
+    "soru": "Ek bir yaprağın posta ücretini artırdığı bir dönemde Leyla, mektubunun iki yüzünü ve kenarlarını doldurur. Sonra anlatacak bir o kadar şeyi daha kaldığını fark eder. Eski yazıyı silmez; harflerini küçültmez, yeni kâğıt da eklemez. Yine de aynı yaprağa uzun bir devam yazar. Alıcı, ilk metni de ikinci metni de okuyabilir; yalnız okurken kâğıdı farklı yönlere çevirmesi gerekir. Leyla bunu nasıl yapmış olabilir? Bu çözüm hangi bedeli okura bırakır?",
+    "cevap": "Kâğıdı yaklaşık doksan derece çevirip ikinci metnin satırlarını ilk metnin üzerinden, ona dik yönde yazar. Buna çapraz yazı denir. İlk metnin yatay satırlarıyla ikinci metnin dik satırları aynı yüzeyi paylaşır. Okur bir yöndeki satırları takip eder, sonra yaprağı çevirip öteki metni izler. Birbirini kesen harfler okumayı zorlaştırır; yöntem görünmez bir katman veya şifre gerektirmez. Tasarruf edilen kâğıt ve posta bedelinin karşılığında okur daha çok dikkat harcar.",
+    "koken": "Yeni araştırma adayı · 19. yüzyılda belgelenmiş çapraz yazı yönteminden kurulmuş tarihî durum sorusu. Yöntem bize ait yeni bir icat olarak sunulmaz.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Leyla'nın elindeki ilk metin baştan sona okunabilir bir mektuptur. Yazı yüzeyleri boş olmadığı için ikinci metin yeni bir boş alan bulmak zorundadır sanırız. Oysa kâğıt üzerinde iki ayrı yöndeki satırların kesişmesi fiziksel olarak mümkündür. Metinlerin aynı anda rahat okunması gerekmez; okur bir satır yönünü seçerek sırayla okur. Tarihî ortamda ek yaprak posta bedelini artırmaktadır. Bu ücret kuralı açık öncüldür; bütün ülkelerde aynı tarife uygulandığı veya yaprağın iki yüzünün ayrı ücretlendirildiği söylenmez.",
+      "Aşamalı sorular": [
+        "İlk soru: Dolu yüzey üzerine ek metin yazmak, önceki metni mutlaka yok eder mi?",
+        "İkinci soru: Alıcının kâğıdı çevirmesi, iki metnin düzeni hakkında ne söyler?",
+        "Üçüncü soru: Bu yöntem ucuzsa neden bütün kitaplar böyle basılmaz? Okuma hızı, yorulma, harflerin birbirine karışması ve düzeltme zorluğu düşünülür."
+      ],
+      "Çözümün adımları": [
+        "‘Yer kalmadı’ ifadesi, normal yönde yeni bir satır açacak yer kalmadığı şeklinde anlaşılabilir. Yüzeyin başka bir yönde yeniden kullanılmasını fizik engellemez.",
+        "İlk mektubun kuruması beklenir. Böylece ikinci yazım sırasında ilk mürekkebi dağıtma riski azaltılır; bu, tüm mürekkeplerde kusursuz sonuç garantisi değildir.",
+        "Yaprak çevrilir ve yeni satırlar eski satırları kesecek yönde yazılır. Harfler küçültülmeden de ikinci bir metin yerleşimi oluşturulur.",
+        "Alıcı, bir metni okurken o metnin satır doğrultusunu izler. Kesişen çizgiler okuma yükünü artırır ama her iki metni zorunlu olarak okunamaz kılmaz.",
+        "İlk sorunun pratik çözümü, ikinci sorunun maliyetini yaratır: daha az kâğıt kullanmak için daha zor okunan bir belge hazırlanmıştır."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "İlk metnin satır aralarına daha küçük olmayan ek satırlar sığıyorsa bu da makul bir cevaptır. Verilen kâğıt gerçekten sık yazılıysa uzun devam için yetersiz kalabilir. Gereksiz yasak eklemek yerine bir örnek yüzey gösterilebilir.",
+        "Kâğıdın bazı kenarları gerçekten boşsa oralara yazmak mümkündür; bu nedenle ana soruda kenarların da kullanıldığı belirtilir.",
+        "Farklı renkte mürekkep iki metni ayırt etmeyi kolaylaştırabilir. Bu ayrı bir ek yöntemdir; referans çözümün çalışması için iki renk zorunlu değildir.",
+        "Mürekkep yalnız özel ışıkta görünüyorsa da aynı yüzeye iki metin yazılabilir; ancak bu soruda böyle bir malzeme bilgisi verilmediğinden daha fazla varsayım gerektirir."
+      ],
+      "İpuçları": [
+        "Eski yazının üstüne yazmak, eski yazıyı silmekle aynı işlem değildir.",
+        "Alıcının kâğıdı neden çevirmesi gerekiyor?",
+        "İki ayrı satır ailesi aynı yüzeyde farklı doğrultularda bulunabilir."
+      ],
+      "Yanlış çıkarımlar ve sınırlar": [
+        "‘Çapraz yazı her zaman kolay okunur’ denmez; yöntem tam tersine okumayı yorabilir.",
+        "Kâğıdı katlayarak yeni bir fiziksel yüzey yaratılmış olmaz; katlama tek başına alanı artırmaz.",
+        "Posta bedeli bütün tarihler ve ülkeler için tek tarifeye bağlanmaz. Öncül, bu olayda ek yaprağın bedeli artırdığıdır.",
+        "Alıcının iki metni okumayı başarması, herkesin her çapraz yazıyı okuyabileceğini göstermez."
+      ],
+      "Senaryo ve görsel plan": [
+        "İlk karede dolu yaprak kısa görünür ama kesişen yazı henüz gösterilmez. Leyla'nın yeni yaprak almaktan vazgeçmesi anlatılır.",
+        "Alıcının yaprağı döndürmesi ipucu aşamasında verilebilir; erken verilirse soru kolaylaşır.",
+        "Cevapta basit iki cümle iki doğrultuda yazılır. Tarihî el yazısının okunurluğunu taklit etmek için aşırı koyu çizgilerle tüm yüzey karartılmaz."
+      ],
+      "Kurgu ve zorluk değerlendirmesi": "Çözüm kâğıt alanını başka biçimde kullanmaya dayanır; sihirli malzeme gerektirmez. Yöntemi duymuş biri hızla çözer. Bilmeyen için ters fikir nettir ama ikinci bölüm hesap değil tasarım bedeli üzerine düşünmedir. Yeni nesil özgün bilmece olarak değil, araştırmadan gelen tarihî yöntem bilmecesi olarak sunulmalıdır.",
+      "Denetim kaydı": "Mantık editörü çözümü tutarlı buldu. Okunurluğun zorlaşması ve posta tarifesinin yerel öncül olması korundu. Fiziksel bir el yazısı denemesi yapılmadı; gösterim için örnek kâğıt hazırlanmalıdır. En kısa sefer veya tek çözüm iddiası yok."
+    },
+    "kaynaklar": [
+      {
+        "baslik": "Crane Museum of Papermaking — Cross Writing",
+        "url": "https://cranemuseum.org/archive/cross-writing/",
+        "not": "1838 tarihli bir mektup üzerinden yatay ve dikey yazının birlikte kullanılması ile kâğıt/posta tasarrufunu belgeliyor. Leyla ve alıcı konuşmaları bu dosyanın kurgusudur."
+      },
+      {
+        "baslik": "De Morgan Foundation — Cross-writing",
+        "url": "https://www.demorgan.org.uk/from-the-archives-cross-writing-may-cause-crossed-eyes/",
+        "not": "Arşiv örneği üzerinden çapraz yazıyı ve kâğıt/ağırlık tasarrufu gerekçesini açıklıyor. Tarife ayrıntıları dönem ve yere göre değişir."
+      }
+    ],
+    "gosterme": "İlk soru sırasında kesişen satırları yakından gösterme; dolu kâğıt ve yeni yaprak eklenmemesi yeterli.",
+    "no": 190,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/arastirma_dort.json"
+  },
+  {
+    "id": "191",
+    "ad": "Yolu kesmeden karşıya geçiren taşlar",
+    "soru": "Eski bir kentte iki kaldırım arasına, yol boyunca değil yolu enine kesecek biçimde iri basamak taşları dizilmiştir. Yağmurdan sonra sokaktaki suya basmadan karşıya geçilebilmektedir. Necmi bu taşların arabaları durdurmak için konduğunu sanır. O sırada bir at arabası, taşlar kaldırılmadan ve onların üstüne teker çıkarmadan aynı yerden geçer. Araba taşların çevresinden dolaşmamıştır. Bu nasıl mümkündür? Tek parça bir yükselti yerine aralıklı taşlar koymanın iki ayrı yararı ne olabilir?",
+    "cevap": "Taşlar arasında araba tekerleklerinin geçebileceği boşluklar vardır. Uygun ölçülü arabanın iki tekerleği bu boşluklarda ilerler; yeterince yüksek dingili ve gövdesi taşların üstünden geçer. İnsanlar ise bir taşın üstünden ötekine basarak sokak yüzeyine inmeden karşıya geçer. Aralıklar hem tekerleklere yer bırakır hem de yol boyunca akan suyu, yolu bütünüyle kesen bir set gibi tutmaz. Bu, bütün araçların veya her su yüksekliğinin uygun olacağı anlamına gelmez.",
+    "koken": "Yeni araştırma adayı · Pompeii'nin basamak taşlı yaya geçişlerinden kurulmuş durum sorusu. Düzen tarihîdir; Necmi'nin gözlemi ve aşamalı sorular yeni anlatımdır.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Yolun iki yanında yüksek kaldırımlar bulunur. Bazı noktalarda, karşıya adım atmayı sağlayan birkaç ayrı taş vardır. Taşların üstleri kaldırıma yakın yüksekliktedir; aralarında boşluk kalır. Araç, zemine bütün tabanıyla basan yekpare bir kutu değildir. Tekerlekleri yerde ilerlerken gövdesi yerden yüksekte durur. Sorunun tarif ettiği geçişte hem tekerleklerin izleri aralıklara uyar hem arabanın alt açıklığı taşları aşmaya yeter. Atın da bu yerleşimde ilerleyecek alanı bulunur. Bu koşullar saklı bir mucize değil, yapılacak çizimin temel geometrisidir.",
+      "Aşamalı sorular": [
+        "İlk düğüm: Yolu bir uçtan bir uca kesen taş sırası, neden her durumda araç engeli değildir?",
+        "İkinci düğüm: İnsan ile arabanın yere temas eden kısımları neden farklı geçiş yolları izleyebilir?",
+        "Üçüncü düğüm: Taşları birbirine bağlayıp tek uzun eşik yapsaydın, hem trafik hem sokak suyu açısından neyi değiştirirdin?"
+      ],
+      "Çözümün adımları": [
+        "Yayanın karşıya geçiş yönü ile arabanın yol boyunca ilerleme yönü birbirine diktir. Aynı düzen bu iki hareket için ayrı yollar sunabilir.",
+        "Yaya, aralıklı yüksek yüzeyleri basamak gibi kullanır. Yolun tamamının yükseltilmesi gerekmez.",
+        "Tekerleklerin zemindeki iki izi, taşlar arasındaki uygun boşluklardan geçebilir. Araç gövdesi bu boşlukların hepsini doldurmak zorunda değildir.",
+        "Dingil ve gövde taşlardan yüksekteyse, tekerlek taşın üstüne çıkmadan araç taşın üzerinden köprü kurmuş gibi ilerler.",
+        "Boşluklar yol boyunca su geçişini de sürdürür. Kesintisiz bir setin yaratacağı su tutma etkisiyle aynı değildir.",
+        "Taşların düzeni uygun araçların geçişine izin verebilir; çok alçak veya farklı iz genişliğindeki bir aracı mutlaka geçireceği söylenmez."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Bir atlı veya yaya taşların üzerinden adımlayabilir; bu, sürekli dönen tekerleğin taş üstüne çıkmadan geçmesini tek başına açıklamaz.",
+        "Çok dar bir el arabası tek bir boşluktan geçebilir. Mantıken mümkün olsa da sorudaki at arabası için iki tekerleğin izleri ve dingil yüksekliği birlikte ele alınmalıdır.",
+        "Sökülebilen taşlar, açılan kapaklar veya gizli köprü gibi ek mekanizmalar varsaymak gerekmez; soru taşların yerinden kaldırılmadığını zaten söyler.",
+        "Araba taşların kenarından sapıp geçebilirdi; bu ana soruda dışlanmıştır. Referans çözüm aynı kesiti geçer, taşların etrafından rota değiştirmez."
+      ],
+      "İpuçları": [
+        "Arabanın hangi kısımları yola gerçekten temas eder?",
+        "Tekerleklerin gittiği yer ile arabanın ortasının geçtiği yer aynı olmak zorunda mı?",
+        "Bir yanda iki tekerlek izi, öte yanda insanların basacağı yüksek noktalar çiz."
+      ],
+      "Yanlış çıkarımlar ve sınırlar": [
+        "Bütün Roma arabalarının teker aralıklarının tek ve evrensel bir standardı olduğu iddia edilmez.",
+        "Bu düzenin her yağmurda ayağı tamamen kuru tutacağı söylenmez; mesele sokak yüzeyindeki suya basmadan yürüyebilmektir.",
+        "Aralıkların suyu geçirmesi, kentin kusursuz kanalizasyonu bulunduğunu göstermez.",
+        "Taşların yüksekliği dingilin üstüne çıkarsa referans araba geçemez. Cevap çiziminde bu fiziksel sınır korunmalıdır."
+      ],
+      "Görsel ve çekim planı": [
+        "Soru için üstten görünüşte yol, kaldırımlar ve aralıklı taşlar gösterilir; teker izleri henüz renkli oklarla işaretlenmez.",
+        "Cevapta önce yaya yolu sonra tekerlek yolları iki ayrı renkle gösterilir. Yan kesitte dingilin taşların üstünde kaldığı açıkça görülür.",
+        "Araç modeli çizimde büyütülüp küçültülerek hile yapılmaz. Aynı ölçüdeki araba ve aynı taş dizisi iki aşamada da korunur. Atın geçiş boşluğu da makette kontrol edilir."
+      ],
+      "Kurgu ve zorluk değerlendirmesi": "Bir engelin iki farklı kullanıcı için iki farklı anlam taşıması güçlü ve doğal bir fikirdir. İyi bir çizimle kısa anlatılır. Tarihî uygulamayı bilenler için kolaydır; bilmeyenler de tekerlek-gövde ayrımından ulaşabilir. Zorluğu orta-alt; Hatice Nine'nin çok adımlı planlamasına denkmiş gibi etiketlenmemelidir.",
+      "Denetim kaydı": "Mantık editörü geometrik koşullarla çözümü tutarlı buldu. Birincil araştırma makalesi yaya geçişi ve teker aralıkları işlevini doğruluyor. Gerçek araba maketi henüz denenmedi; somut çizim için ölçek kontrolü gerekiyor. Burada en kısa yol aramak yerine iki kullanımın aynı düzen içinde nasıl bağdaştığı çözülür."
+    },
+    "kaynaklar": [
+      {
+        "baslik": "Archaeometry (2020) — Pompeii basamak taşları araştırması",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/arcm.12570",
+        "not": "Materials and methods bölümü, sokak yüzeyine basmadan yaya geçişini ve taş aralıklarının araba tekerleklerine göre düzenlenmesini açıkça anlatıyor. Genel araç standardı veya bütün yağmurlarda kusursuz drenaj iddiası desteklenmiyor."
+      },
+      {
+        "baslik": "August Mau — Pompeii, Its Life and Art, bölüm XXXI",
+        "url": "https://www.gutenberg.org/files/42715/42715-h/42715-h.htm",
+        "not": "Basamak taşları, tekerlekler için bırakılan geçiş yerleri ve yağmurda kullanımına tarihî betimleme. Güncel araştırma yerine geçmez; birincil araştırma yukarıda ayrıca belirtilmiştir."
+      }
+    ],
+    "gosterme": "İlk soruda tekerlek izlerini parlatma veya arabanın altından çözüm açısını verme. Taşların aralıklı olduğu ise gizlenmemeli.",
+    "no": 191,
+    "seri": "ayrintili-2026-12-09",
+    "dosyaKaynak": "../ayrintili_2026-12-09/arastirma_dort.json"
+  }
+]

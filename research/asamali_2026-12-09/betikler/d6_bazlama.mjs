@@ -1,0 +1,6 @@
+// Yanık bazlama: üstten k tanesini topluca çevir (sıra ters döner, yüzler döner).
+// durum: üstten alta dizi; +k = yanık yüz altta (iyi), -k = yanık yüz üstte. Hedef: [1,2,..,n] hepsi +.
+function bfs(n){const goal=Array.from({length:n},(_,i)=>i+1).join(',');const D=new Map([[goal,0]]);let q=[goal];while(q.length){const nq=[];for(const s of q){const a=s.split(',').map(Number);for(let k=1;k<=n;k++){const b=a.slice(0,k).reverse().map(x=>-x).concat(a.slice(k));const t=b.join(',');if(!D.has(t)){D.set(t,D.get(s)+1);nq.push(t);}}}q=nq;}return D;}
+function yollar(D,n,start){const res=[];const rec=(s,acc)=>{if(res.length>60)return;const d=D.get(s);if(d===0){res.push(acc);return;}const a=s.split(',').map(Number);for(let k=1;k<=n;k++){const t=a.slice(0,k).reverse().map(x=>-x).concat(a.slice(k)).join(',');if(D.get(t)===d-1)rec(t,[...acc,k]);}};rec(start,[]);return res;}
+for(const n of [3,4]){const D=bfs(n);const mx=Math.max(...D.values());console.log('n='+n,'durum',D.size,'en uzak',mx,'en uzaklar:',[...D.keys()].filter(k=>D.get(k)===mx).slice(0,8).join(' | '));
+  const tersYuz=Array.from({length:n},(_,i)=>-(i+1)).join(',');const y=yollar(D,n,tersYuz);console.log('  sıra doğru, hepsi yanık yüz üstte:',D.get(tersYuz),'çevirme;',y.length,'en kısa yol; örnek:',y.slice(0,6).map(p=>p.join('-')).join('  '));}

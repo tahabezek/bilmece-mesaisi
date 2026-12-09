@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-05",
+  "scope": "H01–H16. Açık uçlu açıklamalar mümkünlük olarak kabul edildi; kesin çıkarımlarda ek varsayım affedilmedi. Kaynak prestiji kalite yerine kullanılmadı.",
+  "reviews": [
+    {
+      "id": "H01",
+      "verdict": "geliştir",
+      "summary": "Belge kökeni ile insan fail sayısını ayırma fikri geçerli bir düşünme katmanı. Ancak mevcut metindeki kesin iki kaynak çıkarımı geçerli değil: 'kopyalanarak' sözü sonradan ad değiştirmeyi dışlamıyor. Düzeltildikten sonra orta güçte bir kanıt-sınırı bilmecesi olur.",
+      "objections": [
+        "B nüshası tek başına kopyalanıp geminin adı sonradan Yıldız yapılabilir. Bu, metnin B'den kopyalanarak hazırlanmış olmasıyla çelişmez.",
+        "A nüshası alınıp iki ad da değiştirilebilir. Metin hâlâ bu nüshalardan birine dayanmaktadır.",
+        "İsimlerin aynen korunduğu eklense bile kullanılan nüsha sayısı fail sayısını belirlemez; bu ikinci katman doğru fakat kısa ve kolay bir karşı örnekle çözülür.",
+        "Kanarya tuzağını kaynak sayısı üzerinden tersine çevirmek salt ad değiştirmeden fazladır, ancak dünya çapında özgün mekanizma değildir."
+      ],
+      "proposedFix": "'Korsan metindeki ilgili bölümler nüshalardan aynen alınmış; bu iki ad sonradan değiştirilmemiştir' şartını ekle. Ya da cevabı daha dürüstçe 'İki hain kanıtlanmadığı gibi, isimlerin sonradan değişmediği bilinmeden iki nüsha kullanıldığı bile kanıtlanmaz' biçimine genişlet. İkinci biçimi açıkça bir kanıt eleştirisi olarak sun.",
+      "score": 3,
+      "mechanismDuplicate": "Kanarya tuzağı / belge parmak izi bilinen mekanizma. Kaynak sayısı ile fail sayısı ayrımı yeni anlatı katmanı; birebir eski bölüm tekrarı burada saptanmadı.",
+      "reasoningValid": false,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H02",
+      "verdict": "ele",
+      "summary": "Açık uçlu 'olabilir' biçiminde fiziksel iz açıklaması geçerli. Fakat tükenmez kalemin alttaki kâğıda iz bırakması, kapalı zarfın içini okuma hikâyelerinin çok yaygın ve kolay çözümüdür. Üst düzey yeni seçkiye uygun bulmadım.",
+      "objections": [
+        "Rakibin özellikle boş sayfayı koparması, referans cevabı hemen tek nesneye indiriyor.",
+        "Çözüm zihinsel bir kurgu dönüşünden çok bilinen bir belge inceleme olgusunu hatırlamaya dayanabilir.",
+        "Her bloknotta okunabilir iz kalmaz; soru 'olabilir' dediği sürece bu ölümcül hata değil ama yöntemi garanti diye anlatmamak gerekir.",
+        "FBI kaynaklarının varlığı gerçekliği destekler, bilmecenin yeniliğini veya zorluğunu artırmaz."
+      ],
+      "proposedFix": "Araştırma arşivinde fiziksel kayıt referansı olarak tut. Aynı olgudan H06'daki gibi nedensel bir hata çıkaran sürüm tercih edilebilir; yalnız atölye ve fiyatı değiştirmek yeterli geliştirme değildir.",
+      "score": 2,
+      "mechanismDuplicate": "Yaygın alt kâğıt izi klasiği. H06 ile aynı fiziksel malzeme, farklı çıkarım hedefi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H03",
+      "verdict": "öner",
+      "summary": "Gerçek bir maliyet yapısından doğan, sayısal hesap istemeyen iyi bir ters amaç bilmecesi. 'Daha çok kişiyi inandırmak' ile 'sonuna kadar inanacak kişiyi seçmek' ayrımı hikâyeye oturuyor. Evrensel gerçek değil, verilen koşullarda mümkün strateji olarak korunmalı.",
+      "objections": [
+        "Sorunun ucuz toplu mesaj/pahalı bireysel görüşme ayrıntısı cevabı oldukça yönlendiriyor; bu bir hata değil ama zorluk puanı abartılmamalı.",
+        "Bütün kötü mesajların kasıtlı filtre olduğu sonucu çıkarılamaz.",
+        "Abartının gerçekten daha iyi kazanç getirmesi nicel koşullara bağlıdır; mevcut 'nasıl bilinçli tercih olabilir' ifadesi bu yüzden doğru çerçeve."
+      ],
+      "proposedFix": "Başlıkta 'kusursuz' gibi peşin kalite hükmü yerine 'Daha iyi yazdırmadığı mesaj' kullanılabilir. Çözümde 'eleme işlevi görebilir' koşullu dilini koru. Kaynaklı araştırma fikrinden kurgu olduğunu açık tut.",
+      "score": 4,
+      "mechanismDuplicate": "Bilinen kendiliğinden seçilim modeli. H04 de seçilim ailesinde fakat zaman içinde başarısızları ayıklama ayrı mekanizma; ikisini aynısı diye elemek doğru olmaz.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H04",
+      "verdict": "geliştir",
+      "summary": "Referans açıklama bütün önemli ayrıntıları taşıyor ve hesap istemeden kurulabiliyor. Bununla birlikte çok bilinen tahminci dallanması hilesinin doğrudan kısa uyarlaması. Kaynaklı örnek olarak iyi, yeni yaratım olarak güçlü değil.",
+      "objections": [
+        "Arkadaşın 'Başka kimlere mesaj attı?' sorusu çözümün ana yönünü doğrudan veriyor.",
+        "Derren Brown / hisse tahmincisi dallanması mekanizması değişmemiş.",
+        "Beş doğru tahmin tek başına dolandırıcılık kanıtı değil; şans veya gizli bilgi de olabilir. Sorunun 'nasıl açıklayabilir' dilini korumak gerekir.",
+        "Tahmin sayısı beşten başka bir sayıya çevrilirse yeni bilmece oluşmaz."
+      ],
+      "proposedFix": "Kaynaklı hile/medya okuryazarlığı örneği olarak ayrı tut. Soru sonunda dostun yönlendirici cümlesi kaldırılabilir; buna karşılık yalnız Derya'nın kendi geçmişini gördüğü bir ayrıntı doğal biçimde korunmalı.",
+      "score": 3,
+      "mechanismDuplicate": "Klasik çoğaltılmış tahmin / The System mekanizması. H03 ile seçilim akrabalığı var, birebir aynı değil.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H05",
+      "verdict": "geliştir",
+      "summary": "Tek kişinin iki kalabalığın birbirine dair varsayımından yararlanması şık. Fakat bu dosya Chesterton'ın The Queer Feet çözümünün kısa özeti; yeni hikâye icadı diye sunulamaz. Kaynaklı polisiye vitrininde değerlendirilebilir.",
+      "objections": [
+        "Yürüme hızı, ortak kıyafet ve iki grubun ötekine ait sanması kaynak hikâyenin ana mekanizmasıyla aynı.",
+        "Gıcırdayan ayakkabı aynı kişiyi düşündürür ama tek başına kesin özdeşlik veya suçluluk ispatlamaz. 'Olabilir' dili bu sorunu doğru biçimde sınırlıyor.",
+        "İki grubun tanımadığı garson/konuk anlatımı hırsızın aradaki kişi olduğu fikrini kolaylaştırıyor.",
+        "H10 ile birlikte seçilirse sosyal rolün görünmezliği ailesi yinelenir."
+      ],
+      "proposedFix": "'Chesterton'dan kaynaklı kısa polisiye' olarak etiketle. Kendi üretim sayısına dahil etme. Aynı kaynak mekanizmasına yeni isimler vererek geliştirilmiş olduğunu iddia etme.",
+      "score": 3,
+      "mechanismDuplicate": "The Queer Feet ile doğrudan aynı çözüm. H10'un hizmet rolü kör noktasıyla yakın aile.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H06",
+      "verdict": "öner",
+      "summary": "H02'deki olguyu kullanıyor ama başka bir iş yaptırıyor: izi bulmak ile izin ilk olaydan kalmış olduğunu kanıtlamak arasındaki farkı sorgulatıyor. Soruda gösterilen ikinci yazma eylemi, suçlama için gerçek bir karşı neden oluşturuyor. Yeni kurgu adayları arasında incelemeye değer.",
+      "objections": [
+        "İlk görevlinin tehdidi aynen ve 'bastıra bastıra' yazması çözümü fazlasıyla öne çıkarıyor; zorluğu orta-alt.",
+        "Tutanağın üretmiş olabileceği iz ustayı kesin masum yapmaz; yalnız bu izin tek başına yazarlık kanıtı olmadığını gösterir.",
+        "Polisin neden delil olabilecek bloknotu kullandığı makul bir hata olarak oynanmalı; kusursuz uzman davranışı diye sunulmamalı.",
+        "H02 ile aynı fiziksel iz olgusu var; bir seçkide ikisini eşdeğer güçlü yeni fikir diye saymamak gerekir."
+      ],
+      "proposedFix": "'Bastıra bastıra' gibi cevabı işaretleyen vurgu kaldırılabilir; altlık kullanımı sıradan bir eylem olarak kalmalı. Sonuç 'ustanın işi değil' yerine mevcut hâliyle 'bu iz suç kanıtı olamaz' olarak korunsun. H02 yerine bu sürümü seç.",
+      "score": 3,
+      "mechanismDuplicate": "H02 ile fiziksel kaynak aynı, fakat nedensellik tersine çevrildiği için salt isim değişikliği değil. Delil bulaşması bilinen olgudan yeni olay kurgusu.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H07",
+      "verdict": "ele",
+      "summary": "İkinci fiyatlı müzayede açıklaması doğru, fakat soru neredeyse ders kitabı karşı örneği. Kendi sınırından fazla teklif verirsen başka birinin yüksek teklifini ödemek zorunda kalma olasılığı, özel bir hikâye çözümü gerektirmiyor.",
+      "objections": [
+        "Vickrey kuralının kendisi uzun kurulumun çoğunu oluşturuyor; hikâye silinince aynı ekonomi alıştırması kalıyor.",
+        "Sorulan yalnız yüksek teklifin hangi tehlikesi olduğu; tam strateji doğruluğunun derin kısmı sorulmuyor.",
+        "Ece'nin kendi sınırını söylemesi gerektiği zaten soru sonunda veriliyor; izleyici yalnız gerekçeyi tamamlıyor.",
+        "Kaynak güvenilir olsa da kuralı karakterlerle anlatmak yaratıcı yenilik sayılmaz."
+      ],
+      "proposedFix": "Ekonomi/strateji referansında sakla; hikâyeli yeni seçkiye alma. 'Baskın strateji' dersi ile bilmeceyi karıştırma.",
+      "score": 2,
+      "mechanismDuplicate": "Vickrey müzayedesi standardı; H08 ve S türü fiyat ayırma örnekleriyle aile yakınlığı.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H08",
+      "verdict": "ele",
+      "summary": "Alıcı/satıcı tarafını seçemeyen fiyat koyucunun iki sonucu düşünmesi geçerli. Ancak bu kanalın 091-makine bölümündeki adil ayrılma düzenine çok yakın ve yeni düşünce mekanizması sunmuyor.",
+      "objections": [
+        "091-makine.json, ortak malı kimse kazıklanmadan ayırma ve fiyat/seçim yetkisi ayrımını zaten kuruyor.",
+        "İki tarafın da alış için gerekli paraya sahip olması verilmeden ekonomik adalet garantisi kurulamaz.",
+        "Soru 'işi neden zorlaşır' biçiminde; cevabın büyük kısmı kuralın açık tekrarından oluşuyor."
+      ],
+      "proposedFix": "091 ve eski araştırma bağlantısıyla 'yakın mekanizma tekrarı' olarak arşivle. Yeni üretim listesinde önermeme kararını koru.",
+      "score": 1,
+      "mechanismDuplicate": "bolumler/091-makine.json ile güçlü yapısal yakınlık; kesen/seçen ailesi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H09",
+      "verdict": "ele",
+      "summary": "Tarihsel kayıt yöntemi iyi fakat 119-yarik-degnek bölümünün aynısı. Adayın kendi eleme kararı doğru.",
+      "objections": [
+        "Değnek, okuryazar olmayan iki taraf, borç çentiği ve iki yarıyı karşılaştırma 119 ile birebir aynı mekanizma.",
+        "Kaynağın yeniden doğrulanması yeni üretim sayısı oluşturmaz."
+      ],
+      "proposedFix": "119 referans bağlantısıyla görünür eski kayıt olarak tut; yeni aday sayısından çıkar.",
+      "score": 1,
+      "mechanismDuplicate": "bolumler/119-yarik-degnek.json doğrudan tekrar.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H10",
+      "verdict": "ele",
+      "summary": "Üniformanın sosyal dikkat filtresinden düşmesi olası bir açıklama. Fakat The Invisible Man'in çok yakın özeti ve soruda posta görevlisi tek belirgin aday olarak sunulduğundan yeni güçlü bilmece oluşturmuyor.",
+      "objections": [
+        "Soru aranan kişinin nasıl kaçırıldığını sorarken bütün ayrıntısıyla tek başka kişiyi tanıtıyor; çözüm nesnesi sırıtıyor.",
+        "Gerçek tanıkların anlatımı tek başına postacının suçlu olduğunu kanıtlamaz.",
+        "Ağır çanta, kaybolan kişinin nasıl taşındığını düşündürür ama bunun fiziksel olarak mümkün veya gerekli olduğu kurulmamış; bu yönde ek kesin sonuç çıkarılamaz.",
+        "H05 ile rol temelli görünmezlik aynı seçkide yeniden kullanılmış olur."
+      ],
+      "proposedFix": "Chesterton mekanizma arşivinde tut; yeni seçkiye alma. 'Olası açıklama' dilini koru, kesin fail tespiti diye sunma.",
+      "score": 2,
+      "mechanismDuplicate": "The Invisible Man çözümünün doğrudan çekirdeği; H05'e mekanizma akrabalığı.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H11",
+      "verdict": "ele",
+      "summary": "Açıkta saklama açıklaması mümkün. Ancak çözüm sorunun son cümlesinde neredeyse söylenmiş: açık mektupluktaki zarf gösteriliyor ve görünür yerin neden iyi olduğu soruluyor. Poe özeti olarak kalıyor.",
+      "objections": [
+        "Klasik Çalınan Mektup mekanizması değişmemiş.",
+        "Açık mektupluk ve buruşturulmuş zarf doğrudan çözüm adayı olarak veriliyor; araştırılacak bir düğüm çok az.",
+        "İyi bir polis açık evrakı da inceleyebilir; burada genel arama kuralı çıkarılamaz."
+      ],
+      "proposedFix": "Araştırma notu olarak sakla, yayın bilmecesi diye öne çıkarma.",
+      "score": 1,
+      "mechanismDuplicate": "Poe, The Purloined Letter ile doğrudan aynı fikir.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H12",
+      "verdict": "ele",
+      "summary": "Tekrarlanan çevre seslerinin kaydı düşündürmesi geçerli ve hiçbir şey yapmadığını kanıtlamadığı doğru sınırlandırılmış. Bununla birlikte 118-aksam-pratigiyle aynı canlı performans/kayıt dönüşü ve tek büyük ipucuyla kolay çözülüyor.",
+      "objections": [
+        "118'in canlı çalgı çalışması sanılan kaydı bedensel izden anlama çözümüyle aynı nihai sahne değişimi.",
+        "Öksürük, yanlış nota ve korna dizisinin aynen tekrarı doğrudan 'kayıt' diye düşündürüyor; katman az.",
+        "Kayıda eşlik etmek gerçekten çalışma olabilir; dosya bunu doğru biçimde alternatif olarak kabul etmiş."
+      ],
+      "proposedFix": "118 ile ilişkili varyant olarak tut. Yeni üretim diye sayma; suçlama yerine yalnız kanıtın zayıflığını söyleyen sınırını koru.",
+      "score": 2,
+      "mechanismDuplicate": "bolumler/118-aksam-pratigi.json ile aynı canlı/kayıt mekanizması; fiziksel ipucu değişmiş.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H13",
+      "verdict": "ele",
+      "summary": "Klasik otel bilmecesinin kesin hırsızlık çıkarımını çürütmesi doğru. Ancak bu bir kalite kontrol örneği; yeni hikâyeli bilmece üretimi değil.",
+      "objections": [
+        "'Kendi odasını sanan kapıyı çalmaz' zorunlu bir davranış kuralı değildir.",
+        "Yeni sürümün cevabı yalnız tek bir makul karşı örnek bulmaktır; soru bunu açıkça yönlendiriyor.",
+        "'Tek kişilik bir otel' yerine 'tek kişilik odaları olan otel' denmeli; mevcut ifade otelin kendisinin tek kişilik olduğu gibi okunuyor."
+      ],
+      "proposedFix": "Denetim örnekleri kategorisinde tut. Yeni aday veya en iyi bilmece listesine alma.",
+      "score": 1,
+      "mechanismDuplicate": "Popüler Hotel Room Puzzle eleştirisi; yeni mekanizma yok.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H14",
+      "verdict": "ele",
+      "summary": "Saatin sonradan ayarlanabileceği karşı örnek doğru. Fakat kolay bir delil eleştirisi; yeni zekâ kurgusu olarak sunulacak derinlikte değil.",
+      "objections": [
+        "Elektrik kesildikten sonra saatin yeniden ayarlanması ilk makul karşı örnek.",
+        "Çözüm sorudaki açıkça engellenmemiş sıradan bir insan eylemine dayanıyor; bütün şartları birleştiren özel bir aha yok.",
+        "Yerel eski adayın mantık kusurunu tespit etmek, yeni bilmece sayısını artırmamalı."
+      ],
+      "proposedFix": "Eski aday denetimi olarak tut; üretim listesinden ayır.",
+      "score": 1,
+      "mechanismDuplicate": "Yerel Fırının saati adayına karşı örnek; H15'le geri getirilebilen iz ailesi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H15",
+      "verdict": "ele",
+      "summary": "Boyama/temizleme, görünür iz yokluğunu açıklayabilir. Ancak soru 'hangi bakım işlemi' diyerek cevabı doğrudan sınırlıyor; güçlü bir yeni bilmeceye dönüşmemiş.",
+      "objections": [
+        "Tablonun hiç indirilmediği kastediliyorsa boyama sırasında indirilmesi çelişir; 'aynı yerde' ifadesi burada kesintisiz bulunma diye anlaşılmamalı.",
+        "Sorunun bakım işlemi istemesi boya/temizlik cevabını çok yaklaştırıyor.",
+        "Hiçbir zaman iz oluşmaması da mümkün olduğundan duvar izinin yokluğu zaten güçlü geçmiş kanıtı değil.",
+        "H14 ile aynı genel 'iz sonradan silinmiş olabilir' karşı örneği tekrar ediyor."
+      ],
+      "proposedFix": "Denetim notu olarak tut. Yayına aday yapılacaksa tümüyle yeni bir olay gerekir; yalnız soruyu kısaltmak yeterli değil.",
+      "score": 1,
+      "mechanismDuplicate": "H14 ile silinebilir iz karşı örneği ailesi; yerel tablo adayı eleştirisi.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    },
+    {
+      "id": "H16",
+      "verdict": "ele",
+      "summary": "Düzenli güvencenin yokluğu haber taşıyabilir; mantık doğru ve kesinlik iddiası kurulmamış. Fakat cümlenin yayımlanmadığı soruda zaten verildiği için çözüm, gösterilen eylemi tekrar açıklamaktan öteye az geçiyor.",
+      "objections": [
+        "Bir pazar cümleyi yazmamasının nasıl kaygı doğurduğu önceden anlatılan kuraldan hemen çıkıyor.",
+        "Hastalık, unutma veya bağlantı kesintisi baskıyla aynı sinyali üretebilir; bu yüzden kesin sonuç çıkarılmamalı.",
+        "Önceden bilinen düzenli sinyali bırakmak, yeni sözel bilgi üretiminden farklı ve araştırma arşivinde mevcut warrant-canary fikridir.",
+        "Kral/mahkûm öz-gönderme ile birebir aynı mekanizma değil; sırf ikisinde de söz bulunduğu için aynı diye sınıflandırmak yanlış olur. Buradaki gerçek sorun yenilik ve sorunun cevap bırakmaması."
+      ],
+      "proposedFix": "Kaynaklı iletişim protokolü referansı olarak sakla. Yeni bilmece listesinden ayır; güvenilir baskı tespit yöntemi diye sunma.",
+      "score": 2,
+      "mechanismDuplicate": "Warrant canary / yerel Susarak haber vermek araştırma tohumu. 009 öz-gönderme ile doğrudan tekrar değildir.",
+      "reasoningValid": true,
+      "reviewer": "Yapı kolu bağımsız denetçisi",
+      "reviewType": "Çözümü açık bağımsız inceleme; insan kör paneli değildir."
+    }
+  ]
+}

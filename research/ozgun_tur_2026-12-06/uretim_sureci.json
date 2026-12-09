@@ -1,0 +1,23 @@
+{
+  "tarih": "2026-12-06",
+  "yontem": [
+    "İlk dar üretimde üç tam model çıktı; kalite düşük kaldığı için bu modeller hemen güçlü ilan edilmedi.",
+    "İkinci evrede erken eleme ertelenip14tam ham öykü eklendi; sonra üretici dışındaki ajana karşı örnek ve anlatım kontrolü yaptırıldı.",
+    "Dört taslağın soru/cevabı revizyon dosyasında geliştirildi ve son hâlleri yeniden incelendi.",
+    "T01 ara kesim ve son çapa ile yapısal olarak güçlendirildi; sonlu durum modeli ana ajan ve iki bağımsız ajan tarafından ayrı kontrol edildi.",
+    "T04 taslağında üretimden sonraki karşılaştırma eski bir edebî planla yakınlık buldu; kaynaklı aktarım suçlaması yapılmadan yeni önerilerden elendi."
+  ],
+  "adaySayisi": 17,
+  "onerilen": [
+    "O6-T01",
+    "O6-T03",
+    "O6-Q02",
+    "O6-P04"
+  ],
+  "kokenNotu": "Önerilenler bu oturumda kurulan olay modellerinden oluşur; genel mantık araçlarının daha önce kullanılmamış olduğu veya dünya çapında ilk oldukları iddia edilmez.",
+  "karsilastirmaKaynagi": {
+    "id": "O6-T04",
+    "url": "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_7/A_Scandal_in_Bohemia",
+    "amac": "Üretim sonrası benzerlik kontrolü; yeni öyküye malzeme toplama değil."
+  }
+}

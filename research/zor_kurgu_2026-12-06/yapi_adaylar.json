@@ -1,0 +1,133 @@
+[
+  {
+    "id": "Y01",
+    "title": "İki görevlinin sırası",
+    "status": "HAM TAM MODEL",
+    "question": "Bir tiyatro dekorunda üç eşya dar bir döner tabla üzerinde tek sıra duruyor. Seyircinin oturduğu sabit yönden bakıldığında solda tahta kuş, ortada kâğıt gül, sağda bakır kupa var. Perde kapalıyken iki görevli sırayla içeri giriyor; biri işini bitirmeden öteki girmiyor. Aylin yalnız tablayı yarım tur döndürüyor. Bora ise yalnız tahta kuşla kâğıt gülün yerlerini değiştiriyor; onları o anda nerede bulursa bulsun. İkisi de işini tam bir kez yapıyor, başka hiçbir hareket yok. Sahne amiri kimin önce girdiğini öğrenemiyor: 'Bu yüzden perde açıldığında hangi eşyanın nerede olacağını bilemeyiz' diyor. Haklı mı? Sıra bilgisi olmadan son diziliş hakkında ne kesin söylenebilir?",
+    "answer": "Haklı değil. Sonunda seyircinin solunda kupa, ortada kuş, sağında gül bulunur. Aylin'in işi yerleri tersine çevirmek; Bora'nın işi ise belirli iki eşyayı, bulundukları yerden bağımsız olarak takas etmektir. Aylin önce girerse kupa–gül–kuş sırasını Bora kupa–kuş–gül yapar. Bora önce girerse gül–kuş–kupa sırasını Aylin kupa–kuş–gül yapar. Bilinmeyen sıra bu iki iş için sonucu değiştirmez.",
+    "reasoning": "İki görevi de 'soldakiyle ortadakini değiştir' gibi konuma bağlı okumamak gerekir. Bora konumları değil kimlikleri izliyor. Tablanın yönü değişince kuş ile gülün yeri değişebilir, fakat Bora yine aynı iki nesneyi değiştirir. Yalnız iki izinli iş sırası var ve ikisi de aynı son dizilişe ulaşıyor. Bu durum bütün olası işleri sıradan bağımsız kılmaz; bu iki görevin özel ilişkisidir.",
+    "mechanism": "Bir işlemin eşya konumlarını, diğerinin belirli eşya kimliklerini izlemesi; farklı türde iki dönüşümün sırası bilinmese de ortak sonucu saptamak.",
+    "misdirection": "İki işlem varsa sıraları bilinmeden sonuç da bilinemez sanmak; kimliğe bağlı işi konuma bağlı işle karıştırmak.",
+    "strongestObjection": "İki sırayı tek tek izlemek mümkün olduğu için zorlayıcılık sınırlı kalabilir. 'Yarım tur' ile seyirciye göre sağ-solun nasıl değiştiği görselde netleşmeli. Bu ham modelin zorluğu gerçekten aha üretiyor mu yoksa yalnız kısa işlem takibi mi, bağımsız çözücü değerlendirecek.",
+    "alternativeAnswers": [
+      "Bora'ya 'soldakiyle ortadakini değiştir' denseydi farklı bir problem olurdu ve sıra önemli olabilirdi; soru özellikle eşya kimliğini veriyor.",
+      "Tabla dışındaki seyircinin yönü değişirse sağ-sol yorumu değişir; sabit bakış noktası bu yüzden açık koşul.",
+      "Görevliler aynı anda çalışsaydı kısmi hareketler tartışılabilirdi; sırayla ve eksiksiz çalışma koşulu bunu dışlıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce iki işlem modeli kuruldu: yerleri ters çevirme ve iki belirli kimliği takas etme. Ardından tiyatro sahnesi yazıldı. Kaynak olay veya hazır bilmece araştırılmadı; genel işlem ilişkileri yeni teorem olarak sunulmuyor. Dünya çapında ilk olma garantisi yok.",
+    "originality": "Kendi somut olay modeli ve sahnesi; işlem sırasının bazı durumlarda etkisizliği bilinen genel bir düşünme aracıdır.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TAM MODEL: Erken eleme yapılmadı; zorluk, doğallık ve işlem takibi hissi ayrıca denetlenecek.",
+    "estimatedReadSeconds": 53,
+    "archiveOverlap": "T01'de iki aynı tersleme arasında bilinmeyen kesim ve sonra tek çapa ile hediye verenler eşleniyordu; burada gizli kesim, sıra gizleme veya sonradan çapa yok. Farklı iki görev konum ile eşya kimliğini ayrı izliyor. Y14'te dairesel sıra dönmeyle korunuyordu; burada doğrusal diziliş değişiyor ve iki farklı işin sırası sınanıyor. Genel sıra ailesi ortak, aynı hediye planı değil.",
+    "stateModel": {
+      "initial": [
+        "tahta kuş",
+        "kâğıt gül",
+        "bakır kupa"
+      ],
+      "allowedOrders": 2,
+      "taskA": "Üç konumu tersine çevir.",
+      "taskB": "Kuş ve gül kimliklerini bulundukları konumdan bağımsız takas et.",
+      "fixedView": "Seyirciye göre sol-orta-sağ",
+      "guarantee": "İki görev sırasından hangisi gerçekleşirse gerçekleşsin sonuç kupa–kuş–gül."
+    },
+    "verification": {
+      "method": "Sorunun bütün izinli görev sıraları doğrudan yürütüldü; yalnız örnek seçilmedi.",
+      "cases": [
+        {
+          "order": [
+            "Aylin",
+            "Bora"
+          ],
+          "final": [
+            "bakır kupa",
+            "tahta kuş",
+            "kâğıt gül"
+          ]
+        },
+        {
+          "order": [
+            "Bora",
+            "Aylin"
+          ],
+          "final": [
+            "bakır kupa",
+            "tahta kuş",
+            "kâğıt gül"
+          ]
+        }
+      ],
+      "allSame": true
+    },
+    "needsVisual": true
+  },
+  {
+    "id": "Y02",
+    "title": "Bilmeyen iki yarışmacı",
+    "status": "HAM TAM MODEL",
+    "question": "Bir sahne oyununda kırmızı, beyaz ve mavi üç kapalı kutudan yalnız birinde madalya var. Derya ile Emre aynı takımda. Oyun başlamadan plan yapabilirler. Sonra Derya yalnız kırmızı kutunun, Emre yalnız mavi kutunun içine gizlice bakıyor; gördüklerini birbirlerine söylemeleri veya işaretle anlatmaları yasak. Bundan sonra yalnız şu iki hamle yapılacak: Önce Derya kırmızı ile beyaz kutudan birini oyundan çıkaracak. Ardından Emre kalan iki kutudan birini çıkaracak. Çıkarılan kutular açılmayacak; Emre yalnız hangi renk kutunun kaldığını görebilecek. En son kalan kutuda madalya varsa takım kazanacak. Birbirlerinin gördüğünü öğrenmeden ve beyaz kutuyu hiç açmadan kazanmayı garanti eden bir planları var mı?",
+    "answer": "Var. Derya, kırmızı kutu boşsa kırmızıyı; madalyalıysa beyazı çıkarır. Böylece ilk hamlesinde kesinlikle boş bir kutuyu eler. Emre mavi kutuda madalya gördüyse öteki kalan kutuyu çıkarır; mavi boşsa maviyi çıkarır. İkinci durumda madalya, Derya'nın boş olmayanı korumuş olduğu kalan kutudadır. İkisi de bütün yerleşimi bilmek zorunda değildir; her biri yalnız kesin boş olduğunu bildiği kutuyu eleyebilir.",
+    "reasoning": "Madalya kırmızıdaysa Derya beyazı, Emre maviyi çıkarır ve kırmızı kalır. Madalya beyazdaysa Derya kırmızıyı, Emre maviyi çıkarır ve beyaz kalır. Madalya mavideyse Derya kırmızıyı, Emre kalan beyazı çıkarır ve mavi kalır. En ilginç dalda ikisi de baktığı kutuyu boş bulur: tek başlarına beyazın dolu olduğunu bilmiyorlardı, fakat planlarına uygun iki eleme sonunda onu bırakabilirler. Emre'nin Derya'nın bildiği içeriği kesin öğrenmesi gerekmez; ilk hamlenin boş kutuyu elediğini bilmesi yeterlidir.",
+    "mechanism": "İstenen nesneyi tek başına tanımaya çalışmak yerine kesin yanlış olanı sırayla elemek; yerel olumsuz bilgilerin ortak bir koruma garantisi üretmesi.",
+    "misdirection": "Her oyuncunun madalyanın hangi kutuda olduğunu bilmesi veya birbirlerinin gizli bilgisini öğrenmesi gerektiğini sanmak; boş kutuya bakmanın işe yaramadığını düşünmek.",
+    "strongestObjection": "Kuralları izleyen biri üç yerleşimi kısa bir tabloyla çözebilir; bu yüzden gerçek zorluk ve aha etkisi bağımsız soru çözücüsünce sınanmalı. Fiziksel seçim zaten bir bilgi taşıyabilir; soru bütün iletişimi değil, verilen iki hamle dışındaki konuşma ve işaretleri yasaklıyor. Emre'nin hangi rengin çıkarıldığını görmesi açık olmalı; kapalı kutu içeriğiyle renk kimliği karıştırılmamalı.",
+    "alternativeAnswers": [
+      "Derya kırmızıda madalya gördüğünde maviyi çıkarmak da güvenli olurdu, fakat sorudaki ilk hamle hakkı yalnız kırmızı veya beyazla sınırlı; plana gerekmez.",
+      "İkisi baştan hangi kutuda madalya olduğunu ortaklaşa biliyorlarsa kolaylaşır; verilen plan bunu varsaymaz ve beyaz kutunun hiç görülmediği dalı da kapsar.",
+      "Konuşarak gördüklerini paylaşmak çözüm olurdu ama yasak. Buradaki yöntem yalnız izinli kutu çıkarma hareketleriyle çalışır."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için üç konumlu bir durum modeli kuruldu: birinci kişi bir uç kutuyu, ikinci kişi diğer ucu bilir; ilk eleme iki kutuyla sınırlı, son eleme kalan çiftte yapılır. Bütün madalya yerleşimleri kontrol edildikten sonra sahne oyunu yazıldı. Hazır bir kutu bilmecesi araştırılarak uyarlanmadı; dünya çapında ilk olduğu iddia edilmiyor.",
+    "originality": "Kendi somut oyun modeli ve metin; güvenli eleme ve ortak plan genel mantık araçlarıdır, yeni teorem değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TAM MODEL: Tam koşullu ve bütün yerleşimleri denetlenmiş; güçlü aday olduğu peşinen varsayılmıyor, soru üzerinden bağımsız çözüm bekliyor.",
+    "estimatedReadSeconds": 55,
+    "archiveOverlap": "S15'te iki özel listenin kesişimini, dışarıdaki dinleyiciye iki aday bırakarak taraflara bildiren uzun bir protokol vardı; burada dış dinleyiciden sır saklama hedefi ve kod yok, iki izinli eleme ile nesne korunuyor. D4-00 iki muhafız ve iç içe doğru/yalan sorusu kullanıyordu; burada herkes aynı takımda ve hiçbir soru-cevap yok. C05/Q01/Q02 doğruluğu bilinmeyen iddiaları sınama yöntemleriydi; burada bir kişinin ötekinin görev garantisini bilerek kesin boş kutu elemesi var. Üç kapılı olasılık klasiğiyle aynı hedef veya rastgele şans hesabı değil.",
+    "stateModel": {
+      "boxes": [
+        "kırmızı",
+        "beyaz",
+        "mavi"
+      ],
+      "prizeCount": 1,
+      "privateObservationDerya": "Yalnız kırmızının içeriği.",
+      "privateObservationEmre": "Yalnız mavinin içeriği.",
+      "firstAction": "Derya kırmızı veya beyazı çıkarır.",
+      "secondAction": "Emre kalan iki kutudan birini çıkarır.",
+      "publicObservation": "Kutuların renkleri ve hangi kutuların oyundan çıkarıldığı görülebilir.",
+      "guarantee": "Her üç başlangıç yerleşiminde madalyalı kutu son kutudur."
+    },
+    "verification": {
+      "method": "Sorunun bütün izinli madalya yerleşimleri tek tek yürütüldü.",
+      "cases": [
+        {
+          "medal": "kırmızı",
+          "firstRemoved": "beyaz",
+          "secondRemoved": "mavi",
+          "final": "kırmızı",
+          "success": true
+        },
+        {
+          "medal": "beyaz",
+          "firstRemoved": "kırmızı",
+          "secondRemoved": "mavi",
+          "final": "beyaz",
+          "success": true
+        },
+        {
+          "medal": "mavi",
+          "firstRemoved": "kırmızı",
+          "secondRemoved": "beyaz",
+          "final": "mavi",
+          "success": true
+        }
+      ],
+      "allSucceed": true
+    },
+    "needsVisual": true
+  }
+]

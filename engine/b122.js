@@ -345,7 +345,7 @@ export function build(ep, tl) {
     h2: T('h2'), on2: T('h2:4'), kamis: T('h2:7'), ve2: T('h2:9'), yazardi: T('h2:11'), h2s: T('h2>'),
     h3: T('h3'), dolma: T('h3:2'), hergun: T('h3:5'), kenari: T('h3:8'), lacivert: T('h3:9'), h3s: T('h3>'),
     h4: T('h4'), kalemi: T('h4:2'), bicimde: T('h4:4'), murek: T('h4:6'), kururdu: T('h4:10'), h4s: T('h4>'),
-    a1: T('a1'), a1s: T('a1>'),
+    a1: T('a1'), a1eli: T('a1:3'), a1neden: T('a1:6'), a1s: T('a1>'),
   };
   tm.gecmisKes = tm.h2 - 0.3; tm.ins20 = tm.h2s - 0.3; tm.sinifKes = tm.h3 - 0.3; tm.ins70 = tm.lacivert - 0.15;
   tm.bugunKes = tm.h4 - 0.25; tm.adaKes = tm.a1 - 0.25; tm.insKes = cd - 4.6;
@@ -356,7 +356,7 @@ export function build(ep, tl) {
     bugun2: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.3, 540, 600),
     ada: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.4, 545, 640),
     mson: kadraj([[DC, X.cocuk]], 1.36, 540, 740),
-    buldum: kadraj([[ADA, X.ada]], 1.45, 380, 760),
+    buldum: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.48, 545, 660),   // 6 Ara: Buldum'u dede söyler, ikisi kadrajda
   };
   tm.K0 = K0;
   const it = (k, f = 1.025, dx = 0, dy = 0) => [k[0] * f, k[1] + dx, k[2] + dy];
@@ -374,9 +374,8 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom|kalış/.test(w)) console.error('sahne uyarısı: ' + w);
-  const KIM = { a1: ADA, d3: ADA, d4: ADA, d6: ADA };
-  const kim = l => KIM[l.id] ? { ...l, who: KIM[l.id] } : l;
-  const tlS = { ...tl, lines: tl.lines.map(kim) };
+  // 6 Ara (YAYIN_KURALLARI §4): çocuk seslendirilmez; a1/d3/d4/d6 Hikmet'in sesi ve ağzıyla. Ada'nın ağzı hiç oynamaz.
+  const tlS = tl;
   return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tlS };
 }
 
@@ -407,7 +406,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     if (id === 'sinif') H.zamanHapi(K, t, tm.sinifKes + 0.2, tm.sinifKes + 1.8, "1970'LER", { x: 300, y: 610, saat: 9.5 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
     const anlat = !!B.sc.gecmis;
-    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? {} : kb, { y: anlat ? YA0 : B.sc.id === 'ada' ? 1290 : 1262, split: { h2: 6, h3: 5, h4: 6, a1: 4 }, kuyruksuz: anlat });
+    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? {} : kb, { y: anlat ? YA0 : 1262, split: { h2: 6, h3: 5, h4: 6, a1: 4 }, kuyruksuz: anlat });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -475,7 +474,12 @@ function odaSahne(K, t, S, B) {
     if (id === 'bugun2') H.onayla(dp, t, tm.kururdu + 0.1, 1, 0.36);
     ap.head.look = t < tm.kalemi ? bak(ADA, ap, BAS('hikmet', dp)) : t < tm.murek ? bak(ADA, ap, el) : t < tm.kururdu + 0.2 ? bak(ADA, ap, sisePt) : bak(ADA, ap, BAS('hikmet', dp));
     ap.expr = IF.merak;
-    if (id === 'ada') { dp.expr = IF.tebessum; dp.head.look = bak('hikmet', dp, BAS(ADA, ap)); ap.expr = t < tm.a1s ? IF.merak : IF.dusun; ap.head.look = bak(ADA, ap, BAS('hikmet', dp)); }
+    if (id === 'ada') {   // a1'i dede sorar: "eli"de kalemli elini hafifçe kaldırıp ona bakar, sonra yine Ada'ya döner
+      const g = pIn(t, tm.a1eli - 0.15, tm.a1neden, 0.3, 0.35);
+      el = [el[0] - 20 * g, el[1] - 60 * g];
+      dp.expr = IF.tebessum; dp.head.look = g > 0.5 ? bak('hikmet', dp, el) : bak('hikmet', dp, BAS(ADA, ap));
+      ap.expr = t < tm.a1s ? IF.merak : IF.dusun; ap.head.look = g > 0.5 ? bak(ADA, ap, el) : bak(ADA, ap, BAS('hikmet', dp));
+    }
     if (sayacta) {   // dede kalemi parmaklarında ağır ağır çevirir; Ada eli çenesinde düşünür, kaleme ve dedeye bakar
       const c0 = tm.sayac; dp.expr = IF.emin;
       ka = 0.35 + 0.22 * Math.sin(TAU * (t - c0) / 3.4) * W(t, c0 + 0.2, 0.4);
@@ -484,12 +488,15 @@ function odaSahne(K, t, S, B) {
       ap.expr = IF.dusun; karPoz(ap, { armL: { sh: -18, el: 168 } }, ch);
       ap.head.look = t < c0 + 2.4 ? bak(ADA, ap, el) : t < c0 + 3.6 ? [0.3, -0.3] : bak(ADA, ap, el);
     }
-    if (id === 'buldum' || id === 'cevap') { ap.expr = IF.gulus; ap.head.look = [0.1, -0.1]; }
+    if (id === 'buldum') {   // dede kalemli elini kaldırır, güler; Ada dinler (ağzı kapalı)
+      const kb = Math.sin(Math.PI * seg(t, tm.buldum - 0.03, 0.5));
+      el = [el[0], el[1] - 60 * kb]; dp.expr = IF.gulus; dp.head.look = bak('hikmet', dp, BAS(ADA, ap));
+    }
+    if (id === 'buldum' || id === 'cevap') { ap.expr = IF.gulus; ap.head.look = bak(ADA, ap, BAS('hikmet', dp)); }
   }
   dO.R = [el, 1, 'B'];
-  if (id === 'buldum') ap.y -= H.buldumHop(t, tm.buldum, 46);
 
-  if (id !== 'buldum') {
+  {
     K.ctx.save(); K.ctx.beginPath(); K.ctx.rect(-400, 0, 1900, 1500); K.ctx.clip();
     sandalyeSirt(K, X.dede);
     const dc = oyna(K, t, tlD, 'hikmet', dp, dO);
@@ -497,9 +504,9 @@ function odaSahne(K, t, S, B) {
     M.mekanCiz(K, ODA, 'on', t);
     kalem(K, dc.handR, ka, 150, 'dolma'); dc.tut('R'); elLekesi(K, dc.handR, r, leke);
     dc.tut('L');
-  } else M.mekanCiz(K, ODA, 'on', t);
+  }
   oyna(K, t, tlD, ADA, ap, aO); yaka(K, ADA, ap);
-  if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, BAS(ADA, ap), { son: tm.proof, k: ap.s / 245 });
+  if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, BAS('hikmet', dp), { son: tm.proof, k: dp.s / 245 });
 }
 
 // ═══════════════════════════ Geçmiş: 1920 mektep / 1970'ler sınıf ═══════════════════════════

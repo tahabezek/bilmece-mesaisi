@@ -1,0 +1,380 @@
+[
+ {
+  "kod": "W001",
+  "id": "Y05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte ciddi bir kaza (kırık, dikiş) yara bandıyla saklanamaz; yalnız küçük kazalar için işliyor, soru da zaten bandı ve sargıyı anıyor. | ELE: Defterde sıfır kaza ile dolabın eskisi gibi bitmesi yan yana konunca cevap ilk okumada çıkıyor; Necmi'nin yanlış ipucu tuzak olarak zayıf. | BİLİNİR: Kobra etkisi / Goodhart yasası; iş güvenliği ikramiyelerinin kaza bildirimini bastırdığı yönetim literatüründe bilinen örnek. | zarafet 8",
+   "[h2 DUZELT haa5] AÇIK: Ama gerçekte yara bandı her depoda zaten biter; küçük kesikler kaza defterine hiç yazılmaz. Bandın eskisi gibi bitmesi gizlenen kazayı kanıtlamaz, çünkü soruda defterin eskiden küçük yaraları da kaydettiği söylenmiyor. | ELE: Kazasız ay = ikramiye kuralı ile 'tek kaza yazılmadı' yan yana gelince cevap ilk cümlede okunuyor; Necmi'nin 'evine götürüyor' sözü apaçık şaşırtmaca. | BİLİNİR: Kobra etkisi / Goodhart yasası; iş güvenliği teşviklerinin kaza gizlettiği iyi bilinen yönetim örneği. | zarafet 6 | DÜZ: Eskiden defterde ayda dört beş küçük kesik yazıldığını ve sargı bezinin yalnız bu kayıtlı kazalarda kullanıldığını ekle, bant kanıtı gerçekten iş görsün.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: ciddi bir kaza (kırık, dikiş) gizlenemez; cevap yalnız küçük kesik ve sıyrıklar için işler. Soru bunu dışlamıyor ama bozmuyor da. | ELE: Bant ve sargı bezinin 'eskisi gibi' bitmesi cevabı neredeyse söylüyor; Necmi'nin 'evine götürüyor' yemi zayıf. | BİLİNİR: Kobra etkisi / Goodhart yasası; 'kazasız gün' ikramiyesinin kayıt gizletmesi iş güvenliği literatüründe bilinen örnek. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W002",
+  "id": "X03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte köpek odaya Defne'yle girince Defne'nin bilmemesi yeterli; yine de Hikmet Bey kapı aralığından bakarsa ya da Paşa tek denemede şansla bulursa (1/3) sonuç kanıt olmaz, birkaç tekrar gerekir. | ELE: Koku elendikten sonra 'Hikmet Bey hile yapmıyor, kendisi de şaşkın' cümlesi geriye tek şüpheli bırakıyor: Hikmet Bey'in kendisi. | BİLİNİR: Akıllı Hans (Clever Hans) vakası; psikoloji derslerinde ve popüler bilimde çok bilinir. | zarafet 6 | DÜZ: 'Hikmet Bey'i kırmadan' dolgusunu at ve soruyu 'Defne tek bir değişiklikle Paşa'nın neye baktığını nasıl kanıtlar?' diye sor; ayrıca 'birkaç kez denedi' diyerek şans itirazını kapat.",
+   "[h2 DUZELT haa6] AÇIK: Ama gerçekte köpek, bardağa sürülmüş koku ile altındaki gerçek köfteyi rahatça ayırır; 'üçüne de sürdüm, yine bildi' deneyi kokuyu elemez. Her köpek sahibi yorumda bunu yazar. Çözüm testi yine de işe yarıyor ama sorunun öncülü sakat. | ELE: 'Hikmet Bey hile yapmıyor, kendisi de şaşkın' ve 'kırmadan' sözleri cevabı Hikmet Bey'in istemsiz işaretine yöneltiyor. | BİLİNİR: Akıllı Hans (Clever Hans) etkisi; psikoloji ve köpek eğitimi çevrelerinde çok bilinen olay. | zarafet 6 | DÜZ: Koku denemesi yerine Paşa'nın aynı numarayı kokusuz bir oyuncak topla da yaptığını yaz; koku itirazı kökten kalksın.",
+   "[h3 DUZELT haa6] AÇIK: Ama gerçekte: tek denemede Paşa üçte bir şansla doğru bardağı bulabilir, sahibi gidince köpek ilgisini de kaybedebilir; tek bir başarısızlık kanıt sayılmaz, birkaç tekrar gerekir. | ELE: 'Hikmet Bey hile yapmıyor, kendisi de şaşkın' ve 'Hikmet Bey'i kırmadan' cümleleri bakışları doğrudan Hikmet Bey'e çeviriyor. | BİLİNİR: Akıllı Hans (Clever Hans) vakası; deney tasarımı kitaplarının klasik örneği. | zarafet 7 | DÜZ: Cevaba 'beş denemede Paşa bir kez bile bulamadı, Hikmet Bey dönünce yine hep buldu' gibi bir tekrar ekleyip tek deneme şans itirazını kapat."
+  ]
+ },
+ {
+  "kod": "W003",
+  "id": "Z05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte köpek yavrusu da olabilir; cevap 'kedi' der ama soru ancak 'hayvan'ı kesinleştirir. Ciğer-kedi bağı Türk okuru için doğal (ciğerci kedisi). | ELE: Annenin 'odandaki misafir' sözü cevabın yarısını veriyor. | zarafet 8",
+   "[h2 GUCLU haa7] AÇIK: Arda ciğeri pencereden atmış olabilir itirazı var, ama ikinci tabak isteği onu kapatıyor. Kalan küçük itiraz: kedi değil köpek de olabilir; 'misafir' ikisini de karşılıyor, cevap özünde değişmiyor. | ELE: Annenin 'odandaki misafir' sözü cevabı yarı yarıya söylüyor. | zarafet 8",
+   "[h3 DUZELT haa6] AÇIK: Ama gerçekte: patatese bayılan Arda on dakikada neden kendi patatesine hiç dokunmadı? Ayrıca köpek de olabilir; 'kedi' çıkarımla değil tahminle gelir (soru 'kim' diyor, tür sormuyor, bu yüzden hafif). | ELE: Annenin 'odandaki misafiri' sözü cevabın yarısını söylüyor; soru da 'odada kim olduğunu' diye soruyor. | zarafet 7 | DÜZ: Annenin cümlesinden 'misafir' kelimesini çıkar (ör. 'Var, ama bu sefer tabağı ben getireyim odana'), soruyu 'Annesi neden güldü?' yap."
+  ]
+ },
+ {
+  "kod": "W004",
+  "id": "Y02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Ama gerçekte Rıza'nın her hamlede içeri-dışarı koşması, bir masada beyazla öbüründe siyahla oynaması gerektiğini ustalar fark edebilir; kahvede biri de görür. | ELE: 'Dama bilmeyen' ve 'birbirlerini görmeden' birlikte okununca kurgu açık ediyor, ama bu adil ipucu. | BİLİNİR: Satrançta Derren Brown'ın ve eski sihirbazların 'iki ustaya karşı simültane' hilesi; bulmaca severlerce bilinir. Küs ustaların birbirleriyle oynaması güzel bir Türk sahnesi katkısı. | zarafet 9",
+   "[h2 GUCLU haa8] AÇIK: Ama gerçekte yıllardır birbirini tanıyan iki usta, karşısındakinin oyun tarzını tanıyabilir; dama bilmeyen biri taşları yanlış taşıyabilir. Kahvecinin zaten içeriyle bahçe arasında gidip gelmesi bekleme süresini doğal kılıyor, bu güzel. | ELE: 'Küs, aynı masaya oturmuyorlar' ve 'birbirlerini görmeden' ayrıntıları cevabı işaret ediyor. | BİLİNİR: Satrançta bilinen 'iki ustaya aynı anda karşı oynama' (posta ile satranç / Mefisto hilesi, Derren Brown gösterisi). | zarafet 8",
+   "[h3 GUCLU haa8] AÇIK: Ama gerçekte: Rıza'nın bir masada beyaz, öbüründe siyah olması gerekir ve iki usta karşıdakinin oyununun 'dama bilmeyen' birine göre fazla iyi olduğunu sezebilir. Bilmeceyi bozmaz. | ELE: 'Birbirlerini görmeden oynadılar' cümlesi yöntemi ima ediyor; ama küslük bunu doğal kılıyor. | BİLİNİR: Simultane satranç aktarma hilesi (iki büyükustaya karşı oynayan amatör, Derren Brown gösterisi); bulmaca severler tanır, Türkiye'de geniş kitle pek bilmez. | zarafet 9"
+  ]
+ },
+ {
+  "kod": "W005",
+  "id": "Y06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte başka esnaf da işler: sokağın başındaki ücretli otoparkçı (araçlar kirlenmesin diye ona gelir) ya da dükkânının önüne park edilmesinden bıkan biri; cevap tek değil. | ELE: 'Çınarların altı sokağın park yeri' cümlesi tek işlevli olarak sırıtıyor; okuru doğrudan arabaya götürüyor. | zarafet 7 | DÜZ: Otoparkçı ihtimalini kapatmak için 'sokakta başka park yeri yok' ya da esnafın sabahları dükkânının önünde hortumla beklediği bir ayrıntı ekle.",
+   "[h2 DUZELT haa6] AÇIK: Ama gerçekte en doğal cevap 'iyi kalpli bir esnaf, Rıfat Amca'nın hatırına dolduruyor'; soru bu iyi niyet okumasını kapatmıyor. İzleyici 'herkesi çıkarcı mı sanıyorsunuz' diye itiraz eder. | ELE: 'Çınarların altı sokağın park yeri' cümlesi yalnız cevap için orada; okur onu görünce oto yıkamayı elemeyle bulur. | zarafet 6 | DÜZ: Esnafın kuşlardan hiç hoşlanmadığını, yine de yemlikleri doldurmaya başladığını yaz; iyi niyet okuması kapansın, park cümlesi daha az sırıtsın.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: esnaf yalnızca hayvansever olabilir; 'kendi cebinden' ayrıntısı çıkar ipucu olarak taşıyor. Oto kuaför / cila da aynı cevabın kardeşi. | ELE: 'Çınarların altı sokağın park yeri' cümlesi tek başına yönü veriyor; ama bu olmazsa bilmece çözülmez. | BİLİNİR: Bastiat'ın kırık cam (camcının çırağı taş atar) mantığının akrabası; bu kuş-yıkamacı kurgusunu tanımıyorum. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W006",
+  "id": "Y04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte kural 'yalnız KİŞİYE ÖZEL olanlar yapıştırılır' diye anlaşılırsa adres yazanın açık kapağı da önemsenir; kuralın tek yönlü olduğu açık ama günlük dilde iki yönlü okunabilir. | BİLİNİR: Wason seçim görevi; mantık ve psikoloji kitaplarının klasiği. | zarafet 8",
+   "[h2 DUZELT haa5] AÇIK: Ama gerçekte dört zarfı çevirmek iki saniye; 'boşuna' demenin bir bedeli yok, soru gerçek hayatta neden önemli belli değil. Mantık temiz, sahne bahane. | BİLİNİR: Wason seçim görevi (dört kart problemi); psikoloji ve mantık kitaplarının klasiği. | zarafet 6 | DÜZ: Zarfı çevirmenin bir bedeli olsun: örneğin her çevrilen zarf alıcının özel postasına bakmak sayılıyor ve Necmi en az zarfa dokunmak zorunda.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: kimi okur kuralı 'yalnız kişiye özel olanlar yapıştırılır' diye çift yönlü okuyup kapağı yapışık zarfı da çevirmek ister; bu tartışmanın kendisi bilmecenin tuzağı. | BİLİNİR: Wason seçim görevi; psikoloji ve mantık kitaplarının en ünlü bulmacalarından. Çoğu yetişkin yine de yapışık zarfı seçerek düşer. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "W007",
+  "id": "Z07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 1,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte bakkal birkaç dakika kepenk indirebilir; 'hiç boş kalmaz' kural gibi kabul edilmeli. Necmi'nin bakkalda araya girmesi de kendi ofis dünyasına göre yamalı duruyor. | ELE: Soru 'Cemal'i değil başka birini' diyerek cevabı iki kişiye indiriyor, Kerem serbest olduğuna göre geriye Rıza Amca kalıyor; ifade mantığının asıl hazzı (Necmi haklı mı?) elden gidiyor. | BİLİNİR: Lewis Carroll'ın berber dükkânı paradoksu (Allen, Brown, Carr). | zarafet 6 | DÜZ: Soruyu 'Necmi haklı mı, değilse çelişki aslında neyi kanıtlıyor?' diye sor; cevabın başka biri olduğunu soruda söyleme.",
+   "[h2 DUZELT haa6] AÇIK: Bakkala Necmi'nin (ofis karakteri) neden karıştığı belirsiz; küçük bir sahne pürüzü. Mantık sağlam. | ELE: 'Cemal'i değil başka birini dükkâna bağlıyor' cümlesi adayları ikiye indiriyor; Kerem zaten bağlanamayacağı için cevap elemeyle Rıza Amca. | BİLİNİR: Lewis Carroll'un berber dükkânı paradoksu. | zarafet 7 | DÜZ: Son cümleyi 'Necmi haklı mı; çelişki aslında neyi kanıtlıyor?' diye sor, cevabı adaya indiren ipucunu kaldır.",
+   "[h3 AT haa5] AÇIK: Ama gerçekte: kimse 'Cemal hiç çıkamaz' sonucuna kanmaz; sağduyu anında 'Cemal giderse Rıza Amca dükkânda oturur' der. Carroll'un berber dükkânı paradoksundaki iç içe koşul kandırmacası bu uyarlamada kaybolmuş, Necmi'nin hatası saman adam. Necmi'nin bakkalda ne aradığı da belirsiz. | ELE: 'Çelişki gerçek, ama Cemal'i değil başka birini dükkâna bağlıyor' cümlesi cevabı iki adaya indiriyor; Kerem'i bağlamayacağı da hemen görülüyor. | BİLİNİR: Lewis Carroll, 'A Logical Paradox' (berber dükkânı paradoksu, Allen/Brown/Carr). | zarafet 5"
+  ]
+ },
+ {
+  "kod": "W008",
+  "id": "Y09",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte ikinci dilekçe yaya geçidi, trafik lambası ya da 'okul var' tabelası da olabilir; özü aynı (trafiği yavaşlatmak), ayrıntı serbest. | BİLİNİR: Kobra etkisi ailesinden; trafik mühendisliğinde 'yol düzelince hız artar' bilinir ama bilmece olarak yaygın değil. | zarafet 8",
+   "[h2 GUCLU haa7] AÇIK: Soru açık uçlu: 'trafik levhası', 'yaya geçidi', 'okul bölgesi tabelası' gibi başka makul dilekçeler de akla gelir; özünde hepsi aynı içgörüye dayandığı için ciddi değil. | zarafet 8",
+   "[h3 GUCLU haa8] AÇIK: Ama gerçekte: anneler trafik levhası, 'oyun sokağı' ya da sokağın araç trafiğine kapatılmasını da isteyebilir; hepsi aynı içgörünün çeşitleri, kasis en doğalı. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W009",
+  "id": "Z01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 3,
+  "nasil": 3,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Emre çerçeveleri yamuk bulduğunu kendi gözüyle gördü; dokunduğunu gizlemek isteyen çocuk neden hepsini düzeltsin, olduğu gibi bırakmaz mı? | AÇIK: Ama gerçekte Emre çerçeveleri yamuk görmüştü; izi gizlemek isteyen onları yamuk bırakır. 'Babaanne düzeltmiştir sandı' açıklaması, gözünün önündekini görmemesini gerektiriyor. | ELE: Babaanne cevabı kendi cümlesinde söylüyor ('çerçevelerin arkasından'); geriye yalnız 'dümdüz çerçeve' ipucu kalıyor, o da tek ayrıntı olarak sırıtıyor. | zarafet 6 | DÜZ: Emre karneyi saklarken çerçeveleri devirsin ve kaldırıp düzgünce dizsin: devrilen çerçeveyi dik koyan herkes onu düz koyar, çocuğun tuhaf titizliğine gerek kalmaz.",
+   "[h2 DUZELT haa6] NASIL: Emre karneyi saklarken çerçeveleri gözüyle yamuk gördü; onları neden hepsini birden düzeltsin? Dokunduğu tek çerçeveyi diğerleri gibi yamuk bırakması daha doğal. | AÇIK: Ama gerçekte çocuk karneyi yatağın altına, çantasına saklar; büfedeki çerçevenin arkası yalnız bilmece için seçilmiş bir saklama yeri. Ayrıca çerçevelere dokunmuş olması karnenin orada olduğunu kanıtlamaz (toz almış, top çarpmış olabilir). | ELE: Soruda başka hiçbir ipucu yok; 'karneni çerçevelerin arkasından getir' cümlesi cevabın yerini zaten söylüyor, okura yalnız 'dokunduğu belli' kalıyor. | zarafet 5 | DÜZ: Babaannenin çerçeveleri Emre uyanmadan düzelttiğini, Emre'nin onları hiç yamuk görmediğini; saklarken birini devirip hepsini kendisi yamulttuğunu sandığını yaz.",
+   "[h3 DUZELT haa6] NASIL: Neden bütün çerçeveler? Karneyi tek çerçevenin arkasına koyan çocuk hepsini hizalamaz; babaanne hangisinin arkasında olduğunu da bilemez. | AÇIK: Ama gerçekte: tahlile giden babaannesine iyilik olsun diye çerçeveleri düzelten iyi bir torun da olabilir; düz çerçeve 'dokundu'yu kanıtlar, 'arkasına sakladı'yı değil. Ayrıca karne çoğu büfe çerçevesinden büyük, arkasında görünmeden durmaz. | zarafet 6 | DÜZ: Akşam yalnız tek bir çerçeve dümdüz, ötekiler yamuk olsun; babaanne 'o çerçevenin arkasından getir' desin, iyilik ihtimali de kendiliğinden kapanır."
+  ]
+ },
+ {
+  "kod": "W010",
+  "id": "Y08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte Defne hatayı uydurmuş olabilir ya da hatası Necmi'ninkinden çok küçük olabilir; Necmi'nin rahatlaması kozun gerçek ve denk olduğunu varsayıyor. | BİLİNİR: Oyun kuramında karşılıklı rehin / Schelling'in kendi elini bağlama fikri; bilmece olarak yaygın değil. | zarafet 8",
+   "[h2 DUZELT haa6] AÇIK: Ama gerçekte Defne'nin anlattığı hata uydurma olabilir; Necmi ona inanmıyorsa itirafına da inanmaması gerekir, güven sorunu yalnız taşınmış olur. Ayrıca arası kötü olan Defne'nin Necmi'yi rahatlatmak için neden kendini riske attığı belirsiz. | ELE: 'Araları hiç iyi değil' + 'kendi yaptığı hata' yan yana gelince cevap tek adımda çıkıyor. | BİLİNİR: Oyun kuramında rehin verme / karşılıklı caydırıcılık (Schelling). | zarafet 6 | DÜZ: Defne'nin hatasının kanıtını (o günkü yanlış giden e-postayı) Necmi'ye gösterdiğini yaz; itirafın gerçekliği soru işareti olmaktan çıksın.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: Defne'nin anlattığı hata uydurma ya da küçük olabilir; Necmi'nin büyük müşteri dosyasıyla aynı ağırlıkta değilse terazi dengelenmez. Kendini suçlayan itiraf doğası gereği inandırıcı olduğu için büyük bir delik değil. | BİLİNİR: Schelling'in rehin değişimi / karşılıklı caydırıcılık fikri; bilmece olarak tanımıyorum. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W011",
+  "id": "X07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 1,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte kitabı okuyan da uzun bir romanda yan karakter adını unutur ve 'ha, o sahne' diyebilir; tek soru kesin kanıt değil. | ELE: 'Bilmediği bir şeye asla bilmiyorum demez' cümlesi yalnız cevabı mümkün kılmak için konmuş ve yöntemi doğrudan söylüyor. | BİLİNİR: Uydurma ayrıntıyla blöf yakalama; yalan tespiti anlatılarında ve sınav hikâyelerinde bilinen yöntem. | zarafet 6 | DÜZ: Necmi'nin huyunu kural cümlesi olarak verme; bir önceki toplantıda hiç izlemediği filmi ballandıra ballandıra anlattığını göstererek sez.",
+   "[h2 GUCLU haa7] AÇIK: Kitabı okumuş biri de küçük bir yan karakteri unutup nezaketen 'ah evet' diyebilir; ama Necmi'nin 'bir gecede bitirdim' iddiası taze hafıza demek, itiraz zayıf. Başka çözüm de var: sayfaların arasına konmuş bir şeyi sormak. | ELE: 'Bilmediği bir şeye asla bilmiyorum demez' cümlesi yöntemi neredeyse açıkça veriyor. | BİLİNİR: Var olmayan şeyi sorarak blöf yakalama, yalan yakalama klasiği. | zarafet 7",
+   "[h3 DUZELT haa6] AÇIK: Ama gerçekte: kitabı okuyan biri de küçük bir yan karakteri unutup 'hatırlamıyorum' diyebilir; tek soru kesin kanıt değil, yalnız Necmi'nin blöfçülüğü sayesinde işliyor. | ELE: 'Necmi bilmediği bir şeye de asla bilmiyorum demez' cümlesi yöntemi doğrudan veriyor; bilmece bu cümle yüzünden ikinci saniyede çözülüyor. | BİLİNİR: Sorgu ve sınav tekniği olarak bilinen 'sahte ayrıntı' tuzağı; filmlerde sık. | zarafet 7 | DÜZ: 'Asla bilmiyorum demez' cümlesini çıkar, yerine Necmi'nin ofiste her konuda ahkâm kestiğini gösteren kısa bir sahne koy."
+  ]
+ },
+ {
+  "kod": "W012",
+  "id": "X02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte beş yaşındaki çocuk koşmak yerine yalnız gözüyle bakabilir; anne mutfaktan olduğu için bakışı göremez, baba görmeli. Cevap tek cümleye bağlı değil, yöntem sorusu. | ELE: 'Kedi Pamuk da salonda dolanıp duruyordu' cümlesinin başka işlevi yok, ipucu olarak sırıtıyor. | BİLİNİR: Sherlock Holmes'un 'Bohemya'da Skandal'daki yangın alarmı hilesi: saklayan, tehlike anında sakladığı yere koşar. | zarafet 7",
+   "[h2 DUZELT haa6] AÇIK: Ama gerçekte kediler kumanda kemirmez; 'Pamuk' cümlesi beş yaşındakini inandırsa da izleyiciye zorlama gelir. Annesi mutfaktayken Can'ın nereye koştuğunu nasıl gördüğü de belirsiz. Cevap tek değil: herhangi bir panik cümlesi işler (cevap metni bunu kabul ediyor). | ELE: 'Kedi Pamuk da salonda dolanıp duruyordu' cümlesi başka iş görmüyor, cevabın parçası olduğu sırıtıyor. | BİLİNİR: Sherlock Holmes, 'Bohemya'da Skandal': sahte yangın çığlığıyla Irene Adler'in fotoğrafın saklandığı yere koşturulması. | zarafet 6 | DÜZ: Kediyi, kumandayı daha önce de çiğnemiş yavru köpekle değiştir ve annenin salona seslenip babaya 'Can'a bak' dediğini ekle.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: anne mutfakta, Can'ın nereye koştuğunu göremez; ya baba görür ya Can kumandayı kurtarıp eline alır. Ayrıca 'Can, çizgi film başlıyor, kumandayı getir' gibi daha basit cümleler de işler; cevap tek değil, ama soru yöntemi soruyor. | ELE: Kedi Pamuk'un ayrıca anılması hafifçe yönlendiriyor. | BİLİNİR: Sherlock Holmes, 'Bohemya'da Skandal' (yangın alarmı ile fotoğrafın yerini öğrenme). | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W013",
+  "id": "X01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Ama gerçekte büyükçe bir çocuk düdüklü çaydanlığın dokununca ötmeyeceğini bilir ve korkmadan dokunur; masalın inandırıcılığı torunların yaşına bağlı. | ELE: 'Sobanın üstündeki eski' ve 'karanlık kiler' ayrıntıları isi işaret ediyor. | BİLİNİR: Halk masallarında is sürülmüş eşek kuyruğu / kazan hikâyesi; klasik. | zarafet 8",
+   "[h2 AT haa5] AÇIK: Ama gerçekte kapalı sobanın üst plakasında duran çaydanlık isle kaplanmaz; is ancak açık ateşte, ocakta olur. Ayrıca torunlar birbirinin kara avucunu görür; suçlu sofraya oturmadan elini kirletebilir ya da masum biri elini yıkayabilir. | BİLİNİR: Çok bilinen halk hikâyesi: kurum/is sürülmüş eşek, kazan ya da çan ile hırsızı bulan kadı ya da bilge; Hint ve Türk anlatılarında var. | BİLGİ: Soba üstündeki çaydanlığın isli olduğu soruda söylenmiyor; okurun bunu varsayması gerekiyor (üstelik gerçekte genelde doğru değil). | zarafet 6",
+   "[h3 DUZELT haa7] NASIL: Sobanın üstündeki çaydanlık sıcaktır; çocuklar avuçlayamaz. | AÇIK: Ama gerçekte: yanan sobanın üstünden alınan çaydanlık eli yakar; ayrıca masum ama ürkek bir torun da dokunmadan çıkabilir. | BİLİNİR: Çok bilinen klasik: isli çan / kömürlenmiş eşek kuyruğu hilesi (Hint ve Türk halk hikâyelerinde kadı ya da bilge versiyonları). | zarafet 8 | DÜZ: 'Sobanın üstündeki' yerine 'yıllardır sobanın arkasında duran, isten kapkara olmuş eski çaydanlık' de; sıcaklık itirazı kalksın."
+  ]
+ },
+ {
+  "kod": "W014",
+  "id": "X08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte acelesi olan anahtarı masaya bırakıp çıkar; o zaman sabah anahtar ofiste bulunur ve kimin bıraktığı yine belirsizdir. Kural, sorunu yaratan dikkatsizliğe uyulmasını varsayıyor. Üstelik anahtarı cebinde taşıyan zaten kapıyı kilitler, yani kural suçluyu bulmaktan çok sorunu bitiriyor. | BİLİNİR: Demiryolu 'tek hat jetonu' (token) usulü; anahtar teslimi ile sorumluluk zinciri. | zarafet 6 | DÜZ: Kuralı tek cümleye indir: 'Anahtar cebindeyken ofisten çıkamazsın; içeride birine ver, öyle çık.' Cevap metnini usul anlatımından kurtar.",
+   "[h2 DUZELT haa6] NASIL: Anahtar akşam son çıkanın cebinde eve gidiyorsa, sabah o gelmeden ofisi kim açacak? Cevaptaki 'sabah ilk gelen açar' bununla çelişiyor; son çıkanın her sabah ilk gelmesi gerekir. | AÇIK: Ama gerçekte tek anahtarlı ofiste anahtarı her akşam birinin eve götürmesi, sabah o geç kalınca herkesi kapıda bekletir. İzleyici 'ilk gelen kapıyı nasıl açıyor?' diye hemen sorar. | zarafet 6 | DÜZ: Kurala 'akşam anahtarla çıkan, sabah kapıyı da o açar' maddesini ekle; çelişki kalksın ve son çıkmak gerçek bir sorumluluk olsun.",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: anahtarı taşıyan kurala uymayıp anahtarı masaya bırakıp çıkabilir; o zaman da kime en son verildiği bilindiği için zincir yine onu gösterir, delik küçük. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "W015",
+  "id": "Z04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Ama gerçekte sihirbaz dolabın sahte arkası ya da tabanı vardır; iki kapak birlikte açılsa da asistan içeride olabilirdi. Tek tek açmak gösteri temposu için de yapılır; Elif'in çıkarımı kanıt değil tahmin. | BİLİNİR: Bölmeli sihir dolabı; sihirbazlık açıklama videolarında çok yaygın. | zarafet 6",
+   "[h2 GUCLU haa7] AÇIK: Ama gerçekte sihirbaz dolaplarında sahte arka panel ya da ayna da olur; Elif'in 'baştan beri içerideydi' kesinliği bir çıkarım, kanıt değil. Yine de 'neden ikisini birden açmadı?' sorusu çok sağlam. | ELE: Kapakların tek tek açılışının ayrıntılı anlatılması dikkati oraya çekiyor. | BİLİNİR: Sihirbazlıkta bölmeli kabin hilesi bilinen bir yöntem. | zarafet 8",
+   "[h3 DUZELT haa5] AÇIK: Ama gerçekte: sihirbaz dolabında asistan arka panelden ya da gizli bölmeden de girebilir; ayrı ayrı açılan kapaklar 'baştan beri içerideydi'yi kanıtlamaz, yalnız 'tek yarıda saklanabilirdi'yi gösterir. | ELE: Soru kapakların ayrı ayrı açıldığını adım adım anlatıyor; cevap metnin üstünde duruyor. | BİLİNİR: Sahne sihirbazlığının temel ilkesi; kutu numaralarını bilen herkes tanır. | zarafet 6 | DÜZ: Sihirbazın dolabı çevirip arkasını ve altını da gösterdiğini ekle ki gizli kapı ihtimali kapansın, tek açık yol 'yarıdan yarıya geçti' kalsın."
+  ]
+ },
+ {
+  "kod": "W016",
+  "id": "Z06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ama gerçekte küs kardeşler reçel için bir saatliğine barışabilir; ayrıca Ali sandalyeye çıkıp yetişebilir. Bunlar öncül olarak verildiği için kabul edilebilir. | zarafet 8",
+   "[h2 GUCLU haa8] AÇIK: Küs çocukların reçel için barışabileceği itirazı gelir ama soru 'akşama kadar küsler' diyerek kapatıyor. Varsayım: işi torunlardan biri yaptı; evde başka kimse olmadığı ima ediliyor, açık söylense daha iyi. | zarafet 8",
+   "[h3 GUCLU haa7] AÇIK: Ama gerçekte: küçük çocuk sandalye çekip dolaba tırmanır; sabah küsen çocuklar reçel için öğlen barışır. Mantık bulmacası kabulüyle bozulmaz. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W017",
+  "id": "X04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Ama gerçekte Sinan 'yanılmışım' deyip keseyi yine alabilir; muhtar suçlamayı geri aldırır ama keseyi gerçek sahibine ulaştırmaz. | BİLİNİR: Klasik kadı hikâyesi (Nasreddin Hoca kadılığı ve benzeri halk anlatıları): fazladan eşya iddia edenin kesesi 'bu değil' denerek elinden alınır. | zarafet 8",
+   "[h2 AT haa5] AÇIK: Ama gerçekte muhtar bulunmuş parayı on yaşındaki çocuğa emanet etmez, kendisi saklar. Ayrıca muhtarın sözü Sinan'ın yalan söylediğini kanıtlamaz, yalnız baskı kurar. | BİLİNİR: Çok bilinen kadı/kese hikâyesi (Nasreddin Hoca ve Talmud anlatılarında var); Türk izleyicinin önemli kısmı tanır. Uyarlama aslına neredeyse birebir. | zarafet 6",
+   "[h3 AT haa7] ELE: Sinan'ın 'içinde bir de bilezik vardı' iddiası, klasiği bilen için ilk cümlede cevabı veriyor. | BİLİNİR: Çok bilinen halk hikâyesi: kayıp kese ve fazladan iddia edilen altınlar, kadının 'o halde bu kese senin değil' hükmü (Doğu ve Türk halk anlatılarında, çocuk kitaplarında sık). | zarafet 8"
+  ]
+ },
+ {
+  "kod": "W018",
+  "id": "X06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Ama gerçekte biri açtıktan sonra kendi kilidini yanlış yere takarsa (ör. zincirin ucuna) öbürlerinin kilidi devreden çıkar; düzen her açılışta dikkat istiyor. | BİLİNİR: Çiftlik ve orman yolu bariyerlerinde 'papatya zinciri' kilit düzeni; pratikte bilinir. | zarafet 7 | DÜZ: Önce üç kilidi aynı halkaya takıp kapıyı tek başına açamadıkları başarısız denemeyi göster; çözüm o tuzağın kurtuluşu olarak gelsin.",
+   "[h2 DUZELT haa7] AÇIK: Ama gerçekte izleyici 'kilidi değiştirin, üç anahtar yaptırın, bitti' der; asma kilit anahtarı da çoğaltılabilir. Üç ayrı kilidin neden gerekli olduğu (biri ayrılınca yalnız onun kilidi sökülür, kimin açtığı belli olur) soruda söylenmiyor. | BİLİNİR: Çiftlik kapılarında bilinen 'papatya zinciri' (daisy chain) kilitleme; internette yaygın. | zarafet 7 | DÜZ: Üç ayrı kilidin gerekçesini ekle: biri işi bırakırsa yalnız onun kilidi sökülecek, kimse kimseye anahtar vermeyecek.",
+   "[h3 DUZELT haa6] AÇIK: Ama gerçekte: girişteki 'anahtar çoğaltıldı' derdini çözmüyor; her biri kendi anahtarını yine çoğaltabilir. İlk akla gelen yanlış cevap (kilitleri yan yana takmak, hepsi gerekir) metinde kurulmadığı için tuzak hissi zayıf. | BİLİNİR: Ortak bahçe kapılarında, petrol hattı kapılarında gerçek hayatta kullanılan 'papatya zinciri' kilitleme; bulmaca kitaplarında da var. | zarafet 6 | DÜZ: Kablo ve anahtar çoğaltma girişini at; yerine yöneticinin önce üç kilidi yan yana taktığını ve kaloriferci gece tek başına açamayınca kazan dairesinin donduğunu anlat, yanlış çözümü sahnede göster."
+  ]
+ },
+ {
+  "kod": "W019",
+  "id": "Z08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Ama gerçekte bir hafta her gün kayıp olan öğretmenler odası ikinci günden sonra kilitlenir; okulun bir hafta gülüp geçmesi zayıf. | ELE: Cuma listesindeki tek önemli eşya 'Rıfat Hoca'nın sözlü not defteri' ve 'Rıfat Hoca gülmedi'; eleme cevabı ilk okumada veriyor. | BİLİNİR: Agatha Christie, ABC Cinayetleri: asıl suçu bir dizi içinde gizlemek. | zarafet 7 | DÜZ: Dört eşyayı eşit sıradanlıkta ver (ör. 'mavi bir defter'); defterin ne olduğunu ancak Rıfat Hoca'nın gülmemesi açsın.",
+   "[h2 DUZELT haa6] AÇIK: Ama gerçekte kaybolan sözlü not defteri kimsenin umurundan çıkmaz; öğretmen notları yeniden verir ya da soruşturur. Plan, defteri hiç umursamayan bir okul varsayıyor. Ayrıca bir haftalık şaka zahmeti tek defter için çok. | ELE: Listede 'Rıfat Hoca'nın sözlü not defteri' tek değerli ve adıyla anılan eşya; Rıfat Hoca'nın gülmemesi de onu işaret ediyor. | BİLİNİR: Bir suçu bir dizinin içine gizlemek: Agatha Christie, 'ABC Cinayetleri'. | zarafet 6 | DÜZ: Defteri listede sırıtmayacak biçimde ('masadaki kırmızı defter') an, okur hangisinin dönmediğini ve neden önemli olduğunu kendisi bulsun.",
+   "[h3 DUZELT haa6] NASIL: Rıfat Hoca not defterini kaybedince 'hayalet şakası' deyip geçer mi? Kılıf yalnız okulu kandırır, defterin sahibini kandırmaz; hayalet de öteki üçünü geri getirerek hedefi kendisi ifşa ediyor. | AÇIK: Ama gerçekte: not defteri kaybolan öğretmen hemen soruşturur; hayalet defteri de geri getirip yalnız birkaç notu değiştirse çok daha akıllıca olurdu. Ayrıca soru hangi eşyanın dönmediğini açıkça söylemiyor. | ELE: Dört eşyadan yalnız birinin sahibinin adıyla anılması ve 'Rıfat Hoca gülmedi' cümlesi cevabı tek seçeneğe indiriyor. | BİLİNİR: Agatha Christie, 'ABC Cinayetleri'; Chesterton'un 'bilge yaprağı ormana saklar' fikri. | zarafet 6 | DÜZ: Pazartesi dördü de geri gelsin, ama defterde bir öğrencinin sözlü notu düzeltilmiş olsun; Rıfat Hoca kimin notunun değiştiğine bakıp hayaleti bulsun."
+  ]
+ },
+ {
+  "kod": "W020",
+  "id": "Y01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Ama gerçekte soru Necmi'nin bir skor yazdığını söylemiyor; tırnak içindeki yazı bir cümle. Ayrıca ofiste aynı skoru yazmak 'kopya' sayılıp kurala takılabilir. | ELE: 'Defne futboldan hiç anlamaz' yöntemi bilgi dışı bir yere itiyor; iyi ipucu ama tek yol bırakıyor. | BİLİNİR: Yelken yarışlarında öndeki teknenin arkadakini kopyalaması (Dixit ve Nalebuff, Thinking Strategically). | zarafet 7 | DÜZ: Necmi'nin panoya bir skor yazdığını açıkça söyle (ör. 'Necmi ilk yazdı: 3-2. Yanına not düştü: sürpriz var, içime doğdu.').",
+   "[h2 DUZELT haa7] AÇIK: Metinde Necmi'nin panoya yazdığı şey skor değil, 'Bu maçta sürpriz var, içime doğdu' cümlesi; izleyici 'Necmi skor yazmamış ki, neyi kopyalayacak?' diye takılır. Ayrıca birçok ofis liginde aynı tahmin yasaktır. | ELE: 'Tahminler sırayla yazılıyor, yazılan değişmiyor' ve 'Necmi ilk yazdı' cevabı işaret ediyor; 'futboldan hiç anlamaz' tahmin yolunu kapatıyor. | BİLİNİR: Yelken yarışlarında öndekinin arkadakini kopyalaması (kapatma); oyun kuramı klasiği. | zarafet 7 | DÜZ: Necmi'nin somut bir sürpriz skor yazdığını açıkça belirt: 'Necmi ilk yazdı: deplasman 3–1, içime doğdu.'",
+   "[h3 DUZELT haa7] AÇIK: Ama gerçekte: birçok ofis ligi aynı tahmini yasaklar ya da ilk yazana öncelik verir. Daha büyük sorun: Necmi'nin panoya yazdığı şey bir skor değil bir cümle gibi duruyor; okur 'kopyalanacak skor yok ki' diye takılır. | ELE: 'Defne futboldan hiç anlamaz' cümlesi, tahmin yapmayan bir çözüm arandığını açıkça söylüyor. | BİLİNİR: Dixit ve Nalebuff'un 'öndeki yatçı arkadakini kopyalar' örneği (America's Cup); strateji kitaplarında bilinir. | zarafet 7 | DÜZ: Necmi'nin satırını 'Necmi ilk yazdı: 3-2, altına da \"sürpriz var, içime doğdu\" notunu düştü' yap ki kopyalanacak somut bir skor olsun."
+  ]
+ },
+ {
+  "kod": "W021",
+  "id": "Z02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Ama gerçekte 'o parayı' borç ödemesi olarak vermediği için yemin özünde yalan; Türk izleyici bunu hileli yemin diye tartışır, bu da bilmeceyi besler. | ELE: Sorudaki 'Cemil Bey yalan söylemediyse' ve 'Şunu bir tut' sahnesi birlikte cevabı epey açıyor. | BİLİNİR: Don Kişot'ta Sancho Panza'nın valiliği: altınlar bastonun içinde; Talmud'da da benzeri var. | zarafet 8",
+   "[h2 GUCLU haa8] AÇIK: Kerem'in katlı gazetenin içindeki parayı hissetmemesi küçük bir soru işareti, ama birkaç kâğıt para ince; ciddi değil. | ELE: 'Cemil Bey yalan söylemediyse' ve yeminden hemen önce gazeteyi tutturması cevabı oldukça açık ediyor. | BİLİNİR: Don Kişot'ta Sancho Panza'nın içi altın dolu baston davası; Türk izleyicinin çoğu tanımaz. | zarafet 8",
+   "[h3 GUCLU haa8] AÇIK: Ama gerçekte: Kerem gazeteyi açıp bakabilirdi, risk büyük; ama 'hile-i şer'iyye' yapan cimri tipi Türk okur için inandırıcı. | ELE: Sorunun son cümlesi ('yalan söylemediyse ... neden gazeteyi açtırdı') cevabın yarısını veriyor. | BİLİNİR: Cervantes, Don Kişot II. kitap 45. bölüm; Talmud'daki baston içinde para hikâyesi. Türkiye'de geniş kitle tanımaz. | zarafet 9"
+  ]
+ }
+]

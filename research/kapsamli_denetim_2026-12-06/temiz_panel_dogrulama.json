@@ -1,0 +1,10 @@
+{
+  "reviewed": 284,
+  "clean": 150,
+  "checks": [
+    "Tam arşivden seçilen kayıt sayısı, sırası ve açılan cevap doğru; kalite/eleme etiketleri görünmüyor.",
+    "Eski seri bağlantıları yalnız güncel temiz listeyi gösteriyor; elenenler ve tekrarlanan listeler yüklenmiyor.",
+    "390pxmobil görünümde yatay taşma yok; sorular ve cevap düğmeleri yerinde."
+  ],
+  "errors": []
+}

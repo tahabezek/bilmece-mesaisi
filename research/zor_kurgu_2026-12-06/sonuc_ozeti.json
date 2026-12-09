@@ -1,0 +1,26 @@
+{
+  "tarih": "2026-12-06",
+  "seri": "zor-kurgu-6-aralik",
+  "incelenenAday": 7,
+  "paneleEklenen": 2,
+  "bagimsizDenetlenen": 7,
+  "revizeEdilen": 2,
+  "secim": {
+    "onerilen": 2,
+    "gelistir": 3,
+    "elenen": 2
+  },
+  "oncekiKayit": 154,
+  "panelToplam": 156,
+  "onerilenler": [
+    {
+      "id": "Z6-R01",
+      "ad": "Üç editörün nüshaları"
+    },
+    {
+      "id": "Z6-Y01",
+      "ad": "Perde arkasındaki iki liste"
+    }
+  ],
+  "not": "Bu tur kendi kurgularında daha derin çıkarıma ayrıldı. Panele yalnız seçilenler alındı; diğer taslaklar araştırma dosyalarında saklanır. Dünya çapında ilk olma ve insan zorluğu ölçümü iddiası yok. Kullanıcı kararları bu editöryel sınıflandırmadan ayrıdır."
+}

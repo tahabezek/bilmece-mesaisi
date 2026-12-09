@@ -1,0 +1,156 @@
+{
+  "A01": {
+    "secki": "onerilen",
+    "sira": 3,
+    "tur": "hikaye",
+    "not": "Sabit nokta, uzayan süre ve boş görülen sehpa aynı planın üç parçası. Tarihsel kaynaklı anlatım; yeni kaçış icadı değil."
+  },
+  "A02": {
+    "secki": "onerilen",
+    "sira": 4,
+    "tur": "hikaye",
+    "not": "Doğru bilgi ile işe yarar zaman ve tarafın çıkarı ayrılıyor. GARBO/TORCH kaynaklı; güven kazanma amacı verilmiş davranışları birleştiriyor."
+  },
+  "A03": {
+    "secki": "gelistir",
+    "sira": 20,
+    "tur": "hikaye",
+    "not": "Kontrollü haberle ad eşleme temiz, fakat verilen tepki çözümü oldukça açık kılıyor. Midway tarihçesindeki kaynak ihtiyatı korunmalı."
+  },
+  "A04": {
+    "secki": "onerilen",
+    "sira": 8,
+    "tur": "durum",
+    "not": "Bu tur için kurulmuş açık uçlu öykü. Yerini bilmek ile dışarıdan ne kadar bulunabildiğini bilmek farklı; temas dökümü ve yaklaşmama talebi amaca hizmet ediyor. Tek çözüm veya kusursuz gizlilik garantisi değil. Orta zorlukta, yeni kurgu için önce bakılabilecek aday.",
+    "ad": "Eski fotoğrafın müşterisi"
+  },
+  "A05": {
+    "secki": "gelistir",
+    "sira": 22,
+    "tur": "mantik",
+    "not": "Parçanın son yerleşmesi ile kırılma anını ayırmak değerli; sade bir görsel ve sıkı sahne koşulları ister. Kesin suçlu çıkarımı yapılmaz."
+  },
+  "A06": {
+    "secki": "elenen",
+    "sira": 90,
+    "tur": "mantik",
+    "not": "Geçerli ama tek adımlı katman sırası. A05 ile benzer düşünme adımını yeni nesneye taşımak bu seçkide yeterli yenilik sağlamıyor."
+  },
+  "A07": {
+    "secki": "elenen",
+    "sira": 91,
+    "tur": "durum",
+    "not": "Doğal ve kaynaklı meslek pratiği; altın atölyesi ve temizlik yasağı cevabı fazla yaklaştırıyor. Kullanıcının aradığı düşünme yoğunluğu için ana seçkiye alınmadı."
+  },
+  "A08": {
+    "secki": "gelistir",
+    "sira": 23,
+    "tur": "mantik",
+    "not": "Gerçek izi taşıyan camın yönünü değiştirme adımı çalışıyor; yön işaretlerinin görselle açık kurulması yayın değerini belirleyecek."
+  },
+  "B01": {
+    "secki": "onerilen",
+    "sira": 5,
+    "tur": "mantik",
+    "not": "Tercihleri değiştirmek yerine gerekçe ile sonuç oylamasını ayıran açık kurallı problem. Önceki sekreter bilmecesindeki tercih döngüsünden farklı.",
+    "ad": "Ödülün iki koşulu"
+  },
+  "B02": {
+    "secki": "elenen",
+    "sira": 92,
+    "tur": "durum",
+    "not": "Mümkün açıklaması geçerli; Abilene kaynağının olay dizisini yeniden anlatmanın ötesinde yeterli kurgu katmanı bulunmadığı için ana seçkiden elendi."
+  },
+  "B03": {
+    "secki": "gelistir",
+    "sira": 25,
+    "tur": "durum",
+    "not": "Bedelin ceza yerine satın alınan seçenek olarak okunması üzerine kaynaklı açık açıklama. Evrensel davranış yasası değil."
+  },
+  "B04": {
+    "secki": "gelistir",
+    "sira": 29,
+    "tur": "hikaye",
+    "not": "Körleme koşulu revizyonda açık hale getirildi; buna karşılık soru doğru cevabı bilen insanı belirginleştirdiği için ana öneri yerine geliştirme grubunda. Kaynaklı Clever Hans mekanizması.",
+    "ad": "Atın yeni sınavı"
+  },
+  "B05": {
+    "secki": "gelistir",
+    "sira": 26,
+    "tur": "durum",
+    "not": "Oy birliği ile bilgi birliğini ayırıyor; yazıların dağılımı çözümü erken gösterebilir. Kurul dersi hissi riski var."
+  },
+  "B06": {
+    "secki": "onerilen",
+    "sira": 1,
+    "tur": "mantik",
+    "not": "Kendi kalesine gol ve iki kaleyi savunma, aynı tur hedefinin iki ardışık sonucu. İki katmanlı somut strateji; 1994 maçından açıkça kaynaklı. Başarı garantisi yok."
+  },
+  "B07": {
+    "secki": "onerilen",
+    "sira": 7,
+    "tur": "mantik",
+    "not": "İki doğru kontrolün araya giren işlemler nedeniyle güvenli ortak sonuç üretmemesi. Yeni satır eklenen çizelgeye ayrıca çakışma engelleyen gizli kural eklenmemeli.",
+    "ad": "Aynı odanın iki anahtarı"
+  },
+  "B08": {
+    "secki": "elenen",
+    "sira": 93,
+    "tur": "durum",
+    "not": "Kurgu kuralı ve kullanım rahatlığı sözü cevabı doğrudan yaklaştırıyor. Kaynaklı kavramı öğrenmek değerli olsa da mevcut biçim güçlü bilmece ölçütünü karşılamıyor."
+  },
+  "D01": {
+    "secki": "gelistir",
+    "sira": 28,
+    "tur": "hikaye",
+    "not": "Doğru eski keşfi değişmiş duruma uygulatma planı. Revizyonda başlangıçtan kasıt iddiası, eğilmiş namlu ayrıntısı ve kesin başarı dili çıkarıldı. Kaynaklı orta zorlukta geliştirme kaydı."
+  },
+  "C01": {
+    "secki": "gelistir",
+    "sira": 30,
+    "tur": "mantik",
+    "not": "Gerçek imzanın son dosya sürümünü onaylamaması. B07 ile kontrol/kullanım ailesi ortak; sahne değişikliği tek başına yeni büyük fikir sayılmıyor."
+  },
+  "C02": {
+    "secki": "elenen",
+    "sira": 94,
+    "tur": "durum",
+    "not": "Boş ile yazılı şeritlerin ayrılabilirliği doğru, fakat yardımcının sözü yanıtı çok yaklaştırıyor. Güçlü bilmece yerine yöntem notu."
+  },
+  "C03": {
+    "secki": "gelistir",
+    "sira": 31,
+    "tur": "mantik",
+    "not": "Revizyonda ek katılım maliyeti dışlandı ve karşılaştırmanın bireysel olduğu açıklaştırıldı. Başarısızlığa ödül ile katılmamaya ödül farklı; ancak çok kurallı iktisat modeli hissi ana seçkiye engel."
+  },
+  "C04": {
+    "secki": "gelistir",
+    "sira": 32,
+    "tur": "mantik",
+    "not": "Resmî boş yaprağın fiziksel zinciri çalışıyor. 065 zarflardaki bilgiye dayalı one-ahead yöntemiyle birebir aynı değil, ama başlangıç tamponu ve ardışık devrin yakınlığı güçlü. Yeni önerilerde öncelik verilmedi."
+  },
+  "C05": {
+    "secki": "gelistir",
+    "sira": 33,
+    "tur": "mantik",
+    "not": "Revizyonda arşivcinin bir sözcüğü bilmemesi ile hiçbirini bilmemesi ayrıldı. Kaynaklı kontrol/üretim işbölümü geçerli; ipuçları cevabı oldukça daraltıyor."
+  },
+  "C06": {
+    "secki": "elenen",
+    "sira": 95,
+    "tur": "durum",
+    "not": "Sahiplik devri kuralı cevabı neredeyse doğrudan veriyor. Mantık geçerli olması düşünme yoğunluğu sağlamadı."
+  },
+  "C07": {
+    "secki": "elenen",
+    "sira": 96,
+    "tur": "hikaye",
+    "not": "Van Halen şeker kontrolü çok yaygın bir kaynaklı anlatı. Başka isim veya gösteri adıyla yeni yaratıcı bilmece sayılmıyor; araştırma kaydı olarak korundu."
+  },
+  "C08": {
+    "secki": "elenen",
+    "sira": 97,
+    "tur": "mantik",
+    "not": "Erişim ile sahipliği ayırma karşı örneği doğru, fakat bu biçimde uzun ve kolay bir yanlış çıkarım eleştirisi. Mevcut güven teması içinde yeterli yeni kurgu gerilimi yok."
+  }
+}

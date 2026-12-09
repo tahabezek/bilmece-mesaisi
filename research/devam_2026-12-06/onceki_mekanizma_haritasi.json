@@ -1,0 +1,450 @@
+[
+  {
+    "id": "D5-H20",
+    "ad": "Bulmaca çözmeyen kazananlar",
+    "secki": "onerilen",
+    "mekanizma": "Güvenlik görevlerini farklı adlara bölmenin, bu adların arkasındaki kontrol aynıysa ayrılık yaratmaması.",
+    "zayif": "Birden fazla posta veya kimlik hilesi düşünülebilir; soru açıkça olası bir yöntem istiyor. Referans çözüm iki ayrı kurum adının aynı kişilerin kontrolünde olabilmesi. Bankanın mutlaka gerçek olduğuna dair bir koşul yok. Bu tarihsel düzen modern banka kurallarının genel açıklaması olarak sunulamaz."
+  },
+  {
+    "id": "D5-S15",
+    "ad": "Dinlenen hatta gizli anlaşma",
+    "secki": "onerilen",
+    "mekanizma": "Farklı özel bilgilerin kesişiminden, tamamı açık iletişim içinde ortak gizli yönelim oluşturma.",
+    "zayif": "Bu bir kısa bilmece değil; tabloyu ve karşı dünyayı anlatmadan çözümü ikna edici sunmak zor. Dinleyicinin ek özel bilgisi varsa anonimlik garantisi değişir. Komiserlerin farklı listelerde oldukları ayrıca varsayılmaz; aynı liste dalı açık biçimde ayrılmalıdır."
+  },
+  {
+    "id": "D5-S19",
+    "ad": "Plaket istemeyen bağışçı",
+    "secki": "onerilen",
+    "mekanizma": "İddiayı doğrulayacak bağımsız görünüşlü kaynak üzerinde önceden etkide bulunmak; güveni nesneden onu destekleyen kayıtlar ağına taşımak.",
+    "zayif": "Ayrıntılardan suçluluğu kesin çıkarmak mümkün değil. İyi niyetli bir uzman da arşive yardım edip kayıp eserler bulabilir. Soru özellikle 'olabilir' biçiminde açık kurgu; cevap zekice ve bütün ayrıntıları bağlayan olasılık olarak sunulmalı. Gerçek müzelere yönelik her belgenin şüpheli olduğu genellemesi yapılmamalı."
+  },
+  {
+    "id": "D5-S20",
+    "ad": "Haritadaki yalanın gerçek adresi",
+    "secki": "onerilen",
+    "mekanizma": "Kopyayı ele vermesi için yayımlanan sahte bilginin, insanların davranışı yoluyla doğrulanabilir gerçeğe dönüşmesi; kaynak ile dünyanın geri beslemesi.",
+    "zayif": "Tek açıklama bu değil; rakip doğrudan kopyalayıp daha sonra var olan hana rastlamış da olabilir. Soru bunu garantiyle çürütmeyi değil, aynı adın doğrudan kopya olmadan ortaya çıkabileceği tutarlı bir yol bulmayı istiyor. İlk haritacının kopya suçlaması dürüst fakat yanlış bir çıkarım olabilir. Kaynak Agloe'nun popüler anlatısı tartışmalı; kurgu gerçek olayı eksiksiz anlattığı iddiasıyla yayımlanmamalı."
+  },
+  {
+    "id": "D5-H05",
+    "ad": "Oteldeki tek ayak sesi",
+    "secki": "onerilen",
+    "mekanizma": "İki grubun karşılıklı kimlik varsayımından yararlanarak aralarında görünmez kalmak.",
+    "zayif": "Bu, Chesterton’ın The Queer Feet öyküsünün kaynaklı uyarlamasıdır; özgün icat diye sunulamaz. Ayak sesi gerçek bir davada suçluluğu kanıtlamaz; soru yalnız fark edilmeden dolaşmayı açıklayan yöntemi sorar."
+  },
+  {
+    "id": "D5-S17",
+    "ad": "Sahtekârlığını kanıtlamaya çalışan ressam",
+    "secki": "onerilen",
+    "mekanizma": "Bir iddianın hem daha küçük bir yanlışı kabul ettirmesi hem daha büyük bir suçlamanın gerekli koşulunu çürütmesi.",
+    "zayif": "Tacirin bütün davranışlarını temize çıkarmaz; sahtecilik kanıtı yalnız belirtilen kültür mirası aktarımı suçlamasını etkiler. Gerçek yargılama hukukunu soyut kurguya birebir taşımamak gerekir. Tarihi bilen için çözüm hemen gelir; tarih bilgisi bilmecenin önkoşulu olmamalı."
+  },
+  {
+    "id": "D5-H21",
+    "ad": "Yazarın el yazısı",
+    "secki": "onerilen",
+    "mekanizma": "Gerçek metni bağlamından koparıp sahte anlam üretmek; tek değişikliği benzer zararsız değişikliklerin içine gizlemek.",
+    "zayif": "Yazar kelimeleri kurgu dışında başka bir nedenle de yazmış olabilir; sonuç yalnız itirafın güvenilir olmadığıdır. Ayrıca bu, Chesterton'ın The Wrong Shape çekirdeğine yakındır. Yeni icat diye sunulmamalı; boş sayfalara uygulanan perdeleme ve eksik tek kesik parça somut ipuçları öne çıkarılmıştır."
+  },
+  {
+    "id": "D5-S02",
+    "ad": "Oy hakkı olmayan sekreter",
+    "secki": "onerilen",
+    "mekanizma": "Çoğunluk tercihlerinde döngü; oyu değil gündemi kontrol etmek.",
+    "zayif": "Temsilciler son sonucu düşünerek stratejik oy verirse cevap değişebilir. 'Her oylamada gerçek tercih' şartı açık. Üç sıralama videoda bir kartla tutulmalı; sesle tek başına izlemek yorucu olabilir."
+  },
+  {
+    "id": "D5-S03",
+    "ad": "Otelcinin oda planı",
+    "secki": "onerilen",
+    "mekanizma": "Bireysel olarak tutarlı tercihlerin birlikte istikrarlı bir eşleşme üretmemesi.",
+    "zayif": "Verilen tercihlerin gerçek arkadaşlık davranışını zorunlu olarak belirlediği iddia edilmiyor; bunlar bilmecenin koşulları. Hikâyenin sıralama alıştırması gibi hissedilme riski sürüyor, fakat uzun ve belirsiz tercih cümleleri kısaltıldı."
+  },
+  {
+    "id": "D5-H04",
+    "ad": "Hiç yanılmayan yabancı",
+    "secki": "onerilen",
+    "mekanizma": "Başarıyı tahminleri seçerek değil, başarısız alıcıları görünmez kılarak üretmek.",
+    "zayif": "Bu bilinen tahminci/seçilim hilesidir; yeni icat diye sunulmamalı. Beş tahminin tesadüfen doğru olması da mümkündür. Soru, gösterilen geçmişi üretebilen bir yöntemi açıklatır; tek tek Derya’nın başına ne geldiğini kanıtlamaz."
+  },
+  {
+    "id": "D5-H03",
+    "ad": "Kötü yazılmış kusursuz ilan",
+    "secki": "onerilen",
+    "mekanizma": "Görünürdeki kusurun doğru hedefi kendiliğinden seçtiren bir süzgeç olması.",
+    "zayif": "Gerçek dünyadaki bütün kötü yazılmış mesajlar bilinçli seçim değildir; beceriksizlik veya dil yetersizliği de olabilir. Soru 'nasıl bilinçli bir tercih olabilir?' diyerek tek ve evrensel psikoloji iddiası kurmuyor. Araştırma da bunu bir modelin önerdiği açıklama olarak sunuyor."
+  },
+  {
+    "id": "D5-S16",
+    "ad": "Matbaacının yeni müşterisi",
+    "secki": "onerilen",
+    "mekanizma": "Yok edilmek istenen ürünün satın alınmasının, aynı ürünün yeniden üretimini finanse etmesi; stok ile üretim kapasitesinin farklı olması.",
+    "zayif": "Matbaanın kapatılması veya yeniden baskı yasağı gibi şartlar eklenirse yöntem işlemez. Bu öykü bütün baskı rejimlerine garantili strateji değil, verilen satın alma davranışının mümkün ve tutarlı açıklaması. Satın alma sözcüğü çözümün önemli kısmını açığa vurduğu için çok zor değil."
+  },
+  {
+    "id": "D5-H18",
+    "ad": "Ustanın gösterisi",
+    "secki": "onerilen",
+    "mekanizma": "Rekor ve şöhret gibi görünen eylemi, engellenen kişisel haberleşmenin dolaylı aracı olarak kullanmak.",
+    "zayif": "Aynı davranış başka bir ülkede iş veya sığınma desteği bulmayı da amaçlayabilir. Açık uçlu soru bunu dışlamaz; özellikle memleket, mektup ve haberin coğrafyası birlikte aileye/ulaşılamayan yakınlara haber verme açıklamasını güçlendirir. Gerçek kişi anlatılacaksa rekorun teknik geçerliliği veya kesin oyun sayısı hakkında gereksiz iddia eklenmemeli."
+  },
+  {
+    "id": "D5-H19",
+    "ad": "İki kusursuz kılık",
+    "secki": "onerilen",
+    "mekanizma": "Karşılıklı sahte kimliklerin hatalı eşleştirmeyi doğru fail kümesine dönüştürmesi.",
+    "zayif": "Başka bir kanıt veya bilinen başka suç da gözaltıyı açıklayabilir; referans çözüm iki hırsızın düşmanlığı ile iki başarılı kılığı birlikte kullanır. Hangi kişinin hangi soygunu yaptığı başlangıçta ters anlaşılmıştır; görüntüler gerçek bir mahkûmiyet için tek başına yeterli değildir. Kaynaklı lateral bilmece olduğu açıkça belirtilir."
+  },
+  {
+    "id": "D5-H01",
+    "ad": "Korsan nüshanın iki izi",
+    "secki": "gelistir",
+    "mekanizma": "Melez belgeden kaynakları saptama; belge kökeni ile insan failini birbirinden ayırma.",
+    "zayif": "Kaynakların aynen kopyalandığı şartı olmazsa adlar sonradan değiştirilebilir; iki nüshanın kullanıldığı bile kesin çıkmaz. Şart bu revizyonda açık. Bununla birlikte kanıt sınırını görme sorusu kolay gelebilir."
+  },
+  {
+    "id": "D5-H02",
+    "ad": "Açılmayan teklif",
+    "secki": "elenen",
+    "mekanizma": "Görünen belge yerine yazma eyleminin bıraktığı ikinci fiziksel kaydı okumak.",
+    "zayif": "Her kalem ve kâğıt mutlaka okunabilir iz bırakmaz. Bu nedenle soru 'nasıl öğrenmiş olabilir?' diye açık uçlu kurulmuştur; sonuç her bloknotta kesin işe yarayan bir yöntem olarak sunulmaz. Yayında iz kalmış olduğunun yandan ışıkta çok hafifçe görüldüğü bir ayrıntı eklenebilir fakat çözümü erken ele verme riski vardır."
+  },
+  {
+    "id": "D5-H06",
+    "ad": "Boş sayfadaki tehdit",
+    "secki": "gelistir",
+    "mekanizma": "İz ile nedenini karıştırma; soruşturmanın kendisinin ürettiği delil bulaşmasını fark etme.",
+    "zayif": "Sonuç ustanın kesin masumluğu değildir; bulunan izin tek başına suçlamayı desteklememesidir. Bloknota baskı izi bırakabilecek ikinci yazma eylemi soruda açıkça var. Cevabı bilen için kolay görünebilir; H02 ile aynı fiziksel olgu olsa da burada anahtar iz okumak değil nedenini ayırmaktır."
+  },
+  {
+    "id": "D5-H07",
+    "ad": "Ucuz tokmak",
+    "secki": "elenen",
+    "mekanizma": "Ödemeyi kendi teklifinden ayırarak dürüst kişisel sınırı iyi bir stratejiye dönüştürme.",
+    "zayif": "Bu mekanizma Vickrey müzayedesi diye bilinen bir ekonomi konusudur. Hesap yoktur ama bir kural problemi hissi taşır; kullanıcı için ana hikâye seçkisinden daha düşük öncelik. Satıcının sonradan sahte rakip teklif eklemeyeceği ve koşulların bağlayıcı olduğu açık kabul edilir."
+  },
+  {
+    "id": "D5-H08",
+    "ad": "Fiyatı sen koy",
+    "secki": "elenen",
+    "mekanizma": "Fiyat belirleme ile işlem yönünü seçme yetkilerini ayırma.",
+    "zayif": "Nakit gücü farklıysa adil fiyatı garanti etmez; iki tarafın da alımı finanse edebilmesi gerekir. Ayrıca kanal dosyalarında kesip seçme ve makine için teklif gibi yakın aileler zaten kullanılmış. Yeni üretim olarak öne çıkarılmamalı."
+  },
+  {
+    "id": "D5-H09",
+    "ad": "Yarısı sende, yarısı bende",
+    "secki": "elenen",
+    "mekanizma": "Doğal kırık yüzeyiyle eşleşen iki parçalı kayıt.",
+    "zayif": "Bölüm 119-yarik-degnek.json tam olarak bu bilmecedir. Aday kaynak taramasında güzel bulundu ama arşiv karşılaştırmasıyla derhal elendi."
+  },
+  {
+    "id": "D5-H10",
+    "ad": "Kimsenin görmediği görevli",
+    "secki": "elenen",
+    "mekanizma": "Beklenen hizmet rolünün dikkat filtresinden düşmesi.",
+    "zayif": "Bu, Chesterton'ın The Invisible Man öyküsünün çok yakın özeti; üstelik soru posta görevlisini tek aday gibi öne çıkarıyor. Yeni kurgu üretimi ölçütünü karşılamıyor."
+  },
+  {
+    "id": "D5-H11",
+    "ad": "Saklanmayan mektup",
+    "secki": "elenen",
+    "mekanizma": "Arama yönteminin kendi kör noktasını kullanmak.",
+    "zayif": "Poe'nun Çalınan Mektup öyküsünün doğrudan çekirdeği; yeni bilmece diye adlandırmak kullanıcının itirazını tekrarlar. Ayrıca gizli bölme arayan gerçek polis açık evrakı da inceleyebilir; kesinlik yok."
+  },
+  {
+    "id": "D5-H12",
+    "ad": "Duyulmayan saat",
+    "secki": "elenen",
+    "mekanizma": "Birden fazla bağımsız ayrıntının birlikte tekrarlanmasından kayıt döngüsünü çıkarmak.",
+    "zayif": "Bir gencin kayıt üzerinden çalışması veya kayda eşlik etmesi mümkündür; bu, hiç çalışmadığını kanıtlamaz. Bu yüzden sonuç 'çalışmıyor' değil, 'ses güvenilir kanıt değil' olarak daraltıldı. Kanalın 118-aksam-pratigi bölümünde aynı canlı performans/kayıt ayrımı zaten var; somut iz farklı olsa da yakın tekrar."
+  },
+  {
+    "id": "D5-H13",
+    "ad": "Yanlış odayı çalan adam",
+    "secki": "elenen",
+    "mekanizma": "Popüler dedektif çıkarımındaki zorunlu olmayan davranış varsayımını açığa çıkarmak.",
+    "zayif": "Bu kendi başına yeni bir bilmece değil, eski kötü bilmecenin eleştirisidir. Ana seçkiye konulmamalı; kullanıcıya kalite ölçütünü gösterecek not olarak tutulabilir."
+  },
+  {
+    "id": "D5-H14",
+    "ad": "Doğru çalışan fırın",
+    "secki": "elenen",
+    "mekanizma": "Eski duruma geri döndürülebilen izin geçmişi kesinleştirememesi.",
+    "zayif": "Araştırma dosyalarında daha önce bulunan bir zayıf hikâyenin denetimidir; yeni bilmece sayılmaz."
+  },
+  {
+    "id": "D5-H15",
+    "ad": "Temiz kalan duvar",
+    "secki": "elenen",
+    "mekanizma": "Zamanla biriken izin bakım işlemiyle sıfırlanabileceğini görmek.",
+    "zayif": "Soru 'hangi bakım işlemi' diyerek cevabı fazla yaklaştırıyor. 'Ne olmuş olabilir?' denirse de onlarca rastgele açıklama açılıyor. Yeni ve güçlü bilmece düzeyine çıkmadı."
+  },
+  {
+    "id": "D5-H16",
+    "ad": "Sessiz kalan haber",
+    "secki": "elenen",
+    "mekanizma": "Önceden anlaşılmış düzenli güvencenin yokluğunu sinyal olarak kullanmak.",
+    "zayif": "Hastalık, internet kesintisi veya unutma da aynı yokluğu yaratır. Bu yüzden yalnız şüphe uyandırır; kesin güvenlik protokolü diye sunulmaz. Ayrıca kullanıcının eleştirdiği sözün sınırlarını aşma ailesine duygusal olarak çok yakın olabilir."
+  },
+  {
+    "id": "D5-S01",
+    "ad": "Gizli bağışçı",
+    "secki": "gelistir",
+    "mekanizma": "Gizli ikili paylaşımların halka boyunca birbirini götürmesi; açıklanmayan kimliğin ortak sonuca katılması.",
+    "zayif": "İki arkadaş gizli para sonuçlarını birleştirirse üçüncünün kimliğini çözebilir. Birleşmeme şartı zorunlu. Ayrıca 'kaç farklı' sayımı ve tek-çift kanıtı, kanalın matematik hissi ölçütüne takılabilir."
+  },
+  {
+    "id": "D5-S04",
+    "ad": "Kendi fiyatını ödemeyen koleksiyoner",
+    "secki": "elenen",
+    "mekanizma": "Bedeli belirleyen mesaj ile kimin kazanacağını belirleyen mesajı ayırarak doğru beyanı teşvik etmek.",
+    "zayif": "Gerçek dünyada ortak değer, yeniden satış, anlaşmalı sahte teklif, bütçe sınırı ve satıcının güvenilirliği sonucu değiştirir. Bunları tek tek kapatmak metni hukukileştirir. Bu yüzden kısa kanal bilmecesi için koşullar fazladır."
+  },
+  {
+    "id": "D5-S05",
+    "ad": "Satranç bilmeyen aracı",
+    "secki": "elenen",
+    "mekanizma": "Rakiplerin uzmanlığını birbirine karşı kullanmak; eşlenik iki yarışmayı tek yarışmaya indirmek.",
+    "zayif": "Saat veya iki tahtada aynı renklerle oynama şartı stratejiyi bozabilir. Bu şartlar açıkça kapatıldı. Asıl sorun, yerleşik bir sihirbazlık klasiği olması; yeni kurgu sayılmaz."
+  },
+  {
+    "id": "D5-S06",
+    "ad": "Son teyit",
+    "secki": "elenen",
+    "mekanizma": "Güvenilmez kanalda sonlu teyitlerin ortak kesinlik üretememesi.",
+    "zayif": "Gündelik hayatta yeterince küçük risk kabul edilerek başlanabilir. Bilmece 'kesin emin olmak' şartıyla yapaylaşır. Gösteri sahnesi askerî iletişimin yalnız kostümü sayılabilir."
+  },
+  {
+    "id": "D5-S07",
+    "ad": "Herkes duydu, yalnız iki kişi anladı",
+    "secki": "elenen",
+    "mekanizma": "Herkese aynı açıklama yapılırken kişisel başlangıç bilgisinin farklı olması; sonlu geometrik kod.",
+    "zayif": "Yedi üçlü seçme kuralının açıklanması tek başına uzun sürer; standart örneği çevirmekten ibarettir. Rastgele liste seçimi belirtilmezse bazı deterministik seçim kuralları gizli bilgi sızdırabilir. 60 saniyelik sözel kanal için uygun değil."
+  },
+  {
+    "id": "D5-S08",
+    "ad": "Kazandıran hamleyi bilmeden kazanılabileceğini bilmek",
+    "secki": "elenen",
+    "mekanizma": "Strateji çalma; çözümü yapıcı olarak bilmeden varlığını göstermek.",
+    "zayif": "Bu, kullanıcıya oynayacağı somut hamleyi vermeyen bir varlık ispatı. YAYIN_KURALLARI matematik kapılarından genelleme ve soyut oyun maddelerine takılıyor."
+  },
+  {
+    "id": "D5-S09",
+    "ad": "Hediyelerin yalnız uçları",
+    "secki": "elenen",
+    "mekanizma": "Görünürde yerel seçim yaparken başlangıçtaki konum sınıfını bütün oyun boyunca korumak.",
+    "zayif": "Toplam ve yarı sorusu doğrudan matematik oyunu. Hediye hikâyesi çıkarılınca problem değişmiyor. En az yarı almak her zaman en yüksek alınabilir miktarı almak değildir; çözüm optimal strateji diye satılmaz."
+  },
+  {
+    "id": "D5-S10",
+    "ad": "Geri alınan banknot",
+    "secki": "elenen",
+    "mekanizma": "Ödeme aracı ile serveti ayırmak; borç döngüsünü geçici likiditeyle kapatmak.",
+    "zayif": "Yüzer liralık döngü, muhasebe problemi olarak algılanabilir. Kaynak hikâyenin internette çok dolaşması da yenilik hedefini bozar. Kaynaktaki izinsiz depozito kullanımı kurgudan çıkarılıp açık ödünç verme yapıldı."
+  },
+  {
+    "id": "D5-S11",
+    "ad": "İtiraf etmeyen anket",
+    "secki": "elenen",
+    "mekanizma": "Bireysel cevaba gizli rastgelelik ekleyerek toplu ölçümü korumak.",
+    "zayif": "Genel oran kesin bulunmaz, tahmin edilir; örneklem büyüklüğü ve rastgelelik önemlidir. Kullanıcı olasılık/istatistik problemi istemediği için bu bir bilmece önerisi olmamalı."
+  },
+  {
+    "id": "D5-S12",
+    "ad": "Asistanın sakladığı beşinci kart",
+    "secki": "elenen",
+    "mekanizma": "Seçimin kendisini bilgi taşıyıcısı yapmak; kullanılabilir mesaj alanını önce daraltmak.",
+    "zayif": "Türler, halka uzaklığı ve sıralamalar ayrı ayrı anlatılmalı; kısa sözel bilmece yerine matematik sihirbazlığı dersi. Yeni adlarla sunulursa kullanıcının eleştirdiği yöntem tekrar edilir."
+  },
+  {
+    "id": "D5-S13",
+    "ad": "Aç aslanların yemediği koyun",
+    "secki": "elenen",
+    "mekanizma": "Geriye doğru akıl yürütme ve rakibin gelecekteki teşvikini hesaba katma.",
+    "zayif": "Aslanın koyuna dönüşmesi sırf problemi çalıştırmak için konmuş büyülü kural. Sırayla tek hamle varsayımı ve tam akıl yürütme de gerekli. Gerçek hayvan davranışı hakkında çıkarım yapılamaz."
+  },
+  {
+    "id": "D5-S14",
+    "ad": "Finale kalmak için bıraktığı yarış",
+    "secki": "gelistir",
+    "mekanizma": "Kazananın rakip tercihinden yararlanarak seçme hakkını bırakmak ve gücünü korumak.",
+    "zayif": "Seçilme hakkının devam ettiği ve rakiplerin belirtilen tercihe göre seçtiği açıklandı. Bu koşullarda çözüm temiz ama kolaydır; zor veya yeni ustalık örneği diye öne çıkarılmamalı."
+  },
+  {
+    "id": "D5-Y01",
+    "ad": "İki çivi, tek düşüş",
+    "secki": "gelistir",
+    "mekanizma": "Brunnian bağ / birbirine bağımlı tutunma",
+    "zayif": "Sürtünme veya yanlış dolama ipi asılı bırakabilir. Bu, topolojik bir düzen kurma problemidir; yayın için gerçek ipte veya doğru animasyonda uygulanıp görülmelidir. Yazılı A B A⁻¹ B⁻¹ tarifi tek başına gündelik izleyiciye yeterli değildir."
+  },
+  {
+    "id": "D5-Y02",
+    "ad": "Çarpışmalarla bitmeyen köprü",
+    "secki": "elenen",
+    "mekanizma": "Ayırt edilemeyen nesnelerde kimlikleri değiştirerek çarpışmayı silme",
+    "zayif": "Robotların boyu, dönüş süresi ve ivmelenmesi ihmal edilmeli; soru bunu açık bir sergi modeli olarak vermelidir. Gerçek robotlarda bir dakika üst sınırı kesin değildir. Ayrıca soru hız-zaman biçiminde ve kaynaklı klasik olduğu için kanal ölçütünde risklidir."
+  },
+  {
+    "id": "D5-Y03",
+    "ad": "Arşivde yalnız bir takas",
+    "secki": "elenen",
+    "mekanizma": "Permütasyon döngüsünü tek takasla bölme",
+    "zayif": "Yardımcının takas yapmamasına da izin verilmelidir; “mutlaka tam bir takas” denirse kimlik yerleşiminde yine güvenli takas mümkündür ama gereksiz ayrıntı çıkar. Kurallar uzun ve oyun dünyası yapaydır; kanalda matematik/algoritma hissi güçlü olabilir."
+  },
+  {
+    "id": "D5-Y04",
+    "ad": "Üç tuşla bütün şifreler",
+    "secki": "elenen",
+    "mekanizma": "Örtüşmeli denemeler / De Bruijn dizisi",
+    "zayif": "Bu aday kanalda 094-kilit olarak zaten var. Yeni değildir ve yeniden önerilmemelidir."
+  },
+  {
+    "id": "D5-Y05",
+    "ad": "Çitin hangi tarafındasın?",
+    "secki": "elenen",
+    "mekanizma": "Kapalı sınırda iç/dış durumunun geçişlerle değişmesi",
+    "zayif": "İpin dallanmaması, kendiyle kesişmemesi ve kampın kesin dışarıda oluşu şart. Kaynaklı klasik ve tek-çift akrabaları nedeniyle özgün diye sunulamaz; fakat gerçek arkeoloji sınırı sahnesi yöntemi doğal kılar."
+  },
+  {
+    "id": "D5-Y06",
+    "ad": "Kesişmeyen kablolar",
+    "secki": "elenen",
+    "mekanizma": "En iyi düzenin varsayımıyla kesişmeleri giderme / uç değiştirme",
+    "zayif": "Prizlerin özel voltaj/uyumluluk ayrımı ve alanda engel olmamalıdır. Bir genelleme kanıtı istediği ve hikâye soyut noktaların kostümüne dönüştüğü için kanalın matematik yasağına takılabilir."
+  },
+  {
+    "id": "D5-Y07",
+    "ad": "Düğümü çözmeden ayrılmak",
+    "secki": "gelistir",
+    "mekanizma": "Kapalı halka sanılan bilekliğin çevresindeki geçiş boşluğu",
+    "zayif": "Kurulumun tam biçimi resim veya demonstrasyonla gösterilmeli; iki ipin yanlış bağlandığı her düzen çözülmez. Kaynaklı kamp etkinliğidir, dünya çapında yeni değildir."
+  },
+  {
+    "id": "D5-Y08",
+    "ad": "İpi bırakmadan düğüm",
+    "secki": "elenen",
+    "mekanizma": "İşlem öncesi başlangıç durumunu değiştirmek",
+    "zayif": "Bilinen ve kolay bir fiziksel numara. Üstelik 'başlamadan ne yaparsın' ifadesi cevabın yönünü fazla gösterir. Özgün veya üst düzey diye sunulmamalı."
+  },
+  {
+    "id": "D5-Y09",
+    "ad": "Tamir ettiği zinciri parçalayan kuyumcu",
+    "secki": "elenen",
+    "mekanizma": "Bağlanacak parçalardan birini bağlayıcı malzemeye dönüştürme",
+    "zayif": "Çok bilinen zincir klasiğidir. Üç açma kapamaya rağmen işlemi anlayınca hâlâ küçük sayma vardır. Kullanıcıya yeni üretim diye sunulamaz."
+  },
+  {
+    "id": "D5-Y10",
+    "ad": "Aşağı inerken ipini geri almak",
+    "secki": "elenen",
+    "mekanizma": "Geçici bağlantıyla kullanılan malzemeyi yeniden geri kazanmak",
+    "zayif": "Matematiksel uzunluk oranları kurulumun omurgası. Gerçek tırmanış uygulaması için düğüm payı ve güvenlik ayrıntıları yoktur; bunu gerçek dağcılık önerisi olarak sunmamak gerekir. Kullanıcının matematik problemi tercihine uymuyor."
+  },
+  {
+    "id": "D5-Y11",
+    "ad": "İki nöbet listesi",
+    "secki": "gelistir",
+    "mekanizma": "Döngüleri dönüşümlü iki eşleştirmeye ayırma",
+    "zayif": "Bir yöntem kanıtı ve gizli bir eşleştirme teoremi var; hikâye oldukça doğal olsa da sonuç 'her durumda' genellemesi. Y03 ile ikisi birlikte seçilirse döngü mekanizması tekrarı olur."
+  },
+  {
+    "id": "D5-Y12",
+    "ad": "Topun dönmediği üçgen",
+    "secki": "gelistir",
+    "mekanizma": "Sıkı yakınlık tercihinde uzun çevrimi en büyük kenarla bozma",
+    "zayif": "'En yakın' kişiler sabit kalmalı; topu atan çocuk yer değiştirirse kanıt çöker. Üçlü özel durum hızlı çözülür; genel halkada daha derin ama metin daha soyut olur. Geometrik eşitsizlik hissi var."
+  },
+  {
+    "id": "D5-Y13",
+    "ad": "Çakışmayan iki kaçış koridoru",
+    "secki": "elenen",
+    "mekanizma": "Sınırdaki dönüşümlü uçların düzlemde ayrılması",
+    "zayif": "Bu bir düzlemsel yol çizme/olmama problemi. Gerçek bodrumda farklı kat veya ortak bölüm seçenekleri doğal olduğundan hepsini kapatan şartlar metni yapaylaştırıyor."
+  },
+  {
+    "id": "D5-Y14",
+    "ad": "Dolum makinesinin sahte kaydı",
+    "secki": "elenen",
+    "mekanizma": "Dairesel sıranın dönmeyle korunması",
+    "zayif": "Üç şişede mümkün sıralamalar çok az; düşündürme süresi kısa. 'Soldan başlayıp çevre boyunca' ifadesi gerçek görüntüde açık yön gerektirir. Daha çok şişe eklemek mekanizmayı derinleştirmez."
+  },
+  {
+    "id": "D5-Y15",
+    "ad": "Kesilmeyen taş yolu",
+    "secki": "elenen",
+    "mekanizma": "Bütün olası geçitleri tıkamak için gereken örtü sayısı",
+    "zayif": "Tam bir kombinatorik sayma kanıtı; kullanıcı açıkça matematik problemi istemiyor. Ayrıca 039-kolonlu-oda ile nesne yüzeyi çok yakın. Yayın seçkisine alınmamalı."
+  },
+  {
+    "id": "D5-Y16",
+    "ad": "Boş depoyla tam tur",
+    "secki": "elenen",
+    "mekanizma": "Sürecin en düşük noktasını yeni başlangıç seçme",
+    "zayif": "Bir 'her durumda' teoremi ve toplam/ara değer düşüncesi; doğrudan algoritma problemi. research arşivinde daha önce çok kez adaylaştırılmış. Kullanıcının yeni kurgu beklentisine tam uymuyor."
+  },
+  {
+    "id": "D5-Y17",
+    "ad": "Kopmamış uçların örgüsü",
+    "secki": "gelistir",
+    "mekanizma": "Serbest tekil uç yerine ortak bağlantı ucunu geçirme / kapalı uçlu örgü",
+    "zayif": "Bu fikir sözle eksiksiz uygulanamayacak kadar uzamsaldır. Referans çözümün fiziksel bir deri/kâğıt şeritte denenmesi ve adımların gösterilmesi gerekir. Bilmece olarak sıradan bir tahminle değil, gerçek uygulama ile tamamlanır."
+  },
+  {
+    "id": "D5-Y18",
+    "ad": "Kartpostalın içinden geçmek",
+    "secki": "elenen",
+    "mekanizma": "Alanı büyütmeden sınır uzunluğunu açığa çıkarma",
+    "zayif": "Çok bilinen çocuk etkinliği; kullanıcının 'basite kaçma' talebi için üst düzey aday sayılmamalı. Ayrıca kesim şeması olmadan çözüm belirsiz kalır."
+  },
+  {
+    "id": "D5-R01",
+    "ad": "Çatıdaki beş isimsiz kablo",
+    "secki": "gelistir",
+    "mekanizma": "İki farklı eşleştirmenin birleşimini izleyerek belirsiz çiftleri sırayla çözme; bilgi uçların tekil özelliğinde değil bağlantı yapısında.",
+    "zayif": "Beş kablolu eski elektrikçi probleminin küçültülmüş biçimi; özgün bir icat değildir. Anlatım uzun ve cihaz kuralı teknik. Kanalın 'kitaplıktan çeviri değil' ölçütüne takılabilir. İş sonunda bodrumdaki bağlantıların da sökülmesi istenirse ek yolculuk gerekir; soru bunu açıkça kapsam dışı tutar."
+  },
+  {
+    "id": "D5-H17",
+    "ad": "Geri getirilen anahtarlar",
+    "secki": "gelistir",
+    "mekanizma": "Nesneyi geri vermekle onun taşıdığı erişim bilgisini geri vermenin aynı şey olmaması; iki zararsız hizmet ayrıntısının birleşmesi.",
+    "zayif": "Bu bağlantı tek başına kuru temizlemecinin suçunu kesin kanıtlamaz; başka birinin aynı anahtarlara erişimi olabilir. Soru bir itham ispatı değil, dürüst görünen iadenin neden aklama olmadığını ve olayları birlikte açıklayan olasılığı soruyor. Anahtarın kopyasını çıkarma tekniği anlatılmamalı."
+  },
+  {
+    "id": "D5-H22",
+    "ad": "Komşunun kapısındaki çöp",
+    "secki": "gelistir",
+    "mekanizma": "Dağınıklık ve işgal gibi görünen hareketleri, dışarıdan izlenen doluluk işareti olarak kullanmak.",
+    "zayif": "Bu yöntem gerçek hayatta hırsızlığı önlemeyi garanti etmez; bilmece böyle bir iddia kurmuyor. Güncel güvenlik tavsiyesi diye sunulmamalı. Üç ipucu aynı amaca güçlü biçimde işaret ettiği için dikkatli izleyici hızlı çözebilir."
+  },
+  {
+    "id": "D5-H23",
+    "ad": "Fotoğrafı sildiren dilekçe",
+    "secki": "elenen",
+    "mekanizma": "Bir bilgiyi gizletme girişiminin, önceden ayrı duran iki açık kaydı hassas bir kimlik eşleştirmesine dönüştürmesi.",
+    "zayif": "Soru son hâlinde eşleştirmeyi oldukça açık tarif ediyor; zor bir bilmece olmaktan çok iyi bir düşünce sorusu olabilir. Gerçek davanın hukuki değerlendirmesi burada yapılmıyor. Fotoğrafın mutlaka daha önce anonim kaldığı tarihsel bir kesinlik iddiası değil, kurgunun başlangıç koşulu."
+  },
+  {
+    "id": "D5-H24",
+    "ad": "Tamir edilirse ucuzlayacak araba",
+    "secki": "elenen",
+    "mekanizma": "Nesnenin kullanım değerinin düşerken belgelenmiş olayın özgün taşıyıcısı olma değerinin artması.",
+    "zayif": "Göktaşı olasılığı sorudaki ışık çizgisiyle belirginleşiyor; bu yüzden güçlü bir zor bilmece değil. Bu ipucu kaldırılırsa göktaşı rastgele dış bilgi cevabına dönüşüyor. Koleksiyon değerinin mutlaka artacağı genellenemez; soru belirli bir olası alıcı ilgisini anlatır."
+  },
+  {
+    "id": "D5-S18",
+    "ad": "Pazarlığa gelmeyen dükkân sahibi",
+    "secki": "gelistir",
+    "mekanizma": "Önceden alınan kararı sonradan değiştirme olanağını azaltarak bir sınırı inandırıcı kılma.",
+    "zayif": "Mal sahibi anlaşmadan vazgeçebilir veya görüşmeyi erteleyebilir. Bu nedenle cevap 'istediği bedeli kesin kabul ettirir' olamaz. Deneyimsizlik gerekli değil; yetki sınırı ve gerçek erişilemezlik önemlidir. Fazla gündelik ve açıklaması tahmin edilebilir olduğu için ana seçki çıtasına çıkmayabilir."
+  },
+  {
+    "id": "D5-S21",
+    "ad": "Çalmayan adamın ayak sesleri",
+    "secki": "gelistir",
+    "mekanizma": "Adil değerlendirmede doğrudan bilgi kanalını kapatmanın yetmemesi; yan ipucunu da maskeleme.",
+    "zayif": "Topuk sesi cinsiyeti kesin göstermez; görevlinin sıradan ayak sesleri de kusursuz anonimlik sağlamaz. Açıklama jürinin bilgi çıkarmasını zorlaştırmakla sınırlı. Verilen hareketler çözümü fazla daralttığından zor bir bilmece değil; incelikli kısa öykü."
+  }
+]

@@ -1,0 +1,2807 @@
+{
+  "Z6-R01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Her noktada3 nüshadaki iki sembolden çoğunlukta olanı seçerek bir korsan metin oluştur. Her iki editör çiftinin elinde her noktada bu çoğunluk sembolü bulunur:3 kişinin2si çoğunluğu taşıdığı için hiçbir çift ikisini de dışlayamaz. Dolayısıyla aynı korsan metin AB,AC veBC çiftlerinin her birince üretilebilir. Bu üç şüpheli kümesinin ortak kişisi yoktur; kimin adı verilirse onu dışlayan bir çift mümkündür. Masumu suçlamadan bir isim garanti etmek imkânsızdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-Z6-R01",
+    "selectedId": "G6-004",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/zor_kurgu_2026-12-06/panel_adaylar.json"
+  },
+  "Z6-Y01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Aylin konumları, Bora nesne adlarını permüte eder; bu iki işlem türü birbirleriyle değişmelidir, dolayısıyla iç içe sıra sonuç değiştirmez. Aylinin3 hareketi tek başına başlangıç sırasını gül,kupa,maske,kuş yapar. Boranın3 nesne değişimi bu sıralamayı tekrar kuş,gül,kupa,maske yapar. Her iki kişinin kendi iç sırası korunduğundan tüm iç içe geçişlerde aynı sonuç elde edilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-Z6-Y01",
+    "selectedId": "G6-003",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/zor_kurgu_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Başlangıç üst-alt sırası son gelen→ilk gelendir. İlk aktarım tersine çevirir. Üst bloğu alta koymak bir döngüsel kaydırmadır. İkinci ters çevirme başlangıç döngüsel yönünü geri verir. Son sıra, başlangıç sırasının yalnız bir dönmüş hâlidir; numarasız6 kimliğin birini üstte öğrenmek kaydırmayı ve kalan beşin sırasını belirler.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Altı vericinin kimlikleri farklı ve geliş sırası biliniyor; soruda böyle kurulmuş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Deniz kendi şemsiyesiyle Efe'nin paltosunu çıkarırsa bu ikisi aynı askıya gider. Efe'nin kendi şemsiyesi de Deniz'in paltosuyla eşleşir. Çıkışta adlar paltoları gerçek sahiplerine geri verirken askı eşleştirmesi şemsiyeleri ters sahiplerle yollar. İki görevli de kuralını doğru uygular ve askılara sonradan dokunulmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Deniz ve Efe girişte birbirinin paltosunu giymiş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-Q02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Başlangıç A>B doğruysa x>0 ağırlığı B'den A'ya aktarmak farkı2x büyütür: A'=A+x, B'=B-x. Dolayısıyla A' yine kesin ağır olmalıdır. Gerçek sayısal kütleleri bilmek gerekmiyor.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kolilerin kimliği korunuyor;başka yük değişmiyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "İkinci kez 'eşit' demesinin de ilk A>B ile bağdaşmayacağını ekleyebilirsin.",
+    "sourceId": "P-O6-Q02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "El arabası okulun birikmiş iç lastiklerini taşıyabilir. Rakibin miktar sınırı olmayan ücretsiz hizmeti okulun ihtiyacını karşılar; eski bisikletçi yine ücretsiz yükümlülüğü yerine getirmiş olur ama kendi emeğini başka işe ayırır. Bu onun kazancını artırabilir,rakibin kesin zarar edeceği gerekmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-P04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Yer tespiti için gereken yerleştirme ile son montaj aynı işlem olmak zorunda değildir. Geçici prova delik koşulunu; çıkarma arka duvara erişimi; delmeden sonra boya ise boyacının şartını sağlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kitaplığın geçici çıkarılıp yeniden takılabildiği varsayılır; yasaklanmamış sıradan işlemdir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-P01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Her perde hem masa hem ütü gerektirir. Biri masa kaynağını, öteki ütü kaynağını bırakmadan kendi işini bitirmeye çalışırsa dairesel bekleme oluşur. Yardımcının ayrılması ve hazırladıklarının kaldırılması ütüyü serbest bırakır; terzi masayla ütüyü birlikte kullanıp işi ilerletir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Çalışanlar başladıkları iş bitmeden tuttukları aracı serbest bırakmıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-P02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-Q01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Her damganın tek sabit atölyesi olduğundan doğru yanıt, sıra ve listedeki tekrar sayısından bağımsız olmalıdır. İlk cevaplarla ve aynı ikinci listedeki tekrarlarla karşılaştırma, uzman adlarını bilmeden tutarsızlığı ortaya çıkarır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kesme tanınan damgayı değiştirmiyor;ilk yanıtlar korunmuş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Tutarsızlığı yakalamanın,istikrarlı biçimde hep yanlış ad veren kişiyi yakalama garantisi olmadığını belirt.",
+    "sourceId": "P-O6-Q01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-Q05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Rakibin işi alamamasını isteyen ustanın hatayı gizleme değil ortaya çıkarma çıkarı vardır. Kafe sahibi uzun küresel kıyas yerine somut yerel karşıörneği denetler. Taslaklar teslimden sonra sabit olduğundan eleştiriye göre sonradan düzeltip kusuru yok etme imkânı kapanır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-Q05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Kirli oturak başta henüz temizlenmemiş tezgâha değebilir. Zemine inecek yüzler önceden temizlendiği için temiz zemin yeniden kirlenmez. Oturak düz konumda rahatça silinir; onun değmiş olduğu tezgâh henüz temizlenmediğinden son tek temizlik bu kiri de alır. Her yüz yalnız bir kez temizlenir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Normal silmede kir bezde toplanır; temiz zemine çamur dökülmeden çalışılabilir."
+    ],
+    "alternatives": [
+      "Temiz ayakları elde tutulan/yardımcılı tabure planı da kısıtları sağlar; sıradan yardımcı araçlar yasak değil."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Tekil K17etiketi aynı fiziksel sandalyeyi işaretler. Farklı zamanlarda farklı odada görünmesi sandalye kaynaklarının dolaştırılabildiğini gösterir. Bu yüzden her fotoğrafta doğru olan yerel kapasiteyi aynı andaki toplam kapasite diye toplayamayız.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kendiliğinden kapanan kapı ve garsonun iki elinin dolu olması birlikte bir kapı tutacağı ihtiyacı yaratır. Tabure gidince garson tepsiyi bırakıp kapıyı açmak/tutmak zorunda kalır. Başka sandalyeyi müşteriye vermesi oturmayı esirgemediğini,taburenin o anda başka işte olduğunu gösterir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-P03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Karışıklık sağın kişiye ve bakış yönüne bağlı olmasından doğar. Vitrine sabitlenen aynı etiket iki taraftan da aynı fiziksel ucu gösterir; bakış ters dönse de tarifin hedefi değişmez. Yazılı A/B etiketi el işareti değildir ve sıradan yardımcı malzeme yasaklanmamıştır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Ortak sabit referans görünür veya açıkça işaretlenir."
+    ],
+    "alternatives": [
+      "Ortak bakış yönü önceden tanımlanmış sağ/sol sözlüğü.",
+      "Mevcut uygun kapıya/tabelaya doğru veya ondan uzak.",
+      "Vitrin uçlarına A/B etiketi koyup 'A tarafına/B tarafına' demek."
+    ],
+    "questionEdit": "",
+    "answerEdit": "'Sağ' sözcüğünü gerçekten kullanmama şartı katıysa sabit nesne veya A/B ucu çözümünü seç;referanstaki ilk yöntem sözcüğü kullanmaya devam eder.",
+    "sourceId": "P-O6-P05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-P06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kafe yalnız sipariş verenlere oturma izni veriyor; en ucuz çay bu erişimi sağlar. Tadı sevmediği hâlde değiştirmemesi ve içmeden otobüs gelince kalkması, amacın içecek değil kuru bekleme yeri olduğu açıklamasına birlikte uyar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-P06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-Q03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Köşenin sağlam/kopuk durumu tek yönlü bir ortak bit taşır. Hiç itiraz yoksa durum değişmez; ilk itiraz kartı kopuk yapar, sonraki itirazlar yeni iz oluşturmaz. Yönetmen yalnız son ortak durumu görür; kişiye özgü yazı veya ayrı cevap kalmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kart başta sağlam;kimse ara durumu yönetmene açıklamıyor;kişisel ek iz yok."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-Q03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-Q04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Sandık geçici üçüncü yüzey olur. Her taşınan tezgâh o anda boştur; Aşapkaları bir arada sandıkta,Bşapkaları diğer tezgâha birlikte aktarılır. Yere koyma,şapka karıştırma veya yeni sehpa ödünç alma yoktur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Tezgâhlar hedef dükkân şapkalarının tümünü alacak büyüklükte;takası isteme hedefi bu olağan kapasiteyi varsayar."
+    ],
+    "alternatives": [],
+    "questionEdit": "İstersen 'iki tezgâh da iki dükkândan herhangi birinin bütün şapkalarını alabiliyor' diyerek hedef kapasitesini kapat.",
+    "answerEdit": "",
+    "sourceId": "P-O6-Q04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Girişte boş olması yalnız o andaki içeriği gösterir. Çıkış denetimi aynı etiketli eşyanın çıkmasını kontrol ederken kapaklı kutunun yeni içeriğine bakmazsa adam figürü sonradan içine koyabilir. Dışının boyanması, kutunun atölye boyunca işlenen kendi eşyası olarak orada bulunmasıyla uyumludur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kapaklı kutunun içi çıkışta yeniden kontrol edilmiyor;bu zaten verilen kontrol kuralı."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "O6-T04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "İki sandık birden kurtarılabiliyorsa hangisinin eser içerdiği seçimden anlaşılmaz. Sahte acil durumda yalnız birini taşıyacak yer varsa koleksiyoncu değerliyi kurtarmayı seçebilir; adam içini açmadan o davranıştan hangisinin eserli olduğunu öğrenir. Tehlikenin gerçekten var olması gerekmez, koleksiyoncunun buna inanması yeterlidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Koleksiyoncu tehdide inanır ve değerliyi önce kurtarmayı seçebilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-O6-T04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/ozgun_tur_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "2–1biterse Mavi tek farkla elenir.2–2uzatmaya gider ve Mavi'nin ilk golü skoru4–2yaparak tur getirir. Kırmızı ise kalan normal sürede Mavi kalesine atıp3–2kazanarak da kendi kalesine atıp2–3kaybederek de tur atlar. Bu yüzden Mavi hem kendi kalesini hem rakibin kendi kalesine gol atmasını engellemek için diğer kaleyi korur.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Giriş sabit olduğu için sehpa aynı noktaya konur. Tünel uzadıkça kazı ve toprağı dışarı taşıma süresi artar; kondisyon artışı beklenmemesi gerçek etkinliğin spor olmamasına uyar. Kazıcı ve toprak her an sehpanın gövdesinde saklanmak zorunda değildir: kişi aşağıdaki tünelde, giriş de avlu zemininde olabilir. Sehpanın boş görülmesi bu işlevi çürütmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Taban erişimi, girişin kapatılması ve toprağın uzaklaştırılması ayrıntıları belirtilmemiş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-A01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Doğru ayrıntılar ve olaydan önceki damga güçlü haber alma erişimi izlenimi verir. Bilerek seçilen yavaş yol ise haberin operasyonel değerini harekât bittikten sonraya erteleyerek kendi tarafına zarar vermesini önler. Kazanılan güven sonraki haberlerin etkisini artırabilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Erken bildiğinin göstergesi alıcıların sonraki güvenini artırabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Sonradan yanıltıcı rapor gönderdiği verilmemiş;yalnız bunun için güven kazanmış olabileceğini söyle.",
+    "sourceId": "P-D6-A02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Özgünlükte Aylin+Bora2evet,teknikte Aylin+Cem2evet çıkar. Koşulların çoğunluk kararlarını birleştiren yöntem iki koşulu da karşılanmış sayar. Doğrudan 'ödül verilsin mi?' sorusunda ise yalnız Aylin evet derdi. Kimsenin kişisel görüşü değişmez; birleştirme seviyesi değişir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Olası sıra Aboşluğu okur,Bboşluğu okur,Ailk satırı yazar,Bikinci satırı yazar,AveBanahtarları teslim eder. Her ilk gözlem doğru,her kayıt anahtardan önce ve çizelge anında güncel olabilir. Fakat okuma ve tahsis tek bölünmez işlem olmadığı,ikinci satır da engellenmediği için çakışma olur.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B07",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kendi adresini bilmek başkalarının o adrese ulaşma imkânını bilmek değildir. Temas listesi, eski tanıdıkların ne bildiği, yaklaşmama talebi ve bulunamama üzerine prim verilmesi, amacın adres keşfi değil kendi izlerinin dışarıdan görünürlüğünü sınamak olduğunu birlikte destekler.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Müşteri özel aramanın kendi izlenebilirliğine dair bilgi vermesini satın alıyor olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Bir araştırmacının bulamamasının herkes için bulunamazlık kanıtı olmadığını koru.",
+    "sourceId": "P-D6-A04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Komutan gerçek arıza olmadan yalnız bir adadan ayırt edici haber çıkarır. Düşman aynı bilgiyi K9 adıyla yinelerse açık haberin izlediği yer ile kod eşleştirilir. Özel emir ve sağlam düzenek, telsiz haberinin gerçek teknik durumdan değil kontrollü bilgi denemesinden kaynaklandığını gösterir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Başka adada eş zamanlı su sıkıntısı veya düşman yanıltması dışlanmadığından son haber tek başına mutlak doğrulama değildir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-A03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Yerinde duran iri cam, taban altındaki bölgeye ayak tabanının basmasını engellerdi. Islak iz üzerine hemen düşse alt yüzüne boya geçmesi beklenirdi; temiz cam ve kuru kesintisiz izler camın daha sonra gelmesini destekler. Camlar önceden kırılmış ama çerçevede asılı kalıp sonra düşmüş olabilir; ya da taşınıp geri konmuştur. Bu nedenle önce kırıldı, sonra iz oluştu, sonra hiçbir parça oynamadı zinciri eksiktir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kuruma/bulaşma koşulları yorumda önemlidir; kesin olan mevcut yerleşimin izden önce hep değişmeden kalamayacağıdır."
+    ],
+    "alternatives": [
+      "İlk kırılmadan sonra asılı kalan parçaların kurumuş izlere düşmesi",
+      "Camın sonradan taşınması"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-A05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Dikey eksen etrafında180 derece dönme üstü üstte tutar, sağı solla değiştirir ve yüzleri değiştirir. Üst oyuk üstte kalırken alt çatlağın sağdan sola geçmesi bu dönüşe uyar. Dıştan dokunan kuryenin izi böylece iç yüzde bulunabilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Camın gerçekten çevrilmesi anlatıcı olgusu değil geometrik açıklamadır.",
+      "Kuryenin izinin masumca bırakılabilmesi hırsızlık yapmadığını kanıtlamaz."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-A08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Önce mahcubiyetin caydırdığı kişiler, artık ilan edilmiş bedeli ödemeyi yükümlülüğü yerine getirmek sayabilir. Bedel beklemenin kendilerine sağladığı faydadan küçükse ödeyerek gecikmek daha çekici olur; caydırıcı olması tasarlanan fiyat sosyal baskının yerine geçer.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Bazı müşteriler ödemeyi ek süre hakkı olarak yorumlamış olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Çatı gönüllüsü çatının onarıldığını bilirken elektrik ve izin sorunlarının eski hâliyle durduğunu sanır; elektrik gönüllüsü ve izin gönüllüsü de yalnız kendi sorununun çözüldüğünü bilir. Bu eksik ortak bilgiyle üçü de dürüstçe hayır der. Yazılar birleştirilince üç engelin de kalktığı görülür ve hepsi evet diyebilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Her yazı ilgili engelin giderildiğini bildiriyor;kişi öteki engellerin sürmesini varsayıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-D01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Örtüleri onarmamak maket gözlemini pekiştirir. Gizli sevkiyat gerçek silahları aynı görüntüye yakın mevzilere taşırsa düşman eski güvenilir gözlemini güncellemeden tehdit olmadığını sanabilir. Böylece ilk aldatmanın açığa çıkması ikinci aldatmanın dayanağı olur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Düşmanın sonraki gözetimi değişimi yakalarsa plan başarısız olabilir; kesin sonuç vaat edilmiyor."
+    ],
+    "alternatives": [
+      "Maketlerin arkasında gerçek silah veya birlik gizlemek"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-D01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Sahibinin çıkması başarıyı bozmuyorsa ipucu yalnız sahibine özgü değildir. Doğru konumu bilen herkes görüşten çıkarılınca başarı düşüyorsa okunabilen şey levha değil, doğru cevabı bekleyen kişinin istemsiz gerginliği, bakışı veya duruş değişikliği olabilir. Bilinçli hile gerekmiyor.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Atın insan tepkilerindeki küçük işaretlere koşullanmış olabilmesi."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Başvuran dosyayı geri aldığı için birinci memura bütçesi uygun sürüm, ikinciye güvenliği uygun başka sürüm sunabilir. Sonra ayrı gerçek imza yapraklarını, pahalı ve güvenliği bozuk üçüncü sürümle birleştirebilir. Her memurun gerçekten gördüğü sürüm kendi alanında doğru kalır; son dosya iki denetimden birlikte geçmiş olmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Yaprakların sürüme kriptografik/fiziksel bağla sabitlenmediği veya paraflanmış bütünlük kontrolü olmadığı varsayılır; böyle kontrol soruda yok."
+    ],
+    "alternatives": [
+      "İki onaydan sonra eklenen değişikliklerle son sürümün bozulması"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Diğer herkes katılmışsa kişinin katılması yararı payından fazla olan sundurmayı sağlar; katılmaması0getirir. Diğerlerinden biri katılmamışsa katılması tüm parasını geri almanın yanında pozitif bonus getirir; katılmaması yine0dır. İki durumda da katılmak daha iyi. Bonus sadece katılanlara verildiğinden tek taraflı başarısızlık yaratma kazanç sağlamaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C03",
+    "selectedId": "G6-040",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Görevli yalnız mühür kontrol ettiği ve kişiye özel numara olmadığı için iki resmî kâğıdı ayıramaz. Her ziyaret bir çizilmiş kâğıdı teslim ederken bir boş mühürlü kâğıdı dışarı taşır; stok bir adet olarak yenilenir. Ressamın içeride bulunmasına veya sahte mühür üretmesine gerek yoktur.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Arşivci tüm yanıtları bilmek zorunda değildir: bildiği tek sözcük gelişigüzel yanıtın bir kısmını yakalar. Aynı bilinmeyeni farklı kontrol sözcükleriyle tekrar gösterip bağımsız aynı okumaların birikmesine bakmak yeni okumanın güvenini artırır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kontrolü geçmek her yanıtı doğru yapmaz; çoğunluk/uzlaşma ortak sistematik hatayı dışlamaz."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A06": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kesin-mantik",
+    "summary": "Aynı baskının bandın üstünde bulunması, bandın baskı sırasında o konumda bulunduğunu gösterir. Bandın ilk kez ne zaman yapıştırıldığını tek başına belirlemez. İlk kaynak metninde bant sökülüp sonraki yırtıktan sonra aynı yere yeniden yapıştırılmış olabilir. Ayrıca önceden damgalanmış, koruyucu altlığı daha sonra çıkarılan bir bant da ilk yapıştırma zamanı çıkarımını bozar.",
+    "counterexample": "Bant damga sırasında kâğıttadır; sonra sökülür, zarf taşıma sırasında yırtılır ve aynı bant aynı yere yeniden yapıştırılır. Mevcut baskı ve üst yüz devamı korunurken satıcının sonraki hasarı onarma hikâyesi de mümkün kalır.",
+    "hiddenAssumptions": [
+      "Bant baskıdan beri hiç kaldırılmadı.",
+      "Bant ilk kez yapıştırılmadan önce üzerine baskı yapılmadı."
+    ],
+    "alternatives": [
+      "Gerçek eski zarf önceden onarıldıktan sonra normal posta damgasını almıştır."
+    ],
+    "questionEdit": "Baskı anında bulunmakla ilk kez yapıştırılma zamanını ayır. Yeni yasaklarla uzatmak yerine bu sürümü güvenilir seçkiye alma.",
+    "answerEdit": "Kesin olan yalnız bandın baskı anında o konumda bulunmasıdır. Onarımın ilk yapıldığı tarih veya bütün zarfın sahteciliği zorunlu çıkmaz.",
+    "sourceId": "P-D6-A06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-A07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Altın işlenirken küçük parçalar yere ve çatlaklara dökülebilir; yıllarca birikim değer taşıyabilir. Tahtanın mobilya/antika değeriyle ilgilenmemesi ama süpürülme/yıkanma ve pisliğin atılmasını istememesi, asıl değerin tahtada değil birikintide olduğunu açıklar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Döşeme çatlaklarında küçük altın kesikleri veya metal tozu karışımı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-A07",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Babanın önerisi kendi tercih beyanı olmak zorunda değildir; diğerleri için teklif etmiş olabilir. Kızın 'sizin için uygunsa', eşin 'sorun çıkarmam' sözleri kişisel istek değil koşullu rıza ve engel olmama beyanıdır. Oğlun arabayı hazırlaması da isteğini açıklamaz. Herkes başkalarının hevesini varsayıp kendi itirazını bastırırsa ortak isteksizlikten ortak eylem çıkabilir ve kimse yalan söylemez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Herkes diğerlerinin daha istekli olduğunu yanlış yorumlamış olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-B08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Öykünün kuralına göre yeterince açık önceki yayım yenilik iddiasını engeller. Atölye gizlilik avantajından vazgeçerek kendi kullanma özgürlüğünü güvenceye alır; satış veya reklam geliri gerekmeksizin gelecekte engellenme riskini azaltır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Gerçek hukuk sistemlerinin bütün ayrıntıları değil, soruda verilen özel düzen kullanılıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-B08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Toplam şerit sayısının artması tek başına aramayı zorlaştırmaz; beyaz parçalar içerik adayı değilse hızla elenir. Yazılı benzer parçalar birden çok olası devam/satır uyumu yaratır, gerçek teklifin yeniden kurulmasına sahte adaylar ekler.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Sıra müşteriye değil bisiklete ait olduğu için malın sahibinin değişmesi listedeki konumu değiştirmez. Bora erken sıradaki bisikletin mülkiyetini ve aynı fişi devralınca onu kendi bisikleti olarak teslim alabilir; usta ile pazarlık veya fiş değiştirme gerekmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Ön sıradaki sahibin satışa veya takasa razı olması."
+    ],
+    "alternatives": [
+      "Satın alma;iki bisikleti sahipler arasında takas etme."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Ayrıntılı teknik koşulları okuyan ekibin kolay ve görünür şeker talimatını da uygulaması beklenir. Yanlış renk, başka ve güvenlik açısından önemli ayrıntıların da atlanmış olabileceği sinyalidir; bu yüzden ayrıntılı yeniden inceleme ister.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Şeker hatası sahnenin mutlaka güvensiz olduğunu kanıtlamaz; incelemeyi gerektiren uyarıdır."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C07",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D6-C08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "O anda seçilen rastgele ayarı kesintisiz gerçek görüntüde yaptırmak, yalnız eski fotoğraf veya önceden hazırlanmış görüntü gösterme ihtimalini eler. Ancak bir ödünç alan, tamirci veya emanetçi de gerçek nesneye fiziksel erişebilir; bu erişim nesnenin hukuken kendisine ait olduğunu kanıtlamaz.",
+    "counterexample": "Satıcı saat sahibi değil,onun tamir için teslim ettiği gerçek saati elinde tutan kişidir;verilen görüntüyü aynen sağlayabilir.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Saat sahibi tarafından satıcıya emaneten bırakılmış olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D6-C08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+  },
+  "D5-H20": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Gönderme adresini ajans değil müşteri gazete belirliyor. Grup bu güvenilen bildirimi kontrol ederse cevap zarfı olağan yolla doğrudan onlara gelir. Aynı bulmaca başka şehirlerde de yayımlandığından cevapla oralardaki yarışmalara katılabilirler; gerçek banka kasasını açmaları gerekmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Kendi kurdukları gerçek gazetenin bildirdiği, cevapları kendilerine ulaştıran denetledikleri bir kuruluş."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H20",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S15": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Her satır ayrık dört çift ve tabloda28 farklı çift var. Farklı özel listelerin ortak tek kişisi olduğundan ikinci liste ilk satırın iki farklı çiftine dokunur. İki komiser gerçek dörtlü grubu özel bilgileriyle bilir; dinleyen grup kimliğini bilmez. Son iki indeks iki grupta da aynı pozisyonlara uygulanabildiği için farklı suçlulu iki dünya aynı konuşmayı üretir. Verilen tablonun bütün336 farklı,kesişen sıralı liste çifti için konuşmalarını hesapladım:84 açık konuşmanın her birinde tam2 suçlu adayı kaldı;komiser çıkarımında hata çıkmadı.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kanonik çift/grup sıralaması açık ve herkeste aynı.",
+      "Konuşmacılar gizli doğru grubun numarasını yanlışlıkla açıklamıyor.",
+      "Dinleyenin özel listelere ek bilgisi yok."
+    ],
+    "alternatives": [
+      "İlk aşamada kendi kurduğum dört çift+gerçek/sahte sırasız ikili+iki sırasız çift duyurusu protokolü de çalışır;ilk çözüm dosyasında ayrıntılıdır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "Videoda tüm28 çiftin tablosu ve iki karşı dünya okunabilir gösterilmeli; 'ilk grup=doğru grup' denmemeli.",
+    "sourceId": "P-D5-S15",
+    "selectedId": "G6-006",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S19": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Alıcı tüccarı bağımsız arşivle doğruladığını sanıyor; tüccar bu arşiv kaydını önce değiştirdiyse iki kanıt aslında tek kaynaktan gelir. Bağışla kataloglara erişme isteği ve ardından bilinmeyen eserlerin arşivde eski fotoğrafla görünmesi, belge kaynağını kirletme planına birlikte uyar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Gerçek eski katalog fotoğraflarını model alarak kayıp eserlerin sahte kopyalarını yapmış olabilir; eski fotoğraf görüntünün geçmişini doğrular ama satılan fiziksel tablonun özgünlüğünü doğrulamaz."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S19",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S20": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Bir işletmeci haritadaki 'Kırlangıç Hanı' adını görüp orada han açmış veya mevcut işletmesine o adı vermiş olabilir. Rakip daha sonra gerçek hanı yerinde ölçüp kaydederse ad ilk haritadan kültürel olarak türemiş olsa da rakibin harita kopyalaması gerekmez. Gerçek fotoğraf ve adres bu güncel fiziksel olguyla uyumludur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "İşletmeci ilk haritadaki adı benimsemiş;rakip yeni gerçek işletmeyi bağımsız kaydetmiş olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S20",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Aynı kıyafet iki role de uyuyor. Salona hızlı yaklaşma iş yetiştiren personel izlenimi, personel alanına ağır yaklaşma ise yabancı misafir izlenimi verebilir. Böylece her grup kişiyi kendi üyesi olarak değil öteki grubun meşru üyesi olarak sınıflandırır; yabancı konuk/personel görmedik iddiaları hatalı rol varsayımıyla bağdaşır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "İki grup arasında rol çağrıştıran sıradan davranışlar ve taşıdığı servis eşyası da aynı sınıflandırma hatasına katkı sağlayabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S17": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "İşgal yöneticisine giden tablo gerçek kayıp başyapıtsa tacir ulusal hazineyi düşmana aktarmış sayılabilir. Kendi yaptığı sahteyse bu ağır iddianın konusu yoktur; aynı üslupta gözetimli resim yapması üretim yeteneğini somutlar. Daha küçük bir kusuru kabul ederek daha ağır suçlamanın dayanağını ortadan kaldırır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "İşgalciyi kandırdığını göstermek, düşmana yardım etmiş görünmek yerine onu dolandırmış görünmesini sağlar."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S17",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H21": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Yazar kelimeleri yazdığını kabul etmekle o cümlenin gerçek öznesi olduğunu kabul etmiş olmaz. Dar üst şeritte bağlamı değiştiren bir başlık bulunabilir. Bir tek yaprak kısa kalsa müdahale görünürdü; hepsini kesmek normal kırtasiye boyutu izlenimi verir. Yazılı şeridin ayrıca yok edilmesi kayıp bağlama odaklanır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "'Oyundaki karakterin repliği' başlığı; yazı alıştırması veya alıntının atıf satırı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H21",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "İkili çoğunluklarda okul hanı2-1,han istasyonu2-1,istasyon okulu2-1yener. Bir çevrim vardır. Sekreter hedef binayı finale bırakarak ilk turda onun yenebildiği rakibin kazanmasını sağlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S02",
+    "selectedId": "G6-019",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Üç paylaşımı ele al: Ali–Deniz ve Bora–Cem olursa Ali ile Cem birbirlerini mevcut eşlerine tercih eder. Bora–Deniz ve Ali–Cem olursa Ali ile Bora ayrılmak ister. Cem–Deniz ve Ali–Bora olursa Bora ile Cem ayrılmak ister. Her durumda Deniz dışındaki bir engelleyici çift vardır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S03",
+    "selectedId": "G6-020",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "İki olası sonuç için32 kişiden16sına birini16sına diğerini yollar. Sonraki haftalarda doğru dal16→8→4→2→1 diye süzülür. Beş tahmini de doğru alan en az bir kişi kalır; Derya o kişi olabilir. Hiç maç sonucu bilinmek zorunda değildir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Yabancının başka alıcılara mesaj göndermediği söylenmiyor."
+    ],
+    "alternatives": [
+      "Daha büyük havuzda aynı eleme"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Mesajı göndermek ucuz, cevap verenle günlerce uğraşmak pahalıdır. Daha inandırıcı metin daha çok cevap getirirken son aşamada vazgeçecek kişileri de artırabilir. Baştaki bariz tuhaflığa rağmen devam edenlerin ödeme aşamasına varma oranı yüksekse az ama daha uygun cevap, emek başına daha çok kazanç sağlayabilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Bariz tuhaflığa rağmen cevap veren grupta sonuna kadar inanma oranı daha yüksek olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S16": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Matbaacı kitabın metnini ve yeniden basma imkânını koruyorsa eldeki nüshaların yüksek miktarda satılması ticari kazançtır. Düzeltmelere dönmesi yeni baskı hazırlığıyla uyumludur; yakılan mevcut kâğıtlar metnin üretim kaynağını yok etmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Metin/baskı imkânı korunmuş;mevcut stok satış geliri yeni üretimde kullanılabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "'Asıl darboğazı para' tek zorunlu bilgi değil; 'satış geliri yeni baskıyı finanse edebilir' biçiminde olası mekanizma olarak tut.",
+    "sourceId": "P-D5-S16",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H18": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Normal mektupların ulaşıp ulaşmadığını bilmiyor; para/kupa yerine özellikle memleket gazetelerinde haber olmayı önemsiyor. Olağanüstü gösteri geniş ve sınır aşan haber değeri yaratır. Böylece şahsi bir mektup yerine kamusal haber iletişim kanalı olur.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Memleketinde unutulmadığını duyurmak veya yakınına güven verici yaşam haberi ulaştırmak."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H18",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H19": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "İlk hırsız ikinci kişinin yüzüyle, ikinci de ilk kişinin yüzüyle görüntülenir. Polis sahteciliği anlamadan görüntüdeki iki yüzün gerçek sahiplerini gözaltına alınca aynı iki kişiyi yakalar; yalnız olayları kişilere ters bağlamıştır. Birbirlerinden habersiz bu kılıkları seçmeleri mümkündür.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Her biri ötekinin görünümünü kılık hedefi seçmiş;verilen kusursuzluk uygulanıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "İftira amacını zorunlu sonuç gibi değil,nefret ayrıntısıyla uyumlu olası motivasyon olarak tut;karşılıklı kılık mekanizması tek başına yeterli.",
+    "sourceId": "P-D5-H19",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Yıldız adı yalnız C nüshasında, Selin yalnız B nüshasında bulunur. Verilen değiştirmeden kaynak seçme kuralıyla korsan metinde ikisinin de kaynak materyali kullanılmıştır. Ancak nüsha erişimiyle sahibinin kastı/eylemi aynı şey değildir: bir kişi diğerinin nüshasını izinsiz almış veya kopyaya üçüncü kişi ulaşmış olabilir. A'nın ayrıca katılmış olması da bu iki işaretten elenmez.",
+    "counterexample": "B tek başına C nüshasını izinsiz ele geçirip kendi nüshasıyla birleştirmiş olabilir. C'nin bizzat işbirliği zorunlu değil.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Referanstaki yardımcılar dışındaki erişen de metin tarafından yasaklanmamış; fakat karşıörnek için yeni kişi eklemek gerekli değil."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Üst yaprağa bastırılarak yazılan rakamlar alt yaprakta kabartı/çöküntü bırakabilir. Rakip bu sayfayı alıp eğik ışıkta veya üzerine hafif kurşunkalem sürterek izleri görünür kılar. Zarfı açmasına veya asıl yazıyı görmesine gerek yoktur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kalem yeterli basınç uygulamış ve izler okunabilir kalmış."
+    ],
+    "alternatives": [
+      "Eğik ışıkla izleri okuma; uygun izlerde başka sıradan görünürleştirme yöntemi."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Bloknot kopyalama sırasında tutanağın altındaydı. Kalem baskısı aynı cümleyi alttaki boş yaprağa geçirebilir. Dolayısıyla bulunan iz için soruda zaten mevcut masum bir ikinci kaynak var; özgün tehdidin yazılma yeri tekleşmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Ece'nin sınırı100,şişirilmiş teklifi1000,rakibin teklifi200olsun. Kazanıp200öder;100değer verdiği şeyde100zarar eder. Kendi100sınırını yazsa rakip yüksekken kaybeder, rakip düşükken kazanıp zaten rakibin tutarını öder.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H07",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Karşı tarafın alıcı mı satıcı mı olacağı seçimi fiyat söylendikten sonra yapması, fiyat koyanın tek taraflı çıkarını iki yöne çevirir. Uygun bulmadığı bir fiyatı sırf diğerini ucuza almak için dayatamaz; kendi açısından iki rolü de gözetmelidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Her iki işlem yönü uygulanabilir;taraflar ödeyebiliyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H09": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Tek tarafın kendi yarısına eklediği çizik, diğer yarıdaki kayıtla eşleşmez. Tahtanın birleşen fiziksel izi ve ortak çizgi yerleri iki bağımsız sayacı tek karşılaştırılabilir kayda dönüştürür.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Her iki taraf yarılarını ayrı saklıyor ve yeni kayıt önünde birleştiriyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H09",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H10": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Tanıkların sözü 'hiç kimse girmedi' değil, uzun boylu yabancının girmediğidir. Üniformalı/rutin hizmet görevlisi olarak görülen biri dikkat süzgecinden geçebilir. Ağır çanta taşımayı ve eşya/kanıt götürmeyi sıradanlaştırır; fiziksel görünürlük ile şüpheli olarak fark edilme ayrılır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Hırsız gerçek posta çalışanı olabilir; yabancı sandıkları kategoride aramadıkları için gözden kaçmıştır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H10",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H11": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Buruşuk sıradan zarf değerli şantaj belgesi beklentisini karşılamaz. Açık mektupluk hem hemen erişim sağlar hem saklama yerlerini kurcalayan aramadan kaçabilir. Fiziksel saklama yerine arayanın dikkat varsayımı kullanılır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H11",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H12": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Tekrarlanan yanlış nota, öksürük ve korna sesleri aynı kaydın çalınmasıyla açıklanabilir. Ancak sorudaki dışarıdan gelen korna ifadesi şu anda gerçek dış kaynak olgusu olarak okunursa odadaki kayıt bu kaynağı üretmez. Sesin duyulması ile gerçek kaynağını ayırmak gerekir.",
+    "counterexample": "Korna sesinin her seferinde gerçekten dışarıdaki araçtan geldiği anlatıcı verisi olarak alınırsa, bu sesin odadaki kayıttan geldiğini söylemek verilen olguyla çelişir.",
+    "hiddenAssumptions": [
+      "Dışarıdan gelen korna ifadesi gerçek kaynak bilgisi değil, sesin türü gibi okunuyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "Dışarıdan gelen aynı korna yerine aynı korna sesini de.",
+    "answerEdit": "Kayıt açıklamasını mümkün kılan bu ses dizisinin, gencin o anda çaldığını güvenilir biçimde göstermediğini söyle; kesin hiç çalışmadığını iddia etme.",
+    "sourceId": "P-D5-H12",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H13": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Kendi odasına girerken kapıyı çalması açıklamasını kuşkulu kılabilir; fakat alışkanlıkla çalmak, anahtarını içeride unutmak veya oda numarasını karıştırmış olmak hırsızlık gerektirmez. Hatta bahanesi yanlış olsa bile gerçek niyetinin hırsızlık olduğu bundan tek başına çıkmaz.",
+    "counterexample": "Adam dalgınlıkla kendi odası sandığı kapıyı alışkanlıkla çalar; kapı açılınca karıştırdığını fark eder.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Kendi odası sandığı kapıyı alışkanlıkla çalan, sonra yanıldığını fark eden masum konuk."
+    ],
+    "questionEdit": "'Tek kişilik bir otelde' yerine 'Tek kişilik odaları olan bir otelde' de.",
+    "answerEdit": "",
+    "sourceId": "P-D5-H13",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H14": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Saatin kesilince sıfırlanması, doğru görülmeden önce birinin onu yeniden ayarlamasını engellemez. Genç elektrik geldikten sonra fırın saatini düzeltmişse hem iki saatlik kesinti hem annenin doğru saat gözlemi birlikte gerçekleşir.",
+    "counterexample": "Kesinti olur,elektrik gelir,genç saati düzeltir;anne doğru saati görür.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Bir başka ev sakini saati ayarlamış olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H15": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Boya/temizlik eski gölgeli alan ile çevre arasındaki renk farkını sıfırlar. Tablo aynı yere yeniden asılmış ve sonra çalınmışsa yıllardır aynı yerde bulunmasına rağmen belirgin açık iz kalmayabilir. Sigortacının 'iz yoksa tablo yoktu' çıkarımı bakım geçmişini dışlamıyor.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Duvarın aynı tonda yeniden kaplanması."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H15",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H16": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Baskı varsa 'bu hafta baskı yapılmadı' doğru olmayacağı için yazamaz; ayrıca baskıyı açıkça bildirmesi yasaklanmış olabilir. Önceden tanınan düzenli olumlu bildirimin kesilmesi aileye tehlike olasılığını düşündürür. Sır ifşa edilmez, alışılmış kamu kaydı eksilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H16",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Her para iki kişinin karşılaştırmasına girdiği için normal ilanların farklılık XOR'u0'dır. Tek bir ödeyenin ilanı çevirmesi XOR'u1 yapar. Bir ödeme yapmamış kişinin göremediği üçüncü para, öteki iki kişiden hangisinin ilanı çevirdiğini birbirine eşdeğer iki olasılık bırakır; gizli sonuçlar sonradan birleştirilmediğinde kimlik açıklanmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Adil bağımsız paralar;her sonuç yalnız ilgili iki kişi tarafından görülebiliyor.",
+      "Ödeyen zaten kendini bilir;korunan bilgi öteki kişilerin kimliği öğrenmemesidir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "En yüksek rakip teklifi r,kişisel değer volsın. r<viken gerçek değerle kazanıp röder; daha düşük teklif r'nin altına düşerse aynı uygun fiyatla alacağı oyuncağı kaybeder. r>viken kaybetmek doğru; fazla teklif etmek zararına aldırabilir. Gerçek değer her rdurumunda en az diğer teklifler kadar iyidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "İki odada aynı satranç konumu oluşur; ustalar fiilen birbirleriyle oynar. Sonuç kesin ise adam bir oyunda kazanıp ötekinde kaybeder; berabere ise ikisinden yarımşar alır. Toplam1 puan olur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Hamle kaydı ve taşı tanıma/yerini kopyalama becerisi gerekir; hareket kurallarını bilmesi gerekmez.",
+      "Sonsuz sürdürme yerine normal sonlanma/beraberlik kuralları uygulanmalı."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Son mesajın ulaşıp ulaşmadığını gönderen bilemez. O mesaj gerçekten gerekliyse kaybolduğu senaryoda taraflardan biri diğerinin başlayacağından emin olamaz. Gereksizse protokolden çıkarılabilir. Aynı çıkarma geriye doğru uygulanınca mesaj yokken bile koordinasyon garantisi gerektiği çıkar; oysa başlangıç saati ortak bilinmiyor ve ortak plan yok. Her yeni teyit yalnız son belirsizliği bir adım taşır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kesin koordinasyon isteniyor;önceden ortak başlangıç planı yok;sonlu protokol."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S06",
+    "selectedId": "G6-021",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Örnek Fano aile:123,145,167,246,257,347,356. Her iki üçlü kesişir; bu yüzden Boranın3 kartından kaçınan iki ayrı üçlü olamaz, yoksa kalan4 kart içinde iki üçlü en az2 ortak nokta taşır ve Fano özelliğini bozar. Gerçek Ada üçlüsü var olduğundan tek kalır. Cem kendi kartını içermeyen4 olası Ada üçlüsü görür; diğer her kart bu4 üçlünün tam2sinde bulunur. Böylece hiçbir kartın Ada/Bora sahibi kesinleşmez. Boranın duyurusu Cemin zaten bildiği karttır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Yöntem her ele uygulanacak biçimde yeniden etiketlenmeli; Ada hangi üçlünün gerçek olduğunu söylemez.",
+      "Önceden gizli şifre gerekmez; mümkün bütün etiketlemeler açık yöntemin parçasıdır."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S07",
+    "selectedId": "G6-007",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Sonlu, beraberliksiz oyunda her konum kazanan veya kaybedendir. Üst sağ tek kareyi alma hamlesini düşün. Bu hamle kazanıyorsa yeter. Kaybettiriyorsa rakibin onu kazanan konuma götüren bir cevabı vardır. İlk oyuncu bu cevaptaki kareyi en baştan alabilirdi: her yasal kesim üst sağ kareyi de içerdiği için aynı son konum elde edilir. Böylece rakibe kaybeden konum bırakır. Dolayısıyla bütün ilk hamlelerin kaybetmesi imkânsızdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Dikdörtgenin en az2 kare olması ilk üst sağ karenin acı kare olmamasını sağlar."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S08",
+    "selectedId": "G6-009",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S09": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Başta uçlar zıt paritededir. Seçilen parite alınınca rakibe aynı öteki pariteden iki uç kalır; rakibin ardından tekrar zıt pariteli uçlar oluşur. İlk oyuncu seçtiği paritedeki bütün çekleri alır; bunların toplamı toplam değerin en az yarısıdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S09",
+    "selectedId": "G6-010",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S10": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Başta otel→fırın100, fırın→terzi100, terzi→otel100 vardır. Her kişinin alacağı ve borcu eşit olduğundan net durumları0'dır; geçici100 banknot dolaşınca her ayrı yükümlülük ifa edilir. Yolcunun alacağı da en sonda otelcinin eline dönen banknotla ödenir; kalıcı para veya servet yaratılması gerekmiyor.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Gerçek banknot ve geçerli borç ifası;sonradan ödemeyi iptal eden kural yok."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S10",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S11": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "deney-olasilik",
+    "summary": "Kopya çeken dürüst yöntemde3/4, çekmeyen1/4 olasılıkla evet verir. Dolayısıyla beklenen evet oranı q=p·3/4+(1-p)·1/4=1/4+p/2'dir. Her iki öğrenci türü hem evet hem hayır diyebildiği için tek cevap kişinin durumunu kanıtlamaz; kalabalık cevaplar oran hakkında istatistiksel bilgi verir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Paralar bağımsız ve sonuçlar gizli;yönteme dürüst uyuluyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "İstenirse p≈2q-1/2 formülünü ve sonlu örneklemde hata payını ekle;tek cevap kişiyi kanıtlamaz ama olasılığı güncelleyebilir.",
+    "sourceId": "P-D5-S11",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S12": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Beş kart dört türe dağıldığından aynı türden iki vardır.13değeri çemberde düşünün; iki yöndeki pozitif farkların toplamı13olduğu için biri1..6dır. O yöndeki başlangıç kartını ilk gösterin, ilerideki kartı saklayın. Kalan üç kartı önceden ortak tam desteye göre küçük-orta-büyük diye sıralayın;123,132,213,231,312,321permütasyonları sırasıyla1..6kodlasın. Sihirbaz ilk kartın türünde değerini kod kadar mod13artırır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Altı permütasyona başka ortak1..6eşlemesi de seçilebilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "Uygulama için kalan kartları ortak tam sıraya göre küçük-orta-büyük tanımlayıp123,132,213,231,312,321i1..6ile eşleştiren örnek kod eklenebilir.",
+    "sourceId": "P-D5-S12",
+    "selectedId": "G6-008",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S13": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Bir aslan varsa yer,dönüşünce onu yiyecek aslan kalmaz. İki varsa yiyen koyun olur ve kalan tek aslan onu yiyeceğinden kimse başlamaz. Üç varsa yiyenin ardından iki aslan kalacağından yeni koyun güvendedir; biri yer. Dörtte yiyenin ardından üç aslan kalır ve yeni koyun yenir; hayatta kalma önceliği herkesi durdurur.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Masalın eylemleri tek tek koyun yeme ve dönüşmeden oluşur;başka açlık ölümü/ortak yeme kuralı verilmez."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S13",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S14": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Arda etabı bırakınca etabı kazanabilecekler Bora ve Cemdir. Her ikisi de diğerine karşı Ardayı tercih ettiğinden hangi sonuç gelirse gelsin Arda finale alınır. Böylece finalist olmayı koruyup yorulmayı önler.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Bora veya Cemden birinin etabı tamamlayacağı ve kuralların belirtildiği gibi seçim yaptıracağı varsayılır."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Çivileri a ve b, ters yöndeki turları a⁻¹ ve b⁻¹ diye gösterirsek ip yolu a·b·a⁻¹·b⁻¹ olur. İki çivi varken bu tur dizisi boş yola indirgenmez ve tablo tutulur. a çivisi çıkarılınca b·b⁻¹, b çıkarılınca a·a⁻¹ kalır; ters turlar kayıp çözülür ve ip kalan çividen sıyrılır. İpin kendi uç bağları çözülmez; tutuş iki çivinin birlikte oluşturduğu dolamadan gelir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "İp tek bir kapalı asma yolu olarak tablonun iki yanına bağlanıyor;çiviler çevresinde serbest kayabilen ideal dolama.",
+      "Ek sıkıştırıcı düğüm veya ipin takılı kalmasına neden olan sürtünme engeli yok."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "'Kaynağın ilk şekli' tek başına kullanıcıya yeterli değil;A,B ve tur yönleri etiketli somut dolama çizimini çözümün içine koy. Her çivinin çıkarılmasını ayrı göster.",
+    "sourceId": "P-D5-Y01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Aynı hızdaki iki robotun çarpışıp dönmesi, kimliklerini değiştirerek birbirinin içinden geçmelerine eşdeğerdir. Kimlikleri izlemezsek her hareket doğrusal olarak bir uca sürer ve en uzak uç bile bir dakikalıktır. Bu yüzden tüm çıkışlar bir dakikayı aşmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Robotlar noktasal/ihmal edilebilir uzunlukta ve karşılaşmalar gerçekten duraksamasız varsayılır; sıkışan sonlu gövdeler modeli ayrı."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Yerleşim bir permütasyondur; çalışan kendi döngüsünü izler ve döngü uzunluğu≤4se dört açışta bulur.8 elemanda4ten uzun en fazla bir döngü bulunur. Uzunluğu5..8 olan döngüde yaklaşık karşılıklı iki konumdaki dosyaları takas etmek döngüyü floor(k/2),ceil(k/2) uzunluklarında iki döngüye böler; ikisi de≤4tür. Uzun döngü yoksa takasa ihtiyaç yok.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Yalnızca iki dosyanın yerini değiştirebilir ifadesi en çok bir takas diye okundu. Tam bir takas zorunluysa da uygun iki kısa döngü birleştirilerek veya≥2 döngü bölünerek sınır korunabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y03",
+    "selectedId": "G6-013",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Ardışık ikililer11,12,21,13,32,22,23,33,31dir; üç rakamdan bütün9iki-haneli şifre kapsanır. İlk basış tek hane,sonraki9basış9aday oluşturur; toplam10yeterlidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Aynı dokuz ikiliyi kapsayan başka diziler."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Basit kapalı eğriyi her enine geçiş, içeride/dışarıda olma durumunu değiştirir. Son nokta kampın dışarıda olduğu bilindiğinden başlangıç durumunu geçiş paritesi belirler. İpin tamamını dolaşmak değil, tek bir kamp yolundaki kesişimleri görmek gerekir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Başlangıç sınır üstünde değil;izlenen yol kesintisiz ve gerçek geçişler sayılabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Sonlu6! eşleştirmeden en kısa toplamlısını seç. İki kablo iç noktada kesişse, kesişen lamba-priz eşlerini çapraz değiştirince üçgen eşitsizliğiyle toplam uzunluk kesin azalır. Üç noktanın doğrusal olmaması eşitlik/üst üste gelme durumunu önler. Bu minimumluğa aykırıdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Düzlemde başka engeller veya dış sınır kısıtları verilmemiş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y06",
+    "selectedId": "G6-011",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y07": {
+    "decision": "gorsel-gerekli",
+    "label": "Görsel kontrolü gerekli",
+    "solutionType": "kuralli-plan",
+    "summary": "Gevşek bilek halkasının altına tek ip ucu yerine çift kat bir büküm sokulur. Bu büküm elin etrafından dolandırılıp halkanın dışına çıkarılınca iki ipin başlangıçtaki çapraz geçişi çözülür. Kendi bilek halkası çıkarılmaz, düğüm çözülmez; yer değiştiren yeni oluşturulmuş bükümdür.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Başlangıçtaki iki ipin standart çapraz-kelepçe düzeni;ek düğüm veya sarım yok."
+    ],
+    "alternatives": [],
+    "questionEdit": "İplerin başlangıç yerleşimini tek anlamlı çizimle göster;hangi bilek halkasının ve hangi orta bükümün kullanıldığını işaretle.",
+    "answerEdit": "Bükümün halkadan geçişi,elin üzerinden aşırtılması ve geri çekilişini en az3adım çiz;öz bilek halkası çıkarılmadığını göster.",
+    "sourceId": "P-D5-Y07",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Başlangıçtaki kol çaprazı, uçları bırakmadan kolları açınca ipin üzerine bir basit düğüm olarak aktarılır. Uçlar aynı ellerde kalır; ilk çaprazlama henüz ip tutulmadan yapılır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "İpin ve kolların hareketine yetecek uzunluk/boşluk olmalı."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y09": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Bir zinciri feda edince bağlanacak3sağlam parça kalır. Açılmış3tekil halkanın her biri iki sağlam parçanın uçlarını birleştirir; üçüncü bağlantı çemberi kapatır.9sağlam+3bağlayıcı=12halka, yalnız3açma-kapama.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y09",
+    "selectedId": "G6-018",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y10": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Üstten ilmeğe H/4, ilmekten sahanlığa H/4 vardır. Uzun H/2 parça ilmekten ikiye katlanınca iki kolunun her biri H/4 olur ve orta seviyeye ulaşır. Sahanlıkta uzun parça geri çekilebilir; tek kat hâlinde H/2 olduğu için oradan yere yeter. Üstte kısa parça bırakılır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Düğüm/ilmek boyları açıkça ihmal edilmiş ideal düşünce oyunu."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y10",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y11": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Nöbetler ile hemşireleri iki taraflı çizgede bağla. Her düğümün derecesi2 olduğundan her bileşen çift uzunluklu çevrimdir. Çevrim kenarlarını dönüşümlü1. ve2. çizelgeye verince her nöbet ve hemşire her çizelgede tam bir kenara sahip olur. Toplam16 gönüllülük ilişkisi8 hemşire olduğunu da verir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y11",
+    "selectedId": "G6-014",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y12": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Ali Buse'yi seçiyorsa AB<AC. Buse Can'ı seçiyorsa BC<BA. Can Ali'yi seçiyorsa CA<CB. Birleştirince AB<AC<BC<ABçelişkisi çıkar. Uzaklıkların farklı olması eşitlik kaçışını kapatır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Sonlu öğrencilerde uzun döngüler de benzer sıkı azalma ile imkânsız; en sonunda karşılıklı en yakın iki kişi arasında gidip gelir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y12",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y13": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "A–C koridoru ile dikdörtgen sınırının A'dan C'ye B üzerinden giden kenar yolu bir kapalı ayırıcı oluşturur. B ve D bu bağlantının farklı taraflarında kalır; B–D koridoru A–C'yi geçmeden öbür tarafa ulaşamaz. Alt/üst geçiş ve sınır dışı dolaşma da yasak olduğundan anlatılan dört koşul birlikte sağlanamaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Tek düzlemsel dikdörtgen bölge;içeride ayrı koridorlar ve farklı kapılar."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y13",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y14": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Bir yuvalık dönme yalnız ABC,BCA,CAB dizilerini verir. Kaç kez sağa/sola dönerse dönsün toplam adım3'e göre bu üçünden biridir. ACB,BAC,CBA ters çevresel sıradır; sabit şişeler yalnız dönmeyle bu sınıfa geçemez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Çevreyi okuma yönü sabit;tabla ters çevrilmiyor;etiketler aynı."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y15": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Beş yatay beş dikey10 iç hat vardır. Her hat bir tarafta6k kare bırakır; bu çift sayı olduğundan hattı geçen domino sayısı da çifttir. Her hattı en az bir taş kesse her hat en az2 taş keser ve toplam en az20 kesişme gerekir. Oysa her domino tam bir iç hattı geçer;18 domino yalnız18 kesişme sağlar. Çelişki.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "İç hatlar kastedilir; dış kenarı seçmek zaten önemsizdir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y15",
+    "selectedId": "G6-012",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y16": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "İstasyon i yakıtı ai ve sonraki mesafenin tüketimi bi olsun. Toplam(ai-bi)=0. Bir turdaki kümülatif toplamın minimumundan başlayınca sonraki bütün kısmi toplamlar minimuma göre negatif olamaz; tur sonundan başa sarılan kısımda toplamın0 olması aynı sonucu verir. Depo negatif olmaz ve tüm yakıt bir turluk olduğundan kapasite de aşılmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "İstasyon yakıtı başlarken alınabilir ve yakıt birimi yol tüketimiyle uyumludur."
+    ],
+    "alternatives": [
+      "Başarısız olunan noktadan sonraki istasyona başlangıcı taşıyan tarama yöntemi"
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-Y16",
+    "selectedId": "G6-015",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y17": {
+    "decision": "gorsel-gerekli",
+    "label": "Görsel kontrolü gerekli",
+    "solutionType": "kuralli-plan",
+    "summary": "Referans ilk denememde sezdiğim mekanizmayı anlatıyor,ama 'kısa bölüm ör,alt ucu açıklıklardan geçir' hangi çaprazlamadan sonra hangi açıklık ve yönde yapılacağını belirlemiyor. Uygulanabilir bir örgü elde edildiğini bu metinden adım adım doğrulayamadım. Bunun imkânsız olduğunu da ileri sürmüyorum;şema veya kesintisiz örnek uygulama bu eksikliği giderebilir.",
+    "counterexample": "Yanlış sırayla normal üçlü örgü yapmak alt tarafta kalıcı karşı dolanmalar bırakır; 'açıklıklardan geçir' demek her sıranın çalıştığını göstermez.",
+    "hiddenAssumptions": [
+      "Deri/yarıklar bağlı ucun geçmesine yetecek genişlik ve esneklikte."
+    ],
+    "alternatives": [],
+    "questionEdit": "Yarıkların ortak ucun geçirilebileceği kadar uzun olduğunu belirt.",
+    "answerEdit": "Üç şeridi1,2,3 diye etiketleyen,her çaprazlama ve alt uç geçişini gösteren numaralı çizim veya kesintisiz uygulama ekle;her iki ucun baştan sona bağlı kaldığını görünür tut.",
+    "sourceId": "P-D5-Y17",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "orta",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-Y18": {
+    "decision": "gorsel-gerekli",
+    "label": "Görsel kontrolü gerekli",
+    "solutionType": "kuralli-plan",
+    "summary": "Uzunlamasına ikiye katlanan kartta, bir kat kenarından öbür açık kenara doğru fakat sonuna varmayan; sonraki açık kenardan kat kenarına doğru fakat sonuna varmayan çok sayıda dönüşümlü yarık kesilir. Kat çizgisinin ortası da uç bağlantılar korunarak açılır. Böylece kâğıt uzun ince tek halka hâline açılır; alan artmaz ama iç deliğin çevresi artar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Sıradan kesilebilir kartpostal;gövdeye yetecek kadar dar ve çok kesik."
+    ],
+    "alternatives": [],
+    "questionEdit": "Malzeme sıradan kartpostal kalsın;kesik düzeninin çözümde çizileceğini belirt.",
+    "answerEdit": "Korunacak uç bağlantıları ve tam kesilecek kat çizgisini gösteren numaralı şema ekle;halkanın tek parça kaldığını fiziksel örnekle kontrol et.",
+    "sourceId": "P-D5-Y18",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-R01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Çatıda başlangıç tekli ucun A olduğu bilinir. A ile bağlı uç X1dir; X1in ilk çatı grubundaki eşi X2dir. X2 ile bağlı öteki uç Y1, onun ilk çatı grubundaki eşi Y2dir. Böylece bütün uçlar bodrumdaki geçici etiketlerle eşleşir. Bodrum testleri başlangıçtaki çatı bağlantılarıyla grupları verir; dönüşte onları sökmek alttaki çapraz bağlantıların ayırt edilmesini sağlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Bodrumdaki bağlantılar yapılırken geçici test kabloları dışında ek yollar kalmamalı.",
+      "Güvenli enerji kesimi soruda sağlanmış."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-R01",
+    "selectedId": "G6-005",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H17": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Geri verme, anahtarın mülkiyetini geri getirir ama kopya çıkarılmasını geri almaz. İki ortak özellik birlikte işlevseldir: cepten anahtar kopyası, evden teslim almadan adres eşlemesi. Kopya anahtar kapıyı zorlamadan açmayı açıklar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Kopyayı işletmenin başka bir çalışanı çıkarmış olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H17",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H22": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Akşam konup sabah alınan çöp düzenli tüketim, değişen araba konumu giriş çıkış, karda kapıya uzanan ayak izi kullanılan ev izlenimi yaratır. Birbirinden farklı üç davranış aynı doluluk göstergesi hedefini açıklar; teşekkür de koruma amacına uyar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H22",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H23": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Önceden numaralı bir ev görüntüsü sahibine bağlanmamıştır. Kamuya açık dilekçede aynı kayıtta kişi adı ve fotoğraf numarası verilince herkes hangi görüntünün onun evine ait olduğunu öğrenebilir. Yeni özel bilgi savunucudan değil, itirazın açık içeriğinden doğar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H23",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-H24": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kaportadaki delik ve yanındaki taş çarpma kalıntısıyla, gökteki ışık çizgisi ve videolar atmosferik geçişle uyumludur. Alıcı tamirli sıradan arabayı değil olayın dokunulmamış kanıtını almak ister; deliğin korunması bu özgünlük değerini açıklar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Taşın gerçekten göktaşı olduğunun uzman doğrulaması metinde yok.",
+      "Değer artışı kesin piyasa miktarı değil olası koleksiyon talebidir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-H24",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S18": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Mal sahibi asıl kişinin baskıyla arttırabileceğini biliyor. Yetkisiz yardımcı daha yüksek bedeli kabul edemez, asıl kişiye o anda ulaşılamaz. Böylece 'bundan fazlası olmaz' sadece pazarlık sözü değil fiilî sınır olur; mal sahibi mevcut teklifi kabul etme veya anlaşmasız kalma arasında seçim yapar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S18",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D5-S21": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kadın ayakkabılarını çıkarınca onun ayak sesi kimlik/cinsiyet ipucunu azaltır. Görevlinin yanında ve onunla eş zamanlı yürümesi duyulan adımların adayın hareketi sanılmasına veya sabit bir standart giriş sesi oluşturmasına yarar; çalmadan ayrılması müzikle değil anonimlikle ilgili olduğunu açıklar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kadının ayakkabı türü ve jürinin cinsiyet önyargısı açık verilmemiş.",
+      "Görevlinin sesinin cinsiyeti kesin gizleyeceği garanti değildir."
+    ],
+    "alternatives": [
+      "Görevli adayı sesle yönlendiren bir refakatçi de olabilir; görme engeli verilmediğinden bunun için ek varsayım gerekir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D5-S21",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-00": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Doğrucu öteki yalancının yanlış kapısını dürüstçe bildirir. Yalancı öteki doğrucunun doğru cevabını tersleyerek yanlış kapıyı gösterir. İki durumda da gösterilen zindan kapısıdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "'Sana bu kapı özgürlüğe açılır mı diye sorsam evet der miydin?' sorusuyla iç içe tersleme kullanılabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-00",
+    "selectedId": "G6-022",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Önerme yanlışsa bakırı vermesi gerekir; ama yanlış önermede hiçbir para vermeyeceğine söz verdi, çelişki. Önerme doğruysa bakırı veremez ve tam bir para vermek zorunda olduğundan altını verir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Bana altın parayı vereceksiniz veya hiçbir para vermeyeceksiniz."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Ayrılan10da k yazı varsa kalan90da10-k yazı vardır. Ayrılan grubu ters çevirmek yazı sayısını10-k yapar. İki grup eşitlenir; yüzlerin dokunarak tanınması gerekmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-02",
+    "selectedId": "G6-023",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "İlk gün çıkan yolcu ile ikinci gün inen yolcuyu aynı gün 08.00'de iki uçtan yürüyen iki kişi gibi düşün. 08.00'de patika boyunca aralarındaki konum farkı bir işaretlidir; 17.00'de ters işaretlidir. Sürekli yürüyüşte bu fark sıfırdan geçer, yani aynı saat ve noktada buluşurlar. Molalar sonucu bozmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Yolcu aynı kesintisiz patikada sürekli hareket ediyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-04": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "deney-olasilik",
+    "summary": "00–01 arasındaki1 dakikada gelen yolcu ikinci yöndeki01 trenini;01–10 arasındaki9 dakikada gelen yolcu ilk yöndeki10 trenini seçer. Her iki yönde sefer aralığı10 dakika olsa da faz farkı ilk gelişin %90/%10 bölünmesine yol açar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Trenin duruş süresi ilk geleni seçme kuralını değiştirmiyor."
+    ],
+    "alternatives": [
+      "Yön etiketlerini değiştirince %90'lık yön de değişir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-05": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Arkadaki iki kırmızı görse kendi şapkasının mavi olduğunu bilirdi. Bilmemesi öndeki ve ortadakinin ikisinin birden kırmızı olmadığını duyurur. Ortadaki önünde kırmızı görse bu bilgiyle kendisinin mavi olduğunu bilirdi. O da bilmediğine göre önündeki mavi olmalı.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Adam evetçi ise sorduğu farklı mıyız sorusunun cevabı evet olmalı; eşi karşı tür yani hayırcıdır. Adam hayırcı ise cevap hayır olmalı; eşi aynı tür yani yine hayırcıdır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Her kaçırılan kontrolden sonra mümkün konumları komşulara taşıyarak denetlenebilir. İlk2 kontrolünden sonra kalanlar1,3,4,5; sonraki3 kontrolünden sonra2,4,5; sonraki4 kontrolünden sonra1,3,5; dördüncü gün2 kontrolünden sonra yalnız4; beşinci gün3 kontrolünden sonra yalnız5; altıncı gün4 kontrolü son olasılığı yakalar. Bu kümeler her günkü kontrolden hemen sonrasını gösterir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Gece tam bir komşu adımı; kontroller arasında durma/atlama yok."
+    ],
+    "alternatives": [
+      "Yuva numaraları simetrik yansıtılarak4,3,2,4,3,2 de çalışır."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-07",
+    "selectedId": "G6-024",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Cevaplar0dan8e kadardır.8 diyen herkesle eşi dışında tokalaşır;0 diyen onun eşidir. Bu çifti çıkarınca kalan cevaplar1 azalır;1 ile7,2 ile6,3 ile5 eş çiftleri olur. Geriye4 diyen ev sahibinin eşidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-08",
+    "selectedId": "G6-025",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-09": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Gerçekte iki doğrucu2,üç yalancı3der. Gezgin için iki2diyenin doğrucu ve üç3diyenin yalancı olması tutarlı; ama tersine üç3diyenin doğrucu,iki2diyenin yalancı olması da tutarlı. İki grupta da iki tür bulunduğundan gezgin türleri kesin ayıramaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-09",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-10": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Geriye doğru: tek E100 alır. D iki kişide kendi oyu yeterli olduğu için100 alır. C üç kişide E'ye1 verip99 alır. B dört kişide D'ye1 verip99 alır; reddedilse C99,D0,E1 dağılımı olurdu. A beş kişide kendi oyu yanında B'nin teklifinde0 alacak C ve E'yi1'er altınla satın alır,98 bırakır. Eşit sonuçta ret olduğundan0 teklif etmek bu oyları alamaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Altınlar bölünmez tam birimlerdir; korsanların tercih ve ret kuralları ortak bilgidir."
+    ],
+    "alternatives": [],
+    "questionEdit": "İstenirse '100 bölünmez altın sikke' diyerek tam birim varsayımını açıklaştır.",
+    "answerEdit": "",
+    "sourceId": "P-D4-10",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-11": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Her yakma farklı bir sayıcı dışı mahkûmun tek sinyalidir; sayıcı99 sinyal alınca99unu ve kendisini doğrular. Herkes tekrar tekrar girdiğinden açık sinyaller sonunda toplanır ve sinyalini vermeyenler sonunda sönük ampule rastlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Ampulün başlangıçta sönük olduğu ve müdahale eden başka kimsenin olmadığı önemli."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-11",
+    "selectedId": "G6-026",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-12": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Başta yalnız bir tarihte geçen günler18 ve19'dur. Ayı bilen diğerinin bilmediğini kesin bildiğine göre Haziran veya Mayıs olamaz; Temmuz/Ağustos kalır. Bu kalanlarda14 iki ayda vardır;15,16,17 birer kezdir. Günü bilen şimdi bildiği için14 elenir. Ayı bilen ancak Temmuz'daysa tek seçenek16 bulur; Ağustos'ta15 veya17 ayrılmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Duyurular doğru; aday listesi herkesçe biliniyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-12",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-13": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "A'nın ilk bilgisizliği a≥1 demektir. B bunu duyunca hâlâ büyük-küçük ayrımını yapamadığı için b≥2'dir; b0 veya1 olsaydı daha küçük olduğunu bilirdi. A'nın ikinci bilgisizliği a≥3; B'nin ikinci bilgisizliği b≥4 sonucunu verir. A artık hangisinin büyük olduğunu biliyorsa a3 veya4 olmalıdır ve kendisi küçüktür. B bu duyuruyla iki sayıyı da ancak b4 olduğunda öğrenebilir; o zaman farklılık nedeniyle a3'tür. b≥5 olsaydı a3 ve4'ü ayıramazdı. Son duyuru A'nın da b4'ü çıkarmasını sağlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Sıfır dahil farklı tam sayılar ve kusursuz ortak akıl yürütme."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-13",
+    "selectedId": "G6-027",
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "D4-14": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Rastgele olmayan kişide W(P)cevabı da ancak Pdoğruysa gelir; yalan ve bilinmeyen da/ja anlamı birbirini götürür. İlk cevap da ise A normal olduğunda B rastgele ve Cgüvenlidir; A rastgele olduğunda da Cgüvenlidir. ja durumunda aynı şekilde Bgüvenlidir. İkinci soruyla A'nın rastgeleliği belirlenir; değilse AileXdışındaki kişi rastgeledir. Üçüncü soru X'in doğrucu/yalan türünü ayırır; kalan normal kişinin türü tersidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-D4-14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+  },
+  "V01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Elif kız kabul edilirse kendi dışında kız sayısı k-1, erkek sayısı e olduğundan k-1=e. Emir erkek olduğundan kendi dışındaki erkek sayısı e-1, kız sayısı k; e-1=k/2. Birleştirince k-2=k/2, k4 ve e3 bulunur. Kontrol: Elif'in3 kız3 erkek, Emir'in2 erkek4 kız kardeşi vardır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Elif kız,Emir erkek;konuşan kendini kendi kardeş sayısına katmıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "İstenirse 'kız kardeş Elif ve erkek kardeş Emir' diye açıklaştır.",
+    "answerEdit": "",
+    "sourceId": "P-V01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "V02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kelime-kurali",
+    "summary": "'Sessizlik' sözcüğünü sesli söylemek o anda ses üretir ve ortamın sessizliğini keser. Bir sır veya rüya adını söylemek onların kendisini zorunlu ortadan kaldırmaz; adını söylemek/anlatmak ayrımı sessizlikle tam bağ kurar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-V02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Haftada5gün,sabah-akşam aynı yarım saat,işe gidiş-geliş düzenine uyar. Bir metrelik yakınlığa rağmen tam yüz aşinalığı gerekmeyen yerleşim yolcu-şofördür. Hikmet şoförün ense/arkadan görünüşünü,şoför de dikiz aynasındaki yolcu gözlerini tanır; düğünde yürüyen sırtı görmesi tanımayı tamamlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Düzenli işe gidiş-gelişte aynı şoförün arkasındaki yolcu; isimlendirme değişse de arkadan/aynadan aşinalık aynı."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-U07",
+    "selectedId": "G6-035",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "Y02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Birinde ilk oynayan ustanın hamlesini öbür tahtada kendi taşıyla taklit eder; öbür ustanın cevabını geri taşır. Aynı oyun iki tahtada zıt taraflardan sürer. İki oyunu birden kaybetmesi imkânsızdır; biri kazanırsa bir oyun kazanır, berabereyse ikisi de berabere. Dolayısıyla bir ay çay şartı oluşmaz.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kimin hangi renk/ilk hamleyi aldığı belirtilmemiş; plan bunu düzenleyebilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-Y02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U09": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Ferhat doğru söylüyor olsaydı yalnızFerhat âşık olur ve Kerem ile Mecnunun sözleri de doğru çıkardı;3 doğru olamaz. Ferhat yalancı olduğundan diğer iki söz doğru. Ferhat-Mecnun zıt, Kerem-Ferhat zıt: Kerem=Mecnun=değilFerhat. Ferhatı doğru seçmek ilk elenen duruma döner; diğer ikisi âşıktır.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-U09",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U05": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Referans 'doğru zarfı alabilmek için onu önceden bilmek gerekir' diyerek olasılığı imkânsızlıkla karıştırıyor. Aynı zarflardan birini alan İsmet veya Defne de tesadüfen dilekçeyi alabilir. Zarfı amaca uygun seçme garantisi verilmediği gibi,kalanların kapalı olması alınanın hiç açılmadığını veya ilk başta bilindiğini göstermez. Necmi'nin kararından döndüğünü kanıtlayan ifade yok.",
+    "counterexample": "İsmet davetiye sandığı bir krem zarfı alır;bu zarf dilekçedir. Kalan bütün zarflar kapalı davetiyedir;verilen olayların tamamı korunur,fail Necmi değildir.",
+    "hiddenAssumptions": [
+      "Dilekçenin alınması mutlaka hedefli ve hatasız seçimdi.",
+      "Konumunu yalnız Necmi biliyordu ve bütün süreçte yalnız o bilebilirdi.",
+      "Dilekçeyi alma motivasyonu emeklilikten vazgeçmekti."
+    ],
+    "alternatives": [
+      "Necmi kendi dilekçesini geri alır.",
+      "Defne dilekçeyi bulup alır; aynı anlatılan gözlemler değişmez."
+    ],
+    "questionEdit": "Üç kişiyi ayıran gözlenebilir bir işlem/iz olmadan kesin fail sorusu olarak seçme.",
+    "answerEdit": "Necmi'yi tek çözüm ilan etme;mevcut metnin faili belirlemediğini kabul et.",
+    "sourceId": "P-U05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U02": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "2026başında alışkanlıkla2025yazmak makuldür. Aynı hata temmuzda da yapılabilir ve kâğıt üzerindeki görünüm aynıdır. Ay/gün rakamında kış tarihini açığa çıkaran veri yok; Hikmet'in iddiası dışında kışa zorunlu bağ bulunmuyor.",
+    "counterexample": "15Temmuz2026da yanlışlıkla eski yılı yazıp hemen düzelten Fikret aynı fiziksel izleri bırakır;temmuzda bu hatanın imkânsız olduğu kuralı yok.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Fikret15Temmuz2026da yanlışlıkla2025yazıp son rakamı düzeltmiştir."
+    ],
+    "questionEdit": "Kesin tarih sorusu olarak çıkar. Olasılıksal yeni-yıl alışkanlığı sorusuna dönüştürülecekse bunun bir şüphe olduğu açık olsun.",
+    "answerEdit": "'Temmuzda kimsenin eli geçen yıla gitmez' ve soruda görülmeyen ay değiştirme iddialarını kaldır.",
+    "sourceId": "P-U02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U10": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kesin-mantik",
+    "summary": "Gültenin Rıfat kırdı sözü ile Rıfatın onu yalanlaması birbirinin değiliyse aralarında tam bir doğru vardır. Yalnız bir doğru toplamı için İsmetin ben kırmadım sözü yanlış olmalı: İsmet kırmıştır. Cemalin Gülten kırdı sözü de bu durumda yanlıştır; yalnız Rıfat doğrudur.",
+    "counterexample": "Gülten geçmişte sık yalan söyleyen biri olsa da bu kez Rıfat kırdı diyerek doğru söylemiş olabilir; genel yalancı nitelemesi ile bu ifade aynı anda doğru olabilir. Genel sözün doğruluk koşulu verilmemiştir.",
+    "hiddenAssumptions": [
+      "Koca bir yalancı sözü kişinin genel karakterine ilişkinse Gültenin tek ifadesinin mantıksal değili sayılmaz; bu okumada çözüm kesinleşmez.",
+      "Tek kıran kişi ve kıranın bu dört kişiden biri olduğu olağan okuma."
+    ],
+    "alternatives": [],
+    "questionEdit": "Rıfatın Gülten Abla koca bir yalancı sözünü Gültenin Rıfat kırdı sözü yanlıştır diye değiştir.",
+    "answerEdit": "Tamamlayıcı önermeler ancak Rıfatın o tek ifadeyi reddetmesi hâlinde elde edilir. Genel karakter nitelemesi böyle bir mantık kuralı değildir.",
+    "sourceId": "P-U10",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U04": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Duvar saatinin telefondan5 dakika ileri olması onu kimin ayarladığını göstermiyor. Necmi saatini doğru ayarlasa da duvar saatini yanlış koyabilir, durmuş saat sonradan sapabilir veya telefonun zamanı yanlış olabilir. Hikmet ve Defnenin de anahtarı var; üç inkârın doğruluk sayısı verilmemiş. Duygusal bağlılık Necmiyi aday yapar ama fail kanıtı değildir.",
+    "counterexample": "Defne pili değiştirip kadranı5dakika ileri ayarlamış ve ben yapmadım demiş olabilir; herkesin sözleri, anahtar erişimi ve iki saatin gösterdiği değerler aynıdır. Hikmetin gizli saati gerekmez.",
+    "hiddenAssumptions": [
+      "Duvar saatini pil değiştirenin ayarladığı ve saatlerin doğru/yanlış olmasıyla kişi arasında kural yok.",
+      "Telefon saatinin doğruluğu belirtilmemiş."
+    ],
+    "alternatives": [
+      "Necmi pili değiştirip saati yanlış ayarlamış olabilir.",
+      "Hikmet veya Defne onarmış olabilir."
+    ],
+    "questionEdit": "Hikmetin saatinin5dakika ileri olduğu ve ayar yapılan saatin buna dayandığı gibi temel yeni kanıtlar gerekir. Mevcut kesin fail sorusunu seçme.",
+    "answerEdit": "Hikmetin kol saati,5dakikalık sapması ve Necmi üzülmesin niyeti soruda yok. Necminin her sabah doğru saat ayarlaması, başka hiçbirinin doğru/yanlış duvar ayarı yapamayacağını göstermez.",
+    "sourceId": "P-U04",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "Z02": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Yemin ödedim değil eline verdim biçimindedir. Katlı gazeteyi tam yeminden önce tutturması parayı paketin içinde teslim edip sözün dar anlamını doğru yapmasına yarar. Gazeteyi geri alma borcu kapatmış olmaz; açmak parayı ortaya çıkarır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Paranın gazetede olması doğrudan gözlem değil, olay sırasının desteklediği saklama mekanizmasıdır."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-Z02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U08": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Yüz tam simetrik değildir. Kişinin alışık olduğu ayna görüntüsüyle başkalarının gördüğü normal fotoğraf farklı yönlenir; başkalarına aynı gelen yüz kişiye tuhaf gelebilir. Rötuş veya kamera hatası gerektirmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Alıştığı aynadaki saç ayrımı veya yüzün asimetrik ayrıntılarının fotoğrafta ters yönde görünmesi."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-U08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "X01": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Anlatıcı herkesin avuçladığını gerçek olay olarak veriyor;referans Emre'nin avuçlamadığını söyleyerek bunu doğrudan bozuyor. Anlatım yalnız 'kilere girdiler' olarak düzeltilse fiziksel iz mekanizması çalışabilir. Yine de temiz el tek başına para hırsızlığının kesin kanıtı değildir;masum bir torun da blöften korkup dokunmamış olabilir. Referansın bir davranış şüphesini suç kesinliğine dönüştürmesi ayrıca daraltılmalı.",
+    "counterexample": "Anlatım düzeltilse bile Emre masumken ötme iddiasından korkup dokunmayabilir;parayı başka torun almış olabilir. Temiz el,tek başına fail seçmez.",
+    "hiddenAssumptions": [
+      "Çaydanlığın dışı hâlâ kurumlu.",
+      "Yalnız suçlu dokunmaktan kaçınır ve masumların hepsi dokunur."
+    ],
+    "alternatives": [
+      "Anlatım yalnız 'tek tek kilere girdiler' olarak değiştirilirse temiz el/dokunmama mekanizması mümkün hâle gelir."
+    ],
+    "questionEdit": "'Avuçladı' yerine 'dokunmaları istenerek tek tek kilere girdiler' yaz. Sonucu 'Babaanne kimin talimata uymadığından şüphelendi;hangi iz buna yol açmış olabilir?' biçiminde sor.",
+    "answerEdit": "Kurumun el izi mekanizmasını anlat;temiz elin dokunmamayı gösterebileceğini,hırsızlığı kesinleştirmediğini belirt.",
+    "sourceId": "P-X01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U01": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "İnsanın iki doğal imzası genellikle küçük farklar taşır,bu yüzden çizgisi çizgisine benzerlik çoğaltmayı düşündürür. Fakat cama tutarak aynı görünme sınırlı çözünürlüklü gözlemdir. Ayrıca Hikmet kendi imzasını örnek üzerinden yetkili biçimde tekrar geçmiş olabilir; benzerlik izinsizliği göstermez. Hatırlamaması da sahteciliğin kanıtı değildir.",
+    "counterexample": "Hikmet'in kendi önceki imzasını yetkili olarak izleyip yeniden atması kopya şekil yaratabilir;aynı biçim tek başına izinsiz sahtecilik değildir.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "İki imza aynı şablon üzerinden Hikmet'in kendisince atılmış olabilir.",
+      "Normal iki imza camda bakıldığında aynı görünmesine rağmen küçük ölçekte farklı olabilir."
+    ],
+    "questionEdit": "'Defne neden emin?' yerine 'Hangi ayrıntı Defne'de kopyalama şüphesi uyandırdı?' de.",
+    "answerEdit": "Doğal imzaların küçük farklılıkları ve aşırı örtüşmenin izleme/kopyalama şüphesi verdiğini anlat;kesin kimse yapamaz ve biri mutlaka sahte evrensellerini kaldır.",
+    "sourceId": "P-U01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U11": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kesin-mantik",
+    "summary": "Sarı en sağda5. Beyazla arasında bir kapı olduğundan beyaz3. Mavi hem beyazdan hem sarıdan en az iki konum uzakta olmalı; bu yüzden mavi1. Siyah beyazın solunda ve1dolu olduğundan siyah2,kırmızı4. Beyazın çıkışla arasında bir kapı varsa çıkış1veya5; kırmızı4ün çıkışla arasında en az bir kapı olması5i dışlar. Çıkış1,mavidir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "Renklerin sırasının bilinmediğini ve bütün kapı yazılarının doğru olduğunu açıkça belirt.",
+    "answerEdit": "Yalnız sonuç sırası yerine sarı-beyaz-mavi yerleştirme ve çıkış elemesini kısa gerekçeyle ekle.",
+    "sourceId": "P-U11",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U03": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Çok şekerli kahve ve gülümseme bir aşinalık yorumu doğurabilir ama Zeynep'in tercihinin çok şekerli olduğu bile açık olgu değil. Önceden tanışmış olsalar dahi ikisini tanıştıranın Nermin olduğu sonucu ayrı bir kişisel geçmiş gerektirir. Bu ikinci iddiaya bağlanan hiçbir olay,konuşma veya kural verilmemiştir.",
+    "counterexample": "Nermin ile Zeynep daha önceden tanışmış,kahve tercihini biliyor;Emre ile Zeynep ise Nermin'den bağımsız tanışmıştır. Aynı sahne,referansın tanıştıran anne sonucunu yanlış kılar.",
+    "hiddenAssumptions": [
+      "Zeynep çok şekerli sever.",
+      "Nermin bunu önceden bilir.",
+      "Nermin ikisini bizzat tanıştırmıştır."
+    ],
+    "alternatives": [
+      "Karşılıklı aşinalık bir yorum olarak mümkün;belirli geçmişi kanıtlayan çözüm değil."
+    ],
+    "questionEdit": "Belirli tanıştırma sonucunu istiyorsan bunu diğer olası tanışma biçimlerinden ayıran somut ipucu ekle;yalnız 'hangi olası aşinalık seziliyor?' sorusu için bile kahve tercihinin gerçekten bilindiğini destekle.",
+    "answerEdit": "Mevcut metinden 'ikisini Nermin tanıştırdı' ve 'tanımıyormuş gibi yaptı' kesinliklerini çıkar.",
+    "sourceId": "P-U03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U06": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Altyazı tam cümleyi oyuncu bitirmeden ekranda gösterebilir; okuyanlar esprinin sonunu erken öğrenir. Dili işiterek anlayan kişi doğal konuşma zamanında güler. Yerli filmde zaman farkının kaybolması işitsel anlama hızından çok çeviri/altyazı kanalını işaretler.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Diğerleri repliklerin çevrilmiş metnini erken okuyor,Kerem ses/oyunculuk vurgusuyla birlikte takip ediyor olabilir."
+    ],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-U06",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U12": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Tek doğru gün Tolsun. İlk önerme Tperşembe/cuma dışında ise doğrudur ve o zaman ilk ziyaret Tde olmalıdır. Üçüncü önerme o ziyaretten iki gün sonra yanlış olmalı,bu da Tyi pazartesi/cumartesi yapar; bu iki durumda ikinci gün salı/pazar olduğundan ikinci söz doğru çıkar ve çelişir. Demek ilk önerme yanlış,Tperşembe veya cuma. Üçüncü önerme bu iki Tde doğru olduğundan üçüncü ziyaret Tdir. Tperşembe olursa ikinci ziyaret çarşamba ve doğru söz çelişkisi; Tcuma olursa ikinci ziyaret perşembe ve yanlış söz uygundur.7×7gün başlangıcını ayrıca kodla taradım; tek model bu.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Yalnız Cuma örneğini doğrulamakla kalma;öteki altı doğru-gün olasılığının elendiğini kısa durum analiziyle belirt.",
+    "sourceId": "P-U12",
+    "selectedId": "G6-030",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "D01": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Standart kapı dürbünü içeriden dışarı bakış içindir; dışarıdan salon ve perde ayrıntısı gördüğü iddiası teknik kuşku yaratır. Fakat kapı deliğinin optiği anlatılmamış; Hasan kapıyı açmış olsa bile hırsız olduğu çıkmaz. Tolganın borcu da kanıt değildir. Yalan söylemek ile bileziği almak eşdeğer değildir.",
+    "counterexample": "Hasan anahtarıyla faturayı bırakmak için içeri girip bunu gizlemiş olabilir; bileziği ise o gün anahtarıyla girenTolga almış ve uğramadım diye yalan söylemiş olabilir. Mevcut iki kişi/anahtar yeterlidir.",
+    "hiddenAssumptions": [
+      "Kapı deliği sıradan anahtar deliği de olabilir.",
+      "Salonu görmesi, kapıyı açması veya yalanı altını aldığını kanıtlamaz."
+    ],
+    "alternatives": [
+      "Hasan içeri girip bakmıştır ama almamıştır.",
+      "Tolga anahtarla girmiş ve yalan söylemiştir."
+    ],
+    "questionEdit": "Kapıcının o gün içeri girdiğini hırsızlıkla ilişkilendiren ek somut kanıt olmadan kesin fail bulmacası olarak kullanma. Kapı deliğinin türü de tanımlanmalı.",
+    "answerEdit": "Referansın televizyon açık kaldı ayrıntısını çıkar; soruda televizyon yok. Kapıdaki görüş iddiası yalan olsa bile bileziği aldığını kanıtlamaz.",
+    "sourceId": "P-D01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "N02": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kuralli-plan",
+    "summary": "Çentik sayıları ve düzensiz konumları iki parçada eşleşir. Birinin sonradan tek başına çentik eklemesi ya da silmesi öbür parçayla uyumu bozar. Böylece kayıt ortak oluşturulur ama iki taraf ayrı kanıt saklar; okuryazarlık veya üçüncü kişi gerekmez.",
+    "counterexample": "Taşla tutulan alternatif bir ortak kayıt uygun eşleştirme/kontrol eklenirse çalışabilir; referans bütün başka yöntemleri incelemeden eliyor. Soru bir yöntem istiyor, benzersizlik değil.",
+    "hiddenAssumptions": [
+      "İki parça her alışverişte birlikte tutulup tek kesikle işaretlenmeli; yalnız ayrı sayım güvence vermez."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "İki eş yarının çentik ve yarık yüz uyumu kontrolünü koru; ötekiler işlemez ve çentik asla silinemez gibi genellemeleri çıkar. Tamir/oynama, eşleşme denetiminde fark edilir diye açıkla.",
+    "sourceId": "P-N02",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "C37": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Sol el sağdan sola ilerlerken yeni yazdığı ıslak satırın sağına sürtünmek yerine sola gider; soldan sağa yazarken el kenarı yeni mürekkebin üzerinden sürüklenebilir. Aynı tutuş ve kuruma hızına rağmen yazı yönü farkı lekelenmeyi açıklar.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "Ülke/dil bağlamını 'Türkiye'de Türkçe yazarken' diye netleştirmek yararlı;mevcut Türkçe tarih bağlamında çözüm güçlü.",
+    "answerEdit": "",
+    "sourceId": "P-C37",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "S03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kuralli-plan",
+    "summary": "Galatasaray kazanırsa Defne'ye bir çay borçlanıp Kerem'den bir çay alır; net0. Fenerbahçe kazanırsa tersi olur, yine0. Beraberlikte iki takım da kazanmadığı için iki arkadaştan birer çay alır; net2 çay. Takımına güvenen iki kişi de kendi kazanma olasılığını yüksek gördüğü için kabul edebilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Eşit çay bedelleri;standart galibiyet/beraberlik sonuçları."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Taraftarların beraberliği hiç düşünmediği zorunlu değil;kendi takımlarına güvenip teklifi kabul etmeleri yeterli.",
+    "sourceId": "P-S03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "G01": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Okuma bilmemek zarfın görünüşünü, damgasını, biçimini tanımayı engellemez; ama metin olağan zarfla mart zarfı arasında hiçbir somut fark belirtmiyor. Aynı kışladan gelen zarf ve sağlıklıyım sözü, oğlun derdini annenin bildiğini açıklayan belirli bir mekanizma vermez. Özel aile işareti veya gizli geçmiş eklemek gerekir.",
+    "counterexample": "Adres kışlada kullanılan hazır bir baskıyla yazılmış olabilir; Yusuf sağlıklıdır. Okuma bilmeyen annenin zarfta bir şekil farkı tanıması, oğlunun hastanede olduğunu göstermez. Metin zaten yazı farkını bile söylemiyor.",
+    "hiddenAssumptions": [
+      "Zarf rengi, mühür, pul, ağırlık, el yazısı ve önceki anlaşma bilgisi yok.",
+      "Öpme/saklama sevgi ve örnek zarfları koruma ipucu olabilir, neyi karşılaştırdığını belirlemez."
+    ],
+    "alternatives": [
+      "Zarfta resimli bir uyarı/mühür bulunması mümkün ama soruda gözlenmiş değil.",
+      "El yazısı değişimi bile tek başına dertte olduğunu kesin göstermez."
+    ],
+    "questionEdit": "Zarftaki el yazısının gerçekten farklı olduğunu gözlenebilir temel ipucu olarak ekle; buna rağmen hastalık/yaralanma için ayrıca ayırt edici kanıt gerekir. Mevcut kesin anlama biçimini seçme.",
+    "answerEdit": "Başka el yazısı → Yusuf yazmadı → yazamıyor → yaralı/hastanede zincirindeki son iki adım zorunlu değil. Çok iyiyim sözünü örtbas niyetine dönüştürme.",
+    "sourceId": "P-G01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U13": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Necmi sade olsa Hikmet ile Defne aynı içer. İkisi sade olduğunda Defne'nin farklılık şartı bozulur; ikisi sütlü olduğunda Hikmet'in Defne ile Necmi'nin aynı içmesi şartı bozulur. İki olasılık da çeliştiği için Necmi sade olamaz. Necmi sütlüyken ötekilerin farklı mümkün tercihleri kuralları sağlar.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Koşullar her molada doğru."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-U13",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "G08": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Kuzular bütün gün ayrı kalmış ve her koyunun kuzusu var. Sürü gelince annesine kavuşan kuzuların emme/rahatlama davranışıyla sesleri azalabilir; kayıp annenin kuzusu aramaya devam eder. Yarım saat bekleme ve hiç koyuna bakmama, dolaylı ses göstergesine uyar. Gözle saymak veya çan gerekmez.",
+    "counterexample": "Mevcut sürüde annesi bulunan bir kuzu da başka nedenle meleyebilir veya bir koyunun ikiz kuzuları olabilir;tek ses=kesin tek eksik anne genel kuralı değildir.",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Annesini arayan kuzunun çağrısına annenin karşılığının gelmediğini sesinden fark etmiş olabilir."
+    ],
+    "questionEdit": "'Nasıl anlamış olabilir?' de;olayın gerçekten tek kayıp olduğu anlatıcı olgusu kalsın.",
+    "answerEdit": "Annelerini bulanların yatışmasından sonra annesini aramayı sürdüren kuzuyu fark etmiş OLABİLİR diye anlat;her kuzu mutlaka emip susar ve tek ses tam sayım verir evrensellerini kaldır.",
+    "sourceId": "P-G08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "U14": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kesin-mantik",
+    "summary": "Kontrol: Taha33>Şükriye31; Kıraç'ın eşi Nuriye25<Taha'nın eşi Kadriye26; Nuriye'nin eşi Kıraç27<Atıf29<Cüneyt30; Bedriye'nin eşi Atıf29=Şükriye31-2; Kadriye26 ile Cüneyt30 fark4. Aynı kısıtların B-123 sürümündeki bütün atamaları eleme sonucunun ad eşleştirmesiyle bu tek atama elde edilir.",
+    "counterexample": "Sekiz kişinin tamamının yaşları farklı şartı katı alınırsa Bedriye29 ve Atıf29 bu şartı ihlal eder;liste zaten29'u iki kez vermiştir.",
+    "hiddenAssumptions": [
+      "'Hepsi farklı' her yaş grubunun kendi içinde farklı olması şeklinde okunuyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "'Hepsi birbirinden farklı' yerine 'Kızların yaşları kendi içinde,eşlerinin yaşları da kendi içinde farklı' yaz veya bu gereksiz ifadeyi çıkar.",
+    "answerEdit": "",
+    "sourceId": "P-U14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "L03": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Yusuf sabah şehre inip akşam eve döner. Hasan köye ancak akşam ulaşır ve şehre dönüş minibüsü ertesi sabahtır. Aynı tek günlük gidiş dönüş iki yerleşim yeri için farklı konaklama sonucu doğurur.",
+    "counterexample": "Şoförün ikametini değiştirmek, aynı minibüs saatleri ve iki kardeşin seyahat sonuçlarını değiştirmez; şoförün köylü olması çözüm koşulu değildir.",
+    "hiddenAssumptions": [
+      "Başka araç yokluğu yürüme seçeneğini teknik olarak yasaklamaz; olağan ulaşım bağlamında gece bekleme açıklanır."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Gerekli olan minibüsün sabah köyden, akşam şehirden hareket etmesidir. Şoförün köylü olduğu anlatıdan çıkmaz; bu gereksiz kişisel ayrıntıyı ve başkatürlüolamaz ifadesini kaldır.",
+    "sourceId": "P-L03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "M08": {
+    "decision": "ele",
+    "label": "Güvenilir listeden çıkarıldı",
+    "solutionType": "desteksiz",
+    "summary": "Altı ay her gün tellerle çalışan kişinin basan parmaklarında sertleşme beklenebilir; elini tutmak böyle bir gözlem fırsatı verir. Ancak metin nasırsızlık/yaralanma gibi hiçbir dokunma sonucunu söylemiyor. Kızın hangi eli tutulduğu, tel türü ve çalışma biçimi de yok. Nasır olmaması dahi telefon kaydını tek açıklama yapmaz.",
+    "counterexample": "Ayşe kızının pena tutan sağ elini tutmuş, tellere basan sol eline bakmamış olabilir; Nehir gerçekten çalışmıştır. Sorudaki aynı el tutma ve acemi sesleri olguları korunur.",
+    "hiddenAssumptions": [
+      "El tutulması gözlem fırsatı, gözlemin sonucu değil.",
+      "Sürekli acemi sesi bir kaydı kanıtlamaz."
+    ],
+    "alternatives": [
+      "Beklenen dokunsal ipucu parmak uçlarının yumuşaklığı olabilir; metne eklenirse mekanizma güçlenir.",
+      "Canlı ama az etkili çalışma da mümkündür."
+    ],
+    "questionEdit": "Nasır yokluğuna dayalı kesin suçlama yerine kayıt oynatıldığını ayıran gözlenebilir bir ipucu eklemek gerekir. Yalnız elini tuttu anlatımı yeterli değil.",
+    "answerEdit": "Parmak uçlarının yumuşak olduğu soruda yok; altıay çalışan herkesin aynı nasırı taşıması evrensel yasa değil. Sesin özellikle başlangıç dersi videosu olması da çıkmaz.",
+    "sourceId": "P-M08",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "P05": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "kesin-mantik",
+    "summary": "Dört koşullu söz Hayri, Cemile ve Rasim'in gelmesini dışlar. Nurten'in geldiği sonucu, dört davetliden en az birinin geldiği koşulunu da gerektirir. Sofranın boş kalmaması günlük bağlamda bunu düşündürse de anne ve anlatıcının zaten masada bulunması kelimesi kelimesine bu koşulu garanti etmez.",
+    "counterexample": "Dört davetlinin hiçbiri gelmez; anne ve anlatıcı yemek yer. Koşullu sözler tutulur ve sofra yine boş değildir.",
+    "hiddenAssumptions": [
+      "Sofranın boş kalmaması, davet edilen dört kişiden en az birinin geldiği anlamında kullanılıyor."
+    ],
+    "alternatives": [],
+    "questionEdit": "Bu dört davetliden en az biri geldi koşulunu açıkça ekle.",
+    "answerEdit": "Açık en az bir davetli koşuluyla yalnız Nurten sonucu ve mevcut eleme açıklaması geçerlidir.",
+    "sourceId": "P-P05",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "H01": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Güneşin yönünün değişmesi sabah duvarda olmayan hareket ipucunu okul çıkışı oluşturur. Aynı duvar ve aynı konuma dönen dede gölge hareketine göre dönüp çocukları yakalar. Görme/işitme değişmesi gerekmez.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Bahçenin yönü ve aydınlatma düzeni belirtilmiyor; mekanizma olasıdır, tek zorunlu açıklama değildir."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "Gölgelerin2-3kat uzunluğu yerine uygun güneş açısında duvara ulaşması de; ses/yansıma gibi diğer tüm açıklamaları elendi sayan son genellemeyi çıkar.",
+    "sourceId": "P-H01",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "E14": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Konuşma sıklığı ile aramayı başlatma farklı şeylerdir. Rehber/ekran kullanmaması numarayı gelen çağrıda bilmesini gerektirmez. Diğer torunları aradığı için numaralarını öğrenmiş,hep arayan Emre'ninkini öğrenmemiş olabilir.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [
+      "Emre hep yanındayken başka bir cihazdan ninesini arayarak bağlantı başlatıyorsa yine numara ezberi gerekmeyebilir; daha sade açıklama doğrudan Emre'nin araması."
+    ],
+    "questionEdit": "",
+    "answerEdit": "'İnsan tuşladığı numarayı ezberler' evrenselini 'Diğerlerini sıkça kendisi aradığı için öğrenmiş olabilir' şeklinde yumuşat.",
+    "sourceId": "P-E14",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "P07": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "kesin-mantik",
+    "summary": "Yemek tavuk olsaydı yalnız bir menü bulunduğundan Defne bilirdi; demek ki tavuk değil. Necmi ezogelin duymuşsa iki seçeneğinden tavuğu eleyip kuru fasulyeyi bulur. Mercimek veya yayla duymuşsa köfte/kuru fasulye ikilisi hâlâ kalır ve bilemezdi.",
+    "counterexample": "",
+    "hiddenAssumptions": [],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-P07",
+    "selectedId": "G6-034",
+    "revision": true,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "E03": {
+    "decision": "duzelt",
+    "label": "Düzeltme gerekli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Hem şafak öncesi hem gün batımı sonrası başarısızlık,akşam yorgunluğu yerine ışığa bağlı görsel desteği işaret eder. CDC ve NIDCD,işitme güçlüğünde yüz/dudak hareketlerinin konuşmayı anlamaya yardım ettiğini doğrular. Referansın başındaki dudak okuma fikri geçerli olasılık;sonundaki 'sorun kulakta olsaydı ışık hiçbir şey değiştirmezdi' cümlesi ise tam tersine,işitme kaybının görsel telafisini dışlayarak kendi açıklamasıyla çelişiyor.",
+    "counterexample": "İşitme kaybı olan biri kalan işitmesini dudak okuma ile tamamlar;bu yüzden kulakta sorun varken de ışık anlamayı belirgin değiştirebilir.",
+    "hiddenAssumptions": [
+      "Konuşmacıların yüzleri aydınlıkta görülebiliyor;Hatice'nin kalan işitmesi görsel ipuçlarıyla birleşiyor olabilir."
+    ],
+    "alternatives": [],
+    "questionEdit": "Son soruyu 'Bu ışığa bağlı fark,işitmesinde sorun olmadığı anlamına gelir mi;nasıl açıklanabilir?' diye açık olasılık çerçevesine al.",
+    "answerEdit": "'Yıllardır' ve soruda olmayan gözlük olayını çıkar. Son cümleyi 'Işık kulağı düzeltmez;konuşmayı anlamasına yardım eden görsel desteği geri getirir' olarak değiştir.",
+    "sourceId": "P-E03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  },
+  "A03": {
+    "decision": "kabul",
+    "label": "Metin geçerli",
+    "solutionType": "mekanizmali-olasi",
+    "summary": "Ocak ayı karı destekler. Hikmet mevcut araçları hizalayarak düz park edebilir fakat hepsi çizgilere göre kayık olabilir. Araca ve yıllardır yerindeki çizgilere dokunulmadan karın erimesi salı günü iki yeri işgal ettiğini açığa çıkarır.",
+    "counterexample": "",
+    "hiddenAssumptions": [
+      "Kar yağdığı açıkça söylenmiyor.",
+      "Komşuyla dönüş kendi aracını kullanmadığını açıklar; neden komşuyla döndüğü ayrıca verilmemiş."
+    ],
+    "alternatives": [],
+    "questionEdit": "",
+    "answerEdit": "",
+    "sourceId": "P-A03",
+    "selectedId": null,
+    "revision": false,
+    "confidence": "yuksek",
+    "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+  }
+}

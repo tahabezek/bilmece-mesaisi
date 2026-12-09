@@ -1,0 +1,37 @@
+[
+  {
+    "id": "H01",
+    "title": "Bora'nın görmediği anahtarlar",
+    "question": "Ada, Bora ve Cem'in ayırt edilebilir birer anahtarı, kapakları aynı görünen X, Y, Z kutularına karışık konuyor; her kutuda tek anahtar var. Üçü de bütün anahtarları tanıyor, fakat başlangıçta kimse dağılımı bilmiyor. Anahtarlar yerlerinden oynatılmayacak. Ada yalnız X'i açıp içine, kimseye göstermeden bakıyor: 'Benimki burada değil. Diğer iki kutudan hangisinde olduğunu da henüz bilmiyorum' diyor. Bora bu sözleri duyduktan sonra yalnız Y'ye, yine gizlice bakıyor: 'Benimki de baktığım kutuda değil. Ama şimdi üçünün de yerini kesin biliyorum' diyor. İkisi de doğru söylüyor ve yalnız anlatılanları biliyor. Bora Y'de hangi anahtarı görmüş olmalı; Ada'nın anahtarı nerede?"
+  },
+  {
+    "id": "H02",
+    "title": "Kesedeki sayı",
+    "question": "Bir sergide sanatçının imzalı mavi cam bilyesi, sıradan süs bilyeleriyle dışarıdan aynı görünüyor; ayırt etmek için küçük imzasına yakından bakmak gerekiyor. Bir ziyaretçi gösteri için bir kese sıradan mavi bilye getiriyor. Girişte hepsi sayılıyor. Kamera, adamın daha sonra kendi kesesinden bir bilye alıp kapalı avucunda tuttuğunu gösteriyor. Gösteri sırasında kese devriliyor, sergi sehpası da sarsılıyor; bilyeler halının üstünde birbirine karışıyor. Görevli etrafı topluyor: bir bilyeyi sergi yerine, kalanlarını ziyaretçinin kesesine koyuyor. Ardından kesedekileri yeniden sayıyor: girişteki sayı tam. Ziyaretçinin avucu artık boş; sergi bilyesine eli hiç değmemiş. Adam ayrıldıktan sonra sergi yerine konan bilyenin imzasız olduğu anlaşılıyor. Başka bilye eklenip atılmadıysa bu nasıl olmuş olabilir? Avucundaki bilye neden yalnız gösterinin bir parçası olmayabilir?"
+  },
+  {
+    "id": "S01",
+    "title": "Gösteriden sonra kalan parça",
+    "question": "Bir okul, sahneye sabitlenmiş üç ışıklı dekoru teslim alacak. Her dekor, dışarıdan takılıp çıkarılan kendi güç kutusuyla çalışıyor; okul üçünün de güç kutusunun gerçekten çalıştığını görmek istiyor. Satıcı kutuları istediği sırayla dekorlara takıp gösteri yapabiliyor. Dekorlar ayrı odalarda olduğu için hepsini aynı anda izlemek mümkün değil; satıcının dekorlar arasında parça taşımasına da engel olunmuyor. Müdür gösteri sırasında kullanılan güç kutusunu kendisi çıkarıp incelemek ve küçük teslim çantasında tutmak hakkına sahip. Ek bir ölçüm aracı olmadan, satıcının tek sağlam kutuyu odalar arasında dolaştırıp üç ayrı kutu çalışmış gibi göstermesini nasıl engeller? Sonunda gerçekten kullanılan üç kutuyu da teslim almak istiyor."
+  },
+  {
+    "id": "S02",
+    "title": "Tek basışlık mühür",
+    "question": "Bir tasarımcı altı ayrı kâğıttaki çizimleri matbaaya gönderecek. Taşıyıcı yolda herhangi bir sayfayı, aynı boydaki onaysız bir sürümle değiştirebilir. Tasarımcının mavi mührünü taklit edemiyor; sayfalardan mühürlü bir parçayı kesip başka yere taşıması da mümkün değil. Tasarımcı mührü yalnız bir kez basabilecek, fakat kâğıtları basmadan önce masada istediği gibi düzenleyebilir. Zarf, ip, zımba veya başka bir bağlama malzemesi yok. Matbaa, her sayfanın ön yüzünü ve mühür izini kontrol edebiliyor. Tek basışla yapılacak nasıl bir düzen, sonradan değiştirilen herhangi bir sayfayı izsiz bırakmaz?"
+  },
+  {
+    "id": "Y01",
+    "title": "Perde arkasındaki iki liste",
+    "question": "Bir tiyatro sahnesinde soldan sağa 1, 2, 3, 4 diye işaretlenmiş dört yerde sırasıyla tahta kuş, kâğıt gül, bakır kupa ve maske duruyor. Perde kapanınca iki görevli şu işleri yapıyor:\n\nAylin önce 1 ile 2 numaralı yerlerdeki eşyaları, sonra 2 ile 3’tekileri, en son 3 ile 4’tekileri değiştirecek.\n\nBora ise önce kuşla gülün, sonra gülle kupanın, en son kupayla maskenin yerini değiştirecek; bu eşyaları o anda nerede bulursa bulsun.\n\nİkisi de kendi listesinin sırasını koruyor, ama birinin iki hareketi arasına ötekinin hareketleri girebiliyor. Aynı anda hareket yapılmıyor ve altı değişimin hepsi tam bir kez tamamlanıyor. Sahne amiri hareketlerin hangi sırayla iç içe geçtiğini kaybetmiş. Perde açılınca ne göreceğimizi yine de kesin söyleyebilir miyiz?"
+  },
+  {
+    "id": "Y02",
+    "title": "Bilmeyen iki yarışmacı",
+    "question": "Bir sahne oyununda kırmızı, beyaz ve mavi üç kapalı kutudan yalnız birinde madalya var. Derya ile Emre aynı takımda. Oyun başlamadan plan yapabilirler. Sonra Derya yalnız kırmızı kutunun, Emre yalnız mavi kutunun içine gizlice bakıyor; gördüklerini birbirlerine söylemeleri veya işaretle anlatmaları yasak. Bundan sonra yalnız şu iki hamle yapılacak: Önce Derya kırmızı ile beyaz kutudan birini oyundan çıkaracak. Ardından Emre kalan iki kutudan birini çıkaracak. Çıkarılan kutular açılmayacak; Emre yalnız hangi renk kutunun kaldığını görebilecek. En son kalan kutuda madalya varsa takım kazanacak. Birbirlerinin gördüğünü öğrenmeden ve beyaz kutuyu hiç açmadan kazanmayı garanti eden bir planları var mı?"
+  },
+  {
+    "id": "R01",
+    "title": "Korsan metnin susturduğu üç isim",
+    "question": "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.\n\nKitabı ya tek bir editör ya da birlikte hareket eden iki editör sızdırıyor. Korsan metni hazırlarken her işaretli noktada ellerindeki nüshalardan birindeki metni aynen seçmeleri gerekiyor; üçüncü bir seçenek uyduramıyorlar. Romancı bütün işaretleri ve hangi nüshaya ne yazdığını biliyor; elindeki tek kanıt korsan metin.\n\n“Yeterince işaret koyarsam, korsan metin nasıl birleştirilmiş olursa olsun, sızdıranlardan en az birinin adını masum birini suçlama riski olmadan kesin söyleyebilirim,” diyor.\n\nBunu garanti eden bir nüsha düzeni kurulabilir mi?"
+  }
+]

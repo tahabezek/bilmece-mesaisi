@@ -3,7 +3,8 @@
 // okur. Nine her mektubu öper, zarfını yastığının altında saklar. Mart'ta aynı kışladan yine bir zarf gelir; nine zarfı eline
 // alır almaz ağlar. Gül okur: "Anneciğim, merak etme, çok iyiyim, ellerinden öperim." Nine yine de haklıydı.
 // Çerçeve: bugünkü Defne, ofiste Hikmet Bey'e babaannesinin kurdeleli zarf destesini anlatır; olay geri dönüşte oynanır
-// (anlatıcı balonu kuyruksuz, geçmişte kimsenin ağzı anlatıcıyla oynamaz).
+// (anlatıcı balonu kuyruksuz, geçmişte kimsenin ağzı anlatıcıyla oynamaz). Mektubu da anlatıcı aktarır ("Gül okudu: …"):
+// Gül çocuk, seslendirilmez (YAYIN_KURALLARI §4); ekranda okur, ağzı kapalı.
 // GÖSTERME: hiçbir zarfın ön yüzü (adres, yazı) hiçbir karede görünmez: zarflar hep arka yüzü (kapak) izleyiciye dönük çizilir;
 // hepsi aynı renk, aynı ölçü, pulsuz ve damgasız. Yeni zarf ile eski zarflar aynı planda yan yana yok (yastık insertinde yalnız
 // eski zarf, Mart planlarında yastık kalkmaz). Mektup kâğıdı da arka yüzüyle görünür.
@@ -336,7 +337,7 @@ export function build(ep, tl) {
     a3: T('a3'), oper: T('a3:3'), zarfini: T('a3:4'), yastik: T('a3:5'), a3s: T('a3>'),
     a4: T('a4'), zarf4: T('a4:6'), a4s: T('a4>'),
     a5: T('a5'), zarfi5: T('a5:1'), aglama: T('a5:5'), a5s: T('a5>'),
-    g1: T('g1'), iyiyim: T('g1:4'), g1s: T('g1>'),
+    g1: T('g1'), iyiyim: T('g1:6'), g1s: T('g1>'),   // g1 anlatıcının (Defne): "Gül okudu: …"
     z1: T('z1'), iyi: T('z1:2'), z1s: T('z1>'),
     d2: T('d2'), hakli: T('d2:1'), d2s: T('d2>'),
     h1: T('h1'), nasil: T('h1:7'), h1s: T('h1>'),
@@ -380,7 +381,7 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom/.test(w)) console.error('sahne uyarısı: ' + w);
-  const KIM = { g1: GU, z1: NI };
+  const KIM = { z1: NI };   // g1 anlatıcıda kalır (6 Ara: çocuk seslendirilmez; Gül okur görünür, ağzı kapalı)
   const kim = l => KIM[l.id] ? { ...l, who: KIM[l.id] } : l;
   const tlS = { ...tl, lines: tl.lines.map(kim) };
   return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tlS };

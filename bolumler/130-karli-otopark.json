@@ -1,0 +1,170 @@
+{
+ "id": "130-karli-otopark",
+ "num": 130,
+ "sira": 102,
+ "bpm": 120,
+ "slug": "karli-otopark",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#otopark",
+  "#bulmaca"
+ ],
+ "card": [
+  "Dün düz park etti, bugün yamuk.",
+  "Arabaya kimse dokunmadı. Nasıl?"
+ ],
+ "caption": "Zeka sorusu: Ocak ayı. Pazartesi sabah Hikmet Bey arabasını iş yerinin otoparkına, öbür arabaların hizasına dümdüz park etti. Akşam komşusunun arabasıyla eve döndü; kendi arabası otoparkta kaldı. Salı öğlen otoparka geldiğinde herkes gülüyordu: arabası iki park yerinin ortasında, çizgiye yamuk basıyordu. Arabaya kimse dokunmamıştı. Çizgiler yıllardır aynı yerde duruyor, kimse boya yapmadı.\n\nNe olmuştu?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "rate": "+0%",
+    "text": "Arabamı dün sabah dümdüz bırakmıştım!"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.75,
+    "rate": "+0%",
+    "text": "Ocak ayıydı. Öbür arabaların hizasına park ettim."
+   },
+   {
+    "id": "h2b",
+    "who": "hikmet",
+    "gap": 0.75,
+    "rate": "+0%",
+    "text": "Akşam eve komşumun arabasıyla döndüm. Benimki otoparkta kaldı."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.75,
+    "rate": "+0%",
+    "text": "Bugün öğlen geldim, herkes gülüyor."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Biri itmiş herhalde!"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Ya da çekici kaydırmış."
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "+0%",
+    "text": "Arabaya kimse dokunmadı!"
+   },
+   {
+    "id": "h4b",
+    "who": "hikmet",
+    "gap": 0.35,
+    "rate": "+0%",
+    "text": "Çizgiler de yıllardır aynı yerde, kimse boya yapmadı."
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.5,
+    "rate": "+0%",
+    "text": "Sizce burada ne olmuştu?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! O sabah otopark karla kaplıymış."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Çizgiler görünmeyince herkes yan yana dizilmiş."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kışın bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h5>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "h2-0.75"
+  ],
+  [
+   "zip",
+   [
+    "h2:4+0.3",
+    "h2:4+0.55"
+   ]
+  ],
+  [
+   "swish",
+   "h2b-0.75"
+  ],
+  [
+   "swish",
+   "h3-0.75"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "kar",
+  "karlı",
+  "karla",
+  "beyaz örtü",
+  "çizgiler görünmüyordu",
+  "çizgiler görünmeyince",
+  "çizgileri görmedi",
+  "kürek",
+  "temizlendi",
+  "eridi",
+  "erimiş",
+  "kaplıydı",
+  "kaplıymış",
+  "yan yana dizil"
+ ],
+ "cevapsiz": {
+  "kesim": 36.289,
+  "kart": 44.478,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "db131a1a",
+  "tarih": "2026-12-06",
+  "not": "Koordinatör göz denetimi 6 Ara: kar hiçbir karede yok, pazartesi zemin görünmüyor, salı çizgiler net; ikinci göz 5–9, düzeltmeler temas kâğıdında kontrol edildi."
+ }
+}

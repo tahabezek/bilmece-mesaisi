@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-06",
+  "author": "Yapı kolu",
+  "scope": "C03 ve C04 için sınırlı sonlu durum doğrulaması; bilmece kalitesi veya dünya çapında yenilik testi değildir.",
+  "C03": {
+    "shopCount": 4,
+    "checkedCases": 32,
+    "failures": 0,
+    "assumptions": [
+      "Her dükkânın katılması gerekli",
+      "Sundurmanın kişisel yararı kişisel katkıdan değerli",
+      "Başarısızlık ek ödemesi yalnız katılanlara ve garantili",
+      "Bağımsız tek kişinin tercihi karşılaştırılıyor; yan anlaşma/ek masraf yok"
+    ],
+    "cases": [
+      {
+        "actor": 1,
+        "othersJoin": [
+          false,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          true,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          false,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          true,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          false,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          true,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          false,
+          true,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 1,
+        "othersJoin": [
+          true,
+          true,
+          true
+        ],
+        "ifJoin": "Sundurma yapılır; kişisel yarar katkıdan büyük: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          false,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          true,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          false,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          true,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          false,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          true,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          false,
+          true,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 2,
+        "othersJoin": [
+          true,
+          true,
+          true
+        ],
+        "ifJoin": "Sundurma yapılır; kişisel yarar katkıdan büyük: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          false,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          true,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          false,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          true,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          false,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          true,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          false,
+          true,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 3,
+        "othersJoin": [
+          true,
+          true,
+          true
+        ],
+        "ifJoin": "Sundurma yapılır; kişisel yarar katkıdan büyük: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          false,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          true,
+          false,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          false,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          true,
+          true,
+          false
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          false,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          true,
+          false,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          false,
+          true,
+          true
+        ],
+        "ifJoin": "Proje başarısız; katkı geri, küçük ek ödeme: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      },
+      {
+        "actor": 4,
+        "othersJoin": [
+          true,
+          true,
+          true
+        ],
+        "ifJoin": "Sundurma yapılır; kişisel yarar katkıdan büyük: pozitif net yarar",
+        "ifDecline": "Herkesin imzası gerekli olduğu için proje yapılmaz; ek ödeme katılmayana yok: sıfır",
+        "strictlyBetterToJoin": true
+      }
+    ]
+  },
+  "C04": {
+    "children": 10,
+    "initialArtistSheets": 1,
+    "officialSheetsIssuedToChildren": 10,
+    "submittedPaintings": 10,
+    "finalBlankArtistSheet": 10,
+    "allSubmittedSheetsStamped": true,
+    "noChildSubmitsTheirAssignedSheet": true,
+    "trace": [
+      {
+        "child": 1,
+        "assignedSheet": 1,
+        "submittedSheet": 0,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 2,
+        "assignedSheet": 2,
+        "submittedSheet": 1,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 3,
+        "assignedSheet": 3,
+        "submittedSheet": 2,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 4,
+        "assignedSheet": 4,
+        "submittedSheet": 3,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 5,
+        "assignedSheet": 5,
+        "submittedSheet": 4,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 6,
+        "assignedSheet": 6,
+        "submittedSheet": 5,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 7,
+        "assignedSheet": 7,
+        "submittedSheet": 6,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 8,
+        "assignedSheet": 8,
+        "submittedSheet": 7,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 9,
+        "assignedSheet": 9,
+        "submittedSheet": 8,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      },
+      {
+        "child": 10,
+        "assignedSheet": 10,
+        "submittedSheet": 9,
+        "submittedIsGenuinelyStamped": true,
+        "submittedIsPainted": true,
+        "submittedIsAssignedSheet": false
+      }
+    ],
+    "limitation": "On adım zincirin mümkün örneği; arama veya tekil kâğıt kaydı eklenirse yöntemin çalışacağı iddia edilmiyor."
+  }
+}

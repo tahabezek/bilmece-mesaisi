@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D01",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "summary": "Mekanizma geçerli: rakibin ilk keşfi doğruyken, daha sonra değişen nesneye o eski teşhisi taşıması aldatmayı sağlayabilir. H03'ün kusurlu mesajla hedef elemesinden somut olarak farklı. Tarihsel çekirdek kaynak pasajlarında bulunuyor; mevcut kısa soru ise yeni birlik ve gerçekten durdurma cümleleriyle değişimin ne olacağını fazla daraltıyor.",
+    "objections": [
+      "Yeni birliklerin sevki ile 'gerçekten durdurabilmek' hedefi yan yana verilince, gerçek topların getirileceği neredeyse hazır oluyor. Geriye yalnız düşmanın önceki kanaatini sürdürmesi kalıyor. Bu metne 4/5 zorluk yüksek; 3 daha yerinde.",
+      "Namluların eğilmesi ile cevapta 'aynı siluetleri' korumak arasında küçük bir görsel pürüz var. Gerçek düz namlularla değiştirme yakın gözetimde biçim farkı doğurur. Bu mantıksal imkânsızlık değil ama yanıtın aynılık iddiası gereksiz.",
+      "Soruda komutan, sahtelik zaten keşfedildikten sonra onarımı yasaklıyor. Cevabın 'önce düşmana keşif yaptırıyor/öğrenmesini sağlıyor' dili, başlangıçtan beri yaptığı kesin bir planı sonradan öncül yerine koyuyor. Mevcut keşfi sonradan kullanması da yeterli ve daha dikkatli açıklama.",
+      "Gerçek toplar getirmenin kendisi düşmanın aldanacağını garantilemez. Soru olasılık istediği için yeniden keşif, namlu duruşu veya sevkiyatın fark edilmesi gibi alternatif ihtimaller tek başına bilmeceyi çürütmez.",
+      "Tarihsel Munassib hamlesi daha geniş bir şaşırtma/yanıltma planının parçasıydı. Sınırda yaklaşan düşmanı durdurma anlatısı birebir tarihsel olaymış gibi sunulmamalı. Güncel sourceNote bunu dürüstçe ayırıyor."
+    ],
+    "proposedFix": "Namluların eğilmesi ayrıntısını çıkarıp yalnız örtülerin bakımsızlığından maketlerin açığa çıkmasını kullanın. Son bölümü şu biçimde kısaltmayı deneyin: 'Komutan onarımı yasaklıyor; ardından aynı mevzilere gece gizli bir sevkiyat yaptırıyor. Düşmanın maketleri tanımış olması bu sevkiyatı nasıl daha az dikkat çekici kılabilir?' Bu hâl sevkiyatın içeriğini adlandırmadan gerçek toplara kapıyı açık tutar; hedefin bizzat savunma başarısı olduğunu söylemez. Cevapta 'ilk doğru keşfi kendi planında kullanıyor' deyin ve 'aynı siluetler' yerine 'uzaktan aynı mevzilerde duran benzer toplar' kullanın.",
+    "score": 3,
+    "duplicateNote": "H03'te kötü mesajın asıl işlevi kuşkucu alıcıları uzaklaştırıp belirli kurbanları seçmektir; D01'de alıcı elemesi yok, doğru teşhis eden gözlemcinin kanaati nesne değişince eskir. H14'ün eski durumun geri kurulması ve B07'nin kontrol–tahsis arasındaki eskime temasıyla akraba; burada ayrı somut strateji rakibe sahte nesneyi tanıtıp onun yerine gerçeğini yerleştirmektir. Mevcut panellerde bu iki aşamalı somut hamleyle eş bulunmadı.",
+    "needsVisual": false,
+    "sourceCheck": "Weaving the Tangled Web kitabının govinfo indeksindeki ilgili pasaj bağımsız aramayla görüldü: örtülerin bozulmasına izin verme, maket teşhisini kolaylaştırma ve sonra maketleri gerçek toplarla değiştirme açık. Ayrıca ABD Air University Press Harmon Memorial Lectures kitabındaki Operation Bertram haritasının 'Detectably fake guns, then real ones' etiketi bağımsız resmî kaynak desteği sağlıyor. Bunlar tarihsel kaynak yazarlarının anlatılarıdır; çağdaş 1942 harekât emri bu denetimde görülmedi. PDF'nin tamamının okunduğu iddia edilmiyor.",
+    "checkedSourceUrls": [
+      "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo115577/pdf/GOVPUB-D110-PURL-gpo115577.pdf#page=71",
+      "https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_00165_GROTELUESCHEN_THE_HARMON_MEMORIAL_LECTURES_IN_MILITARY_HISTORY_1988_2017.pdf#page=477"
+    ],
+    "reviewType": "Çözümü açık bağımsız çapraz inceleme; kör veya insan çözüm testi değildir."
+  }
+]

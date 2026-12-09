@@ -55,41 +55,32 @@
    },
    {
     "id": "a1",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.45,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "Dede, peki dedenin eli hiç mürekkebe neden bulanmıyordu?",
-    "not": "Ada (torun, 9 yaşında; 117/119'daki kart): sahnede who = b122_ada; ses Emel +28 Hz, +2% (son işlem yok)",
-    "tts": "Dede, peki dedenin eli hiç mürekkebe neden bulanmıyordu?"
+    "text": "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı?",
+    "not": "Hikmet dede torununa (ve izleyiciye) sorar; Ada görünür, ağzı kapalı, düşünür (6 Ara: çocuk seslendirilmez)"
    },
    {
     "id": "d3",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 10.3,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "Buldum! Senin deden sağdan sola yazıyordu.",
-    "not": "Ada (arşiv, kesilir)"
+    "text": "Buldum! Dedem sağdan sola yazıyordu.",
+    "not": "Hikmet (arşiv, kesilir)"
    },
    {
     "id": "d4",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.35,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "Sol eli boş kâğıda doğru gidiyor, ıslak satıra hiç değmiyordu.",
-    "tts": "Sol eli boş kağıda doğru gidiyor, ıslak satıra hiç değmiyordu.",
-    "not": "arşiv"
+    "text": "Sol eli boş kâğıda doğru gidiyor, ıslak satırın üstünden hiç geçmiyordu.",
+    "not": "Hikmet (arşiv)",
+    "tts": "Sol eli boş kağıda doğru gidiyor, ıslak satırın üstünden hiç geçmiyordu."
    },
    {
     "id": "d6",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.7,
-    "rate": "+2%",
-    "pitch": "+28Hz",
     "text": "Bunu solak bir arkadaşına gönder.",
-    "not": "arşiv"
+    "not": "Hikmet (arşiv)"
    }
   ]
  },
@@ -124,14 +115,14 @@
   "KURUTMA"
  ],
  "cevapsiz": {
-  "kesim": 35.43,
-  "kart": 45.148,
+  "kesim": 35.74,
+  "kart": 46.548,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "608216da",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: ajan içi bağımsız göz (sızıntı yok) + koordinatör temas kâğıdı; yazı/yön hiçbir karede yok"
+  "sha": "ae37f5cb",
+  "tarih": "2026-12-06",
+  "not": "6 Ara: çocuk sesi kaldırıldı (Ada'nın sözü Hikmet'e geçti); koordinatör şeridi gözle kontrol etti"
  }
 }

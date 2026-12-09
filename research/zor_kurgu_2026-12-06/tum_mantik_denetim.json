@@ -1,0 +1,121 @@
+[
+  {
+    "id": "H01",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Tek dağılım doğru: X=Bora, Y=Cem, Z=Ada. Altı permütasyonu bağımsız denetledim. Ada'nın X'te kendi anahtarını görmediği açıklandıktan sonra dört dünya kalır. Bora Y'de Ada'yı görürse iki dünya, Cem'i görürse tek dünya kalır. Y'de Bora seçeneği kendi sözüyle dışlanır. Böylece açıklama doğrudan verilen ipuçlarından çıkar; başka özel bilgi gerekmiyor. Aha, gözlemi bilgi iddiasından geri çıkarmakta; fakat üç anahtarda ayrım çok kısa olduğu için zor düzeyinde puanlamadım.",
+    "objections": [
+      "Ada'nın 'Diğer iki kutudan hangisinde olduğunu da henüz bilmiyorum' sözü mevcut koşullarda ek eleme sağlamıyor: X'te kendisininki olmayan hangi anahtarı görürse görsün kendi anahtarı zaten iki kutu arasında kalır. Bu söz, çok katmanlı bilgi konuşması izlenimi yaratıyor ama fiilen gereksiz.",
+      "Bora'nın 'benimki de burada değil' ve 'üçünün yerini biliyorum' sözleri iki gözlem seçeneğini hemen bire indiriyor. Doğru ve temiz bir orta zorluk sorusu; uzun konuşma veya kutu adları tek başına zorluğu artırmıyor."
+    ],
+    "proposedFix": "Kısa sürümde Ada yalnız 'Benimki X'te değil' desin. Zor havuzunda tutulacaksa gerçek bir ek bilgi katmanı kurulmalı ve yeniden bütün dünyalar denetlenmeli; sırf metni uzatmak yeterli değil.",
+    "duplicateNote": "P07 Esnaf lokantası, D4-12 Saklanan doğum günü ve D4-13 Bilmiyorum diyerek çözmek ile bilgi açıklamasından olasılık eleme ailesi ortak. Burada sabit anahtar permütasyonuna iki ayrı özel bakış var; aynı veri tablosunun veya aynı konuşma planının isim değiştirilmiş tekrarı saptanmadı. Aile ortaklığı yüzünden mutlak özgünlük iddiası da kurulamaz.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "H02",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Verilen açıklama mümkün: başta ayrılan sıradan bilye görevliye eser diye sunulur, gerçek eser kalanlarla keseye girer; ziyaretçinin esere dokunması gerekmez. N sıradan ve bir imzalı bilyeden sonunda teşhirde bir sıradan, kesede N bilye kalması sayımla çelişmez. Ancak soru mümkün açıklama istediği için geçerli olmakla birlikte, avuç ayrıntısını zorunlu kılan güçlü bir çıkarım üretmiyor. Sayı ile kimlik ayrımı tek hamleyle görünür; zor aday olarak elenmesini öneriyorum.",
+    "objections": [
+      "Önceden avuca ayırma, gerçek bilyeye sayısal olarak 'yer açmak' için gerekli değildir. Adam avucundaki sıradan bilyeyi karışanlara bıraksa, görevli yerden başka bir sıradanı teşhire koysa ve kalan N bilyeyi keseye doldursa da tüm gözlemler sağlanır. Hatta avuç ayrıntısı olmasa da N+1 bilyeyi bir teşhir ve N keseye ayırınca eski kese sayısı zaten korunur.",
+      "Son teşhir bilyesinin imzasız olduğu ve hiçbir bilyenin kaybolmadığı kabul edilince gerçek eserin kesede olması sayımın korunmasından doğrudan çıkar. Kamera ayrıntısı planın tek yolunu kanıtlamaz.",
+      "Görevlinin sunulan bilyeyi imzasına bakmadan kabul etmesi mümkün bir davranıştır; garantili bir hırsızlık planı değildir. Soru 'olabilir' dediği sürece bu durum mantık hatası sayılmaz."
+    ],
+    "proposedFix": "Kısa orta zorluk sorusu olarak kullanılacaksa 'ayırmak tam da buna yer açar' zorunluluk izlenimi kaldırılıp 'önceden ayırdığı sıradanı eser gibi sunmuş olabilir' denmeli. Zor havuzu için küçük bir sözcük düzeltmesi yeterli değil; avuçtaki bilyeyi gerçekten ayırt edici kılan yeni olay koşulları gerekir.",
+    "duplicateNote": "Önceki havuzdaki nesne kimliği/sayı denetimi ve kontrol edilen nesne-son kullanılan nesne ayrımıyla genel akrabalık var. Aynı sergi bilyesi, önceden avuca ayırma ve görevlinin geri yerleştirmesi zincirinin birebir tekrarı saptanmadı. Ret gerekçesi tekrar değil, zayıf ayırt edicilik ve düşük zorluk.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "S01",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Plan doğru: çalışan güç kutusu her gösteriden hemen sonra müdürün kesintisiz denetimine geçtiğinde sonraki gösteride kullanılamaz. Üç gösteri tamamlanırsa elde üç farklı, gösteride çalışmış kutu bulunur. Parçaların dışarıdan ayırt edilebilmesi, etiket veya ek ölçüm gerekmiyor. Buna karşılık sorunun müdüre kullanılan kutuyu çıkarıp çantasında tutma hakkını açıkça vermesi cevabı neredeyse doğrudan söylüyor; aha sınırlı.",
+    "objections": [
+      "Gösterilen nesneyi alıkoymak dışında yeni bir ilişki kurulması gerekmiyor; izin verilen eylem ile çözüm neredeyse aynı cümle.",
+      "Gösteri kutunun o anda çalıştığını kanıtlar. Uzun dönem sağlamlık, daha sonra arızalanmama veya farklı dekorlara uyumluluk gibi daha geniş garantiler çıkarılamaz; mevcut sorunun dar teslim hedefi bunları zaten istemiyor."
+    ],
+    "proposedFix": "Pratik bir kısa kontrol sorusu olarak saklanabilir. Zor aday için mevcut cümleleri ağırlaştırmak yerine, doğrudan kutuyu elde tutma hakkından daha dolaylı bir kaynak kısıtı gerektiren yeni model kurulmalı.",
+    "duplicateNote": "O6-T06 Üç odanın üç fotoğrafı ile ayrı zamanlarda tek kaynağın dolaştırılabilmesi fikri oldukça yakın. Orada zamanları farklı gözlemler toplam kapasiteyi kanıtlamıyor; burada çalışan parçayı alıkoyarak dolaşım engelleniyor. Aynı somut planın tekrarı değil, yakın mekanizmanın kolay karşı önlemi.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "S02",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": false,
+    "score": 2,
+    "summary": "Açık şeritler üzerinde tek baskıyı altı sayfaya dağıtma fikri koşullu olarak çalışır: her özgün ön yüzde kalıcı bir iz bulunursa, mühürsüz bir sürümle değiştirme görülebilir. Ancak sunulan cevap, soruda verilmeyen kesintisiz mühür kenarını ve basamakların farklı yüksekliklerine tek basışta temas edebilmeyi kullanıyor. Dolayısıyla mevcut koşullardan fiziksel garanti henüz çıkmıyor. Doğru fiziksel model tanımlandıktan sonra aha, son taşıma düzeninden farklı geçici mühürleme düzeninde; zorluğu yine orta-alt düzeyde.",
+    "objections": [
+      "Soru yalnız 'mavi mühür' diyor; cevapta kullanılan kesintisiz kenar, yeterli büyüklükte iz veya altı açık şeride denk gelecek baskı deseni verilmemiş. Her mühür böyle bir çerçeve taşımaz.",
+      "Kaydırılmış üst üste altı kâğıdın görünen yüzleri aynı düzlemde değildir. Esnek bir lastik kaşeyle çoğunlukla yapılabilir; ideal sert düz yüzeyli bir mühür için üst basamak diğerlerine teması engelleyebilir. Mührün yalnız şekli değil temas uyumu da örtük kabul.",
+      "İz parçalarının yeniden bir araya gelmesi, her sayfanın daha önce doğru içerikle onaylandığını kendiliğinden kanıtlamaz. Mevcut dar tehdit yalnız tüm sayfayı mühürsüz onaysız sürümle değiştirme; aynı kâğıttaki çizimi değiştirme veya eski mühürlü başka sayfa kullanma için geniş güvenlik garantisi verilmemeli.",
+      "Bir resim, sayfaların nasıl açık bırakıldığını gösterebilir; fakat belirtilmemiş mühür özelliğini mantıksal koşul yerine geçiremez."
+    ],
+    "proposedFix": "Soruya 'Mühür, altı kâğıdın dar açık şeritlerini kesecek büyüklükte kesintisiz bir çerçeve basan yumuşak lastik bir kaşedir; ince kâğıtların basamaklarına tek basışta temas edebilir' koşulu eklenmeli. Cevapta her şeridin çerçeveden pay aldığı basit çizim gösterilmeli ve iddia yalnız yeni mühürsüz sayfa ikamesini yakalamakla sınırlandırılmalı.",
+    "duplicateNote": "D6-A06 Zarfın geçirdiği kaza ortak baskının iki taşıyıcıda devam etmesini geçmiş işlem sırasına kanıt yapıyordu; D5-H09 doğal kırık yüzeyiyle kayıt eşliyordu; D6-C01 onayı somut sürümden ayırıyordu. Burada ortak baskı önceden koruma amacıyla altı ön yüze dağıtılıyor. Genel fiziksel iz ailesi ortak; bu basamak planının birebir tekrarı saptanmadı.",
+    "needsVisual": true,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "Y01",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Revizyondaki dört eşya ve iki üçlü liste için sonuç doğru. Aylin'in adımları sabit konum permütasyonları, Bora'nınkiler kimlik yeniden etiketlemeleridir. Bir dizilişte önce konumu değiştirip sonra kimliği değiştirmek, önce kimliği sonra konumu değiştirmekle her durumda aynı sonucu verir. Bu nedenle komşu A/B adımları değiştirilerek bütün A'lar sola toplanabilir; kişinin kendi sırası korunur. A'ların ardından düzen gül-kupa-maske-kuş; üç Bora adımı bunu başlangıca döndürür. Ayrıca altı konumdan A'ların üç yerini seçerek oluşan 20 iç içe geçişin tamamını bağımsız kodla yürüttüm: 20'sinin de sonu kuş-gül-kupa-maske. Aha, çok sayıda sırayı tek tek izlemek yerine farklı türde adreslemelerin değişmeliliğini fark etmekte.",
+    "objections": [
+      "Soru/cevap düzeyinde karşıörnek veya eksik koşul saptamadım. İlk okuma sırasında görülen eski üç nesnelik metadata inceleme tamamlanmadan düzeltilmiş; güncel stateModel dört eşya ve 20 iç içe geçişi, verification 20 durumun ortak sonucunu taşıyor. Düzeltmeyi yeniden okuyarak doğruladım.",
+      "Sadece A-sonra-B ve B-sonra-A sonlarını karşılaştırmak 20 sırayı kanıtlamaz. Son cevapta bulunan tek-adımlık değişmelilik gerekçesi korunmalı; çıkarılırsa temel garanti açıklanmamış olur.",
+      "Dört eşya ve altı hareket zihinsel takip yükü getiriyor. Zorluğun değerli kısmı bu yük değil, her yer işleminin her kimlik işlemiyle neden sıra değiştirebildiği."
+    ],
+    "proposedFix": "Yayın metninin mantığında değişiklik gerekmiyor. Eski metadata düzeltmesi uygulanmış. Açıklamada 'biri yerleri, öteki isimleri değiştirir' tek-adım gerekçesi mutlaka kalmalı.",
+    "duplicateNote": "O6-T01 İlk açılan hediye iki tersleme arasındaki blok kesimi ve sonradan gelen kimlik çapasına dayanıyordu. D5-Y14 döner tablanın dairesel sırayı korumasıydı. Bu soruda gizli kesim veya çapa yok; konum ve kimlik eylemlerinin bağımsızlığı ile iki toplam etkinin birbirini geri alması var. Genel permütasyon ailesi ortak, somut çözüm planı ayrı.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "Y02",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": false,
+    "score": 2,
+    "summary": "Plan her üç yerleşimde madalyayı korur; fakat sorunun 'birbirlerinin gördüğünü öğrenmeden' şartını sağlamaz. Garanti isteyen her planda Derya kırmızı doluyken beyazı çıkarmak zorundadır. Kırmızı boşken de beyazın dolu olduğu olasılık bulunduğundan kırmızıyı çıkarmak zorundadır. Böylece ilk hamlesi onun kırmızıda gördüğünü Emre'ye tam olarak açıklar. Emre bu hamleyi kendi mavi gözlemiyle birleştirince üç yerleşimin tamamını ayırır. Bu yalnız önerilen planın kusuru değil; verilen hareket alanı ve görünür renklerle gizli gözlemi koruyan garanti planının imkânsızlığıdır. Gizlilik şartı kaldırılırsa mantık doğru, zorluk düşüktür.",
+    "objections": [
+      "'Gördüklerini ... işaretle anlatmaları yasak' cümlesi izinli elemelerin taşıdığı bilgiyi de kapsıyor diye okunursa çözüm ayrıca bu yasağı ihlal eder. İzinli hareketlerin bilgi taşımasına müsaade edildiği açıkça belirtilmeli.",
+      "Cevaptaki 'ötekinin içeriğini kesin öğrenmesi gerekmez' cümlesi gerçekleşen bilgi durumunu yanlış anlatıyor. Emre beyaz çıkarılmışsa kırmızının dolu olduğunu; kırmızı çıkarılmışsa kırmızının boş olduğunu kesin öğrenir.",
+      "Metin 'Emre yalnız hangi renk kutunun kaldığını görebilecek' diyor; ilk elemeden sonra iki kutu kaldığı için tekil ifade belirsiz. İkinci elemesini yapabilmesi için kalan iki rengin görünür olması açık yazılmalı.",
+      "Mahremiyet hedefi kaldırıldığında çözüm üç satırlık güvenli eleme tablosuna iner; doğru olması zor bilmeceler havuzunda yüksek puanı haklı kılmaz."
+    ],
+    "proposedFix": "En küçük düzeltme: son soruyu 'Beyaz kutuyu hiç açmadan, konuşma ve ek işaret kullanmadan kazanmayı garanti eden bir planları var mı?' yap; kurala 'İzinli kutu eleme hamleleri görülebilir ve bunlardan çıkarım yapılabilir' ekle; Emre'nin ilk hamleden sonra kalan iki kutunun renklerini gördüğünü belirt. Cevaptaki ötekinin gördüğünü öğrenmeme iddiasını çıkar. Mahremiyet korunacaksa cevap 'hayır' olmalı ve zorunlu ilk hamlenin bilgi sızdırdığı kanıtlanmalı.",
+    "duplicateNote": "D5-S15 Dinlenen hatta gizli anlaşma ayrı bir dinleyiciye belirsizlik bırakmayı hedefleyen özel bilgi protokolüydü. Burada dış dinleyici yok, iki güvenli eleme var. Aynı plan değil; fakat mevcut metin S15'in gizlilik dilini taşıyıp mahremiyet garantisini sağlamıyor.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  },
+  {
+    "id": "R01",
+    "reviewer": "Bağımsız çözümü açık mantık denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Revizyonun genel imkânsızlık kanıtı geçerli. Her işaret noktasında ikili alfabeden üç değer vardır; çoğunluk değeri en az iki editörde bulunur. Her iki kişilik grup bu en az iki kişilik kümeyle kesişir, dolayısıyla her çift o noktadaki çoğunluk metnini seçebilir. Noktalar bağımsız seçilebildiği için bütün çoğunluk metni AB, AC ve BC gruplarının her biri tarafından üretilebilir. Bu üç grubun kesişimi boştur: söylenecek A ismi BC dünyasında, B ismi AC dünyasında, C ismi AB dünyasında masumu suçlar. İşaret sayısı ve hangi düzende atandığı bunu değiştirmez. Sekiz olası tek-nokta atamasını da bağımsız taradım; her üç çift çoğunluk değerini içeriyor. Aha, çok işaretle kişiyi ele vermek fikrini herhangi bir düzene karşı ortak çıktı kurarak tersine çevirmekte; tutmaya değer fakat insan testi olmadan en yüksek zor puanı vermiyorum.",
+    "objections": [
+      "Çiftin çoğunluğu üçüncü nüshaya bakmadan nasıl bileceği kanıt açığı değildir. Garanti bütün izinli çıktıları kapsar; aynı çıktı her çift için ayrı olası seçimlerle üretilebiliyorsa kimin bilinçli olarak hangi stratejiyi izlediğinin bilinmemesi kesin suçlamayı kurtarmaz. Son metindeki bu açıklama korunmalı.",
+      "Kanıt her noktada mevcut iki seçenekten serbest seçim yapılabilmesine dayanır. Sızdıranların yalnız bütün bir nüshayı seçebileceği veya noktalar arasında ek bağlayıcı seçim kuralı olduğu farklı modelde aynı sonuç bu gerekçeyle çıkmaz. Mevcut soru nokta bazlı seçimi açıkça veriyor.",
+      "Sonuç hiçbir korsan metinden fail bulunamayacağı değildir. Bazı çıktılar bir editörü kesin ele verebilir; reddedilen iddia, bütün korsan metinler için en az bir tek isim garantisidir. Başlık/açıklama bu ayrımı korumalı."
+    ],
+    "proposedFix": "Mantıksal düzeltme gerekmiyor. Yayın açıklamasında 'her zaman teşhis edilemez' ile 'hiçbir zaman teşhis edilemez' ayrımı ve çoğunluk çıktısının yalnız varlığının yeterli olduğu cümlesi korunsun.",
+    "duplicateNote": "D5-H01 Korsan nüshanın iki izi ile romancı/üç nüsha/karışık korsan metin sahnesi belirgin biçimde yakın. Önceki soru belirli iki işaretin kaynak nüshalarıyla insan failini ayırıyordu. Bu soru münhasır erişimi kabul edip herhangi sayıda ikili işaret için her-çıktı garantisini çoğunlukla çürütüyor; aynı çözüm planının tekrarı değil, aynı sahnede farklı ve daha genel mantık. Yayınlar yan yana gelecekse ortam ve kişiler değiştirilebilir; mekanizma ayrılığı gerçektir.",
+    "needsVisual": false,
+    "reviewType": "Son metnin çözümü açık bağımsız incelemesi; insan testi değil"
+  }
+]

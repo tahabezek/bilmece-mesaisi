@@ -1,0 +1,205 @@
+[
+  {
+    "a": "P-U01",
+    "b": "B-098",
+    "titleA": "Tıpatıp",
+    "titleB": "tipatip",
+    "score": 0.799
+  },
+  {
+    "a": "P-G08",
+    "b": "B-120",
+    "titleA": "Susmayan kuzu",
+    "titleB": "bir-koyun-eksik",
+    "score": 0.742
+  },
+  {
+    "a": "P-V01",
+    "b": "B-124",
+    "titleA": "Bayram kapısı",
+    "titleB": "bayram-kapisi",
+    "score": 0.725
+  },
+  {
+    "a": "P-U06",
+    "b": "B-105",
+    "titleA": "Geç gülen",
+    "titleB": "gec-gulen",
+    "score": 0.723
+  },
+  {
+    "a": "P-U11",
+    "b": "B-110",
+    "titleA": "Beş kapı",
+    "titleB": "bes-kapi",
+    "score": 0.716
+  },
+  {
+    "a": "P-U12",
+    "b": "B-111",
+    "titleA": "Haftada bir gün",
+    "titleB": "haftada-bir-gun",
+    "score": 0.716
+  },
+  {
+    "a": "P-U02",
+    "b": "B-100",
+    "titleA": "Eski yıl",
+    "titleB": "eski-yil",
+    "score": 0.699
+  },
+  {
+    "a": "P-U10",
+    "b": "B-109",
+    "titleA": "Kırık vazo",
+    "titleB": "kirik-vazo",
+    "score": 0.695
+  },
+  {
+    "a": "P-U04",
+    "b": "B-103",
+    "titleA": "Duran saat",
+    "titleB": "duran-saat",
+    "score": 0.687
+  },
+  {
+    "a": "P-U13",
+    "b": "B-112",
+    "titleA": "Sade mi sütlü mü",
+    "titleB": "sade-mi-sutlu-mu",
+    "score": 0.686
+  },
+  {
+    "a": "P-U07",
+    "b": "B-106",
+    "titleA": "Yirmi yıllık yabancı",
+    "titleB": "yirmi-yillik-yabanci",
+    "score": 0.653
+  },
+  {
+    "a": "B-028",
+    "b": "B-128",
+    "titleA": "cita-ve-kargo",
+    "titleB": "cita-ve-kargo-fable",
+    "score": 0.653
+  },
+  {
+    "a": "P-U03",
+    "b": "B-101",
+    "titleA": "Çok şekerli",
+    "titleB": "cok-sekerli",
+    "score": 0.643
+  },
+  {
+    "a": "P-U09",
+    "b": "B-108",
+    "titleA": "Kim âşık",
+    "titleB": "kim-asik",
+    "score": 0.632
+  },
+  {
+    "a": "P-Z02",
+    "b": "B-116",
+    "titleA": "Kahvede yemin",
+    "titleB": "kahvede-yemin",
+    "score": 0.618
+  },
+  {
+    "a": "P-D01",
+    "b": "B-114",
+    "titleA": "Kapı deliği",
+    "titleB": "kapi-deligi",
+    "score": 0.618
+  },
+  {
+    "a": "P-V02",
+    "b": "B-125",
+    "titleA": "Kaybolan şey",
+    "titleB": "kaybolan-sey",
+    "score": 0.614
+  },
+  {
+    "a": "P-M08",
+    "b": "B-118",
+    "titleA": "Akşam pratiği",
+    "titleB": "aksam-pratigi",
+    "score": 0.596
+  },
+  {
+    "a": "P-G01",
+    "b": "B-115",
+    "titleA": "Okuyamayan nine",
+    "titleB": "okuyamayan-nine",
+    "score": 0.557
+  },
+  {
+    "a": "P-U08",
+    "b": "B-107",
+    "titleA": "Vesikalık",
+    "titleB": "vesikalik",
+    "score": 0.551
+  },
+  {
+    "a": "P-N02",
+    "b": "B-119",
+    "titleA": "Yarık değnek",
+    "titleB": "yarik-degnek",
+    "score": 0.521
+  },
+  {
+    "a": "P-L03",
+    "b": "B-121",
+    "titleA": "Kardeş ziyareti",
+    "titleB": "kardes-ziyareti",
+    "score": 0.517
+  },
+  {
+    "a": "B-017",
+    "b": "B-048",
+    "titleA": "kac-balik",
+    "titleB": "bildigini-sanan-balikci",
+    "score": 0.508
+  },
+  {
+    "a": "P-Y02",
+    "b": "B-113",
+    "titleA": "Küs ustalar",
+    "titleB": "kus-ustalar",
+    "score": 0.504
+  },
+  {
+    "a": "P-U05",
+    "b": "B-104",
+    "titleA": "Dilekçe",
+    "titleB": "dilekce",
+    "score": 0.503
+  },
+  {
+    "a": "P-C37",
+    "b": "B-122",
+    "titleA": "Solak kâtip",
+    "titleB": "solak-katip",
+    "score": 0.443
+  },
+  {
+    "a": "B-044",
+    "b": "B-052",
+    "titleA": "serbetli-yuzler",
+    "titleB": "serbetli-yuzler-2",
+    "score": 0.405
+  },
+  {
+    "a": "P-H01",
+    "b": "B-117",
+    "titleA": "Okul çıkışı ebesi",
+    "titleB": "okul-cikisi-ebesi",
+    "score": 0.369
+  },
+  {
+    "a": "B-024",
+    "b": "B-111",
+    "titleA": "art-arda-uc-gun",
+    "titleB": "haftada-bir-gun",
+    "score": 0.325
+  }
+]

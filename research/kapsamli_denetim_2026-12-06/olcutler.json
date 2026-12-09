@@ -1,0 +1,25 @@
+{
+  "amac": "Cevap anahtarını tahmin ettirmek yerine, soruda bulunan ipucu ve kurallardan denetlenebilir bir çözüm buldurmak.",
+  "kabulEdilebilirTurler": {
+    "kesin-mantik": "Verilenlerden sonuç çıkarılır; rakip durumlar elenir.",
+    "kuralli-plan": "Önerilen eylem dizisi bütün kurallara uyar; garanti isteniyorsa izinli bütün durumlarda çalışır.",
+    "mekanizmali-olasi": "Açık olasılık sorusunda, belirgin ipuçlarını birlikte açıklayan olağan fiziksel/işlevsel/bilgisel düzen. Tek açıklama olması gerekmez.",
+    "deney-olasilik": "Kontrollü gözlem veya tekrar güçlü kanıt sağlar; olasılık kesinlik gibi sunulmaz.",
+    "kelime-kurali": "Açık dil/harf koşulları gerçek bir örüntü oluşturur; keyfî benzetme tek başına yeterli değildir."
+  },
+  "elemeNedenleri": [
+    "Tek bir kişiyi seçmek için onun yapabilmesini veya bilmesini yeterli saymak; öteki izinli kişilerin aynı sonuca ulaşabildiğini görmezden gelmek.",
+    "Cevaba, soruda ipucuyla desteklenmeyen özel geçmiş, gizli istek, özel eşya niteliği veya olağanüstü yetenek eklemek.",
+    "Karakterin her iddiasını anlatıcı olgusu saymak ya da hiçbir izin olmadan anlatıcı olgusunu yalan varsaymak.",
+    "Sonda doğru çıkmayı, başta kesin bilmenin kanıtı saymak.",
+    "Tipik insan veya hayvan davranışını koşulsuz yasa gibi kullanmak.",
+    "Sonlu deneyde başarıyı mantıksal kesinlik saymak.",
+    "Metinde bulunmayan zorunlu geometri, kapasite veya işlem yetkisine dayanmak."
+  ],
+  "aracSiniri": "Soru araçları sınırlamıyorsa sıradan yardımcı araç önerilebilir; bu, yeni gizli kanıt veya geçmiş uydurmakla aynı şey değildir. Araç yönteminin işe yarama koşulu açıklanmalı.",
+  "kullaniciOrnekleri": [
+    "Ense/servis şoförü: düzenli yolculuk ve kısmi bakışa dayanan, ipuçlu olası açıklama kabul edilebilir.",
+    "Renk körü: uygun filtre veya karıştırma testi gibi farklı yöntemler kabul edilebilir; her biri fizik/oyun kuralı ve uygun kesinlik düzeyiyle değerlendirilir."
+  ],
+  "denetimSiniri": "Ajanların ilk denemeleri cevap dosyaları açılmadan yapılır. Önceden bilinen ve kullanıcı tarafından cevabı paylaşılmış örneklerde maruziyet notu tutulur; insan kör/zorluk/süre deneyi iddiası yok."
+}

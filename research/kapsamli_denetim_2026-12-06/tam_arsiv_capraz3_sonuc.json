@@ -1,0 +1,386 @@
+[
+  {
+    "id": "G6-032",
+    "sourceAuditId": "P-U14",
+    "contentHash": "0e4cdf696a8a2f8e9f67d1095e1a8f2c53d435709b3ffc21dcf42693c767027d",
+    "decision": "kabul",
+    "reasoning": "Yaş farkı Bedriyenin eşini 27 veya 29 a,Şükriyeyi 29 veya 31 e sınırlar. Cüneyt 27/29 seçenekleri Atıfın iki yöndeki yaş sırasıyla; 33 seçeneği Bedriye veNuriyeye aynı 27 yaşlı eş düşmesiyle elenir. Cüneyt 30→Tahanın eşi 26→Taha 33→Atıf 29/Kıraç 27; gerisi genç-eş koşuluyla tekleşir. Sade soru yaşların farklılığını doğru biçimde her grup içine sınırlamış; aynı yaştaki kadın/erkek 29 çelişkisi kalmamış.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kadın yaşları,erkek yaşları ve eş permütasyonlarının tam taraması tek çözüm verdi: Bedriye 29/Atıf 29,Kadriye 26/Taha 33,Nuriye 25/Kıraç 27,Şükriye 31/Cüneyt 30.",
+      "Cevabın Cüneyt 33 elemesindeki Taha 30 veŞükriye 29 zorunlulukları diğer ipuçlarıyla kontrol edildi."
+    ]
+  },
+  {
+    "id": "O6-P02",
+    "sourceAuditId": "P-O6-P02",
+    "contentHash": "446fc1cc767156f06b007fa113971dcb722f97a5a7b5624f1aa5a29398bbb5ca",
+    "decision": "kabul",
+    "reasoning": "Bir kişi masayı,diğeri ütüyü kendi yarım işine ayırmışsa her biri elindekini tutarken ötekinin kaynağını bekler. Ayrı perdeyi bırakmama ve yardımcının hazırlıkları kaldırılınca düzelme,bu karşılıklı bekleme mekanizmasına uyar. Tek kişide aynı araçların yetmesiyle çelişmez; gizli arıza veya kişisel geçmiş gerekmiyor. Cevap olası düzen olarak verilmiş,tek zorunlu neden iddia etmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Terzi: masa→ütü bekleme; yardımcı: ütü→masa bekleme biçiminde 2 kaynaklı bekleme çevrimi kuruldu.",
+      "Bir yarım işi kenara almak kaynak rezervasyonunu kaldırır; başka perdeye ait araçlar aynı işte birleştirilince bekleme biter."
+    ]
+  },
+  {
+    "id": "O6-Q03",
+    "sourceAuditId": "P-O6-Q03",
+    "contentHash": "e207afc74cf20bf8473d6a46b0226d3980bc2840a0111bc5150464165a458e87",
+    "decision": "kabul",
+    "reasoning": "Köşenin sağlam/kopuk durumu itirazların mantıksal VEYAsını kaydeder. İlk itiraz durumu 1 yapar; sonrakiler iz eklemez,itirazı olmayan değiştirmez. Yönetmenin yalnız son durumda gördüğü şey tek bittir; kimliğe bağlı ayrı kâğıt veya işaret birikmez. Önceden koparma çizgisi,opak çanta,tek başına giriş ve dürüst uygulama kaynaktan korunmuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Hiç itiraz yok→köşe sağlam; en az bir itiraz→köşe kopuk,bütün itiraz dizilerinde aynı iki çıktı.",
+      "Parçayı da çantada bırakmak kişiye ait dışarı taşınan fiziksel iz oluşturmuyor; ara durum yönetmene açılmıyor."
+    ]
+  },
+  {
+    "id": "O6-Q02",
+    "sourceAuditId": "P-O6-Q02",
+    "contentHash": "fd44a655d2b4940ed2a6af4f15d8b62a914d6e3eac6418bcd5b2aacb32be1e57",
+    "decision": "kabul",
+    "reasoning": "İlk A>B iddiasından sonra B’den g ağırlığında bir parça alıp A’ya taşımak farkı 2 g artırır; pozitif kütle taşıması A−B>0 durumunu tersine çeviremez. İkinci B>A iddiası iki ifadenin birlikte doğru olmadığını gösterir. İkinci A>B cevabıysa tek başına iki cevabın doğruluğunu kanıtlamaz. Yardımcı ve taşınabilir tahta zaten soruda vardır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yeni fark(A+g)−(B−g)=(A−B)+2 g; g>0.",
+      "İlk ve ikinci iddianın hangisinin yanlış olduğunu bilmeden çelişki saptama ile yetiniliyor; ölçü veya kesin ağırlık öğrenilmiyor."
+    ]
+  },
+  {
+    "id": "O6-Q01",
+    "sourceAuditId": "P-O6-Q01",
+    "contentHash": "b699eb52bc9d24f6b93fc05022a31e2aebb5efed1652862f23580a62196e2e6c",
+    "decision": "kabul",
+    "reasoning": "Aynı sabit damga aynı atölyeye bağlıdır. Aynı fotoğrafı ikinci bağlamda yeniden gösterip bağdaşmayan atölye yanıtları almak,en az bir yanlışın kanıtıdır; doğru adı bilmek gerekmez. İlk cevapların elde kalması geriye dönük değişikliği önler. Cevap bütün yanlışları yakalama veya tutarlılıktan doğruluk çıkarma iddiasında değil.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Değişmez eşlemef(damga)tek atölyedir; iki farklı atölyeA/Baynıf(d)olamaz.",
+      "Aynı atölyenin iki eşanlamlı adı tek başına hata sayılmaz; cevap bağdaşmayan başka atölye diyerek bu ayrımı koruyor."
+    ]
+  },
+  {
+    "id": "D6-A02",
+    "sourceAuditId": "P-D6-A02",
+    "contentHash": "45406ed352eb20bf5de292a5ce13dfb5b3b26b8708c9765d02545c8d7fce50be",
+    "decision": "kabul",
+    "reasoning": "Haberin harekâttan önce bilinmesi ile karşı tarafça kullanılacak zamanda ulaşması ayrılmış. Bilerek geç taşıma,o harekâtı önleme faydasını kaldırırken doğru önbilgi izlenimini ve gelecekteki güveni koruyabilir. Casusun karşı tarafta görünürken kendi tarafına çalıştığı ve geç ulaşımı seçtiği soruda verilmiş; özel yeni niyet yalnız keyfî eklenmiyor,bir aldatma planının işleyişi açıklanıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Zaman sırası: doğru bilgi/erken gönderim→harekât→teslim; önlem almak için geç kalma ile geçmişte bilme aynı anda mümkün.",
+      "Cevap yalnız ilgili harekâtı önleme penceresini ele alıyor; posta damgasından gerçek dünyada bütün belge sahiciliğini kanıtlayan adli test üretmiyor."
+    ]
+  },
+  {
+    "id": "D6-B04",
+    "sourceAuditId": "P-D6-B04",
+    "contentHash": "0410ce793b5f1f3b776ac04852d1ea60372003ca8998f1b5ae407f43a04aa9a2",
+    "decision": "kabul",
+    "reasoning": "Başarıyı koruyan yabancılar doğru yeri biliyor; başarı çökünce komut veren yer bilgisini kaybetmiş ve bilenler görüş dışına alınmış. Atın öğrenilmiş bakış/duruş gibi istemsiz insan sinyallerini izlemesi bu kontrollü farkı ve sahibin çıkarılmasının neden yetmediğini birlikte açıklar. Bilinçli hile veya gerçekten yazı okuma zorunlu sayılmıyor; cevap açık olası mekanizma.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sahipdışarı/cevabıbilenyabancıiçeride→kanal açık; cevabıbilmeyenkomutveren→yön bilgisi taşıyan görsel kanal kapanır.",
+      "Yeni sınayıcı veya başka farkların tek tek elendiği kesin deney kanıtı iddia edilmiyor; olası açıklama sorusunun kapsamı korunuyor."
+    ]
+  },
+  {
+    "id": "D5-S20",
+    "sourceAuditId": "P-D5-S20",
+    "contentHash": "9f8a744c4794221df9f4c551f966b01c0fa951f3a60b299994e5c1541139c230",
+    "decision": "kabul",
+    "reasoning": "Uydurma harita adı,gerçek işletmenin adlandırılmasını etkileyip daha sonraki bağımsız haritaya gerçek saha bilgisi olarak girebilir. Bu,soruda bulunan ilk harita,han sahibi,gerçek fotoğraf ve yıllar arasındaki somut geri-besleme mekanizmasıdır. Rakibin doğrudan kopyalamadığını kanıtlamak değil,onun için tutarlı bir dünya kurmak isteniyor ve sağlanıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İlkharitaadı→hanın adı benimsemesi→gerçek han/fotoğraf/adres→rakibin sahadan bağımsız kaydı zinciri bütün ana olgularla uyumlu.",
+      "Özel gizli anlaşma veya sahte fotoğraf eklenmiyor; han sahibinin aynı adı haritadan benimsemesi cevaptaki açık olası süreç."
+    ]
+  },
+  {
+    "id": "D5-H05",
+    "sourceAuditId": "P-D5-H05",
+    "contentHash": "b55f0a83f41815750142a5e83c11add5bffac6bb21f2629f6db6e0ebefb8f81e",
+    "decision": "kabul",
+    "reasoning": "Aynı kıyafetin iki rol için de uygun olması,hırsızın her grubun yanında öteki grubun davranışını taklit etmesine elverir. Salona hızlı/personel yanına yavaş yürüyüş bu çift rol planını ve iki grubun yabancıyı kendi grubunda görmemesini birlikte açıklar. Sosyal hız işaretleri evrensel yasa değil; nasıl dolaşmış olabilir sorusuna mümkün bir mekanizma.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Konukların gördüğü hızlı kişi garson rolüne; garsonların gördüğü yavaş kişi konuk rolüne uygundur.",
+      "Kıyafet değiştirme,bilinçli iç ortak veya gizli 4.kişi gerekmiyor; gıcırdayan aynı ayakkabı iki yöndeki hareketi bağlar."
+    ]
+  },
+  {
+    "id": "D5-S01",
+    "sourceAuditId": "P-D5-S01",
+    "contentHash": "a654c63f94cc5638782a9b8a0839c94110e7eff2f3511685de87c985033fd00a",
+    "decision": "kabul",
+    "reasoning": "Her çiftin gizli parasının iki komşuda sayılması,ödeyen yokken ilanlardaki farklı sayısını çift yapar. İçeriden tek ödeyen kendi bitini terslerse parite tek olur. Ödemeyen kişinin görmediği üçüncü para değişince,öteki iki olası ödeyen aynı açık konuşmayla uyumlu kalır. Dürüstlük ve gizli bilgileri birleştirmeme koşulları açık; kimlik bilmeden iç/dış sonucunu çıkaran geçerli protokol.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Üç para için 8 durum×4 ödeyen(içteki 3 veya dışarı)=32 dünya programla tarandı; ilan paritesi her durumda iç/dışla eşleşti.",
+      "Her ödemeyenin özeliki parası+tam açık konuşmasıyla 24 bilgi sınıfı oluştu; her birinde diğer iki kişiden tam 2 olası ödeyen kaldı.",
+      "Ödeyenin kendi kimliğini zaten bilmesi gizlilik ihlali sayılmıyor; hedef diğerlerinin onu belirleyememesi."
+    ]
+  },
+  {
+    "id": "B-047",
+    "sourceAuditId": "B-047",
+    "contentHash": "21af38d1eabbb0198175fa191da2770e50252a58ec9405f2cf402bc2b27967d9",
+    "decision": "kabul",
+    "reasoning": "Sağ sütun ve alt sıra pariteleri iki hedef biti kodlar. Dört bardağın bitlere etkileri sırasıyla 00,10,01,11 olduğundan mevcut kodla hedef arasındaki her fark tam bir bardakla yapılır. Fark 00 iken sol-üstü çevirmek tam bir hamle şartını da sağlar.2×2 düzen ve başlangıcın Necmiye bilinmemesi kaynaktan korunmuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "16 başlangıç dizilimi×4 çekmece=64 durum; farkvektörüne karşılık gelen bardak her durumda son kodu hedef yapar.",
+      "Pariteler zaten doğru dalı kaynak cevabın eksik açıklamasıydı,sol-üst hamle bunu yeni kural eklemeden tamamlıyor."
+    ]
+  },
+  {
+    "id": "B-044",
+    "sourceAuditId": "B-044",
+    "contentHash": "9adba7667facbfd68ff3e45603297efd993dd559a407687dcc40aae1b137cbfa",
+    "decision": "kabul",
+    "reasoning": "Defne kendi yüzü temiz olsaydı Necmi yalnız temiz yüz görür ve ortak en az bir kirli duyurusuyla kendisinin kirli olduğunu ilk turda anlardı. İlk sessizlik bu varsayımı eler; Necmi simetrik düşünür. İkisine birden yapılan doğru duyuru ve tur gözlemi,kimin ne bildiği hesabını kurar. Sade metinde kendi yüzüne ilişkin eminlik hedefi ve iki tur korunmuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Tek kirli yüz dünyasında kirli kişi ilk tur bilir; iki kirli dünyada iki kişi ilk tur bilmez,ikinci tur bilir.",
+      "Başta ötekinin şerbetli yüzünü görmek,kendi temiz olma karşıdünyasında ötekinin ne bildiğini tek başına ortaklaştırmaz; duyuru bu boşluğu doldurur."
+    ]
+  },
+  {
+    "id": "D5-S11",
+    "sourceAuditId": "P-D5-S11",
+    "contentHash": "7d4fb29f28da7e8931b4cd60e448e8ea3320f80dfd880386a51d40e1afde7ae3",
+    "decision": "kabul",
+    "reasoning": "İlk para gerçek yanıt ile bağımsız rastgele yanıtı yarı yarıya seçer. Standart bağımsız adil atışlarda kopya çekenin evet olasılığı 3/4,çekmeyeninki 1/4 tür; her kişi için iki yanıt da mümkündür. Gerçek oranpise toplu evet olasılığıq=1/4+p/2 olur ve buradan p≈2 q−1/2 tahmin edilir. Sonuç sonlu örneklemde kesin oran değil istatistiksel bilgidir; kişisel durumun kanıtlanmaması hedefi sağlanır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İki para için 4 eş olasılıklı sonucun 3 ünde kopyaçekene evet,1 inde çekmeyene evet yazdırılır.",
+      "p=0→q=1/4,p=1→q=3/4; ara oranlar farklı beklenen evet sıklıkları verir.",
+      "Tek evet/hayır cevabından kişinin sırrı kesinleşmez; posterior olasılık değişmez veya kusursuz gizlilik gibi daha güçlü iddia yok."
+    ]
+  },
+  {
+    "id": "D5-H01",
+    "sourceAuditId": "P-D5-H01",
+    "contentHash": "cd69263310be3a1949e3750e0b85455038be6e8427f2ad1a1852b055f4e8e9d7",
+    "decision": "kabul",
+    "reasoning": "Yıldız yalnız Cnüshasında,Selin yalnız Bnüshasında bulunuyor; verilen kopyalama kuralıyla iki belge kaynağı zorunludur. Fakat belgelerin ilk alıcısı ile daha sonra metne erişen insan aynı şey değildir. Mevcut yardımcılardan Anın iki diğer nüshayı elde edip tek başına birleştirmesi dahi iki ihanet sonucunu çürütür. Yanıt doğru biçimde belge kaynağıyla kişi suçunu ayırıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "A=(Güneş,Meral),B=(Güneş,Selin),C=(Yıldız,Meral); korsanın iki bileşeni sırasıylaCveBden gelmek zorunda.",
+      "Yalnız editörlerin kendi nüshalarına erişebildiği kapalı model burada verilmemiş; bu nedenle mevcut Anın iki belgeye eriştiği karşıdünya yasaklanmamış."
+    ]
+  },
+  {
+    "id": "S03",
+    "sourceAuditId": "P-S03",
+    "contentHash": "ced4baa022277b6b0870d1d4d17979f3d72d28a8287408fb509aa5d5d285c497",
+    "decision": "duzelt",
+    "reasoning": "İki bahis önerisi gerçekten tüm maç sonuçlarında 0 veya+2 çay neti sağlar. Ancak son paragraftaki iki taraftarın beraberliği hesaba katmadığı iddiası sorudan çıkmaz. Takımına güvenerek bir bahsi kabul etmek,beraberlik olasılığını yok saymak demek değildir. Kazandıran ödeme mekanizması geçerli; gizli zihinsel durum açıklaması gereksiz kesinliktir.",
+    "counterexample": "Defne de Kerem de beraberlik olasılığını bilir ama kendi takımının kazanma ihtimalini yeterince yüksek gördüğü için teklifi kabul edebilir. Aynı bahisler ve üç maç sonucu korunur; beraberliği hesaba katmadıkları sonucu yanlıştır.",
+    "requiredEdit": "Bahislerin üç sonuçlu ödeme hesabını koru; İki taraftar beraberliği hesaba katmıyor cümlesini çıkar veya takımlarına güvenerek bu koşulu kabul etmiş olabilirler diye sınırla. Soruda yeni koşul gerekmez.",
+    "confidence": "yuksek",
+    "tests": [
+      "Galatasaraygalibiyeti: Necmi−1+1=0; Fenerbahçegalibiyeti: +1−1=0; beraberlik: +1+1=+2 çay.",
+      "Sıfır veya pozitif ödeme garantisi,karşı tarafın beraberliği bilmemesini gerektirmiyor."
+    ]
+  },
+  {
+    "id": "B-093",
+    "sourceAuditId": "B-093",
+    "contentHash": "b3d87085df826653124fae50a5180a969dedd7755914bb342c59c1401c5065dd",
+    "decision": "kabul",
+    "reasoning": "Baba tarafından dede ile anneannenin çocuğu Rıza,babayla yalnız babasını ve anneyle yalnız annesini paylaşır. Anne ve babanın kendileri ortak ebeveyn taşımadığından kan akrabası olmaları gerekmez. Rızanın daha geç doğması da bir yaş küçüklüğüyle tutarlıdır. Diğer iki büyük ebeveynin ortak çocuğu simetrik ikinci çözümdür; evlilik veya evlatlık bahanesi gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Soybağı: P=(dede 1,nine 1),M=(dede 2,nine 2),R=(dede 1,nine 2); R hem baba-bir amca hem anne-bir dayı.",
+      "PveMnin ebeveyn kümeleri ayrık kalabilir; Rnin ortak yarımkardeş olmasıPveMye ortak ata eklemez.",
+      "Anneanne henüz doğurgan yaştayken torundan sonra ortak çocuk sahibi olabilecek yaş çizelgesi mümkündür; yaş koşulu soy ağacını bozmaz."
+    ]
+  },
+  {
+    "id": "B-046",
+    "sourceAuditId": "B-046",
+    "contentHash": "999e5d948eb7d820cf49d88faf013de56de62f834340c0764d055a696bd08be4",
+    "decision": "kabul",
+    "reasoning": "Adil yüzlerde her zarın üç değeri 1/3 olur. A>Bkarşılaştırmasında kazanan 9 eşdeğer çiftin 5 i; B>CveC>Ada aynı 5/9 dur. İkinci seçen oyuncu döngüde kullanıcının zarını yenen sonraki zarı alır. Kaynaktaki her atışta kazanma abartısı sade metinde olasılık üstünlüğüne doğru çekilmiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Her ikili için 36 yüz çifti sayımında 20 galibiyet,16 mağlubiyet; 20/36=5/9.",
+      "Yanıtın ters seçimleri: AseçilinceC,BseçilinceA,CseçilinceB,üstünlük yönüyle tutarlı.",
+      "5/9 avantaj tek atış garantisi veya sonlu seride kesin çoğunluk değildir; cevap bunu açıkça ayırıyor."
+    ]
+  },
+  {
+    "id": "V01",
+    "sourceAuditId": "P-V01",
+    "contentHash": "12edb87dff809ca0ae716c44ca7e21bc2c9c4c57e35219b4b75fdd5c8776b23e",
+    "decision": "kabul",
+    "reasoning": "Elifin kız/Emirin erkek olduğu aile sayımındaK−1=E,E−1=K/2 ve tek pozitif çözümK=4,E=3 tür. Diğer cinsiyet atamaları da iki ayrı kardeşin bulunduğu pozitif aile koşuluyla çözüm üretmez; isimlere ilişkin gizli kanıt gerekmiyor. Kardeş sayarken kendini saymamak sözcüğün olağan anlamıdır; cevap kaynakta verilmeyen özel aile geçmişi eklemiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "4 kız/3 erkekteElifin 3 kız+3 erkek,Emirin 2 erkek+4 kız kardeşi var.",
+      "B-124 kontrolünde aynı iki denklem ve tüm 4 cinsiyet ataması tarandı; yalnız bu aile dağılımı uyumlu."
+    ]
+  },
+  {
+    "id": "D5-H09",
+    "sourceAuditId": "P-D5-H09",
+    "contentHash": "e34ce2644e27ef7cf0e1a6ae5587d444c6d51831d64bd664c31d2de233bb4efd",
+    "decision": "kabul",
+    "reasoning": "Yarılan tahtanın iki parçasına aynı anda çentik atılması ortak işlemi iki fiziksel eş kayda dönüştürür. Ayrı saklanan yalnız bir yarıya sonradan çentik eklemek öbüründeki eşini yaratamaz; karşılaştırmada değişiklik görünür. Amaç tek taraflı değişikliği fark etmek; doğru işlem sayısını baştan bilmek gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Her meşru işlemdeiki yarıda aynı konumda 1 yeni çentik; tek tarafa ekleme karşıparçada boşluk bırakır.",
+      "Ayrı bağımsız sayım değil,birlikte oluşturulmuş bölünmüş kayıt kullanılıyor; ek güvenilir tanık gerekmiyor."
+    ]
+  },
+  {
+    "id": "B-107",
+    "sourceAuditId": "B-107",
+    "contentHash": "2fb6a0fe98f307191373fbae4f37d1fb8ac047c683d3f901426b60eb897b22bc",
+    "decision": "kabul",
+    "reasoning": "Kişinin aynadaki yüzüne,diğerlerininse doğrudan görünüşüne alışık olması aynı doğru fotoğrafa farklı aşinalık tepkisini açıklayabilir. Yüz asimetrileri iki yöndeki görüntüyü ayırır. Kaynaktaki kendini tanıyamama iddiası yadırgamaya çekilmiş; cevap evrensel insan yasası veya tıbbi teşhis ileri sürmüyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Aynalanmış görünüm ile normal fotoğrafta sağ-sol asimetri yerleri değişir; doğruluk ve aşinalık farklıdır.",
+      "Bir yüzü her zaman tanıyamama veya herkeste aynı tepki koşulu eklenmemiş; yalnız olası alışkanlık açıklaması veriliyor."
+    ]
+  },
+  {
+    "id": "B-071",
+    "sourceAuditId": "B-071",
+    "contentHash": "d518ce29310fc3ec59ec3c0dddc12d82fa056d7dd4430bf2d232a896a3c4e7c9",
+    "decision": "kabul",
+    "reasoning": "Aynı güzergâhta aynı sürüş hızı ve hemen geri dönüş modelinde kazanılan 20 dakika,artık gidilmeyen son kesimin gidiş+dönüşüdür. Her yön 10 dakika olduğundan karşılaşma normal iskele varışından 10 dakika önce olur. Necmi 60 dakika önce yürümeye başladığı için 50 dakika yürür. Kaynakta verilen aynı çıkış ve hız ile hemen dönüş sade soruda korunmuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "NormaliskelevarışıT,karşılaşmaT−10,yürüyüşbaşlangıcıT−60; fark 50 dakika.",
+      "Yürüme hızı veya ev-iskele uzaklığı hesaba yeni veri olarak eklenmiyor; arabanın eş iki yol kesimini atlaması yeterli."
+    ]
+  },
+  {
+    "id": "B-078",
+    "sourceAuditId": "B-078",
+    "contentHash": "9960aa92b9dd22f911d8b8c46220f6cd06ab3249cf3d6a8bd80b7913b051b7f9",
+    "decision": "kabul",
+    "reasoning": "Kabartma yazı kitap ve onu okuyabilen anne,ışık olmadan yeni metni sayfa sayfa aynen okumayı açıklayan somut duyusal mekanizmadır. Ezber veya gizli ışık gerekmez. Kitabın dokunsal olabilirliğini sormak,tek bir özel geçmişi zorlamak değil verilen imkânsızlık izlenimine fiziksel çözüm getirmektir. Görme engelliliğin zorunlu sonucu olmadığı doğru düzeltilmiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yeni kitabı önceden ezberlememe ve odanın gerçekten karanlık olması bu yöntemi engellemez; okuma kanalı dokunmadır.",
+      "Karanlık,yeni kitap,sayfa çevirme ve kelimesi kelimesine okuma kaynak koşulları korunmuş."
+    ]
+  },
+  {
+    "id": "B-038",
+    "sourceAuditId": "B-038",
+    "contentHash": "14f7767a5a252bed0b6ca89de9b8f54a8553725ed11b3051fd1382c6451cce3b",
+    "decision": "kabul",
+    "reasoning": "Her günkü daha yüksek oranlar,farklı gün ağırlıklarıyla toplandığında toplam oran sırasını korumak zorunda değildir. Verilen 2/8 vs 0/2 ve 2/2 vs 6/8 tanığı hem günlük kesin üstünlüğü hem kişi başı 10 atışı ve 4/6 isabeti sağlar. Kutu konumları gibi bağlamlar çıkarılabilir; tanığı kurmak için gerekli sayı koşulları eksilmemiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Pazartesi 0,25>0; Salı 1>0,75; toplamDefne 4/10<Necmi 6/10 programla doğrulandı.",
+      "Her iki kişinin de toplam 10 atışı var; gün başına eşit deneme sayısı varsayılmıyor."
+    ]
+  },
+  {
+    "id": "B-064",
+    "sourceAuditId": "B-064",
+    "contentHash": "25585ff5c5587e888e2604f2e3597a2cb44b922bc7a88c48f4f39cf6fb2f0913",
+    "decision": "kabul",
+    "reasoning": "0–9 arasındaki Türkçe rakam adlarında belirtme eki -u yalnız dokuz’u, yönelme eki -ya yalnız altı’ya, ilgi eki -ın yalnız sıfır’ın biçimlerini seçer. Diğer adlarda ünlü uyumu veya yardımcı y sesi görünür eki değiştirir. Her leke tek rakamı örttüğünden 10 gibi başka okuma mümkün değildir; şifre 960 olur. Görünür ekler kaynakla aynıdır; kurucu yeni ipucu eklenmemiştir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Belirtme: 0'ı,1'i,2'yi,3'ü,4'ü,5'i,6'yı,7'yi,8'i,9'u→yalnız 9.",
+      "Yönelme: 0'a,1'e,2'ye,3'e,4'e,5'e,6'ya,7'ye,8'e,9'a→yalnız 6.",
+      "İlgi: 0'ın,1'in,2'nin,3'ün,4'ün,5'in,6'nın,7'nin,8'in,9'un→yalnız 0."
+    ]
+  },
+  {
+    "id": "B-008",
+    "sourceAuditId": "B-008",
+    "contentHash": "ab867c5c2bc3c19cea6ef04df17bcb5f02cbcececdca2a25327ea1a8d03225c8",
+    "decision": "duzelt",
+    "reasoning": "Standart yön bağımsız ve iki alevin birbirini etkilemediği yerel yanma-süresi modelinde 30+15 planı doğrudur. Ama tek uçta 60 dakika ve iki uçtan yakılabilirlik,bu model olmadan iki uçta yarı süreyi garanti etmez. Sade soru yerel yanmanın yön/uç sayısından bağımsız olduğunu söylemiyor. Kaynak diyalogdaki iki uçta 30 gözlemi kaldırılmış; bu gözlem de kalan bölümün her koşulda 15 süreceği genel yasası değildir.",
+    "counterexample": "Uzunluğu 1 olan her tütsüde soldan ilerleyen ateş sol yarıyı 20,sağ yarıyı 40 dakikada; sağdan ilerleyen ateş sağ yarıyı 20,sol yarıyı 40 dakikada geçsin. Her iki uçtan tek başına toplam 60 dakika sürer; düzensiz yanma ve iki uçtan yakılabilirlik sağlanır. Ama iki uç birlikte 20 dakikada ortada buluşur. İkinci tütsü soldan 20 dakika yanıp ortaya gelince sağ ucu yakılırsa kalan yarı 13⅓dakikada biter; plan toplam 33⅓dakika ölçer,45 değil. Bu verilen zaman bilgilerine uyan soyut yön-bağımlı karşımodeldir; gerçek tütsü üzerinde ölçüldü iddiası değildir.",
+    "requiredEdit": "İdeal yerel yanma-süresi modelini açıklaştır: aynı bölümün tek ateşle tüketim süresi ilerleme yönünden bağımsızdır ve iki uçtaki ateşler birbirinin hızını değiştirmez. Bu kaynak anlamının açıklığı olarak onaylanamıyorsa mevcut koşullarla kesin 45 dakika garantisi yayımlanmasın. Yeni gizli bir gözlem ekleyerek kurtarılmamalı.",
+    "confidence": "yuksek",
+    "tests": [
+      "İdeal yön-bağımsız modelde toplam yerel süre 60 tır; iki uç birlikte dakikada 2 süre-birimi tüketir→30,kalan 30 birim→15.",
+      "Karşımodel programla kontrol edildi: tekucsol 60,tekucsağ 60,ilkçiftuç 20,toplam 100/3 dakika.",
+      "Gerçek tütsü yanma yayılmasının hava akış yönüne bağımlılığı deneysel olarak incelenmiştir; bu yüzden yön bağımsızlığı bütün tütsüler için kendiliğinden fizik yasası değildir. Güvenilir kaynak: https: //ira.lib.polyu.edu.hk/handle/10397/112779?mode=simple . Bu kaynak karşımodeldeki 20/40 sayılarının gerçek ölçümü diye kullanılmadı."
+    ]
+  },
+  {
+    "id": "B-019",
+    "sourceAuditId": "B-019",
+    "contentHash": "214ebfbd64c42f177e68412c42b21ecf7a7ab617c671af0644322aeb145bc9aa",
+    "decision": "kabul",
+    "reasoning": "Ödül sürücüye değil son gelen arabanın sahibine bağlıdır. Arabalar değişince herkes diğerinin arabasını bitişe önce götürerek kendi arabasının geride kalmasını ister; aynı ödül kuralı hızlı gitmeyi teşvik eder. Sahiplik değiştirilmiyor,yalnız izin verilen araç/sürücü eşleştirmesi değişiyor. Kaynaktaki yanlış arabaya binme ipucu dışında gerekli koşul eksilmemiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "NecmiKeremin arabasını ilk getirirse geride kalan kendi arabası nedeniyle Necmikazanır; simetrik durum Kerem için geçerli.",
+      "Kural ilk gelen kazansın yapılmıyor; yalnız sürücüler yer değiştiriyor."
+    ]
+  },
+  {
+    "id": "B-026",
+    "sourceAuditId": "B-026",
+    "contentHash": "bd994e945d215e1cb45975700ccbf401cda2d83fbe81cadef3bcb85e3c8e2f94",
+    "decision": "kabul",
+    "reasoning": "Meyvenin şişeye girme anındaki boyutuyla son gözlenen boyutunu ayırmak,bütün ve ezilmemiş büyük armudu dar ağızla uyumlu kılar. Dalındaki küçük meyvenin çevresine şişe geçirmek,sonra içeride büyütüp sapını ayırmak somut ve olağan biyolojik süreçtir. Şişenin kesilmesi/yapıştırılması veya armudun ezilmesi gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç armut çapı<ağız çapı,sonarmut çapı>ağız çapı ama şişe gövdesine sığar; aynı ağızdan son boyutta geçirme yok.",
+      "Kaynakta büyüyen parmak/yüzük analojisi çıkarılmış; bu analoji zorunlu yeni olgu değil çözüm ipucuydu."
+    ]
+  }
+]

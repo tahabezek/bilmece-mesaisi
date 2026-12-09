@@ -1,0 +1,126 @@
+{
+  "url": "http://localhost/bilmece/research/stok_paneli/?grup=bekleyen&seri=ayrintili-2026-12-09",
+  "errors": [],
+  "checks": [
+    "HTTP200, yeni sekme16, cevaplar başlangıçta kapalı",
+    "16 sorunun ve cevabın tamamı görünür; tüm ayrıntı bölümleri açılabiliyor",
+    "390px mobilde tüm ayrıntılar açıkken yatay taşma yok",
+    "Numara araması, mevcut57 aday,66 yayın ve25 sıradaki sekmeleri çalışıyor",
+    "Karar okuma uç noktası çalışıyor; test boyunca yazma istekleri engellendi"
+  ],
+  "records": [
+    {
+      "id": "176",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "177",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "178",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 1
+    },
+    {
+      "id": "179",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "180",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 1
+    },
+    {
+      "id": "181",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 1
+    },
+    {
+      "id": "182",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 1
+    },
+    {
+      "id": "183",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "184",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 1
+    },
+    {
+      "id": "185",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "186",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "187",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 0
+    },
+    {
+      "id": "188",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 2
+    },
+    {
+      "id": "189",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 2
+    },
+    {
+      "id": "190",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 2
+    },
+    {
+      "id": "191",
+      "question": true,
+      "answer": true,
+      "sections": 9,
+      "links": 2
+    }
+  ],
+  "ok": true
+}

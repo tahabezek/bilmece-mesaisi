@@ -1,0 +1,25 @@
+[
+  {
+    "id": "D01",
+    "title": "Onarılmayan toplar",
+    "question": "Bir ordunun sınırdaki topları aslında tahta maketler. Başlangıçta uzaktan gerçek sanılıyorlar; sonra brandaları yırtılıyor, bazı namluları eğiliyor. Düşman gözcüleri sonunda gerçeği anlıyor: Orada ateş edebilecek top yok. Komutan bunu öğrenince maketleri onarmayı yasaklıyor. Fakat birkaç gece sonra aynı mevzilere gizlice yeni birlikler gönderiyor. Amacı düşmanı bir süre daha oyalamak değil, o mevzilere yaklaşırsa gerçekten durdurabilmek. Maketlerin sahte olduğunun anlaşılması bu planın neresine yarıyor olabilir?",
+    "answer": "Önce düşmana doğru bir keşif yaptırıyor: Bunların maket olduğunu kendi gözleriyle öğrenmesini sağlıyor. Sonra maketleri gece gerçek toplarla değiştirirse, düşman aynı siluetleri görüp hâlâ zararsız maketler olduklarını düşünebilir. Planın amacı sahteliği sonsuza kadar gizlemek değil, bir kez doğru olan bilgiyi değişmiş duruma uygulatmak.",
+    "reasoning": "Gözcülerin ilk raporu doğru olabilir. Yanılgı, aynı mevzinin daha sonra da aynı nesneleri barındırdığını varsaymaktır. Onarmamak, kasıtlı biçimde düşmanın o ilk yargıya güvenmesini sağlar; gerçek birlikler de ikinci aşama için gereklidir.",
+    "mechanism": "Rakibe önce doğru teşhis yaptırıp, nesneyi sonradan değiştirerek doğru eski bilgiyi yanlış güncel karara dönüştürmek.",
+    "misdirection": "Bir aldatmanın işe yaraması için karşı tarafın başından sonuna kadar yanlış bir şeye inanması gerektiği düşüncesi.",
+    "strongestObjection": "Yeni birliklerin sevki çözümü kolaylaştırır; çıkarılırsa gerçek topların getirilebilmesi cevabın sonradan eklediği önemli bir koşul olur. Bu nedenle ipucu korunuyor. Düşman yeniden ayrıntılı keşif yaparsa aldatma başarısız olabilir; kesin işleyecek askeri strateji iddiası yok. Tarihsel Bertram mekanizmasının yeni anlatımıdır, özgün icat değildir.",
+    "alternativeAnswers": [
+      "Mevzilerde gizli gerçek topçular zaten bulunup maketler dikkat dağıtıyor olabilir; soru bunları dışlamaz. Referans açıklama, özellikle eski maketlerin ve sonradan gelen birliklerin birlikte neden gerekli olduğunu açıklar."
+    ],
+    "sourceUrls": [
+      "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo115577/pdf/GOVPUB-D110-PURL-gpo115577.pdf#page=71",
+      "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/weaving-the-tangled-web-lsco-volume-1.pdf#page=71",
+      "https://www.history.co.uk/articles/operation-dissimulation-ww2-s-biggest-deceptions-and-duplicities"
+    ],
+    "sourceNote": "Bertram/Munassib aldatması esini. ABD Army University Press, Weaving the Tangled Web kitabının arama aracının indekslediği ilgili pasajı okundu: bozulan kamuflajla maketlerin anlaşılması ve sonradan gerçek toplarla değiştirilmesi. PDF'yi doğrudan açma denemeleri hata verdi; bütün kitap okunmuş sayılmaz. Sky HISTORY'nin ilgili pasajı aynı mekanizmayı anlatıyor. Buradaki kimliksiz sınır öyküsü tarihsel sahnenin birebir tutanağı değil.",
+    "originality": "Kaynaklı tarihsel mekanizmanın bu çalışma için yeniden anlatımı; özgün buluş iddiası yok.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Denetime gönderilen orta zorlukta strateji öyküsü; cevabın ne kadar erken göründüğü ayrıca değerlendirilmeli."
+  }
+]

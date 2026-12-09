@@ -1,0 +1,407 @@
+[
+  {
+    "id": "B-013",
+    "sourceAuditId": "B-013",
+    "contentHash": "0076862671f9e9032b3fbc1cf1a0119308375b6ef3f8f30804119bac61f7b8c1",
+    "decision": "kabul",
+    "reasoning": "Bir taşı görünmez/ayırt edilemez kılmak ve kalan siyahı göstermek,müdürün bir beyaz-bir siyah ilanına karşı çekilenin beyaz sayılmasını isteyen somut plandır. Saksı kaynak soru-aşamasında zaten var;temizlemede yeni kurtarıcı nesne eklenmemiş. Cevap özellikle gerçek beyaz çekildiği kanıtını reddediyor ve sonucu müdürün kendi ilanını koruyarak karar vermesine bağlıyor;bu dar sosyal-plan hedefiyle mantıken geçerli.",
+    "counterexample": "Müdür taşı kaybetmeyi diskalifiye sayabilir veya kalan taştan çıkarımı kabul etmeyebilir;cevap bu yüzden koşulsuz izin garantisi olarak okunamaz ve mevcut cevap bunu söylemiyor.",
+    "requiredEdit": "",
+    "confidence": "orta",
+    "tests": [
+      "Kaynak konuşmada saksının mevcut olduğu doğrulandı.",
+      "İlan edilen modelde kalan siyah→çekilen beyaz;gerçek iki-siyah modelinde kalan siyah→çekilen siyah ayrımı kontrol edildi.",
+      "Cevabın son iki cümlesinin kesin fiziksel kanıt ile koşullu sosyal sonucu açıkça ayırdığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-020",
+    "sourceAuditId": "B-020",
+    "contentHash": "3e5d229d40f7105ec7b65c2c1fc2cd8917409802b0f602a175e8f333e4c4c3c9",
+    "decision": "kabul",
+    "reasoning": "Necmi'nin Kerem yedi sözü ile Kerem'in ben yemedim sözü tam karşıttır;ikisi arasında zaten bir doğru vardır. Toplam bir doğru koşulu Defne'nin Necmi yemedi sözünü yanlış kılar ve Necmi'yi zorlar. Üç failden birini açık söylemek kaynakta içinizden biri ifadesini açıklıyor;yeni kişi veya kanıt değil.",
+    "counterexample": "Üç adaydan başka geçerli fail modeli yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "FailNecmi:yanlış,doğru,yanlış→1doğru.",
+      "FailKerem:doğru,yanlış,doğru→2doğru.",
+      "FailDefne:yanlış,doğru,doğru→2doğru."
+    ]
+  },
+  {
+    "id": "B-027",
+    "sourceAuditId": "B-027",
+    "contentHash": "dd76f01c9a55c87b2ebd4da300dbb9d064879055539d5a423ff73057ca436f40",
+    "decision": "kabul",
+    "reasoning": "1Ocak/31Aralık modeli yaşları doğru ilerletir:önceki30Aralık25,dünkü31Aralık26,bu yılın sonunda27,gelecek takvim yılının sonunda28. Seneyenin takvim yılı anlamı kaynakta verilmiş;cevap bunu kullanıyor. Tarihleri soru içinde kanıt diye eklemek yerine mümkün takvim yerleşimi olarak cevapta kurmuş.",
+    "counterexample": "Verilen anlamda belirtilen tarihler kendi içinde çelişmiyor;başka özel yaş ölçümü gerekmiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "25→26→27→28dört doğumgünü evresi takvim yıllarıyla ayrı ayrı eşlendi.",
+      "Gelecek12ayilegelecek takvim yılı farkı soru anlamıyla kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-039",
+    "sourceAuditId": "B-039",
+    "contentHash": "9fc2c55d52cd5bf038b80dec8f6729485d02b4b6f378f37198953d7dc55db9f0",
+    "decision": "kabul",
+    "reasoning": "İki çapraz köşe8×8dama boyamasında aynı renktir;çıkarılınca32/30kalır. Her1×2halı tam birer iki-renkli karo örter;31halının renk katkısı eşit olmak zorundayken zemininki eşit değil. Yatay/dikey ve örtüşmeme,yan yana iki tam karoyu döşeme ifadesinin açık yazımı;yeni kurucu bilgi değil.",
+    "counterexample": "Kesmeden,örtüşmeden ve tam iki komşu karoyu kaplama altında kaplama yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Köşeler(1,1)ve(8,8)aynı i+jparitesinde.",
+      "32/32denaynırenk2çıkarılınca30/32;herhalı1/1katkı yapar."
+    ]
+  },
+  {
+    "id": "B-041",
+    "sourceAuditId": "B-041",
+    "contentHash": "1742def8d553bae2ee5b8a9cd8a5e54ea4f509e5d2989b77fda0415623f4ced7",
+    "decision": "kabul",
+    "reasoning": "Numarası kadar örnek almak,bir gramlık eksiği doğrudan çuval numarası olarak kodlar.1..10toplam55normal örnek550gramdır;jnumaralı çuval ölçümüjgramazaltır. Farklı on olasılık on farklı ağırlık verir. Serbest örnek sayısı soru-aşamasında zaten vardı;teraziyi bir kez kullanma korunmuş.",
+    "counterexample": "Gram ayrımını ölçebilen,bu yükü tartan olağan ideal dijital terazi modelinde çakışan sonuç yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "j1..10için549,548,...,540gram ölçümleri birbirinden farklı.",
+      "55örnek×10gram=550gram tabanı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-049",
+    "sourceAuditId": "B-049",
+    "contentHash": "1887edbc975154de5822f4c8993e56022eb6d06b75c5d1ed17f4a95cdbbed880",
+    "decision": "kabul",
+    "reasoning": "14farklı pozitif bardak sayısının sıralanmış ithanesi en aziolur;toplam105alt sınırıdır.100leçelişki bundan çıkar. Yeni cevap herkesin mutlaka1..14içtiğini iddia etmediği için kaynak cevabın fazla kesinliği giderilmiş;soru verilerine yeni koşul eklenmemiş.",
+    "counterexample": "1..13ve20gibi başka dağılımlar mümkündür ama onların toplamı daha büyüktür;100ü kurtarmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "14×15/2=105alt sınırı hesaplandı.",
+      "Kaynak sorudaki en az bir ve bütün sayılar farklı koşullarının korunduğu kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-050",
+    "sourceAuditId": "B-050",
+    "contentHash": "1603c7f755a9069fa1279b7bdae7c95d4b468aa16714db5c77ff5fe7e10704d4",
+    "decision": "kabul",
+    "reasoning": "Her karşılıklı bayramlaşma toplam dereceye2ekler;toplam çifttir. Çift derecelilerin katkısı zaten çift olduğundan tek derecelilerin adedi de çift olmalıdır;5olamaz. Karşılıklılık kaynak el sıkışma anlatımından açıklanmış,yeni kurucu ipucu yaratılmamış.",
+    "counterexample": "İki kişi arasındaki ilişki gerçekten karşılıklıyken tek dereceli sayısı5olan sonlu yapı yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Derece toplamı=2×bayramlaşma sayısı eşitliği kuruldu.",
+      "Tek+tek=çift,tek adette tek toplamının tek oluşu ile5dışlandı."
+    ]
+  },
+  {
+    "id": "B-055",
+    "sourceAuditId": "B-055",
+    "contentHash": "6fd893eecc80f9ece372532066eb81387f0109e780b897d15f48bed4df5edc56",
+    "decision": "kabul",
+    "reasoning": "İki farklı düğmenin her çevrilmesinde yanan sayısının değişimi+2,0veya−2dir. Başlangıç0çift kalırken5olamaz. Kaynak cevabın üç lambaya dair yanlış şakası temiz metinden çıkarılmış;iskele ve vapur çerçevesi kuralı değiştirmiyor.",
+    "counterexample": "Kuralları koruyan bir hamle dizisi çift pariteyi bozmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İki sönük,iki yanık,karma durumlarının her biri incelendi.",
+      "0başlangıç ile5hedefinin zıt pariteleri doğrulandı."
+    ]
+  },
+  {
+    "id": "B-056",
+    "sourceAuditId": "B-056",
+    "contentHash": "ae452407df068075df643c6ce82ccfb28fd99dbc6f061ed1bbfd139c53ad9fe9",
+    "decision": "kabul",
+    "reasoning": "On dakikalık periyotta K0,U1fazları iki hattın aynı sıklığını korur. Udan sonraki9dakika Kyi,Kdan sonraki1dakika Uyu sıradaki yapar. Cevap9/10olasılığına yalnız düzgün geliş koşuluyla ulaşıyor;bu koşulu soruya gizli veri diye koymamış ve10gözlemden tarife zorunluluğu çıkarmamış. Kaynaktaki mümkün açıklama hedefi korunuyor.",
+    "counterexample": "5dakikalık eşit faz aralığında da10gözlemde9Ktesadüfen görülebilir;cevap zaten tek zorunlu tarife iddia etmiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "K:00,10,20;U:01,11,21örneği kuruldu.",
+      "10dakikalık geliş aralığı9Kve1Uolarak bölündü.",
+      "Örnek sıklığı ile gerçek olasılığın karıştırılmadığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-057",
+    "sourceAuditId": "B-057",
+    "contentHash": "465e54ed6f90637a7c7b8a385ba0add9b77b6185cfb09bbf52bd073aacdae736",
+    "decision": "kabul",
+    "reasoning": "Taşınanın yaşını hedef ortalamanın üstünde,kaynak ortalamanın altında seçmek iki ortalamayı birden artırır. Sayısal örnekte40yaşındaki kişi muhasebe50ortalamasının altında,bilgi işlem25ortalamasının üstündedir;çıktı60ve30olur. Bu örnek soruya ek kanıt değil cevapta mümkün model;şirkete giriş çıkış olmaması temizlemede doğru kapsamda açıklaştırılmış.",
+    "counterexample": "Verilen yaş örneği bütün koşulları sağlayan gerçek bir tanık olduğu için olanaksızlık karşımodeli yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Muhasebe(40+60)/2=50→60.",
+      "Bilgi işlem(20+30)/2=25→(20+30+40)/3=30.",
+      "Toplam çalışan sayısı4veyaş toplam150iki durumda da aynı."
+    ]
+  },
+  {
+    "id": "B-068",
+    "sourceAuditId": "B-068",
+    "contentHash": "a2e984f1a8ab2d70c8fb51085181270c5d9ee805be557b4484f2087fbdcd6816",
+    "decision": "kabul",
+    "reasoning": "Demli-şekerli içilebiliyorsa gizli özellik çifti bununla tam bir bit farkla ayrılır:yani demli-şekersiz veya açık-şekerli. Açık-şekersiz ikisinde de tam bir özelliği eşleştirir. Diğer ikili her olasılıkta0veya2eşleşme verir;içilmez. Sadeleştirme özel-veya kuralını açık koruyor;bilinen çayın içildiği bilgisi de kaynakta vardı.",
+    "counterexample": "Gizli dört özellik çiftinden tüketilen ilk çayla uyumlu yalnız iki durum kalır;ikisi de aynı ikinci cevabı verir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dört gizli(dem,şeker)durumu tam incelendi.",
+      "Demli-şekerli için tam1eşleşme veren iki durumun ikisinde açık-şekersiz için de tam1eşleşme bulundu."
+    ]
+  },
+  {
+    "id": "B-069",
+    "sourceAuditId": "B-069",
+    "contentHash": "a093e4678b18ce38a23b146b7c377b5e67881ec5f32d4587af969f7a7a0fe917",
+    "decision": "kabul",
+    "reasoning": "Defne'nin satırı ile Necmi'nin sütununun kesişimi iki uç değeri bağlar:Defne satır minimumu olduğu için D≤x;Necmi sütun maksimumu olduğu için x≤N. Ara kişi uçlardan biri olabilirse eşitlik doğrudur;cevap bunu düzeltmiş. DveNayrı kişiler ve tüm sayılar farklı olduğundan son eşitsizlik sıkıdır. Kaynak sayısal koşullar değişmemiş.",
+    "counterexample": "Kesişim bizzat Defne veya Necmi olduğunda eski katı ara eşitsizlik bozulur;mevcut zayıf eşitsizlik kanıtı bu durumları doğru kapsar.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Satır-minimumu≤kesişim≤sütun-maksimumu bağı doğrudan tanımlardan kuruldu.",
+      "KesişiminDveyaNolduğu sınır durumlar ayrıca kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-070",
+    "sourceAuditId": "B-070",
+    "contentHash": "27e6128a50088c810f05189f0c588275bc50e07666569e4e8b2c3ee1febe122b",
+    "decision": "kabul",
+    "reasoning": "Verilen3×3karenin3satır,3sütun,2köşegeni15eder.1..9dan seçilen toplamı15olan ayrı üçlülerin tümü tam bu8çizgidir. Her taş tek kez alındığından bir hücreye bir işaret koymaya ve üçlü15kazanmaya karşılık gelir;yalnız benzetme değil tam kazanma eşlemesi var.100beraberlik gözlemi kanıt olmadığı için çıkarılması koşul kaybı değil.",
+    "counterexample": "15eden fakat karede kazanma çizgisi olmayan ek üçlü bulunmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kare satır,sütun veiki köşegen toplamları kontrol edildi.",
+      "84farklı sayı üçlüsü içinde15edenlerin8tane olduğu veçizgi kümeleriyle aynı olduğu ayrıca sayıldı."
+    ]
+  },
+  {
+    "id": "B-075",
+    "sourceAuditId": "B-075",
+    "contentHash": "819dad472f06240c075571c2d0785f6657c7327f31cdf867d78a82dafc2df2dd",
+    "decision": "kabul",
+    "reasoning": "Necmi geri koşunca3L/8yol alırken tren girişe varır. Aynı sürede ileri yönde de3L/8giderdi ve6L/8eulaşırdı. Bundan sonra Necmi2L/8alırken trenLalır;hız oranı4,tam40km/saattir. Sabit tren hızı soru-aşamasında açık vardı;Necmi'nin iki yön için aynı10hızı korunmuş. Yeni kurucu ipucu yok.",
+    "counterexample": "Sabit hızlarda verilen iki eşzamanlı varışla başka tren hızı uyuşmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Denklemler:d/v=3L/80,(d+L)/v=5L/80çıkarılınca v40bulundu.",
+      "Trenin başlangıç uzaklığıd=1,5L>0;henüz köprüde olmama koşulu da sağlanıyor."
+    ]
+  },
+  {
+    "id": "B-081",
+    "sourceAuditId": "B-081",
+    "contentHash": "f6cc8df08cd79f6c901263684d136d6fa2a5659f9a1a540f56fc66de5de75b70",
+    "decision": "kabul",
+    "reasoning": "Gerçek galibiyet oranı0,75eşitsizliği W−3Lnin işaretiyle eşdeğerdir. Bu tamsayı yalnız galibiyette+1,yenilgide−3değişir. Ocak-aralık arasında negatiften pozitife geçerken ilk pozitifliğe giden artış+1olacağından0mutlaka görülür. Ocaktan itibaren enazbir maç bulunduğu için W=L=0paydasız durum çözüm sayılmıyor. Tüm geçmişin veher maç sonrası hesabın korunduğu görüldü.",
+    "counterexample": "Oran yalnız yuvarlatılmış gösterge olsaydı ayrı sorun olurdu;soru gerçek oranı soruyor ve böyle bir gösterge koşulu eklemiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "W/(W+L)<3/4⇔W−3L<0dönüşümü kontrol edildi.",
+      "+1/−3adımlı tamsayıda negatiften pozitife0atlanamaz kanıtı kuruldu."
+    ]
+  },
+  {
+    "id": "B-083",
+    "sourceAuditId": "B-083",
+    "contentHash": "3c88e6fc36dd608b085f1dd736df92c36c6b2d8bd1e09ccc139f792bcac300d3",
+    "decision": "kabul",
+    "reasoning": "Defne'nin4makasına karşı Necmi kendi makasını atamaz;Necmi'nin diğer bütün hamleleri3taş+1kâğıt olduğundan bu dörtlü zorunlu eşleşir. Kalan6makas daDefne'nin2taş+4kâğıdına gider. Kazanma toplamı7ve3tür. El sıralarını bilme gereği yok;tamamı hamle sayıları veberaberlik yokluğundan çıkıyor.",
+    "counterexample": "Aynı hamle toplamları ve sıfır beraberlikle farklı galibiyet sayısı veren eşleşme yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Necmi3taş→Defne4makasın3ü:3galibiyet.",
+      "Necmi1kâğıt→kalanmakas:1yenilgi.",
+      "Necmi6makas→Defne2taş+4kâğıt:2yenilgi4galibiyet;toplam7/3."
+    ]
+  },
+  {
+    "id": "B-086",
+    "sourceAuditId": "B-086",
+    "contentHash": "051c57ab4a7a1fc110fc56d703a997dc392e40ff02c79bd16c9150fafe9626a1",
+    "decision": "kabul",
+    "reasoning": "Şoförün sefer başına7ortalaması toplam28yolcu eder. Dolu her seferde enazbir doğru tanık bulunur ve o seferin14kişi olduğunu söyler;bu nedenle her dolu sefer14tür.28toplam yalnız iki dolu sefere izin verir;diğeriki boştur. Boş seferin tanığı olmayışı gözlem farkını açıklar. Kaynaktaki duraksızlık veherkesin birkezyolculuğu korunmuş.",
+    "counterexample": "Aynı28toplam veher dolu sefer14koşulunda başka dolu/boş sayısı yok;yalnız sefer sırası altı biçimde değişebilir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "4×7=28ve28/14=2dolu sefer hesaplandı.",
+      "(14,14,0,0)ın6sıralaması aynı ifadeleri sağlar;cevap sırayı belirlemiyor."
+    ]
+  },
+  {
+    "id": "B-088",
+    "sourceAuditId": "B-088",
+    "contentHash": "8d2b8eb69d4a9bf39d56d822686617f684d3a92866a6a6169b23c5e2a1c56561",
+    "decision": "kabul",
+    "reasoning": "Her kişi gizli nnumarası alıp adını n+1kılıfına koyunca kendi nkılıfında bir önceki numaranın adı bulunur;kimse kendisini seçmez veher isim tam bir kez okunup ödenir. Bir kişinin bildiği kendi nsi veönceki kişinin adı,sonraki numaranın sahibini tekleştirmez;öteki iki kişi yer değiştirerek aynı özel görünümü verir. Yazma,okuma veödeme gizliliği çözümde yapılan izinli uygulama adımlarıdır;kaynakta bunları yasaklayan bir gözleme kuralı yoktur.",
+    "counterexample": "Ödemeler veya isim koymalar başkalarınca gözlenirse gizlilik bozulabilir;mevcut cevap bu eylemlerin gizli yapılmasını planın parçası olarak açık söylüyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "4kişiye1..4atanmasının24permütasyonu veherbirinde4kişinin özel görünümü bağımsız tarandı.",
+      "Her özel görünümde kendi hesabını ödeyen için tam2aday kaldığı kontrol edildi.",
+      "Her atamada ödemeler tekrarsız4lüdöngü;kimse kendine ödeme yapmıyor."
+    ]
+  },
+  {
+    "id": "B-090",
+    "sourceAuditId": "B-090",
+    "contentHash": "fe5803638780124b4557e405d43d681da39c5951c6798f58bbaf3161b479377b",
+    "decision": "kabul",
+    "reasoning": "Necmi kendi değerine göre3eşit parça oluşturursa hangi parça kalırsa kalsın1/3ünü korur. Defne'nin üç parçaya verdiği değerlerin en küçüğü bütünün ençok1/3üdür;onu bırakıpiki parçayı alınca enaz2/3ünü alır. Böylece tat farkı vekesime güvenmeme kaynağındaki öznel pay hedefi karşılanır. Ters plan daaynı mantığın rol/pay değişimidir;örnek somut kesim biçimi soruya eklenmemiş.",
+    "counterexample": "Olağan bölünebilir pidenin parça değerlerinin toplandığı pay modelinde karşıörnek yok;tek fiziksel gram eşitliği iddia edilmiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Necmi'nin3eşit öznel değerinden kalan1/3garantisi kontrol edildi.",
+      "Defne için küçükparça≤toplam/3→diğerikisi≥2toplam/3eşitsizliği kuruldu.",
+      "AlternatifteDefne3eşit bölerkenNecmi en büyük parça≥1/3seçimiyle iki payı da koruyor."
+    ]
+  },
+  {
+    "id": "B-091",
+    "sourceAuditId": "B-091",
+    "contentHash": "73f28001bde57d5be48dda1eb60011fd7a944c5ee52b7bd8da917eca48c2c173",
+    "decision": "kabul",
+    "reasoning": "Fiyat koyanın gerçek toplam değeriPise yaP/2para alır yaPdeğerindeki makineyiP/2ödeyerek alır;her iki sonucun net değeriP/2dir. Seçen kişinin değeriVise P≤Vdurumunda alıp V−P/2≥V/2korur;P≥Vdurumunda satıp P/2≥V/2korur. Bu güvence için fiyat koyan gerçek değerini seçebilir;ona dürüst olmak zorundasın gibi yanlış teşvik iddiası yapılmıyor. Makineyi satmama,ödemegücü,yarı ortaklık korunmuş.",
+    "counterexample": "Fiyat koyan stratejik olarak farklı fiyat seçebilir;mevcut cevap bunun imkânsızlığını söylemez ve gerçek değeri seçerek garanti kurmasını anlatır.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Fiyatkoyanın alıcı/satıcı iki dalında netP/2değeri hesaplandı.",
+      "Seçen içinP≤VveP≥Vdalları ayrı eşitsizliklerle kontrol edildi.",
+      "Kaynak cevabın zorunlu dürüstlük iddiasının temiz metinde kaldırıldığı doğrulandı."
+    ]
+  },
+  {
+    "id": "B-105",
+    "sourceAuditId": "B-105",
+    "contentHash": "d8eddf7a1af3b662b7b7743d98583bdbf228dcab7b04f421511f1fbdc53ba42f",
+    "decision": "kabul",
+    "reasoning": "Altyazının esprinin son sözcüğünü konuşma bitmeden göstermesi erken salon gülüşünü,dili dinleyen kişinin replik bitişindeki gülüşü deKerem'i açıklar. Yerli filmde bu metin/ses farkı bulunmaması ikinci gözlemle uyumludur. Altyazıyı kesin soru olgusu yapmamış;iki gözleme uygun olağan düzen olarak cevapta kurmuş. En iyi anlayan karakter yorumu kaldırılması kanıt kaybı değil yanlış kesinliğin temizlenmesidir.",
+    "counterexample": "Başka gecikme nedenleri de olabilir;metin tek zorunlu neden istemediği için çokluk çözümü bozmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yabancı filmde erken okuma/geç ses veyerli filmde ortak ses zamanlaması iki gözlem üzerinde kontrol edildi.",
+      "Sade soruya yeni bir altyazı olgusu eklenmediği,kurgunun yalnız cevapta olası model olduğu kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-106",
+    "sourceAuditId": "B-106",
+    "contentHash": "36728fe4a77c0f455063b7a149bcf659e4e3036da3b712550af665892cd4cd11",
+    "decision": "kabul",
+    "reasoning": "Yirmi yıllık iş-günü sabah/akşam yakınlığı düzenli servis yolculuğuna,arkadan tanıma sürücünün ensesine,göz tanışıklığı dikiz aynasına karşılık gelir. Üç ipucu grubu aynı fiziksel görüş düzenini destekler;cevap rastgele bir gizli meslek tahminiyle yetinmiyor. Bütün süre,mesafe veiki yönlü aşinalık korunmuş;yalnız tek zorunlu geçmiş iddiası yumuşatılmış.",
+    "counterexample": "Aynı düzenli yakınlık veaynadan/arkadan görüşü sağlayan başka ulaşım rolleri de kabul edilebilir;son metin bunu açıkça dışlamıyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İş-günü×iki yarım saat ritmi servis gidiş-dönüşüyle eşlendi.",
+      "Yolcu→ense,şoför→dikiz aynası gözleri görüşleri ayrı ayrı kontrol edildi.",
+      "Kaynakla süre,göz,arkadan tanıma veyakınlık koşulları karşılaştırıldı."
+    ]
+  },
+  {
+    "id": "B-108",
+    "sourceAuditId": "B-108",
+    "contentHash": "dde88109aac07e9cae645f81ab514a466fe051e831affe2005db0e5792ee745a",
+    "decision": "kabul",
+    "reasoning": "Ferhat'ın sözü doğruysa yalnızFâşıktır veöteki iki ayrı-olma ifadesi de doğru çıkar;toplam3doğru,tek yanlış koşuluna aykırı. Bu yüzdenFsözüyanlış,kalaniki doğrudur. BunlarKveMyiFden zıt ama birbirlerine aynı yapar;yalnızFâşık dalı elenince KveMâşık,Fdeğil tek durum kalır. Oyundaki rol adlarını gerçek oyuncu adlarından ayırmak kaynak anlamını sadeleştiriyor.",
+    "counterexample": "Sekiz aşk durumundan başka tek-yanlış modeli yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "8(K,M,F)durumu bağımsız tam tarandı;tek çözüm(true,true,false).",
+      "Mecnun'un yalnız birinin âşık olmaması ifadesinin iki kişi için tam farklı durum anlamı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-110",
+    "sourceAuditId": "B-110",
+    "contentHash": "d74d4f05c6da3efcd9a4a51661601c78fd79f8b6fc4a3b924b09e36660610975",
+    "decision": "kabul",
+    "reasoning": "Kaynakta da renk sırası bilinmiyor vebütün notlar doğruydu;bu kurucu koşullar temiz metinde korunmuş. Sarı5,beyaz3zorunlu;her iki renkten de en aziki konum uzaktaki mavi yalnız1olur. Siyah2,kırmızı4kalır. Beyazın çıkış adayları1ve5;4teki kırmızıya uzaklık5i eler ve1mavi kalır. Cevap bütün yerleştirme zincirini veriyor.",
+    "counterexample": "Beş notu birlikte sağlayan başka yerleşim veya çıkış bulunmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "120renk sırası×5çıkış=600model bağımsız tarandı.",
+      "Tek model mavi-siyah-beyaz-kırmızı-sarı veçıkış1bulundu.",
+      "Bilinmeyen sıra veher notun doğruluğunun originalQuestionda zaten bulunduğu kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-111",
+    "sourceAuditId": "B-111",
+    "contentHash": "8beca84298e3f44d79bece136f5d81a691129e39be748f534b9da3ec7af519dc",
+    "decision": "kabul",
+    "reasoning": "Yeni tam eleme kanıtı yedi doğru-gün seçeneğini doğru grupluyor. Tsalı/çarşamba/pazariseilkveüçüncü söz doğru olacağı için iki ziyaretin aynı haftalık doğru güne denk gelmesi gerekir;üç ardışık günde bu mümkün değil. Tpazartesi/cumartesiiseilk ziyaretT,ikinci ziyaret salı/pazarolup ikinci söz de doğru çıkar. Kalanperşembe/cumada üçüncü söz doğru veüçüncü ziyaretT;perşembe seçimi ikinci günü çarşambayaparak yinefazladandoğru üretir. Cuma tek uyumludur. Haftalık kural anlatıcı olgusu veElif'e ait alıntılar doğru korunmuş.",
+    "counterexample": "Diğer altı doğru-gün seçeneği üç günlük sözlerden en az biriyle çelişir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "7doğru gün×7başlangıç=49model bağımsız yeniden tarandı.",
+      "Tek çözüm doğruCuma,ziyaretlerÇarşamba-Perşembe-Cuma.",
+      "Cevabın7günü3+2+2olarak eksiksiz veçakışmasız elediği kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-117",
+    "sourceAuditId": "B-117",
+    "contentHash": "1e410dd76c68e45cf5ff1a257b31fb876814e5b50a19159acdd006cdff725215",
+    "decision": "kabul",
+    "reasoning": "Dedenin baktığı duvarda çocukların gölgelerinin görünmesi,arkasını dönmeden onların hareketini izleyebilmesini sağlar. Işık çocukların arkasından gelince gölgeler dedenin önündeki duvara düşebilir;sabah karşı yönde bu ipucu kaybolabilir. Aynı yer,gözlük veişitme korunurken zaman farkını fiziksel mekanizma açıklar. Cevap yeni bir pusula yönünü soru koşulu ilan etmediği için kurucu ipucu icat etmiyor.",
+    "counterexample": "Başka güneş yönündeki bahçelerde bu düzen olmayabilir;soru bu olaya uygun nasıl bir düzen olabileceğini soruyor,her bahçede kazanma garantisi istemiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Duvar-dede-çocuklar-güneş doğrultusunda gölgelerin dedenin baktığı yüzeye düşebildiği geometrik yerleşim kuruldu.",
+      "Sabah ışığı karşı yöne alınca duvar ipucunun kaybolması kontrol edildi.",
+      "Oyun sırasında dönmeden gölge gözlemi iletam hareket anında dönme bağlantısı incelendi."
+    ]
+  },
+  {
+    "id": "B-121",
+    "sourceAuditId": "B-121",
+    "contentHash": "e1fcd5833285ea2a096c5234e76509816e08eb02f333d502e3b261641ac6fd18",
+    "decision": "kabul",
+    "reasoning": "Tek minibüsün sabah köyden şehre,akşam ters yöne çalışması ziyaret asimetrisini doğrudan üretir. Köyde yaşayan sabah gidip işini görür veakşam döner;şehirden köye giden akşam varıpminibüsün ertesi sabahki dönüşünü bekler. Günde birgidiş-dönüş vearaç kısıtları kaynakta var;şoförün evi veya yeni gizli sefer yok. Son cevap zorunluluğu minibüsle dönüş bağlamında doğru sınırlandırıyor.",
+    "counterexample": "Yürüyerek40kmgitmek gibi başka yolculuk türleri minibüs tarifesi sorusunun hedefi değil;cevap bunların fiziksel imkânsızlığını iddia etmiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yusuf:sabahköy→şehir,akşamşehir→köy;Necmi:akşamşehir→köy,ertesisabahköy→şehir çizelgesi kuruldu.",
+      "Tek gidiş-dönüşün dört aşamalı ziyaret modelini veiki farklı geceleme sonucunu sağladığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-122",
+    "sourceAuditId": "B-122",
+    "contentHash": "49e88d953538605f6b49cecc2ffea1585da0259d88a906cf12850dfe8593a6c4",
+    "decision": "kabul",
+    "reasoning": "1920ile1970ler Türkiye'deki harf değişiminin iki tarafıdır. Sağdan-sola yazan sol el yeni satırın boş tarafına ilerlerken,soldan-sağa yazanda ıslak satırın üstüne gelebilir. Aynı tutuş vekuruma hızı altında farkı yazı yönü açıklar. Ülke veözel yazı uygulamasını tekzorunlu tarih diye değil soruya uygun olağan tarihsel model olarak cevapta verdiği veevrensel solaklık yasası kurmadığı için geçerli. Kaynakta yıllar veiki kalem türü zaten bulunuyordu.",
+    "counterexample": "Başka el-kâğıt yerleşimleri başka sonuç verebilir;cevap bu tek olayın mümkün mekanizmasını açıklıyor,her solak için mutlak iddia değil.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "1928Arapkökenli yazıdan Latin harflerine geçişin iki verilen tarih arasına düştüğü kontrol edildi;öncekiMEBkaynağı bu olguyu doğruluyor.",
+      "Tutuş vekuruma sabitken ilerleme yönünün mürekkep temasını değiştirmesi geometrik olarak değerlendirildi.",
+      "Güncel kaynakta1920,1970ler,solaklık veaynı tutuş/kuruma koşullarıyla karşılaştırıldı."
+    ]
+  }
+]

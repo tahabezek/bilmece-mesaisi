@@ -1,0 +1,206 @@
+[
+  {
+    "id": "T01",
+    "title": "Kutuların arasındaki sır",
+    "question": "Bir kitap kulübünde herkes aynı boy kâğıtla sardığı bir kitabı hediye getiriyor. Kitaplar tek tek, dar bir kutuda üst üste bırakılıyor; her yeni kitap en üste geliyor. Derya en son kitap bırakan kişi. Sonra, hediye getirilirken odada bulunmayan iki görevli devreye giriyor. Birincisi kutudaki kitapları yalnız en üstten alarak, boş ikinci kutuya yine üst üste koyuyor. İkincisi de aynı işlemi ikinci kutudan boş üçüncü kutuya yapıyor. Arada başka hareket yapılmıyor. Görevliler hiçbir kitabın kime ait olduğunu bilmiyor. Bu yüzden kulüp başkanı artık üstteki hediyenin sahibinin anlaşılamayacağını düşünüyor. Kitapların bırakılış sırasını bilen ama paketlerin içini hiç görmeyen biri yine de üçüncü kutunun en üstündeki kitabın Derya'dan geldiğini kesin söyleyebilir mi?",
+    "answer": "Evet. İlk görevli kitapların sırasını tersine çevirir; Derya'nın en üstteki kitabı ikinci kutunun dibine gider. İkinci görevli bu ters sırayı bir kez daha tersine çevirir. Derya'nın kitabı yeniden en üste gelir. Görevlilerin sahipleri bilmemesi, kitabın izlenebilir sırasını ortadan kaldırmaz.",
+    "reasoning": "Kitaplar ilk kutudan üstten alınıp yeni yığının üstüne konduğu için ilk çıkan kitap en altta kalır. İkinci aktarım aynı dönüşümü geri alır. Dolayısıyla başlangıçtaki bütün sıra korunur; Derya'nın kimliğini paket üzerindeki bir işaretten öğrenmek gerekmez. Bırakılış sırasını bilen kişi, bilinen hareketleri izleyerek sahip ile konum bağını korur.",
+    "mechanism": "Birbirinin etkisini geri alan iki sıraya çevirme işlemi; işi yapanların bilgisizliğini, işlemin önceki ilişkiyi silmesiyle karıştırmamak.",
+    "misdirection": "Kimliği bilmeyen kişilerin araya girmesinin tek başına hediyeyi anonimleştirdiğini sanmak; iki aktarımı karıştırma gibi okumak.",
+    "strongestObjection": "Bu taslakta iki aktarımın birbirini geri alması deneyimli izleyici için kolaydır; soru açıkça üstten alma ve üste koymayı söylediği için işlem görünür. Bunu gizlersek bütün koşullar verilmemiş olur. Ana fikir yeni bir sıralama buluşu değil, anonimlik iddiasının yanlış gerekçesini somut bir olayda göstermek. Kullanıcının yüksek sürpriz beklentisini taşıyıp taşımadığı bağımsız denetimde katı değerlendirilmeli.",
+    "alternativeAnswers": [
+      "Biri paketleri renklerinden veya içindeki kitaptan tanıyabilir; çözüm bunu gerektirmez ve hiçbir paket işareti kullanmaz.",
+      "İkinci görevli kitapları alta koyarsa veya iki kitabı birlikte alırsa sonuç değişebilir; soru tek tek üstten alıp yeni yığının üstüne koymayı açıkça şart koşuyor.",
+      "Başkanın amacı yalnız görevlinin sahibini bilmemesiyse bu koşul gerçekten sağlanır; fakat bırakılış sırasını bilen başka birinin de kimliği çıkaramaması ayrı ve daha güçlü iddiadır."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu turda önce üstten al/üste koy durum modeli kurularak ardından kitap kulübü öyküsü yazıldı. Başka bir öykü, bilmece veya makaleden uyarlama yapılmadı. Dünya çapında ilk olduğu iddia edilmiyor. Dar benzerlik taraması henüz yapılmadı.",
+    "originality": "Bu çalışma için kurulan somut kurgu. Genel tersine çevirme ailesi bilinen bir mantık ailesidir; yeni teorem iddiası yok.",
+    "difficulty": 2,
+    "quality": 3,
+    "selfVerdict": "GELİŞTİR/YEDEK: Tam ve doğrulanabilir kendi kurgu denemesi. Yüksek zorluk veya büyük yaratıcı sıçrama diye sunulmamalı. Beş sayısını doldurmak için daha zayıf modeller eklenmedi.",
+    "estimatedReadSeconds": 61,
+    "archiveOverlap": "İki güncel panelin mekanizma listesi ve eski 33 kayıttaki somut çözümlerle karşılaştırıldı. S15 farklı özel bilgilerden açık konuşmayla ortak gizli bilgi üretiyordu; burada yeni sır üretilmiyor, başlangıçtaki sıra ilişkisinin silinmediği görülüyor. H20 iki ayrı kurum adının arkasındaki aynı kontrolü gizliyordu; burada sahte kurum ve işbirliği yok. C04 resmî boş kâğıdı bir tur önden taşıyarak giriş/çıkış kimliğini değiştiriyordu; burada hiçbir parça değiştirilmiyor, iki işlem ilk konumu geri getiriyor. Y14 dairesel sıranın dönmeyle değişmemesiydi; burada doğrusal sıranın iki ayrı ters çevirmeyle geri gelmesi ve anonimlik iddiası var. Geniş sıralama/ilişki ailesi ortak; sahne değişimini otomatik yeni mekanizma saymıyorum.",
+    "stateModel": {
+      "objects": "Aynı dış görünüşlü dört kitap; her biri tek bir verene bağlı.",
+      "state": "Yığının dipten tepeye sıralı kitap kimlikleri.",
+      "allowedOperation": "Kaynak yığının tepesinden tek kitap çıkarıp boş hedef yığının tepesine koy; kaynak boşalana kadar tekrarla.",
+      "startKnowledge": "Gözlemci bırakılış sırasını biliyor; görevliler verenleri bilmiyor.",
+      "claim": "İki tam aktarımın ardından başlangıçtaki dip-tepe sırası aynen geri gelir; en son bırakılan hediye en üsttedir."
+    },
+    "needsVisual": true
+  },
+  {
+    "id": "T02",
+    "title": "Boş kutunun iki işi",
+    "status": "HAM TASLAK",
+    "question": "Bir müzede ahşap eşya süsleme atölyesi yapılıyor. Katılımcılar süsleyecekleri kendi eşyalarını getiriyor; boyalar ve fırçalar salonda veriliyor. Girişte getirilen eşya kontrol edilip üzerine bir katılımcı etiketi yapıştırılıyor. Çıkışta yalnız etiketin aynı eşyanın üzerinde olup olmadığına bakılıyor. Bir adam içi boş, küçük kapaklı bir kutu getiriyor ve bütün atölye boyunca kutunun dışını boyuyor. Çıkmadan önce sergilenen küçük bir figürü alıyor; figür kutuya rahatça sığıyor. Adam figürü yanında götürdüğünde kutusunda gizli bölme yok ve etiket de gerçek. Girişte boş olduğu görülmüş bu kutu neden adamın planı için özellikle kullanışlı olabilir?",
+    "answer": "Kutu girişte süslenecek eserin kendisidir; bu yüzden boş olması şüpheli değil, normaldir. Çıkışta ise aynı eşya, içine sonradan konan figürün taşıyıcısı olur. Etiket kutunun girişte kontrol edildiğini gösterir; kutunun içinin çıkışa kadar boş kaldığını göstermez. Adam bir kontrol nesnesini, daha sonra kontrol edilmeyen bir taşıma kabına dönüştürmüştür.",
+    "reasoning": "Atölyenin getirilmesi istenen şey ile çıkışta taşınan şey aynı kutu olabilir; fakat aynı kutunun işlevi ve içeriği sabit değildir. Birinci ayrıntı boş kabın neden meşru biçimde içeri alındığını; ikinci ayrıntı gerçek etiketin nasıl yanlış bir güvenceye dönüştüğünü açıklar. Planın amacı kutunun kendisini çalmak değildir.",
+    "mechanism": "Aynı nesnenin önce işlem yapılacak ürün, sonra taşıma kabı olması; nesneye ait eski kontrol bilgisini yeni içeriğe yaymak.",
+    "misdirection": "Girişte boş kontrol edilmiş bir kabı çıkışta da boş sanmak; kutuyu yalnız getirilen eşya olarak düşünmek.",
+    "strongestObjection": "Soru kontrol kuralını ve kutuya sığan figürü açık verdiği için çözüm kolaylaşmış olabilir. Gerçek müze güvenliğini temsil etmeyen, dar bir kurgu. Ham taslakta asıl değerlendirilecek şey, iki rolün birleşiminin şaşırtıcı bulunup bulunmadığı.",
+    "alternativeAnswers": [
+      "Figürü başka bir cebe saklamak fiziksel olarak mümkün olabilir; fakat boş kutuyu niçin özellikle seçtiğini açıklamaz.",
+      "Adam kutuyu başkasına ait değerli bir eşyanın kopyası yapmak için getirmiş olabilir; bu soru o yönde bir veri taşımıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Kaynak aranmadan bu tur için yazılmış ham kurgu. Önce 'işlem gören nesne → başka nesnenin taşıyıcısı' durum geçişi kuruldu. Hazır bir müze olayı veya bilmece uyarlanmadı; dünya çapında ilk olma garantisi yok.",
+    "originality": "Bu çalışma için olay modeli ve sahne; kontrol edilen kabın içeriğinin değişebilmesi genel bir mantık ailesidir.",
+    "difficulty": 2,
+    "quality": 3,
+    "selfVerdict": "HAM TASLAK: Henüz eleme veya öneri kararı yok; tam model üzerinden karşı örnek ve ipucu dozu denetlenecek.",
+    "estimatedReadSeconds": 51,
+    "archiveOverlap": "C01'de değişen başvuru sürümüyle eski onay kullanılıyordu; burada belge veya sürüm yok, getirilen eşyanın hem sanat nesnesi hem kap olması var. C04 gerçek resmî yaprakları zincirle değiştiriyordu; burada hiçbir eşya kimliği değiştirilmeden aynı kapta yeni içerik taşınıyor. H17'de iki hizmet anahtar bilgisinin kopyasını sağlıyordu; bu taslak kopyalanabilir erişim bilgisine dayanmıyor. Kontrolün kapsamını genişletme üst ailesi ortak.",
+    "stateModel": {
+      "initial": "Kutu boş ve katılımcının süsleyeceği eşya; giriş kontrolü bu anda yapılır.",
+      "middle": "Aynı kutu boyanmış çalışma ürünü; etiket kutu kimliğini korur.",
+      "final": "Kutu kimliği değişmeden içine figür konur; çıkış kuralı yalnız etiket/eşya eşleşmesini kontrol eder.",
+      "claim": "Giriş kontrolünün doğruluğu, çıkıştaki içeriği doğrulamaz."
+    },
+    "needsVisual": false
+  },
+  {
+    "id": "T03",
+    "title": "Doğru paltolar, yanlış şemsiyeler",
+    "status": "HAM TASLAK",
+    "question": "Bir çocuk şenliğinde Deniz ile Efe'nin birer paltosu ve birer şemsiyesi var. Paltoların içindeki adlar gerçek sahiplerini gösteriyor; çocukların birbirinden palto ödünç alması yasak değil. Giriş görevlisi her çocuğun şemsiyesini, o anda üzerinden çıkardığı paltoyla aynı askıya asıyor. Çıkış görevlisi ise her paltoyu içindeki adı okuyarak sahibine veriyor ve aynı askıdaki şemsiyeyi de yanına ekliyor. İki görevli de bu kuralları eksiksiz uyguluyor; askılarda sonradan hiçbir değişiklik yapılmıyor. Deniz ile Efe çıkarken kendi paltolarını alıyor ama ikisinin şemsiyesi de ötekinin elinde. Bu nasıl olmuş olabilir?",
+    "answer": "İçeri girerken birbirlerinin paltosunu giymişlerdir. Deniz'in şemsiyesi Efe'nin paltosuyla, Efe'ninki Deniz'in paltosuyla aynı askıya asılır. Çıkışta paltolar gerçek sahiplerine dönünce, onlara eşlik eden şemsiyeler ters kişilere gider. İlk görevli şemsiyeyi paltoyu giyene göre, ikinci görevli paltoyu onun sahibine göre eşleştirmiştir.",
+    "reasoning": "İki eşleştirme kendi kuralı içinde doğrudur, fakat aynı ilişkiyi kullanmaz: 'o anda giyen' ile 'sahibi' farklı olabilir. Girişteki borç ilişkisi, çıkışta paltoların doğru sahiplerine dönmesiyle görünmez hale gelir; yanlışlık şemsiyelerde kalır.",
+    "mechanism": "Bir işin ilk yarısında taşıyıcıya, ikinci yarısında asıl sahibe bağlanan eşyaların iki doğru yerel eşleştirmeyle yanlış kişiye ulaşması.",
+    "misdirection": "Her palto sahibine doğru verildiyse yanında duran şemsiyenin de aynı sahibin olması gerektiğini sanmak; giymekle sahip olmayı özdeş saymak.",
+    "strongestObjection": "Ödünç alma olanağı açıkça söylendiği için cevap çok yaklaştırılmış olabilir. Bunu kaldırmak ise doğal bir geçmiş olayı olasılığını gizleyebilir. Ham taslak iki yarım işin farklı ilişkileri izlemesinin tek başına yeterince düşündürüp düşündürmediğini sınamaya yönelik.",
+    "alternativeAnswers": [
+      "Şemsiyeleri girişte yanlış çocuklar taşıyor olsaydı da bir karışıklık kurulabilir; soru çocukların kendi şemsiyelerini bıraktığı okumaya dayanıyor. Bu belirsizlik gerekiyorsa açıklaştırılmalı.",
+      "Askılara sonradan müdahale etmek sonucu açıklayabilirdi; soru bu yolu dışlıyor.",
+      "Sahip adlarının yanlış dikilmiş olması da başka bir yol olurdu; adların gerçek sahipleri gösterdiği açık koşul bunu dışlıyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce iki ilişki modeli kuruldu: eşyanın o andaki taşıyıcısı ve gerçek sahibi. Sonra bunları kullanan iki görevli ve palto/şemsiye sahnesi yazıldı. Kaynak araması yapılmadı; dünyada ilk olduğu iddia edilmiyor.",
+    "originality": "Bu çalışma için somut olay; sahiplik ile taşıma ilişkilerinin farklılığı yeni bir genel fikir değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TASLAK: Erken elenmedi; soru koşulları ve olası ek karışıklıklar bağımsız incelemeye açık.",
+    "estimatedReadSeconds": 49,
+    "archiveOverlap": "C06'da sıra hakkına erişmek için bisikletin sahibi değişiyordu. Burada hiçbir mülkiyet değişmiyor ve sıra satın alınmıyor; iki görev farklı ilişkilere göre eşleştiriyor. H19'da insanlar birbirinin görünümüne girip yanlış olay eşleştirmesiyle yakalanıyordu; burada kılık veya aldatma yok. S03 tercih uyumu/eşleşme istikrarı yerine iki farklı aidiyet ölçütü kullanılıyor.",
+    "stateModel": {
+      "people": [
+        "Deniz",
+        "Efe"
+      ],
+      "ownership": "Her kişinin bir palto ve bir şemsiyesi var; mülkiyet süreç boyunca değişmez.",
+      "entryRule": "Şemsiyeyi, o anda giyilen paltoyla eşleştir.",
+      "exitRule": "Paltoyu gerçek sahibine, şemsiyeyi ise paltoyla birlikte ver.",
+      "candidateState": "İkisi girişte ötekinin paltosunu giyer; kendi şemsiyesini taşır.",
+      "claim": "Çıkışta palto eşleşmesi doğru, şemsiye eşleşmesi çapraz olur."
+    },
+    "needsVisual": false
+  },
+  {
+    "id": "T04",
+    "title": "Korumasını istediği sandık",
+    "status": "HAM TASLAK",
+    "question": "Bir koleksiyoncunun depoda dışarıdan birbirinin aynı görünen iki ağır sandığı var. Birinde eşsiz bir eser, diğerinde değersiz ambalajlar bulunuyor; hangisinin dolu olduğunu yalnız koleksiyoncu biliyor. Sandıklar kilitli, dışarıda bekleyen bir adam içlerini göremiyor. Adam iki sandığı da taşıyabilecek bir araç bulabilecekken, kapıya yalnız tek sandıklık küçük bir taşıma arabası getiriyor. Ardından koleksiyoncuya depoya az sonra tavandan su ineceğini söylüyor; gerçekte böyle bir tehlike yok. Kendisi sandıklara dokunmadan koleksiyoncunun neyi arabaya koyacağını izliyor. Neden iki sandığa da yetecek bir araç yerine yalnız bir sandıklık yer hazırlamış olabilir?",
+    "answer": "Koleksiyoncunun önce hangisini kurtaracağını görmek istiyor olabilir. Yalnız bir sandıklık hazır yer bırakıp aciliyet yaratarak, adamın bilgisini doğrudan sormadan kendi koruma seçimine yansıtmayı umar. İki sandığı birden götürebilseydi koleksiyoncu ikisini de kurtarabilir, hangi sandığın değerli olduğunu belli etmeyebilirdi.",
+    "reasoning": "Küçük arabanın kapasitesi bir eksiklik değil, iki sandık arasındaki önceliği görünür kılmaya yarayan kısıttır. Sahte tehlike ise koleksiyoncuya değerli olanı önce koruma gerekçesi verir. Plan koleksiyoncunun doğal karşı hamlesini bilgi kaynağı yapar; başarının garantisi değildir.",
+    "mechanism": "Karşı tarafın koruyucu davranışını seçim yapmaya zorlayan dar bir olanakla birleştirip gizli önceliğini öğrenmeye çalışmak.",
+    "misdirection": "Daha çok taşıma kapasitesinin her durumda daha yararlı olduğunu düşünmek; alarmın amacını mala zarar vermek veya kaçışı kolaylaştırmak sanmak.",
+    "strongestObjection": "Koleksiyoncu yalana inanmayabilir, arabadaki seçimi özellikle yanıltabilir veya başka bir yardım çağırabilir. Bu nedenle soru kesin strateji değil mümkün amaç soruyor. Sandıkların ağırlıkla ayırt edilemediği ve koleksiyoncunun kısa sürede birini seçmesi gibi noktalar ham taslakta ayrıca sınanmalı.",
+    "alternativeAnswers": [
+      "Adam yalnız bir sandığı çalmayı planladığı için küçük araç getirmiş olabilir; bu tek başına sahte aciliyetle sahibinin seçimini izlemesini açıklamaz.",
+      "Koleksiyoncu değerliyi önce değil en son çıkarmayı tercih edebilir. Bu, planı garanti olmaktan çıkarır; adamın neyi umduğunu açıklama olarak bırakır.",
+      "Adam, boş sandığın ambalajlarının suyla bozulmasını istemiş olabilir; sorudaki koleksiyoncunun davranışını izleme ayrıntısı bu amacı zayıf destekler."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Kaynak aranmadan bu tur için kurgu. Önce 'gizli önceliği bilen kişi + tek nesnelik koruma olanağı + görünür seçim' modeli kuruldu. Belirli bir gerçek olay veya hazır bilmece uyarlanmadı; benzer planların dünyada hiç kullanılmadığı iddia edilmiyor.",
+    "originality": "Kendi somut olay denemesi; rakibin doğal savunma tepkisinden bilgi edinmek genel bir mantık ailesidir.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TASLAK: Psikolojik tepkiyi kesinleştirmeden çalışan mümkün amaç olarak incelenecek; henüz öneri veya eleme yok.",
+    "estimatedReadSeconds": 45,
+    "archiveOverlap": "H03'te düşük kaliteli ilan hedef kişileri filtreliyordu; burada aynı kişinin iki nesne arasındaki önceliği görünür hale getiriliyor. S17'de itiraf daha ağır suçlamayı çürütüyordu; burada suçlama veya öz gönderme yok. A03 kontrollü yanlış haberin düşmanın dilindeki etiketiyle eşlenmesiydi; burada yanıt mesajı değil sahibin fiziksel koruma seçimi izleniyor. Kontrollü uyaran üst ailesi akraba.",
+    "stateModel": {
+      "privateFact": "Değerli eserin hangi sandıkta olduğu yalnız koleksiyoncuda.",
+      "observerConstraint": "Dışarıdaki kişi içerikleri göremiyor ve sandıklara dokunmuyor.",
+      "intervention": "Tehlike algısı oluştur ve yalnız bir nesne için görünür kurtarma yeri sun.",
+      "predictedButNotGuaranteedResponse": "Koleksiyoncu değerli sandığı önce arabaya koyar.",
+      "claim": "Bu davranış gerçekleşirse adam gizli önceliğe dair bilgi edinir; bütün izinli davranışlarda sonuç garantilenmez."
+    },
+    "needsVisual": false
+  },
+  {
+    "id": "T05",
+    "title": "Tabureyi tezgâha koyan temizlikçi",
+    "status": "HAM TASLAK",
+    "question": "Bir atölyede çamurlu bir tabure, kirli bir tezgâh ve kirli bir zemin var. Temizlikçi üçünü de temizleyecek; temizlediği yüzeyleri yeniden kirletip ikinci kez silmek istemiyor. Tabure ayakta dururken oturağı rahatça silinebiliyor, fakat ayaklarının altı için tabureyi ters çevirmek gerekiyor. Usta 'Önce zemini silsen kirli ayakları yine basacak; önce tezgâhı silsen tabureyi ters koyup onu kirleteceksin' diyor. Temizlikçi buna rağmen işe tabureyi ters olarak kirli tezgâha koymakla başlıyor. Bir yüzeyi ikinci kez temizlemeden bu başlangıcı nasıl tamamlayabilir?",
+    "answer": "Tabure kirli tezgâhta ters dururken ayaklarını, özellikle yere değecek alt yüzlerini temizler. Tabure tezgâhtayken zemini siler. Sonra tabureyi temiz ayakları üzerinde temiz zemine indirir; şimdi yukarıda kalan oturağını ve kalan yüzlerini temizler. Tabure artık tezgâhta olmadığı için tezgâhı en son siler. Tabureyi tek seferde bütünüyle bitirmek yerine, temas edecek yüzleri önce, öteki kısmı sonra temizler.",
+    "reasoning": "Taburenin kirli bir yüzeye geçici olarak değmesi, o yüzey henüz temizlenmemişse yapılmış işi bozmaz. Asıl korunması gereken, temiz zeminle ilk temas edecek tabure ayaklarıdır. Böylece tezgâh geçici çalışma alanı olur; taburedeki iş iki aşamaya ayrılınca tezgâhın kendi temizliği en sona kalabilir.",
+    "mechanism": "Bir nesnenin bütününü bitirme zorunluluğunu kaldırıp sonraki temas yüzeyini önce temizlemek; henüz bitirilmemiş başka bir yüzeyi geçici destek olarak kullanmak.",
+    "misdirection": "Tabure, tezgâh ve zeminden birinin önce bütünüyle tamamlanması gerektiğini varsaymak; temizlenmemiş tezgâha yeniden kirli eşya koymayı boşa iş sanmak.",
+    "strongestObjection": "Temizlikte su akması, bezin kirlenmesi veya elle taşırken yeniden bulaşma gibi fiziksel ayrıntılar modeli bozabilir. Ham taslak yüzey temas sırasına odaklanıyor; ıslak yıkama değil silme anlatıyor. Ayrıca tabureyi başka biçimde tutarak temizleme daha kolay bir alternatif olabilir. Bu alternatiflerin soru amacını bozup bozmadığı sonraki incelemede aranacak.",
+    "alternativeAnswers": [
+      "Tabureyi bir kişi havada tutarken diğeri ayaklarını silebilir; soru tek temizlikçinin elindeki mevcut düzeni konu alıyor, yardım almayı ayrıca yasaklamıyor.",
+      "Tabureyi kirli zeminde ters çevirip ayaklarını temizlemek, sonra onu geçici başka bir yere almak gibi başka aşamalı yollar kurulabilir. Referans cevap tek zorunlu sıra değil, verilen başlangıcın tutarlı devamı.",
+      "Yüzeyleri birden fazla kez temizlemek de pratik bir çözüm olur; soru bunu istemeyen kişinin planını açıklamayı istiyor."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için yüzey temaslarının durumundan kurulmuş ham kurgu. Hazır bir temizlik öyküsü veya mantık sorusu kullanılmadı. Dünya çapında ilk olma iddiası yok; fiziksel temizlik uygulamasının ayrıntıları henüz bağımsız denetlenmedi.",
+    "originality": "Kendi küçük süreç modeli ve sahne; işi alt aşamalara bölme genel ilkesi yeni sayılmıyor.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TASLAK: Özellikle gerçek hayatta uygulanabilirlik ve gereksiz ek varsayım bakımından denetim bekliyor; erken elenmedi.",
+    "estimatedReadSeconds": 47,
+    "archiveOverlap": "P01'de geçici yerleştirme ile kalıcı montaj arasına boya giriyordu. Burada nesne sabitlenmiyor; üç farklı yüzeyin temiz/kirli durumu ve sonraki temas yüzeyinin önce hazırlanması var. Aynı genel aşama bölme ailesi yakın; iki öykünün yeni somut farkının yeterli olup olmadığı çapraz incelemeye bırakılıyor. Y09 gibi bir parçayı söküp bağlayıcı malzemeye dönüştürme yok.",
+    "stateModel": {
+      "start": "Taburenin bütün yüzeyleri, tezgâh ve zemin temizlenmemiş.",
+      "relevantContact": "Dik tabure zemine ayak tabanlarıyla; ters tabure tezgâha oturak yüzeyiyle değer.",
+      "goal": "Üçünün temizliği biter; temizlenmiş temas yüzeyi yeniden kirletilmez.",
+      "candidateSequence": [
+        "Kirli oturağı kirli tezgâha koy.",
+        "Ayak ve ayak tabanlarını temizle.",
+        "Boşalan zemini temizle.",
+        "Tabureyi temiz ayaklarıyla zemine koy.",
+        "Oturağı ve kalan yüzleri temizle.",
+        "Tezgâhı temizle."
+      ],
+      "claim": "Temas modelinde önceden temizlenmiş hiçbir yüzey ikinci kez kirlenmek zorunda değil."
+    },
+    "needsVisual": true
+  },
+  {
+    "id": "T06",
+    "title": "Üç odanın üç fotoğrafı",
+    "status": "HAM TASLAK",
+    "question": "Bir toplantı yeri sahibi, üç odasının da aynı anda kullanıma hazır olduğunu göstermek için aynı gün çekilmiş üç gerçek fotoğraf gönderiyor. Her fotoğrafta farklı oda ve masanın çevresinde yeterli sayıda sandalye görülüyor. Görüntülerde hiçbir oynama yok. Alıcı, fotoğrafların saatlerine bakıyor: odalar beşer dakika arayla çekilmiş. Sonra bir ayrıntı fark ediyor: firmanın her sandalyeye yalnız bir kez verdiği K17 numaralı metal etiket, üç fotoğrafta da bir sandalyenin arkasında görünüyor. Bu durum bütün fotoğraflar doğru olsa bile hangi iddiayı kanıtlamaya yetmediklerini gösterir?",
+    "answer": "Her oda kendi fotoğrafının çekildiği anda hazır görünmüş olabilir; fakat üçünün aynı anda bu halde olduğunu göstermez. K17 sandalyenin bir fotoğraftan sonra öteki odaya taşınmış olması mümkündür. Tek tek doğru üç görüntü, ayrı anları aynı anmış gibi birleştirdiğimizde yanıltıcı bir bütün oluşturabilir.",
+    "reasoning": "Tekil envanter numarası, üç yerde görülenin aynı fiziksel sandalye olduğunu bağlar. Fotoğraflar arasındaki zaman ise o sandalyenin taşınmasına izin verir. Bu iki ayrıntı birlikte, her görüntünün doğruluğu ile bütün odaların eşzamanlı hazır olması arasında boşluk bulunduğunu gösterir. Sahibin elinde hiç başka sandalye olmadığı veya kesin dolandırıcı olduğu sonucu çıkmaz.",
+    "mechanism": "Ayrı zamanlardaki doğru yerel gözlemleri eşzamanlı bir toplam sanmak; tekrarlanan tekil nesne ile gözlemler arasındaki zamanı birlikte kullanmak.",
+    "misdirection": "Fotoğrafların gerçek olmasını, hepsinde gösterilen olanakların aynı anda mevcut olmasının güvencesi saymak.",
+    "strongestObjection": "K17 etiketinin tekil olduğu açık verildiği için çözüm belirginleşiyor. Etiket numarası tekil değilse aynı çıkarım kurulamaz. Fotoğrafların yetersizliği, odaların gerçekten aynı anda hazırlanamayacağını kanıtlamaz; başka sandalyeler bulunabilir. Ham taslak kesin yalan teşhisi yerine kanıt sınırı soruyor.",
+    "alternativeAnswers": [
+      "Bütün odalara yetecek başka sandalyeler depoda bulunabilir; bu nedenle fotoğraflardaki tekrar tek başına sahibin yalan söylediğini kanıtlamaz.",
+      "Sandalye gösteriler arasında sırf temizlik veya fotoğraf düzeni için taşınmış olabilir. Bu da eşzamanlı yeterlilik iddiasının bu görüntülerden kurulamayacağı sonucunu değiştirmez.",
+      "Alıcı tek bir anda bütün gerekli sandalyeleri yerlerinde görebileceği bir inceleme isteyebilir; ayrı bir kurala dayanmayan yeni güvence yöntemi ayrıca tasarlanmalıdır."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Kaynak aranmadan bu tur için kurulmuş ham olay. Önce tekil bir nesnenin ayrı yerlerde ayrı anlarda doğru gözlenmesi ile eşzamanlı toplam iddiası ayrıldı; ardından toplantı odası fotoğrafları sahnesi yazıldı. Dünya çapında ilk olduğu iddia edilmiyor.",
+    "originality": "Kendi kanıt-eleştirisi öyküsü; ayrı anları tek an sayma yanılgısı genel ve bilinen bir mantık ailesidir.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "HAM TASLAK: İpuçlarının yeterliliği, numaranın cevabı fazla açık etmesi ve kanıt-eleştirisi biçiminin çekiciliği ayrıca incelenecek; erken karar verilmedi.",
+    "estimatedReadSeconds": 48,
+    "archiveOverlap": "B07'de iki kişinin daha önce doğru okuduğu boş oda bilgisiyle aynı kaynağı ayrı ayırması vardı; burada eşzamanlı işlem veya rezervasyon yok, farklı zamanlı görsellerden toplam olanak çıkarılıyor. A08 aynı camın yüz değiştirmesiyle izin mekânını yanlış yorumlamaydı; burada sandalyenin kimliği sabit, mekânı değişiyor ve bütünün eşzamanlılığı sorgulanıyor. C08 canlı erişimi mülkiyet sayıyordu; bu taslak erişim/yetki değil aynı anda mevcut kaynak konusu.",
+    "stateModel": {
+      "objects": "Bir tek K17 sandalyesi; odalar A, B, C.",
+      "observations": [
+        "t1 anında A odasında K17 görülebilir.",
+        "t2 anında B odasında K17 görülebilir.",
+        "t3 anında C odasında K17 görülebilir."
+      ],
+      "allowedTransition": "Fotoğraflar arasında sandalye taşınabilir.",
+      "invalidInference": "A, B ve C'deki bütün sandalyeler aynı anda yerindeydi.",
+      "claim": "Üç doğru tekil gözlem bu eşzamanlı sonucu zorunlu kılmaz; gerçekte yeterli kaynak olmadığını da tek başına ispatlamaz."
+    },
+    "needsVisual": true
+  }
+]

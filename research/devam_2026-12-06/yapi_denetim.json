@@ -1,0 +1,157 @@
+[
+  {
+    "id": "C01",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Farklı dosya sürümlerine verilmiş gerçek onayları son dosyanın ortak onayı gibi kullanma açıklaması mümkün. B07 ile yalnız sahne değişikliği düzeyinde birebir değil; fakat aynı eski kontrolü değişmiş duruma taşıma ailesinde ve mevcut soruda dosyanın başvurana dönmesi cevabı oldukça açık veriyor.",
+    "objections": [
+      "Son dosyanın hem pahalı hem güvensiz olması için iki memura farklı sürüm göstermek yetmez. Güvenlik kontrolünden sonra içeriğe yeniden erişim veya farklı onaylı parçalardan son dosyayı birleştirme gerekir. Cevap bu adımı kabul ediyor; sorudaki 'arada geri veriliyor' ise son onaydan sonraki erişimi açık söylemiyor.",
+      "Ayrı onay yaprakları ve dosyanın başvurana dönüşü, sürüm değiştirmeyi baştan belirgin seçenek yapıyor. Karmaşık son değişiklik eklemek soruyu daha zeki hale getirmiyor; yalnız işlem sayısını artırıyor.",
+      "B07'de iki dürüst görevli aynı kaynağa araya giren işlemler yüzünden çakışan tahsis yapar. Burada başvuran kontrol edilen içeriği bilinçli değiştirir. Bu fark gerçek, ancak aynı panelde ikisini ayrı büyük yenilik diye öne çıkarmaya yetmez.",
+      "Her sayfanın sürümünü bağlayan değişmez onay varsayılırsa çözüm işlemez; soru bunu vermediğinden böyle gizli güvenlik kuralı da eklenmemeli."
+    ],
+    "proposedFix": "Son dosyada yalnız bir koşulun bozulmasını sorun veya son onaydan sonra dosyanın başvurana verildiğini açıklaştırın. Daha iyi kısa sürümde iki imzanın farklı çizim ve listeye bağlı olması tek bir somut değişimle gösterilsin. B07 ile birlikte önerilenler grubuna koymak yerine sürüm bağlama üzerine ayrı geliştirme notu olarak tutun.",
+    "duplicateNote": "B07 ile geniş TOCTOU ailesi ortak. Somut hareket burada onaylanan belgenin yerine başka sürümü koymak; B07'de aynı boşluk kontrolünden sonra iki tahsis. H01'in melez nüsha ve S19'un sahte geçmiş yerleştirmesiyle de tam eşdeğer değil. Tematik yakınlık yüksek, birebir ad değiştirme değil.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C02",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Boş dolguyu görünüşünden ayıklamakla benzer metinli parçaları ayırmak aynı güçlükte değildir; yöntem açıklaması doğru sınırda. Ancak yardımcının 'üzerlerine de yazı basmalıyız' sözü çözümü zaten söylüyor ve geriye bunun gündelik nedenini tekrarlamak kalıyor.",
+    "objections": [
+      "Sorunun baştan verdiği boş/yazılı ayrımı, cevapta da aynı ayrım olarak dönüyor. Güçlü bir yanlış varsayımı aşmak gerekmiyor.",
+      "Yazılı dolgu eklemenin her belge için fiilen daha zor yeniden kurma yaratacağı garanti edilemez. Asıl belgenin kenarları, özgül yazı tipi ve cümle devamları ayırabilir; güncel cevap imkânsızlık iddiası kurmadığından mantık hatası yok.",
+      "Asıl yazılı sayfanın tüm uzun şeritlerinin mürekkepli olması gerekmez. Boş şeritleri atmanın asıl sayfanın fiziksel kenarlarını da atabileceği unutulmamalı; yalnız içerik taşıyan adayları ayırma avantajından söz edilmeli."
+    ],
+    "proposedFix": "Araştırma/yöntem notunda saklayın. Yalnız yardımcının cümlesini silmek güçlü hikâye yaratmaz; yeni bir somut çıkarım veya insan amacı gelmeden ana seçkiye taşımayın.",
+    "duplicateNote": "H21 boş sayfaları aynı biçimde keserek bir anlamlı kesintiyi olağan göstermeyi kullanır; burada parça aramasındaki kolay filtreyi kaldırma var. Aynı işlem sonucu değil, fakat kâğıt/kesim/kamuflaj yüzeyi de yakın. Elemenin asıl nedeni tekrar değil zayıf düşünme payı.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C03",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Bütün imzaların zorunlu olduğu dar düzende bireysel iki durum karşılaştırması çalışıyor: başkası çekilirse katılan prim alır; herkes katılırsa kendi payından değerli faydayı edinir. Başarısızlığa verilen ödül ile başarısızlık yaratmak için ödüllendirilen eylem arasındaki fark gerçekten düşündürücü. Uzun, kurallı finansman anlatımı ise kanal zevkine göre ağır olabilir.",
+    "objections": [
+      "Katılımda para dışı zaman, işlem, bekleme veya vazgeçilen başka fırsat maliyeti varsa küçük ek ödeme bunları karşılamayabilir. Geri ödeme para kaybını önler; bütün maliyetleri kendiliğinden sıfırlamaz. Genel 'iki durumda da katılmak lehine' ifadesi bu dar modelde okunmalı.",
+      "Katılmayanların ayrıca küçük bir ceza alması gibi kural gerekmiyor; yalnız katılanın prim alması ve her imzanın gerekli olması yeterli. Bu iki şart sadeleştirme sırasında korunmalı.",
+      "Herkesin çıkarına katılmak olması, gerçek insanların mutlaka katılacağı davranış garantisi değildir. Cevap 'herkes aynı ayrımı yaparsa' diyerek şimdilik doğru sınırda kalıyor.",
+      "Dükkân sahipleri yüklenici primini paylaşmak için ayrıca koalisyon kurup bir kişiyi bilerek dışarıda tutabilir. Tek taraflı karar karşılaştırması, ek yan ödemeli ortak planlara karşı tam güvence anlamına gelmez.",
+      "Bu bir iktisadi mekanizma anlatımı. Matematik işlemi gerekmese de şart sayısı ve iki durumlu çıkar ispatı kullanıcıya ders sorusu gibi gelebilir."
+    ],
+    "proposedFix": "'Katılmanın yatırılan pay dışında ek masrafı yok; herkes kendi sonucunu karşılaştırıyor' sınırını kısa tutarak açıklaştırın. Son soruyu 'Başarısızlık ödülü, katılmamayı neden daha çekici yapmıyor?' diye daraltabilirsiniz. Mutlaka başarı, koalisyona dayanıklılık veya en iyi sözleşme iddiası eklemeyin. Geliştirme grubunda tutup doğal hikâye hissi bakımından kullanıcıya bırakın.",
+    "duplicateNote": "S18'de bir taraf taviz verme yetkisini kısıtlar; S14'te aday final rakibi tercihine güvenerek çekilir. Burada prim, başarısızlık sonucuna değil o sonuçtaki katılım eylemine bağlanır. 091 kes-seç ve S04 ihale ile aynı somut ödeme kuralı değil.",
+    "needsVisual": false,
+    "checkedSourceUrls": [
+      "https://marginalrevolution.com/marginalrevolution/2005/05/assurance_contr.html"
+    ],
+    "sourceCheck": "Tabarrok'un kendi kısa yazısı bağımsız okundu; başarısız katkıya iade artı prim mekanizması açık. Tam akademik modelin tüm varsayımlarının incelendiği iddia edilmedi.",
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C04",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Tek geçerli boş yaprağın her çocukta yeni boş yaprakla yer değiştirmesi zinciri işler; kaynakta anlatılan chain voting akışıyla uyumlu. 065'teki mentalist yönteminin aynısı değil, fakat bir başlangıç tamponuyla her tur bir adım ileride kalma akrabalığı güçlü. Mevcut soru gerekli malzeme ve zaman koşullarını çok açık yığdığı için çözüm beklenenden kolay.",
+    "objections": [
+      "Bir resmî boş yaprak, kişiye özel numara yokluğu, yalnız mühür kontrolü ve resim yapacak ara zaman birlikte verildiğinde kağıt değişim yolu oldukça daralıyor.",
+      "Hazır çizilmiş kâğıdı içeri sokmak ve yeni boş kâğıdı dışarı çıkarmak engellenmiyor. Çözüm bu açıklığa dayanıyor. Soruda dışarıdan kimsenin girememesi yalnız insan girişini yasaklar; ek arama veya kâğıt sayısı kontrolü sonradan varsayılmamalı.",
+      "Kaynak gerçek seçimlerde oy baskısı yöntemini anlatıyor. Kurgu yalnız kağıt akışını alıyor; yeni ve özgün sahne diye mekanizmanın kaynaklı oluşu gizlenmemeli.",
+      "Dizi sürer, fakat ressam her çocuğun arasındaki zaman diliminde bir resmi bitirebilmelidir; bu koşul güncel soruda açık ve korunmalı."
+    ],
+    "proposedFix": "Mevcut mantık için zorunlu düzeltme yok. Resmî malzeme verisini ve zaman verisini daha doğal bir kısa sahneye dağıtmayı deneyin; ilk yaprağın nasıl elde edildiğini ayrı gizeme çevirmeyin. Yeni önerilerde öncelik vermeden kaynaklı zincir oyunu/geliştirme grubunda tutun. 065 ile yan yana yayımlamayın.",
+    "duplicateNote": "065-zarflar'da bir önceki açılıştan öğrenilen bilgi bir sonraki kapalı zarfa yanlış atfedilir; görünen doğrulama da uydurmadır. C04'te görevli gerçek mühürü doğru doğrular, fakat giriş ve çıkıştaki tekil yaprağı eşleştirmez; fiziksel geçerli nesne devredilir. Fark somut, yine de başlangıç tamponu + ardışık devrin temel sezgisi yakın. Otomatik birebir tekrar saymıyorum.",
+    "needsVisual": false,
+    "checkedSourceUrls": [
+      "https://people.csail.mit.edu/rivest/pubs/RS07.pdf"
+    ],
+    "sourceCheck": "Rivest–Smith 2.3.9 Chain Voting, PDF s.7, bağımsız okundu. Önceden doldurulmuş kâğıdın içeri ve yeni boş kâğıdın dışarı taşındığı akış doğrudan var. Resmî kağıtların farklı numarayla eşleştirilmesi de kaynakta çözümün karşı önlemi olarak belirtilmiş.",
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C05",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": false,
+    "score": 3,
+    "summary": "Referans yöntem kaynakla uyumlu ve iyi bir işbölümü fikri: bilinen sözcük kontrol sağlar, bilinmeyen sözcük üretim görevi olur. Ancak güncel soru 'hangisinin ne olduğunu kendisi bilmeden' diyerek arşivcinin kontrol sözcüğünü bilmesiyle çelişebilen bir öncül koyuyor. Bu dil çözülmeden tam tutarlı soru/cevap çifti saymıyorum.",
+    "objections": [
+      "'Hangisinin ne olduğunu kendisi bilmeden' iki sözcüğün okunuşlarını veya kontrol/üretim rollerini bilmediği anlamına gelebilir. Her iki okumada cevapta kullandığı bilinen kontrol kimliği açık değildir. Kaynakta sistem hangi sözcüğün kontrol olduğunu ve doğru cevabını bilir.",
+      "'Gelişigüzel cevap verenleri ayıklayabiliyor' ifadesi bütün rastgele cevapçıların kesin yakalandığı gibi anlaşılmamalı. Rastgele doğru kontrol cevabı isabet edebilir; kontrolü bilerek doğru veren kişi bilinmeyen sözcüğe yanlış cevap da yazabilir.",
+      "Bağımsız tekrar aynı sistematik yanlış okumayı ortadan kaldırmayı garanti etmez. Güncel reasoning bu sınırı kabul ediyor; soru da aynı sınırda konuşmalı.",
+      "Soru iki sözcüğü ve başka gönüllülerle tekrarı zaten veriyor. Düzeltmeden sonra da bir bilgi düzeni açıklaması olacaktır; çok zor gizem diye sunulmamalı."
+    ],
+    "proposedFix": "İlk bölümü 'Gelenlere ikişer sözcük gösteriyor. Gösterdiği sözcüklerden birini kendisi de henüz okuyamıyor; buna rağmen bazı gelişigüzel cevapları hemen reddedebiliyor' diye kurun. Son soruda 'bütün cevapları önceden bilmeden güvenilir okumalar biriktirmeye nasıl çalışır?' deyin. Cevapta kontrol başarısı öteki cevabı kesin doğrulamaz cümlesi korunsun. Bu düzeltmeler yapılırsa reasoningValid yeniden true değerlendirilebilir.",
+    "duplicateNote": "B04'te sınayıcının cevap bilgisi istemsiz ipucu olur ve körlemek gerekir; C05'te cevap bilgisi bilinçli kontrol görevidir. H04'te başarısız tahmin alıcılarını gizleyerek başarı görüntüsü vardır; burada gerçek kontrol sonucu üretilir. Aynı somut çözüm değil.",
+    "needsVisual": false,
+    "checkedSourceUrls": [
+      "https://www.cs.cmu.edu/~biglou/reCAPTCHA_Science.pdf"
+    ],
+    "sourceCheck": "Science makalesi s.1466, bilinen kontrol/bilinmeyen üretim sözcüğü ve aynı bilinmeyenin farklı kullanıcılara yeniden gönderilmesi bağımsız okundu. Kaynak ilk doğru cevabı yalnız plausible guess olarak işler; kesinlik iddiası yapmaz.",
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C06",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 1,
+    "summary": "Sahiplik devriyle sıradaki nesnenin yeni sahibinin değişmesi mümkün. Ancak bisiklet satılınca fişin geçerliliğinin korunduğu daha soru başında verilmiş; cevap aynı kuralın doğrudan uygulamasından ibaret.",
+    "objections": [
+      "Gerekli kuralla çözüm neredeyse aynı cümle. Okurun aşacağı bağımsız bir düğüm veya ikinci katman yok.",
+      "'Kendi bisikleti' ifadesini başlangıçtaki bisikleti sanma oyunu, bu kadar açık satış kuralından sonra iyi bir yanlış sahne kurmuyor.",
+      "Başka bir eski bisiklet zaten Bora'nınsa bile şartlar sağlanabilir. Çoklu olasılık kendi başına kusur değil; burada referans çözümün daha zekice olmasını da sağlamıyor."
+    ],
+    "proposedFix": "Araştırma denemesi olarak saklayın. Kuralı gizleyerek zorlaştırmayın; gizlemek çözümde yeni kurum kuralı uydurmak olur. Bu çekirdeğe yalnız yeni dekor eklemek yeterli geliştirme değil.",
+    "duplicateNote": "Eski iki at yarışıyla araç–sahip ilişkisi geniş teması ortak; burada aynı strateji yok. Kanal içi tam tekrar bulunmaması düşük düşünme payını telafi etmiyor.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C07",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Önemsiz bir sözleşme maddesini ucuz süreç kontrolü olarak kullanmak tutarlı; yanlış şeker güvenlik ihmalini kanıtlamaz ama yeniden denetim isteme gerekçesi olabilir. Kaynaklı çok bilinen Van Halen anlatısı ve mevcut doğrudan soru, yeni güçlü aday ölçütünü karşılamıyor.",
+    "objections": [
+      "Uzun teknik sözleşmedeki keyfî şeker ayrıntısı ile ayrıntılı sahne kontrolü yan yana verilince, 'talimat okunmuş mu?' açıklaması çok yakın.",
+      "Şeker koşulu doğruysa sahnenin güvenli olduğu, yanlışsa güvensiz olduğu çıkmaz. Metin yalnız ek inceleme istediği için bu ciddi çıkarım hatasından kaçınıyor.",
+      "Yeni üretim değeri düşük: somut hareket ve şeker nesnesi bile kaynak öyküyle aynı. Yeni Türkçe aktarım yeni yaratıcı kurgu sayılmaz.",
+      "Tarihsel gerekçe farklı kişilerin anlatılarında değişebildiğinden tek zorunlu asıl niyet iddiası doğru olmaz; güncel sourceNote bunu dürüstçe ayırmış."
+    ],
+    "proposedFix": "Kaynak/karşılaştırma kaydında tutun; önerilenlere taşımayın. İleride aynı genel kontrol fikrine bağımsız ikinci bir neden katılabilirse yeni aday olarak bakılır; şekeri başka renge veya başka nesneye çevirmek yeterli değil.",
+    "duplicateNote": "Mevcut panelde aynı kontrol şekeri örneği bulunmaması, çok bilinen kaynak öykünün aynen kullanımını yenilik yapmaz. B04'ün bilinçsiz ipucu ve C05'in bilinen cevap kontrolünden farklı bir süreç uyarısıdır.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  },
+  {
+    "id": "C08",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Canlı etkileşim fiziksel erişim gösterir; sahiplik veya satış yetkisi göstermez. Çıkarım doğru ve basit karşı örneklerle doğrulanıyor. Ancak soru zaten daha güçlü sahiplik iddiasını ve ona itirazı açıkça veriyor; olay örgüsü güçlü gizemden çok temel kanıt eleştirisi.",
+    "objections": [
+      "Tamirci, ödünç alan veya yetkili aracı karşı örneği kısa düşünmeyle gelir; uzun canlı yayın koşulları cevaba yeni bir düşünce katmanı eklemiyor.",
+      "Eski katalog fotoğrafı kullanma açıklaması elenir; bir başkasının yanında bulunma veya eşyayı ödünç alma elenmez. Referans cevap bu doğru sınırı koruyor.",
+      "Yeni seçilmiş hareket ile sahtecilik yokluğu yalnız anlık erişimi destekler. Daha geniş zamanlı hâkimiyet veya yasal yetki sonradan sonuç diye eklenmemeli.",
+      "NIST'in authenticator control kavramı fiziksel saat mülkiyetini anlatmıyor; sourceNote bunun kavramsal ilham olduğunu doğru söylüyor."
+    ],
+    "proposedFix": "Düşünce sorusu/kanıt sınırı notunda saklayın. Mevcut sahneyi yalnız kısaltmak güçlü strateji öyküsü yapmaz. Farklı tarafların erişimi ve hakkı farklı amaçlarla kullanacağı ikinci somut olay bulunmadan ana seçkiye almayın.",
+    "duplicateNote": "H17'de nesnenin iadesi erişim bilgisinin kopyasını yok etmez; burada taze erişimin mülkiyet kanıtı olmadığı gösterilir. H13'ün yanlış zorunlu sonuç eleştirisine biçimsel yakınlık var, somut tekrar yok. Eleme nedeni arşiv kopyası değil basitlik.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız inceleme; kör veya insan testi değildir."
+  }
+]

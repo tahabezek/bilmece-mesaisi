@@ -1,0 +1,197 @@
+[
+  {
+    "id": "B01",
+    "title": "Kararı değişmeyen jüri",
+    "question": "Bir resim yarışmasında ödül için iki koşul var: eser hem özgün hem de teknik bakımdan başarılı bulunmalı. Üç jüri üyesinin kanaati kesinleşmiş. Aylin iki koşulun da sağlandığını düşünüyor. Bora eseri özgün, fakat teknik olarak yetersiz buluyor. Cem tekniği başarılı buluyor, fakat özgün olmadığını düşünüyor. Herkes aynı ödül koşulunu kabul ediyor; kimse fikrini değiştirmeyecek ve her oylamada içtenlikle cevap verecek. Oylama yöntemi henüz belirlenmemiş. Eserin sahibi, hiçbir jüri üyesini ikna etmeden, çoğunluk kararına dayanarak ödül alabileceği bir yöntem önerebilir mi?",
+    "answer": "Ödül verelim mi diye tek oylama yerine iki koşulu ayrı ayrı oylatabilir. Özgünlüğe Aylin ile Bora, teknik başarıya Aylin ile Cem evet der. Kurul iki koşulu da çoğunlukla kabul ettiği için ödülü verir. Oysa her jüri üyesinin iki koşulu kendi içinde birleştirip yalnız ödüle oy vermesi halinde yalnız Aylin evet diyecekti.",
+    "reasoning": "Aynı kişiler aynı kanaatleri koruyor. Değişen şey, çoğunluğun doğrudan sonuca mı yoksa sonucun gerekçelerine ayrı ayrı mı uygulanacağı. İki koşulu destekleyen çoğunluklar aynı kişiler değil; bu yüzden ayrı ayrı çoğunluk bulunması, ikisini birden kabul edenlerin çoğunluk olması demek değil.",
+    "mechanism": "Birbirine bağlı yargılarda gerekçeleri toplamakla kişisel sonuçları toplamanın farklı toplu karar üretmesi.",
+    "misdirection": "Aynı jüri, aynı kanaatler ve aynı çoğunluk ilkesi varsa oylama biçiminin sonucu değiştiremeyeceğini sanmak.",
+    "strongestObjection": "Yöntem önceden belirlenmişse sonradan değiştirmek ayrıca izin ister; soru bu yüzden henüz seçilmediğini söylüyor. Bu bilinen discursive dilemma mekanizmasıdır. İki-üç çoğunluk sayımı kısa olsa da soyut karar mantığı hissi verir; gündelik gizem seven herkes için uygun değil.",
+    "alternativeAnswers": [
+      "Ödülün tamamını tek oylamaya koymak diğer meşru yöntemdir ve bu eseri reddeder. Bilmece yöntemler arasında tarafsız bir doğruluk sıralaması yapmıyor.",
+      "Başka bir jüriyi çağırmak veya özgünlük ölçütünü değiştirmek kanaat ve kurul şartını değiştirir; gerekmez."
+    ],
+    "sourceUrls": [
+      "https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf"
+    ],
+    "sourceNote": "Christian List ve Philip Pettit, Aggregating Sets of Judgments (2002), özellikle Matrix 1 ve gerekçe/sonuç üzerinden karar ayrımı tam metinden okundu. Hukuk ve genel kurul örneği ödül değerlendirmesine uyarlandı. Genel imkânsızlık teoremi bilmeceye taşınmadı.",
+    "originality": "Kaynaklı karar mekanizmasının yeni Türkçe sahnesi; yeni fikir veya dünyada ilk bilmece iddiası yok.",
+    "difficulty": 3,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI: Temiz, sayısız sayılabilecek kısa karar paradoksu; soyut kurul kurgusu nedeniyle kullanıcı beğenisi ayrıca ölçülmeli.",
+    "estimatedReadSeconds": 44,
+    "archiveOverlap": "S02'de sekreter ikili eşleşme sırasını ve çoğunluk tercih döngüsünü kullanıyordu. Burada tercih döngüsü veya rakip eleme yok; birbirine bağlı iki gerekçeyi ayrı toplamak var. Önceki 14 ve iki panelde aynı somut çözüm görülmedi."
+  },
+  {
+    "id": "B02",
+    "title": "İsteyen çıkmayan yolculuk",
+    "question": "Bir aile kavurucu bir günde evde otururken baba, uzaktaki sahil kasabasına gitmeyi öneriyor. Kızı, 'Sizin için uygunsa ben gelirim' diyor. Eşi, 'Yolda sorun çıkarmam' diye cevap veriyor. Oğlu da arabayı hazırlıyor. Gidip dönüyorlar; yolculuk kötü geçiyor. Akşam ayrı ayrı konuşulunca hiçbirinin aslında yola çıkmak istemediği anlaşılıyor; baba da buna dahil. Karar sırasında kimse kendi isteği hakkında yalan söylemediğine göre, bu yolculuğu nasıl birlikte seçmiş olabilirler?",
+    "answer": "Her biri, diğerlerinin istediğini sanıp onları memnun etmeye çalışmış olabilir. Baba bile kendisi gitmek istediği için değil, ailesi sıkılıyor sandığı için teklif etmiştir. Öteki tepkiler de istek beyanı değil, başkaları için katılmaya razı olma veya itiraz etmeme davranışıdır. Böylece herkesin gösterdiği uyum, herkes tarafından başkalarının arzusu diye okunur.",
+    "reasoning": "Bir öneriyi yapmayı onu kişisel olarak istemekle, bir öneriye uymayı da onu tercih etmekle aynı saymamak gerekir. Verilen cümleler gitmek istiyorum demiyor. Yanlış bilgi yalancı bir sözden değil, davranışların niyet hakkında yanlış yorumlanmasından doğabilir.",
+    "mechanism": "Bireysel isteksizlikle toplu rızanın bir arada bulunması; başkalarının tercihine ilişkin karşılıklı yanlış varsayımlar.",
+    "misdirection": "Teklif eden kişinin mutlaka öneriyi istediğini ve itiraz etmeden gelenlerin de onu tercih ettiğini kabul etmek.",
+    "strongestObjection": "Bu psikolojik açıklama zorunlu tek sonuç değil; aile üyeleri sonradan sorumluluktan kaçıyor da olabilir. Soru 'olabilirler' biçiminde bilinçli açık bırakıldı. Abilene anlatısının ailesi bilinen bir kaynaklı örnek; yalnız isim değiştirmenin yenilik olmadığı açık tutulmalı.",
+    "alternativeAnswers": [
+      "Baba dışarı çıkmayı istemese de aile içi anlaşmazlığı önlemek için öneri yapmış olabilir; yine başkalarına uyma ailesindedir.",
+      "Gizli bir zorunluluk bütün aileyi çıkmaya sevk etmiş olabilir; fakat verilen sözler ve kimsenin istememesi arasındaki iletişim tersliğini başkalarının hevesini varsayma açıklaması daha doğrudan birleştirir."
+    ],
+    "sourceUrls": [
+      "https://www.ithaquecoaching.com/wp-content/uploads/2014/11/AbileneParadoxJerryHarvey.pdf"
+    ],
+    "sourceNote": "Jerry B. Harvey'nin The Abilene Paradox yazısının 1988 Organizational Dynamics baskısı ilk sayfalardan okundu. Kaynaktaki aile yolculuğu iskeleti açıkça korunuyor; burada üyelerin sözleri 'gitmeyi gerçekten istiyorum' beyanına dönüşmesin diye yeniden kuruldu. Bu, özgün tarihsel olayın kelimesi kelimesine aktarımı değil.",
+    "originality": "Bilinen toplu karar hikâyesinin mantıksal olarak daha dikkatli diyaloglu uyarlaması. Yeni mekanizma değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "KAYNAKLI YEDEK: Doğal ve insan davranışı merkezli; zor bulmaca değil, iletişimdeki görünmez kabulü düşündüren açık öykü.",
+    "estimatedReadSeconds": 39,
+    "archiveOverlap": "S03 istikrarlı oda eşleşmesinden, S14 finale seçilmek için yarışmayı bırakmaktan ve S18 taviz yetkisini kısıtlamaktan farklı. Burada kimse stratejik kazanç peşinde değil; karşılıklı tercih yanılgısı var."
+  },
+  {
+    "id": "B03",
+    "title": "Geciken müşterinin rahatlığı",
+    "question": "Bir kostüm atölyesinde müşterilerin kiraladıkları giysileri akşam kapanmadan geri getirmeleri gerekiyor. Terzi gecikenleri beklemekten bıkınca küçük ama gerçekten tahsil edilen bir gecikme bedeli ilan ediyor. Sonraki haftalarda gecikenler azalmak yerine artıyor. Üstelik önce mahcup olan bazı müşteriler artık giysiyi ertesi gün getirip bedeli rahatça ödüyor. Çalışma saatleri, ulaşım ve müşteri kitlesi değişmediğine göre, bu bedel davranışı nasıl ters yönde etkilemiş olabilir?",
+    "answer": "Müşteriler bedeli bir yasak yaptırımı yerine satın alınabilen ek kiralama hizmetinin fiyatı gibi okumaya başlamış olabilir. Önce terziyi zor durumda bırakmak diye gördükleri davranışı artık parasını verdiğim bir seçenek sayarlar. Ödeme, bazı müşterilerin gözünde gecikmenin sosyal bedelini ve mahcubiyetini kaldırır.",
+    "reasoning": "Yeni uygulama yalnız cepten çıkan parayı değiştirmiyor; karşılıklı yükümlülüğün anlamını da değiştirebilir. Aynı küçük bedelin düzenli ödendiği ve rahatlığın arttığı ayrıntıları, ödenince hesabın kapandığı düşüncesine uygundur. Burada gecikmenin arttığı verilidir; bütün cezalarda artacağı iddia edilmiyor.",
+    "mechanism": "Sosyal yükümlülük gibi algılanan davranışın bir fiyat ilan edilince satın alınabilir hizmet gibi yorumlanması.",
+    "misdirection": "Bir davranışa ek parasal bedel konmasının o davranışı her durumda azaltacağını düşünmek.",
+    "strongestObjection": "Bu bir olası davranış açıklaması; tek bir müşterinin zihnini kesin ispatlamaz. Kaynaklı deneyin yorumlarından biri, kurum kuralının bilgi ve anlam değiştirmesidir; sonuç evrensel davranış yasası değil. Atölye sahnesi deney verisi olarak sunulmamalı.",
+    "alternativeAnswers": [
+      "Müşteriler atölyenin aslında kapanıştan sonra da hizmet verebildiğini bu ilanla öğrenmiş olabilir. Bu da ilanla izin sınırının değiştiği yorumuna yakındır.",
+      "İlanın daha önce fark edilmeyen esnek iade imkânını duyurması da davranışı etkileyebilir. Ulaşım veya yeni müşteri bileşimi soru tarafından sabit tutulmuş."
+    ],
+    "sourceUrls": [
+      "https://www.ius.uzh.ch/dam/jcr:b7ac977e-aa63-4bd0-bdc1-de508325fb8e/Gneezy_%20Uri%20and%20Aldo%20Rustichini_%20A%20Fine%20is%20a%20Price.pdf"
+    ],
+    "sourceNote": "Gneezy ve Rustichini, A Fine Is a Price (2000) tam metni okundu; özellikle sosyal norm ile ücretli hizmet yorumu ve yazarların yorum sınırı karşılaştırıldı. Gerçek araştırma kreşlerde geçiyor. Kostüm atölyesi bu çalışma için kurgu; araştırmadaki sayı, para miktarı ve etki büyüklükleri kullanılmadı.",
+    "originality": "Bilinen teşvik/yorum değişiminin kaynaklı kurgu uyarlaması; yeni davranış keşfi değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "AÇIK ÖYKÜ YEDEĞİ: Hesap gerektirmeyen karar tersliği var. Kullanıcı bunu yönetim dersi gibi hissederse ana seçkiden çıkarılmalı.",
+    "estimatedReadSeconds": 39,
+    "archiveOverlap": "H03 kusurlu ilanla hedef süzme, S16 rakibin satın alımını üretim finansmanına çevirme ve S18 seçenek kısıtlamadan farklı. Burada ödeme miktarı değil davranışın algılanan izni değişiyor."
+  },
+  {
+    "id": "B04",
+    "title": "Cevabı bilmeyen sınayıcı",
+    "question": "Bir atın, önüne konan yazılı sözcüklerden söyleneni seçebildiği gösteriliyor. Sahibinin gizli işaret verdiğinden kuşkulanan araştırmacılar onu dışarı çıkarıyor; at yabancılarla da başarılı oluyor. Sonra aynı sözcükleri aynı yerlerde bırakıyorlar. Değiştirdikleri şey şu: ata komut veren kişi bu kez sözcüklerin nerede olduğunu önceden bilmiyor; bilenler de atın görüş alanının dışında kalıyor. Atın başarısı çöküyor. Sahibiyle hiçbir sınayıcı bilinçli hile yapmadıysa, at ilk denemelerde neyi okuyor olabilir?",
+    "answer": "Yazıyı değil, doğru seçeneğin yerini bilen insanların istemsiz tepkilerini okuyor olabilir. Soru soranın bakışı, duruşu veya gevşemesi hangi seçeneğe yönelmesi gerektiğini belli edebilir. Sahibi çıkarılınca bu bilgi kanalı kapanmaz; cevabı bilen yabancı da farkında olmadan ipucu verebilir.",
+    "reasoning": "Sözcükler ve istenen görev değişmedi; bilginin hayvandan insana dağılımı değişti. Başarının insanın doğru cevabı bilmesine bağlı olması, insan tepkilerinin görevde görünmeyen ikinci girdiye dönüştüğü açıklamasını destekler. Bilinçli hile ile istemsiz yönlendirmeyi ayırmak gerekir.",
+    "mechanism": "Sınayıcının bildiği cevabın farkında olmadan davranışsal yan kanala sızması; bilgi sahibini körleyerek açıklamayı sınamak.",
+    "misdirection": "Sahibi yoksa insan kaynaklı bütün yardımların ortadan kalktığını ve dürüst sınayıcının sonuç üzerinde yönlendirme yapamayacağını sanmak.",
+    "strongestObjection": "Bu örüntü tek başına ipucunun tam olarak bakış mı duruş mu olduğunu kanıtlamaz. Cevap olası ipucu ailesini verir; kesin bir tek hareket iddia etmez. İlk başarının çok seyrek tesadüflerden ibaret olmadığı kabulü gerekir; soru düzenli başarıyı anlatıyor.",
+    "alternativeAnswers": [
+      "At doğru sözcüğün sesini değil sınayıcının yönelimini izliyor olabilir; bu aynı açıklama ailesindedir.",
+      "İlk sınayıcıların soruları farklı ses tonlarıyla sorması da istemsiz ipucu olabilir. Görsel düzenek bilinenlerin görüş alanından çıkarılmasını özellikle anlamlı kılar, fakat sesi tamamen dışlayan bir deney sonucu iddia edilmiyor."
+    ],
+    "sourceUrls": [
+      "https://www.gutenberg.org/files/33936/33936-h/33936-h.htm"
+    ],
+    "sourceNote": "Oskar Pfungst'un Clever Hans (1911 İngilizce baskısı) birincil kitabı okundu. Sözcük levhalarının yeri bilinmediğinde seçimin bozulması, bilen bir gözlemcinin bile istemsiz yardım edebilmesi ve körleme denemeleri metinde var. Soru sayısal at gösterisini hesap bulmacasına çevirmemek için kaynakta da bulunan sözcük seçme görevini kullanıyor.",
+    "originality": "Tarihsel deneyden kaynaklı, görev seçimi ve kısa sorusu bu çalışma için düzenlenmiş anlatı; Clever Hans mekanizması yeni değil.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI: İki aşamalı test ve kimsenin yalan söylememesi birlikte iyi bir gizem kuruyor. Yalnız 'at insanları okuyor' diye kısaltılırsa gerekçesi kaybolur.",
+    "estimatedReadSeconds": 45,
+    "archiveOverlap": "S21'de adayın ayak sesi bilinçli maskeleniyordu. Burada dürüst sınayıcının cevabı bilmesi istemsiz yardım yaratıyor ve sınayıcıyı körlemek açıklamayı ayırıyor. H06 delil bulaşması ile geniş ölçüm teması ortak, somut çözüm farklı."
+  },
+  {
+    "id": "B05",
+    "title": "Üç kişinin istemediği bina",
+    "question": "Mahalle kütüphanesinin taşınması düşünülen bir bina için eski raporda üç engel vardı: akan çatı, kullanılamayan elektrik hattı ve eksik kullanım izni. Son haftalarda bu konularla ilgili yeni yazılar, iş bölümüne göre üç gönüllüye ayrı ayrı gelmişti. Toplantıda başkan yalnızca 'Taşınalım mı?' diye sordu; üçü de içtenlikle hayır dedi. Başkan bu oy birliğini yeterli bulmadı. Kimseyi binaya yeniden göndermeden, yalnız ellerindeki yazıları masaya koymalarını istedi. Ardından aynı üç kişi içtenlikle evet dedi. Hiçbir yazının yanlış olmadığı bir açıklama kurabilir misin?",
+    "answer": "Her gönüllü kendi ilgilendiği engelin giderildiğini biliyor, öteki ikisinin sürdüğünü sanıyor olabilir. Çatı sorumlusu onarım yazısını, elektrik sorumlusu uygunluk yazısını, izin sorumlusu da onayı almıştır. Yalnız sonuca oy verildiğinde üç hayır bu ayrı bilgileri aktarmıyor. Yazılar bir araya gelince bütün engellerin kalktığı anlaşılır.",
+    "reasoning": "Aynı sonuca varmak, aynı olumsuz olguları bilmek anlamına gelmez. Herkes kendi özel olumlu bilgisini diğerlerinin de bildiğini veya sonucu değiştirmeye yetmediğini düşünüp yalnız hükmünü söyleyebilir. Bilginin paylaşılması yeni bir dış araştırma değildir ama herkesin bildiğini değiştirir.",
+    "mechanism": "Tercihleri veya sonuçları toplamanın dağınık özel kanıtları toplamanın yerini tutmaması; fikir birliğinin eksik ortak bilgi saklayabilmesi.",
+    "misdirection": "Üç bağımsız hayırın, aynı engellerin üç kişi tarafından doğrulanması ve daha fazla incelemenin gereksizliği olduğunu düşünmek.",
+    "strongestObjection": "Yeni yazıların ayrı kişilere gelmesi ile üç eski engelin verilmesi çözümü yaklaştırıyor. Kaynak deneyin asıl tartışma yanlılığı burada bütünüyle modellenmiyor; bu yalnız bilginin dağılımından doğan küçük bir senaryo. Açık çözümün tek olasılık olması gerekmiyor.",
+    "alternativeAnswers": [
+      "Yazılar önceki raporun yanlış binala ilgili olduğunu birlikte ortaya koyabilir. Verilen farklı görevler ve engellerin giderilmesi, referans çözümü daha doğal kılar.",
+      "Herkes farklı bir eksik belgenin kaldığını sanıyor, masada hepsi bulunduğunu görüyor olabilir; yine parçalı bilgiyi birleştirme açıklamasıdır."
+    ],
+    "sourceUrls": [
+      "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf"
+    ],
+    "sourceNote": "Stasser ve Titus'un Pooling of Unshared Information in Group Decision Making (1985) makalesi okundu. Kaynak dağıtılmış olumlu bilginin grup tercihleri üzerinden kaybolmasını inceliyor. Bina ve birbirinden bağımsız giderilmiş engeller yeni kurgu; araştırmanın aday puanı/sayı düzeni kopyalanmadı.",
+    "originality": "Kaynaklı bilgi paylaşımı fikrine bu çalışma için kurgu; dünya çapında yeni mekanizma iddiası yok.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "GELİŞTİR / YEDEK: Mantık doğal; soru sonuca giden eksikleri fazla açık verebilir. Asıl değeri oy birliği ile bilgi birliğini ayırması.",
+    "estimatedReadSeconds": 43,
+    "archiveOverlap": "B01'de herkes aynı yargı listesini korurken oylama birimi değişir. Burada bilgiler paylaşıldığı için bireysel yargılar gerçekten değişir. B02'de ise kanıt değil başkalarının ne istediği yanlış bilinir. Üçü aynı toplantı süsü altında sunulmamalı."
+  },
+  {
+    "id": "B06",
+    "title": "Rakibin kalesini koruyan takım",
+    "question": "Bir eleme maçında Mavi takımın tur atlaması için rakibini en az iki gol farkla yenmesi gerekiyor; başka sonuçlarda Kırmızı takım geçecek. Turnuvanın alışılmadık kuralı şu: beraberlikte uzatma oynanıyor, uzatmadaki ilk gol maçı bitiriyor ve skora iki gol olarak yazılıyor. Normal sürenin bitmesine az kala skor Mavi lehine 2–1. Mavi oyuncular önce kendi kalelerine bilerek gol atıyor. Sonra bir kısmı kendi kalesini, bir kısmı Kırmızı takımın kalesini savunuyor. Her iki takım da yalnız tur atlamak istiyorsa, Mavi takım neden bu iki tuhaf hareketi peş peşe yapıyor?",
+    "answer": "Kendi golü skoru 2–2 yapıp uzatmayı mümkün kılıyor. Uzatmada atacağı tek gol iki yazılacağından Mavi aradığı farkı orada elde edebilir. Ama Kırmızı için normal sürede iki kaleden birine gol gitmesi de yararlı: rakibe atarsa kazanır; kendi kalesine atarsa yalnız bir farkla kaybedip yine tur atlar. Mavi bu nedenle kalan sürede iki kaleye de gol gitmesini önlemeye çalışır.",
+    "reasoning": "Maçı kazanmak ile tur atlamak aynı hedef değil. İki sayılan uzatma golü, Mavi için beraberliği dar galibiyetten daha kullanışlı hale getirir. Kırmızı bu hamleye kendi kalesine gol atarak cevap verebildiği için Mavi'nin ilk ters hamlesi ikinci ters savunmayı da gerektirir.",
+    "mechanism": "Tur hedefi ve farklı evrelerde değişen skor kuralının, normalde başarı sayılan eylemin değerini ters çevirmesi; rakibin karşı hamlesini hesaba katma.",
+    "misdirection": "Her an rakip kaleye gol atmanın ve yalnız kendi kaleni savunmanın tur çıkarına hizmet edeceği varsayımı.",
+    "strongestObjection": "Skor ve sıra kuralı içeriyor; kullanıcı bunu spor mantığı yerine hesap sorusu gibi hissedebilir. Fakat istenen bir sayı değil iki sahnenin amacını açıklamak ve birer golün etkisi doğrudan. Yöntem Mavi'nin mutlaka tur atlamasını garanti etmez; uzatmaya şans taşır.",
+    "alternativeAnswers": [
+      "Mavi daha normal sürede bir gol daha atıp tur farkını arayabilirdi; süre azlığı bu seçenekten başka bir ihtimale dönme nedenidir, imkânsızlık iddiası değil.",
+      "Skor 2–2 olduktan sonra yalnız kendi kalesini savunmak, Kırmızı'nın kendi kalesine gol atma karşı hamlesini kaçırır; sorunun ikinci katmanı budur."
+    ],
+    "sourceUrls": [
+      "https://www.cs.cornell.edu/courses/cs6840/2017sp/lecnotes/lec01pdf.pdf",
+      "https://www.swissinfo.ch/eng/demographics/the-weirdest-match-ever/6553644"
+    ],
+    "sourceNote": "1994 Barbados–Grenada maçından açıkça kaynaklı. Cornell'in 2017 Algorithmic Game Theory ilk ders notunda kurallar ve iki kaleyi savunma dizisi okundu; Swissinfo tarihsel anlatısıyla karşılaştırıldı. Bunlar özgün 1994 maç tutanağı değil. Tarihsel sonuç ve isimler soruda kullanılmadan mekanizma verildi; o günün her dakikasının kesin dökümü olduğu iddia edilmiyor.",
+    "originality": "Gerçek olayın soru biçimi; yeni oyun veya yeni dünya fikri değil.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "ÖNERİ ADAYI / KULLANICI FİLTRESİ: İki katmanlı güçlü strateji sahnesi. Sayı görüldüğü için otomatik reddedilmemeli; yine de kullanıcının matematik hissi tercihi ağır basar.",
+    "estimatedReadSeconds": 47,
+    "archiveOverlap": "S14'te finalisti seçecek rakibin tercihine güvenerek çekilme vardı. Burada çift değerli uzatma evresi ve rakibin kendi kalesine gol karşı hamlesi var; aynı somut strateji değil. Eski panel Derbi iddiası eşdeğer değil."
+  },
+  {
+    "id": "B07",
+    "title": "İki doğru izin",
+    "question": "Bir otelin iki ayrı resepsiyon masası aynı ortak oda çizelgesini kullanıyor; her tahsis yeni bir satır olarak kaydediliyor. Kural şu: görevli bir odayı boş görürse müşteriye verebilir; tahsis kaydını anahtarı teslim etmeden önce tamamlar. Akşam iki farklı görevli, iki farklı müşteriye aynı odanın anahtarını veriyor. Çizelge anında güncelleniyor; yanlış okuma, yalan, bozuk bilgisayar veya sonradan silinen kayıt yok. Her görevli oda boşken bakmış ve kendi tahsis kaydını anahtardan önce girmiş. Buna rağmen aynı oda nasıl iki kez verilmiş olabilir?",
+    "answer": "İki görevli de ilk tahsis yazılmadan önce boş odayı kontrol etmiş olabilir. Sonra biri odanın tahsisini yazar; öteki de daha önce yaptığı kontrolün hâlâ geçerli olduğunu varsayıp kendi kaydını girer. Her birinin boş okuması kendi anında doğrudur; fakat boşluk kontrolü ile ayırma tek ve bölünmez bir işlem değildir.",
+    "reasoning": "Ortak çizelgenin anında güncellenmesi geçmişte okunmuş bilgiyi kendiliğinden güncellemez. İki kontrolün de iki tahsisten önce gelmesi yeterlidir. Kural anahtardan önce yazmayı istiyor, fakat yazmadan önce ikinci kontrolü veya ilk kontrol sırasında odayı başkasına kapatmayı istemiyor.",
+    "mechanism": "Bir kaynağın durumunu kontrol etme ile onu kendine ayırmanın ayrı adımlar olması; araya başka işlem girdiğinde doğru gözlemin karar için eskimesi.",
+    "misdirection": "Ortak bilgi güncelse onu biraz önce okuyan herkesin elindeki karar bilgisinin de güncel kalacağını düşünmek.",
+    "strongestObjection": "Gerçek rezervasyon yazılımları çakışmayı ayrıca reddedebilir; sorudaki çıplak çizelgeye böyle bir kural eklenmemeli. İkinci kayıt ilkini silmiyor; aynı oda ve zaman için iki tahsis satırı oluşmasına sistemin izin verdiği kurgu. Bu koşul okur için belirsiz kalırsa çözüm hile gibi görünebilir.",
+    "alternativeAnswers": [
+      "Aynı kişinin iki masa için çalışması veya tarihlerden birinin farklı olması daha kolay açıklamalar olurdu; sorunun iki ayrı görevli ve aynı oda tahsisi çerçevesini değiştirmemek gerekir.",
+      "Kayıt sırasında otomatik olarak boşluk yeniden sınansa ve çakışma engellense bu çözüm çalışmaz. Verilen çizelge kuralı böyle bir kontrol içermiyor."
+    ],
+    "sourceUrls": [
+      "https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/RaceConditions.html",
+      "https://codeql.github.com/codeql-query-help/java/java-toctou-race-condition/"
+    ],
+    "sourceNote": "Apple Secure Coding Guide ve CodeQL'nin Time-of-check/time-of-use açıklamaları okundu. Kaynaklar kontrol ile kullanım arasına başka işlemin girmesini açıklar. Otel iki masa kurgusu bu çalışma için; gerçek bir otelin yazılım açığı olduğu iddia edilmiyor. Bilmece çözümü için programlama bilgisi gerekmiyor.",
+    "originality": "Bilinen eşzamanlı işlem hatasının gündelik, açık kurallı hikâyesi; yeni hata sınıfı veya benzersiz bilmece iddiası yok.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "GELİŞTİREREK ÖNERİ: İki doğru gözlemin neden güvenli karar üretmediği temiz. Son kaydın çakışmayı reddedip reddetmediği koşulu çapraz denetimde özellikle sınanmalı.",
+    "estimatedReadSeconds": 43,
+    "archiveOverlap": "H14/H15'te geçmiş izi geri döndürme veya bakım ile sıfırlama var; burada hiçbir iz değiştirilmeden iki doğru kontrolün araya giren işlemler yüzünden eskimesi söz konusu. S06 güvenilmez iletişim/son teyitten farklı."
+  },
+  {
+    "id": "B08",
+    "title": "Buluşunu herkese dağıtan atölye",
+    "question": "Küçük bir atölye, üretiminde işine yarayan yeni bir yöntemi ayrıntılı çizimleriyle yayımlıyor. Rakipler de metni ücretsiz alabiliyor. Atölye yöntemini satmıyor, bundan bir tanıtım kampanyası da yapmıyor. Yine de ustabaşı, 'Bundan sonra bu işi sürdürebilmek için daha rahatım' diyor. Öykünün geçtiği düzende, önceden yeterince açık biçimde yayımlanmış bir yöntem sonradan yeni buluş diye bir kişinin tekeline verilemiyor. Atölye kendi avantajını neden açığa çıkarmış olabilir?",
+    "answer": "Amacı yöntemi yalnız kendisinin kullanması değil, bir başkasının yönteme tekel hakkı alıp kendisinin kullanımını engellememesi olabilir. Yayımlayarak rakiplerin de kullanmasına izin veriyor; karşılığında bu bilginin sonradan kapatılmasını önleyecek açık bir önceki kayıt yaratıyor.",
+    "reasoning": "Kendi kullanım özgürlüğünü korumak ile başkalarını dışlama hakkı almak aynı şey değil. Yayın, ikinci imkândan vazgeçerken birinci amaç için işe yarayabilir. Ustabaşının sözü rakiplerin üretim yapamayacağı değil, kendisinin devam edebilmesi hakkındadır.",
+    "mechanism": "Bilgiyi herkese açarak, sonradan onu tek kişinin dışlayıcı hakkına dönüştürme imkânını sınırlamak.",
+    "misdirection": "Bir yenilikten yarar sağlamanın yalnız sırrı saklamak veya yalnız kendine hak almakla mümkün olduğunu düşünmek.",
+    "strongestObjection": "Yayımlanmış bilgi kuralı açık verilmezse cevap patent hukuku bilgisine bağımlı olur; verilince de çözüm kolaylaşır. Bu nedenle güçlü bir zor bilmece değil, kurumsal hak ile bilgi arasındaki farkı düşündüren yedek. Gerçek ülkelerde kapsam, önceki haklar ve inceleme koşulları değişebilir; kurgu yalnız kendi açık kuralını kullanıyor.",
+    "alternativeAnswers": [
+      "Atölye başkalarının gelişmelerinden yararlanacağı ortak bir standart oluşturmak istiyor olabilir; verilen tekel koşulu referans açıklamayı özellikle destekler.",
+      "Yalnız atölyede kalacak uygulama becerisi ve hizmet satışı da avantaj olabilir. Fakat sorudaki kullanmayı sürdürme rahatlığını tekel riskini azaltma daha doğrudan açıklar."
+    ],
+    "sourceUrls": [
+      "https://www.wipo.int/en/web/patents/faq_patents",
+      "https://www.oversight.gov/sites/default/files/documents/reports/2017-09/rarc-wp-14-003_0.pdf"
+    ],
+    "sourceNote": "WIPO patent SSS'sindeki defensive publication açıklaması doğrudan okundu. ABD Postal Service OIG fikri mülkiyet stratejisi raporunda teknik yayınlarla başkalarının hak almasını önleme ve IBM örneği bulundu. Bunlar bu kurmaca atölyenin yaşandığını kanıtlayan olay kaydı değil, mekanizma kaynakları. Kurgu hukuki yol haritası olarak sunulmuyor.",
+    "originality": "Kaynaklı savunmacı yayın mekanizmasının Türkçe düşünce öyküsü; yeni strateji değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "KURUM TASARIMI YEDEĞİ: Doğal çıkar tersliği var; kural cevabı fazla yaklaştırdığı için en iyi etiketine tek başına yetmez.",
+    "estimatedReadSeconds": 40,
+    "archiveOverlap": "S20 yayımlanan yanlışın davranışla gerçeğe dönüşmesi, S19 arşivi sahte kanıt için değiştirme ve S16 rakibin harcamasını finansmana çevirme çözümlerinden farklı. Burada açık yayın sonradan verilebilecek dışlama hakkını sınırlar."
+  }
+]

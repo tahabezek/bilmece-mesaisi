@@ -1,0 +1,7 @@
+[
+  {
+    "id": "R01",
+    "title": "Korsan metnin susturduğu üç isim",
+    "question": "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.\n\nEn fazla iki editör kitabı birlikte sızdırabilir. Korsan metni hazırlarken her işaretli noktada ellerindeki nüshalardan birindeki metni aynen seçmeleri gerekiyor; üçüncü bir seçenek uyduramıyorlar. Romancı bütün işaretleri ve hangi nüshaya ne yazdığını biliyor.\n\n“Yeterince işaret koyarsam, korsan metin nasıl birleştirilmiş olursa olsun, sızdıranlardan en az birinin adını masum birini suçlama riski olmadan kesin söyleyebilirim,” diyor.\n\nBunu garanti eden bir nüsha düzeni kurulabilir mi?"
+  }
+]

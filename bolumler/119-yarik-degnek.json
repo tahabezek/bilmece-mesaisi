@@ -71,40 +71,32 @@
    },
    {
     "id": "a1",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.45,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "Dede, bir değnek ve bir çakıyla nasıl?",
-    "not": "Ada (torun, 9 yaşında; 117'deki kart): sahnede who = b119_ada; ses Emel +28 Hz, +2% (son işlem yok)"
+    "text": "Ada, sence bir değnek ve bir çakıyla kavgayı nasıl bitirdiler?",
+    "not": "Hikmet dede torununa (ve izleyiciye) sorar; Ada görünür, ağzı kapalı, düşünür (6 Ara: çocuk seslendirilmez)"
    },
    {
     "id": "d3",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 10.3,
-    "rate": "+2%",
-    "pitch": "+28Hz",
     "text": "Buldum! Değneği boyuna ikiye yardılar.",
-    "not": "Ada (arşiv, kesilir)"
+    "not": "Hikmet (arşiv, kesilir)"
    },
    {
     "id": "d4",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.35,
-    "rate": "+2%",
-    "pitch": "+28Hz",
     "text": "Her sabah iki yarıya tek çentik attılar; biri gizlice çentik eklese eşi tutmazdı.",
-    "tts": "Her sabah iki yarıya tek çentik attılar, biri gizlice çentik eklese eşi tutmazdı.",
-    "not": "arşiv"
+    "not": "Hikmet (arşiv)",
+    "tts": "Her sabah iki yarıya tek çentik attılar, biri gizlice çentik eklese eşi tutmazdı."
    },
    {
     "id": "d6",
-    "who": "defne",
+    "who": "hikmet",
     "gap": 0.7,
-    "rate": "+2%",
-    "pitch": "+28Hz",
     "text": "Bunu veresiye defteri tutan birine gönder.",
-    "not": "arşiv"
+    "not": "Hikmet (arşiv)"
    }
   ]
  },
@@ -140,14 +132,14 @@
   "EŞİ"
  ],
  "cevapsiz": {
-  "kesim": 40.306,
-  "kart": 51.444,
+  "kesim": 42.156,
+  "kart": 53.794,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "60502635",
-  "tarih": "2026-12-04",
-  "not": ""
+  "sha": "3bfa9480",
+  "tarih": "2026-12-06",
+  "not": "6 Ara: çocuk sesi kaldırıldı (Ada'nın sözü Hikmet'e geçti); koordinatör şeridi gözle kontrol etti"
  }
 }

@@ -5,6 +5,8 @@
 // Ekranda HİÇBİR yerde gün adı ya da günü ele veren nesne yok (takvim, gazete, saat üstünde tarih yok). Günler sert kesme +
 // pencerede zaman atlaması (akşam → gece → sabah) + "ERTESİ GÜN" hapıyla ayrılır; Elif'in elindeki oyuncak her gün başka
 // (balon, fırıldak, lolipop), hiçbiri günle ilgili değil. Sözler söylendikçe alttaki panoya "1. gün / 2. gün / 3. gün" diye yazılır.
+// (6 Ara) Elif SESLENDİRİLMEZ (YAYIN_KURALLARI §4, 117 dersi): her gün yanındaki büyüğün (Necmi, Hikmet, Defne) kulağına
+// fısıldar, sözünü o büyük "Elif diyor ki: …" diye aktarır; Elif'in ağzı hiç oynamaz, panoda söz yine Elif'in kendi cümlesidir.
 // Elif tek seferlik yan karakterdir: cast.js'e dokunulmadan Defne'nin kartından bu dosyada türetilir (küçük kız, iki örgü).
 // Cevap (arşiv, kesilir): cuma. Her kare t'nin saf fonksiyonudur; Math.random yok.
 import * as H from './hikaye.js';
@@ -219,19 +221,22 @@ export function build(ep, tl) {
     n1: T('n1'), elif: T('n1:2'), yalan: T('n1:5'), yalniz: T('n1:7'), n1s: T('n1>'),
     d1: T('d1'), uc: T('d1:1'), her: T('d1:8'), d1s: T('d1>'),
     e1: T('e1'), e1s: T('e1>'), e2: T('e2'), e2s: T('e2>'), e3: T('e3'), e3s: T('e3>'),
+    e1q: T('e1:3'), e2q: T('e2:3'), e3q: T('e3:3'),   // "Elif diyor ki:" bitti, sözün kendisi başlıyor
     h2: T('h2'), elif2: T('h2:4'), h2s: T('h2>'),
   };
   tm.defKes = tm.d1 - 0.12;
-  tm.g1Kes = tm.e1 - 0.9;                      // 1. gün: Elif balonla gelir
-  tm.a1 = tm.e1s + 0.3; tm.g2Kes = tm.e2 - 0.45;   // zaman atlaması (pencere), 2. gün
-  tm.a2 = tm.e2s + 0.3; tm.g3Kes = tm.e3 - 0.45;   // zaman atlaması, 3. gün
+  // (6 Ara) Elif seslendirilmez (YAYIN_KURALLARI §4): her gün yanındaki büyüğün kulağına fısıldar (kesmeden ~1 sn), o büyük
+  // "Elif diyor ki: …" diye aktarır. Fısıltı payı için kesme satırdan 1,2 sn önce.
+  tm.g1Kes = tm.e1 - 1.2;                      // 1. gün: Elif balonla, yanında Necmi
+  tm.a1 = tm.e1s + 0.3; tm.g2Kes = tm.e2 - 1.2;    // zaman atlaması (pencere), 2. gün: yanında Hikmet
+  tm.a2 = tm.e2s + 0.3; tm.g3Kes = tm.e3 - 1.2;    // zaman atlaması, 3. gün: yanında Defne
   tm.soruKes = tm.h2 - 0.3; tm.sayac = cd0;
   const rows = [
     { id: 'n1', ad: 'Necmi', dolgu: '#7E8460', yazi: '#FBF6EA', metin: 'Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu.', kural: true },
     { id: 'e1', ad: '1. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Ben perşembe ve cuma günleri yalan söylerim.' },
     { id: 'e2', ad: '2. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Bugün günlerden salı, çarşamba ya da pazar.' },
     { id: 'e3', ad: '3. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Ben pazartesi ve cumartesi günleri yalan söylerim.', kir: [3, 6], sayac: true },
-  ].map(r => { const l = tl.lines.find(x => x.id === r.id); return { ...r, t0: l.t0, t1: l.t1 }; });
+  ].map(r => { const l = tl.lines.find(x => x.id === r.id); return { ...r, t0: r.kural ? l.t0 : H.at(tl, r.id + ':3'), t1: l.t1 }; });   // söz satırı, sözün kendisiyle açılır
   const P = panoDuzen(document.createElement('canvas').getContext('2d'), rows);
   const KAMp = {
     g1: yuzKam(['elif', 'necmi'], YER.g1, P.top, 1.4),
@@ -256,11 +261,11 @@ export function build(ep, tl) {
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
   for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı/.test(w)) console.error('sahne uyarısı: ' + w);
-  const ELIF = ['e1', 'e2', 'e3'];
-  const kim = l => ELIF.includes(l.id) ? { ...l, who: EL } : l;
+  // Elif'in sözleri (aktaran büyüğün ağzından) balonda değil panoda okunur; dudak her satırda kendi sahibinde (tl'deki who)
+  const SOZ = ['e1', 'e2', 'e3'];
   const kis = { n1: tm.defKes, d1: tm.g1Kes };
-  const tlS = { ...tl, lines: tl.lines.filter(l => !ELIF.includes(l.id)).map(l => kis[l.id] ? { ...l, t1: Math.min(l.t1, kis[l.id] + 2) } : l) };
-  return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: { ...tl, lines: tl.lines.map(kim) }, P, KAMp };
+  const tlS = { ...tl, lines: tl.lines.filter(l => !SOZ.includes(l.id)).map(l => kis[l.id] ? { ...l, t1: Math.min(l.t1, kis[l.id] + 2) } : l) };
+  return { tm, film, tlS, tlA: { ...tl, lines: [] }, tlD: tl, P, KAMp };
 }
 
 // ═══════════════════════════ draw ═══════════════════════════
@@ -284,7 +289,8 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     if (id === 'a1') H.zamanHapi(K, t, tm.a1 + 0.2, tm.g2Kes - 0.02, 'ERTESİ GÜN', { y: 1300 });
     if (id === 'a2') H.zamanHapi(K, t, tm.a2 + 0.2, tm.g3Kes - 0.02, 'ERTESİ GÜN', { y: 1300 });
     if (B.sc.pano) { panoCiz(K, t, P); sayac(K, t, tm.cd, P.sayacYer, { dur: ep.cdSure || 10 }); }
-    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { n1: 7, d1: 7, h2: 4, d3: 5, d4: 4 } });
+    // (6 Ara, bağımsız göz) h2'nin en az 1,25 sn kuralı altyazıyı sayaç kesmesinden sonra panonun üstünde tutuyordu: sayaçta altyazı yok
+    if (t < tm.end && !(t >= tm.sayac && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { n1: 7, d1: 7, h2: 4, d3: 5, d4: 4 } });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -317,19 +323,28 @@ function sahne(K, t, S, B) {
   const sayacta = t >= tm.sayac && t < tm.buldum - 0.05;
   const gun = t < tm.a1 ? 1 : t < tm.a2 ? 2 : 3;
   const HEAD = k => H.eklem(KEY[k], kisiP(k, yer), 'head');
-  const konusan = [['necmi', tm.n1, tm.n1s], ['defne', tm.d1, tm.d1s], ['elif', tm.e1, tm.e1s], ['elif', tm.e2, tm.e2s], ['elif', tm.e3, tm.e3s], ['hikmet', tm.h2, tm.h2s]]
+  const konusan = [['necmi', tm.n1, tm.n1s], ['defne', tm.d1, tm.d1s], ['necmi', tm.e1, tm.e1s], ['hikmet', tm.e2, tm.e2s], ['defne', tm.e3, tm.e3s], ['hikmet', tm.h2, tm.h2s]]
     .find(([, a, b]) => t >= a - 0.2 && t < b + 0.4);
   const dinle = (k, p) => { if (konusan && konusan[0] !== k && yer[konusan[0]] < 1600 && yer[konusan[0]] > -300) p.head.look = bak(KEY[k], p, HEAD(konusan[0])); };
+  // (6 Ara) Fısıltı: kesmeden 0,12 sn sonra Elif yanındaki büyüğe eğilir, elini ağzının yanına siper eder (ağzı kapalı);
+  // büyük başını ona eğip dinler, sonra öne dönüp "Elif diyor ki: …" diye aktarır. Elif aktarılırken yaramazca bakar, sonunda başını sallar.
+  const GUN = { g1: ['necmi', tm.g1Kes, tm.e1, tm.e1s], g2: ['hikmet', tm.g2Kes, tm.e2, tm.e2s], g3: ['defne', tm.g3Kes, tm.e3, tm.e3s] }[id];
+  const fis = GUN ? pIn(t, GUN[1] + 0.12, GUN[2] - 0.1, 0.3, 0.28) : 0;
+  const aktaran = (k, p) => {
+    if (!GUN || GUN[0] !== k) return;
+    p.lean = (k === 'necmi' ? 2 : 6) * fis; p.head.tilt = (k === 'necmi' ? 7 : 11) * fis; p.head.look = [lerp(-0.12, 0.62, fis), lerp(0.04, 0.1, fis)];
+    if (fis > 0.05) p.expr = IF.merak;
+  };
 
   // ——— Hikmet ———
   const hp = kisiP('hikmet', yer, { expr: IF.merak, head: { tilt: 0, look: [0.3, 0.1] } });
-  dinle('hikmet', hp);
+  dinle('hikmet', hp); aktaran('hikmet', hp);
   const hO = { heads };
   if (id === 'soru') { hp.expr = IF.dusun; const u = pIn(t, tm.h2 + 0.1, tm.h2s + 0.4, 0.3); if (u > 0.01) hO.L = [H.elYeri('hikmet', hp, 'L', 'gogus'), u, 'A']; hp.head.look = [0.2, 0.05]; }
   if (sayacta) { hp.expr = IF.dusun; hp.head.look = [0.1 + 0.2 * Math.sin(TAU * (t - tm.sayac) / 5), 0.15]; const u = pIn(t, tm.sayac + 4, tm.sayac + 9, 0.35); if (u > 0.01) hO.R = [[hp.x + 0.42 * hp.s, H.eklem('hikmet', hp, 'head')[1] + 0.45 * hp.s], u, 'B']; }
   // ——— Defne ———
   const dp = kisiP('defne', yer, { expr: IF.merak, head: { tilt: 0, look: [0.3, 0.1] } });
-  dinle('defne', dp);
+  dinle('defne', dp); aktaran('defne', dp);
   const dO = { heads };
   let dSay = 0;
   if (id === 'defne') { dp.expr = IF.sakin; dSay = pIn(t, tm.uc - 0.3, tm.d1s + 0.2, 0.3); if (dSay > 0.01) dO.R = [H.elYeri('defne', dp, 'R', 'yukari'), dSay, 'B']; dp.head.look = [-0.15, 0.05]; }
@@ -338,7 +353,7 @@ function sahne(K, t, S, B) {
   dp.y -= H.buldumHop(t, tm.buldum, 50);
   // ——— Necmi (torununa gururla bakar) ———
   const np = kisiP('necmi', yer, { expr: IF.gurur, head: { tilt: 0, look: [0.4, 0.1] } });
-  dinle('necmi', np);
+  dinle('necmi', np); aktaran('necmi', np);
   const nO = { heads };
   if (id === 'temel') { np.head.look = t < tm.yalan ? [-0.4, 0.05] : bak('necmi', np, HEAD('elif')); const u = pIn(t, tm.elif - 0.3, tm.n1s + 0.3, 0.3); if (u > 0.01) nO.R = [kar(H.elYeri('necmi', np, 'R', 'asagi'), [yer.elif - 70, H.eklem(EL, kisiP('elif', yer), 'shR')[1] + 10], u), 1, 'A']; }
   if (sayacta) { np.head.look = bak('necmi', np, HEAD('elif')); }
@@ -346,8 +361,13 @@ function sahne(K, t, S, B) {
   const ep_ = kisiP('elif', yer, { expr: IF.yaramaz, head: { tilt: -4, look: [-0.3, 0.1] } });
   dinle('elif', ep_);
   const eO = { heads };
-  const konusuyor = konusan && konusan[0] === 'elif';
-  if (konusuyor) { ep_.expr = IF.yaramaz; ep_.head.look = [-0.25, 0.0]; ep_.head.tilt = -8 * W(t, konusan[1] - 0.2, 0.3); }
+  if (GUN) {   // fısıltı (ağız kapalı) ve aktarılırken tepki; Elif hiç konuşmaz
+    ep_.lean = -7 * fis; ep_.head.tilt = -11 * fis;
+    ep_.head.look = fis > 0.05 ? [-0.7, 0.12] : t < GUN[2] + 0.4 ? [-0.45, 0.1] : [-0.12, 0.04];
+    ep_.expr = fis > 0.05 ? IF.sevimli : IF.yaramaz;
+    H.onayla(ep_, t, GUN[3] - 0.35, 1, 0.42);
+    if (fis > 0.01) { const hc = H.eklem(EL, ep_, 'head'); eO.L = [[hc[0] - 0.42 * ep_.s, hc[1] + 0.2 * ep_.s], fis, 'A']; }
+  }
   if (id === 'temel') { ep_.expr = t < tm.yalan ? IF.sevimli : IF.yaramaz; ep_.head.look = t < tm.yalan ? [-0.4, 0.1] : [0, 0.0]; }
   if (sayacta) { ep_.expr = IF.sevimli; ep_.head.look = [-0.35 + 0.3 * Math.sin(TAU * (t - tm.sayac) / 3.6), 0.05]; }
   const elTut = H.elYeri(EL, ep_, 'R', 'gogus');
@@ -366,10 +386,11 @@ function sahne(K, t, S, B) {
   sandalye(K);
   const ec = oyna(K, t, tlD, EL, ep_, eO);
   orgu(K, ep_);
+  if (GUN && fis > 0.5) ec.tut('L');   // siper eden el örgünün üstünde görünsün
   if (oyuncak === 'balon') { balon(K, ec.handR, t); ec.tut('R'); }
   if (oyuncak === 'firildak') { firildak(K, ec.handR, t); ec.tut('R'); }
   if (oyuncak === 'lolipop') { lolipop(K, ec.handR, t); ec.tut('R'); }
-  if (eO.L && eO.L[1] > 0.6) ec.isaret('L', [ep_.x - 0.05 * ep_.s, H.eklem(EL, ep_, 'head')[1] + 0.3 * ep_.s]);
+  if (id === 'temel' && eO.L && eO.L[1] > 0.6) ec.isaret('L', [ep_.x - 0.05 * ep_.s, H.eklem(EL, ep_, 'head')[1] + 0.3 * ep_.s]);
   const nc = oyna(K, t, tlD, 'necmi', np, nO);
   void nc; void gun;
 }

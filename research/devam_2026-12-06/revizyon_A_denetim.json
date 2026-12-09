@@ -1,0 +1,38 @@
+[
+  {
+    "id": "B04",
+    "reviewer": "Hikâye kolu bağımsız yeniden denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Levha arkalarını gören yeni sınayıcı, önceki sürümdeki 'önceden bilmiyor ama deneme sırasında okuyabilir' boşluğunu kapatıyor. Cevap yine tutarlı bir mümkün açıklama; sahibi dışarı çıkınca bile cevabı bilen yabancı istemeden yardım edebilir. Bununla birlikte deneyin bilgi değişkeni ve başlık aynı noktayı açıkça işaret ediyor; orta zorlukta kaynaklı deney öyküsü/geliştirme etiketi uygun.",
+    "objections": [
+      "Başlık, henüz soruyu dinlemeden insanın doğru cevabı bilip bilmemesine odaklandırıyor. Cevabı bütünüyle söylemiyor ama temel değişkeni öne çıkarıyor.",
+      "Yeni sınayıcıların yerleşimi de önceki denemelerden farklı olabilir. Bu kısa örüntü, gözlenen değişmenin tek nedeninin bilgi olduğunu bilimsel olarak kanıtlamaz. Sorunun 'neyi okuyor olabilir' ve cevabın olabilir dili bu sınırı koruyor.",
+      "Atın görebildiği bir bilgi sahibinin istemsiz yardımı açıklanır; hangi bakışın veya beden hareketinin belirleyici olduğu bu metinden zorunlu çıkmaz.",
+      "Kural açıklığı sağlanmış olması zorluk puanını artırmaz. Önceki 4 zorluk yerine güncel 3 ve geliştirme etiketi daha dürüst."
+    ],
+    "proposedFix": "Zorunlu mantık düzeltmesi kalmadı. İsteğe bağlı olarak başlığı 'Atın yeni sınavı' diye nötrleştir. Kaynaklı kısa deney uyarlaması ve geliştirme/orta zorluk etiketini koru. Cevapta göz/duruş örneklerini olası kanallar olarak tut; tek bir hareketi kanıtlanmış ilan etme.",
+    "duplicateNote": "S21 adım sesini bilinçli maskeleme ile aynı somut çözüm değil; burada dürüst insanın kendi fark etmediği yönlendirmesi var. Yeni kurgunun tam olarak tarihsel deney uyarlaması olduğu da açık. A01–A08'de aynı test yok.",
+    "needsVisual": false,
+    "validationNote": "revizyonlar.json'daki B04 tam son metin esas alındı. Sınayıcının levha yüzlerini görememesi ve bilgili kişilerin hayvana görünmemesi, referans mümkün açıklamayla çelişmiyor. Çözüm açık bağımsız yeniden inceleme; kör izleyici veya yeniden yapılmış hayvan deneyi değil."
+  },
+  {
+    "id": "B07",
+    "reviewer": "Hikâye kolu bağımsız yeniden denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Aynı gece ve ikinci çakışan satırı engellemeyen çıplak kayıt çizelgesi artık açık. Somut sıra bütün şartları sağlıyor: A kontrol eder, B kontrol eder, A tahsisini yazar, B tahsisini yazar, anahtarlar sonra teslim edilir. İki kontrol anında da oda gerçekten boş; kaydın anında görünmesi daha önce kontrol eden kişinin belleğini veya kararını kendiliğinden güncellemez. Revize metin önerilen havuzuna alınabilir; orta zorlukta bir mantık hikâyesi olarak.",
+    "objections": [
+      "İkinci satıra otomatik engel olmadığının açık söylenmesi çözümü yaklaştırıyor. Ancak bu, normal bir rezervasyon yazılımının ek kuralını gizlice yok saymamak için gerekli ve adil bir açıklık.",
+      "Hâlâ düşünülmesi gereken adım, her memurun önce kendi kontrolünü sonra kendi kaydını tamamlamasının, bütün kontrol ve kayıtların sırayla çiftler halinde yapılmasını gerektirmediği. Metin doğrudan 'ikisi birden önce baktı' demediği için cevabın tamamını vermiş değil.",
+      "Başlıkta 'izin' kelimesi otel bağlamında yapay. 'Aynı odanın iki anahtarı' hem daha somut hem daha nötr olur.",
+      "Bu olay dizisinin mümkün olması, her vardiyada çifte tahsis olacağı anlamına gelmez. Metin yalnız nasıl olabildiğini sorduğundan garanti açığı yok."
+    ],
+    "proposedFix": "Ana soru/cevabı koru; başlık değişikliği isteğe bağlı. Çözüm görseli iki görevlinin kontrol→kayıt→anahtar çizgilerini çapraz zaman sırasıyla gösterebilir. Kayıt anında boşluğun yeniden kontrol edildiği bir animasyon eklenmemeli; o işlem hikâyede yok ve çözümü bozar. 'Önerilen, orta zorluk' etiketi uygun; en zor veya yepyeni yöntem diye sunma.",
+    "duplicateNote": "D01 eski doğru bilgiyi sonradan değişen nesneye uygulama temasıyla akraba; B07'de ise ayrı kontrol ve tahsis adımlarına iki kişinin işlemleri giriyor, aldatıcı yok. Aynı somut mekanizma saymıyorum. A05/A08 delilin zaman/yön taşıyıcısını sorguluyor, ortak kaynak tahsisini değil.",
+    "needsVisual": true,
+    "validationNote": "revizyonlar.json'daki B07 tam son metin esas alındı. Altı adımın her görevli için kontrol önce, kendi kayıt sonra, anahtar en son koşulunu sağladığı yeniden doğrulandı. İlk tahsis yazılmadan önce iki kontrolün tamamlanması, boşluk şartıyla uyumlu; iki satırın da kaydedilmesine yeni açık kural izin veriyor. Mantık düzeltmesi kapanmış."
+  }
+]

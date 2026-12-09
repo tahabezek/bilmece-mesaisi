@@ -37,30 +37,25 @@
    },
    {
     "id": "e1",
-    "who": "defne",
-    "gap": 1.2,
-    "rate": "+0%",
-    "pitch": "+40Hz",
-    "text": "Ben perşembe ve cuma günleri yalan söylerim.",
-    "not": "Elif (Necmi'nin torunu, küçük kız; yan karakter): sahnede who = b111_elif; ses Emel +40 Hz, +0% (son işlem yok)"
+    "who": "necmi",
+    "gap": 1.5,
+    "text": "Elif diyor ki: Ben perşembe ve cuma günleri yalan söylerim.",
+    "not": "Elif (çocuk) seslendirilmez (YAYIN_KURALLARI §4): 1. gün Elif dedesinin kulağına fısıldar, sözünü Necmi aktarır"
    },
    {
     "id": "e2",
-    "who": "defne",
-    "gap": 2.4,
-    "rate": "+0%",
-    "pitch": "+40Hz",
-    "text": "Bugün günlerden salı, çarşamba ya da pazar.",
-    "not": "Elif, ikinci gün"
+    "who": "hikmet",
+    "gap": 3,
+    "text": "Elif diyor ki: Bugün günlerden salı, çarşamba ya da pazar.",
+    "not": "2. gün Elif Hikmet'in kulağına fısıldar, Hikmet aktarır"
    },
    {
     "id": "e3",
     "who": "defne",
-    "gap": 2.4,
-    "rate": "+0%",
-    "pitch": "+40Hz",
-    "text": "Ben pazartesi ve cumartesi günleri yalan söylerim.",
-    "not": "Elif, üçüncü gün"
+    "gap": 3,
+    "rate": "+2%",
+    "text": "Elif diyor ki: Ben pazartesi ve cumartesi günleri yalan söylerim.",
+    "not": "3. gün Elif Defne'nin kulağına fısıldar, Defne aktarır"
    },
    {
     "id": "h2",
@@ -112,8 +107,8 @@
   "ÇARŞAMBA VE PERŞEMBE"
  ],
  "cevapsiz": {
-  "kesim": 39.298,
-  "kart": 49.446,
+  "kesim": 44.358,
+  "kart": 54.506,
   "tarih": "2026-11-20"
  },
  "denetim": {

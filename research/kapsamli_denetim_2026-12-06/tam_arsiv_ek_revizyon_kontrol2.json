@@ -1,0 +1,36 @@
+[
+  {
+    "id": "D5-Y10",
+    "sourceAuditId": "P-D5-Y10",
+    "contentHash": "d1a5008260b0024ef429b1492efacddf48126f19542c24f167f632aaeb51798b",
+    "decision": "kabul",
+    "reasoning": "Yeni cevap önceki eksik ilk çeyrek inişi açıkça tamamlıyor. Duvar yüksekliğiHise kısa parçaH/4üst halkadan ilmeğe uzanır;uzunH/2parçanın ikiye katlanmış iki koluH/4eruzar veorta sahanlıktakiH/2derinliğine ulaşır. Dağcı önce kısa bölümden ilmeğe,sonra iki uzun kola geçip sahanlığa iner. Uzun parça ilmeğe düğümlü olmadığı için bir uçtan çekilerek tamH/2olarak geri alınır;orta halkaya bağlanınca kalanH/2inişe yeter. Düğüm payı ihmalinin soruda verilmesi korunmuş;yeni nesne veya gizli dayanak yok. İki parçanın nerede kaldığı veikinci inişte hangi parçanın kullanıldığı tek anlamlı.",
+    "counterexample": "İhmal edilen düğüm payları dışındaki ideal uzunluk modelinde eksik erişim veya yetersiz ip karşımodeli bulunmadı. İlk çeyreği atlama karşıörneği yeni açık kısa-ip adımıyla kapatıldı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "H=4birimde toplamip3,kısa1,uzun2;ilmekderinliği1,çiftkoluzunluğu1,sahanlıkderinliği2olarak tamhesaplandı.",
+      "İlk iniş1kısa+1çiftkol=2;geri alınanuzun2kalan2inişe eşit.",
+      "Uzunparça ilmekten geçirilmiş fakat oraya sabitlenmemiş;bir ucu çekilincegeri alınması kontrol edildi.",
+      "Eski soru koşulları aynen;yalnız cevap eylem sırası açıklığı değişmiş.",
+      "Yeniid/sourceAuditId/contentHashtek-kayıt kapsamı doğrulandı;ana23çıktı değiştirilmedi."
+    ]
+  },
+  {
+    "id": "B-022",
+    "sourceAuditId": "B-022",
+    "contentHash": "2ea0fa1086c8cdecd181016dc159716e3956a2f64afee68499b320dce2b7ff03",
+    "decision": "kabul",
+    "reasoning": "Yeni soru temizliğin zamanını buz eklenmeden önceki sıvı limonata olarak açıkça tanımlıyor;sonradan buzdan madde geçmesi artık verilen temizlik olgusuyla çelişmiyor. Kirli buzun erimesi,yavaş içenin daha fazla eriyik tüketmesini;hızlı içenin bu bileşeni yeterince almamasını açıklayabilecek olağan fiziksel modeldir. Cevap hangi hastalık etkeninin kesin bulunduğunu veya herkesin aynı tepkiyi vereceğini iddia etmiyor. Aynı sürahi,iki farklı içme hızı veiki farklı sonuç korunmuş;özel geçmiş veya fail eklenmemiş. Önceki kapsam itirazı giderilmiş.",
+    "counterexample": "Erime her gerçek olayda aynı sağlık sonucunu zorunlu kılmaz;ama soru bir olasılık istediğinden başka nedenlerin bulunması bu mekanizmayı çürütmez. Bütün içim boyunca içeceğin temiz olduğu eski okuma yeni açık zaman cümlesiyle artık geçerli değil.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yeni temizlilik cümlesinin buzöncesi sıvıya bağlı olduğu doğrudan okundu.",
+      "Başlangıç temiz sıvı→kirli buz erimesi→sonradan farklı içerik zincirinde anlatıcı olgusuyla çelişki kalmadığı kontrol edildi.",
+      "Hızlı/yavaş içim farkının eriyik tüketimi farkıyla bağlanabildiği kontrol edildi.",
+      "Cevabın olası mekanizma sınırını koruduğu vekesin tıbbi teşhis yapmadığı doğrulandı.",
+      "EkdosyadaY10korunarakB022yeniid/source/hashkapsamı doğrulandı."
+    ]
+  }
+]

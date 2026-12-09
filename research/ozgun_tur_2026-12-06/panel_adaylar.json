@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "O6-T01",
+    "no": 1,
+    "ad": "İlk açılan hediye",
+    "seri": "ozgun-6-aralik",
+    "secki": "onerilen",
+    "tur": "mantik",
+    "zorluk": 8,
+    "soru": "Altı arkadaş aynı kâğıtla sardıkları birer kitabı kulübe getiriyor. Her kitabın içine onu veren kişinin kimliği yazılmış. Kitaplar geliş sırasıyla tek bir yığına konuyor; yeni gelen en üste bırakılıyor. Ece bu sırayı biliyor. Bir görevli bütün kitapları her seferinde yalnız en üsttekini alıp boş ikinci kutuya, aldıklarını üst üste koyarak aktarıyor. Sonra paravanın arkasında üstteki bir grup kitabı, kendi aralarındaki sırayı bozmadan blok hâlinde yığının altına alıyor; kaç tane aldığı bilinmiyor. İkinci görevli kitapları yine tek tek üstten alıp boş üçüncü kutuya, aldıklarını üst üste koyuyor. Başka hareket yapılmıyor. Son kutunun en üstündeki hediye açılıp kimin verdiği öğrenilince Ece, kalan beş paketin de kimden geldiğini söyleyebiliyor. Paketlerde dışarıdan ayırt edici işaret yoksa bunu nasıl yapıyor?",
+    "cevap": "İlk ve son tek-kitap aktarımı sırayı iki kez tersine çevirir. Aradaki blok kesimi, aşağıdan yukarıya bakıldığında kişilerin dairesel olarak hangi sırayla birbirini izlediğini korur; yalnız dizinin başlangıcını kaydırır. Son yığın, ilk geliş sırasının bilinmeyen bir yerden başlamış hâlidir. İlk açılan kitap bu başlangıcı belirleyen bir çapa olur. Ece kalan paketleri bu sıraya göre eşler. Örneğin geliş sırası A, B, C, D, E, F ise ve en üstten B çıkarsa, aşağı doğru açılacak sonraki paketler A, F, E, D, C olur: üstten açılış yönü, dipten tepeye sıranın tersidir.\n\nGizlenen tek şey yığının başlangıç noktasıdır; görevliler kitapları gerçekten serbestçe karıştırmamıştır. İki ters çevirme araya giren blok hareketinin yönünü değiştirir, fakat ilk sıranın dairesel komşuluklarını korur. Bir kişinin yeri öğrenilince belirsiz başlangıç da belirlenir. Bu yüzden bir açılış, yalnız tek hediyenin kimliğini açıklamaz.",
+    "tuzak": "Kaç kitap yer değiştirdiğinin bilinmemesini bütün hediye sırasının bilinmemesi sanmak; araya kimlikleri bilmeyen görevliler girince ilişkinin de kaybolduğunu varsaymak.",
+    "neden": "Gizlenen tek şey yığının başlangıç noktasıdır; görevliler kitapları gerçekten serbestçe karıştırmamıştır. İki ters çevirme araya giren blok hareketinin yönünü değiştirir, fakat ilk sıranın dairesel komşuluklarını korur. Bir kişinin yeri öğrenilince belirsiz başlangıç da belirlenir. Bu yüzden bir açılış, yalnız tek hediyenin kimliğini açıklamaz.",
+    "zayif": "Uzun işlem tarifini yalnız sözle izlemek zor olabilir; kısa bir altı-paket gösterimi yardımcı olur. Dairesel sıra ve çapa ilkeleri yeni matematik buluşları değildir. Bu metin, ilk taslağın basit iki terslemesini belirsiz ara kesim ve sonradan gelen kimlik bilgisiyle geliştiren bu tura ait kurgu. Başka bir paket değiş tokuşu yapılırsa veya kitaplar tek tek yerine bloklarla aktarılırsa sonuç garanti değildir; soru bunları dışlıyor.",
+    "yontem": "İki ters çevirme arasındaki bilinmeyen blok kesimiyle sıra ilişkisini korumak; daha sonra gelen tek kimlik bilgisini bütün diziyi eşleyen çapa olarak kullanmak.",
+    "kaynak": "Bu tura ait T01 yığın modelini ana ajan geliştirdi: iki ters çevirmenin arasına bilinmeyen blok kesimi ve en sona tek kimlik açıklaması eklendi. Hazır bir öyküden alınmadı. 5 Aralık Y14 dairesel sıra ilkesiyle akrabalık açık; yeni matematik ilkesi veya dünya çapında ilk olma iddiası yok. T01 ilk ham soru/cevabı ayrıca korunuyor.",
+    "arastirma": {
+      "id": "T01",
+      "koken": "Bu çalışma için ortaklaşa geliştirilen olay modeli ve kurgu; genel sıralama ilkeleri bilinen ilkeler.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tura ait T01 yığın modelini ana ajan geliştirdi: iki ters çevirmenin arasına bilinmeyen blok kesimi ve en sona tek kimlik açıklaması eklendi. Hazır bir öyküden alınmadı. 5 Aralık Y14 dairesel sıra ilkesiyle akrabalık açık; yeni matematik ilkesi veya dünya çapında ilk olma iddiası yok. T01 ilk ham soru/cevabı ayrıca korunuyor.",
+      "mekanizma": "İki ters çevirme arasındaki bilinmeyen blok kesimiyle sıra ilişkisini korumak; daha sonra gelen tek kimlik bilgisini bütün diziyi eşleyen çapa olarak kullanmak.",
+      "alternatifler": [
+        "Kutudaki paketlerin dış görünüşünü veya içeriğini tanımaya gerek yoktur. Ece yalnız baştaki geliş sırasını ve ilk açılanın gerçek vericisini kullanır.",
+        "Ece bir görevlinin gizli kesimini bilseydi ilk açılıştan önce de eşleme yapabilirdi. Referans yöntem bu ek bilgiye dayanmıyor."
+      ],
+      "sonNot": "Bu turun önce bakılacak modeli. Basit iki tersleme, gizli ara kesim ve sonradan gelen tek kimlik bilgisiyle geliştirildi. Hem sıranın ne kadarının korunduğu hem tek açılışın neyi değiştirdiği düşünülüyor. Genel dairesel sıra ilkesi yeni değil; kurgu ve bilgi akışı burada kuruldu.",
+      "denetimler": [
+        {
+          "id": "T01",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Görevlilerin verenleri bilmemesi, bırakılış sırasını bilen gözlemcinin de onları bilememesini gerektirmiyor. Her aktarımın her adımında tek kitap üstten alınıp boş hedefin tepesine konuyorsa iki tam aktarım başlangıçtaki bütün sırayı geri getiriyor; Derya'nın kitabı yeniden en üstte. Mantık temiz, ancak çift ters çevirme soruda açıkça tarif edildiği için düşünme eşiği düşük. Kendi kurgu/geliştirme kaydı olabilir; kullanıcıya aranan güçlü yeni hikâyelerden biri diye sunmazdım.",
+          "objections": [
+            "Soru ilk yığının kurulmasında 'tek tek' diyor; görevlilerin aktarmasında 'yalnız en üstten' ifadesini kullanıyor. Doğal okuma birer kitap olsa da cevap ve alternativeAnswers alanındaki 'soru tek tek ... açıkça şart koşuyor' iddiası kadar doğrudan değil. Bir grup kitabı tepedeki blok olarak birlikte kaldırmak dışlanmak isteniyorsa aktarım cümlesinde de tek kitap denmeli.",
+            "Görevlilerin kimliği bilmediği bilgisi doğru ama gözlemciye karşı güvenlik sağlamıyor. Cevap bu iki bilgi sahibini doğru ayırıyor; 'görevli de Derya'yı kesin bilir' gibi bir sonuç çıkarılmamalı.",
+            "Gözlemcinin bütün bırakılış sırasını bilmesi gerekmiyor; yalnız Derya'nın en son bıraktığını bilmesi bu soru için yeterli. Fazla bilgi soru yükünü artırıyor.",
+            "Kulüp başkanının iki düzenli aktarmayı karıştırma sanması, olayın içinde biraz ders örneği hissi veriyor. İki kutu aktarımının doğal iş amacı ve neden anonimleştirdiği sanıldığı kısa sahnede yeterince güçlü bir gizem yaratmıyor.",
+            "İki görevli kuralı aynen uyguladığından sıra baştan deterministik. Üç ayrı kutu ve uzun aktarım açıklaması cevaptan daha zahmetli kalabilir. Koşulları saklayıp bunu zorlaştırmak ise adil olmaz."
+          ],
+          "proposedFix": "Ham kaydı koruyup revizyonda 'Her görevli, her seferinde yalnız bir kitap alıyor; yeni kutudaki yığının en üstüne koyuyor' diye netleştir. İstersen gözlemci bilgisini yalnız 'Derya'nın en son bıraktığını biliyor' biçiminde daralt. Mantık için başka düzeltme gerekmiyor. Kolay işlem/anonimlik örneği olarak tut; daha yaratıcı yapmak için sadece kutu veya kitap adlarını değiştirme. Güçlü ana seçki için gerçekten yeni bir somut olay adımı gerekir.",
+          "duplicateNote": "Önceki iki panel ve eski 33 kayıtta aynı iki doğrusal yığını üstten alta çevirip geri döndürme planı görülmedi. Y14 dairesel sırayı dönerek korumaydı; burada doğrusal sıranın iki tam ters çevirmeyle geri gelmesi var. S15'te farklı özel bilgiden ortak sır üretiliyordu; burada önceden bilinen konum ilişkisi hiç silinmiyor. Aynı geniş bilgi/sıra ailesi, birebir mekanizma tekrarı değildir. Yeni genel teorem iddiası da yok.",
+          "needsVisual": true,
+          "validationNote": "Dipten tepeye [A,B,C,Derya] örneği bağımsız olarak aktarıldı: ilk hedef [Derya,C,B,A], ikinci hedef [A,B,C,Derya]. Genelde ilk çıkan kitap hedefin dibinde, son çıkan tepesinde kaldığından her tam aktarım bütün sırayı tersine çevirir; ikinci aktarım aynı dönüşümü geri alır. Bu nedenle yalnız örnek için değil, belirtilen tek-kitap kuralıyla her uzunlukta son kişinin kitabı tepeye döner. İnceleme cevap açıkken yapılmıştır; gerçek izleyici veya kör test değildir.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        },
+        {
+          "id": "T01",
+          "reviewer": "Hikâye kolu bağımsız yeniden denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 4,
+          "summary": "Son revizyon, ilk iki-tersleme taslağından anlamlı biçimde gelişmiş: bilinmeyen üst blok kesimi son konumları önce belirsiz kılıyor, fakat dairesel komşulukları dağıtmıyor; ilk açılanın gerçek vericisi bu kalan belirsizliği çözüyor. Altı kitap için verilen B,A,F,E,D,C üstten açılış örneği doğru. Güncel stateModel de artık altı paketi, ara kesimi ve yalnız döndürme olarak korunan son sırayı doğru anlatıyor. Mantık tamamlanmış; kendi kurgu seçkisinde korunabilir.",
+          "objections": [
+            "İki aktarım, bir gizli blok hareketi ve tek kimlik açıklaması uzun işlem tarifidir. Bunu sadece sözle duyan izleyici başlangıç yönünü kaybedebilir; zorluğun bir bölümü bellekte düzen tutma yükünden gelebilir.",
+            "Dairesel sıra ve çapa yeni bir matematik ilkesi değil. Y14 ile akrabalığı ve bu turdaki ortak geliştirme açık tutulmalı. Bu, dünya çapında benzersiz bir oyun veya yeni teorem diye sunulamaz.",
+            "İlk ve son aktarım tek tek yapılmalı; aradaki hareket ise yalnız tepedeki bitişik bloğun, kendi iç sırası korunarak alta konması olmalı. Soru ve güncel stateModel bu ayrımları veriyor; görsel bunlara uymalı.",
+            "İlk açılanın gerçek vericisinin kimliği tek bir arkadaş belirlemeli. Güncel metin yalnız ad yerine kimlik dediği için aynı isimli kişiler gibi gereksiz bir belirsizlik de kalmamış.",
+            "Hediye kulübünde üç kutu aktarımı doğal bir zorunluluk gibi gerekçelendirilmemiş; bir anonimleştirme/karıştırma denemesi olarak okunması daha güçlü. Mekanizma açıkken uzun bir olay gerekçesi ekleyip soruyu şişirmeye gerek yok."
+          ],
+          "proposedFix": "Zorunlu mantık düzeltmesi yok. Son soru ve cevabı koru. Görsel kullanılırsa ilk geliş sırasını dipten tepeye, açılışı üstten aşağıya aynı yön tanımıyla göster; cevabın doğru örneğini ters oynatma. Açıklamada önce 'ne kaldı: dairesel sıra', sonra 'ne öğrenildi: başlangıç noktası' ayrımını yap. Gerekirse uzun bölüm veya görselle sunulan orta-üst zorluk olarak etiketle; salt sözel süreyi gerçek izleyici testi yapılmış gibi kesinleştirme.",
+          "duplicateNote": "Y14'te üç sabit şişenin doğrudan döndürülmesiyle sıranın ters çevrilemeyeceği bulunuyordu. T01'de önce iki farklı aktarım arasındaki gizli blok işleminin etkisi çıkarılıyor; sonra sonradan gelen tek kimlik bütün konumları açıyor. Korunan dairesel sıra üst ailesi aynı, somut işlem ve bilgi yapısı salt ad değişimi değil. İlk ham T01 ise yeni belirsizlik taşımıyordu; güncel sürüm onunla eşdeğer değil.",
+          "needsVisual": true,
+          "validationNote": "Ana ajanın T01_dogrulama.json sonucuna dayanmakla yetinilmedi. Güncel izinli işlemler bağımsız bir modelle yeniden kuruldu: bilinen geliş sırasına 0..n-1 adları verilerek 2–12 kitap için 0'dan n'ye tüm üst blok uzunlukları denendi. Toplam 88 durum ve 726 konumda hata 0. Her kitap sayısında n farklı ilk kimlik görülebiliyor; aynı ilk kimlik ile tutarlı farklı bir son sıra sayısı her zaman 1. Böylece ilk kimlik yalnız bir konumu değil bütün sırayı belirliyor. Doğal aralık yalnız 1..n-1 kabul edilirse de bunun alt kümesi olduğundan sonuç değişmiyor. Çözüm açık bağımsız denetimdir; gerçek izleyici veya kör test değildir.",
+          "verification": {
+            "range": "2–12 kitap",
+            "normalization": "Başlangıçtaki bilinen geliş sırasına sırayla 0..n-1 adları verildi; herhangi bir başlangıç ad dizisi bu biçimde yeniden adlandırılabilir.",
+            "testedCuts": "Her n için 0..n üst blok uzunlukları dahil; uç kesimler de kontrol edildi.",
+            "testedStates": 88,
+            "checkedPositions": 726,
+            "errors": 0,
+            "maxDistinctFinalOrdersForOneRevealedTopIdentity": 1,
+            "sixBookExampleArrival": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "sixBookExampleCut": 2,
+            "sixBookExampleFinalBottomToTop": [
+              "C",
+              "D",
+              "E",
+              "F",
+              "A",
+              "B"
+            ],
+            "sixBookExampleOpeningFromTop": [
+              "B",
+              "A",
+              "F",
+              "E",
+              "D",
+              "C"
+            ]
+          },
+          "reviewedVersion": "research/ozgun_tur_2026-12-06/revizyonlar.json içindeki altı paketli, kimlik açıklamalı ve güncel stateModel taşıyan son T01",
+          "reviewFile": "revizyon_H_denetim.json",
+          "reviewType": "Revizyon incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        },
+        {
+          "id": "T01",
+          "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 4,
+          "summary": "Yeni model ilk iki-tersleme taslağından anlamlı biçimde daha güçlü. Ece artık doğrusal sıralamayı baştan bilmez; gizli blok kesimi başlangıç noktasını saklar. İlk açılanın kimliği geldikten sonra korunmuş dairesel komşulukları kullanarak tüm konumları eşleyebilir. Ana soru ve örnek doğru; metnin yön anlatımı ve eski stateModel alanı düzeltilmeli.",
+          "objections": [
+            "Cevapta 'son yığın ilk geliş sırasının bilinmeyen bir yerden başlamış hali' denirken yön açık değil. Dipten tepeye okunduğunda geliş sırasının bir döndürmesi elde edilir; üstten açılışta geliş sırasının ters yönü izlenir. B ile başlayan B,A,F,E,D,C örneği doğru, fakat sözel kural da bunu söylemeli.",
+            "stateModel alanı önceki taslaktan kalmış: 'dört kitap' diyor ve iki aktarım sonunda başlangıç sırasının aynen geri geldiğini, en son bırakılanın üstte olduğunu iddia ediyor. Gizli kesimden sonra bunlar genel olarak yanlış. Bu yardımcı model güncel soru/cevapla tutarlı hale getirilmeli.",
+            "Tek kimlik açıklamasının çapa olması için hangi arkadaş olduğunun ayırt edilmiş olması gerekir. Soru gerçek adı okuyor; aynı adı taşıyan kişiler olasılığını bir kural listesiyle uzatmak yerine 'verenin kimliği anlaşılınca' demek yeterli olur.",
+            "Üç kutu, iki tek-tek aktarım ve aradaki blok kesimini yalnız sözle izlemek dikkat ister. Zorluk bir ölçüde işlem tarifini takip etmekten geliyor; 'her şey karıştı' izlenimi yaratan görsel gerçekte başka paket takası göstermemeli.",
+            "Bu, genel dairesel sıra ilkesini aşan yeni bir matematik mekanizması değil. Yaratıcı katkı belirsiz ara işlem ile sonradan gelen kimliği aynı küçük öyküde iki aşamalı bilgiye dönüştürmesi."
+          ],
+          "proposedFix": "Cevapta açık yön kullanın: 'Son yığının dipten tepeye sırası ilk geliş sırasının bir yerden başlayarak dolaşılmış halidir. Üstten açarken ilk okunan kişiden geliş sırasının ters yönünde ilerler.' stateModel'i altı kitap, iki tersleme arasındaki sayısı bilinmeyen sıra-koruyan üst blok kesimi ve tek kimlikten eşleme olarak tamamen güncelleyin. İlk kimliğin gerçekten ayırt edildiğini kısa ifadeyle netleştirin. Mantık için başka gizli nesne veya bilgi gerekmiyor.",
+          "duplicateNote": "Y14'te dairesel düzenin döndürmeyle bozulmaması zaten temel ilkeydi. T01 revizyonu aynı ilkeyi kullanıyor; bu yakınlık açık kalmalı. Fakat Y14'te hedef verilen dairesel sırayı değiştirememe çıkarımıydı. Burada araya giren gizli kesim doğrusal sıralamayı gerçekten belirsiz bırakıyor ve ancak sonradan gelen tek kimlik onu çözüyor. Dolayısıyla yalnız isim/nesne değiştirme değil, bilinen ve sonradan öğrenilen bilgi düzeni farklı. Genel ilke ortaklığı bu modeli otomatik eleme nedeni sayılmadı.",
+          "needsVisual": true,
+          "verification": {
+            "method": "Bağımsız işlem modeli kontrolü: kitaplar dipten tepeye dizilerle tutuldu; aktarım tek tek tepeden alıp hedef tepesine eklenerek uygulandı. Her olası üst blok kesimi ardından ikinci aktarım yapıldı; her çapa için üstten devam geliş sırasının ters yönüyle karşılaştırıldı.",
+            "bookCounts": "2–12",
+            "anchorCases": 726,
+            "checkedPositions": 6732,
+            "errorCount": 0,
+            "scope": "İzinli kesimler ve çapa ilişkileri doğrulandı. Etiket değişimi sonucu etkilemediğinden tekil başlangıç isimleri kullanıldı. Gerçek insan zorluğu, fiziksel video deneyi veya dünya çapında özgünlük testi değildir."
+          },
+          "sourceCheck": "sourceUrls=[] ve bu turdaki ortak model geliştirmesi notu yerinde. Hazır bir tarihsel olay iddiası eklenmemiş.",
+          "reviewType": "Revizyon incelemesi · Çözümü açık bağımsız mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json",
+          "reviewFile": "revizyon_S_denetim.json"
+        }
+      ],
+      "ilkSoru": "Bir kitap kulübünde herkes aynı boy kâğıtla sardığı bir kitabı hediye getiriyor. Kitaplar tek tek, dar bir kutuda üst üste bırakılıyor; her yeni kitap en üste geliyor. Derya en son kitap bırakan kişi. Sonra, hediye getirilirken odada bulunmayan iki görevli devreye giriyor. Birincisi kutudaki kitapları yalnız en üstten alarak, boş ikinci kutuya yine üst üste koyuyor. İkincisi de aynı işlemi ikinci kutudan boş üçüncü kutuya yapıyor. Arada başka hareket yapılmıyor. Görevliler hiçbir kitabın kime ait olduğunu bilmiyor. Bu yüzden kulüp başkanı artık üstteki hediyenin sahibinin anlaşılamayacağını düşünüyor. Kitapların bırakılış sırasını bilen ama paketlerin içini hiç görmeyen biri yine de üçüncü kutunun en üstündeki kitabın Derya'dan geldiğini kesin söyleyebilir mi?",
+      "ilkCevap": "Evet. İlk görevli kitapların sırasını tersine çevirir; Derya'nın en üstteki kitabı ikinci kutunun dibine gider. İkinci görevli bu ters sırayı bir kez daha tersine çevirir. Derya'nın kitabı yeniden en üste gelir. Görevlilerin sahipleri bilmemesi, kitabın izlenebilir sırasını ortadan kaldırmaz.",
+      "revizyon": true,
+      "gorselGerekiyor": true,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 1
+    }
+  },
+  {
+    "id": "O6-T03",
+    "no": 2,
+    "ad": "Doğru paltolar, yanlış şemsiyeler",
+    "seri": "ozgun-6-aralik",
+    "secki": "onerilen",
+    "tur": "hikaye",
+    "zorluk": 6,
+    "soru": "Bir çocuk şenliğinde Deniz ile Efe'nin birer paltosu ve birer şemsiyesi var. Paltoların içindeki adlar gerçek sahiplerini gösteriyor. İkisi de girişte kendisine ait şemsiyeyi taşıyor. Giriş görevlisi her çocuğun şemsiyesini, o anda üzerinden çıkardığı paltoyla aynı askıya asıyor. Çıkış görevlisi ise her paltoyu içindeki adı okuyarak sahibine veriyor ve aynı askıdaki şemsiyeyi de yanına ekliyor. İki görevli de bu kuralları eksiksiz uyguluyor; askılarda sonradan hiçbir değişiklik yapılmıyor. Deniz ile Efe çıkarken kendi paltolarını alıyor ama ikisinin şemsiyesi de ötekinin elinde. Bu nasıl olmuş olabilir?",
+    "cevap": "İçeri girerken birbirlerinin paltosunu giymişlerdir. Deniz'in şemsiyesi Efe'nin paltosuyla, Efe'ninki Deniz'in paltosuyla aynı askıya asılır. Çıkışta paltolar gerçek sahiplerine dönünce, onlara eşlik eden şemsiyeler ters kişilere gider. İlk görevli şemsiyeyi paltoyu giyene göre, ikinci görevli paltoyu onun sahibine göre eşleştirmiştir.\n\nİki eşleştirme kendi kuralı içinde doğrudur, fakat aynı ilişkiyi kullanmaz: 'o anda giyen' ile 'sahibi' farklı olabilir. Girişteki borç ilişkisi, çıkışta paltoların doğru sahiplerine dönmesiyle görünmez hale gelir; yanlışlık şemsiyelerde kalır.",
+    "tuzak": "Her palto sahibine doğru verildiyse yanında duran şemsiyenin de aynı sahibin olması gerektiğini sanmak; giymekle sahip olmayı özdeş saymak.",
+    "neden": "İki eşleştirme kendi kuralı içinde doğrudur, fakat aynı ilişkiyi kullanmaz: 'o anda giyen' ile 'sahibi' farklı olabilir. Girişteki borç ilişkisi, çıkışta paltoların doğru sahiplerine dönmesiyle görünmez hale gelir; yanlışlık şemsiyelerde kalır.",
+    "zayif": "Çocukların kendi şemsiyelerini getirdiği revizyonda açıklaştırıldı; paltoları ödünç almaya dair hazır ipucu çıkarıldı. Ödünç giyme sıradan bir mümkün eylem; yeni araç veya gizli kural gerekmiyor. İki doğru yerel eşleştirme ile yanlış sonuca ulaşma kısa bir düşünme adımı; yüksek zorluk iddiası yok. H19 karşılıklı kılık planıyla geniş kimlik/taşıyıcı teması ortak, fakat burada aldatılan görevli veya sahte kimlik yok; iki iş farklı ilişkilere göre doğru yapılıyor.",
+    "yontem": "Bir işin ilk yarısında taşıyıcıya, ikinci yarısında asıl sahibe bağlanan eşyaların iki doğru yerel eşleştirmeyle yanlış kişiye ulaşması.",
+    "kaynak": "Bu tur için önce iki ilişki modeli kuruldu: eşyanın o andaki taşıyıcısı ve gerçek sahibi. Sonra bunları kullanan iki görevli ve palto/şemsiye sahnesi yazıldı. Kaynak araması yapılmadı; dünyada ilk olduğu iddia edilmiyor.",
+    "arastirma": {
+      "id": "T03",
+      "koken": "Bu çalışma için somut olay; sahiplik ile taşıma ilişkilerinin farklılığı yeni bir genel fikir değil.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için önce iki ilişki modeli kuruldu: eşyanın o andaki taşıyıcısı ve gerçek sahibi. Sonra bunları kullanan iki görevli ve palto/şemsiye sahnesi yazıldı. Kaynak araması yapılmadı; dünyada ilk olduğu iddia edilmiyor.",
+      "mekanizma": "Bir işin ilk yarısında taşıyıcıya, ikinci yarısında asıl sahibe bağlanan eşyaların iki doğru yerel eşleştirmeyle yanlış kişiye ulaşması.",
+      "alternatifler": [],
+      "sonNot": "Girişte giyene, çıkışta sahibine göre iki doğru eşleştirme; yanlış şemsiyeler bu iki ilişkinin karışmasından doğuyor. Revizyonda kendi şemsiyelerini getirdikleri açık, hazır ödünç palto ipucu çıkarıldı. Orta zorlukta kendi kurgu.",
+      "denetimler": [
+        {
+          "id": "T03",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "İki doğru yerel eşleştirme farklı ilişkileri kullandığı için sonuç gerçekten çıkıyor: girişte şemsiye o an giyilen paltoya, çıkışta palto sahibine bağlanıyor. İki çocuk birbirinin paltosunu giyip kendi şemsiyesini getirirse paltolar doğru, şemsiyeler çapraz döner. Kendi küçük kurgu modeli olarak bu beşlide geliştirilmeye daha uygun adaylardan.",
+          "objections": [
+            "Palto ödünç almak yasak değil cümlesi, aranan geçmiş olayı fazla açık işaret ediyor. Bu gündelik olasılık ayrıca ilan edilmeden de adil bir cevap olabilir; metnin çocukların kendi paltolarını giydiğini söylememesi yeterli.",
+            "Girişte her çocuğun kendi şemsiyesini taşıdığı açık değil. Her çocuğun şemsiyesi doğal olarak sahiplik anlamına geliyor, fakat sadece elindekini de ifade edebilir. Referans çözümün dışında iki şemsiyeyi önceden değiştirmek de mümkün kalır.",
+            "Görevlinin kurallarını doğru uygulamasıyla bütün eşya eşleştirmesinin doğru olması ayrımı iyi; yine de uzun iki görevli tarifi kısa videoda düzenek dersi gibi hissedebilir.",
+            "İki isme ihtiyaç var ama başka gizli çocuk veya ad etiketi değişikliği eklenmemeli; mevcut doğru etiket ve dokunulmayan askılar şartı gerekli."
+          ],
+          "proposedFix": "Giriş kuralını her çocuğun elindeki kendi şemsiyesi diye netleştir. Palto ödünç alma iznini açıkça anlatan cümleyi kaldırıp bu sıradan olasılığı çıkarıma bırakmayı değerlendir; çocukların üzerlerindeki palto ifadesini kullan, kendi paltolarını giydiler deme. Sonra kısa soru/cevabı yeniden denetlet. Başlık şemsiyelerin yanlışlığını zaten olayın sonucu olarak söylüyor, referans çözümü vermiyor.",
+          "duplicateNote": "C06 sahipliği değiştirip sıra kazanıyordu; burada mülkiyet hiç değişmiyor, iki görevin kullandığı ilişki farklı. H19 birbirinin kılığına giren hırsızlarda görünüş ile kimlik çaprazlanıyordu; burada gerçek ödünç giyim ve ikinci eşyanın ilişki üzerinden taşınması var. Aynı somut plan saymıyorum.",
+          "needsVisual": true,
+          "validationNote": "İki çocuk/iki palto/iki şemsiye durumu bağımsız kuruldu: Deniz giyer paltoEfe, taşır şemsiyeDeniz; Efe giyer paltoDeniz, taşır şemsiyeEfe. Askılar değişmeden çıkış, Deniz→paltoDeniz+şemsiyeEfe ve Efe→paltoEfe+şemsiyeDeniz olur. Çözüm açık denetimdir.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        },
+        {
+          "id": "T03",
+          "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Son metindeki koşullar referans çözümü destekliyor. İki çocuk kendi şemsiyelerini taşırken birbirinin paltosunu giyerse girişteki palto–şemsiye çiftleri çıkışta doğru palto sahiplerine taşınır ve şemsiyeler çapraz gider. Görevliler kimseyi yanlış tanımadan kurallarını doğru uygulayabilir. Orta ya da kolay–orta kendi kurgu olarak tutulmasını uygun buluyorum; yüksek zorluk iddiası gerekmez.",
+          "objections": [
+            "Çözümde gereken tek verilmemiş geçmiş eylem karşılıklı palto giymedir. Bu sıradan bir mümkün eylem, yeni meslek/araç/özel anlaşma gerektirmiyor. Buna rağmen önceki sürümdeki hazır ödünç ipucunun çıkarılması yerinde; o bilgi verilirse çıkarımın önemli kısmı hazır olur.",
+            "Kurallar hayli açık anlatıldığı için dikkatli okuyucu iki görevlinin farklı ölçüt kullandığını hızlı görebilir. Zorluk 3/5 makul üst sınır; bunu çok zor veya büyük stratejik plan diye sunmak doğru olmaz.",
+            "alternativeAnswers alanındaki askılara müdahale ve yanlış ad etiketi, güncel koşullara uyan alternatifler değil; metin bunları zaten açıkça dışlıyor. Alan gerçekten geçerli başka çözümler gösterecekse bunlar orada durmamalı; alternatif olmadığı için boş dizi kullanmak daha temiz.",
+            "Birbirinin paltosunu giymeleri bilerek kurdukları bir plan olmak zorunda değil. Yanlışlıkla veya önceden ödünç alma sonucunda da aynı son durum oluşur. Cevap, çocukların kasıtlı biçimde görevliyi aldattığını eklememeli; güncel cevap bunu gerektirmiyor."
+          ],
+          "proposedFix": "Ana soru ve cevap için zorunlu mantık düzeltmesi görmedim. alternativeAnswers'daki kurallara aykırı iki yolu 'dışlanan açıklamalar' notuna taşıyın veya diziyi boş bırakın. 'HAM TASLAK' status alanı öneri grubuna alınırken değiştirilecekse bunun yalnız editoryal durum olduğunu belirtin; kaynak araması veya kör çözüm testi yapılmış gibi sunmayın.",
+          "duplicateNote": "H19'da iki hırsız birbirinin görünümüne girer; polis görüntüdeki kişiyi yanlış tanır, suç–kişi eşlemesi ters olurken yakalanan fail kümesi doğru kalır. T03'te yüz/kimlik taklidi ve yanlış tanıma yok: giriş görevlisi giyene, çıkış görevlisi gerçek sahibe göre doğru işlem yapar; çapraz sonuç ikinci eşya olan şemsiyede ortaya çıkar. Karşılıklı başkasının eşyası/görünümü çekirdeği akraba, fakat aynı somut çözümün yalnız adları değişmiş hali saymıyorum. İki yerel doğru ilişkiyi birleştirme bu modelin ayrı çıkarımıdır.",
+          "needsVisual": false,
+          "sourceCheck": "sourceUrls=[] ve bu turdaki kendi olay modeli notu uygun. Dünya çapında ilk olduğu veya önce benzerinin hiç sorulmadığı iddia edilmiyor.",
+          "reviewType": "Revizyon incelemesi · Çözümü açık bağımsız yeniden mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json",
+          "reviewFile": "revizyon_S_denetim.json"
+        }
+      ],
+      "ilkSoru": "Bir çocuk şenliğinde Deniz ile Efe'nin birer paltosu ve birer şemsiyesi var. Paltoların içindeki adlar gerçek sahiplerini gösteriyor; çocukların birbirinden palto ödünç alması yasak değil. Giriş görevlisi her çocuğun şemsiyesini, o anda üzerinden çıkardığı paltoyla aynı askıya asıyor. Çıkış görevlisi ise her paltoyu içindeki adı okuyarak sahibine veriyor ve aynı askıdaki şemsiyeyi de yanına ekliyor. İki görevli de bu kuralları eksiksiz uyguluyor; askılarda sonradan hiçbir değişiklik yapılmıyor. Deniz ile Efe çıkarken kendi paltolarını alıyor ama ikisinin şemsiyesi de ötekinin elinde. Bu nasıl olmuş olabilir?",
+      "ilkCevap": "İçeri girerken birbirlerinin paltosunu giymişlerdir. Deniz'in şemsiyesi Efe'nin paltosuyla, Efe'ninki Deniz'in paltosuyla aynı askıya asılır. Çıkışta paltolar gerçek sahiplerine dönünce, onlara eşlik eden şemsiyeler ters kişilere gider. İlk görevli şemsiyeyi paltoyu giyene göre, ikinci görevli paltoyu onun sahibine göre eşleştirmiştir.",
+      "revizyon": true,
+      "gorselGerekiyor": true,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 2
+    }
+  },
+  {
+    "id": "O6-Q02",
+    "no": 3,
+    "ad": "İkinci karşılaştırma",
+    "seri": "ozgun-6-aralik",
+    "secki": "onerilen",
+    "tur": "mantik",
+    "zorluk": 6,
+    "soru": "Bir depoya alınacak işçi, dolu kolilerin hangisinin daha ağır olduğunu el yordamıyla güvenilir biçimde ayırabildiğini söylüyor. Depo yöneticisi ağır kolileri kaldıramıyor ve o gün elinde bir tartı yok. İşçi iki koliyi kaldırıp A'nın B'den ağır olduğunu söylüyor. Yönetici bunun doğru olup olmadığını bilmiyor. Kolilerde çıkarılıp ötekine konabilen tahta parçaları var; kapağı açmak veya bir parçayı taşımak için işçinin dışarıda beklediği sırada yardımcıdan yararlanabiliyor. Gerçek ağırlıkları hiç öğrenmeden, işçinin ikinci karşılaştırmasında ilk iddiasıyla bağdaşmayan bir sonuç verip vermediğini sınayacak nasıl bir değişiklik yapabilir?",
+    "cevap": "Yardımcıya B'den bir tahta parçasını alıp A'ya koydurur; kolilerin adlarını ve yerlerini değiştirmez. Ardından işçiye ikisini yeniden karşılaştırır. İlk iddia doğruysa A zaten ağırdı; şimdi A'ya yük eklenmiş, B'den yük çıkarılmıştır. Bu yüzden ikinci kez B'nin daha ağır olduğunu söylerse iki iddiasından en az biri yanlıştır. Hangisinin yanlış olduğunu bilmesi gerekmez.\n\nGerçek değerler bilinmiyor; yönetici yalnız iki durum arasında kendi oluşturduğu değişimin yönünü biliyor. A'nın ağır olduğu ilk iddia ile sonradan B'nin ağır olduğu iddiası, B'den A'ya gerçekten yük aktarılmışsa birlikte doğru olamaz. İkinci iddia A'nın ağır olduğu yönündeyse sınamayı geçer, fakat iki cevabın da doğru olduğu kanıtlanmaz.",
+    "tuzak": "Bir tartım iddiasını sınamak için gerçek ağırlıklardan en az birini ölçmenin zorunlu olduğunu düşünmek.",
+    "neden": "Gerçek değerler bilinmiyor; yönetici yalnız iki durum arasında kendi oluşturduğu değişimin yönünü biliyor. A'nın ağır olduğu ilk iddia ile sonradan B'nin ağır olduğu iddiası, B'den A'ya gerçekten yük aktarılmışsa birlikte doğru olamaz. İkinci iddia A'nın ağır olduğu yönündeyse sınamayı geçer, fakat iki cevabın da doğru olduğu kanıtlanmaz.",
+    "zayif": "Bu bir ham model; doğal hikâye kadar karşılaştırma mantığı alıştırması gibi görünebilir. İşçinin ikinci kez A demesi doğruluk veya ustalık kanıtı değildir; tutarlı biçimde yanlış cevaplayan biri geçer. İşçi kasıtlı hile yapıyorsa aktarımın yönünü tahmin ederek uyum sağlayabilir. Yönetici yalnız bir tutarsızlık yakalama imkânı elde eder. Tahta parçasının gerçekten B'den A'ya taşındığı, başka yük veya kutu değişimi olmadığı korunmalı.",
+    "yontem": "Bilinmeyen iki karşılaştırmayı, etkisinin yönü bilinen bir aktarım üzerinden birbirine bağlamak; mutlak ölçüm yerine bağdaşmaz iddia aramak.",
+    "kaynak": "Koordinatörün gerçek cevabı bilmeden iki işi bilinen ilişkiye sokma çekirdeğinden bu tur için kurulan ham model. Hazır bir olay veya bilmece araştırılmadı. Q01'deki aynılığı korumak yerine burada yönü bilinen değişimle bağdaşmazlık aranıyor.",
+    "arastirma": {
+      "id": "Q02",
+      "koken": "Bu çalışma için olay ve soru; genel karşılaştırma ve tutarlılık mantığı yeni icat değil, dünya çapında ilk olma garantisi yok.",
+      "kaynaklar": [],
+      "kaynakNotu": "Koordinatörün gerçek cevabı bilmeden iki işi bilinen ilişkiye sokma çekirdeğinden bu tur için kurulan ham model. Hazır bir olay veya bilmece araştırılmadı. Q01'deki aynılığı korumak yerine burada yönü bilinen değişimle bağdaşmazlık aranıyor.",
+      "mekanizma": "Bilinmeyen iki karşılaştırmayı, etkisinin yönü bilinen bir aktarım üzerinden birbirine bağlamak; mutlak ölçüm yerine bağdaşmaz iddia aramak.",
+      "alternatifler": [
+        "A'ya dışarıdan bir yük eklemek de benzer yön ilişkisi yaratır; soru yalnız mevcut iki kolinin içeriğini verdiği için B'den A'ya aktarma ek araç gerektirmez.",
+        "A'dan B'ye yük taşımak bu sınama için uygun değil: gerçek fark bilinmediğinden B'nin ağırlaşması da A'nın ağır kalması da mümkün olabilir.",
+        "Bütün içeriği veya koli adlarını takas etmek başka bir ilişki sınaması yaratabilir; fakat kutuların kendi ağırlıkları eşit verilmediğinden yalnız içerik takası doğrudan ters sonuç garantilemez."
+      ],
+      "sonNot": "Hiçbir gerçek ağırlığı bilmeden yönü bilinen müdahaleyle iki iddiayı karşılaştırma. Doğruluk sertifikası vermiyor; bağdaşmayan iki cevabı yakalama planı. Q01 ile genel sınama ailesi ortak olduğundan ikisi ayrı büyük yenilik gibi sunulmuyor.",
+      "denetimler": [
+        {
+          "id": "Q02",
+          "reviewer": "Yapı kolu bağımsız denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Yönetici gerçek ağırlığı değil, yaptığı değişimin yönünü biliyor; bu ayrım çözümü taşıyor. İlk A-ağır iddiası doğruysa, B'den A'ya pozitif ağırlıkta bir tahta parçası geçirmek A'nın üstünlüğünü geri çeviremez. Sonraki B-ağır iddiası bu yüzden ilk iddiayla birlikte doğru olamaz. Hiçbir kilogram değeri, eşit boş koli ağırlığı veya tartı bilgisi gerekmiyor. Sınama tutarlılık arıyor; iki uyumlu cevabı doğruluk kanıtı saymıyor.",
+          "objections": [
+            "İkinci kez A denmesi, ilk veya ikinci yanıtın doğru olduğuna dair garanti değildir. Tutarlı yanlış veya değişimin yönünü fark eden bir kişi testi geçebilir; mevcut gerekçe bu sınırı koruyor.",
+            "Bir parçanın gerçekten B'den A'ya geçtiğinin ve başka içerik/kimlik değişimi olmadığının korunması önemli. Yardımcının talimata uyduğu olağan modelde bu bir gizli beceri değil.",
+            "İkinci cevap 'eşit' olursa o da ilk kesin A-ağır iddiasıyla bağdaşmaz. Referans yalnız B-ağır örneğini veriyor; bütün uyumsuzluk türlerini tükettiğini söylememeli.",
+            "Soru uzun ve karşılaştırma alıştırması hissi verebilir. Sayı veya hesap yükü yok; yine de doğal öykü gerilimi sınırlı.",
+            "Q01'le birlikte ikisi ayrı büyük fikir diye şişirilmemeli. Birinde aynılık, diğerinde değişimin yönü sınama bağı kuruyor."
+          ],
+          "proposedFix": "Metin mantıken hazır. Cevaba 'B daha ağır veya ikisi eşit derse' eklenebilir; soru kısaltılacaksa yönü bilinen aktarım ve gerçek değerlerin bilinmemesi ayrımını koru. Gerçek beceriyi kesin ölçtüğü, hileyi her durumda yakaladığı veya doğru cevabı saptadığı iddiasını ekleme.",
+          "duplicateNote": "Q01 aynı sabit soruya farklı cevap arıyordu; Q02 nesneleri bilerek değiştirip hangi sonuç dönüşünün imkânsız olduğunu izliyor. C05'te bilinen kontrol cevabı, B04'te istemsiz bilgi sızması vardı. Burada kontrolün yönü biliniyor fakat cevabı bilinmiyor. Eski para, terazi ve aktarım aileleriyle geniş akrabalık olsa da mevcut somut kontrol planının aynısı görünmüyor.",
+          "needsVisual": false,
+          "reviewFile": "strateji_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "strateji_adaylar.json",
+      "editoryalSira": 3
+    }
+  },
+  {
+    "id": "O6-P04",
+    "no": 4,
+    "ad": "Rakibin önündeki araba",
+    "seri": "ozgun-6-aralik",
+    "secki": "onerilen",
+    "tur": "hikaye",
+    "zorluk": 6,
+    "soru": "Bir bisikletçi, mahalle okulunun birikmiş patlak iç lastiklerinin her ay ücretsiz onarılmasını üstlenmiş; bunu şimdiye kadar kendisi yapıyormuş. Bu iş ona kazanç getirmiyor ama iş saatini alıyor. Karşı sokağa yeni bir tamirci açılıyor ve bütün hafta, getirilen her iç lastiğe ücretsiz yama yapacağını ilan ediyor; miktar sınırı koymuyor. Eski bisikletçi ilanı görünce kendi dükkânını kapatmıyor, fiyatlarını da indirmiyor. Ertesi sabah okulun el arabasını iterek yeni tamircinin önüne gidiyor; sonra kendi dükkânına dönüp para ödeyen müşterilerinin işlerini yapıyor. Rakibinin kampanyasına neden katkıda bulunmuş olabilir? Bunu rakibinin mutlaka zarar edeceğini söylemeden açıkla.",
+    "cevap": "Zaten bedelsiz yapacağı, kendi zamanını alan işi rakibinin açık kampanyası kapsamında oraya aktarmış olabilir. Okulun lastikleri onarılır; eski bisikletçinin de ücretli işleri için zamanı açılır. Yeni tamircinin ücretsiz iş kuyruğu uzayabilir, fakat onun mutlaka zarar ettiği veya kampanyanın başarısız olduğu sonucu çıkmaz. Aynı işlem okula ücretsiz onarım, eski dükkâna zaman ve yeni dükkâna tanıtım ya da iş yükü getirebilir.\n\nOkulun işi için önceden verilmiş ücretsiz söz ve kampanyada miktar sınırı bulunmaması, arabayı rakibe götürmeyi rastgele iyilik olmaktan çıkarıyor. Eski bisikletçi para ödeyen müşterilerini göndermiyor; geliri olmayan yükünü açık koşulları sağlayan başka bir hizmete yönlendiriyor. Planın olası kazancı rakibin kesin kaybına bağlı değil.",
+    "tuzak": "Rakibe iş götürmeyi mutlaka ona ticari destek, kendine müşteri kaybı saymak; iki rakibin aynı işlemden farklı türde sonuç alamayacağını varsaymak.",
+    "neden": "Okulun işi için önceden verilmiş ücretsiz söz ve kampanyada miktar sınırı bulunmaması, arabayı rakibe götürmeyi rastgele iyilik olmaktan çıkarıyor. Eski bisikletçi para ödeyen müşterilerini göndermiyor; geliri olmayan yükünü açık koşulları sağlayan başka bir hizmete yönlendiriyor. Planın olası kazancı rakibin kesin kaybına bağlı değil.",
+    "zayif": "Okulun ücretsiz onarımını sağlama yükümlülüğü, işi mutlaka bizzat yapma sözü değildir; revizyonda bu ayrım netleştirildi. Kampanyanın miktar sınırı olmaması kurgu koşulu. Rakibin mutlaka zarar edeceği veya uzun vadede kimin kazanacağı çıkarılmıyor. Çözüm bazı izleyiciler için hızlı gelebilir; orta zorlukta bir çıkar öyküsü.",
+    "yontem": "Rakibin müşteri kazanmak için açtığı ücretsiz hizmeti, kendindeki ücretsiz iş yükünü devretmek için kullanmak; rakibe giden her işin kendi kaybın olmadığını ayırmak.",
+    "kaynak": "Kendi olay modeli: rekabet için açılan koşulsuz ücretsiz kapasite ile bir rakibin önceden taşıdığı ücretsiz iş yükü birleştirildi. Sonra okul ve bisiklet tamiri sahnesi kuruldu. Hazır olay, edebî plan veya işletme vakası aranmadı; bir benzerinin bulunamayacağı iddia edilmiyor.",
+    "arastirma": {
+      "id": "P04",
+      "koken": "Bu çalışma için kurgu; ücretsiz kapasitenin farklı amaçla kullanılması genel ilkesi yeni keşif sayılmıyor.",
+      "kaynaklar": [],
+      "kaynakNotu": "Kendi olay modeli: rekabet için açılan koşulsuz ücretsiz kapasite ile bir rakibin önceden taşıdığı ücretsiz iş yükü birleştirildi. Sonra okul ve bisiklet tamiri sahnesi kuruldu. Hazır olay, edebî plan veya işletme vakası aranmadı; bir benzerinin bulunamayacağı iddia edilmiyor.",
+      "mekanizma": "Rakibin müşteri kazanmak için açtığı ücretsiz hizmeti, kendindeki ücretsiz iş yükünü devretmek için kullanmak; rakibe giden her işin kendi kaybın olmadığını ayırmak.",
+      "alternatifler": [
+        "Eski bisikletçi iki dükkân arasında ileride işbirliği kurmak istiyor olabilir; ancak ücretli işlere dönmesi ve ücretsiz okul yükü, zaman kazanma açıklamasını özellikle destekliyor.",
+        "Kampanyayı kendi müşterileri adına kullanarak onlara iyilik de yapmış olabilir. Soruda araba okulun birikmiş ücretsiz işi olduğundan referans çözüm sıradan ücretli müşteri sevki değil."
+      ],
+      "sonNot": "Okulun ücretsiz onarımını sağlama yükü ile rakibin herkese açık kampanyası bu tur için birleştirildi. Kendi zamanı için yarar sağlamak, rakibin kesin kaybetmesini gerektirmiyor. Revizyonda işi mutlaka bizzat yapma sözü belirsizliği giderildi; orta zorlukta çıkar öyküsü.",
+      "denetimler": [
+        {
+          "id": "P04",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Rekabet teşvikinde zorunlu çelişki görmedim. Eski dükkân kendi ücretli müşterisini kaptırmıyor; önceden ücretsiz üstlendiği işin zaman yükünü kampanyanın açık hizmetine yönlendiriyor. Kazancı, yeni dükkânın mutlaka zarar etmesine bağlı değil. Tam sözün kapsamı ile taşıma işinin kim adına yapıldığı kısa biçimde netleştirilirse doğal bir küçük karşı kullanım öyküsü olabilir.",
+          "objections": [
+            "'Ücretsiz onarmaya söz vermiş' ifadesi işi bizzat kendisinin yapacağı kişisel söz olarak okunabilir. O durumda başka tamirciye bırakmak sözün tutulduğunu kendiliğinden göstermez. Bir işletmenin hizmeti sağlamayı üstlenmesi okumasında plan mümkün.",
+            "Yeni dükkân her getirilen iç lastiğe, miktar sınırı olmadan ücretsiz hizmet verdiği için okulun işini kabul etmesi metinde destekleniyor. Buna ayrıca yalnız gerçek yeni müşteriler, kişi başı sınır veya ticari olmayan kullanım gibi gizli şartlar eklenmemeli.",
+            "Okulun lastiklerini yeni dükkâna götürme ve teslim alma işinin de zamanı vardır. İşler ücretsizken aktarmak mutlaka net kazanç üretir diye geniş garanti çıkmaz; karşı sokak ve birikmiş onarım emeği bu belirli olayda zaman kazanmayı makul kılıyor.",
+            "Rakip tanıtım ve okul ilişkisi kazanabilir; bu eski dükkânın kendi zaman kazancıyla bağdaşır. İki tarafın da yarar görebilmesi hileyi çürütmez; 'rakibi zekice batırdı' sonucuna geçilmemeli.",
+            "Ücretsiz okul yükü ile rakibin sınırsız kampanyası aynı soruda yan yana verilince çözüm kolay. Daha yüksek zorluk için gerekli koşulları gizlemek yerine önemsiz tekrarlar kısaltılabilir."
+          ],
+          "proposedFix": "İlk cümleyi 'Okulun birikmiş lastik onarımlarının her ay ücretsiz yapılmasını üstlenmiş' diye değiştirin. Referans açıklamada teslim edilenlerin kampanyanın kapsamındaki iç lastikler olduğu kalsın. Rekabeti sıfır toplamlı zafer gibi sunmayın. Bu düzeltmelerden sonra kolay/orta kendi kurgu olarak yeniden bakılabilir; şu haliyle geliştirme.",
+          "duplicateNote": "S16'da rakibin kitap satın alması yeni baskıya para sağlıyordu. P04'te para elde etme veya üretimi çoğaltma yok; mevcut ücretsiz emeğin yükü açık hizmete aktarılıyor. H03'teki kusurlu mesajla hedef eleme de yok. Genel teşvik/karşı kullanım akrabalığı somut adımların aynı olduğu anlamına gelmiyor.",
+          "needsVisual": false,
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        },
+        {
+          "id": "P04",
+          "reviewer": "Yapı kolu bağımsız revizyon denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Son hâlinde mantıklı ve tamamlanmış bir mümkün amaç var: eski bisikletçi okulun ücretsiz onarımını sağlama yükünü taşıyor; işi şimdiye kadar kendi yapmış olması, bundan sonra mutlaka bizzat yapacağı anlamına gelmiyor. Rakibin açık ve miktar sınırı olmayan ücretsiz kampanyası aynı ihtiyacı karşılayabiliyor. Böylece okul ücretsiz hizmet alırken eski dükkânın ücretsiz iş yükü azalabilir ve ücretli işler için zamanı açılabilir. Bu kazanç ne okulun sözünün ihlaline ne de rakibin kesin zararına dayanıyor. Kendi somut kurgu olarak orta/kolay düzeyde tutulabilir.",
+          "objections": [
+            "Ücretsiz okul işi, sınırsız kampanya ve ücretli müşterilere dönüş aynı soruda açıkça verildiği için çözüm oldukça yakında. Bu iyi bir çıkar ayrımı ama çok zor bir bilmece veya büyük sürpriz diye sunulmamalı.",
+            "Eski bisikletçinin her koşulda net kazanç sağlayacağı kanıtlanmıyor; taşıma zamanı, onarımın sonuçlanması ve hizmet kalitesi gibi etkenler olabilir. Soru yalnız mümkün amacı soruyor ve cevap bunu 'aktarmış olabilir' diye kuruyor; bu sınır korunmalı.",
+            "Kampanya bir haftalık. Bu hamle mevcut birikmiş yükü hafifletebilir; okulun bütün gelecekteki aylık yükünden kalıcı olarak kurtulduğu sonucu çıkmaz.",
+            "Yeni tamircinin iş yükünün artması ticari zarar demek değildir; tanıtım ve ilerideki işbirliği bakımından yarar da sağlayabilir. Metnin bunu açıkça ayırması doğru.",
+            "'Okulun arabası' motorlu bir servis aracını da çağrıştırabilir. İtilen yük taşıma aracının 'el arabası' olduğu küçük bir sözcükle netleştirilebilir; içine hangi yükün konduğunu ayrıca baştan söylemek gerekmez."
+          ],
+          "proposedFix": "Esas soru/cevap kullanılabilir. Yalnız 'okulun arabasını' ifadesini 'okulun el arabasını' diye netleştir. İşi mutlaka bizzat yapma sözü verilmediği, mevcut edilgen 'onarılmasını üstlenmiş; şimdiye kadar kendisi yapıyormuş' anlatımıyla yeterince açık; cevabı ele veren yeni bir serbest-devir maddesi eklemeye gerek yok. Nihai sunumda kampanyanın rakibi kesin batırdığı, eski dükkâna her durumda kâr ettirdiği veya kalıcı aylık çözüm olduğu iddia edilmesin.",
+          "duplicateNote": "S16'da rakibin stok satın alması yeni üretime para sağlıyordu; P04'te satın alma, üretim çoğaltma veya para aktarımı yok, mevcut ücretsiz emek yükü açık hizmete yöneltiliyor. C03'te başarısızlık ek ödemesiyle katkı teşviki değişiyordu; burada ödül veya toplu karar yok. T04'te sahte tehlike rakibin fiziksel seçimini bilgi kaynağı yapıyordu; burada aldatıcı haber veya gizli bilgi edinme yok. Genel teşvik ve sıfır toplam olmayan sonuç ailesi ortak; aynı hazır somut hikâyenin nesne adları değişmiş biçimi görünmedi.",
+          "needsVisual": false,
+          "reviewFile": "revizyon_Y_denetim.json",
+          "reviewType": "Revizyon incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": "Bir bisikletçi, mahalle okulunun birikmiş patlak iç lastiklerini her ay ücretsiz onarmaya söz vermiş. Bu iş ona kazanç getirmiyor ama iş saatini alıyor. Karşı sokağa yeni bir tamirci açılıyor ve bütün hafta, getirilen her iç lastiğe ücretsiz yama yapacağını ilan ediyor; miktar sınırı koymuyor. Eski bisikletçi ilanı görünce kendi dükkânını kapatmıyor, fiyatlarını da indirmiyor. Ertesi sabah okulun arabasını iterek yeni tamircinin önüne gidiyor; sonra kendi dükkânına dönüp para ödeyen müşterilerinin işlerini yapıyor. Rakibinin kampanyasına neden katkıda bulunmuş olabilir? Bunu rakibinin mutlaka zarar edeceğini söylemeden açıkla.",
+      "ilkCevap": "Zaten bedelsiz yapacağı, kendi zamanını alan işi rakibinin açık kampanyası kapsamında oraya aktarmış olabilir. Okulun lastikleri onarılır; eski bisikletçinin de ücretli işleri için zamanı açılır. Yeni tamircinin ücretsiz iş kuyruğu uzayabilir, fakat onun mutlaka zarar ettiği veya kampanyanın başarısız olduğu sonucu çıkmaz. Aynı işlem okula ücretsiz onarım, eski dükkâna zaman ve yeni dükkâna tanıtım ya da iş yükü getirebilir.",
+      "revizyon": true,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 4
+    }
+  },
+  {
+    "id": "O6-P01",
+    "no": 5,
+    "ad": "İki ustanın sırası",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "mantik",
+    "zorluk": 6,
+    "soru": "Dar bir nişe, arkasına sonradan el girmeyecek büyük bir kitaplık yerleştirilecek. Ev sahibi duvarın kitaplık arkasında kalan kısmının da boyanmasını istiyor. Duvardaki bağlantı delikleri, kitaplık nişe oturtulup gerçek yerleri işaretlendikten sonra delinebiliyor; boyacı ise duvardaki bütün delme işleri bitmeden son boyayı yapmak istemiyor. Ev sahibi 'Önce kitaplık tamamlansa arkasını boyayamazsınız; önce boya tamamlansa sonra duvarı deleceksiniz' diye işi durduruyor. Ölçüleri değiştirmeden ve kitaplığın arkasını boyasız bırakmadan bu çıkmazı nasıl çözersiniz?",
+    "cevap": "Kitaplığın yerini belirlemekle kalıcı olarak yerine sabitlemek aynı iş adımı değildir. Kitaplık önce nişe geçici olarak oturtulur; duvardaki delik yerleri işaretlenir. Kitaplık yeniden dışarı alınır, delikler açılır. Sonra delme işi bitmiş duvar bütünüyle boyanır. Boya kuruyunca kitaplık hazır deliklere kalıcı olarak sabitlenir. Sıra yer belirleme ve işaretleme → çıkarma ve delme → boya → son montajdır.\n\nİki koşul gerçekten aynı anda korunuyor: duvar boyadan sonra delinmiyor; kitaplığın arkasına kalıcı montajdan sonra ulaşılmaya çalışılmıyor. Çıkmaz, kitaplığın nişe ilk oturtulmasını son montajla aynı ve geri alınamaz adım saymaktan doğuyor. Geçici yerleştirmeyi geri alma olanağı soru tarafından yasaklanmış değil; yeni bir alet, gizli geçit veya özel teknik gerekmiyor.",
+    "tuzak": "Kitaplığın içeri ilk konduğu anı kalıcı son montaj saymak; iki usta için yalnız iki bütünsel sıra olduğunu varsaymak.",
+    "neden": "İki koşul gerçekten aynı anda korunuyor: duvar boyadan sonra delinmiyor; kitaplığın arkasına kalıcı montajdan sonra ulaşılmaya çalışılmıyor. Çıkmaz, kitaplığın nişe ilk oturtulmasını son montajla aynı ve geri alınamaz adım saymaktan doğuyor. Geçici yerleştirmeyi geri alma olanağı soru tarafından yasaklanmış değil; yeni bir alet, gizli geçit veya özel teknik gerekmiyor.",
+    "zayif": "Gündelik montaj tecrübesi olan biri bunu hızlı çözer. Kurgu doğal bir işlem sırası bilmecesi, zor bir ustalık iddiası değil. Delik yerini kâğıt şablonla belirleme gibi başka yöntemler de düşünülebilir; soru gerçek yerinde işaretlemeyi koşul yaptığı için referans çözümün buna ihtiyacı yok. Kitaplık dışarı alınamıyorsa çözüm çalışmaz; metin henüz sabitlenmeden girip çıkabilen bir üniteyi anlatıyor.",
+    "yontem": "Bütün işlerden birini önce bitirmeye zorlanmak yerine, bir işin yer belirleme ile kalıcı uygulama aşamalarını ayırarak işlemleri iç içe geçirmek.",
+    "kaynak": "Hazır bir olay veya bilmece araştırılarak uyarlanmadı. Önce iki doğal iş koşulu — bağlantı yerini gerçek konumda belirleme ve montajdan önce duvar arkasına erişme — birleştirildi; ardından bütün iş sırası yerine alt adımları değiştiren bu kurgu yazıldı. Dünya çapında ilk olma iddiası yok.",
+    "arastirma": {
+      "id": "P01",
+      "koken": "Bu çalışma için olay modeli ve kurgu; genel iş bölme/geri alınabilir hazırlık ilkesi yeni icat sayılmıyor.",
+      "kaynaklar": [],
+      "kaynakNotu": "Hazır bir olay veya bilmece araştırılarak uyarlanmadı. Önce iki doğal iş koşulu — bağlantı yerini gerçek konumda belirleme ve montajdan önce duvar arkasına erişme — birleştirildi; ardından bütün iş sırası yerine alt adımları değiştiren bu kurgu yazıldı. Dünya çapında ilk olma iddiası yok.",
+      "mekanizma": "Bütün işlerden birini önce bitirmeye zorlanmak yerine, bir işin yer belirleme ile kalıcı uygulama aşamalarını ayırarak işlemleri iç içe geçirmek.",
+      "alternatifler": [
+        "Kitaplığın arkasını açık veya sökülebilir yapmak işi kolaylaştırabilir; fakat mevcut kitaplığın tasarımını değiştirir. Referans cevap böyle bir ek özelliğe dayanmıyor.",
+        "Duvarı önce boyayıp delme sonrası rötuş yapmak pratikte mümkün olabilir; verilen 'son boyadan önce delme bitsin' isteğini aynı biçimde korumaz."
+      ],
+      "sonNot": "Tam ve doğal işlem sırası modeli; revizyonda kitaplık işaretlemeden sonra çıkarılıp öyle deliniyor. Ustalık deneyimi olan için hızlı çözülmesi nedeniyle yeni güçlü önerilerin arkasında tutuldu.",
+      "denetimler": [
+        {
+          "id": "P01",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "İki işin tamamını sıraya koymak yerine geçici yerleştirme ile kalıcı montajı ayırma çözümü, sorudaki iki koşulu birlikte koruyor. Kitaplık boyadan sonra duvar delmeden sabitlenebilir; arkasındaki duvara da kalıcı montajdan önce erişilir. Bu küçük ve doğal bir kendi kurgu denemesi olarak tutulabilir; zor veya büyük sürpriz diye sunulmamalı.",
+          "objections": [
+            "Soruda 'gerçek yerleri işaretlendikten sonra' denmesi işaretleme ile kalıcı montajın ayrı işler olabileceğini zaten hissettiriyor. Çözüm merak uyandırıyor ama deneyimli izleyici için 'çıkarıp geri takın' kadar hızlı olabilir.",
+            "Cevapta delikleri kitaplık henüz nişteyken açıp daha sonra çıkarmak seçilmiş. Arkaya el girmemesi duvara delik açılacak noktaya da erişimi engelleyebilir. Kitaplığın önünden bağlantı noktalarına ulaşılacağı gibi belirli bir marangozluk ayrıntısına dayanmamak için, işaretledikten hemen sonra çıkarıp delmeyi dışarıdayken yapmak daha sağlam.",
+            "Kitaplık ilk kez nişe girebiliyor ve henüz sabitlenmiyor. Aynı yoldan yeniden çıkarılabilmesi normal varsayım, fakat içine kurularak büyüyen veya yerinde yapıştırılan bir üniteye çözüm genellenemez. Güncel soru böyle bir işlem vermediği için gizli özel düzenek eklemek gerekmiyor.",
+            "Boyanın hiç çizilmemesi, dübellerin hangi aşamada takılacağı veya bütün montaj türleri için uygulanabilirlik gibi daha kuvvetli iddialar soruda yok. Bu detaylar eklenirse gereksiz bir ustalık prosedürüne dönüşebilir."
+          ],
+          "proposedFix": "Cevap sırasını 'Kitaplık nişe geçici konur; bağlantı noktaları işaretlenir. Kitaplık çıkarılır; duvar delinir ve boyanır. Boya kuruyunca hazır deliklere son montaj yapılır' olarak düzenleyin. Soruya ayrıca sökülebilir arka panel, özel matkap veya başka araç eklemeyin. Kolay/orta işlem sırası öyküsü etiketi yeterli.",
+          "duplicateNote": "B07'de kontrol ile sonraki tahsisi ayırmak bir çakışma yaratıyordu; burada yer belirleme ile kalıcı montajı ayırmak bağımlılık çıkmazını çözüyor. C04/065'in bir adım önde nesne veya bilgi devri yok; Y08'in kolları önceden çaprazlayarak düğümü sonradan açığa çıkarma somut hareketi de kullanılmıyor. Genel sıra/alt işlem ailesinin ortaklığı tekrar sayılmadı.",
+          "needsVisual": false,
+          "sourceCheck": "Kaynaklı olay iddiası yok; sourceUrls=[] ve dünya çapında ilk olmadığı sınırı doğru. İnceleme gündelik eylem sırasının tutarlılığına dayanıyor, yapılmış fiziksel marangozluk deneyi olarak sunulmuyor.",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        },
+        {
+          "id": "P01",
+          "reviewer": "Yapı kolu ikinci bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Çekirdek çözüm marangozluk bilgisine değil, yer belirleme ile kalıcı sabitlemenin ayrı aşamalar olduğuna dayanıyor. Yerinde ölçü alma gereği ile son boyadan önce delmenin bitmesi birlikte korunabiliyor: geçici yerleştir, işaretle, çıkar, del, boya, sonra kalıcı monte et. Normal bir mobilyanın sabitlenmeden önce yeniden çıkarılabilmesi özel gizli yetenek değil. Böylece iki bütünsel sıradan birini seçme zorunluluğu kalkıyor. Kendi küçük olay modeli olarak çalışıyor; gündelik montaj tecrübesi olanlar için kolay kalması ayrı bir kalite sınırı.",
+          "objections": [
+            "Sorudaki 'kitaplığın bağlantı delikleri' sözü, deliklerin kitaplıkta mı duvarda mı olduğunu ilk okumada belirsiz bırakıyor. Boyacı koşulundan duvar delikleri amaçlandığı anlaşılıyor; bunu doğrudan belirtmek daha temiz.",
+            "Mevcut cevap önce deliklerin açıldığını, sonra kitaplığın çıkarıldığını söylüyor. Oysa soru arkasına el girmediğini öne çıkardığı için bu sıra, delme işleminin kitaplık içerideyken nasıl yapılacağına dair gereksiz bir ustalık tartışması açıyor. İşaretledikten hemen sonra çıkarıp dışarıdayken duvarı delmek bütün kuralları koruyor ve teknik varsayımı azaltıyor.",
+            "İşaretleme ile delmeyi ayrı anlar olarak söylemek geçici yerleştirmeyi mümkün kılan ipucudur; cevabı tamamen vermiyor. Daha zor görünsün diye bu ayrımı silmek adilliği azaltır.",
+            "Çözüm normal bir kitaplığın henüz kalıcı bağlanmadan nişe girip çıkabildiği modele dayanır. Soru bir üniteyi anlatıyor ve ilk yerleştirmenin geri alınamaz olduğunu söylemiyor; özel olarak içeride örülen veya yapıştırılan bir yapı gibi görselleştirilmemeli.",
+            "Genel aşamalara bölme ilkesi yeni değildir; bütün somut süreci kendi kurmuş olması yeni bir teorem veya görülmemiş çözüm iddiasını haklı kılmaz. Metin böyle bir iddia yapmıyor."
+          ],
+          "proposedFix": "Soruda 'Kitaplığın duvardaki bağlantı deliklerinin yerleri...' diye hangi yüzeyin delineceğini açıklaştır. Cevabın hareket sırasını 'Kitaplık geçici olarak oturtulur, yerler işaretlenir; kitaplık geri çıkarılır; duvar delinir ve boyanır; kuruyunca kitaplık yeniden yerleştirilip hazır deliklere sabitlenir' olarak değiştir. Bu iki küçük anlatım düzeltmesinden sonra kaynak dışı bilgiyi gerektirmeyen tamamlanmış bir adaydır. Güçlüğünü 2–3 düzeyinde sunmak daha ölçülü.",
+          "duplicateNote": "C01 değişen dosya sürümüne bağlanmamış onaydı; B07 kontrol ile tahsis arasındaki araya girme hatasıydı. Burada onay, bilgi kaybı veya başkasının araya girmesi yok; bir kişinin hazırlığını kalıcı bitirişten ayırarak boya işini araya alması var. Y08'in önceden kolları çaprazlama hilesi, Y09'un bir zinciri bağlayıcı malzemeye dönüştürmesi veya C04'ün resmî yaprak zinciri aynen uygulanmıyor. İşlem sırası üst ailesi ortak; aynı hazır somut planın nesne adları değişmiş biçimi görünmedi.",
+          "needsVisual": false,
+          "reviewFile": "hikaye_ek_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        },
+        {
+          "id": "P01",
+          "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Revizyon önceki pratik belirsizliği gideriyor: duvardaki yerler kitaplık geçici konumdayken işaretleniyor; kitaplık dışarı alındıktan sonra deliniyor. Böylece arkaya matkap veya el uzatma varsayımı gerekmiyor. Delme boyadan önce, kalıcı montaj boyadan sonra yapıldığı için iki koşul birlikte korunuyor.",
+          "objections": [
+            "Çözüm hâlâ kolay/orta düzeyde bir iş sırası farkına dayanıyor. Revizyonun mantığı temizlemesi yüksek zorluk veya yüksek yaratıcılık kanıtı değil.",
+            "Kitaplığın nişe ilk oturtulmasının geri alınabilir olduğu olağan kabulü korunuyor. Yerinde büyütülen, yapıştırılan veya çıkarılması engellenen bir ünite bu sorunun modeli değil; öyle yeni bir koşul eklenmemeli.",
+            "Şablon hazırlama veya boyadan sonra rötuş gibi başka pratik işler akla gelebilir. Kullanıcı tek çözüm şartı istemediği için bunlar kusur değil; referans yöntem verilen gerçek yerde işaretleme ve son boyadan önce delme şartlarını doğrudan karşılıyor."
+          ],
+          "proposedFix": "Yeni zorunlu mantık düzeltmesi görmedim. Güncel soru ve eylem sırasını koruyun; özel bağlantı tekniği eklemeyin. Panelde kendi kurgu/kaynak aktarımı değil ve kolay–orta işlem sırası etiketi uygun.",
+          "duplicateNote": "İlk denetimdeki fark değişmedi: B07'nin iki eski kontrole dayanan çakışması, C04/065'in ardışık nesne/bilgi devri ve Y08'in önceden çapraz kolları aynı somut çözüm değil. P01 bir bütün işin geri alınabilir konumlandırma ile kalıcı uygulamasını ayırıyor.",
+          "needsVisual": false,
+          "sourceCheck": "Kaynaklı gerçek olay iddiası eklenmemiş; sourceUrls=[] ve dünya çapında ilk olmadığı sınırı açık. Fiziksel marangozluk deneyi yapılmış gibi sunulmadı.",
+          "reviewType": "Revizyon incelemesi · Çözümü açık bağımsız yeniden mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewedFile": "research/ozgun_tur_2026-12-06/revizyonlar.json",
+          "reviewFile": "revizyon_S_denetim.json"
+        }
+      ],
+      "ilkSoru": "Dar bir nişe, arkasına sonradan el girmeyecek büyük bir kitaplık yerleştirilecek. Ev sahibi duvarın kitaplık arkasında kalan kısmının da boyanmasını istiyor. Kitaplığın bağlantı delikleri, kitaplık nişe oturtulup gerçek yerleri işaretlendikten sonra delinebiliyor; boyacı ise duvardaki bütün delme işleri bitmeden son boyayı yapmak istemiyor. Ev sahibi 'Önce kitaplık tamamlansa arkasını boyayamazsınız; önce boya tamamlansa sonra duvarı deleceksiniz' diye işi durduruyor. Ölçüleri değiştirmeden ve kitaplığın arkasını boyasız bırakmadan bu çıkmazı nasıl çözersiniz?",
+      "ilkCevap": "Kitaplığın yerini belirlemekle kalıcı olarak yerine sabitlemek aynı iş adımı değildir. Kitaplık önce nişe oturtulur; delikler işaretlenip açılır. Sonra yeniden dışarı alınır, delme işi bitmiş duvar bütünüyle boyanır. Boya kuruyunca kitaplık hazır deliklere kalıcı olarak sabitlenir. Sıra 'marangoz veya boyacı' değil, 'yer belirleme ve delme → boya → son montaj'dır.",
+      "revizyon": true,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 20
+    }
+  },
+  {
+    "id": "O6-P02",
+    "no": 6,
+    "ad": "Yardım gelince duran iş",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "durum",
+    "zorluk": 6,
+    "soru": "Bir terzi normalde iki perdeyi de tek başına hazırlayabiliyor. Dikişi bitmiş her perdeyi geniş masada ölçüp işaretlemesi ve ütülemesi gerekiyor. Atölyede bir geniş masa, bir ütü var. Yeni yardımcısı gelince bir perdeyi ona veriyor. Terzi kendi perdesini masaya yayıyor; yardımcı öbür perdenin başında ütüyü hazırlıyor. Bir süre sonra ikisi de bekliyor. Ütü bozuk değil, masada da çalışmayı engelleyen bir hasar yok. İkisi de başladığı perdeyi bırakıp ötekinin işini araya almak istemiyor. Terzi yardımcısını iplik almaya gönderip onun hazırladıklarını kenara alınca iş yeniden ilerliyor. Yardım, işi hangi küçük düzen yüzünden durdurmuş olabilir?",
+    "cevap": "İki perde ayrı ayrı sahiplenilirken ortak araçlar da fiilen ayrılmış olabilir. Terzi masayı kendi yarım işiyle tutup ütüyü bekliyor; yardımcı ütüyü kendi işi için ayırıp masanın boşalmasını bekliyor. Her biri elindeki aracı bırakmayı kendi işinin bitmesine bağlayınca ikisi de ötekinin elindekini alamıyor. Yardımcı çıkınca terzi iki ortak aracı aynı iş için yeniden bir araya getirebiliyor. Sorun iki kişinin bulunması değil, yarım işi araçla birlikte rezerve etmeleri.\n\nTek kişi aynı iki aracı sırayla kullanabiliyorken iki kişinin işi durdurması, toplam araç sayısının tek başına açıklama olmadığını gösteriyor. İki yarım hazırlık, işi bırakmama ve yardımcı çıkınca hazırlıklarının kenara alınması birlikte karşılıklı beklemeye uyuyor. Yardımcıyı göndermek zorunlu çözüm değil; birinin kendi işini kısa süre kenara alması veya araçları aynı perde için kullanmaları da döngüyü kırar.",
+    "tuzak": "Aynı iş daha önce tek kişiyle yapılabiliyorsa ikinci kişinin mutlaka hız kazandıracağını; boş duran bir aracın başkası için de serbest olduğunu varsaymak.",
+    "neden": "Tek kişi aynı iki aracı sırayla kullanabiliyorken iki kişinin işi durdurması, toplam araç sayısının tek başına açıklama olmadığını gösteriyor. İki yarım hazırlık, işi bırakmama ve yardımcı çıkınca hazırlıklarının kenara alınması birlikte karşılıklı beklemeye uyuyor. Yardımcıyı göndermek zorunlu çözüm değil; birinin kendi işini kısa süre kenara alması veya araçları aynı perde için kullanmaları da döngüyü kırar.",
+    "zayif": "HAM MODEL: Ütüyü hazırlayan yardımcının neden onu hemen ötekine vermediği doğal davranış olabilir ama zorunlu değil; metin bunu yarım işi bırakmak istememesiyle açıkça veriyor. Bu şart kaldırılırsa kilitlenme tek açıklama olmaktan çıkar. Bilgisayar bilimindeki karşılıklı kaynak bekleme ailesi bilinen bir aile; kaynak dersini isim değiştirip yeni buluş diye sunmuyorum. Günlük sahnenin güçlü gizeme dönüşüp dönüşmediği henüz belirsiz.",
+    "yontem": "İki kişinin ortak kaynakların bir kısmını yarım işlerine bağlayıp, diğer kısmı karşı taraftan beklemesi.",
+    "kaynak": "Önce tek kişiyle yapılabilen bir işin, iki yarım iş ve iki paylaşılan araçla karşılıklı beklemeye dönüşmesi modeli kuruldu; terzi sahnesi sonra yazıldı. Hazır bir tarihsel/edebî hikâye aranmadı veya aktarılmadı. Genel kaynak kilitlenmesi fikrinin bilinen olması saklanmıyor.",
+    "arastirma": {
+      "id": "P02",
+      "koken": "Bu çalışma için somut kurgu; genel karşılıklı bekleme ilkesi yeni değil.",
+      "kaynaklar": [],
+      "kaynakNotu": "Önce tek kişiyle yapılabilen bir işin, iki yarım iş ve iki paylaşılan araçla karşılıklı beklemeye dönüşmesi modeli kuruldu; terzi sahnesi sonra yazıldı. Hazır bir tarihsel/edebî hikâye aranmadı veya aktarılmadı. Genel kaynak kilitlenmesi fikrinin bilinen olması saklanmıyor.",
+      "mekanizma": "İki kişinin ortak kaynakların bir kısmını yarım işlerine bağlayıp, diğer kısmı karşı taraftan beklemesi.",
+      "alternatifler": [
+        "Gerçekte biri diğerine öncelik vermemek için inatlaşıyor olabilir. Bu da kaynakların paylaşılmamasıyla ilgili; cevap onların kötü niyetli veya bilgisiz olduğunu kanıtlamaz.",
+        "Yardımcı ütüyü verirse veya terzi perdeyi masadan kısa süre kaldırırsa iş ilerleyebilir. Yardımcıyı dışarı çıkarmak tek çözüm değildir."
+      ],
+      "sonNot": "Karşılıklı kaynak bekleme mümkün açıklama, fakat kendi perde işini araya bırakmamak ile ütüyü ödünç vermemek aynı koşul değil. Daha doğal bir davranış düzeni gerektiriyor.",
+      "denetimler": [
+        {
+          "id": "P02",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Masa ile ütünün iki yarım işte tutulması karşılıklı beklemeyi açıklayabilir. Tek kişinin sırayla kullandığı kaynakların iki kişi arasında bölünmesi fikri geçerli. Ancak güncel soru, aracı vermemek ile kendi işini bırakıp başka işe geçmemeyi aynı kabul ediyor; bunlar birebir aynı davranış değil. Açık mümkün açıklama olarak çalışıyor, bütün verilenlerden zorunlu bir kilitlenme çıkmıyor.",
+          "objections": [
+            "Yardımcının ütüyü hazırlaması onun ütüyü iş bitene kadar başkasına vermediği anlamına gelmez. Yardımcı kendi perdesini bırakmadan ütüyü terziye geçici verebilir; terzi de ötekinin perdesini araya almadan masayı boşaltabilir.",
+            "Soruda bütün perde için ölçme, işaretleme ve ütüleme gerektiği söyleniyor ama bunların hangi aşamada neyi mecburen tutacağı ayrıntılı değil. Cevaptaki kaynak rezervasyonu bir olası iş düzeni; metnin kanıtladığı tek düzen değil.",
+            "İşe tutunma ve iki ortak araç bilgisi çözümü oldukça yaklaştırıyor. Kaynakları vermeme koşulunu daha açık eklemek mantığı sıkılaştırırken cevabı da doğrudan verebilir.",
+            "Tek kişi/iki kişi farkı doğal görünse de ortaya çıkan durma, iki kişinin gerekli olmayan bir paylaşmama kuralına uymasına dayanıyor. Günlük kişilerle kurulmuş kaynak kilitlenmesi ders modeli hissi var."
+          ],
+          "proposedFix": "Kendi işini kesmeme ile ortak aracı serbest bırakmama arasındaki farkı netleştirin. 'İkisi de ayırdığı aracı kendi perdesi bitmeden ötekine vermiyor' denirse model tamamlanır; fakat bunu ekleyince bilmece kalmıyorsa bu çekirdek elenmeli. Sırf adı kaynak kilitlenmesi diye değil, mevcut anlatımın ayırt edici gizem üretip üretmediğine göre karar verin.",
+          "duplicateNote": "B07'de kontrol ile kayıt arasında başka işlem çifte tahsis yaratır. P02'de eski kayıt veya yanlış kontrol değil, ayrı işlere bağlanmış iki araç var. P01 aynı işin alt adımlarını ayırır. Genel işlem/kaynak ailesi ortak, somut çözüm aynı değil.",
+          "needsVisual": false,
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 21
+    }
+  },
+  {
+    "id": "O6-Q01",
+    "no": 7,
+    "ad": "Ustanın ikinci listesi",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "mantik",
+    "zorluk": 4,
+    "soru": "Bir koleksiyonerin elinde eski seramik atölyelerinin damgalarını gösteren fotoğraflar var. Bu koleksiyonda her damga tek bir atölyenin sabit işareti; koleksiyoner hiçbirinin adını bilmiyor. Bir uzman damgaları tanıdığını söyleyip ilk fotoğraf listesindeki her işaretin yanına ait olduğu atölyeyi yazıyor. Koleksiyoner bu yanıtları elinde tutarak uzmana ikinci bir liste verebiliyor; elinde aynı fotoğrafların fazladan baskıları ve makas var. İkinci güvenilir uzman veya bildiği tek bir doğru ad olmadan, iki çalışma arasında bazı yanlışları ortaya çıkarabilecek bir sınamayı nasıl kurabilir?",
+    "cevap": "İlk listedeki damgalardan bazılarını fazladan baskılardan kesip başka damgaların arasına, başka sıraya yerleştirir. Tekrarlanan işaretler için iki listede yazılan atölyeleri karşılaştırır. Uzman aynı sabit damgayı birinde bir atölyeye, ötekinde onunla bağdaşmayan başka bir atölyeye bağladıysa ikisinin birden doğru olamayacağını anlar. Hangi adın doğru olduğunu bilmesi gerekmez.\n\nKoleksiyoner gerçek eşleştirmeyi bilmiyor, ama ikinci listenin hangi kısımlarının ilk listeyle aynı işaretleri taşıdığını biliyor. İki bağımsız bilinmeyen cevabın her ikisini doğrulamaya çalışmıyor; kendi kurduğu değişmezlik ilişkisinin ihlalini arıyor. İlk cevapların ikinci liste verilmeden önce elinde olması geçmiş yanıtın sonradan değiştirilmesine karşı karşılaştırma sağlar.",
+    "tuzak": "Uzmanlık iddiasını sınamak için sınayıcının en az bir doğru eşleştirmeyi önceden bilmek zorunda olduğunu düşünmek.",
+    "neden": "Koleksiyoner gerçek eşleştirmeyi bilmiyor, ama ikinci listenin hangi kısımlarının ilk listeyle aynı işaretleri taşıdığını biliyor. İki bağımsız bilinmeyen cevabın her ikisini doğrulamaya çalışmıyor; kendi kurduğu değişmezlik ilişkisinin ihlalini arıyor. İlk cevapların ikinci liste verilmeden önce elinde olması geçmiş yanıtın sonradan değiştirilmesine karşı karşılaştırma sağlar.",
+    "zayif": "Bu sınama her yanlış yanıtı veya her yetersiz uzmanı yakalamaz. Uzman aynı yanlış eşleştirmeyi tutarlı biçimde sürdürürse geçer; hatta ikinci listedeki tekrarları fark edebilir. Soru yalnız bazı bağdaşmaz yanıtları saptama imkânı ister. Farklı yazılmış iki ad aynı atölyenin takma adlarıysa çelişki yoktur; karşılaştırma yazım farkına değil birbirinden farklı atölye iddialarına dayanmalı. Basit tekrar tutarlılığı sınaması olduğu için zor bilmece veya büyük yeni yöntem değildir.",
+    "yontem": "Gerçek cevabı bilmeden, aynı sabit soruyu başka düzen içinde yeniden sunarak cevaplar arasında bilinen değişmezlik ilişkisi kurmak.",
+    "kaynak": "Koordinatörün 'hiçbir gerçek cevabı bilmeden iki bilinmeyen işi bilinen ilişkiye sokma' çekirdeğinden ortak çalışma olarak kuruldu. Önce bağlama göre okunuşu değişebilen eski yazı taslağı denendi; bu gizli dil kabulünü kaldırmak için sabit damga–atölye eşleştirmesine geçildi. Hazır bir olay veya bilmece uyarlanmadı; genel tutarlılık/yeniden sınama düşüncesinin yeni olduğu ileri sürülmüyor.",
+    "arastirma": {
+      "id": "Q01",
+      "koken": "Bu çalışma için kısa olay modeli ve metin; dünyada ilk olma garantisi yok. Bilinen kontrol sorusu ile bilinmeyen üretim görevi düzeninin aynısı değil.",
+      "kaynaklar": [],
+      "kaynakNotu": "Koordinatörün 'hiçbir gerçek cevabı bilmeden iki bilinmeyen işi bilinen ilişkiye sokma' çekirdeğinden ortak çalışma olarak kuruldu. Önce bağlama göre okunuşu değişebilen eski yazı taslağı denendi; bu gizli dil kabulünü kaldırmak için sabit damga–atölye eşleştirmesine geçildi. Hazır bir olay veya bilmece uyarlanmadı; genel tutarlılık/yeniden sınama düşüncesinin yeni olduğu ileri sürülmüyor.",
+      "mekanizma": "Gerçek cevabı bilmeden, aynı sabit soruyu başka düzen içinde yeniden sunarak cevaplar arasında bilinen değişmezlik ilişkisi kurmak.",
+      "alternatifler": [
+        "Bütün ilk listeyi başka sırayla yeniden vermek de aynı sınamayı sağlar; yalnız birkaç damgayı yeni maddeler arasına yerleştirmek zorunlu değil.",
+        "Aynı damgayı ilk çalışma içinde iki ayrı yere koyup iki atölye iddiasını karşılaştırmak da mümkündür. İki aşama, ilk yanıtları sabit bir karşılaştırma kaydı haline getirir; doğruluk garantisi eklemez.",
+        "Uzmanın gerekçelerini istemek yararlı olabilir, fakat bu gerekçelerin doğruluğunu bilmeyen koleksiyoner için tek başına aynı mantıksal çelişki kanıtını sağlamaz."
+      ],
+      "sonNot": "Bütün doğru cevapları bilmeden tekrar eden işaretlerin tutarlılığını sınama. Temiz fakat kolay; Q02 ile aynı ana sınama temasına yığılmamak için yedek tutuldu.",
+      "denetimler": [
+        {
+          "id": "Q01",
+          "reviewer": "Yapı kolu bağımsız denetçisi",
+          "verdict": "tut",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Hiçbir doğru atölye adını bilmeden, iki cevabın aynı sabit işarete ait olmasının getirdiği ilişki sınanabiliyor. Aynı damgaya gerçekten farklı atölyeler denmişse cevaplardan en az biri yanlıştır; hangisinin doğru olduğunun bilinmesi gerekmez. Fazladan baskılar, makas ve ilk cevapların saklanması gereken müdahaleyi soru içinde sağlıyor. Bu kendi küçük olay modeli olarak çalışıyor; bir tutarsızlık yakalama aracıdır, uzmanlık sertifikası değildir.",
+          "objections": [
+            "Tutarlı biçimde yanlış cevap veren biri sınamayı geçebilir; çözüm bunu açıkça kabul ettiği için mantık hatası yok.",
+            "Birbiriyle bağdaşmayan iki cevap bulunması, hangisinin yanlış olduğunu tek başına göstermez. 'Bazı yanlışları ortaya çıkarma' ifadesi belirli yanlış cevabı seçme gibi okunursa sonuç fazla güçlü görünür.",
+            "Uzmanın ikinci çalışmada ilk yanıtını düzelttiğini söylemesi mümkündür; bu iki cevabın birden doğru olamayacağı sonucunu bozmaz ama bilerek yalan söylediğini kanıtlamaz.",
+            "Q02 ile aynı ana tasarım amacını kullanıyor: doğruluğu bilinmeyen iki cevabı bilinen bir ilişkiyle sınamak. İkisi farklı somut müdahaleler olsa da küçük seçkide art arda verilmeleri tekrarlı hissedebilir.",
+            "Tekrarları gizleme yeteneği sınırlıdır. Aynı fotoğrafı tanıyan uzman sırf tutarlı cevap vermeyi seçebilir; soru bütün uzmanları yakalayacağını vaat etmiyor."
+          ],
+          "proposedFix": "Kullanılabilir. İstenirse son soruyu 'yanıtlarının hepsinin birlikte doğru olamayacağını ortaya çıkarabilecek bir sınamayı nasıl kurabilir?' diye daralt. Cevaptaki 'en az biri yanlış' sınırını koru. Ustalığı, niyeti veya bütün yanıtların doğruluğunu bu testten kesinleme.",
+          "duplicateNote": "C05'te doğru cevabı bilinen kontrol sözcüğü vardı; burada hiçbir doğru etiket bilinmiyor ve aynılık ilişkisi kullanılıyor. B04'te sınayıcının bildiği cevap istemsiz ipucu üretiyordu; burada sınayıcıda cevap bilgisi yok. H01 kasıtlı farklı yanlışlarla kaynak nüsha saptıyordu; burada kaynak izleme veya sızıntı yok. Önceki 137 kaydın aynı somut planının ad değişimi görünmüyor; Q02 ile yakın yeni aile.",
+          "needsVisual": false,
+          "reviewFile": "strateji_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "strateji_adaylar.json",
+      "editoryalSira": 22
+    }
+  },
+  {
+    "id": "O6-Q05",
+    "no": 8,
+    "ad": "İki kopyanın toplantısı",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "durum",
+    "zorluk": 4,
+    "soru": "Bir kafe sahibi duvardaki büyük ve ayrıntılı süs desenini yeni bir panoya aynen kopyalatmak istiyor. İki usta aynı ücretle işi istiyor ve her biri kendi çiziminin doğru olacağını söylüyor. Kafe sahibinin bütün çizgileri tek tek karşılaştıracak zamanı yok; ama biri belirli bir yeri gösterirse asıl desenle o küçük bölümü karşılaştırıp gerçekten farklı olup olmadığını görebiliyor. İki usta da işi ötekinin almasını istemiyor. Kafe sahibi taslakları tek toplantıda teslim alıp orada inceleyecek; teslimden sonra kimse kendi taslağını değiştiremeyecek. Bu rekabeti, taslaklardaki hataların ortaya çıkmasına yardımcı olacak biçimde nasıl kullanabilir?",
+    "cevap": "İki taslağı da önce teslim alıp değiştirilmeyecek şekilde masaya koyar; ancak bundan sonra her ustaya ötekinin taslağını gösterir. Her biri itiraz ettiği yerleri asıl desendeki karşılığıyla somut olarak işaretlesin. Kafe sahibi yalnız bu yerleri karşılaştırır; uydurma itirazı doğrulamadan kabul etmez. İlk teslimi rakibin çizimini görmeden yapmak, ikinci aşamadaki eleştiriyi kendi taslağını gizlice düzeltmek için kullanmayı da engeller.\n\nKendi işinin doğru olduğunu söylemenin yerine, rakibinin somut bir yanlışını gösterme fırsatı verilir. Yarışı kazanma isteği incelemeye ek bir amaç yaratabilir. Kafe sahibi uzmanlığın bütününü devralmıyor; yalnız işaretlenen küçük uyuşmazlığı bağımsız denetleyebildiği için iki iddiayı yerel kanıtla karşılaştırabiliyor. Her iki taslak önce sabitlenirse eleştirilerden öğrenilen bilgiler teslim edilmiş taslakları değiştirmez.",
+    "tuzak": "Her ustanın yalnız kendi işini anlatmasının en iyi denetim olduğunu; rekabetin yalnız incelemeyi bozabileceğini düşünmek.",
+    "neden": "Kendi işinin doğru olduğunu söylemenin yerine, rakibinin somut bir yanlışını gösterme fırsatı verilir. Yarışı kazanma isteği incelemeye ek bir amaç yaratabilir. Kafe sahibi uzmanlığın bütününü devralmıyor; yalnız işaretlenen küçük uyuşmazlığı bağımsız denetleyebildiği için iki iddiayı yerel kanıtla karşılaştırabiliyor. Her iki taslak önce sabitlenirse eleştirilerden öğrenilen bilgiler teslim edilmiş taslakları değiştirmez.",
+    "zayif": "Bu ham tasarım bütün hataların bulunacağını garantilemez. İki usta da aynı yeri atlayabilir, anlaşabilir veya ikisi de kusurluysa rakibin kusurunu açıklamanın kendisine fayda sağlamadığını düşünebilir. Verilen rekabet yalnız olası teşvik, kusursuz denetim kanıtı değil. Kafe sahibi gösterilen küçük farkı gerçekten ayırt edebilmeli; 'uzman sözünü doğrulayamaz' denirse düzen çöker. Çözüm gündelik çapraz kontrol kadar basit algılanabilir.",
+    "yontem": "Rakibin eleştirisini somut ve yerel olarak denetlenebilir karşı örneğe dönüştürmek; eleştiri aşamasından önce iki iddiayı sabitlemek.",
+    "kaynak": "Bu tur için, iki rakibin iddialarını önce sabitleyip sonra karşılıklı itirazları küçük doğrulanabilir noktalara indirme modeli kuruldu. Hazır olay veya yayımlanmış bir bilmeceye dayanılarak yazılmadı. Genel karşı inceleme ve taahhüt düşüncesi yeni icat olarak sunulmuyor.",
+    "arastirma": {
+      "id": "Q05",
+      "koken": "Kendi kısa olay ve süreç taslağı; yeni doğrulama teoremi veya dünya çapında benzersizlik iddiası yok.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için, iki rakibin iddialarını önce sabitleyip sonra karşılıklı itirazları küçük doğrulanabilir noktalara indirme modeli kuruldu. Hazır olay veya yayımlanmış bir bilmeceye dayanılarak yazılmadı. Genel karşı inceleme ve taahhüt düşüncesi yeni icat olarak sunulmuyor.",
+      "mekanizma": "Rakibin eleştirisini somut ve yerel olarak denetlenebilir karşı örneğe dönüştürmek; eleştiri aşamasından önce iki iddiayı sabitlemek.",
+      "alternatifler": [
+        "Kafe sahibi örnek bölgeleri kendisi seçip ikisini aynı yerde karşılaştırabilir. Bu da hata arar, fakat ustaların rakibin kusurunu bulma bilgisinden aynı ölçüde yararlanmaz.",
+        "Ustalara taslakları teslimden önce karşılıklı gösterip düzeltme izni vermek daha iyi son ürün sağlayabilir; fakat ilk iddiaların hangilerinin hatalı olduğunu göstermek yerine ortak düzeltme çalışmasına dönüşür.",
+        "Bir üçüncü uzmana bütün denetimi yaptırmak mümkündür ama soruda böyle bir kişi veya imkân verilmemiştir; referans plan buna ihtiyaç duymaz."
+      ],
+      "sonNot": "İki taslağı sabitleyip yerel karşı örnek isteme yardımcı denetim sağlar; bütün hataları bulma veya tarafların kusursuz teşviki garantisi yok. Bilmece gerilimi artırılmalı.",
+      "denetimler": [
+        {
+          "id": "Q05",
+          "reviewer": "Yapı kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "İki taslağı önce sabitleyip sonra rakibin belirli bir kusuru göstermesini istemek, yerel doğrulama gücü olan kafe sahibine yardımcı inceleme sağlayabilir. Gösterilen farkı kendi denetleyebilmesi, yalın 'öteki kötü yaptı' iddiasıyla kanıtı ayırıyor. Soru bütün hataları yakalayan bir garanti değil yardımcı yöntem istediği için kusursuz rekabet veya kusursuz uzman varsayımı gerekmez. Buna karşılık çözüm şu haliyle genel çapraz kontrol önerisi kadar doğrudan; güçlü bilmece gerilimi ve şaşırtıcı hamle henüz zayıf.",
+          "objections": [
+            "Rekabet aynı hatayı ikisinin de atlamasını, anlaşmalarını veya hiç hata fark etmemelerini dışlamaz. 'Bütün hatalar çıkar' sonucu verilmemeli.",
+            "İki taslak da kusurluysa bir ustanın diğerini eleştirip eleştirmemeyi nasıl değerlendireceği ödül kuralı ve tercihlerine bağlıdır. Mevcut soru yardımcı olasılığa izin veriyor; herkesin eleştireceği baskın strateji kanıtı taşımıyor.",
+            "Sahibin gösterilen küçük farkı gerçekten asıl desene bakarak ayırt edebilmesi verilmiş ve gerekli. Bu koşulu daha zor görünsün diye kaldırmak çözümü çözer.",
+            "Taslakların teslimden sonra değiştirilememesi ilk iddiayı sabitler; fakat eleştiri sayesinde ileride daha iyi ürün ortaya çıkmasını tek başına sağlamaz. Denetim ile düzeltme ayrı amaçlar olarak anlatılmalı.",
+            "Yalnız rakibinin eleştirmesine izin verme fikri tek hamlede geliyor. Ön teslim aşaması anlamlı ama doğal bir toplantı usulü gibi algılanabilir."
+          ],
+          "proposedFix": "Yardımcı inceleme taslağı olarak geliştir veya yedekte tut. Esas amacı 'sahibin baştan bütün çizgileri taramadan, iki tarafın bulduğu somut farkları denetleyebilmesi' diye koru. Mutlak başarı iddiası ekleme. Yeni bir somut gerilim kurulacaksa, iki tarafın da kusurlu olduğu dalda neyi tercih edeceklerini ayrıca açıklaştır; mevcut metne sonradan gizli ödül kuralı ekleyerek garanti türetme.",
+          "duplicateNote": "Q01/Q02 aynı kişinin iki cevabının bağdaşmasını sınar; burada iki ayrı rakibin gösterdiği yerel karşı örnek doğrulanır. C05 bilinen kontrol sözcüğü kullanıyordu; burada bütün taslağı bilme yok, gösterilen ayrıntıyı kontrol etme olanağı var. S05 rakiplerin oyun hamlelerini birbirine aktarıp yarışmayı tek oyuna indiriyordu; burada böyle bir kopyalama veya sonuç garantisi yok.",
+          "needsVisual": false,
+          "reviewFile": "strateji_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "strateji_adaylar.json",
+      "editoryalSira": 23
+    }
+  },
+  {
+    "id": "O6-T05",
+    "no": 9,
+    "ad": "Tabureyi tezgâha koyan temizlikçi",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "mantik",
+    "zorluk": 6,
+    "soru": "Bir atölyede çamurlu bir tabure, kirli bir tezgâh ve kirli bir zemin var. Temizlikçi üçünü de temizleyecek; temizlediği yüzeyleri yeniden kirletip ikinci kez silmek istemiyor. Tabure ayakta dururken oturağı rahatça silinebiliyor, fakat ayaklarının altı için tabureyi ters çevirmek gerekiyor. Usta 'Önce zemini silsen kirli ayakları yine basacak; önce tezgâhı silsen tabureyi ters koyup onu kirleteceksin' diyor. Temizlikçi buna rağmen işe tabureyi ters olarak kirli tezgâha koymakla başlıyor. Bir yüzeyi ikinci kez temizlemeden bu başlangıcı nasıl tamamlayabilir?",
+    "cevap": "Tabure kirli tezgâhta ters dururken ayaklarını, özellikle yere değecek alt yüzlerini temizler. Tabure tezgâhtayken zemini siler. Sonra tabureyi temiz ayakları üzerinde temiz zemine indirir; şimdi yukarıda kalan oturağını ve kalan yüzlerini temizler. Tabure artık tezgâhta olmadığı için tezgâhı en son siler. Tabureyi tek seferde bütünüyle bitirmek yerine, temas edecek yüzleri önce, öteki kısmı sonra temizler.\n\nTaburenin kirli bir yüzeye geçici olarak değmesi, o yüzey henüz temizlenmemişse yapılmış işi bozmaz. Asıl korunması gereken, temiz zeminle ilk temas edecek tabure ayaklarıdır. Böylece tezgâh geçici çalışma alanı olur; taburedeki iş iki aşamaya ayrılınca tezgâhın kendi temizliği en sona kalabilir.",
+    "tuzak": "Tabure, tezgâh ve zeminden birinin önce bütünüyle tamamlanması gerektiğini varsaymak; temizlenmemiş tezgâha yeniden kirli eşya koymayı boşa iş sanmak.",
+    "neden": "Taburenin kirli bir yüzeye geçici olarak değmesi, o yüzey henüz temizlenmemişse yapılmış işi bozmaz. Asıl korunması gereken, temiz zeminle ilk temas edecek tabure ayaklarıdır. Böylece tezgâh geçici çalışma alanı olur; taburedeki iş iki aşamaya ayrılınca tezgâhın kendi temizliği en sona kalabilir.",
+    "zayif": "Temizlikte su akması, bezin kirlenmesi veya elle taşırken yeniden bulaşma gibi fiziksel ayrıntılar modeli bozabilir. Ham taslak yüzey temas sırasına odaklanıyor; ıslak yıkama değil silme anlatıyor. Ayrıca tabureyi başka biçimde tutarak temizleme daha kolay bir alternatif olabilir. Bu alternatiflerin soru amacını bozup bozmadığı sonraki incelemede aranacak.",
+    "yontem": "Bir nesnenin bütününü bitirme zorunluluğunu kaldırıp sonraki temas yüzeyini önce temizlemek; henüz bitirilmemiş başka bir yüzeyi geçici destek olarak kullanmak.",
+    "kaynak": "Bu tur için yüzey temaslarının durumundan kurulmuş ham kurgu. Hazır bir temizlik öyküsü veya mantık sorusu kullanılmadı. Dünya çapında ilk olma iddiası yok; fiziksel temizlik uygulamasının ayrıntıları henüz bağımsız denetlenmedi.",
+    "arastirma": {
+      "id": "T05",
+      "koken": "Kendi küçük süreç modeli ve sahne; işi alt aşamalara bölme genel ilkesi yeni sayılmıyor.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için yüzey temaslarının durumundan kurulmuş ham kurgu. Hazır bir temizlik öyküsü veya mantık sorusu kullanılmadı. Dünya çapında ilk olma iddiası yok; fiziksel temizlik uygulamasının ayrıntıları henüz bağımsız denetlenmedi.",
+      "mekanizma": "Bir nesnenin bütününü bitirme zorunluluğunu kaldırıp sonraki temas yüzeyini önce temizlemek; henüz bitirilmemiş başka bir yüzeyi geçici destek olarak kullanmak.",
+      "alternatifler": [
+        "Tabureyi bir kişi havada tutarken diğeri ayaklarını silebilir; soru tek temizlikçinin elindeki mevcut düzeni konu alıyor, yardım almayı ayrıca yasaklamıyor.",
+        "Tabureyi kirli zeminde ters çevirip ayaklarını temizlemek, sonra onu geçici başka bir yere almak gibi başka aşamalı yollar kurulabilir. Referans cevap tek zorunlu sıra değil, verilen başlangıcın tutarlı devamı.",
+        "Yüzeyleri birden fazla kez temizlemek de pratik bir çözüm olur; soru bunu istemeyen kişinin planını açıklamayı istiyor."
+      ],
+      "sonNot": "Yüzey temasına göre iş bölme modeli; gerçek temizliğin akma/bulaşma ayrıntıları ayrıca sınanmalı. P01 ile genel alt-aşama ailesi yakın; iki öykü farklı büyük buluş diye sayılmıyor.",
+      "denetimler": [
+        {
+          "id": "T05",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 3,
+          "summary": "Verilen ters tabure başlangıcı tamamlanabilir. Tezgâh ve oturak henüz kirliyken temas eder; ayak tabanları ve zemin temizlenir; tabure temiz ayaklarla zemine iner; kalan oturak ve en son tezgâh temizlenir. Bu temas modelinde daha önce temizlenmiş bir yüzeyin yeniden kirlenmesi gerekmiyor. Gerçek nesnenin temas yüzünü sıradan temizlik işleminin içine yerleştiren küçük, tutarlı model.",
+          "objections": [
+            "Gerçek temizlikte kirin silinerek bezde toplanması ile yere akıtılması aynı değil. Soru silme diyerek uygulanabilir bir yol bırakıyor; cevap hiçbir damla ya da mikrop bulaşmadığı gibi fiziksel garantiye genişletilmemeli.",
+            "Temiz ayakları tutarak çevirip yeniden kirletmek zorunlu değil: tabure henüz kirli oturağından/kenarından tutulabilir. Ama animasyon böyle bir gereksiz temas göstermemeli.",
+            "Bir tabureyi baştan sona bir bütün halinde tamamlamak zorunlu sanılmazsa çözüm kısa. Kalite3, yüksek zorluk veya ustalık iddiasına yükseltilmemeli.",
+            "P01 ile ikisini yan yana sunmak aynı genel düşünme adımını tekrar ettirebilir: bir nesnedeki hazırlık/son aşamayı başka işlerin arasına yerleştirmek. Temas yüzleri ve kirli tezgâhın geçici destek işlevi somut fark yaratıyor ama yakınlık saklanmamalı."
+          ],
+          "proposedFix": "Mevcut mantık korunabilir. Silme bezinin kiri yere dökmediği doğal uygulamayı göster; ek sterilizasyon yasası veya çok sayıda fizik koşulu yazma. Ayak tabanlarını temizleme ile oturağı sonraya bırakma ayrımını kısa tut. P01 ile birlikte ana seçkiyi doldurma; hangisinin sahnede daha iyi çalıştığını karşılaştır.",
+          "duplicateNote": "P01 işaretleme ve kalıcı montaj arasına boya koyuyordu. T05 ise taburenin farklı temas yüzlerini ayırıyor ve henüz kirli tezgâhı geçici çalışma alanı yapıyor. Genel aşama bölme akrabalığı güçlü; sırf ad değiştirme düzeyinde birebir aynı plan değil. İz katmanlarından geçmişte suç çıkarma da yok.",
+          "needsVisual": true,
+          "validationNote": "Tezgâh, zemin, tabure tabanları ve oturak için temiz/kirli durumları bağımsız izlenerek kontrol edildi. Kirli oturak–kirli tezgâh; temiz ayak–temiz zemin temasları boyunca temizden kirliye zorunlu geçiş 0; sonunda ilgili dört bölümün hepsi temiz. Bu basit temas modelidir, fiziksel deney veya sterilizasyon kanıtı değildir.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": true,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 24
+    }
+  },
+  {
+    "id": "O6-T06",
+    "no": 10,
+    "ad": "Üç odanın üç fotoğrafı",
+    "seri": "ozgun-6-aralik",
+    "secki": "gelistir",
+    "tur": "hikaye",
+    "zorluk": 6,
+    "soru": "Bir toplantı yeri sahibi, üç odasının da aynı anda kullanıma hazır olduğunu göstermek için aynı gün çekilmiş üç gerçek fotoğraf gönderiyor. Her fotoğrafta farklı oda ve masanın çevresinde yeterli sayıda sandalye görülüyor. Görüntülerde hiçbir oynama yok. Alıcı, fotoğrafların saatlerine bakıyor: odalar beşer dakika arayla çekilmiş. Sonra bir ayrıntı fark ediyor: firmanın her sandalyeye yalnız bir kez verdiği K17 numaralı metal etiket, üç fotoğrafta da bir sandalyenin arkasında görünüyor. Bu durum bütün fotoğraflar doğru olsa bile hangi iddiayı kanıtlamaya yetmediklerini gösterir?",
+    "cevap": "Her oda kendi fotoğrafının çekildiği anda hazır görünmüş olabilir; fakat üçünün aynı anda bu halde olduğunu göstermez. K17 sandalyenin bir fotoğraftan sonra öteki odaya taşınmış olması mümkündür. Tek tek doğru üç görüntü, ayrı anları aynı anmış gibi birleştirdiğimizde yanıltıcı bir bütün oluşturabilir.\n\nTekil envanter numarası, üç yerde görülenin aynı fiziksel sandalye olduğunu bağlar. Fotoğraflar arasındaki zaman ise o sandalyenin taşınmasına izin verir. Bu iki ayrıntı birlikte, her görüntünün doğruluğu ile bütün odaların eşzamanlı hazır olması arasında boşluk bulunduğunu gösterir. Sahibin elinde hiç başka sandalye olmadığı veya kesin dolandırıcı olduğu sonucu çıkmaz.",
+    "tuzak": "Fotoğrafların gerçek olmasını, hepsinde gösterilen olanakların aynı anda mevcut olmasının güvencesi saymak.",
+    "neden": "Tekil envanter numarası, üç yerde görülenin aynı fiziksel sandalye olduğunu bağlar. Fotoğraflar arasındaki zaman ise o sandalyenin taşınmasına izin verir. Bu iki ayrıntı birlikte, her görüntünün doğruluğu ile bütün odaların eşzamanlı hazır olması arasında boşluk bulunduğunu gösterir. Sahibin elinde hiç başka sandalye olmadığı veya kesin dolandırıcı olduğu sonucu çıkmaz.",
+    "zayif": "K17 etiketinin tekil olduğu açık verildiği için çözüm belirginleşiyor. Etiket numarası tekil değilse aynı çıkarım kurulamaz. Fotoğrafların yetersizliği, odaların gerçekten aynı anda hazırlanamayacağını kanıtlamaz; başka sandalyeler bulunabilir. Ham taslak kesin yalan teşhisi yerine kanıt sınırı soruyor.",
+    "yontem": "Ayrı zamanlardaki doğru yerel gözlemleri eşzamanlı bir toplam sanmak; tekrarlanan tekil nesne ile gözlemler arasındaki zamanı birlikte kullanmak.",
+    "kaynak": "Kaynak aranmadan bu tur için kurulmuş ham olay. Önce tekil bir nesnenin ayrı yerlerde ayrı anlarda doğru gözlenmesi ile eşzamanlı toplam iddiası ayrıldı; ardından toplantı odası fotoğrafları sahnesi yazıldı. Dünya çapında ilk olduğu iddia edilmiyor.",
+    "arastirma": {
+      "id": "T06",
+      "koken": "Kendi kanıt-eleştirisi öyküsü; ayrı anları tek an sayma yanılgısı genel ve bilinen bir mantık ailesidir.",
+      "kaynaklar": [],
+      "kaynakNotu": "Kaynak aranmadan bu tur için kurulmuş ham olay. Önce tekil bir nesnenin ayrı yerlerde ayrı anlarda doğru gözlenmesi ile eşzamanlı toplam iddiası ayrıldı; ardından toplantı odası fotoğrafları sahnesi yazıldı. Dünya çapında ilk olduğu iddia edilmiyor.",
+      "mekanizma": "Ayrı zamanlardaki doğru yerel gözlemleri eşzamanlı bir toplam sanmak; tekrarlanan tekil nesne ile gözlemler arasındaki zamanı birlikte kullanmak.",
+      "alternatifler": [
+        "Bütün odalara yetecek başka sandalyeler depoda bulunabilir; bu nedenle fotoğraflardaki tekrar tek başına sahibin yalan söylediğini kanıtlamaz.",
+        "Sandalye gösteriler arasında sırf temizlik veya fotoğraf düzeni için taşınmış olabilir. Bu da eşzamanlı yeterlilik iddiasının bu görüntülerden kurulamayacağı sonucunu değiştirmez.",
+        "Alıcı tek bir anda bütün gerekli sandalyeleri yerlerinde görebileceği bir inceleme isteyebilir; ayrı bir kurala dayanmayan yeni güvence yöntemi ayrıca tasarlanmalıdır."
+      ],
+      "sonNot": "Ayrı anlarda doğru görünen kaynaklar, aynı anda yeterli kaynak bulunduğunu kanıtlamaz. Tekil sandalye ve fotoğraf zamanları ilişkisi çalışıyor; mevcut açık anlatım yerine görsel ipucu kurulursa daha etkili olabilir. Kesin dolandırıcı teşhisi yapılmıyor.",
+      "denetimler": [
+        {
+          "id": "T06",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Fotoğrafların gerçek olması, üç odanın eşzamanlı olarak aynı sandalye sayısıyla kullanılabildiğini kanıtlamıyor. K17 tekil sandalye olarak farklı anlarda taşınabilir. Cevap, bundan kesin yalan veya kesin kaynak eksikliği çıkarmadığı için sınırını doğru koruyor. Buna rağmen tekil numara, farklı saatler ve kanıtlayamazlar sorusu aynı çıkarımı çok açık kuruyor; güçlü gizemden çok kanıt okuma örneği.",
+          "objections": [
+            "Aynı sandalye farklı fotoğraflarda varsa fotoğraftaki üç tam sandalye kümesi aynı anda aynı yerlerde olamaz. Fakat depodaki başka sandalyelerle üç oda gerçekten aynı anda hazırlanabilir; bu karşı olasılık yanıttan çıkarılmamalı.",
+            "Sahip başka sandalyeler varken sırf görüntü için K17’yi taşımış da olabilir. Taşınma şüphesi tek başına müşteriyi dolandırma niyetini ortaya koymaz.",
+            "Üç fotoğrafın farklı saatlerde çekildiği zaten söylendiğinden eşzamanlılık baştan ispatlanmamış. K17 ayrıntısı somut bir karşı model sağlar; daha önce yeterli bir kanıtı tek başına çökertmiş gibi dramatize edilmemeli.",
+            "Eski/güncel durum veya kanıtın kapsamı ailesi önceki turlarda çok işlendi. Sandalye somut farkı olsa da bu turdaki çeşitlilik ihtiyacına sınırlı katkı veriyor."
+          ],
+          "proposedFix": "Kolay kanıt sınırı yedeği olarak koru veya daha güçlülerin arkasına al. Kaynakların kesin eksik olduğu iddiasına dönüştürme. Daha zor olsun diye K17’nin tekilliğini saklama; o zaman özdeşlik çıkarımı desteklenmez. Önce ayrı doğru görüntülerin niçin aynı anda doğru bir bütünü vermeyebileceği fikrinin kanalda ilgi çekip çekmediği değerlendirilsin.",
+          "duplicateNote": "B07 ortak kaynağın iki kişiye kontrol-kayıt aralığında verilmesiydi; burada eşzamanlı işlem yok, farklı anların toplamı var. A08 aynı camın yüzünü değiştirerek izin yönünü değiştiriyordu; burada fiziksel kaynak farklı konumlara taşınıyor. C08 erişimden sahiplik çıkarmayı eleştiriyordu. Birebir tekrar değil; genel kanıt sınırı tonu çok yakın.",
+          "needsVisual": true,
+          "validationNote": "Karşı model: yalnız bir K17’yi A→B→C odaları arasında taşı, her odanın fotoğrafını o anda çek; üç görüntü de gerçek olur. İkinci karşı model: ayrıca yeterli yedek sandalye bulundur; tüm odalar aynı anda hazırlanabilirken fotoğraflarda yine K17 dolaşabilir. İki model birlikte cevabın hem yetersiz kanıt sonucunu hem kesin sahtekârlık çıkarmama sınırını doğrular.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": true,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 25
+    }
+  },
+  {
+    "id": "O6-P03",
+    "no": 11,
+    "ad": "Kimsenin oturmadığı tabure",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "durum",
+    "zorluk": 4,
+    "soru": "Küçük bir çayevinin mutfağa açılan kapısı, tutulmazsa kendi kendine kapanıyor. Garson mutfaktan iki eli dolu tepsilerle çıkıyor. Kapının dibinde eski bir tabure duruyor; üzerinde hiç müşteri görülmüyor. Bir müşteri bu tabureyi dışarıdaki arkadaşına götürünce garsonun servisleri uzuyor: kapının yanında tepsisini bir yere bırakıp yeniden alması gerekiyor. Garson tabureyi geri istiyor, fakat müşterinin arkadaşına boşta duran başka bir sandalyeyi hemen götürüyor. Tabureyi müşteriden esirgemesine rağmen ona oturacak yer sağlaması neden çelişki değil?",
+    "cevap": "Tabure o sırada oturak değil, kapıyı açık tutan dayanak olarak kullanılıyor olabilir. Alınınca iki eli dolu garson kapıyı açıp geçmek için tepsiyi bırakmak zorunda kalır. Onu geri istemesi müşterinin oturmasını önlemek için değildir; servis yolundaki başka bir işi geri getirmek içindir. Başka sandalye de müşterinin oturma ihtiyacını karşılar.\n\nTaburenin kapının dibinde durması, üstünde kimsenin oturmaması ve alınmasıyla kapı yanında ek duraklama başlaması aynı işleve bağlanıyor. Garsonun başka sandalyeyi hemen vermesi de genel bir oturma yasağı veya müşteriye karşı isteksizliğe uymuyor. Açıklama yeni bir gizli mesleğe, anlaşmaya veya nesne özelliğine ihtiyaç duymuyor; taburenin durduğu yer ve kapının davranışı verilmiş.",
+    "tuzak": "Boş tabureyi kullanılmayan oturak saymak; onu geri istemeyi müşteriye yer vermek istememek diye yorumlamak.",
+    "neden": "Taburenin kapının dibinde durması, üstünde kimsenin oturmaması ve alınmasıyla kapı yanında ek duraklama başlaması aynı işleve bağlanıyor. Garsonun başka sandalyeyi hemen vermesi de genel bir oturma yasağı veya müşteriye karşı isteksizliğe uymuyor. Açıklama yeni bir gizli mesleğe, anlaşmaya veya nesne özelliğine ihtiyaç duymuyor; taburenin durduğu yer ve kapının davranışı verilmiş.",
+    "zayif": "HAM MODEL: Kapının kapanma şartı ve tepsiyi bırakma sonucu çözümü çok yakından gösteriyor; bu aday kolay. Bu ayrıntıları silmek, daha zor bir bilmece yerine desteksiz bir niyet sorusu üretir. Taburenin kapıyı gerçekten durdurabileceği sıradan geometri kurguda kabul ediliyor; belirli bir kapının güvenlik standardı tartışılmıyor.",
+    "yontem": "Bir eşyanın alışılmış adıyla işlevini özdeş saymamak; aynı eşyanın iki farklı ihtiyacı aynı anda karşılayamamasını eylem sonucundan okumak.",
+    "kaynak": "Bu tur için önce 'tek eşya iki kullanıcıya farklı iş görüyor; birinin boş eşya dediği ötekinin çalışan aracı' modeli kuruldu. Kapanan kapı ve iki dolu el koşullarıyla çayevi sahnesi yazıldı. Hazır bir bilmece veya olay kaynağından uyarlama yapılmadı; evrensel özgünlük iddiası yok.",
+    "arastirma": {
+      "id": "P03",
+      "koken": "Bu çalışma için kurgu; gündelik eşyanın başka işlevi genel bir düşünme ailesi.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için önce 'tek eşya iki kullanıcıya farklı iş görüyor; birinin boş eşya dediği ötekinin çalışan aracı' modeli kuruldu. Kapanan kapı ve iki dolu el koşullarıyla çayevi sahnesi yazıldı. Hazır bir bilmece veya olay kaynağından uyarlama yapılmadı; evrensel özgünlük iddiası yok.",
+      "mekanizma": "Bir eşyanın alışılmış adıyla işlevini özdeş saymamak; aynı eşyanın iki farklı ihtiyacı aynı anda karşılayamamasını eylem sonucundan okumak.",
+      "alternatifler": [
+        "Tabure garsonun tepsiyi kısa süre bırakacağı ara sehpa olabilir. Bu açıklama da servis aksamasını açıklar, fakat kapının kendiliğinden kapanması ayrıntısını kapı dayanağı kadar doğrudan kullanmaz.",
+        "Tabure özel olarak ayrılmış olabilir; ancak başka sandalyeyi hemen vermeyi ve kapı yanında yeni duraklamayı birlikte açıklamak için ilave bilgi ister."
+      ],
+      "sonNot": "Açıklaması mümkün fakat kapanan kapı, dolu eller ve kapı dibindeki tabure cevabı çok doğrudan gösteriyor. İkinci işlev tek başına yeterli düşünme payı bırakmadı.",
+      "denetimler": [
+        {
+          "id": "P03",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "ele",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Taburenin kapı dayanağı olarak kullanılması bütün ana ayrıntılara uyan geçerli açıklama. Müşteriye sandalye vermekle kullanılan tabureyi geri istemek çelişmez. Buna rağmen kapının kapanması, iki dolu el ve tepsi bırakma ayrıntıları cevabı neredeyse baştan gösteriyor.",
+          "objections": [
+            "Karşılıklı iki ihtiyaç var ama okurun gizli bir ilişkiyi araştırmasına fazla alan kalmıyor: kapı kapanıyor ve tabure tam dibinde. Ana açıklama gündelik nesne kullanımı düzeyinde.",
+            "Başka sandalyenin kapı tutucu olarak kullanılabilmesi mantıken açık. Bu referans açıklamayı geçersiz yapmaz; fakat neden özellikle eski taburenin seçildiğini zorunlu olarak açıklamaz. Metin zaten olası açıklama istiyor, tek nesnenin vazgeçilmez olduğu söylenmemeli.",
+            "Taburenin ara sehpa olması da servis aksamasını açıklayabilir. Kullanıcı çoklu çözüm kabul ettiği için bu tek başına eleme gerekçesi değil; eleme esasen düşünme payının düşük olmasından."
+          ],
+          "proposedFix": "Bu haliyle kolay gündelik gözlem kaydı olarak saklayın, en iyi seçkiye almayın. Kapı ve el bilgilerini gizleyip zorlaştırmak haksız bir niyet sorusu üretir. Güçlendirme için aynı taburenin ikinci işlevinin bir sonraki eylemde beklenmeyen sonucu olmalı; yalnız daha çok ayrıntı eklemek yetmez.",
+          "duplicateNote": "H05'in sosyal roller arasında görünmezlik veya A01'in açık faaliyetle gizli işi örtmesi kullanılmıyor. Q04'te de nesnenin ikinci işlevi var, ama orada geçici yüzey iki dolu kaynağın takasını başlatır; burada kapı tutma tek adımlı açıklama. Genel aile yakınlığı var, aynen yeniden adlandırma değil.",
+          "needsVisual": false,
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 90
+    }
+  },
+  {
+    "id": "O6-P05",
+    "no": 12,
+    "ad": "İki kişinin sağ tarafı",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "durum",
+    "zorluk": 2,
+    "soru": "Bir vitrinin iki yanındaki saksılar yeniden düzenleniyor. Dükkân sahibi sokakta, vitrini yüzüne almış duruyor. Yardımcısı içeride, vitrinden sokağa bakıyor. Sahibi 'Şu saksıyı sağa al' diyor; yardımcı kendi sağındaki boş yere taşıyor. Sahibi 'Ters tarafa götürdün' diye itiraz ediyor. Yardımcı da gerçekten sağına götürdüğünü söylüyor. İkisinin de sağını solunu doğru bildiği ve birbirlerini doğru duyduğu kabul ediliyor. 'Sağ' demek yerine el işareti yapmadan, bundan sonraki bütün taşımalarda aynı karışıklığı önleyecek kısa bir tarif nasıl verilebilir?",
+    "cevap": "Önce bakış yönünü ortaklaştırabilirler: 'Bundan sonra sağ ve sol, sokaktan dükkâna bakan kişinin sağı ve solu olsun' diyebilirler. Sonra verilen sağ yönü içeridekinin kendi bedenine göre sağı değil, ortak bakışın sağı olur. Alternatif olarak kapının veya sabit başka bir nesnenin adıyla 'kapının bulunduğu yana' gibi karşıdan bakınca değişmeyen bir hedef kullanabilirler.\n\nİki kişi aynı sahneye karşıt yönlerden bakıyor; ikisinin kendi sağı fiziksel olarak farklı yönlere düşer. Yanlış duymaya, yalana veya aynaya gerek yok. İlk itiraz sağ kavramını bilmemekten değil, sözü kimin bakışına bağladıklarının açık olmamasından doğabilir. Çözüm yalnız bir sonraki hareketi tahmin etmek değil, bütün sonraki komutlar için sabit referans seçmektir.",
+    "tuzak": "İki kişi sağ ve solu biliyorsa aynı sözcüğün aynı fiziksel yönü göstereceğini sanmak.",
+    "neden": "İki kişi aynı sahneye karşıt yönlerden bakıyor; ikisinin kendi sağı fiziksel olarak farklı yönlere düşer. Yanlış duymaya, yalana veya aynaya gerek yok. İlk itiraz sağ kavramını bilmemekten değil, sözü kimin bakışına bağladıklarının açık olmamasından doğabilir. Çözüm yalnız bir sonraki hareketi tahmin etmek değil, bütün sonraki komutlar için sabit referans seçmektir.",
+    "zayif": "HAM MODEL: Başlık ve karşılıklı duruşlar cevabı çok belirgin kılıyor. Bu bir temel bakış açısı problemi; zor bir bilmece değil. Ayrıca gündelik konuşmada sahibin sağının kastedildiği bağlamdan çıkarılabilir; soru zorunlu bir dilbilgisi sonucu iddia etmiyor. Bir konuşmacının tercihine dayanan tek doğru Türkçe biçim sınavı olarak kullanılamaz.",
+    "yontem": "Aynı doğru yön sözcüğünün farklı bakışlara göre farklı hedef göstermesi; ortak sabit referans tanımlayarak anlaşmazlığı gidermek.",
+    "kaynak": "Bu çalışma için iki karşıt gözlem noktasını içeren küçük olay modeli kuruldu; hazır bir öykü veya bilmece çevrilmedi. Sağ/sol referansının bilinen genel bir mesele olması saklanmıyor. Dar benzerlik taraması henüz yapılmadı.",
+    "arastirma": {
+      "id": "P05",
+      "koken": "Bu çalışma için kurgu; genel bakış açısı ilkesine dünya çapında yenilik atfedilmiyor.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu çalışma için iki karşıt gözlem noktasını içeren küçük olay modeli kuruldu; hazır bir öykü veya bilmece çevrilmedi. Sağ/sol referansının bilinen genel bir mesele olması saklanmıyor. Dar benzerlik taraması henüz yapılmadı.",
+      "mekanizma": "Aynı doğru yön sözcüğünün farklı bakışlara göre farklı hedef göstermesi; ortak sabit referans tanımlayarak anlaşmazlığı gidermek.",
+      "alternatifler": [
+        "Yardımcı dışarı çıkıp sahibin yanında yönü bir kez belirleyebilir; sonra aynı ortak bakışı aklında tutar.",
+        "Yalnız el işareti yasağı altında sabit bir nesnenin tarafını söylemek yeterli olabilir. Bu, referans çözümün kabul edilebilir pratik alternatifi.",
+        "İçeridekinin kendi sağıyla dışarıdakinin kendi sağına ayrı ad vermek de çalışır; bundan sonra hangi adın kullanıldığı açık olmalı."
+      ],
+      "sonNot": "Temel karşılıklı bakış farkı; doğru açıklama yaratıcı ikinci adım üretmiyor. Yeni isimler bu sadeliği gidermiyor.",
+      "denetimler": [
+        {
+          "id": "P05",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "ele",
+          "reasoningValid": true,
+          "score": 1,
+          "summary": "Ortak bir sabit bakış yönü tanımlamak sağ/sol uyuşmazlığını çözer. Ana cevap verilen araç yasağına uyuyor ve ek meslek bilgisi istemiyor. Fakat karşılıklı duruş ve başlık, sorunun kendisinde açıklamayı veriyor; temel iletişim önerisi düzeyinde kalıyor.",
+          "objections": [
+            "İki kişinin ters yönde bakması ile ikisinin sağının farklı olması arasında ilave bir çıkarım katmanı yok. Kullanıcının istediği güçlü kurgu ve ikinci hamle mevcut değil.",
+            "Sabit bir nesne üzerinden yön verme alternatifinin çalışması için nesnenin gerçekten ilgili tarafta ve iki kişi için ayırt edilebilir olması gerekir. Kapı soru metninde verilmemiş; birincil ortak bakış çözümü buna ihtiyaç duymadığı için ana mantık sağlam.",
+            "Gündelik bağlamda 'benim sağıma' gibi kısa bir söz de çoğu kez yeterli olabilir. Bu çoklu çözüm kusuru değil, problemin çok temel olduğunu gösterir."
+          ],
+          "proposedFix": "Gündelik iletişim örneği olarak saklayın; bilmece seçkisine almayın. Aynı soruyu başka vitrin veya nesneyle yazmak geliştirme sayılmaz. Yeni bir aday için yanlış referansın ayrı bir eylem sırasıyla beklenmeyen sonuç üretmesi gerekir.",
+          "duplicateNote": "A08'de camın fiziksel yönü değişir; burada nesne sabit, kişilerin bakışları farklıdır. Ayna/fotoğraf sorularıyla genel bakış açısı ailesi ortak. Elemenin ana gerekçesi tam arşiv tekrarı değil düşünme gücünün düşüklüğü.",
+          "needsVisual": false,
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 91
+    }
+  },
+  {
+    "id": "O6-P06",
+    "no": 13,
+    "ad": "Dokunulmayan çay",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "durum",
+    "zorluk": 2,
+    "soru": "Otogarın kapalı bekleme salonu bakımda. Dışarıda yağmur yağıyor; hemen yanındaki küçük kafede ise yalnız sipariş verenler masada oturabiliyor. Bir yolcu otobüsünün henüz gelmediğini öğrenince en ucuz çayı alıyor. Çayın tadını sevmediğini de saklamıyor, ama değiştirilmesini veya parasının geri verilmesini istemiyor. Camın yanındaki yerine oturuyor, çaya dokunmuyor ve otobüsü görür görmez kalkıyor. Çayı içmediği hâlde bu alışveriş neden amacına ulaşmış olabilir? Bu açıklama için gizli bir haber, anlaşma veya hastalık eklemek gerekiyor mu?",
+    "cevap": "Çayla birlikte o kafede müşteri olarak oturabilme imkânını satın almış olabilir. Asıl ihtiyacı yağmurdan korunarak otobüsü görebileceği yerde beklemekse, tadını sevmediği içeceği değiştirmeye uğraşması gerekmiyor. En ucuz sipariş bu ihtiyacı karşılıyor; otobüs görünce de bekleme amacı sona eriyor. Yeni bir sır veya özel hastalık gerekmiyor.\n\nKapalı bekleme salonu, yağmur, sipariş şartı ve otobüse bakan yer aynı amacı destekliyor. Çayı içmek, sipariş vermenin mümkün tek sonucu değil. İçeceğin niteliğiyle memnuniyet arasındaki görünür çelişki, alışverişin sağladığı ikinci imkân ayrılınca çözülüyor.",
+    "tuzak": "Çay alan kişinin memnuniyetinin yalnız çayın içilmesine ve tadına bağlı olduğunu kabul etmek.",
+    "neden": "Kapalı bekleme salonu, yağmur, sipariş şartı ve otobüse bakan yer aynı amacı destekliyor. Çayı içmek, sipariş vermenin mümkün tek sonucu değil. İçeceğin niteliğiyle memnuniyet arasındaki görünür çelişki, alışverişin sağladığı ikinci imkân ayrılınca çözülüyor.",
+    "zayif": "HAM MODEL: Bütün koşullar cevap yönüne çok açık dizilmiş; çoğu yetişkin bunu bilmece saymadan anlayacaktır. Bu nedenle yüksek kalite iddiası yok. Ayrıntıları gizlemek bu basitliği gidermez, yalnız keyfî bir niyet sorusu yaratır. Gerçek kafelerin oturma politikası hakkında genel iddia değil, sorunun açık kuralı kullanılıyor.",
+    "yontem": "Bir alışverişin görünen ürünüyle beraber sağladığı kullanım imkânını ayırmak; bir olayın iki farklı faydasından hangisinin hedef olduğunu ayrıntılardan çıkarmak.",
+    "kaynak": "Bu turda alışverişin fiziksel ürünle sınırlı olmayan ikinci sonucunu içeren model kuruldu; otogar/kafe sahnesi sonra yazıldı. Hazır olay veya yayımlanmış bilmece aranmadı. Aynı gündelik davranışın yaygın olması ve benzer öyküler bulunabilmesi mümkündür; dünyada ilk olduğu iddia edilmiyor.",
+    "arastirma": {
+      "id": "P06",
+      "koken": "Bu çalışma için gündelik kurgu; genel ürün/erişim ayrımı yeni bir fikir değil.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu turda alışverişin fiziksel ürünle sınırlı olmayan ikinci sonucunu içeren model kuruldu; otogar/kafe sahnesi sonra yazıldı. Hazır olay veya yayımlanmış bilmece aranmadı. Aynı gündelik davranışın yaygın olması ve benzer öyküler bulunabilmesi mümkündür; dünyada ilk olduğu iddia edilmiyor.",
+      "mekanizma": "Bir alışverişin görünen ürünüyle beraber sağladığı kullanım imkânını ayırmak; bir olayın iki farklı faydasından hangisinin hedef olduğunu ayrıntılardan çıkarmak.",
+      "alternatifler": [
+        "Sadece otobüsü rahat görmek veya dinlenmek için de sipariş verebilir; bunlar aynı ikinci kullanım imkânının yakın biçimleridir.",
+        "Birini bekliyor veya konuşma bahanesi arıyor olabilir. Fakat yağmur, bekleme salonu ve otobüs görünür görünmez kalkma ayrıntılarını bu açıklamalar için yeni bilgiyle tamamlamak gerekir."
+      ],
+      "sonNot": "Siparişin oturma hakkı sağlaması sıradan gündelik amaç; soruda cevap yönü çok açık. Güçlü bilmece etiketi verilmedi.",
+      "denetimler": [
+        {
+          "id": "P06",
+          "reviewer": "Strateji kolu bağımsız denetçisi",
+          "verdict": "ele",
+          "reasoningValid": true,
+          "score": 1,
+          "summary": "Siparişle alınan şeyin içecek kadar oturma ve yağmurdan korunma imkânı olması geçerli; çayı içmemek amacın boşa çıktığını göstermez. Ancak kafenin sipariş şartı ve bekleme ihtiyacı açıkça verildiği için neredeyse bütün okurlar bunu doğrudan gündelik davranış olarak okuyacaktır.",
+          "objections": [
+            "Yağmur, kapalı bekleme salonunun bakımda olması, cam kenarı ve otobüs görünce kalkma ayrıntıları aynı cevabı tekrar tekrar işaret ediyor.",
+            "Çayı beğenmemesi ve iade istememesi yalnız asıl amacın içmek olmadığını gösteriyor; yeni stratejik karşı hamle veya iki aşamalı plan yok.",
+            "Gizli haber, anlaşma veya hastalık eklenmesi gerekmiyor. Bu iyi bir mantık sınırı olsa da tek başına kaliteli bilmece ölçütünü karşılamıyor."
+          ],
+          "proposedFix": "Tamamlanmış ham deneme olarak arşivleyin, seçkiden çıkarın. Bilinen gündelik amacı gizlemek yerine görünür satın almanın ikinci işlevinin sonraki olayda yeni bir kısıtı çözmesi gerekir; mevcut sahnenin ayrıntılarını saklayarak zorlaştırmayın.",
+          "duplicateNote": "B03'te ödeme yaptırım algısını değiştirir; P06'da sipariş koşulu baştan açık ve davranışın gizli ikinci faydası oturma hakkıdır. P03'ün fiziksel nesneye ikinci işlev yüklemesiyle de aynı somut olay değil. Genel çift fayda ailesi ayrı bir yeni keşif olarak sunulmamalı.",
+          "needsVisual": false,
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir.",
+          "reviewFile": "hikaye_denetim.json"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "hikaye_adaylar.json",
+      "editoryalSira": 92
+    }
+  },
+  {
+    "id": "O6-Q03",
+    "no": 14,
+    "ad": "Prova çantasındaki kart",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "mantik",
+    "zorluk": 4,
+    "soru": "Bir tiyatro ekibi yeni bir sahneyi ancak bütün oyuncular kendilerini rahat hissediyorsa oynayacak. Yönetmen kimin çekindiğini öğrenmek istemiyor; yalnız en az bir kişinin itirazı olup olmadığını bilmek istiyor. İsimli formlar veya ayrı ayrı yanıt kâğıtları toplanmayacak. Eldeki malzeme, içinde köşesi önceden çizgi boyunca kolayca kopacak tek bir kart bulunan opak bir bez çanta. Her oyuncu sırayla yalnız bir odaya girecek, çantaya elini sokup dışarı çıkacak; yönetmen çantayı ancak herkes geçtikten sonra açacak. Oyuncular yönteme dürüstçe uyacak. Kartın üzerinde el yazısı veya kişiye özgü bir iz oluşturmadan istenen tek sonucu nasıl bildirebilirler?",
+    "cevap": "İtirazı olan, kartın önceden koparılabilir köşesini koparıp parçayı da çantada bıraksın; köşe zaten kopmuşsa başka bir şey yapmasın. İtirazı olmayan kartı değiştirmesin. Sonunda köşe yerindeyse kimse itiraz etmemiştir; kopmuşsa en az bir kişi itiraz etmiştir. Kart tek olduğu ve koparma hep aynı çizgide yapıldığı için son hali kimin yaptığına dair kişisel bir imza taşımaz.\n\nAyrı yanıtlar biriktirmek yerine herkes aynı geri alınamayan duruma katkıda bulunur. İlk itiraz kartın durumunu değiştirir; sonraki itirazların ayrıca farklı iz üretmesi gerekmez. İtiraz sahibi bilinmeden itiraz varlığı kaydedilir. Yönetmen ara durumları görmediği için kopmanın hangi oyuncudan sonra gerçekleştiğini belirleyemez.",
+    "tuzak": "Kimliği gizlemek için çok sayıda yanıtı karıştırmak veya herkesin farklı bir işaret bırakması gerektiğini düşünmek.",
+    "neden": "Ayrı yanıtlar biriktirmek yerine herkes aynı geri alınamayan duruma katkıda bulunur. İlk itiraz kartın durumunu değiştirir; sonraki itirazların ayrıca farklı iz üretmesi gerekmez. İtiraz sahibi bilinmeden itiraz varlığı kaydedilir. Yönetmen ara durumları görmediği için kopmanın hangi oyuncudan sonra gerçekleştiğini belirleyemez.",
+    "zayif": "Bu ham modelde çanta ve koparılabilir kart çözümü fazla belirgin kılabilir. Yönetmenin ara kontroller yapmadığı, oyuncuları dinlemediği ve odada gizli gözlem bulunmadığı verilen gizlilik düzeninin parçası olmalı. Yöntem itirazın kimden geldiğini yönetmenden gizler; oyuncuların birbirleri hakkında hiçbir çıkarım yapamayacağı daha güçlü mahremiyet iddiası yok. Sonraki bir oyuncu köşenin önceden koptuğunu hissedebilir. Biri kurala uymaz, kartı değiştirir veya bilerek itiraz üretirse yöntem gerçek tercihleri doğrulamaz.",
+    "yontem": "Birden çok kişinin özel yanıtını, ilk olumlu eylemden sonra değişmesi gerekmeyen tek ortak fiziksel duruma yazmak.",
+    "kaynak": "Bu tur için kurulmuş ham fiziksel iletişim modeli. Kaynak veya yaşanmış olay aranmadı. Tek fiziksel durumun yalnız itiraz varlığını taşıması üzerine düşünülerek yazıldı; anonimlik yöntemi olarak yeni icat iddiası yok.",
+    "arastirma": {
+      "id": "Q03",
+      "koken": "Kendi kısa kurgu denemesi; genel ortak durum/özel tercih fikri yeni değil.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için kurulmuş ham fiziksel iletişim modeli. Kaynak veya yaşanmış olay aranmadı. Tek fiziksel durumun yalnız itiraz varlığını taşıması üzerine düşünülerek yazıldı; anonimlik yöntemi olarak yeni icat iddiası yok.",
+      "mekanizma": "Birden çok kişinin özel yanıtını, ilk olumlu eylemden sonra değişmesi gerekmeyen tek ortak fiziksel duruma yazmak.",
+      "alternatifler": [
+        "Aynı kartta önceden belirlenmiş tek yere herkesin aynı damgayı basması da ortak durum yaratabilir; fakat damga ve mürekkep soruda yok, çözümde eklenmemeli.",
+        "Numarasız ayrı oyları bir torbada karıştırmak olağan anonim yöntemdir; bu sahnede ayrı yanıtlar toplanmaması ve yalnız tek kart olması nedeniyle mevcut malzemeyi kullanmaz.",
+        "İtirazı olanın kartı tümüyle ikiye ayırması da varlık bilgisini taşıyabilir; kişisel kesim izi bırakmamak için önceden belirlenmiş kopma çizgisi daha uygun."
+      ],
+      "sonNot": "Tek kartın itiraz-var biti çalışır; anonimlik için yönetmenin ses/zaman gibi yan kanalları da öğrenmemesi gerekir. Bu sınır verilmemiş ve malzeme cevabı zaten çok yaklaştırıyor. Mantık/mahremiyet açıklığı giderilmeden seçilmedi.",
+      "denetimler": [
+        {
+          "id": "Q03",
+          "reviewer": "Yapı kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": false,
+          "score": 2,
+          "summary": "Tek kartın sağlam/kopuk durumu, dürüst katılım altında 'itiraz yok/en az bir itiraz var' sonucunu doğru biriktirir. Bu bölüm çalışıyor. Mahremiyetin yalnız yönetmene karşı olduğu da korunabilir; oyuncuların önceki itiraz hakkında çıkarım yapmamasını istemiyorum. Ancak yönetmenin kopma anına dair ses veya başka yan gözlem edinmediği soru metninde henüz açık değil. Yalnız çantayı en sonda açması, kimin odadayken yırtılma sesi çıktığını duymasını dışlamaz. Bu yüzden mevcut tam mahremiyet sonucu verilen koşullardan eksiksiz çıkmıyor.",
+          "objections": [
+            "Oda yalnızca oyuncunun tek başına girdiği yer olarak belirtilmiş. Yönetmenin içerideki eylemi görmediği/dinlemediği veya yalnız son kart durumunu öğrendiği açıkça söylenmeli. Örneğin ilk kopma duyulursa ilk itiraz sahibini tanır.",
+            "Yönetmenin oyuncuların tercihleri hakkında önceden özel bilgi taşıdığı durumlarda herhangi bir toplam cevap kişiyi ele verebilir. Amaç süreçten ayrıca kimlik bilgisi çıkmaması olarak sınırlandırılmalı; dış bilgiye rağmen mutlak gizlilik vaat edilmemeli.",
+            "Daha sonraki oyuncu kopmuş köşeyi hissedip kendisinden önce en az bir itiraz olduğunu öğrenebilir. Bu, yalnız yönetmene karşı mahremiyet hedefini bozmaz; herkese karşı tam gizlilik iddiasına genişletilmemeli.",
+            "Önceden koparılabilir tek kart ve el yazısının yasaklanması cevabı güçlü biçimde tarif ediyor. Dar model düzelse bile şaşırtıcılık sınırlı.",
+            "Kişiye özgü izden kasıt yazı veya seçilmiş işaret olmalı; olağan elle tutmanın mikroskobik izlerini de mutlak olarak dışlayan adli bir garanti bu yöntemle kurulmaz."
+          ],
+          "proposedFix": "Soruda 'Yönetmen içerideki eylemleri görmeyecek veya duymayacak; süreç hakkında yalnız en sonda açılan çantadaki kartın durumunu öğrenecek' açıklığını ekle. Gizliliği bu gözlem sınırına ve yönetmenin ayrıca kişilerin tercihlerini bilmediği duruma bağla. Ondan sonra ana fiziksel OR modeli geçerli olur. Malzemenin cevabı fazla açması için yapay gizleme yerine kolay/orta taslak olarak etiketle.",
+          "duplicateNote": "D4-11 ampulle ortak bellek tutuyor ama ziyaretçi sayımı ve tamamlanma stratejisi vardı; burada tek geçişte itiraz varlığı biriktiriliyor. S01 anonim bağışta gizli çiftler ve tek/çift açıklamalar vardı; burada yalnız ortak tek durum var. Aynı somut plan değil; anonim toplulaştırma üst ailesi ortak.",
+          "needsVisual": false,
+          "reviewFile": "strateji_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "strateji_adaylar.json",
+      "editoryalSira": 93
+    }
+  },
+  {
+    "id": "O6-Q04",
+    "no": 15,
+    "ad": "İki dükkânın değiş tokuşu",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "mantik",
+    "zorluk": 2,
+    "soru": "Yan yana iki şapkacı, farklı yükseklikteki geniş teşhir tezgâhlarını birbirleriyle değiştirmek istiyor. Tezgâhlar boşaltılmadan taşınamıyor; iki dükkân da bütün şapkalarını ezilmeden ve yere koymadan tutmak zorunda. Taşımaya yardım edecek kişiler var, ama başka bir tezgâh veya sehpa ödünç alamıyorlar. Bir dükkânda son sevkiyattan kalmış geniş bir ahşap sandık duruyor; düz kapağı kapatıldığında o dükkânın şapkalarının hepsi üzerine yan yana sığabiliyor. Sandığı parçalamadan ve iki dükkânın şapkalarını birbirine karıştırmadan tezgâh değişimini nasıl yapabilirler?",
+    "cevap": "Sandığı ilk dükkânda geçici tezgâh olarak kullanırlar: ilk dükkânın şapkaları kapağa alınır ve boş tezgâh ikinci dükkâna taşınır. İkinci dükkân kendi şapkalarını gelen tezgâha aktarınca onun eski tezgâhı boşalır. Bu tezgâh ilk dükkâna götürülür; sandıktaki şapkalar üzerine alınır. Sandık yeniden boşalır; hiçbir şapka yere konmamış ve dükkânlar arası taşınmamıştır.\n\nİki tezgâhı doğrudan takas etmek için önce birinin boşalması gerekir. Sandığın taşıma kabı olmasının yanında düz bir geçici yüzey sunması ilk boşluğu yaratır. Ondan sonra tezgâhların yer değiştirmesi sırayla sürdürülebilir; şapkalar kendi dükkânlarında kaldığı için karışmaz.",
+    "tuzak": "Tezgâhın yerine yalnız başka bir tezgâh konabileceğini; ambalajın yalnız içine eşya konularak kullanılabileceğini sanmak.",
+    "neden": "İki tezgâhı doğrudan takas etmek için önce birinin boşalması gerekir. Sandığın taşıma kabı olmasının yanında düz bir geçici yüzey sunması ilk boşluğu yaratır. Ondan sonra tezgâhların yer değiştirmesi sırayla sürdürülebilir; şapkalar kendi dükkânlarında kaldığı için karışmaz.",
+    "zayif": "Bu ham model çok kolay olabilir: düz kapak ve bütün şapkaların sığması aynı cümlede verilince sandığı tezgâh yapmak doğrudan akla geliyor. Bu bilgiyi kaldırmak ise çözümde gizli bir uygunluk şartı ekler. Dükkânlardan birinde sandığa yer olması ve ikinci dükkânın gelen boş tezgâhın yanında eski tezgâhı kısa süre tutabilmesi olağan mekân varsayımları; soru darsa açıklaştırılmalı. Özgün olay olarak yazılması tek başına güçlü bilmece yapmaz.",
+    "yontem": "Sırf taşıma ambalajı sayılan bir nesneyi geçici çalışma yüzeyi yaparak, iki dolu kaynağın değiş tokuşunu başlatmak.",
+    "kaynak": "Bu tur için iki dolu teşhir yüzeyinin değişimini kendi küçük olay modeli olarak kurma denemesi. Hazır bir hikâye alınmadı; geçici tampon ve bir nesnenin ikinci işlevi genel düşünme araçlarıdır.",
+    "arastirma": {
+      "id": "Q04",
+      "koken": "Kendi sahnesi ve malzeme düzeni; geçici yüzeyle değiş tokuş başlatmanın yeni olduğu iddia edilmiyor.",
+      "kaynaklar": [],
+      "kaynakNotu": "Bu tur için iki dolu teşhir yüzeyinin değişimini kendi küçük olay modeli olarak kurma denemesi. Hazır bir hikâye alınmadı; geçici tampon ve bir nesnenin ikinci işlevi genel düşünme araçlarıdır.",
+      "mekanizma": "Sırf taşıma ambalajı sayılan bir nesneyi geçici çalışma yüzeyi yaparak, iki dolu kaynağın değiş tokuşunu başlatmak.",
+      "alternatifler": [
+        "Şapkaları başka raflara veya insanların ellerine almak, yeterli kapasite varsa başka çözümler üretir. Soruda bunların imkânsız olduğu söylenmedi; tek çözüm iddiası kurulmadı.",
+        "Sandığın kapağını ayırıp ayaklarla geçici masa yapmak ek ayak ve sökme işi gerektirir; kapalı sandığın kendi yüzeyi bunlara ihtiyaç bırakmaz.",
+        "İlk dükkânın şapkalarını ikinci dükkâna gönderip orada tutmak karışmayı önleyecek ek düzen isteyebilir; referans yöntem şapkaları hiç dükkân dışına çıkarmıyor."
+      ],
+      "sonNot": "Öteki dükkânın şapkalarının gelen tezgâha sığacağı verilmemiş; referans plan kapasite ek kabulü istiyor. Bu tamamlansa bile geçici sandık yüzeyi çok kolay kalıyor.",
+      "denetimler": [
+        {
+          "id": "Q04",
+          "reviewer": "Yapı kolu bağımsız denetçisi",
+          "verdict": "ele",
+          "reasoningValid": false,
+          "score": 2,
+          "summary": "Sandık kapağını geçici yüzey yaparak ilk tezgâhı boşaltma fikri doğal; yeterli kapasite ve geçici yer varsa verilen hareket sırası çalışır. Fakat cevap ikinci dükkânın bütün şapkalarının birinci dükkândan gelen tezgâha sığacağını kullanıyor. Soru yalnız her iki tezgâhın geniş olduğunu ve sandığın ilk dükkânın şapkalarına yettiğini söylüyor; bu ek kapasite ilişkisi verilmiş değil. Bu boşluk kapansa da sandığın düz kapağı ile bütün şapkaların sığması çözümü hemen tarif ettiği için ham taslak ana seçkiyi taşımıyor.",
+          "objections": [
+            "Birinci dükkânda az şapka ve görece küçük, ikinci dükkânda daha çok şapka ve daha büyük tezgâh olabilir. İlk tezgâh gelince ikinci dükkânın bütün şapkalarını ona aktarma adımı mümkün olmayabilir; referans plan bütün izinli boyutlarda doğrulanmış değil.",
+            "İkinci dükkânda eski ve gelen tezgâhı kısa süre birlikte tutacak geçici yer de verilmemiş. Dar mekânda işlem sırası yeniden tasarlanmak zorunda kalabilir.",
+            "Yardımcılar şapkaları ellerinde veya başlarında geçici tutabiliyorsa başka yollar açık. Açık çözüm sorusunda bu kusur değil, fakat sandığın zorunlu kurtarıcı nesne olduğu iddiasını zayıflatır.",
+            "Gerekli sandık uygunluğunu açık vermek cevabı neredeyse doğrudan söylüyor; kaldırmak ise aynı uygunluğu cevapta uydurmak olur. Bu çekirdeğin zorluk tavanı düşük."
+          ],
+          "proposedFix": "Elenen ham deneme olarak sakla. İşlem planı yeniden kullanılacaksa 'tezgâhların üst yüzeyleri aynı boyda ve her bir dükkânın şapkalarının tamamına yetiyor; geçici olarak ikisi de ikinci dükkânda durabiliyor' koşullarını ekle. Böylece kapasite açığı kapanır; fakat kolaylık sorunu ayrıca kalır.",
+          "duplicateNote": "C04 ve 065'te geçerli başlangıç nesnesiyle ardışık değiştirme zinciri vardı; burada herhangi bir taklit veya gizli kimlik değişimi yok, üçüncü geçici yüzeyle iki dolu eşya takası var. P01 işin geçici ve kalıcı aşamalarını ayırıyordu. Genel tampon/kaynak döngüsü ailesi bilinen bir aile; mevcut sahne yalnız bu planı çok açık bir sandık özelliğiyle gerçekleştirdiği için zayıf.",
+          "needsVisual": false,
+          "reviewFile": "strateji_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "strateji_adaylar.json",
+      "editoryalSira": 94
+    }
+  },
+  {
+    "id": "O6-T02",
+    "no": 16,
+    "ad": "Boş kutunun iki işi",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "hikaye",
+    "zorluk": 4,
+    "soru": "Bir müzede ahşap eşya süsleme atölyesi yapılıyor. Katılımcılar süsleyecekleri kendi eşyalarını getiriyor; boyalar ve fırçalar salonda veriliyor. Girişte getirilen eşya kontrol edilip üzerine bir katılımcı etiketi yapıştırılıyor. Çıkışta yalnız etiketin aynı eşyanın üzerinde olup olmadığına bakılıyor. Bir adam içi boş, küçük kapaklı bir kutu getiriyor ve bütün atölye boyunca kutunun dışını boyuyor. Çıkmadan önce sergilenen küçük bir figürü alıyor; figür kutuya rahatça sığıyor. Adam figürü yanında götürdüğünde kutusunda gizli bölme yok ve etiket de gerçek. Girişte boş olduğu görülmüş bu kutu neden adamın planı için özellikle kullanışlı olabilir?",
+    "cevap": "Kutu girişte süslenecek eserin kendisidir; bu yüzden boş olması şüpheli değil, normaldir. Çıkışta ise aynı eşya, içine sonradan konan figürün taşıyıcısı olur. Etiket kutunun girişte kontrol edildiğini gösterir; kutunun içinin çıkışa kadar boş kaldığını göstermez. Adam bir kontrol nesnesini, daha sonra kontrol edilmeyen bir taşıma kabına dönüştürmüştür.\n\nAtölyenin getirilmesi istenen şey ile çıkışta taşınan şey aynı kutu olabilir; fakat aynı kutunun işlevi ve içeriği sabit değildir. Birinci ayrıntı boş kabın neden meşru biçimde içeri alındığını; ikinci ayrıntı gerçek etiketin nasıl yanlış bir güvenceye dönüştüğünü açıklar. Planın amacı kutunun kendisini çalmak değildir.",
+    "tuzak": "Girişte boş kontrol edilmiş bir kabı çıkışta da boş sanmak; kutuyu yalnız getirilen eşya olarak düşünmek.",
+    "neden": "Atölyenin getirilmesi istenen şey ile çıkışta taşınan şey aynı kutu olabilir; fakat aynı kutunun işlevi ve içeriği sabit değildir. Birinci ayrıntı boş kabın neden meşru biçimde içeri alındığını; ikinci ayrıntı gerçek etiketin nasıl yanlış bir güvenceye dönüştüğünü açıklar. Planın amacı kutunun kendisini çalmak değildir.",
+    "zayif": "Soru kontrol kuralını ve kutuya sığan figürü açık verdiği için çözüm kolaylaşmış olabilir. Gerçek müze güvenliğini temsil etmeyen, dar bir kurgu. Ham taslakta asıl değerlendirilecek şey, iki rolün birleşiminin şaşırtıcı bulunup bulunmadığı.",
+    "yontem": "Aynı nesnenin önce işlem yapılacak ürün, sonra taşıma kabı olması; nesneye ait eski kontrol bilgisini yeni içeriğe yaymak.",
+    "kaynak": "Kaynak aranmadan bu tur için yazılmış ham kurgu. Önce 'işlem gören nesne → başka nesnenin taşıyıcısı' durum geçişi kuruldu. Hazır bir müze olayı veya bilmece uyarlanmadı; dünya çapında ilk olma garantisi yok.",
+    "arastirma": {
+      "id": "T02",
+      "koken": "Bu çalışma için olay modeli ve sahne; kontrol edilen kabın içeriğinin değişebilmesi genel bir mantık ailesidir.",
+      "kaynaklar": [],
+      "kaynakNotu": "Kaynak aranmadan bu tur için yazılmış ham kurgu. Önce 'işlem gören nesne → başka nesnenin taşıyıcısı' durum geçişi kuruldu. Hazır bir müze olayı veya bilmece uyarlanmadı; dünya çapında ilk olma garantisi yok.",
+      "mekanizma": "Aynı nesnenin önce işlem yapılacak ürün, sonra taşıma kabı olması; nesneye ait eski kontrol bilgisini yeni içeriğe yaymak.",
+      "alternatifler": [
+        "Figürü başka bir cebe saklamak fiziksel olarak mümkün olabilir; fakat boş kutuyu niçin özellikle seçtiğini açıklamaz.",
+        "Adam kutuyu başkasına ait değerli bir eşyanın kopyası yapmak için getirmiş olabilir; bu soru o yönde bir veri taşımıyor."
+      ],
+      "sonNot": "Girişte boş bakılan kutuya sonra eşya konması bu biçimde yeterli gizem üretmiyor. İşlev/scope farkı doğru olsa da kutu ve içine sığan figür cevabı doğrudan veriyor.",
+      "denetimler": [
+        {
+          "id": "T02",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "geliştir",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Gerçek etiket kutu kimliğini doğrular; çıkıştaki içeriğini doğrulamaz. Çıkış denetimi yalnız eşya/etiket eşleşmesine bakıyorsa, aynı boş kutunun sonradan figürü taşıması mümkün. Fakat soru figürün alındığını, kutuya sığdığını ve yalnız etikete bakıldığını zaten açıkça söyleyerek cevabı neredeyse tamamlıyor. Doğru bir kapsam hatası örneği, güçlü yeni gizem değil.",
+          "objections": [
+            "Kutunun sanat nesnesi ve taşıma kabı olarak iki rolü anlaşılır; ancak kutu sözcüğü doğal olarak zaten kap olmayı çağrıştırıyor. Çok beklenmedik işlev dönüşümü yok.",
+            "Gerçek etiketin eski giriş kontrolünü yeni içeriğe yaymakta kullanılması, önceki onay/kontrol kapsamı adaylarının yayın hissine yakın. Belge sahteciliği yapılmaması tek başına yeni bir düşünme katmanı sağlamıyor.",
+            "İçeriği çıkışta yeniden kontrol eden gerçek güvenlik uygulaması varsayılmamalı; soru yalnız etikete bakma kuralını açık koyduğu için referans plan koşullarla uyumlu.",
+            "Soru kutunun içeriğinin değiştirilmediğini söylemediği için boş girmenin boş çıkmayı zorunlu kılmadığı hemen görülebilir."
+          ],
+          "proposedFix": "Ham kaydı koru; henüz ana seçkiye alma. Daha zor görünsün diye figürün alındığını saklamak tek başına iyileştirme değil. Eğer geliştirilecekse kutunun seçilmesinin yalnız sıradan bir cepten farklı, başka bir doğal avantajı da olmalı; bu avantaj baştan desteklenmeli. Mevcut haliyle kolay kontrol-kapsamı yedeği.",
+          "duplicateNote": "C01 eski onayın değişen sürümde kullanılmasıyla aynı geniş güvence-kapsamı ailesi. Somut taşıyıcı burada kap ve içerik; birebir plan değil. Buna rağmen önceki çok sayıdaki eski kontrol/güncel durum örneğine yeni büyük mekanizma diye eklenmemeli.",
+          "needsVisual": false,
+          "validationNote": "Başlangıçta boş ve gerçek etiketli K kutusu → aynı kutuya F figürünü koy → çıkışta yalnız aynı K etiketi denetle. İzin verilen geçişte ne kutu ne etiket değiştirilmek zorunda; koşullara uyan bir karşı senaryo kuruldu. Denetim çözüm açık yapılmıştır.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 95
+    }
+  },
+  {
+    "id": "O6-T04",
+    "no": 17,
+    "ad": "Korumasını istediği sandık",
+    "seri": "ozgun-6-aralik",
+    "secki": "elenen",
+    "tur": "hikaye",
+    "zorluk": 6,
+    "soru": "Bir koleksiyoncunun depoda dışarıdan birbirinin aynı görünen iki ağır sandığı var. Birinde eşsiz bir eser, diğerinde değersiz ambalajlar bulunuyor; hangisinin dolu olduğunu yalnız koleksiyoncu biliyor. Sandıklar kilitli, dışarıda bekleyen bir adam içlerini göremiyor. Adam iki sandığı da taşıyabilecek bir araç bulabilecekken, kapıya yalnız tek sandıklık küçük bir taşıma arabası getiriyor. Ardından koleksiyoncuya depoya az sonra tavandan su ineceğini söylüyor; gerçekte böyle bir tehlike yok. Kendisi sandıklara dokunmadan koleksiyoncunun neyi arabaya koyacağını izliyor. Neden iki sandığa da yetecek bir araç yerine yalnız bir sandıklık yer hazırlamış olabilir?",
+    "cevap": "Koleksiyoncunun önce hangisini kurtaracağını görmek istiyor olabilir. Yalnız bir sandıklık hazır yer bırakıp aciliyet yaratarak, adamın bilgisini doğrudan sormadan kendi koruma seçimine yansıtmayı umar. İki sandığı birden götürebilseydi koleksiyoncu ikisini de kurtarabilir, hangi sandığın değerli olduğunu belli etmeyebilirdi.\n\nKüçük arabanın kapasitesi bir eksiklik değil, iki sandık arasındaki önceliği görünür kılmaya yarayan kısıttır. Sahte tehlike ise koleksiyoncuya değerli olanı önce koruma gerekçesi verir. Plan koleksiyoncunun doğal karşı hamlesini bilgi kaynağı yapar; başarının garantisi değildir.",
+    "tuzak": "Daha çok taşıma kapasitesinin her durumda daha yararlı olduğunu düşünmek; alarmın amacını mala zarar vermek veya kaçışı kolaylaştırmak sanmak.",
+    "neden": "Küçük arabanın kapasitesi bir eksiklik değil, iki sandık arasındaki önceliği görünür kılmaya yarayan kısıttır. Sahte tehlike ise koleksiyoncuya değerli olanı önce koruma gerekçesi verir. Plan koleksiyoncunun doğal karşı hamlesini bilgi kaynağı yapar; başarının garantisi değildir.",
+    "zayif": "Koleksiyoncu yalana inanmayabilir, arabadaki seçimi özellikle yanıltabilir veya başka bir yardım çağırabilir. Bu nedenle soru kesin strateji değil mümkün amaç soruyor. Sandıkların ağırlıkla ayırt edilemediği ve koleksiyoncunun kısa sürede birini seçmesi gibi noktalar ham taslakta ayrıca sınanmalı.",
+    "yontem": "Karşı tarafın koruyucu davranışını seçim yapmaya zorlayan dar bir olanakla birleştirip gizli önceliğini öğrenmeye çalışmak.",
+    "kaynak": "Üretici kaynak kullanmadan bu modeli kurduğunu belirtti. Sonraki karşılaştırmada A. Conan Doyle, A Scandal in Bohemia (1891) birincil metni okundu: sahte yangınla kişinin değerli fotoğrafı korumaya yönelmesi, gizli yeri gözlemlemeyi sağlar. Tek sandıklık araç farklı bir kısıt eklese de aynı koruma tepkisini kullanıyor. Bu yüzden kendi kurguların önerilenlerine alınmadı; bağımsız yeniden buluş, dünya çapında yeni fikir demek değildir.",
+    "arastirma": {
+      "id": "T04",
+      "koken": "Bağımsız türetilen taslak; karşılaştırmada eski edebî planla belirgin benzerlik bulundu.",
+      "kaynaklar": [
+        "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_7/A_Scandal_in_Bohemia"
+      ],
+      "kaynakNotu": "Üretici kaynak kullanmadan bu modeli kurduğunu belirtti. Sonraki karşılaştırmada A. Conan Doyle, A Scandal in Bohemia (1891) birincil metni okundu: sahte yangınla kişinin değerli fotoğrafı korumaya yönelmesi, gizli yeri gözlemlemeyi sağlar. Tek sandıklık araç farklı bir kısıt eklese de aynı koruma tepkisini kullanıyor. Bu yüzden kendi kurguların önerilenlerine alınmadı; bağımsız yeniden buluş, dünya çapında yeni fikir demek değildir.",
+      "mekanizma": "Karşı tarafın koruyucu davranışını seçim yapmaya zorlayan dar bir olanakla birleştirip gizli önceliğini öğrenmeye çalışmak.",
+      "alternatifler": [
+        "Adam yalnız bir sandığı çalmayı planladığı için küçük araç getirmiş olabilir; bu tek başına sahte aciliyetle sahibinin seçimini izlemesini açıklamaz.",
+        "Koleksiyoncu değerliyi önce değil en son çıkarmayı tercih edebilir. Bu, planı garanti olmaktan çıkarır; adamın neyi umduğunu açıklama olarak bırakır.",
+        "Adam, boş sandığın ambalajlarının suyla bozulmasını istemiş olabilir; sorudaki koleksiyoncunun davranışını izleme ayrıntısı bu amacı zayıf destekler."
+      ],
+      "sonNot": "Sahte tehlike yaratıp kişinin değer verdiğini korumasını izleme çekirdeği Holmes öyküsüyle fazla yakın. Bu turda uyarlama gibi hissedilecek sonucu öneriye taşımadım.",
+      "denetimler": [
+        {
+          "id": "T04",
+          "reviewer": "Hikâye kolu bağımsız denetçisi",
+          "verdict": "ele",
+          "reasoningValid": true,
+          "score": 2,
+          "summary": "Sahte tehlike altında sahibin ilk koruyacağı şeyi izlemek, verilen amaç için mümkün bir bilgi toplama planı. Ancak bu çekirdek A Scandal in Bohemia içindeki sahte yangınla Irene Adler’in değerli fotoğrafının yerini ele vermesini sağlama planına çok yakın. Tek sandıklık araba yeni bir kısıt ekliyor; kullanıcının aynı planın adlarını değiştirmeme ölçütü bakımından önerilen yeni kurguya alınmamalı.",
+          "objections": [
+            "Bu benzerlik üreticinin mutlaka kopyaladığı anlamına gelmez. Bağımsız bir modelle aynı eski çekirdeğe ulaşılmış olabilir; dürüst değerlendirme sonradan bulunan benzerliği kaydetmektir.",
+            "Küçük araba koleksiyoncuyu değerliyi seçmeye zorlamaz. Tehlikeye inanmayabilir, iki kez gidip gelebilir, önce ambalajı çıkarabilir veya yanıltıcı seçim yapabilir. Cevabın olabilir ve umar dili doğru; mechanism içindeki zorlayan ifadesi gereğinden güçlü.",
+            "Araba büyük olsa bile bir sandık önce yüklenebilir; küçük kapasite bilgi edinmeye yardımcı bir seçme baskısı yaratır ama tek bilgi alma yolu değildir.",
+            "Değerli eserin hangi sandıkta olduğu ile hangi sandığın dolu olduğu aynı şey değil: diğerinde de ambalaj var. Soru başındaki dolu ifadesi amaçlanan ayrımı bulanıklaştırıyor."
+          ],
+          "proposedFix": "Yeni önerilenler dışında tut; bağımsız yeniden bulunmuş tanıdık plan kaydı olarak sakla. SourceNote veya editoryal kararda, üretimden sonra A Scandal in Bohemia benzerliğinin bulunduğunu belirt; üreticiyi kaynak uyarlamasını gizlemekle suçlama. Sırf tehlike türünü ve sandığı değiştirmek yeterli gelişme değil. Yeni bir revizyon için sahibin karşı hamlesi veya arabanın kapasitesi bu eski çekirdeği aşan zorunlu bir adım üretmeli.",
+          "duplicateNote": "Birincil 1891 metnin sahte yangın ve değerli fotoğrafı koruma bölümü açılarak okundu. Güçlü çekirdek ortak: sahte tehlike → sahibin kendiliğinden değerliyi korumaya yönelmesi → saklı bilgi ortaya çıkar. Yeni arabanın tek-kutu sınırı bu turda ayrımı yeterli kılmıyor.",
+          "needsVisual": false,
+          "sourceUrls": [
+            "https://en.wikisource.org/wiki/The_Strand_Magazine/Volume_2/Issue_7/A_Scandal_in_Bohemia"
+          ],
+          "validationNote": "Mümkün amaç olarak geçerli; garantili sandık teşhisi diye geçerli değil. Ham metin mümkün amaç sorduğundan reasoningValid true. Benzerlik kaynağı yalnız sonradan denetimde kullanıldı; ham üretimin kaynağı olduğu iddia edilmedi.",
+          "reviewFile": "yapi_denetim.json",
+          "reviewType": "İlk taslak incelemesi · Çözümü açık bağımsız ajan incelemesi; gerçek izleyici deneyi değildir"
+        }
+      ],
+      "ilkSoru": null,
+      "ilkCevap": null,
+      "revizyon": false,
+      "gorselGerekiyor": false,
+      "kaynakDosyasi": "yapi_adaylar.json",
+      "editoryalSira": 96
+    }
+  }
+]

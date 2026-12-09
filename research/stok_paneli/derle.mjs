@@ -75,6 +75,16 @@ for (const blok of md.split(/\n## /).slice(1)) {
   bekleyen.push({ id: m[1], no: +m[1], ad: m[2], soru: q.replace(/^> ?/gm, '').trim(), cevap: c.replace(/^> ?/gm, '').trim(), gosterme: g });
 }
 
+// Ayrıntılı araştırma dosyaları ayrı tutulur; yeniden derleme bunları kaybetmez.
+const ekDosya = R('research/stok_paneli/ek_bilmeceler.json');
+if (fs.existsSync(ekDosya)) {
+  const ekler = JSON.parse(fs.readFileSync(ekDosya, 'utf8'));
+  const mevcut = new Set(bekleyen.map(x => x.id));
+  for (const x of ekler) {
+    if (mevcut.has(x.id) || eps.some(e => parseInt(e.id) === x.no)) continue;
+    bekleyen.push(x); mevcut.add(x.id);
+  }
+}
 const data = { olusturma: trTarih(new Date().toISOString()), yayinlanan, siradaki, bekleyen };
 const html = fs.readFileSync(R('research/stok_paneli/sablon.html'), 'utf8').replace('/*VERI*/null', JSON.stringify(data));
 fs.writeFileSync(R('research/stok_paneli/index.html'), html);

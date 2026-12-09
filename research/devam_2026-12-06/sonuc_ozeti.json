@@ -1,0 +1,40 @@
+{
+  "tarih": "2026-12-06",
+  "yeniAday": 25,
+  "bagimsizDenetlenen": 25,
+  "revizeEdilen": 6,
+  "secim": {
+    "onerilen": 6,
+    "gelistir": 11,
+    "elenen": 8
+  },
+  "oncekiKayit": 112,
+  "panelToplam": 137,
+  "onerilenler": [
+    {
+      "id": "D6-B06",
+      "ad": "Rakibin kalesini koruyan takım"
+    },
+    {
+      "id": "D6-A01",
+      "ad": "Avludaki değişmeyen yer"
+    },
+    {
+      "id": "D6-A02",
+      "ad": "Geciken doğru haber"
+    },
+    {
+      "id": "D6-B01",
+      "ad": "Ödülün iki koşulu"
+    },
+    {
+      "id": "D6-B07",
+      "ad": "Aynı odanın iki anahtarı"
+    },
+    {
+      "id": "D6-A04",
+      "ad": "Eski fotoğrafın müşterisi"
+    }
+  ],
+  "not": "Aday sayısı özgün fikir veya yayıma hazır bilmece sayısı değildir. Kullanıcı kararları bu editöryel sınıflandırmadan ayrıdır."
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S01",
+    "title": "Gösteriden sonra kalan parça",
+    "question": "Bir okul, sahneye sabitlenmiş üç ışıklı dekoru teslim alacak. Her dekor, dışarıdan takılıp çıkarılan kendi güç kutusuyla çalışıyor; okul üçünün de güç kutusunun gerçekten çalıştığını görmek istiyor. Satıcı kutuları istediği sırayla dekorlara takıp gösteri yapabiliyor. Dekorlar ayrı odalarda olduğu için hepsini aynı anda izlemek mümkün değil; satıcının dekorlar arasında parça taşımasına da engel olunmuyor. Müdür gösteri sırasında kullanılan güç kutusunu kendisi çıkarıp incelemek ve küçük teslim çantasında tutmak hakkına sahip. Ek bir ölçüm aracı olmadan, satıcının tek sağlam kutuyu odalar arasında dolaştırıp üç ayrı kutu çalışmış gibi göstermesini nasıl engeller? Sonunda gerçekten kullanılan üç kutuyu da teslim almak istiyor.",
+    "answer": "İlk dekor çalıştıktan sonra müdür, o anda bağlı olan güç kutusunu kendisi çıkarıp teslim çantasına koyar; satıcıya geri vermez. İkinci odada çalışmayı sağlayan kutuyu da aynı biçimde alır. Son dekor için de gösteri ve çıkarma yapılır. Satıcı tek sağlam kutuyu yeniden kullanamaz; önceki gösteride çalışan kutu artık müdürün elindedir. Sonunda teslim alınanlar gösteride sırayla gerçekten kullanılan üç ayrı kutu olur. Yalnız kutulara bakıp üçünün çalışmasını sırayla seyretmek, aynı çalışan parçanın üç kez kullanılmış olmasını dışlamaz.",
+    "reasoning": "Gösteri sonucunu bir not veya etiketle kaydetmek yerine, o sonucu üreten parçanın kendisi sonraki gösteriden önce satıcının kullanımından çıkarılır. Böylece ilk kontrol ikinci gösterinin koşullarını değiştirir. Üç ayrı gösterinin gerçekten üç ayrı çalışan parçaya ait olması, satıcının iyi niyeti veya kutuların dış görünüşüyle değil, kullanılan parçanın müdürün elinde kalmasıyla sağlanır.",
+    "mechanism": "Bir doğrulama aşamasında kullanılan fiziksel kaynağı sonraki aşamadan önce elde tutarak, aynı başarılı örneğin tekrar tekrar gösterilmesini engellemek.",
+    "misdirection": "Ayrı odalarda yapılan üç doğru gösterinin kendiliğinden üç ayrı çalışan parçayı doğruladığını sanmak; testten sonra yalnız sonucu kaydedip kaynağı tekrar serbest bırakmak.",
+    "strongestObjection": "İlk tam ham model. Müdürün çalışan parçayı bizzat çıkarıp elinde tutma yetkisi verilince çözüm kolaylaşabilir; çıkarılmazsa cevapta yeni yetki uydurulur. Gösteri yalnız o andaki çalışmayı doğrular; uzun süreli dayanıklılık veya güvenlik garantisi değildir. Kutuyu çıkarıp inceleme hakkının çantada tutmayı da kapsadığı soruda açık. Satıcı müdürün elindeki kutuya erişebilir veya takılı parçayı görülmeden değiştirebilirse plan işlemez. Büyük aha veya yüksek kalite iddiası yok; sıradan teslim kontrolü gibi hissedilebilir.",
+    "alternativeAnswers": [
+      "Her çalışmış kutuyu satıcının erişemeyeceği başka bir yerde tutmak da aynı planı uygular; önemli olan çantanın kendisi değil önceki çalışan parçanın yeniden kullanılmaması.",
+      "Bütün dekorları aynı anda çalıştırmak başka bir denetim olabilir; soru hepsini aynı anda izleme imkânını vermiyor. Ayrıca tek kişi sonradan gördüğü açık dekorun hâlâ aynı güç kutusuyla çalıştığını kontrol etmek zorunda kalır.",
+      "Sırf kutulara sıra numarası yapıştırmak yeterli olmayabilir: satıcı etiketi taşıyabiliyorsa numara, gösteriyi üreten parçayı sabitlemez. Böyle bir etiket aracı zaten soruda verilmedi."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce 'ayrı başarılı gösteriler aynı örneği yeniden kullanıyor olabilir; ilk aşamada o örneği elde tutmak sonraki aşamanın imkânını değiştirir' modeli kuruldu. Sonra sabit sahne dekorları ve çıkarılabilir güç kutuları yazıldı. Hazır bir olay veya kaynak teoremi uyarlanmadı; genel elde tutma/yeniden kullanımı engelleme düşüncesinin yeni olduğu iddia edilmiyor.",
+    "originality": "Bu çalışma için kendi olay ve işlem planı; dünya çapında ilk olma garantisi yok.",
+    "difficulty": 3,
+    "quality": 2,
+    "selfVerdict": "İLK TAM HAM MODEL: Mantık ve anlatım ayrı denetlenecek. Q01/Q02'den farklı olarak önceki aşamanın fiziksel imkânını değiştiriyor; yine de çözümün çok sıradan kalmış olması mümkün.",
+    "estimatedReadSeconds": 54,
+    "benzerlerindenFarki": "C01'de ayrı onaylar farklı sürümlere taşınır; burada imza veya belge sürümü yok, tek başarılı fiziksel örneğin farklı kontrollerde yeniden kullanılması engellenir. C04/065'te bir başlangıç nesnesi veya bilgi devir zincirini sürdürür; bu plan tam tersine önceki örneği dolaşımdan çıkarır. Q01/Q02 yalnız cevaplar arası tutarlılığı sınarken burada testin kendisi sonraki testi değiştiren bir eylemdir.",
+    "archiveOverlap": "Önceki154 kayıt yeniden taranmadı; bu ham üretimde kendi model kurmaya odaklanıldı. Aynı somut güç kutusunu her gösteriden sonra elde tutma planı bağımsız tekrar denetimine açık."
+  },
+  {
+    "id": "S02",
+    "title": "Tek basışlık mühür",
+    "question": "Bir tasarımcı altı ayrı kâğıttaki çizimleri matbaaya gönderecek. Taşıyıcı yolda herhangi bir sayfayı, aynı boydaki onaysız bir sürümle değiştirebilir. Tasarımcının mavi mührünü taklit edemiyor; sayfalardan mühürlü bir parçayı kesip başka yere taşıması da mümkün değil. Tasarımcı mührü yalnız bir kez basabilecek, fakat kâğıtları basmadan önce masada istediği gibi düzenleyebilir. Zarf, ip, zımba veya başka bir bağlama malzemesi yok. Matbaa, her sayfanın ön yüzünü ve mühür izini kontrol edebiliyor. Tek basışla yapılacak nasıl bir düzen, sonradan değiştirilen herhangi bir sayfayı izsiz bırakmaz?",
+    "answer": "Kâğıtları tam üst üste kapatmak yerine basamak gibi kaydırarak her birinin ön yüzünden dar bir şerit görünür bırakır. Bu şeritleri mührün kesintisiz kenar izinin hepsini kesebileceği biçimde bir araya getirip mührü bir kez basar. Sonra sayfalar ayrılır; her birinin önünde aynı basıştan kalmış bir iz parçası vardır. Yeni onaysız sayfa mühürsüz olacağından, kendi yerine konduğunda bu sayfanın izi eksik çıkar. Sayfaları yeniden basamak düzeninde birleştirmek de parçaların aynı mühre ait olduğunu gösterir.",
+    "reasoning": "Bir mühür basışını bir tek sayfaya ayrılmış işlem sanmak gerekmiyor. Sayfalar aynı anda mühür yüzeyine açık olursa tek hareket birden çok kâğıda fiziksel iz bırakabilir. İlk aşamada kâğıtların geçici konumu değiştirilir; ikinci aşamada bunun bıraktığı ayrı izler, sayfalar tekrar ayrıldıktan sonra da taşınır. Yalnız en üst sayfayı veya bütün kâğıtların arka yüzünü mühürlemek, aradaki ön yüzleri aynı biçimde bağlamaz.",
+    "mechanism": "Belgenin son taşıma düzenini geçici olarak değiştirip tek doğrulama eyleminin birden çok ayrı yüzeye temas etmesini sağlamak; sonra parçalanmış ama doğrulanabilir izi korumak.",
+    "misdirection": "Bir basışın yalnız bir yaprağı işaretleyebileceğini veya kâğıtların mühürlenirken de sonradan taşınacağı gibi tam üst üste durması gerektiğini varsaymak.",
+    "strongestObjection": "İkinci tam ham model. Mührün dış kenarının kesintisiz bir iz bırakması ve altı dar şeridin o basışın içine sığması fiziksel olarak gerekli; soruda mührün biçimi açık verilmediği için bu bir düzeltme ihtiyacı olabilir. Her iz parçasının tek başına sahteye karşı güçlü güvenlik sağladığı iddia edilmiyor; soru mührün taklit edilmesini ve iz parçası naklini zaten dışlıyor. Aynı onaylı kâğıt üzerinde çizimi silip değiştirme tehdidi de bu modelin kapsamı dışında. Bu kısıtlar bir güvenlik kural kitabı gibi hissedilebilir. Kâğıt kaydırma gündelik bir mühürleme tekniği de olabilir; dünya çapında yenilik iddiası yok.",
+    "alternativeAnswers": [
+      "Mühür tek parça büyük ve dolu bir şekil bırakıyorsa sayfaların görünen şeritlerini o şeklin altına dağıtmak da aynı fikirdir; kesintisiz dış çerçeve özel olarak tek yol değildir.",
+      "Kâğıtları rulo edip yalnız kenarlarına basmak, ön yüz kontrolü şartını aynı açıklıkla karşılamaz. Ön yüzlerin gerçekten mühre açık olması gerekir.",
+      "Bütün sayfaları ayrı ayrı imzalamak işe yarayabilir ama soru tek mühür basışı veriyor; ek imza yetkisi cevapta kullanılamaz."
+    ],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce tek fiziksel onayın birden fazla ayrı sayfaya nasıl temas edebileceği modeli kuruldu; basamak halinde açılan sayfalar ve tek basış planı buradan yazıldı. Hazır bir bilmece veya yaşanmış olay alınmadı. C01'in sürüme bağlı olmayan onay riskine karşı farklı bir fiziksel karşı plan düşüncesi etkili oldu; aynı saldırı hikâyesi yeniden anlatılmadı.",
+    "originality": "Bu çalışma için kendi olay ve plan taslağı; genel kâğıt kaydırma ve ortak iz düşüncesinin ilk kez bulunduğu iddia edilmiyor.",
+    "difficulty": 3,
+    "quality": 2,
+    "selfVerdict": "İKİNCİ TAM HAM MODEL: Kağıtların yeniden düzenlenmesi aha sağlayabilir, fakat gizli mühür-geometri kabulü ve yapay kısıt riski yüksek. Önce bağımsız karşı örnek ve fiziksel yapılabilirlik denetimi; öneri değildir.",
+    "estimatedReadSeconds": 47,
+    "benzerlerindenFarki": "H09'da doğal kırık yüzeyi iki kayıt parçasını eşler; burada kâğıt kırılmıyor, aynı basışın izi önceden ayrı kâğıtlara dağıtılıyor. A06/H02'de mevcut basınç izi sonradan geçmişi anlatır; burada doğrulama izi bilerek üretilecek biçimde yüzeyler düzenleniyor. C01'in dosya sürümü karışıklığına karşı onayı her ayrı yaprakta fiziksel olarak bırakma karşı hamlesi var.",
+    "archiveOverlap": "Bu ham üretim evresinde yeniden kaynak/arşiv taraması yapılmadı. Daha önceki belirli bir olayın kişi/nesne adları değiştirilmedi; somut benzerlik ve zorlama kural denetimi ayrıca yapılmalı."
+  }
+]

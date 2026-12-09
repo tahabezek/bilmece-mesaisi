@@ -1,0 +1,35 @@
+[
+  {
+    "id": "T01",
+    "reviewer": "Hikâye kolu bağımsız yeniden denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Son revizyon, ilk iki-tersleme taslağından anlamlı biçimde gelişmiş: bilinmeyen üst blok kesimi son konumları önce belirsiz kılıyor, fakat dairesel komşulukları dağıtmıyor; ilk açılanın gerçek vericisi bu kalan belirsizliği çözüyor. Altı kitap için verilen B,A,F,E,D,C üstten açılış örneği doğru. Güncel stateModel de artık altı paketi, ara kesimi ve yalnız döndürme olarak korunan son sırayı doğru anlatıyor. Mantık tamamlanmış; kendi kurgu seçkisinde korunabilir.",
+    "objections": [
+      "İki aktarım, bir gizli blok hareketi ve tek kimlik açıklaması uzun işlem tarifidir. Bunu sadece sözle duyan izleyici başlangıç yönünü kaybedebilir; zorluğun bir bölümü bellekte düzen tutma yükünden gelebilir.",
+      "Dairesel sıra ve çapa yeni bir matematik ilkesi değil. Y14 ile akrabalığı ve bu turdaki ortak geliştirme açık tutulmalı. Bu, dünya çapında benzersiz bir oyun veya yeni teorem diye sunulamaz.",
+      "İlk ve son aktarım tek tek yapılmalı; aradaki hareket ise yalnız tepedeki bitişik bloğun, kendi iç sırası korunarak alta konması olmalı. Soru ve güncel stateModel bu ayrımları veriyor; görsel bunlara uymalı.",
+      "İlk açılanın gerçek vericisinin kimliği tek bir arkadaş belirlemeli. Güncel metin yalnız ad yerine kimlik dediği için aynı isimli kişiler gibi gereksiz bir belirsizlik de kalmamış.",
+      "Hediye kulübünde üç kutu aktarımı doğal bir zorunluluk gibi gerekçelendirilmemiş; bir anonimleştirme/karıştırma denemesi olarak okunması daha güçlü. Mekanizma açıkken uzun bir olay gerekçesi ekleyip soruyu şişirmeye gerek yok."
+    ],
+    "proposedFix": "Zorunlu mantık düzeltmesi yok. Son soru ve cevabı koru. Görsel kullanılırsa ilk geliş sırasını dipten tepeye, açılışı üstten aşağıya aynı yön tanımıyla göster; cevabın doğru örneğini ters oynatma. Açıklamada önce 'ne kaldı: dairesel sıra', sonra 'ne öğrenildi: başlangıç noktası' ayrımını yap. Gerekirse uzun bölüm veya görselle sunulan orta-üst zorluk olarak etiketle; salt sözel süreyi gerçek izleyici testi yapılmış gibi kesinleştirme.",
+    "duplicateNote": "Y14'te üç sabit şişenin doğrudan döndürülmesiyle sıranın ters çevrilemeyeceği bulunuyordu. T01'de önce iki farklı aktarım arasındaki gizli blok işleminin etkisi çıkarılıyor; sonra sonradan gelen tek kimlik bütün konumları açıyor. Korunan dairesel sıra üst ailesi aynı, somut işlem ve bilgi yapısı salt ad değişimi değil. İlk ham T01 ise yeni belirsizlik taşımıyordu; güncel sürüm onunla eşdeğer değil.",
+    "needsVisual": true,
+    "validationNote": "Ana ajanın T01_dogrulama.json sonucuna dayanmakla yetinilmedi. Güncel izinli işlemler bağımsız bir modelle yeniden kuruldu: bilinen geliş sırasına 0..n-1 adları verilerek 2–12 kitap için 0'dan n'ye tüm üst blok uzunlukları denendi. Toplam 88 durum ve 726 konumda hata 0. Her kitap sayısında n farklı ilk kimlik görülebiliyor; aynı ilk kimlik ile tutarlı farklı bir son sıra sayısı her zaman 1. Böylece ilk kimlik yalnız bir konumu değil bütün sırayı belirliyor. Doğal aralık yalnız 1..n-1 kabul edilirse de bunun alt kümesi olduğundan sonuç değişmiyor. Çözüm açık bağımsız denetimdir; gerçek izleyici veya kör test değildir.",
+    "verification": {
+      "range": "2–12 kitap",
+      "normalization": "Başlangıçtaki bilinen geliş sırasına sırayla 0..n-1 adları verildi; herhangi bir başlangıç ad dizisi bu biçimde yeniden adlandırılabilir.",
+      "testedCuts": "Her n için 0..n üst blok uzunlukları dahil; uç kesimler de kontrol edildi.",
+      "testedStates": 88,
+      "checkedPositions": 726,
+      "errors": 0,
+      "maxDistinctFinalOrdersForOneRevealedTopIdentity": 1,
+      "sixBookExampleArrival": ["A", "B", "C", "D", "E", "F"],
+      "sixBookExampleCut": 2,
+      "sixBookExampleFinalBottomToTop": ["C", "D", "E", "F", "A", "B"],
+      "sixBookExampleOpeningFromTop": ["B", "A", "F", "E", "D", "C"]
+    },
+    "reviewedVersion": "research/ozgun_tur_2026-12-06/revizyonlar.json içindeki altı paketli, kimlik açıklamalı ve güncel stateModel taşıyan son T01"
+  }
+]

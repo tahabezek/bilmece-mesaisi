@@ -1,0 +1,45 @@
+YAPI KOLU — 5 ARALIK 2026
+
+18 aday kaydedildi. Bu sayı 18 iyi veya 18 özgün bilmece anlamına gelmiyor.
+Kullanıcının güncel ölçütünü ve YAYIN_KURALLARI.md içindeki matematik/kostüm yasağını esas alınca bu kolun en iyi kaynaklı fikirleri bile otomatik yayın adayı değildir.
+
+Öncelikle incelenmeye değer üç nesneli aday:
+Y01 İki çivi, tek düşüş — kuvvetli topolojik çıkmaz; gerçek ip veya düzgün animasyon şart. Mekanizma kaynağa ait; çerçeveci adı yeni icat sayılmaz.
+Y07 Düğümü çözmeden ayrılmak — gerçek kamp oyunu, şaşırtıcı geçiş. Kurulumun bir görselle sabitlenmesi ve uygulanması şart.
+Y17 Kopmamış uçların örgüsü — gerçek dericilik yöntemi; serbest uç varsayımını kırıyor. 'Bunu bilmen gerekirdi' hissine kaymaması için izleyiciye malzeme sunulmalı. Uygulama videosu gerekebilir.
+
+Orta güçte / kanala uygunluğu tartışmalı:
+Y02 robotların çarpışmasını kimlik değişimiyle silme;
+Y03 sekiz çekmecede bir takasla döngü kırma;
+Y05 kapalı sınırda iç/dış bulma;
+Y06 kesişen iki bağlantının uçlarını değiştirme;
+Y11 iki nöbet listesi;
+Y12 topun üçlü en-yakın çevrimi oluşturamaması.
+Bu altı adayın çoğu, iyi bir matematik fikrinin hikâyeli hali olma riskini taşıyor. Önceki yanılgıyı tekrarlamamak için kalite puanları 3'te tutuldu.
+
+Elendiği halde kayıt altına alınanlar:
+Y04 örtüşmeli şifre: 094-kilit.json ile birebir aynı mekanizma.
+Y08 ipi bırakmadan düğüm: bilinen ve kolay.
+Y09 zincir: bilinen optimizasyon klasiği, kostüm.
+Y10 ipi geri alarak inme: oran problemi ve teknik kurulum.
+Y13 koridor: fazla şart, geometrik imkânsızlık sorusu.
+Y14 döner tabla: kolay, aha zayıf.
+Y15 döşeme: matematik ve 039-kolonlu-oda yüzey tekrarı.
+Y16 benzin turu: arşivde tekrar edilen matematik problemi.
+Y18 kartpostal halkası: çok bilinen çocuk etkinliği.
+
+ARAŞTIRMA
+Birincil veya uygulayıcı kaynaklar: Demaine ve arkadaşlarının Picture-Hanging Puzzles makalesi; Harvey Mudd Math Fun Facts; Winkler'in Names in Boxes çözümü; Berkeley dışı kaynakları tamamlamak için G4G / Uehara'nın Impossible Origami Puzzles makalesi; Science World; Wisconsin Extension; Scouting Leatherwork kılavuzu; Gabriel Peyré'nin uç-değiştirme açıklaması; üniversite ders notlarında fault-line kanıtı. Dudeney tam metni ve Futility Closet ilgili kayıtları da karşılaştırıldı.
+Kaynakların doğrulanması her fiziksel adımın burada bizzat denendiği anlamına gelmez. Y01/Y07/Y17/Y18 için bu eksiklik aday notunda açık.
+
+YAPI TEKRARI DENETİMİ
+Bolumler/*.json başlıkları ve caption metinleri tarandı. Özellikle 011, 015, 032, 033, 039, 043, 055, 068, 070, 094 ve 126 ile karşılaştırıldı. Önceki 14 örnek tekrar üretilmedi. Y04 yeni listeye yanlışlıkla sızmaması için açıkça elendi.
+
+DOĞRULAMA
+Y03 için sekiz dosyanın bütün 40.320 yerleşimi tarandı. En fazla bir takastan sonra 4'ten uzun döngü kalan yerleşim yok.
+Y01 için A B A^-1 B^-1 dolamasının, A veya B kaldırılınca boş kelimeye indirgenmesi sembolik olarak kontrol edildi. Bu, fiziksel çizim denetimi değildir.
+Y04 dokuz ikilinin hepsini kapsıyor; fakat zaten arşiv tekrarı olduğu için elendi.
+Sonuçlar yapi_dogrulama.json dosyasında.
+
+ÖNEMLİ SINIR
+Kendi kurduğum sahneler için dünya çapında özgünlük iddia etmiyorum. Bu kolun sonuçları henüz başka ajan tarafından çapraz denetlenmedi. Hiçbir adayın yayın onayı yok.

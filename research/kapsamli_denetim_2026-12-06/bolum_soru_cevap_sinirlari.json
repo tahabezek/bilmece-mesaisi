@@ -1,0 +1,863 @@
+[
+  {
+    "auditId": "B-001",
+    "sourceFile": "bolumler/001-badana.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-002",
+    "sourceFile": "bolumler/002-iskur.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-003",
+    "sourceFile": "bolumler/003-istanbul.json",
+    "answerBoundaryId": "d5",
+    "beforeAnswerLines": 14,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-004",
+    "sourceFile": "bolumler/004-canta.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 13,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-005",
+    "sourceFile": "bolumler/005-a-harfi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-006",
+    "sourceFile": "bolumler/006-yas.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-007",
+    "sourceFile": "bolumler/007-salter.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-008",
+    "sourceFile": "bolumler/008-tutsu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-009",
+    "sourceFile": "bolumler/009-cay-ocagi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 13,
+    "afterAnswerLines": 7
+  },
+  {
+    "auditId": "B-010",
+    "sourceFile": "bolumler/010-bakis.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 13,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-011",
+    "sourceFile": "bolumler/011-ters-dosya.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 6
+  },
+  {
+    "auditId": "B-012",
+    "sourceFile": "bolumler/012-salatalik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 13,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-013",
+    "sourceFile": "bolumler/013-izin-kurasi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-014",
+    "sourceFile": "bolumler/014-klasorler.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-015",
+    "sourceFile": "bolumler/015-yaka-kartlari.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 13,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-016",
+    "sourceFile": "bolumler/016-tuz.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-017",
+    "sourceFile": "bolumler/017-balik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-018",
+    "sourceFile": "bolumler/018-kumbara.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 12,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-019",
+    "sourceFile": "bolumler/019-araba-yarisi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-020",
+    "sourceFile": "bolumler/020-baklava.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-021",
+    "sourceFile": "bolumler/021-cuma-sali.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-022",
+    "sourceFile": "bolumler/022-limonata.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-023",
+    "sourceFile": "bolumler/023-mum.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-024",
+    "sourceFile": "bolumler/024-uc-gun.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 3
+  },
+  {
+    "auditId": "B-025",
+    "sourceFile": "bolumler/025-kayip-lira.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-026",
+    "sourceFile": "bolumler/026-armut.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-027",
+    "sourceFile": "bolumler/027-yilbasi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-028",
+    "sourceFile": "bolumler/028-cita.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-128",
+    "sourceFile": "bolumler/028f-cita-fable.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-029",
+    "sourceFile": "bolumler/029-iki-lira.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-030",
+    "sourceFile": "bolumler/030-kilitli-kutu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-031",
+    "sourceFile": "bolumler/031-kitap-kurdu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-032",
+    "sourceFile": "bolumler/032-iki-gun.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-033",
+    "sourceFile": "bolumler/033-altlik-oyunu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-034",
+    "sourceFile": "bolumler/034-cay-sut.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-035",
+    "sourceFile": "bolumler/035-kasar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-036",
+    "sourceFile": "bolumler/036-yalancilar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-037",
+    "sourceFile": "bolumler/037-kac.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-038",
+    "sourceFile": "bolumler/038-kagit-top.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-039",
+    "sourceFile": "bolumler/039-kolonlu-oda.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-040",
+    "sourceFile": "bolumler/040-tavla.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-041",
+    "sourceFile": "bolumler/041-seker-cuvali.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-042",
+    "sourceFile": "bolumler/042-hileli-para.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-043",
+    "sourceFile": "bolumler/043-lokum.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-044",
+    "sourceFile": "bolumler/044-serbet.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-045",
+    "sourceFile": "bolumler/045-farkli-sayilar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-046",
+    "sourceFile": "bolumler/046-tas-kagit-zar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-047",
+    "sourceFile": "bolumler/047-bardaklar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-048",
+    "sourceFile": "bolumler/048-balikci.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-049",
+    "sourceFile": "bolumler/049-yuz-cay.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-050",
+    "sourceFile": "bolumler/050-bayramlasma.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-051",
+    "sourceFile": "bolumler/051-kimin-sayisi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-052",
+    "sourceFile": "bolumler/052-serbet2.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-053",
+    "sourceFile": "bolumler/053-vapur-uykucu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-054",
+    "sourceFile": "bolumler/054-vapur-tanidik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 5
+  },
+  {
+    "auditId": "B-055",
+    "sourceFile": "bolumler/055-vapur-lambalar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-056",
+    "sourceFile": "bolumler/056-iki-anne.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-057",
+    "sourceFile": "bolumler/057-birim.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 4
+  },
+  {
+    "auditId": "B-058",
+    "sourceFile": "bolumler/058-soru-eki.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-059",
+    "sourceFile": "bolumler/059-tanik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-060",
+    "sourceFile": "bolumler/060-bilmiyorum.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-061",
+    "sourceFile": "bolumler/061-renk-koru.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-062",
+    "sourceFile": "bolumler/062-maas.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-063",
+    "sourceFile": "bolumler/063-vapur-simit.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-064",
+    "sourceFile": "bolumler/064-islak-not.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-065",
+    "sourceFile": "bolumler/065-zarflar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 11,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-066",
+    "sourceFile": "bolumler/066-duvar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-067",
+    "sourceFile": "bolumler/067-besi-birden.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-068",
+    "sourceFile": "bolumler/068-bardak.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-069",
+    "sourceFile": "bolumler/069-adim.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-070",
+    "sourceFile": "bolumler/070-on-bes.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-071",
+    "sourceFile": "bolumler/071-erken-yolcu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-072",
+    "sourceFile": "bolumler/072-dama.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-073",
+    "sourceFile": "bolumler/073-ayseller.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-074",
+    "sourceFile": "bolumler/074-bilek.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-075",
+    "sourceFile": "bolumler/075-kopru-tren.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-076",
+    "sourceFile": "bolumler/076-torunlar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-077",
+    "sourceFile": "bolumler/077-bekci.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-078",
+    "sourceFile": "bolumler/078-karanlik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-079",
+    "sourceFile": "bolumler/079-kus-yeminler.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-080",
+    "sourceFile": "bolumler/080-sarkan-ip.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-081",
+    "sourceFile": "bolumler/081-tavla-karnesi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-082",
+    "sourceFile": "bolumler/082-uc-hoca.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-083",
+    "sourceFile": "bolumler/083-tkm-cetele.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-084",
+    "sourceFile": "bolumler/084-cay-ocagi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-085",
+    "sourceFile": "bolumler/085-egri-terazi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-086",
+    "sourceFile": "bolumler/086-servis-defteri.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-087",
+    "sourceFile": "bolumler/087-yarim-bardak.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-088",
+    "sourceFile": "bolumler/088-cekilis.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-089",
+    "sourceFile": "bolumler/089-yuzuk.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-090",
+    "sourceFile": "bolumler/090-pide.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-091",
+    "sourceFile": "bolumler/091-makine.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-092",
+    "sourceFile": "bolumler/092-tavla.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-093",
+    "sourceFile": "bolumler/093-amca-dayi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-094",
+    "sourceFile": "bolumler/094-kilit.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-095",
+    "sourceFile": "bolumler/095-revani.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-098",
+    "sourceFile": "bolumler/098-tipatip.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-100",
+    "sourceFile": "bolumler/100-eski-yil.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-101",
+    "sourceFile": "bolumler/101-cok-sekerli.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-103",
+    "sourceFile": "bolumler/103-duran-saat.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 10,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-104",
+    "sourceFile": "bolumler/104-dilekce.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-105",
+    "sourceFile": "bolumler/105-gec-gulen.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-106",
+    "sourceFile": "bolumler/106-yirmi-yillik-yabanci.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-107",
+    "sourceFile": "bolumler/107-vesikalik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-108",
+    "sourceFile": "bolumler/108-kim-asik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-109",
+    "sourceFile": "bolumler/109-kirik-vazo.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-110",
+    "sourceFile": "bolumler/110-bes-kapi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-111",
+    "sourceFile": "bolumler/111-haftada-bir-gun.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-112",
+    "sourceFile": "bolumler/112-sade-mi-sutlu-mu.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 6,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-113",
+    "sourceFile": "bolumler/113-kus-ustalar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-114",
+    "sourceFile": "bolumler/114-kapi-deligi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-115",
+    "sourceFile": "bolumler/115-okuyamayan-nine.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-116",
+    "sourceFile": "bolumler/116-kahvede-yemin.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-117",
+    "sourceFile": "bolumler/117-okul-cikisi-ebesi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-118",
+    "sourceFile": "bolumler/118-aksam-pratigi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-119",
+    "sourceFile": "bolumler/119-yarik-degnek.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-120",
+    "sourceFile": "bolumler/120-bir-koyun-eksik.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-121",
+    "sourceFile": "bolumler/121-kardes-ziyareti.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-122",
+    "sourceFile": "bolumler/122-solak-katip.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 5,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-123",
+    "sourceFile": "bolumler/123-bacanaklar.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 9,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-124",
+    "sourceFile": "bolumler/124-bayram-kapisi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-125",
+    "sourceFile": "bolumler/125-kaybolan-sey.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 8,
+    "afterAnswerLines": 2
+  },
+  {
+    "auditId": "B-126",
+    "sourceFile": "bolumler/126-dokuzun-yarisi.json",
+    "answerBoundaryId": "d3",
+    "beforeAnswerLines": 7,
+    "afterAnswerLines": 2
+  }
+]

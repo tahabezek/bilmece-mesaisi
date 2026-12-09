@@ -1,0 +1,416 @@
+[
+ {
+  "kod": "V001",
+  "id": "R03",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 3.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa4] ELE: 'annesinin üç küçük kardeşiyle büyüyor' cümlesi cevabı doğrudan veriyor. | BİLİNİR: Gündelik hayattan çok bilinen durum: anneanneye 'anne', teyzeye 'abla' diyen torun; çoğu okur bizzat tanır. | zarafet 6",
+   "[h2 AT haa4] ELE: 'annesinin üç küçük kardeşiyle büyüyor' ve 'kimse öğretmedi' cevabı baştan söylüyor. | BİLİNİR: Türkiye'de kalabalık ailelerde çok yaygın, herkesin çevresinde gördüğü gerçek bir durum; bilmece değil gözlem. | zarafet 5",
+   "[h3 AT haa3] ELE: 'annesinin üç küçük kardeşiyle büyüyor' cümlesi cevabın kendisi; 'kimse öğretmedi, kimse şaka yapmıyor' elemesi kalan tek yolu gösteriyor. | BİLİNİR: Türkiye'de anneanneye 'anne' diyen torun gündelik, çok bilinen bir durum; bilmece değil gözlem. | zarafet 5"
+  ]
+ },
+ {
+  "kod": "V002",
+  "id": "R02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 2,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Kırk yılda ne pişerken ne de bayram dışı bir günde kendi mantısını hiç sıcak tatmamış olması gerekiyor. | AÇIK: Aşçı pişirirken tadına bakar, mantıyı yalnız bayramda yapmıyor olabilir; ayrıca insan kendi mantısını sıcaklıktan değil tadından/hamurundan tanır. | ELE: 'en son kendisi oturur' ve 'zorla herkesten önce oturttu' karşıtlığı cevabı işaret ediyor. | zarafet 7 | DÜZ: Mantıyı yalnız bayramlarda yaptığını ve pişerken hiç tatmadığını (çiğ iç, sayıca yetiştirme telaşı) tek cümleyle sabitle.",
+   "[h2 GUCLU haa7] AÇIK: Pişirirken hiç sıcak tadına bakmamış olması biraz şaşırtıcı; yine de yoğurtlu, tereyağlı, sofradaki hâlini hiç sıcak yememiş olması inandırıcı. | ELE: 'en son kendisi oturur' ile 'zorla herkesten önce oturttu' karşıtlığı biraz parlıyor. | zarafet 8",
+   "[h3 DUZELT haa8] NASIL: Kırk yılda bir kez bile sıcak mantı yemedi mi? Bayram dışında kendine mantı yapmaz mı, pişirirken tadına bakmaz mı? | AÇIK: Mantı yalnız bayram yemeği diye kurulmamış; sıradan bir günde sıcak yemiş olması beklenir. | ELE: 'en son kendisi oturur' ve 'herkesten önce oturttu' karşıtlığı cevabı hızlı veriyor, ama bu adil ipucu. | zarafet 8 | DÜZ: Mantıyı yalnız bayramlarda, kalabalık sofra için açtığını tek cümleyle ekle; böylece sıcak hâlini hiç tatmamış olması inandırıcı olur."
+  ]
+ },
+ {
+  "kod": "V003",
+  "id": "R01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Kuaför ya da sokakta gören ortak bir tanıdık anneye haber vermiş olabilir; 'kimseye göstermedi' bunu tam kapatmıyor. | ELE: Tuşlu telefon + hep sesli + yarın doğum günü üçlüsü elemeyle cevabı sırıtıyor. | zarafet 7",
+   "[h2 GUCLU haa7] AÇIK: İzmir'deki bir akraba ya da ortak tanıdık görüp anneye anlatmış olabilir; 'kimseye göstermedi' bunu tam kapatmıyor (kuaför ve sokaktakiler gördü). | ELE: 'Yarın Elif'in doğum günü' cümlesi cevabın gerekçesini açıkça veriyor; 'tuşlu telefon' da elemeyi hızlandırıyor. | zarafet 8",
+   "[h3 GUCLU haa7] AÇIK: Kuaförün sosyal medya paylaşımı ya da onu tesadüfen gören bir tanıdığın haber vermesi rakip olarak akla gelir; 'kimseye göstermedi' bunu tam kapatmıyor. | ELE: 'Yarın Elif'in doğum günü' son cümlede ayrı durup cevabı işaret ediyor; tuşlu telefon ve 'hep sesli' elemesi biraz sırıtıyor. | BİLİNİR: Sürpriz ziyaretin ağzından kaçması dizi ve filmlerde sık görülen bir sahne. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "V004",
+  "id": "P04",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: Ders kitabı tipi 'yalnız biri yanlış' bulmacası; tür olarak bilinir, bu kurgu değil. | zarafet 7",
+   "[h2 GUCLU haa7] zarafet 8",
+   "[h3 GUCLU haa7] zarafet 8"
+  ]
+ },
+ {
+  "kod": "V005",
+  "id": "R04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] ELE: 'aynı cümleyi iki üç kez, her seferinde daha yüksek sesle' ve 'cevap beklemeden geçiyor' ağır işitmeyi açıkça tarif ediyor. | zarafet 7 | DÜZ: Tekrar ve yükselen ses ayrıntısını sil; 'gelin her akşam kayınpederine bağırıyor' yeterli, ağır işitme cevabı ancak düşünceyle çıksın.",
+   "[h2 DUZELT haa6] ELE: 'aynı cümleyi iki üç kez, her seferinde daha yüksek sesle' ve 'cevap beklemeden geçiyor' sağırlığı anında ele veriyor. | zarafet 7 | DÜZ: Tekrarlama ve sesi yükseltme ayrıntısını sorudan çıkar, yalnız 'her akşam kayınpederine bağırıyor' de; ağır işitme ipucunu oğlun 'cevap beklemeden geçmesi'ne bırak.",
+   "[h3 DUZELT haa6] ELE: 'aynı cümleyi iki üç kez, her seferinde daha yüksek sesle' ile 'cevap beklemeden geçiyor' birlikte cevabı ilk saniyede veriyor. | BİLİNİR: Yaşlıya bağırmak = kulağı ağır, çok tanıdık bir çağrışım. | zarafet 7 | DÜZ: 'her seferinde daha yüksek sesle' ayrıntısını çıkar; tek ipucu tekrar ve 'cevap beklemek' kalsın, çözüm biraz düşünce istesin."
+  ]
+ },
+ {
+  "kod": "V006",
+  "id": "S03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Kupa derbisinde beraberlik uzatma/penaltıyla bozulur; 'lig maçı' diye sabitlenmeli. | BİLİNİR: Bahiste her iki tarafa oynayıp beraberliği almak (hedge) bilinen bir fikir, ama bilmece olarak tanımıyorum. | zarafet 8",
+   "[h2 GUCLU haa7] ELE: 'bazen de iki çayı bedavaya içiyor' üçüncü sonucu (beraberliği) işaret ediyor; ama bu gerekli. | BİLİNİR: Bahiste karşılıklı pozisyon alma (hedge) fikri genel olarak bilinir; bu Türk derbisi kurgusu tanıdık değil. | zarafet 8",
+   "[h3 GUCLU haa7] AÇIK: Derbi taraftarı beraberliği bilir; 'kazanamazsa sen bana' cümlesini gülerek kabul etmesi biraz saf. İki taraftar iddiayı birbirine anlatırsa oyun bozulur. | ELE: 'bazen de iki çayı bedavaya içiyor' beraberliğe işaret ediyor, ama gerekli ipucu. | BİLİNİR: Her iki tarafa oynayıp riski sıfırlama (bahis arbitrajı) bilinen fikir; beraberlik kıvrımı daha taze. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V007",
+  "id": "R05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'gece biri basarsa bütün ev uyanır' + 'her gece onda yatağına girerdi' yan yana konunca cevap hemen beliriyor. | BİLİNİR: Gıcırdayan basamağı atlayarak gizlice çıkan genç, film/dizi klişesi. | zarafet 8",
+   "[h2 GUCLU haa8] zarafet 9",
+   "[h3 GUCLU haa8] AÇIK: Gece su içmeye inerken herkesi uyandırmamak için de atlamayı öğrenmiş olabilir; 'onda yatağına girerdi' bunu zayıflatıyor ama tam kapatmıyor. | ELE: 'her gece onda yatağına girerdi' cümlesi gizli çıkışı fazla açık hazırlıyor. | BİLİNİR: Gıcırdayan basamağı atlayarak gizlice çıkan genç, film ve dizilerde bilinen bir motif. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V008",
+  "id": "P02",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: 'Yalnız biri doğru söylüyor' ders kitabı türü. | zarafet 7",
+   "[h2 DUZELT haa6] ELE: Suçlu ilk konuşan ve 'Ben çizmedim' diyen; ilk tahmin doğrudan doğru çıkıyor. | BİLİNİR: Ders kitabı kalıbı (biri doğru, biri öbürünü onaylıyor); içerik yeni. | zarafet 7 | DÜZ: Suçluyu ilk konuşan yapma: cümleleri, ilk akla gelen kişi yanlış çıkacak biçimde yeniden dağıt (ör. Arda'nın sözünü üçüncü sıraya al, ilk sıraya itiraf gibi duran bir yalan koy).",
+   "[h3 GUCLU haa7] BİLİNİR: 'X doğru söylüyor' eşlemesi ders kitabı kalıbı. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V009",
+  "id": "P09",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Adı geçmeyen başka birinin de getirip getirmediği belirsiz kalıyor (küçük). | zarafet 8",
+   "[h2 GUCLU haa8] AÇIK: '...ise ... getirdi' cümlesinin yalanını herkes 'ikisi de getirmedi' diye kurmayabilir; günlük dilde koşulun olumsuzu tartışmalı. | zarafet 8",
+   "[h3 DUZELT haa6] AÇIK: Getirenlerin kümesi kapatılmamış: 'bir ya da birkaç kişi' dendiği için Necmi ve İsmet'in yanında adı geçmeyen başka biri de getirmiş olabilir. Ayrıca gündelik dilde yanlış bir 'eğer' cümlesinden Defne'nin getirmediği sonucunu çıkarmak herkese doğal gelmeyebilir. | zarafet 7 | DÜZ: 'Çiçeği Defne, Sinan, İsmet ve Necmi'den biri ya da birkaçı getirmiş' diyerek aday kümesini kapat."
+  ]
+ },
+ {
+  "kod": "V010",
+  "id": "R07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'her akşam dokuzda annesini kendisi arar' ile 'ben ne zaman arasam' karşıtlığı dikkatli okura ipucu veriyor; adil ölçüde. | zarafet 8",
+   "[h2 DUZELT haa7] AÇIK: Başka makul cevap: annesi başka saatlerde (sabah erken, ders arasında) arıyor ve onu uykulu ya da yorgun yakalıyor; soru bunu kapatmıyor. | zarafet 8 | DÜZ: Annenin de hep akşam, dokuzdan sonra aradığını ekle ki 'yanlış saatte arıyor' alternatifi kapansın.",
+   "[h3 GUCLU haa8] AÇIK: 'her akşam dokuzda kendisi arar' kelimesi kelimesine okunursa hiç aramadığı akşam yok; cevap ara sıra atladığını varsayıyor. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V011",
+  "id": "S04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'yalnız çıtır kenarlarını sever, ortasını yemez' cümlesi gerekli ama cevabı neredeyse söylüyor. | BİLİNİR: 'Biri keser, öbürü seçer' kuralı bilinir; bu çerçeve kesimi değil. | zarafet 7",
+   "[h2 DUZELT haa7] AÇIK: Baklava fırına girmeden önce dilimlenir; evde kesilmemiş bir tepsi baklava gerçek dışı. Okur 'baklava zaten dilimli' diye itiraz eder. | zarafet 8 | DÜZ: Baklava yerine fırından sonra kesilen tepsi böreği (ya da kek) kullan; çıtır kenar sevgisi börekte de doğal.",
+   "[h3 DUZELT haa6] AÇIK: Baklava tepside pişmeden dilimlenir; sonradan bıçakla çerçeve kesilmez. Gerçekte 'kenar dilimleri bir yana, orta dilimleri bir yana ayırmak' olur. | ELE: 'yalnız çıtır kenarlarını sever, ortasını yemez' cevabı neredeyse söylüyor. | BİLİNİR: 'Biri keser öbürü seçer' bilinen adil bölüşüm kuralı. | zarafet 7 | DÜZ: 'Kesmek' yerine hazır dilimleri iki tabağa ayırmayı anlat: Necmi kenar dilimlerini bir tabağa, ortadakileri öbürüne koyuyor."
+  ]
+ },
+ {
+  "kod": "V012",
+  "id": "R06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4,
+  "zorlama": 3,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa4] AÇIK: Üç aylık sevgilisine 'önce sen seç' demek sıradan kibarlık; eşit kesmek de titizlik. Kardeşsiz biri de aynısını yapar; Elif'in çıkarımı aşırı. | BİLİNİR: 'Biri böler, öbürü seçer' kuralı çok bilinir. | BİLGİ: Böl-seç adil paylaşım kuralını bilmek gerekiyor. | zarafet 6",
+   "[h2 AT haa4] AÇIK: Eşit bölüp önce karşısındakine seçtirmek düpedüz kibarlık ya da flört centilmenliği; kardeş çıkarımı 'en olası' bile değil. Resmî cevap da 'en olası' diyerek kesinliği kendisi bırakıyor. | BİLİNİR: 'Sen kes, ben seçerim' (cut-and-choose) yaygın bilinen bölüşme kuralı; V011 ile aynı mekanizma. | zarafet 6",
+   "[h3 AT haa4] AÇIK: Randevuda 'önce sen seç' sıradan bir nezaket; tek çocuk da titiz ya da centilmen olabilir. Cevabın kendisi 'en olası' diyor, kaçınılmaz değil. | zarafet 6"
+  ]
+ },
+ {
+  "kod": "V013",
+  "id": "P07",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: Listede tek geçen 'tavuk' göze batıyor; ilk eleme hemen görünür. | BİLİNİR: Cheryl'in doğum günü bulmacasının sade bir sürümü. | zarafet 8",
+   "[h2 GUCLU haa7] ELE: Tek geçen 'tavuk' göze batıyor; deneyimli okur elemeyi hemen görür. | BİLİNİR: Cheryl'in doğum günü (2015) kalıbının sade bir uyarlaması; mekanizma bilinir, içerik yeni. | zarafet 8",
+   "[h3 GUCLU haa7] AÇIK: Gürültüde birinin yalnız çorbayı, öbürünün yalnız yemeği duyması kurgusal ama kabul edilebilir. | ELE: Tavuğun tek geçmesi göze batıyor. | BİLİNİR: Cheryl'in doğum günü (2015) bulmacasının mekanizması; bilen hemen çözer. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V014",
+  "id": "P03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] zarafet 8",
+   "[h2 GUCLU haa7] ELE: '(abla)' notu itirafın üstlenme olduğunu sezdiriyor. | zarafet 8",
+   "[h3 GUCLU haa7] zarafet 8"
+  ]
+ },
+ {
+  "kod": "V015",
+  "id": "P01",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] zarafet 7",
+   "[h2 GUCLU haa7] zarafet 7",
+   "[h3 GUCLU haa7] AÇIK: Birincinin 'kibirli görünmemek için' yalan söylemesi uydurma bir kural, ama gerekçesi sevimli ve kurala insan yüzü veriyor. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "V016",
+  "id": "S05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa5] BİLİNİR: Araç kiralamanın 'dolu al, dolu teslim et' kuralı; cevap bilinen bir uygulamanın kendisi. | zarafet 6",
+   "[h2 AT haa5] ELE: 'Kimse hiçbir şey yazmadığı hâlde' cevabın bir teslim kuralı olduğunu daraltıyor. | BİLİNİR: Araç kiralamadaki 'dolu al, dolu teslim et' kuralı; çok kişi anında bilir. | zarafet 7",
+   "[h3 AT haa4] AÇIK: Rakip kurallar da kavgayı bitirir: 'benzini her ay yarı yarıya ödeyin', 'depoyu aldığın seviyede bırak'. Cevap tek değil. | BİLİNİR: Araç kiralamadaki 'dolu al, dolu teslim et' kuralı; çok bilinen. | BİLGİ: Kiralık araç yakıt kuralı. | zarafet 6"
+  ]
+ },
+ {
+  "kod": "V017",
+  "id": "S02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 1,
+  "nasil": 2,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Sürgü sesi kapının öbür yanından duyulur; belli bir saatte (cuma sabahı) açılınca istemeyen kardeş kapıya kulak verip öğrenebilir. Resmî cevabın 'kola ikisi de bassın' eki de kör çözümde akla gelmiyor. | ELE: 'ikisi de kendi tarafından sürgülemiş' cevabın anahtarını baştan masaya koyuyor (adil ölçüde). | zarafet 7 | DÜZ: Sürgüyü sabit saatte değil 'gece istediğin an' açtır, sabah ezanında ikisi de kola bassın; böylece sürgü sesi zamanla ele vermez.",
+   "[h2 DUZELT haa6] NASIL: İstemeyen kardeş neden cuma öğlen gidip kapının koluna bassın? Cevap, istemeyenin de bu ritüele uymasını şart koşuyor. | AÇIK: Kola yalnız isteyen basarsa sesi onu ele verir; bunu kapatmak için istemeyene anlamsız bir eylem yüklüyor. | BİLİNİR: İki taraflı gizli 'evet' (AND kapısı) protokolü bilinen bir kriptografi bulmacası türü. | zarafet 5 | DÜZ: Kola basma şartını kaldır: teyze 'sürgünü aç, kapıya dokunma; cuma ben gelip kapıyı yoklayacağım' desin, kapıyı tarafsız teyze denesin.",
+   "[h3 DUZELT haa7] NASIL: Sürgü açılırken ses çıkar; kapının öbür yanındaki kardeş evdeyse isteyenin sürgüsünü açtığını duyar. Cevap kol sesini kapatıyor, sürgü sesini kapatmıyor. | AÇIK: İsteyen, öbürünün istemediğini öğrenir; bu asimetri metinde kabul edilmiş ama yine de gururlu biri için risk. | zarafet 5 | DÜZ: Avukat diliyle şişmiş 'önce isteyip geri çevrilmekten korkar… asla öğrenmeyecek' kısmını tek cümleye indir ve sürgü sesini kapat (ör. sürgüyü ikisi de evden çıkmadan, aynı saatte açsın)."
+  ]
+ },
+ {
+  "kod": "V018",
+  "id": "S06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Yayılırken ayrıntı değişebilir ya da düşebilir; iki kişi birden konuşursa iki sürüm dolaşır. | BİLİNİR: Kanarya tuzağı (Tom Clancy, casus filmleri); çok bilinen yöntem. | zarafet 6",
+   "[h2 AT haa5] ELE: 'aynı akşam, ayrı ayrı anlatacak' yöntemi işaret ediyor. | BİLİNİR: Kanarya tuzağı; casus filmleri, Tom Clancy ve dizilerde çok bilinen numara. | zarafet 7",
+   "[h3 AT haa4] BİLİNİR: Kanarya tuzağı: Tom Clancy romanları, casusluk filmleri ve internette çok bilinen yöntem. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "V019",
+  "id": "P05",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Gündelik Türkçede 'Nurten gelmezse ben de gelmem' çoğu kez 'gelirse gelirim' diye iki yönlü okunur; o okumada hiç çözüm kalmıyor, okur takılabilir. | zarafet 7",
+   "[h2 GUCLU haa8] zarafet 8",
+   "[h3 GUCLU haa7] AÇIK: Gündelik dilde 'Nurten gelmezse ben de gelmem' çoğu zaman 'gelirse gelirim' diye de okunur; bu okumayla bulmacanın çözümü kalmaz. | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V020",
+  "id": "P06",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] BİLİNİR: Günlere göre yalan söyleyen tür (Aslan ve Tek boynuzlu at) bilinir; bu kurgu değil. | zarafet 8",
+   "[h2 GUCLU haa7] BİLİNİR: Günlere göre yalan söyleyen (Aslan ve Tek Boynuzlu At, Smullyan) kalıbı; bu sürüm yeni. | zarafet 8",
+   "[h3 GUCLU haa7] BİLİNİR: Smullyan'ın aslan ve tek boynuzlu at (günlere göre yalan) kalıbı. | zarafet 7"
+  ]
+ },
+ {
+  "kod": "V021",
+  "id": "R08",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] ELE: 'iki üç gün direnir; yataktan kalkamaz hâle gelince' zamanlamayı açıkça veriyor. | BİLİNİR: Ortalamaya dönüş / şifalı el yanılgısı bilinen bir fikir; V010 ile aynı seçilim ailesi. | zarafet 7 | DÜZ: 'Sır yok' sonunu Rıfat Bey'in bildiği bir sırra çevir: emekli doktor ninenin hep en dipte çağırdığını bilerek ilaç yazmıyor, ertesi gün iyileşeceğini biliyor.",
+   "[h2 AT haa5] ELE: 'İlaç yazmaz', 'bol ıhlamur' ve 'iki üç gün direnir' cevabı fazla açık ediyor. | BİLİNİR: 'Grip tedavi edilirse bir haftada, edilmezse yedi günde geçer' fıkrasının aynı mekanizması; ayrıca V010 ile aynı seçilim/zamanlama fikri. | zarafet 6",
+   "[h3 GUCLU haa8] AÇIK: Plasebo/güven etkisi makul rakip cevap olarak kalıyor; ikisi birlikte de doğru olabilir. | ELE: 'ilaç yazmaz' ve 'iki üç gün direnir' ipuçları adil. | BİLİNİR: Ortalamaya dönüş; Kahneman'ın uçuş eğitmeni örneği. Mekanizma V010 ile aynı ailede (seçilim/zamanlama). | zarafet 8"
+  ]
+ },
+ {
+  "kod": "V022",
+  "id": "P08",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] zarafet 7",
+   "[h2 GUCLU haa7] zarafet 8",
+   "[h3 DUZELT haa7] AÇIK: Soruyu soran Ayten Teyze; kendi camının kırılıp kırılmadığını zaten bilir. Burak'ın ona 'senin camın kırıldı' demesi sahnede tuhaf. | zarafet 7 | DÜZ: 'Ayten Teyze'nin camı' yerine üçüncü bir komşuyu koy (ör. eczanenin camı); sorgulayan kişi cevabı bilmesin."
+  ]
+ },
+ {
+  "kod": "V023",
+  "id": "S01",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 2,
+  "haa": 4.3,
+  "zorlama": 3,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Birçok geçerli yöntem var (benimki de işliyor); cevap tek değil, okur 'haa' yerine 'başka türlü de olur' der. Kart koyarken öbürünün eli/konumu izlenebilir. | ELE: 'Masada bir deste iskambil ve birkaç zarf var' yöntemin araçlarını dikte ediyor. | BİLİNİR: Kriptografideki 'dating problem' / beş kart hilesi. | zarafet 4",
+   "[h2 AT haa4] AÇIK: Birden çok geçerli protokol var (zarf seçme, kart eşleme); resmî cevap tek doğru değil. Kartları desteden çekerken öbürü görebilir. | BİLİNİR: Kartlarla gizli karşılaştırma (den Boer'in beş kart numarası, 'dating problem') kriptografide bilinen bir bulmaca. | zarafet 3",
+   "[h3 AT haa4] NASIL: İki kişinin kartları ters koyarken birbirinin elini, sırasını izlememesi, desteyi işaretlememesi gerekiyor; dürüst katılımcı varsayımı. | AÇIK: Birçok geçerli protokol var (benim zarf protokolüm de işliyor); cevap tek değil, okur kendi doğru protokolünü 'yanlış' sayılınca itiraz eder. | ELE: 'bir deste iskambil ve birkaç zarf' araçları dayatıyor. | BİLİNİR: Kriptografideki güvenli karşılaştırma / 'beş kartlık flört protokolü' (den Boer) ailesi. | zarafet 3"
+  ]
+ }
+]

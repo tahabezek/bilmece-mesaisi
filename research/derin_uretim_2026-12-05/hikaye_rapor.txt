@@ -1,0 +1,49 @@
+HİKÂYE KOLU — 5 ARALIK 2026
+
+Bu dosya ilk tur araştırma ve üretim raporudur; henüz bağımsız çapraz denetimden geçmemiştir. Aday dosyasında 16 kayıt vardır. Bunların hepsi yeni yayımlanabilir bilmece değildir: kullanıcı bütün ciddi denemeleri görmek istediği için elenen ve yakın tekrar çıkan adaylar da açık durumlarıyla saklanmıştır.
+
+Öne alınanlar: H01, H02, H03, H04, H05. H06, H02'nin nedensel tersidir; ikisini birlikte öne çıkarmak mekanizma tekrarını artırır. H07 sağlam fakat ekonomi dersi/kural problemi hissi nedeniyle ikincil adaydır. H08–H16'nın çoğu eleme ve kaynak araştırması kaydıdır; bunlar ana seçkinin sayısını şişirmek için kullanılmamalıdır.
+
+EN ÖNEMLİ BULGULAR
+
+1. H01'in farkı sadece farklı sürüm dağıtmak değildir. Biri çoktan yapılmış kanarya tuzağını görünürde çözüyor, ama iki nüshadan alıntıyı iki ayrı insanın ihaneti sanıyor. Doğru çıkarım belge kaynaklarıyla sınırlıdır. Kaynak sayısı ile fail sayısını ayıran bu ikinci katman, düz kanarya bilmecesinden somut biçimde ayrılır.
+
+2. H02, kapalı zarfın güvenli kalmasına rağmen bilginin yazma eylemi sırasında ikinci bir kayıt bırakmasını kullanır. Kalem baskısının altta yazı izi bırakabildiği FBI birim sayfaları ve tarihsel Law Enforcement Bulletin ile doğrulandı. Her kâğıtta okunabilir iz garanti edilmediği için 'nasıl öğrenmiş olabilir?' biçimi korundu. Bu, kullanıcının çoklu açıklama iznine uygun açık uçlu bir öyküdür; sahte kesinlik kurmaz.
+
+3. H03'te kötü ilan, beceriksizlik dışında bir göreve sahip olabilir: pahalı ikna sürecine girecek kişileri baştan seçmek. Cormac Herley'nin Microsoft Research / WEIS 2012 makalesi doğrudan araştırıldı. Makale hipotez/model sunar; 'bütün bozuk e-postalar kasıtlıdır' gibi daha güçlü bir iddia üretilmedi.
+
+4. H04, bir kişinin gördüğü hatasız geçmiş ile sistemin bütün geçmişinin farklı olabileceğini gösterir. Derren Brown'ın The System programında aynı mekanizma at yarışlarıyla gösterilir. Bu mekanizma yeni bulunmuş gibi satılmamalıdır. Hikâye iki sonuçlu maçlara indirgendi; hesap sorulmadı, seçimin nasıl yapıldığı soruldu.
+
+5. H05 Chesterton'ın The Queer Feet öyküsünün özüdür. Hikâyeli ve iyi olmasının yanında en büyük kusuru budur: kullanıcıya özgün üretim diye sunulamaz. Kaynaklı klasik örnek istenirse güçlüdür, yeni bulmaca üretim listesinde daha düşük öncelik almalıdır.
+
+ARŞİVDE YAKALANAN TEKRARLAR
+
+- 119-yarik-degnek.json, tally stick / iki yarıya aynı çentik bilmecesidir. Yeni taramada müze birincil kaynaklarında tekrar bulundu ama H09 olarak kesin elendi.
+- 113-kus-ustalar.json, iki ustanın hamlelerini birbirine aktarmadır. Yeni öneri yapılmadı.
+- 118-aksam-pratigi.json, pratik sesi yerine kayıt mekanizmasını kullanır. H12'nin somut ipucu bağımsız seslerin birlikte tekrarı olsa da ana çıkarım çok yakın; düşük öncelik verildi.
+- 107-vesikalik.json, aynadaki yüz/düz görüntü ayrımıdır. Bu alandaki yeni denemeler aynı mekanizma olduğu için aday sayısını artırmak amacıyla yazılmadı.
+- Kanarya tuzağı eski araştırmalarda kullanılmış sayılıyor. H01'in somut gelişmesi açıklanarak ayrıldı; yalnız farklı sahte ayrıntı dağıtan düz sürüm önerilmedi.
+
+YÖNTEM
+
+- Soruyu önce boşluklarıyla kurup, referans çözümü destekleyen ayrıntıları tek tek sınama.
+- 'Bu delil suçluluğu mu, yalnız erişimi/kopya kaynağını mı gösteriyor?' ayrımını yapma.
+- Her sebep-sonuç iddiası için geri döndürülebilen iz, başka doğal neden ve bağımsız olmayan kanıt karşı örneklerini arama.
+- Somut çözüm adımı aynı kalan ad/nesne değişimlerini eleme.
+- Gerçek hayat olgularını birincil kaynaklarla kontrol etme; gündelik hayatta mümkün olanı zorunluymuş gibi sunmama.
+- Kullanıcının bütün denemeleri görme isteği nedeniyle başarısız adayları da dürüst eleme notuyla saklama.
+
+TARAMA SINIRI
+
+Bu kolun bütün kaynakları bütün sayfalarıyla okunmadı; relevant bölümler ve açık web kayıtları okundu. Futility Closet, Neatorama, Project Gutenberg, FBI, Microsoft Research, müzeler ve üniversite/ödül kurumları arasında birden çok arama yapıldı. Tam metin yerine yalnız katalog veya ikincil döküm kullanıldığı yerde adayın sourceNote alanı bunu söyler. Dünya çapında özgünlük kanıtlandığı iddia edilmez.
+
+ÇAPRAZ DENETİME SORULAR
+
+- H01: 'kopyalanarak' şartı tesadüfî ad seçimi itirazını yeterince kapatıyor mu? Bir ihanet soruşturmasından çok kaynak kökeni dersi gibi mi kalıyor?
+- H02: Kalem izi olgusu gündelik bilgi sınırında mı, özel adli bilgi hissi mi veriyor? Açık uçlu biçim bunu adil yapıyor mu?
+- H03: Sorudaki maliyet ayrıntıları cevabı fazla mı söylüyor, yoksa gerekli adil ipuçları mı?
+- H04: Arkadaşın sorusu çözümün yarısını fazla açık mı ediyor? Bu cümle kaldırılırsa rastgele açıklama alanı gereğinden fazla genişliyor mu?
+- H05: Kaynaklı klasik olarak kaliteli ama yeni üretim beklentisine uyumu düşük; ana seçkiden ayrı tutulmalı mı?
+- H06: H02 ile birlikte tutulursa aynı mekanizmanın tersine çevrilmiş biçimi olarak gereksiz tekrar mı?
+
+Bu adayların hiçbirine yayın onayı verilmedi; alt ajan denetimi ve kullanıcının panel kararı bekleniyor.

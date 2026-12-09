@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P04",
+    "reviewer": "Yapı kolu bağımsız revizyon denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Son hâlinde mantıklı ve tamamlanmış bir mümkün amaç var: eski bisikletçi okulun ücretsiz onarımını sağlama yükünü taşıyor; işi şimdiye kadar kendi yapmış olması, bundan sonra mutlaka bizzat yapacağı anlamına gelmiyor. Rakibin açık ve miktar sınırı olmayan ücretsiz kampanyası aynı ihtiyacı karşılayabiliyor. Böylece okul ücretsiz hizmet alırken eski dükkânın ücretsiz iş yükü azalabilir ve ücretli işler için zamanı açılabilir. Bu kazanç ne okulun sözünün ihlaline ne de rakibin kesin zararına dayanıyor. Kendi somut kurgu olarak orta/kolay düzeyde tutulabilir.",
+    "objections": [
+      "Ücretsiz okul işi, sınırsız kampanya ve ücretli müşterilere dönüş aynı soruda açıkça verildiği için çözüm oldukça yakında. Bu iyi bir çıkar ayrımı ama çok zor bir bilmece veya büyük sürpriz diye sunulmamalı.",
+      "Eski bisikletçinin her koşulda net kazanç sağlayacağı kanıtlanmıyor; taşıma zamanı, onarımın sonuçlanması ve hizmet kalitesi gibi etkenler olabilir. Soru yalnız mümkün amacı soruyor ve cevap bunu 'aktarmış olabilir' diye kuruyor; bu sınır korunmalı.",
+      "Kampanya bir haftalık. Bu hamle mevcut birikmiş yükü hafifletebilir; okulun bütün gelecekteki aylık yükünden kalıcı olarak kurtulduğu sonucu çıkmaz.",
+      "Yeni tamircinin iş yükünün artması ticari zarar demek değildir; tanıtım ve ilerideki işbirliği bakımından yarar da sağlayabilir. Metnin bunu açıkça ayırması doğru.",
+      "'Okulun arabası' motorlu bir servis aracını da çağrıştırabilir. İtilen yük taşıma aracının 'el arabası' olduğu küçük bir sözcükle netleştirilebilir; içine hangi yükün konduğunu ayrıca baştan söylemek gerekmez."
+    ],
+    "proposedFix": "Esas soru/cevap kullanılabilir. Yalnız 'okulun arabasını' ifadesini 'okulun el arabasını' diye netleştir. İşi mutlaka bizzat yapma sözü verilmediği, mevcut edilgen 'onarılmasını üstlenmiş; şimdiye kadar kendisi yapıyormuş' anlatımıyla yeterince açık; cevabı ele veren yeni bir serbest-devir maddesi eklemeye gerek yok. Nihai sunumda kampanyanın rakibi kesin batırdığı, eski dükkâna her durumda kâr ettirdiği veya kalıcı aylık çözüm olduğu iddia edilmesin.",
+    "duplicateNote": "S16'da rakibin stok satın alması yeni üretime para sağlıyordu; P04'te satın alma, üretim çoğaltma veya para aktarımı yok, mevcut ücretsiz emek yükü açık hizmete yöneltiliyor. C03'te başarısızlık ek ödemesiyle katkı teşviki değişiyordu; burada ödül veya toplu karar yok. T04'te sahte tehlike rakibin fiziksel seçimini bilgi kaynağı yapıyordu; burada aldatıcı haber veya gizli bilgi edinme yok. Genel teşvik ve sıfır toplam olmayan sonuç ailesi ortak; aynı hazır somut hikâyenin nesne adları değişmiş biçimi görünmedi.",
+    "needsVisual": false
+  }
+]

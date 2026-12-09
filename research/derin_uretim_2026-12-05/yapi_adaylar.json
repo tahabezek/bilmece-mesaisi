@@ -1,0 +1,432 @@
+{
+  "created": "2026-12-05",
+  "author": "yapi_uretimi",
+  "status": "İlk üretim ve öz denetim tamamlandı; bağımsız çapraz denetim bekliyor.",
+  "scope": "Değişmez, topoloji, nesne ve süreç yapıları. Matematik problemi ve klasik tekrarı ayrıca işaretlendi.",
+  "candidates": [
+    {
+      "id": "Y01",
+      "title": "İki çivi, tek düşüş",
+      "question": "Bir çerçevecinin müşterisi iki sağlam çiviyi gösteriyor: “Tablo ikisine de bağlı dursun. Fakat hangisini sökersen sök, tablo öteki çivide asılı kalmasın; yere insin.” Tek parça esnek bir ip kullanılacak. Çiviler yerinde kalırken tablo düşmeyecek. İp kesilmeyecek, gevşek bir düğümün kendiliğinden çözülmesine güvenilmeyecek. Çerçeveci ipi nasıl dolayabilir?",
+      "answer": "İpin izlediği yol, sol çivinin çevresinde saat yönünde, sağ çivinin çevresinde saat yönünde, sol çivinin çevresinde ters yönde ve sağ çivinin çevresinde ters yönde birer dolaşım yapacak biçimde kurulabilir. Kısa gösterim A B A⁻¹ B⁻¹'tir. Kaynağın ilk şekli somut dolamayı gösterir.",
+      "reasoning": "İki çivi varken bu dolamalar birbirini serbestçe silemez. Sol çivi çekilince yalnız B B⁻¹, sağ çivi çekilince yalnız A A⁻¹ kalır; karşıt dolamalar çözülür ve ip artık hiçbir çiviye takılı değildir.",
+      "mechanism": "Brunnian bağ / birbirine bağımlı tutunma",
+      "misdirection": "İki destek, bir destekten mutlaka daha güvenlidir sezgisi.",
+      "strongestObjection": "Sürtünme veya yanlış dolama ipi asılı bırakabilir. Bu, topolojik bir düzen kurma problemidir; yayın için gerçek ipte veya doğru animasyonda uygulanıp görülmelidir. Yazılı A B A⁻¹ B⁻¹ tarifi tek başına gündelik izleyiciye yeterli değildir.",
+      "alternativeAnswers": [
+        "Aynı topolojik özelliği sağlayan farklı dolama düzenleri."
+      ],
+      "sourceUrls": [
+        "https://erikdemaine.org/papers/PictureHanging_TOCS/paper.pdf"
+      ],
+      "sourceNote": "Birincil çalışma okundu. İki çivili örnek özgün icat değil, A. Spivak'ın 1997'de sorduğu kaynaklı problemdir.",
+      "originality": "Kaynaklı problem; Türkçe çerçeveci kurgusu mekanik yenilik değildir.",
+      "difficulty": 4,
+      "quality": 4,
+      "selfVerdict": "Görsel deneme adayı; sözlü liste için otomatik seçilmesin.",
+      "estimatedReadSeconds": 35,
+      "archiveOverlap": "Bölümlerde çivi/tablo mekanizması bulunmadı.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y02",
+      "title": "Çarpışmalarla bitmeyen köprü",
+      "question": "Bir sergide, tek sıra ilerleyen küçük robotlar dar bir rayın üzerindedir. Hepsi aynı hızla yürür. İki robot karşılaşınca duraksamadan ikisi de geri döner. Rayın ucuna gelen robot kendiliğinden raydan çıkar. Görevli, robotların birbirlerini geri gönderip duracağını, serginin kapanışına yetişemeyeceğini düşünüyor. Rayın bir ucundan öbürüne yürümek bir dakika sürdüğüne göre bütün robotlar bir dakikada raydan çıkmış olur mu?",
+      "answer": "Evet. Robotların kimliklerini bırakıp yalnız konumlarına bakınca, çarpışıp geri dönmeleri birbirlerinin içinden geçmeleriyle aynı manzarayı verir. İçinden geçtiklerini düşünürsek her hareket en geç bir dakika içinde bir uca ulaşır.",
+      "reasoning": "Eşit hızlı iki robotun çarpışmasından sonraki iki hareket, robotların adlarını değiştirirsek hiç çarpışmamış iki hareketle aynıdır. Bütün sistem bu kimlik değişimleriyle çarpışmasız yürüyüşe eşdeğerdir.",
+      "mechanism": "Ayırt edilemeyen nesnelerde kimlikleri değiştirerek çarpışmayı silme",
+      "misdirection": "Tek tek robotların çok sayıda dönüşünü takip etmeye çalışmak.",
+      "strongestObjection": "Robotların boyu, dönüş süresi ve ivmelenmesi ihmal edilmeli; soru bunu açık bir sergi modeli olarak vermelidir. Gerçek robotlarda bir dakika üst sınırı kesin değildir. Ayrıca soru hız-zaman biçiminde ve kaynaklı klasik olduğu için kanal ölçütünde risklidir.",
+      "alternativeAnswers": [],
+      "sourceUrls": [
+        "https://math.hmc.edu/funfacts/ants-on-a-stick/"
+      ],
+      "sourceNote": "Harvey Mudd Math Fun Facts metni ve çözümü okundu.",
+      "originality": "Karınca probleminin robot anlatımı; yeni mekanizma iddiası yok.",
+      "difficulty": 3,
+      "quality": 3,
+      "selfVerdict": "Araştırma referansı / matematik hissi nedeniyle yedek.",
+      "estimatedReadSeconds": 40,
+      "archiveOverlap": "Kaynak arşivde anılıyor; bölüm kartlarında robot çarpışması bulunmadı.",
+      "needsVisual": false
+    },
+    {
+      "id": "Y03",
+      "title": "Arşivde yalnız bir takas",
+      "question": "Bir arşiv oyununda sekiz çalışanın dosyaları 1–8 numaralı sekiz çekmeceye birer tane konmuştur. Dosyalar da 1–8 numaralıdır. Her çalışan tek başına girip en çok dört çekmece açarak kendi dosyasını bulmalıdır; çıktığında her şeyi eski yerine koyar ve kimseye haber vermez. Öncesinde ortak bir plan yapabilirler. Bir yardımcı, oyun başlamadan bütün çekmeceleri görebilir ve yalnızca iki dosyanın yerini değiştirebilir. Yerleşim nasıl olursa olsun, bu tek takas herkesi kurtarabilir mi?",
+      "answer": "Evet. Çalışan kendi numarasındaki çekmeceden başlar; içinden çıkan numaranın çekmecesine geçer ve bu zinciri izler. Yardımcı, dosyaların oluşturduğu numara döngülerini inceler. Dörtten uzun bir döngü varsa, döngüde aralarında dört adım bulunan iki çekmecenin içeriğini değiştirerek uzun döngüyü en çok dörderlik iki döngüye böler. Yoksa değişiklik yapması gerekmez.",
+      "reasoning": "Sekiz elemanda dörtten uzun iki ayrı döngü olamaz. Tek uzun döngü de bir takasla 4 ve kalan uzunluk olarak bölünür. Bundan sonra herkes kendi numarasını en çok dört adımda bulur.",
+      "mechanism": "Permütasyon döngüsünü tek takasla bölme",
+      "misdirection": "Bir takas yalnız iki kişinin işine yarar sanmak.",
+      "strongestObjection": "Yardımcının takas yapmamasına da izin verilmelidir; “mutlaka tam bir takas” denirse kimlik yerleşiminde yine güvenli takas mümkündür ama gereksiz ayrıntı çıkar. Kurallar uzun ve oyun dünyası yapaydır; kanalda matematik/algoritma hissi güçlü olabilir.",
+      "alternativeAnswers": [
+        "Dörtten uzun döngü yoksa dörder sınırını bozmayacak küçük döngüler üzerinde güvenli bir takas da seçilebilir."
+      ],
+      "sourceUrls": [
+        "https://www.math.dartmouth.edu/~pw/solutions.pdf",
+        "https://applets.co.uk/prisoners/"
+      ],
+      "sourceNote": "Winkler'in Names in Boxes döngü yöntemi ile bir takas varyantı ayrı kaynaklarda incelendi. Sekiz kişilik ölçek yeni icat sayılmıyor.",
+      "originality": "Kaynaklı döngü yönteminin garantili tek-takas varyantı.",
+      "difficulty": 5,
+      "quality": 3,
+      "selfVerdict": "Uzun bölüm / oyun fikri; kısa sözel seçkide öncelikli değil.",
+      "estimatedReadSeconds": 65,
+      "archiveOverlap": "Önceki 14'te yok. 100 mahkûm kaynakları arşivde biliniyor.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y04",
+      "title": "Üç tuşla bütün şifreler",
+      "question": "Bir oyuncak kasanın yalnız 1, 2, 3 tuşları var. Şifre iki haneli. Sistem her basışta yalnız son iki tuşu okuyor; yanlış denemeden sonra sıfırlanmıyor. Şifreyi bilmeden en çok on basışta kasayı nasıl açarsın?",
+      "answer": "1121322331 dizisini girersin. Yan yana her iki hane, dokuz olası şifreden birini oluşturur: 11,12,21,13,32,22,23,33,31.",
+      "reasoning": "İlk basış henüz iki hane oluşturmaz. Sonraki dokuz basışın her biri yeni bir ikiliyi sınar; dizi dokuz ikiliyi tekrar etmeden kapsar.",
+      "mechanism": "Örtüşmeli denemeler / De Bruijn dizisi",
+      "misdirection": "Her yanlış şifreyi ayrı iki basış sanmak.",
+      "strongestObjection": "Bu aday kanalda 094-kilit olarak zaten var. Yeni değildir ve yeniden önerilmemelidir.",
+      "alternativeAnswers": [
+        "Dokuz ikiliyi kapsayan başka De Bruijn dizileri."
+      ],
+      "sourceUrls": [],
+      "sourceNote": "Yeni kaynak iddiası yok; doğrudan yerel 094-kilit.json tekrarına yakalandı.",
+      "originality": "Arşiv tekrarı.",
+      "difficulty": 3,
+      "quality": 1,
+      "selfVerdict": "Elendi: 094-kilit mekanizmasının aynısı.",
+      "estimatedReadSeconds": 25,
+      "archiveOverlap": "bolumler/094-kilit.json",
+      "needsVisual": false
+    },
+    {
+      "id": "Y05",
+      "title": "Çitin hangi tarafındasın?",
+      "question": "Bir arkeolog, tepeler yüzünden tamamı görünmeyen uzun bir sınır ipinin yanında çalışıyor. İpin iki ucu birbirine bağlı; tek bir kapalı sınır oluşturuyor ve kendi üzerinden geçmiyor. Arkeolog sınırın içinde mi dışında mı kaldığını bilmiyor. Uzakta, bu sınırın kesinlikle dışında olduğu bilinen kampı görüyor. İpin tamamını dolaşmadan bulunduğu tarafı nasıl anlayabilir?",
+      "answer": "Kampa doğru yürürken ipi kaç kez geçtiğini sayar. Tek sayıda geçiş yaptıysa başlangıçta içeride, çift sayıda geçiş yaptıysa dışarıdaydı. İpe yalnız değip geri dönmeyi geçiş saymaz.",
+      "reasoning": "Sınırı her gerçekten geçiş, içeri ve dışarı durumlarını değiştirir. Son durum dışarı olduğundan başlangıç durumu geçişlerin tek veya çift oluşundan bulunur.",
+      "mechanism": "Kapalı sınırda iç/dış durumunun geçişlerle değişmesi",
+      "misdirection": "Sınırın bütünü görülmeden bölgenin içinin bilinemeyeceği sezgisi.",
+      "strongestObjection": "İpin dallanmaması, kendiyle kesişmemesi ve kampın kesin dışarıda oluşu şart. Kaynaklı klasik ve tek-çift akrabaları nedeniyle özgün diye sunulamaz; fakat gerçek arkeoloji sınırı sahnesi yöntemi doğal kılar.",
+      "alternativeAnswers": [
+        "Kesin dışarıya çıkan herhangi bir rota kullanılabilir."
+      ],
+      "sourceUrls": [
+        "https://www.futilitycloset.com/2022/01/28/a-miserable-vacation/"
+      ],
+      "sourceNote": "Twine Island sorusu ve çözümü okundu. Arkeolog anlatımı yalnız yüzey uyarlamasıdır.",
+      "originality": "Kaynaklı topoloji bilmecesi.",
+      "difficulty": 3,
+      "quality": 3,
+      "selfVerdict": "Yedek; kısa ve doğal ama yeni icat değil.",
+      "estimatedReadSeconds": 35,
+      "archiveOverlap": "research/dunya_en_iyiler_1_ustalar.md içindeki 'bağdaki tel' ile aynı aile; yayınlanmış kart bulunmadı.",
+      "needsVisual": false
+    },
+    {
+      "id": "Y06",
+      "title": "Kesişmeyen kablolar",
+      "question": "Bir açık hava sergisinde zemine sabitlenmiş altı lamba ve altı priz var. Her lambaya bir priz bağlanacak, her priz yalnız bir kez kullanılacak. Kablolar yerde dümdüz uzanacak; yerden kaldırılamayacak ve birbirinin üzerinden geçemeyecek. Yerleri yeniden seçmek yasak. Teknik sorumlu, yerleşimi henüz görmeden 'Her durumda bunu yapabiliriz' diyor. Üç bağlantı noktasının aynı doğru üzerinde bulunmadığı biliniyorsa sorumlu haklı mı?",
+      "answer": "Evet. Bütün olası eşleştirmeler içinde toplam kablo uzunluğu en kısa olanı seç. İki kablo kesişseydi o ikisinin prizlerini çapraz biçimde değiştirerek toplam yolu kısaltabilirdin. Bu, en kısa seçildiğiyle çelişir. Dolayısıyla en kısa eşleştirmede kesişme yoktur.",
+      "reasoning": "Kesişme noktasında iki bağlantının uçlarını yeniden eşleştirmek, iki kırık yolu iki düz kirişe dönüştürür; üç nokta doğrusal olmadığından toplam uzunluk kesin azalır.",
+      "mechanism": "En iyi düzenin varsayımıyla kesişmeleri giderme / uç değiştirme",
+      "misdirection": "Yerleşim karmaşıksa kabloların kesişmesinin kaçınılmaz görünmesi.",
+      "strongestObjection": "Prizlerin özel voltaj/uyumluluk ayrımı ve alanda engel olmamalıdır. Bir genelleme kanıtı istediği ve hikâye soyut noktaların kostümüne dönüştüğü için kanalın matematik yasağına takılabilir.",
+      "alternativeAnswers": [
+        "Kesişen iki kablonun uçlarını değiştirip işlemi kesişme kalmayana kadar tekrarlamak."
+      ],
+      "sourceUrls": [
+        "https://www.gpeyre.com/blog/2026/11/02/noncrossing-matchings-catalan/"
+      ],
+      "sourceNote": "Optimal Planar Matching and Crossings başlıklı yazarın kendi açıklaması incelendi; kısa uç-değiştirme kanıtı yeniden kuruldu.",
+      "originality": "Bilinen geometrik eşleştirme ilkesine dayalı sergi kurgusu.",
+      "difficulty": 4,
+      "quality": 3,
+      "selfVerdict": "Matematik hissi nedeniyle yedek; güçlü bir fikir fakat hedef kanala sınırda.",
+      "estimatedReadSeconds": 45,
+      "archiveOverlap": "Bölümlerde aynı uç-değiştirme mekanizması bulunmadı.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y07",
+      "title": "Düğümü çözmeden ayrılmak",
+      "question": "İki kampçı bir ip oyununa katılıyor. Her birinin iki bileğine, tek ipin iki ucundaki gevşek halkalar geçirilmiş. İpler birbirinin arkasından geçtiği için iki kişi birbirine bağlı görünüyor. Elleri halkadan çıkarmak, düğümleri çözmek ve ipi kesmek yasak. İplerde çift kat ipin geçebileceği boşluk var. Kampçılar yine de birbirlerinden ayrılabilir mi?",
+      "answer": "Evet. Bir kişi diğerinin ipinin orta kısmından bir büküm alır. Bu çift kat bükümü kendi bilek halkasının altından parmaklara doğru geçirir; sonra bükümü elinin üzerinden öbür yana atar ve geri çeker. İpler ayrılır, bilek halkaları hiç çıkarılmaz.",
+      "reasoning": "İki ipin görünürdeki bağlantısı kapalı metal halkalar gibi değildir. Bilek halkasının içinden diğer ipin bir bükümünü geçirip eli dolaştırmak, bağlantıyı çözmek için gereken geçişi sağlar.",
+      "mechanism": "Kapalı halka sanılan bilekliğin çevresindeki geçiş boşluğu",
+      "misdirection": "İki ipin iki kapalı zincir halkası gibi birbirine geçirmiş olduğu varsayımı.",
+      "strongestObjection": "Kurulumun tam biçimi resim veya demonstrasyonla gösterilmeli; iki ipin yanlış bağlandığı her düzen çözülmez. Kaynaklı kamp etkinliğidir, dünya çapında yeni değildir.",
+      "alternativeAnswers": [
+        "Aynı geçiş öteki kişinin bileğinde de yapılabilir."
+      ],
+      "sourceUrls": [
+        "https://www.scienceworld.ca/resource/rope-handcuffs/",
+        "https://4h.extension.wisc.edu/files/2020/08/ItsInTheBag.pdf"
+      ],
+      "sourceNote": "Science World adımları ve Wisconsin Extension yönergesi karşılaştırıldı.",
+      "originality": "Kaynaklı fiziksel akıl oyunu.",
+      "difficulty": 4,
+      "quality": 4,
+      "selfVerdict": "Görsel uygulama adayı; iyi bir gerçek çekimle güçlü olabilir.",
+      "estimatedReadSeconds": 35,
+      "archiveOverlap": "Bölümlerde bileklik-ip çözme mekanizması bulunmadı.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y08",
+      "title": "İpi bırakmadan düğüm",
+      "question": "Masada düz bir ip duruyor. Bir ucunu sağ elinle, öbür ucunu sol elinle tutacaksın. İpi eline aldıktan sonra iki ucunu da bırakmadan ortasına bir basit düğüm atman isteniyor. İpi el değiştirmek de yasak. Başlamadan önce ne yaparsan bu işi başarırsın?",
+      "answer": "İpi almadan önce kollarını çapraz bağlarsın. Kolların çaprazken iki ucu kavrar, sonra kollarını açarsın; kollarındaki çaprazlık ipin düğümüne aktarılır.",
+      "reasoning": "İp tutulduktan sonraki yasak, başlangıçta kolların düz olması gerektiğini söylemez. Düğüm için gereken dolaşım, ipi almadan önce vücudun konumunda hazırlanır.",
+      "mechanism": "İşlem öncesi başlangıç durumunu değiştirmek",
+      "misdirection": "Bulmacanın ipin uçlarını tuttuktan sonra başladığını sanmak.",
+      "strongestObjection": "Bilinen ve kolay bir fiziksel numara. Üstelik 'başlamadan ne yaparsın' ifadesi cevabın yönünü fazla gösterir. Özgün veya üst düzey diye sunulmamalı.",
+      "alternativeAnswers": [],
+      "sourceUrls": [
+        "https://www.scienceworld.ca/resource/all-tied-knots/"
+      ],
+      "sourceNote": "Science World'un kaynak uygulaması okundu.",
+      "originality": "Kaynaklı klasik numara.",
+      "difficulty": 2,
+      "quality": 2,
+      "selfVerdict": "Elendi: bilinirlik ve kolaylık; yalnız arşiv referansı.",
+      "estimatedReadSeconds": 25,
+      "archiveOverlap": "Bölüm kartı bulunmadı, ancak yeni bir mekanizma sayılmaz.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y09",
+      "title": "Tamir ettiği zinciri parçalayan kuyumcu",
+      "question": "Bir kuyumcunun önünde dörder değil, üçer halkalık dört küçük zincir parçası var. Müşteri bunların on iki halkalık tek bir kapalı kolye yapılmasını istiyor. Kuyumcu üç halkayı açıp yeniden kapatabilecek kadar işçilik ücreti alıyor. Müşteri, dört parçayı birleştirmek için dört bağlantı gerekeceğini söylüyor. Kuyumcu nasıl yapabilir?",
+      "answer": "Dört parçadan birinin üç halkasını tamamen açar. O parçayı korumaya çalışmaz; üç halkayı bağlayıcı olarak kullanıp kalan üç zincir parçasını birbirine kapalı bir halka şeklinde ekler.",
+      "reasoning": "Başlangıçtaki dört parçanın dördünü de bütün korumak gerekmez. Bir parça bağlantı malzemesine dönüşünce geriye yalnız üç ana parça ve üç birleşme kalır.",
+      "mechanism": "Bağlanacak parçalardan birini bağlayıcı malzemeye dönüştürme",
+      "misdirection": "Bütün parçaların başlangıçtaki biçimini koruması gerektiği varsayımı.",
+      "strongestObjection": "Çok bilinen zincir klasiğidir. Üç açma kapamaya rağmen işlemi anlayınca hâlâ küçük sayma vardır. Kullanıcıya yeni üretim diye sunulamaz.",
+      "alternativeAnswers": [],
+      "sourceUrls": [
+        "https://u.osu.edu/odmp/2016/10/30/rich-math-problem-1180-42/",
+        "https://www.gutenberg.org/cache/epub/16713/pg16713-images.html"
+      ],
+      "sourceNote": "Ohio problem kaydı arama sonucunda, Dudeney 421 zincir ailesi tam metinde görüldü. Dört eşit parça klasik varyanttır.",
+      "originality": "Kaynaklı klasik; yeniden adlandırma.",
+      "difficulty": 3,
+      "quality": 2,
+      "selfVerdict": "Elendi: klasik kostümü ve küçük optimizasyon problemi.",
+      "estimatedReadSeconds": 30,
+      "archiveOverlap": "Yayın kartı bulunmadı; klasik olduğu açık.",
+      "needsVisual": false
+    },
+    {
+      "id": "Y10",
+      "title": "Aşağı inerken ipini geri almak",
+      "question": "Bir dağcı yüksek bir duvarın üstünde kalmış. Yolun ortasında bir sahanlık ve bir bağlama halkası, en üstte de bir bağlama halkası var. Elindeki ip, duvarın dörtte üçü uzunluğunda. Kesebilir ve düğüm atabilir. İp uçlarında ve düğümlerde harcanan payı bu düşünce oyununda ihmal ediyoruz. Dağcı, ortadaki sahanlığa inip oradan yere nasıl ulaşır?",
+      "answer": "İpi duvarın yarısı ve dörtte biri uzunluğunda iki parçaya ayırır. Kısa parçanın bir ucuna halka yapıp diğer ucunu üstteki sabit halkaya bağlar. Uzun parçayı bu ilmekten ikiye katlayarak geçirir; aşağı sarkan iki ucu sahanlığa ulaşır. İki ucu birlikte tutup iner. Sahanlığa varınca uzun ipin bir ucunu çekip ipi ilmekten geri alır; uzun parçayı sahanlıktaki halkaya bağlayıp yere iner.",
+      "reasoning": "İlk inişin son kısmında ip çift kat kullanılır; uzun parça üstte düğümle sabitlenmediği için aşağıdan geri alınabilir. Aynı uzun parça ikinci inişte tek kat kullanılır.",
+      "mechanism": "Geçici bağlantıyla kullanılan malzemeyi yeniden geri kazanmak",
+      "misdirection": "İlk inişte kullanılan bütün ipin tepede kalacağını sanmak.",
+      "strongestObjection": "Matematiksel uzunluk oranları kurulumun omurgası. Gerçek tırmanış uygulaması için düğüm payı ve güvenlik ayrıntıları yoktur; bunu gerçek dağcılık önerisi olarak sunmamak gerekir. Kullanıcının matematik problemi tercihine uymuyor.",
+      "alternativeAnswers": [],
+      "sourceUrls": [
+        "https://people.cs.umass.edu/~pthomas/LogicPuzzles.html"
+      ],
+      "sourceNote": "Mountain Climber başlıklı kaynaklı problem; farklı bir özgün kurgu iddiası yok.",
+      "originality": "Kaynaklı ip problemi.",
+      "difficulty": 4,
+      "quality": 2,
+      "selfVerdict": "Elendi: oran problemi, uzun teknik anlatım ve gerçek uygulama ayrıntıları.",
+      "estimatedReadSeconds": 50,
+      "archiveOverlap": "Kaynak arşivlerinde bulunabilir; bölüm kartında benzeri görülmedi.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y11",
+      "title": "İki nöbet listesi",
+      "question": "Bir klinikte sekiz boş nöbet var. Her nöbet için gönüllü tam iki hemşire var; her hemşire de tam iki farklı nöbete gönüllü olmuş. Başhemşire iki ayrı çizelge hazırlamak istiyor. Her çizelgede her nöbete bir kişi yazılacak ve her hemşire tam bir nöbet alacak. Gönüllüler kim olursa olsun, bunu yapabilecek mi?",
+      "answer": "Evet. Bir nöbetten bir hemşire seçip ilk çizelgeye yaz; o hemşirenin öteki gönüllü olduğu nöbeti ikinci çizelgeye yaz. O nöbetteki öteki hemşireyi ilkine, onun öteki nöbetini ikinciye geçirerek zinciri sürdür. Zincir başlangıca döner. Kalan bağımsız zincirlerde de aynısını yap.",
+      "reasoning": "Her nöbet ve her hemşire iki bağlantılı olduğu için yapı kapalı, nöbet-hemşire diye dönüşümlü döngülerden oluşur. Bağlantıları dönüşümlü iki listeye dağıtmak iki tarafta da birer bağlantı bırakır.",
+      "mechanism": "Döngüleri dönüşümlü iki eşleştirmeye ayırma",
+      "misdirection": "Her nöbeti tek tek seçmenin sonunda bir hemşireyi iki kez kullanmak zorunda bırakacağı kaygısı.",
+      "strongestObjection": "Bir yöntem kanıtı ve gizli bir eşleştirme teoremi var; hikâye oldukça doğal olsa da sonuç 'her durumda' genellemesi. Y03 ile ikisi birlikte seçilirse döngü mekanizması tekrarı olur.",
+      "alternativeAnswers": [
+        "Her bağımsız döngünün ilk çizelge rengini tersinden başlatmak."
+      ],
+      "sourceUrls": [
+        "https://www.pme-math.org/journal/issues/PMEJ.Vol.9.No.3.pdf"
+      ],
+      "sourceNote": "Her satır/sütunda iki işaret bulunan tabloyu iki renge ayırma problemi ve Hess çözümü incelendi; nöbet hikâyesi bu çalışma için yazıldı.",
+      "originality": "Bilinen çift dereceli eşleştirme ilkesinden klinik kurgusu.",
+      "difficulty": 4,
+      "quality": 3,
+      "selfVerdict": "Yedek; doğal protokol ama kısa videoda soyut kalabilir.",
+      "estimatedReadSeconds": 40,
+      "archiveOverlap": "Aynı iki-nöbet mekanizması bölüm kartlarında bulunmadı.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y12",
+      "title": "Topun dönmediği üçgen",
+      "question": "Okul bahçesinde öğrenciler yerlerini değiştirmeden bir oyun oynuyor. Topu alan kişi, topu kendisine kimin attığına bakmadan, her seferinde kendisine en yakın öğrenciye atıyor. Bütün öğrenci çiftlerinin uzaklıkları birbirinden farklı. Bir çocuk, topun sonunda üç kişilik bir turda dönüp durduğunu anlatıyor: Ali'den Buse'ye, Buse'den Can'a, Can'dan Ali'ye. Öğretmen bunun olamayacağını söylüyor. Neden?",
+      "answer": "Üçlüde en uzun olan bağlantıyı düşün. O bağlantı üzerinden top atan çocuğun üçlüdeki öteki komşusu ona daha yakındır. Bu yüzden o çocuk en uzun bağlantıyı zaten seçmezdi.",
+      "reasoning": "Ali Buse'yi seçtiyse AB<AC; Buse Can'ı seçtiyse BC<AB; Can Ali'yi seçtiyse AC<BC gerekir. Bu üçü birlikte AC<BC<AB<AC gibi imkânsız bir sıralama oluşturur.",
+      "mechanism": "Sıkı yakınlık tercihinde uzun çevrimi en büyük kenarla bozma",
+      "misdirection": "Kişilerin birbirlerine en yakın olmasının üçlü olarak da döngü oluşturabileceği düşüncesi.",
+      "strongestObjection": "'En yakın' kişiler sabit kalmalı; topu atan çocuk yer değiştirirse kanıt çöker. Üçlü özel durum hızlı çözülür; genel halkada daha derin ama metin daha soyut olur. Geometrik eşitsizlik hissi var.",
+      "alternativeAnswers": [
+        "Üç bağlantının en kısasından başlayıp iki kişinin birbirini tercih edeceğini göstermek."
+      ],
+      "sourceUrls": [],
+      "sourceNote": "Bu çalışma için kuruldu; en yakın komşu çizgelerinin bilinen yapısına dayanır. Dünya çapında özgünlük iddiası yok.",
+      "originality": "Bilinen yapısal fikirden bu çalışma için oyun kurgusu.",
+      "difficulty": 3,
+      "quality": 3,
+      "selfVerdict": "Yedek; hikâyesi doğal, sürprizi orta.",
+      "estimatedReadSeconds": 35,
+      "archiveOverlap": "Yakınlık çevrimi bölüm kartlarında bulunmadı.",
+      "needsVisual": false
+    },
+    {
+      "id": "Y13",
+      "title": "Çakışmayan iki kaçış koridoru",
+      "question": "Dikdörtgen biçimindeki bir bodrumun duvarlarında saat yönünde A, B, C, D adlı dört kapı var. Müteahhit, bodrumun sınırları içinde A'yı C'ye, B'yi D'ye bağlayan iki ayrı koridor yaptığını söylüyor. Koridorlar aynı seviyede, birbirine bağlanmıyor, kesişmiyor; biri ötekinin altından veya üstünden de geçmiyor. Bir mimar, çizimi görmeden bu anlatımın yanlış olduğunu söylüyor. Neden?",
+      "answer": "A'dan C'ye uzanan ilk koridor bodrumu iki tarafa ayırır. Duvar çevresindeki sıra A-B-C-D olduğundan B ve D karşı taraflarda kalır. Onları aynı seviyede bağlayacak yol ilk koridordan geçmek zorundadır.",
+      "reasoning": "Dikdörtgen içinde sınırdaki karşılıklı noktaları birleştiren kesintisiz bir yol, sınırın iki farklı yayını birbirinden ayırır. B ile D bu farklı yaylar üzerinde bulunur.",
+      "mechanism": "Sınırdaki dönüşümlü uçların düzlemde ayrılması",
+      "misdirection": "Koridoru yeterince dolandırınca her iki yolun da sığabileceği düşüncesi.",
+      "strongestObjection": "Bu bir düzlemsel yol çizme/olmama problemi. Gerçek bodrumda farklı kat veya ortak bölüm seçenekleri doğal olduğundan hepsini kapatan şartlar metni yapaylaştırıyor.",
+      "alternativeAnswers": [
+        "Müteahhidin anlatımını kurtarmak için farklı kat, kesişen ortak hol veya bina dışına çıkan yol gerekir; bunlar soruda kapalı."
+      ],
+      "sourceUrls": [
+        "https://www.gutenberg.org/files/16713/16713-h/16713-h.htm"
+      ],
+      "sourceNote": "Dudeney'nin yol problemleriyle akraba; dört dönüşümlü uç özel durumu burada bağımsız olarak kuruldu. Birebir kaynağı olduğu iddia edilmiyor.",
+      "originality": "Bilinen düzlem-ayırma fikrinden yeni kısa anlatım.",
+      "difficulty": 3,
+      "quality": 2,
+      "selfVerdict": "Elendi: fazla kapatma şartı ve zayıf hikâye.",
+      "estimatedReadSeconds": 40,
+      "archiveOverlap": "039 zeminiyle aynı mekanizma değil, fakat görsel geometri ailesi tekrar riski var.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y14",
+      "title": "Dolum makinesinin sahte kaydı",
+      "question": "Bir dolum makinesinde A, B, C etiketli üç şişe üç yuvalı bir döner tablaya sabitlenmiş. Tablanın hareketi yalnız birer yuvalık sağa veya sola dönüş. Şişeler sökülmezse soldan başlayıp çevre boyunca okunan sıra yalnız tablanın dönüşüyle değişiyor. Usta akşam raporuna, yüzlerce dönüşten sonra başlangıçtaki A-B-C sırasının A-C-B olduğunu yazıyor. Raporun hangi kısmı imkânsız?",
+      "answer": "Yalnız dönerek sıra tersine çevrilemez. Dönüşler A-B-C'yi B-C-A veya C-A-B yapabilir; A-C-B yapamaz. Ya bir şişe sökülüp yeniden yerleştirilmiştir ya etiket değişmiştir ya da rapor yanlıştır.",
+      "reasoning": "Döner tablada başlangıç noktasını değiştirmek, çevre boyunca hangi şişenin hangisini izlediğini değiştirmez.",
+      "mechanism": "Dairesel sıranın dönmeyle korunması",
+      "misdirection": "Çok sayıda sağ-sol hareketin her sıralamayı üretebileceği düşüncesi.",
+      "strongestObjection": "Üç şişede mümkün sıralamalar çok az; düşündürme süresi kısa. 'Soldan başlayıp çevre boyunca' ifadesi gerçek görüntüde açık yön gerektirir. Daha çok şişe eklemek mekanizmayı derinleştirmez.",
+      "alternativeAnswers": [
+        "Tabla ters çevrildiyse sıra aynalanabilir; soruda yalnız aynı düzlemde dönüşe izin verilmiştir."
+      ],
+      "sourceUrls": [],
+      "sourceNote": "Bu çalışma için kısa bir süreç kurgusu. Çembersel sıra değişmezi bilinen fikir.",
+      "originality": "Bu çalışma için kurgu; temel fikir yeni değildir.",
+      "difficulty": 2,
+      "quality": 2,
+      "selfVerdict": "Elendi: kolay, güçlü bir aha üretmiyor.",
+      "estimatedReadSeconds": 30,
+      "archiveOverlap": "Dairesel tren sayma 055 ile aynı çözüm değil; yine de dairesel düzen akrabalığı var.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y15",
+      "title": "Kesilmeyen taş yolu",
+      "question": "Bir usta, 6'ya 6 küçük kareden oluşan avluyu ikişer kare kaplayan 18 dikdörtgen taşla boşluksuz döşemiş. Belediye, avluyu boydan boya düz bir çizgiyle iki parçaya ayıracak; çizgi yalnız kare sınırlarından geçebilir. Usta, 'Taşları öyle kilitledim ki hangi yatay veya dikey hattı seçersen seç en az bir taşı kesersin' diyor. Bu iddia doğru olabilir mi?",
+      "answer": "Hayır. Her iç yatay veya dikey hat, kesişiyorsa en az iki taşı keser; bir taşın yalnız yarısı öte yana geçemez, yoksa kalan karelerin tekliği döşemeyi bozar. On iç hattın hepsini engellemek için en az 20 taş gerekirdi. Oysa 18 taş var. En az bir hat boştur.",
+      "reasoning": "Her taş tam bir iç kare hattını örter. On çizgiyi en az ikişer taşla örtmek 20 ayrı taş gerektirir.",
+      "mechanism": "Bütün olası geçitleri tıkamak için gereken örtü sayısı",
+      "misdirection": "Bütün taşlar birbirine kenetlenmiş görünüyorsa düz geçişin de engelleneceği düşüncesi.",
+      "strongestObjection": "Tam bir kombinatorik sayma kanıtı; kullanıcı açıkça matematik problemi istemiyor. Ayrıca 039-kolonlu-oda ile nesne yüzeyi çok yakın. Yayın seçkisine alınmamalı.",
+      "alternativeAnswers": [],
+      "sourceUrls": [
+        "https://faculty.ksu.edu.sa/sites/default/files/extraexamples_1_7.pdf",
+        "https://www.cut-the-knot.org/Curriculum/Combinatorics/DominoCovering.shtml"
+      ],
+      "sourceNote": "6x6 fault-line problemi ve iki-bağlantı sayımı doğrulandı.",
+      "originality": "Kaynaklı matematik problemi.",
+      "difficulty": 4,
+      "quality": 2,
+      "selfVerdict": "Elendi: matematik ve 039'a yakın yüzey.",
+      "estimatedReadSeconds": 40,
+      "archiveOverlap": "039-kolonlu-oda farklı kanıt ama aynı döşeme ailesi.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y16",
+      "title": "Boş depoyla tam tur",
+      "question": "Akaryakıt sıkıntısı sırasında bir adanın çevre yolunda tam tur atman gerekiyor. Yol üzerindeki istasyonlarda kalan yakıtların toplamı tam bir tura yetiyor. Depon boş; fakat yolculuğa hangi istasyondan başlayacağını seçebilirsin. Depo bir turluk yakıtı alabiliyor ve tüketim yol boyunca aynı. İstasyonların aralıkları ve yakıt payları nasıl dağılmış olursa olsun bir başlangıç noktası bulabilir misin?",
+      "answer": "Evet. Önce depoda fazladan yakıt varmış gibi bir tam tur hayal et; her istasyona varıştaki yakıtı izle. Yakıtın en düşük olduğu istasyonu başlangıç yap. Hayalî yolculukta onun altına hiç inilmediğine göre o noktayı sıfır kabul ederek gerçek yolculuğu tamamlayabilirsin.",
+      "reasoning": "Toplam alınan ve harcanan yakıt eşit olduğundan bir turdaki net değişim sıfırdır. Yakıt çizgisinin en düşük noktasından başlamak bütün kısmi toplamları sıfır veya pozitif yapar.",
+      "mechanism": "Sürecin en düşük noktasını yeni başlangıç seçme",
+      "misdirection": "Bazı istasyonlarda bir sonraki durağa yetmeyecek kadar az yakıt bulunmasının her başlangıcı bozacağı düşüncesi.",
+      "strongestObjection": "Bir 'her durumda' teoremi ve toplam/ara değer düşüncesi; doğrudan algoritma problemi. research arşivinde daha önce çok kez adaylaştırılmış. Kullanıcının yeni kurgu beklentisine tam uymuyor.",
+      "alternativeAnswers": [
+        "Başarısız başlanılan noktaları bir sonraki yakıtın bittiği durakta atlayarak bir başlangıç aramak."
+      ],
+      "sourceUrls": [
+        "https://www.cut-the-knot.org/proofs/GasStations.shtml",
+        "https://math.dartmouth.edu/news-resources/electronic/puzzlebook/book/book.pdf"
+      ],
+      "sourceNote": "Cut-the-knot başlığı ve Winkler'in Gasoline Crisis metni arama önizlemesinde görüldü; minimum-yakıt kanıtı bağımsız yeniden kuruldu.",
+      "originality": "Kaynaklı matematiksel düşünce problemi.",
+      "difficulty": 4,
+      "quality": 2,
+      "selfVerdict": "Elendi: arşivde tekrarlanan matematik problemi.",
+      "estimatedReadSeconds": 45,
+      "archiveOverlap": "research/dunya_en_iyiler_1_ustalar.md ve seçme raporlarında aynı mekanizma var.",
+      "needsVisual": false
+    },
+    {
+      "id": "Y17",
+      "title": "Kopmamış uçların örgüsü",
+      "question": "Bir derici, tek parça bir deri şeridin ortasına iki uzun yarık açıyor. Böylece ortası üç şeride ayrılıyor ama her iki uç da tek parça kalıyor. Deriyi kesmeden, uçlardaki bağlantıları sökmeden ve yapıştırma yapmadan ortayı bildiğimiz üçlü saç örgüsü biçimine getiriyor. Serbest uç yoksa bu örgüyü nasıl yapmış olabilir?",
+      "answer": "Üçlü örgüyü üstten kısa bir bölüm örerken alt tarafta ters dolaşımlar oluşmasına izin verir. Sonra üç şeridin bağlı kaldığı alt ucun tamamını şeritler arasındaki açıklıklardan geçirip bu ters dolaşımları açar. Örgü ile bütün alt ucu geçirme adımları dönüşümlü yapılınca iki uç kopmadan düz bir örgü oluşur.",
+      "reasoning": "Örgü atarken her bir şeridin ucunu ayrı ayrı serbest bırakmak tek yol değildir. Şeritlerin ortak alt ucunu aralıklardan geçirmek, alt tarafta biriken dolaşımı kaldırır ve üstteki örgüyü bırakır.",
+      "mechanism": "Serbest tekil uç yerine ortak bağlantı ucunu geçirme / kapalı uçlu örgü",
+      "misdirection": "Saç örgüsünü yalnız üç serbest ucu birbirinin üstünden geçirmekle yapabileceğimiz alışkanlığı.",
+      "strongestObjection": "Bu fikir sözle eksiksiz uygulanamayacak kadar uzamsaldır. Referans çözümün fiziksel bir deri/kâğıt şeritte denenmesi ve adımların gösterilmesi gerekir. Bilmece olarak sıradan bir tahminle değil, gerçek uygulama ile tamamlanır.",
+      "alternativeAnswers": [
+        "Aynı kapalı uçlu örgüyü farklı geçirme sıralarıyla yapmak."
+      ],
+      "sourceUrls": [
+        "https://www.gathering4gardner.org/g4g10gift/puzzles/Uehara_Ryuhei-Impossible_Origami_Puzzles.pdf",
+        "https://leathercrafttools.com/contents/school.jsp?id=24",
+        "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Leatherwork.pdf"
+      ],
+      "sourceNote": "Uehara'nın birincil makalesi ile deri işi uygulama yönergeleri karşılaştırıldı. Mystery Braid / Trick Braid olarak bilinir.",
+      "originality": "Gerçek el sanatından kaynaklı nesneli bilmece; yeni icat değildir.",
+      "difficulty": 4,
+      "quality": 4,
+      "selfVerdict": "Görsel uygulama adayı; doğal hikâyesi ve güçlü çıkmazı var.",
+      "estimatedReadSeconds": 30,
+      "archiveOverlap": "Bölüm kartlarında kopmamış uçlu örgü bulunmadı.",
+      "needsVisual": true
+    },
+    {
+      "id": "Y18",
+      "title": "Kartpostalın içinden geçmek",
+      "question": "Bir çocuk dedesine küçük bir kartpostal ve makas veriyor: “Bu kartpostalda bir delik aç. Sonra o delikten bütün gövdenle geç. Kâğıt tek parça kalacak; kesilmiş parçaları yeniden birleştirmek, yapıştırmak ve yırtmak yok.” Dede kartpostalı büyütmeden bunu nasıl yapabilir?",
+      "answer": "Kartı ikiye katlar. Kat yerinden ve karşı kenardan dönüşümlü, kenara kadar ulaşmayan sık kesikler açar. Kat yerini de iki uç bağlantısını koruyarak keser. Açılınca kartpostal büyük ve tek parça bir zikzak halka hâline gelir; gövde o halkanın içinden geçer.",
+      "reasoning": "Kartın alanını büyütmek gerekmiyor. Kesikler, kısa dış sınırı katlanıp açılabilen çok uzun bir iç sınıra dönüştürüyor.",
+      "mechanism": "Alanı büyütmeden sınır uzunluğunu açığa çıkarma",
+      "misdirection": "Deliğin, kartpostalın düz kaldığı biçimin içinde büyütülmesi gerektiğini sanmak.",
+      "strongestObjection": "Çok bilinen çocuk etkinliği; kullanıcının 'basite kaçma' talebi için üst düzey aday sayılmamalı. Ayrıca kesim şeması olmadan çözüm belirsiz kalır.",
+      "alternativeAnswers": [
+        "Farklı zikzak veya spiral kesim düzenleri."
+      ],
+      "sourceUrls": [
+        "https://chicagoacs.org/articles/441",
+        "https://prod-cms.scouts.org.uk/media/12696/scotland-spring-2016.pdf"
+      ],
+      "sourceNote": "American Chemical Society Chicago ve Scouts uygulama şemaları görüldü.",
+      "originality": "Kaynaklı klasik kesme numarası.",
+      "difficulty": 2,
+      "quality": 2,
+      "selfVerdict": "Elendi: bilinirlik, kolaylık ve görsel numara ağırlığı.",
+      "estimatedReadSeconds": 30,
+      "archiveOverlap": "126-dokuzun-yarisi kesme ailesinde; birebir aynı değil.",
+      "needsVisual": true
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "not": "Bağlantı sayısı okunan sayfa sayısı değildir. Doğrudan okuma, indeks pasajı, erişim sınırı ve esin/uyarlama ayrımları kartın kaynak notunda yer alır.",
+  "kaynaklar": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs6840/2017sp/lecnotes/lec01pdf.pdf",
+      "adaylar": [
+        "D6-B06"
+      ]
+    },
+    {
+      "url": "https://www.swissinfo.ch/eng/demographics/the-weirdest-match-ever/6553644",
+      "adaylar": [
+        "D6-B06"
+      ]
+    },
+    {
+      "url": "https://rafa.org.uk/blog/2023/10/11/vaulting-horse-the-other-great-escape/",
+      "adaylar": [
+        "D6-A01"
+      ]
+    },
+    {
+      "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/50045",
+      "adaylar": [
+        "D6-A01"
+      ]
+    },
+    {
+      "url": "https://www.mi5.gov.uk/history/world-war-ii/agent-garbo",
+      "adaylar": [
+        "D6-A02"
+      ]
+    },
+    {
+      "url": "https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf",
+      "adaylar": [
+        "D6-B01"
+      ]
+    },
+    {
+      "url": "https://developer.apple.com/library/archive/documentation/Security/Conceptual/SecureCodingGuide/Articles/RaceConditions.html",
+      "adaylar": [
+        "D6-B07"
+      ]
+    },
+    {
+      "url": "https://codeql.github.com/codeql-query-help/java/java-toctou-race-condition/",
+      "adaylar": [
+        "D6-B07"
+      ]
+    },
+    {
+      "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2644092/water-shortage/",
+      "adaylar": [
+        "D6-A03"
+      ]
+    },
+    {
+      "url": "https://www.nsa.gov/portals/75/documents/about/cryptologic-heritage/historical-figures-publications/publications/wwii/priceless_advantage.pdf",
+      "adaylar": [
+        "D6-A03"
+      ]
+    },
+    {
+      "url": "https://www.ius.uzh.ch/dam/jcr:b7ac977e-aa63-4bd0-bdc1-de508325fb8e/Gneezy_%20Uri%20and%20Aldo%20Rustichini_%20A%20Fine%20is%20a%20Price.pdf",
+      "adaylar": [
+        "D6-B03"
+      ]
+    },
+    {
+      "url": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/stasser_titus_unsharedinfogroupdisc_jpsp1985.pdf",
+      "adaylar": [
+        "D6-B05"
+      ]
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-gpo115577/pdf/GOVPUB-D110-PURL-gpo115577.pdf#page=71",
+      "adaylar": [
+        "D6-D01"
+      ]
+    },
+    {
+      "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/weaving-the-tangled-web-lsco-volume-1.pdf#page=71",
+      "adaylar": [
+        "D6-D01"
+      ]
+    },
+    {
+      "url": "https://www.history.co.uk/articles/operation-dissimulation-ww2-s-biggest-deceptions-and-duplicities",
+      "adaylar": [
+        "D6-D01"
+      ]
+    },
+    {
+      "url": "https://www.gutenberg.org/files/33936/33936-h/33936-h.htm",
+      "adaylar": [
+        "D6-B04"
+      ]
+    },
+    {
+      "url": "https://cwe.mitre.org/data/definitions/367.html",
+      "adaylar": [
+        "D6-C01"
+      ]
+    },
+    {
+      "url": "https://marginalrevolution.com/marginalrevolution/2005/05/assurance_contr.html",
+      "adaylar": [
+        "D6-C03"
+      ]
+    },
+    {
+      "url": "https://mason.gmu.edu/~atabarro/PrivateProvision.pdf",
+      "adaylar": [
+        "D6-C03"
+      ]
+    },
+    {
+      "url": "https://people.csail.mit.edu/rivest/pubs/RS07.pdf",
+      "adaylar": [
+        "D6-C04"
+      ]
+    },
+    {
+      "url": "https://homepage.divms.uiowa.edu/~jones/voting/nist2005chain.pdf",
+      "adaylar": [
+        "D6-C04"
+      ]
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~biglou/reCAPTCHA_Science.pdf",
+      "adaylar": [
+        "D6-C05"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18703711/",
+      "adaylar": [
+        "D6-C05"
+      ]
+    },
+    {
+      "url": "https://www.jewelers.org/2024/10/01/recovering-precious-metals-in-the-shop/",
+      "adaylar": [
+        "D6-A07"
+      ]
+    },
+    {
+      "url": "https://www.jewellerytrainingsolutions.com.au/pages/jts-blog",
+      "adaylar": [
+        "D6-A07"
+      ]
+    },
+    {
+      "url": "https://www.ithaquecoaching.com/wp-content/uploads/2014/11/AbileneParadoxJerryHarvey.pdf",
+      "adaylar": [
+        "D6-B02"
+      ]
+    },
+    {
+      "url": "https://www.wipo.int/en/web/patents/faq_patents",
+      "adaylar": [
+        "D6-B08"
+      ]
+    },
+    {
+      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2017-09/rarc-wp-14-003_0.pdf",
+      "adaylar": [
+        "D6-B08"
+      ]
+    },
+    {
+      "url": "https://jacobsschool.ucsd.edu/news/release/1150?id=1150",
+      "adaylar": [
+        "D6-C02"
+      ]
+    },
+    {
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/DARPA/15-F-0059_SHREDDER_CHALLENGE_FISCAL_YEAR_2012_RPT.pdf",
+      "adaylar": [
+        "D6-C02"
+      ]
+    },
+    {
+      "url": "https://us.macmillan.com/books/9780374533656/whatmoneycantbuy/",
+      "adaylar": [
+        "D6-C06"
+      ]
+    },
+    {
+      "url": "https://www.thisamericanlife.org/433/transcript",
+      "adaylar": [
+        "D6-C07"
+      ]
+    },
+    {
+      "url": "https://www.vhnd.com/2020/04/04/never-before-heard-alex-van-halen-interview-from-1981/",
+      "adaylar": [
+        "D6-C07"
+      ]
+    },
+    {
+      "url": "https://www.smithsonianmag.com/arts-culture/why-did-van-halen-demand-concert-venues-remove-brown-mms-from-the-menu-180982570/",
+      "adaylar": [
+        "D6-C07"
+      ]
+    },
+    {
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "adaylar": [
+        "D6-C08"
+      ]
+    }
+  ]
+}

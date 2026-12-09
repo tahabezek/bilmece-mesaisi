@@ -1,0 +1,107 @@
+{
+  "records": 15,
+  "ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "checks": {
+    "S01": {
+      "errors": 0
+    },
+    "S02": [
+      {
+        "target": "okul",
+        "winner": "okul"
+      },
+      {
+        "target": "han",
+        "winner": "han"
+      },
+      {
+        "target": "istasyon",
+        "winner": "istasyon"
+      }
+    ],
+    "S03": [
+      {
+        "pairs": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "D"
+          ]
+        ],
+        "blocks": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "D"
+          ]
+        ],
+        "blocks": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      {
+        "pairs": [
+          [
+            "A",
+            "D"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "blocks": [
+          [
+            "A",
+            "C"
+          ]
+        ]
+      }
+    ],
+    "S07": {
+      "errors": 0,
+      "cases": 28
+    },
+    "S15": {
+      "runs": 336,
+      "transcripts": 84,
+      "possibleKillerCounts": [
+        2
+      ],
+      "errors": 0
+    }
+  }
+}

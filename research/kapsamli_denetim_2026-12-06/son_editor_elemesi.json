@@ -1,0 +1,9 @@
+[
+  {"sourceAuditId":"P-D6-C08","reason":"Erişim ile mülkiyetin farklı olduğunu söylemek doğru bir kanıt sınırı, ancak mevcut sorunun hazır deneyine tek olağan karşıörnek vermek yeterli oluyor; keşif payı düşük."},
+  {"sourceAuditId":"P-D6-A05","reason":"Cam altındaki izden son yerleşme sırasını okumak fazla doğrudan; bu anlatım temiz güçlü liste için yeterince düşündürücü bulunmadı."},
+  {"sourceAuditId":"P-D5-H01","reason":"İki ayrı kopyaya ait iki ayırt edici adın bir metinde bulunması kaynakları doğrudan gösteriyor; mevcut biçimde asıl soru kısa delil sınırı açıklamasına dönüşüyor."},
+  {"sourceAuditId":"P-D5-H16","reason":"Düzenli güvence gelmeyince kaygılanmak, soruda zaten anlatılan protokolün doğrudan açıklaması; okura kurdurulan yeterli yeni plan yok."},
+  {"sourceAuditId":"P-O6-T06","reason":"Fotoğraflardaki aynı sandalye etiketini ve ayrı çekim saatlerini okumak, tek sandalye farklı odalarda kullanılmış olabilir cevabını çok doğrudan veriyor."},
+  {"sourceAuditId":"B-003","reason":"İki ülke adını bitiştirerek bir şehir adı görmek tek adımlı ve çok tanıdık bir kelime şakası; kullanıcının istediği keşif derinliğine uygun bulunmadı."},
+  {"sourceAuditId":"B-078","reason":"Karanlıkta yeni kitap okuma için kabartma yazıyı söylemek, ipuçlarını birleştiren bir plan kurmadan verilen yaygın tek mekanizma cevabı olarak kalıyor."}
+]

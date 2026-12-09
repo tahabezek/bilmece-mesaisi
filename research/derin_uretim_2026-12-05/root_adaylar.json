@@ -1,0 +1,20 @@
+[
+  {
+    "id": "R01",
+    "title": "Çatıdaki beş isimsiz kablo",
+    "question": "Bir elektrikçi çatıda, bodruma kadar inen beş kablonun uçlarını buluyor. Bodrumdaki beş uçla hangilerinin eşleştiği bilinmiyor. Kablolar sağlam, aynı renkte ve duvarın içinde izlenemiyor. Elektrik kapalı. Elektrikçi uçları geçici olarak birbirine bağlayabilir; elindeki test cihazı, aynı yerdeki iki uç arasında bir bağlantı yolu olup olmadığını gösteriyor. Çatıda başlayan elektrikçi yalnızca bir kez bodruma inip çatıya dönerek, aynı kablonun iki ucuna aynı etiketi yapıştırabilir mi? Yardımcı, telefon ve uzaktan kumandalı cihaz yok. İş yalnız etiketlemek; geçici bağlantıları sonradan sökmek bu sınava dahil değil.",
+    "answer": "Evet. Çatıda iki ayrı kablo çifti oluşturup bir kabloyu tek bırakır; hangi uçların ilk çiftler olduğunu not eder. Bodruma iner: test cihazıyla iki çifti ve tek ucu ayırt eder. Tek uca 1, çiftlerden birinin uçlarına 2 ve 3, öbür çiftin uçlarına 4 ve 5 etiketlerini takar. Bodrumda 1'i 2'ye, 3'ü 4'e bağlar; 5'i tek bırakır. Çatıya dönünce ilk bağlantıları söker. Başta tek bıraktığı kablo 1'dir. Testte ona bağlanan uç 2'dir. 2'nin ilk eşinin 3 olduğunu eski notundan bilir. Testte 3'e bağlanan uç 4'tür. Onun ilk eşi de 5'tir.",
+    "reasoning": "İlk ve ikinci eşleştirmeler tek uzun zincir oluşturur. Başlangıçtaki tek kablo zincirin bilinen başlangıcıdır; eski çift ve yeni çift bilgilerini sırayla kullanmak bütün etiketleri belirler. Her kabloyu başlangıçta tek başına tanımak gerekmez.",
+    "mechanism": "İki farklı eşleştirmenin birleşimini izleyerek belirsiz çiftleri sırayla çözme; bilgi uçların tekil özelliğinde değil bağlantı yapısında.",
+    "misdirection": "Her kabloyu ayrı tanımak için tekrar tekrar inip çıkmak gerektiği düşüncesi.",
+    "strongestObjection": "Beş kablolu eski elektrikçi probleminin küçültülmüş biçimi; özgün bir icat değildir. Anlatım uzun ve cihaz kuralı teknik. Kanalın 'kitaplıktan çeviri değil' ölçütüne takılabilir. İş sonunda bodrumdaki bağlantıların da sökülmesi istenirse ek yolculuk gerekir; soru bunu açıkça kapsam dışı tutar.",
+    "alternativeAnswers": ["Farklı bir geçerli etiketleme ve zincirleme sırası da kullanılabilir."],
+    "sourceUrls": ["https://www.worldradiohistory.com/INTERNATIONAL/QST/QST-1956-12.pdf", "https://alokgoyal1971.com/2015/11/28/solution-to-puzzle-120-the-efficient-electrician/", "https://math.stackexchange.com/questions/1367816/an-interesting-wire-tying-problem-to-match-wire-ends-in-as-few-trips-as-possible"],
+    "sourceNote": "QST Aralık 1956, Quist Quiz çözümü kaynak olarak tarandı; 99 kablolu zincirleme çözüm veriyor. Beş kablolu sade biçim bu çalışma için yeniden anlatıldı; yalnız ad değiştirilmiş klasik olduğu gizlenmiyor.",
+    "originality": "Kaynaklı problem; özgünlük iddiası yok",
+    "difficulty": 5,
+    "quality": 3,
+    "selfVerdict": "yedek — teknik ve klasik mekanizma; araştırma havuzunda tutulmalı",
+    "estimatedReadSeconds": 50
+  }
+]

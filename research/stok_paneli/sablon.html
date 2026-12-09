@@ -39,6 +39,14 @@
   details { margin:4px 0 12px; }
   summary { cursor:pointer; color:var(--vurgu); font-weight:600; }
   .cevap { background:#faf7f0; border-left:3px solid var(--vurgu); padding:8px 12px; margin:8px 0; border-radius:4px; }
+  .dosya { margin-top:14px; border-top:1px solid var(--cizgi); padding-top:10px; }
+  .dosya details { padding:9px 12px; background:#faf9f5; border:1px solid var(--cizgi); border-radius:7px; }
+  .dosya p { white-space:pre-wrap; margin:8px 0; overflow-wrap:anywhere; }
+  .dosya li { margin:8px 0; }
+  .dosya ul { padding-left:22px; }
+  .dosya h3 { font-size:14px; margin:12px 0 4px; }
+  .dosya a { overflow-wrap:anywhere; }
+  .kaynak-koken { margin:6px 0; font-size:13px; color:var(--soluk); }
   .kararlar { display:flex; gap:8px; margin:6px 0 8px; }
   .kararlar button, .filtre button { border:1px solid var(--cizgi); background:var(--kart); border-radius:16px; padding:5px 16px; font:inherit; cursor:pointer; }
   .k-tut.secili { background:var(--yesil); color:#fff; border-color:var(--yesil); }
@@ -63,6 +71,7 @@
     <button data-g="siradaki" class="aktif">Sırada</button>
     <button data-g="yayinlanan">Yayınlanan</button>
     <button data-g="bekleyen">Üretim bekleyen</button>
+    <button data-g="bekleyen" data-seri="ayrintili-2026-12-09">Yeni ayrıntılı dosyalar</button>
     <input type="search" id="ara" placeholder="Ara: ad ya da soru">
   </nav>
 </header>
@@ -70,7 +79,8 @@
 <script>
 const D = /*VERI*/null;
 const ETIKET = { planli: 'Yayına kurulu', hazir: 'Hazır (mühürlü)', muhursuz: 'Video var, mühür yok', yapimda: 'Yapımda' };
-let grup = 'siradaki', ara = '';
+const params = new URLSearchParams(location.search);
+let grup = ['siradaki','yayinlanan','bekleyen'].includes(params.get('grup')) ? params.get('grup') : 'siradaki', ara = '', seri = params.get('seri') || '';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const k = (s) => s.toLocaleLowerCase('tr');
 
@@ -81,14 +91,28 @@ function ozet() {
 }
 
 function satir(x, etiket, ek) {
-  return `<div class="satir"><div class="bas"><span class="no">${x.sira != null && grup === 'siradaki' ? '#' + x.sira : x.no}</span>
+  return `<div class="satir" data-bilmece="${esc(x.id)}"><div class="bas"><span class="no">${x.sira != null && grup === 'siradaki' ? '#' + x.sira : x.no}</span>
     <div><div class="ad">${esc(x.ad)}</div>${x.kart ? `<div class="kartyazi">${esc(x.kart)}</div>` : ''}</div>${etiket}</div>
     <div class="detay"><p class="soru">${esc(x.soru)}</p>${ek || ''}</div></div>`;
 }
 
+function dosyaDegeri(v, derinlik = 0) {
+  if (v == null) return '';
+  if (Array.isArray(v)) return `<ul>${v.map(a => `<li>${dosyaDegeri(a, derinlik + 1)}</li>`).join('')}</ul>`;
+  if (typeof v === 'object') {
+    if (typeof v.url === 'string' && /^https?:\/\//i.test(v.url)) {
+      return `<p><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.baslik || v.ad || v.title || v.url)}</a>${v.not ? `<br>${esc(v.not)}` : ''}</p>`;
+    }
+    return Object.entries(v).map(([baslik, deger]) => derinlik === 0
+      ? `<details><summary>${esc(baslik)}</summary>${dosyaDegeri(deger, derinlik + 1)}</details>`
+      : `<h3>${esc(baslik)}</h3>${dosyaDegeri(deger, derinlik + 1)}`).join('');
+  }
+  return `<p>${esc(v)}</p>`;
+}
+
 function ciz() {
   const L = document.getElementById('liste');
-  let rows = D[grup].filter(x => !ara || k(x.ad + ' ' + x.soru + ' ' + (x.kart || '')).includes(ara));
+  let rows = D[grup].filter(x => (!seri || x.seri === seri) && (!ara || k(x.no + ' ' + x.ad + ' ' + x.soru + ' ' + (x.kart || '')).includes(ara)));
   let h = '';
   if (grup === 'siradaki') {
     const bolumler = [['planli', 'Yayına kurulu'], ['hazir', 'Hazır, sırada bekliyor'], ['muhursuz', 'Videosu var, denetim mührü bekliyor'], ['yapimda', 'Yapımda']];
@@ -104,17 +128,21 @@ function ciz() {
       x.not ? `<span class="etiket kaldirildi">Kaldırıldı · ${esc(x.tarih.slice(0, 10))}</span>` : `<span class="etiket yayinda">${esc(x.tarih.slice(0, 10))}</span>`,
       (x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">Instagram'da aç</a>` : '') + (x.not ? `<div class="not">${esc(x.not)}</div>` : ''))).join('');
   } else {
-    const say = d => D.bekleyen.filter(x => (dec[x.id]?.durum || 'bekleyen') === d).length;
-    h = `<h2>Üretim bekleyen (${rows.length}): seçildi, henüz render edilmedi</h2>
-      <div class="filtre">${[['hepsi', 'Hepsi', D.bekleyen.length], ['bekleyen', 'Kararsız', say('bekleyen')], ['tut', 'Tut', say('tut')], ['duzelt', 'Düzelt', say('duzelt')], ['sil', 'Sil', say('sil')]]
+    const havuz = D.bekleyen.filter(x => !seri || x.seri === seri);
+    const say = d => havuz.filter(x => (dec[x.id]?.durum || 'bekleyen') === d).length;
+    h = `<h2>${seri ? 'Yeni ayrıntılı dosyalar' : 'Üretim bekleyen'} (${rows.length}): inceleme ve yapım adayları</h2>
+      <div class="filtre">${[['hepsi', 'Hepsi', havuz.length], ['bekleyen', 'Kararsız', say('bekleyen')], ['tut', 'Tut', say('tut')], ['duzelt', 'Düzelt', say('duzelt')], ['sil', 'Sil', say('sil')]]
         .map(([v, t, n]) => `<button data-f="${v}" class="${filtre === v ? 'aktif' : ''}">${t} ${n}</button>`).join('')}</div>
       <div class="kayit" id="kayit">${kayitMesaj}</div>`;
     rows = rows.filter(x => filtre === 'hepsi' || (dec[x.id]?.durum || 'bekleyen') === filtre);
     h += rows.map(x => {
       const d = dec[x.id] || {}, s = d.durum || 'bekleyen';
       return satir(x, `<span class="etiket karar-${s}">${KARAR[s]}</span>`,
-        `<details${cevapAcik.has(x.id) ? ' open' : ''} data-id="${x.id}"><summary>Cevabı göster</summary><p class="soru cevap">${esc(x.cevap)}</p>
-          ${x.gosterme ? `<div class="kartyazi"><b>Videoda gösterilmeyecek:</b> ${esc(x.gosterme)}</div>` : ''}</details>
+        `${x.koken ? `<p class="kaynak-koken">${esc(x.koken)}</p>` : ''}
+        <details${cevapAcik.has(x.id) ? ' open' : ''} data-id="${x.id}"><summary>${x.detaylar ? 'Cevap ve ayrıntılı dosyayı göster' : 'Cevabı göster'}</summary><p class="soru cevap">${esc(x.cevap)}</p>
+          ${x.gosterme ? `<div class="kartyazi"><b>Videoda gösterilmeyecek:</b> ${esc(x.gosterme)}</div>` : ''}
+          ${x.detaylar ? `<div class="dosya">${dosyaDegeri(x.detaylar)}</div>` : ''}
+          ${x.kaynaklar?.length ? `<div class="dosya"><h3>Kaynaklar ve destekledikleri bilgiler</h3>${dosyaDegeri(x.kaynaklar)}</div>` : ''}</details>
         <div class="kararlar" data-id="${x.id}">${['tut', 'duzelt', 'sil'].map(a => `<button data-a="${a}" class="k-${a}${s === a ? ' secili' : ''}">${KARAR[a]}</button>`).join('')}</div>
         <textarea data-id="${x.id}" placeholder="Not (ne düzelsin, neden sil…)">${esc(d.not || '')}</textarea>`);
     }).join('');
@@ -156,9 +184,10 @@ async function yukle() {
 }
 
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
-  grup = b.dataset.g; document.querySelectorAll('nav button').forEach(x => x.classList.toggle('aktif', x === b)); ciz();
+  grup = b.dataset.g; seri = b.dataset.seri || ''; document.querySelectorAll('nav button').forEach(x => x.classList.toggle('aktif', x === b)); ciz();
 });
 document.getElementById('ara').oninput = e => { ara = k(e.target.value.trim()); ciz(); };
+document.querySelectorAll('nav button').forEach(b => b.classList.toggle('aktif', b.dataset.g === grup && (b.dataset.seri || '') === seri));
 ozet(); ciz(); yukle();
 </script>
 </body>

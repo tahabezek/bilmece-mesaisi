@@ -1,0 +1,25 @@
+# bes: hakem 3, kör çözümler (cevaplara bakmadan)
+
+- V001. ilk5: Evdeki küçük teyzelerini/dayılarını taklit ediyor; onlar ablalarına "abla", annelerine "anne" diyor. cozum: aynı. Çözdüm, 2 saniyede.
+- V002. ilk5: Hep en son oturduğu için mantısını hep soğumuş yedi; ilk kez sıcak yedi. cozum: aynı. Çözdüm.
+- V003. ilk5: Annesi Kars'ta değil, doğum günü sürprizi için İzmir'e gelmiş ve onu sokakta/okulda görmüş. cozum: aynı. Rakip: biri (berber, oda arkadaşı) annesine haber vermiş olabilir. Çözdüm.
+- V004. ilk5: bilmiyorum, hesap gerek. cozum: Nurten, Hayriye, Gönül döngü kuruyor, yalancı onlardan biri; Saadet doğru (Selin ortanca). Yalnız Hayriye yalancıyken Selin ortanca çıkar: Onur > Selin > Burak. En büyük Onur. Tek çözüm (elle kontrol). Çözdüm.
+- V005. ilk5: Kayınpeder ağır işitiyor; gelin duyması için yüksek sesle tekrarlıyor, cevabını bekliyor. cozum: aynı. Çözdüm.
+- V006. ilk5: Defne'yle "Galatasaray kazanamaz", Kerem'le "Fenerbahçe kazanamaz" diye iddiaya giriyor; biri kazanırsa bir kazanır bir kaybeder, berabere biterse iki çayı da kazanır. cozum: aynı. Çözdüm.
+- V007. ilk5: Kaan lisedeyken geceleri gizlice dışarı çıkıyormuş/geç dönüyormuş, gıcırdayan basamağı atlamaya alışmış; alışkanlık ele verdi. cozum: aynı. Çözdüm.
+- V008. ilk5: bilmiyorum. cozum: Buse doğruysa Deniz de doğru olur, iki doğru; ikisi de yalan. Çizen Cem ya da Deniz değil, demek ki Cem'in sözü doğru, tek doğru o. Arda yalan: çizen Arda. Tek çözüm. Çözdüm.
+- V009. ilk5: Necmi'nin kendisi. cozum: Birinci söz yanlış: Defne getirmedi, Sinan da getirmedi. İkinci söz yanlış: İsmet ile Necmi ikisi birden getirdi. Çiçeği Necmi ile İsmet getirdi. (Başka biri de katılmış olabilir mi, metin kapatmıyor.) Çözdüm.
+- V010. ilk5: Annesi yalnız Kaan dokuzda aramadığı akşamlar arıyor; Kaan da yalnız hasta ya da keyifsizken aramayı unutuyor. cozum: aynı (seçilim). Çözdüm.
+- V011. ilk5: Kenarları ince bir şerit olarak tek parça kesiyor, ortanın büyük kısmı ayrı; Defne kenar şeridini seçiyor, ortayı Necmi yiyor. cozum: aynı. Çözdüm.
+- V012. ilk5: Kardeşle "biri böler öbürü seçer" kuralıyla büyümüş; bölen son seçer, bu yüzden kılı kılına böler. cozum: aynı. Rakip: sadece nazik/centilmen biri. Çözdüm.
+- V013. ilk5: hesap gerek. cozum: Defne bilemedi, yemek tavuk değil. Tavuk çıkınca Ezogelin'de yalnız kuru fasulye kalıyor; Necmi bu yüzden öğrendi. Ezogelin + kuru fasulye. Tek çözüm. Çözdüm.
+- V014. ilk5: Zeynep değil, belki Mert. cozum: Ece ile Kaan aynı şeyi söylüyor, ikisi aynı doğruluktadır. İkisi doğruysa Zeynep ve Mert yalan: düşüren Mert. İkisi yalansa düşüren Ece, ama Zeynep doğru olamaz. Mert. Tek çözüm. Çözdüm.
+- V015. ilk5: bilmiyorum. cozum: Kaan "birinci benim": birinciyse doğru söylemiş olur (yasak), ortadaysa yalan olur (yasak); Kaan sonuncu. Mert "ikinci olmadım": tek tutarlı yer üçüncülük. Ece birinci, Zeynep ikinci. Kazanan Ece. Tek çözüm. Çözdüm.
+- V016. ilk5: "Arabayı depo dolu alan depo dolu teslim eder." cozum: aynı. Çözdüm.
+- V017. ilk5: "Barışmak istiyorsan bu gece kendi sürgünü aç." İkisi de açarsa kapı açılır; biri açmazsa kapı kilitli kalır, açmayan öbürünün açtığını göremez. cozum: aynı (iki sürgü = VE kapısı). Çözdüm.
+- V018. ilk5: Üçüne sırrın farklı bir sürümünü anlatır; hangi sürüm yayılırsa onu anlatan. cozum: aynı (kanarya tuzağı). Çözdüm.
+- V019. ilk5: bilmiyorum. cozum: Hayri gelirse Nurten gelmeli (Hayri'nin sözü) ama Nurten Hayri gelince gelmez: Hayri gelemez. O zaman Cemile, ardından Rasim de gelmez. Sofra boş değil: yalnız Nurten geldi. Tek çözüm. Çözdüm.
+- V020. ilk5: cuma. cozum: Hafta içi Ece yalan, Kaan doğru; Kaan doğruysa yarın cumartesi, bugün cuma; Ece'nin sözü cuma günü yalan, tutarlı. Cumartesi Kaan yalan söylemeli ama sözü doğru; pazar Ece doğru söylemeli ama sözü yanlış. Cuma. Tek çözüm. Çözdüm.
+- V021. ilk5: Plasebo, ninenin ona güveni. cozum: Nine onu hep hastalığın en kötü anında çağırıyor; soğuk algınlığı o noktadan sonra zaten kendiliğinden iyileşmeye başlıyor. Zamanlama. Çözdüm.
+- V022. ilk5: hesap gerek. cozum: Emre attıysa bakkal da Ayten de doğru olur, iki cam: olmaz. Emre atmadı; o zaman bakkal da Ayten de yanlış, muhtarın camı. Cem'in ikinci sözü doğru, ilki yalan: Cem attı. Cem, muhtarın camı. Tek çözüm. Çözdüm.
+- V023. ilk5: Kâğıtlarla bir şekilde gizli oylama. cozum: Beş zarf, her biri bir şüpheli adına. Defne kendi şüphelisinin zarfına kırmızı, ötekilere siyah kart koyar. Necmi yalnız kendi şüphelisinin zarfını alır, öbür dördünü açmadan karıştırıp atar; kart kırmızıysa aynı kişi. (Necmi'nin dürüst davranacağı varsayılıyor; birden fazla geçerli protokol var.) Kısmen çözdüm.

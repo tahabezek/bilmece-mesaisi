@@ -1,0 +1,88 @@
+[
+  {
+    "id": "11",
+    "ad": "Sokaktan okunmayan kampanya",
+    "soru": "Derya, yeni açtığı fotoğraf stüdyosunun kampanya yazısını vitrin camına içeriden bakınca düzgün okunacak biçimde yazar. Sokaktan bakınca bütün yazı terstir. Necmi düzeltmesini söyler; Derya değiştirmez. İlk gün kampanyadan gelen birkaç müşterinin saçı yeni kesilmiştir. Hiçbiri yazıyı okumak için stüdyoya girmemiştir; yine de hepsi yazıyı düz görmüştür. Bunu nasıl açıklarsın? Derya, ilk bakışta hata gibi görünen bu yerleşimi neden özellikle seçmiş olabilir?",
+    "cevap": "Sokağın karşısında bir berber vardır. Koltukta oturan müşterilerin baktığı aynada, müşterilerin arkasındaki, sokağa bakan camdan stüdyonun vitrini görünür. Sokaktan ters görünen yazı aynada yeniden terslenince okunur hâle gelir. Saçını yeni yaptıran kişiler fotoğraf çektirmek için uygun müşterilerdir; Derya kampanyayı onların beklerken baktığı yere yöneltmiştir. Bu, verilenlerle uyumlu bir açıklamadır; yeni kesilmiş saç tek başına berberin tam yerini kanıtlamaz.",
+    "koken": "Önceki konuşmada geliştirilen hikâyenin genişletilmiş dosyası. Ayna tekniği bilinen bir fiziksel ilkedir; dünyada ilk kez kullanıldığı iddiası yok.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Derya vesikalık ve portre çeken küçük bir stüdyo açmıştır. Vitrin yazısını içeriden yazarken harfleri kendine göre normal yerleştirir. Necmi kaldırımdan bakınca yazının ters olduğunu fark eder. Derya yazıyı kontrol eder ama silmez. Günün ilerleyen saatlerinde birkaç kişi aynı kampanyayı sorar. Hepsi yeni tıraş olmuş ya da saçını yaptırmıştır. Yazıyı bir fotoğraftan, telefondan veya içeriden okuduklarını söylemezler. İlk aşamada karşı dükkânın ne olduğu anlatılmaz; bunun bulunması bilmecenin ilk parçasıdır.",
+      "Aşamalı sunum": [
+        "Önce ters vitrin ve buna rağmen kampanyayı soran müşteriler anlatılır. Soru: Yazı hangi bakış noktasından düz okunabilir?",
+        "Çözücü takılırsa yeni kesilmiş saç ayrıntısı verilir. Soru: Bu insanlar stüdyoya gelmeden az önce nerede oturmuş olabilir?",
+        "İkinci düğüm, aynayı bulduktan sonra gelir: Derya neden bütün sokağa okunur yazı yerine bu insanlara okunur bir yazı istemiştir?"
+      ],
+      "Çözümün adımları": [
+        "Dışarıdan görülen yazı, camın öbür yüzünden bakıldığı için ters okunmaktadır.",
+        "Bir düz ayna, bu görüntüyü okuma yönü bakımından yeniden ters çevirir. Yazıyı düz görmek için camın yerini değiştirmeye gerek yoktur.",
+        "Taze tıraş ayrıntısı, müşterilerin ortak bir önceki durağı olabileceğini düşündürür. Berberde aynaya bakan ve bir süre aynı koltukta oturan müşteriler bu açıklamaya uyar.",
+        "Berber aynası ile stüdyonun vitrini arasında açık görüş hattı bulunmalıdır. Bu yerleşimde müşteri aynada kendi arkasındaki pencereyi ve onun ötesindeki stüdyo yazısını görebilir.",
+        "Pazarlama amacı hikâyenin ikinci katmanıdır: yeni saçını beğenen bir kişi portre çektirmeye daha istekli olabilir. Bu olası motivasyondur; bütün tıraş olanların fotoğraf isteyeceği gibi bir kural değildir."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Yakındaki bir kuaför veya güzellik salonunun aynası da aynı işi görür. Bunlar ayrı bir hile değildir; aynı optik açıklamanın farklı mekânlarıdır ve kabul edilir.",
+        "Yazıyı karşıdaki bir başka aynadan okuyan kişiler olabilir. Tıraş ayrıntısını tesadüf saydığı için daha az ekonomik bir açıklamadır ama diğer öncüllerle çatışmıyorsa mantıken dışlanmaz.",
+        "Derya gerçekten yazıyı yanlış yazmış, berber müşterileri bunu tesadüfen doğru okumuş olabilir. Bu, olayın nasıl olduğunu açıklar; bilinçli müşteri hedefleme niyetini kanıtlamaz. Niyeti ayırmak için Derya'nın hazırlık notu ya da berberle önceden yaptığı konuşma gerekir."
+      ],
+      "Yanlış çıkarımlar": [
+        "‘Camdan dışarı bakınca harfler kendiliğinden düzelir’ yeterli değildir. Sokaktaki görüntünün ikinci kez yansıması gerekir.",
+        "‘Telefonun ön kamerasıdır’ tek başına yetmez. Görüntünün nasıl gösterildiği ve müşterilerin buna neden baktığı ayrıca açıklanmalıdır; ön kamera uygulamaları aynı davranışı göstermeyebilir.",
+        "‘Hepsinin saçı kısa, demek aynı berberden çıktı’ kesin sonuç değildir. Saç ayrıntısı olasılığı yönlendirir; bireysel bir kimlik ispatı oluşturmaz."
+      ],
+      "İpucu sırası": [
+        "Yazı sokaktaki birine değil, oturduğu yerde başka bir şeye bakan birine hazırlanmış olabilir.",
+        "Müşterilerin ortak yeni yaptırdığı şey ne?",
+        "Dışarıdan ters görünen bir yazı, bir aynada nasıl görünür?"
+      ],
+      "Görsel ve çekim planı": [
+        "Başlangıçta vitrini sokaktan ve ters harfleriyle göster. Karşıdaki berber tabelasını henüz gösterme.",
+        "Müşterilerin yeni kesilmiş saçını doğal bir yakın planda ver; makas ve ayna ekleyerek cevabı erkenden söyleme.",
+        "Çözümde üstten bir yerleşim ve müşterinin gözünden gerçek ayna görüntüsü kullan. İki yansıma varmış gibi uydurma bir efekt üretme; cam burada geçirgendir, ek ayna değildir."
+      ],
+      "Fiziksel denetim ve açık sınırlar": "Optik yol tutarlıdır: vitrin yazısının arkadan okunması ve ardından ayna görüntüsü. Gerçek çekim yapılmadı. Berber aynasının açısı, pencerenin açıklığı, karşı dükkânın konumu ve harflerin büyüklüğü gerçek mekânda denenmelidir. Aynada görünmeyen bir vitrini kurgu gereği görünüyormuş gibi çizmek çözümü bozar.",
+      "Kurgu ve zorluk değerlendirmesi": "Gücü iki ayrı düşünceyi bağlamasındadır: yeni saçtan önceki mekâna, ters yazıdan aynaya gitmek. Ayna bilmecelerini bilen biri erken çözebilir; Hatice Nine kadar uzun bir arama problemi değildir. Kısa ve akılda kalıcı bir durum bilmecesi olarak daha uygundur."
+    },
+    "gosterme": "İlk soru bölümünde karşı dükkânın berber olduğunu, aynayı ve müşteriden vitrine görüş hattını gösterme."
+  },
+  {
+    "id": "12",
+    "ad": "Nine gittikten sonra uzayan mektup",
+    "soru": "Meliha Nine, küçük Elif'e bir etek diker. Nine öldükten sonraki ilk bayram, eteğin dış yüzünde onun el yazısıyla kısa bir not görünür. Sonraki bayramda bir not daha, sonraki yıl bir tane daha ortaya çıkar. Aynı etektir; kumaş eklenmemiş, ölümünden sonra üzerine yeni bir şey yazılmamıştır. Elif büyüdükçe eteği giymeye devam ettiğine göre bu nasıl olabilir? Notların hangi sırayla görüneceğini nine nasıl önceden ayarlamış olabilir?",
+    "cevap": "Nine eteğin altına geniş bir boy payı bırakmıştır. Kumaşın içe kıvrılıp saklanacak dış yüzüne, farklı yüksekliklerde notlar yazmıştır. Elif büyüdükçe etek ucu sökülüp daha aşağıdan yeniden kıvrılır; önceden içeride kalan kumaşın bir şeridi dışarı çıkar. Her şeritteki not o yıl görünür olur. İlk açılacak banda ilk mesajı, daha aşağıda saklanacak bantlara sonraki mesajları yazar. Yazıların görünmesi için yeni yazı ya da kumaş gerekmemiştir; mevcut kumaşın görünür bölümü değişmiştir.",
+    "koken": "Önceki konuşmada geliştirilen duygusal durum hikâyesinin genişletilmiş dosyası. Boy payı bırakmak bilinen bir terzilik uygulamasıdır; not düzeni bu hikâyenin kurgusudur.",
+    "detaylar": {
+      "Ayrıntılı sahne": "Elif, ninesinin diktiği sevdiği eteği bayramlarda giyer. Etek başlangıçta beli lastikli veya ayarlanabilir bir modeldir; hikâye çocuğun yıllarca hiç değişmeyen dar bir bele sığmasını gerektirmez. İlk not dışarı çıktığında aile el yazısını tanır. Sonraki yıllarda notların çoğaldığını gören biri, ninenin ölümünden sonra kimsenin yazmadığını öğrenir. Kumaş ve yazı hep vardı; görünen bölüm aynı değildi. Duygusal neden, ninenin Elif büyürken ona küçük mesajlar bırakmak istemesidir. Bu niyet, fiziksel çözümden ayrı bir hikâye tercihidir.",
+      "Aşamalı sunum": [
+        "İlk aşamada yalnız yeni yazı ve kumaş eklenmeden notların görünmesi anlatılır.",
+        "İkinci aşamada eteğin yıllar içinde boyunun uzatıldığı bilgisi verilebilir. Buradan sonra asıl soru, yazıların nerede ve hangi sırayla saklandığıdır.",
+        "Son aşamada çözücüden terzinin yapacağı işlemi ve ilk notun yerini bir kumaş şeridi üzerinde göstermesi istenir; sözlü ‘içinde saklıymış’ cevabı böyle somutlaşır."
+      ],
+      "Çözümün adımları": [
+        "Yeni görünen bir yazının yeni yazılmış olması gerekmez. Önceden kapalı olan bir yüzey açılmış olabilir.",
+        "Eteğin geniş alt kıvrımı, kullanılmayan bir kumaş payını içeride saklar. Elif büyüdüğünde bu payın bir kısmı açılır ve alt kenar daha aşağıdan dikilir.",
+        "Notlar kumaşın ters yüzüne değil, kıvrılınca içeride kalacak olan doğru yüzüne yazılmalıdır. Böylece açılan bantta yazı eteğin dışından okunur.",
+        "Açılma sırası, kumaşın alt kenarından gelişigüzel seçilmez. Nine, ilk boy uzatmada görünür olacak üst banda ilk mesajı, sonraki uzatmalarda ortaya çıkacak daha alt bantlara sonraki mesajları yerleştirir.",
+        "Ailede boyu uzatan kişi notları önceden görebilir. Soru yalnız Elif'in ve dışarıdan bakanların onları ne zaman gördüğünü anlatır; hiçbir yetişkinin daha önce görmediği iddia edilmez."
+      ],
+      "Somut uygulanabilir örnek": "Etek kumaşını açık ve dış yüzü yukarı bakacak biçimde düşün. İlk not, başlangıçtaki etek kıvrım çizgisine en yakın banda; sonraki notlar ham alt kenara doğru sıralanır. Başlangıçta bütün bu pay arkaya kıvrılır. Her boy uzatmada kıvrım çizgisi biraz daha aşağı taşınır ve kalan pay yeniden arkaya katlanır; böylece önce A bandı, sonra B, sonra C dış yüzeyde kalır. Kâğıt şerit üzerinde yapılacak denemede de kıvrımı yalnız gelişigüzel açmak yerine yeni kıvrım çizgileri aşağıya taşınmalıdır. Ölçüler hikâyenin kuralı değildir; eteğin modeline ve büyüme miktarına göre değişir.",
+      "Alternatif açıklamalar ve ayrıştırma": [
+        "Dıştaki geçici bir örtü veya aplike zamanla sökülüp önceden yazılmış notları açığa çıkarabilir. Ana sorunun genel hâline uyar; ayrıntılı sürümde boy uzatma gözlemi verildiğinde geniş etek payı daha güçlü açıklamadır.",
+        "Üst üste katlı bir kıvrımın birer kat açılması da mümkün bir tasarımdır. Bunun nasıl dikildiği gösterilmeli; kumaşın iç yüzündeki yazının bir anda dış yüzüne geçtiği varsayılmamalıdır.",
+        "Sonradan işlemeyle yazı eklenmesi, görünmez mürekkebin belirli tarihlerde belirmesi veya kumaşın kendi kendine uzaması referans çözüm değildir. İlk seçenek öncülle çatışır; ötekiler gereksiz ve açıklanmamış bir mekanizma ekler."
+      ],
+      "İpucu sırası": [
+        "Bir şeyin yeni görünmesi ile yeni yapılması aynı şey midir?",
+        "Çocuk büyüdüğünde terzi eteğin hangi payını kullanır?",
+        "Yazıların doğru yüzünde bulunduğu bir kumaşı içeri kıvırıp açmayı düşün."
+      ],
+      "Görsel ve çekim planı": [
+        "Soru bölümünde eteğin dışından görülen bir kısa not ve sonraki yıllardaki yeni notlar gösterilir. İlk karede iç kıvrımın tamamı açılmaz.",
+        "Nineyi ölümünden sonra yazarken gösteren bir çağrışım kullanılmaz. Hatıra sahnesinde eteği dikerken görmek yeterlidir.",
+        "Cevap bölümünde aynı kumaşın önce kıvrılmış sonra kısmen açılmış hâli yakın planda gösterilir. Notların yanlış yüzde kalmaması için prop üzerinde gerçek bir deneme gerekir."
+      ],
+      "Fiziksel denetim ve açık sınırlar": "Açıklama kumaş geometrisi bakımından tutarlıdır. Gerçek etek dikilip yıkanmadı; kalemin yıkama dayanıklılığı ve baskının diğer yüzeye geçmemesi üretimde denenmelidir. Notları çocuğun tam hangi yaşında göreceğini nine kesin bilemez; sırayı ayarlayabilir. Her bayram aynı miktarda büyüme bir doğa kuralı gibi yazılmamalıdır.",
+      "Kurgu ve zorluk değerlendirmesi": "Duygusal sonu kuvvetlidir ve açıklaması tek cümlede anlaşılır. Etek payını bilenler için kolaylaşır; terzilik bilmeyenlere ikinci ipucu gerekir. Bunu çok zor bir mantık problemi diye sunmak doğru olmaz. İkinci soru, mesajların görünme sırasını tasarlatınca düşünme payı artar."
+    },
+    "gosterme": "Soru bölümünde eteği ters çevirip geniş boy payını ve içeride bekleyen bütün notları gösterme."
+  }
+]

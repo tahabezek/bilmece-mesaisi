@@ -1,0 +1,1226 @@
+[
+ {
+  "kod": "K001",
+  "id": "E02",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 3,
+  "zorlama": 3,
+  "nasil": 3,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa2] NASIL: Yeni doğanı annesinin haberi olmadan nasıl görüyor? | AÇIK: Kullanıcının reddettiği 'gizli gizli görüyor' kalıbının aynısı | BİLİNİR: Dede gizli görüşme kalıbı",
+   "[h2 AT haa4] NASIL: Herkesin önünde küs olan dede on aylık bebeği aylarca, kimseye sezdirmeden nasıl görüyor; Elif bu oyunu neden bayramda bile sürdürüyor? | AÇIK: Çıngırağı Elif ya da başka biri de cebe koymuş olabilir; bebek yaşlı erkek yüzüne ya da babasına benzeyen birine ağlamayabilir. | ELE: dışarıdan hiç görünmeyen çıngırak | BİLİNİR: Kullanıcının açıkça reddettiği 'küs dede torunu gizli gizli görüyormuş' kalıbının aynısı.",
+   "[h3 AT haa3] NASIL: Küs dede aylarca kızını ve torununu kimseye, teyzeye bile çaktırmadan nasıl gördü? Elif neden ailesinden sakladı? | AÇIK: Kullanıcının açıkça reddettiği 'gizli gizli görüyormuş' örneğinin ta kendisi; cevap daha büyük bir soru doğuruyor. | ELE: 'Herkes kan çekiyor dedi' ve cep çıngırağı cevabı ilk saniyede veriyor. | BİLİNİR: Kullanıcının reddettiği örnek mekanizmanın aynısı."
+  ]
+ },
+ {
+  "kod": "K002",
+  "id": "E01",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Topuğun kavisi ayakkabıdan ayakkabıya değişir; yine de makul | ELE: Selin'in rahatlaması",
+   "[h2 GUCLU haa7] AÇIK: Öbür kızlardan biri de kavise yazabilirdi; gelin ayakkabısı elden ele dolaşırken Selin'in yeri fark edilebilir. Küçük itiraz. | ELE: 'topuklu ayakkabısıyla' vurgusu ve 'biraz rahatlamış gibiydi'",
+   "[h3 GUCLU haa8] AÇIK: Kavis çok dar ve eğri; yazmak mümkün ama diğer kızların fark etmemesi biraz şansa kalıyor. | ELE: 'Topuklu ayakkabısıyla' vurgusu ve 'rahatlamış gibiydi' yönü veriyor. | BİLİNİR: Gelin ayakkabısına isim yazma töresi biliniyor; kavis numarasını bilmece olarak tanımıyorum."
+  ]
+ },
+ {
+  "kod": "K003",
+  "id": "E03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: Işık ve gözlük ayrıntısı çözümü doğrudan gösteriyor | BİLİNİR: Dudak okuma klişesi",
+   "[h2 GUCLU haa7] ELE: Gözlüğü silerken 'Ne dedin?' cümlesi cevabı neredeyse söylüyor. | BİLİNİR: Dudak okuyan ağır işiten yaşlı dizi ve film klişesi.",
+   "[h3 DUZELT haa6] ELE: Gözlük cümlesi üçüncü ipucu olarak cevabı fazla açık ediyor; lamba ile sabah karanlığı zaten yetiyor. | BİLİNİR: Dudak okuyan sağır karakter dizi ve filmlerde sık kullanılan bir ifşa. | DÜZ: Gözlük cümlesini çıkarıp yalnız ışık ipucuyla bırakın."
+  ]
+ },
+ {
+  "kod": "K004",
+  "id": "E05",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'Yol beni yorar', 'hiçbir yere çıkmam' sırıtıyor",
+   "[h2 GUCLU haa7] AÇIK: Gözleri başka bir yolculuk ya da hastane yatışı için de almış olabilir; doğum günü cümlesi bunu kapatıyor. | ELE: 'Cumartesi kızımın ilk doğum günü' cümlesi cevabı doğrudan gösteriyor.",
+   "[h3 GUCLU haa8] AÇIK: Gözler kaybolmuş ya da düşmüş olabilir; ama hafta sonu sorusu yönlendirmesiyle cevap tek kalıyor."
+  ]
+ },
+ {
+  "kod": "K005",
+  "id": "E13",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa5] ELE: 'Evde herkesten önce dedem kalkar; sabah ekmeğini o alır' cümlesi cevabı veriyor | DÜZ: Dedenin erken kalkıp ekmek aldığı cümlesini kaldır; yağlı elin izi gibi dolaylı bir ipucu koy.",
+   "[h2 DUZELT haa6] ELE: 'Evde herkesten önce dedem kalkar; sabah ekmeğini o alır' cümlesi elemeyi bitiriyor. | DÜZ: Dedenin sabah çıktığını son cümlede söylemek yerine dolaylı ver (ör. sofrada her sabah sıcak ekmek olduğu, kimin aldığı söylenmeden) ki çözüm kapı yolundan çıksın.",
+   "[h3 GUCLU haa7] ELE: Son cümle 'herkesten önce dedem kalkar' cevabı neredeyse söylüyor."
+  ]
+ },
+ {
+  "kod": "K006",
+  "id": "E08",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Televizyon ekranının camdaki yansıması çok soluk olabilir",
+   "[h2 GUCLU haa7] AÇIK: Perde ya da tül çekiliyse yansıma zayıflar; yaz akşamı gün batımından önceki maçlarda cam ayna olmaz. Küçük itiraz. | ELE: 'denize bakan pencere' + 'akşam maçlarında' | BİLİNİR: Gece camda yansımadan bakmak gündelik ve tanıdık bir durum.",
+   "[h3 GUCLU haa8] ELE: 'Akşam maçlarında' ve 'denize bakan pencere' birlikte yansımayı ele veriyor. | BİLİNİR: Karanlıkta camın ayna olması bilinen gözlem; bu kurguyu bilmece olarak tanımıyorum."
+  ]
+ },
+ {
+  "kod": "K007",
+  "id": "E09",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Kısık sesin iki kat taşıması hafif iddialı | ELE: 'Akşamları elde çamaşır yıkar' ve 'dışarı pek çıkmaz' sırıtıyor | BİLİNİR: Havalandırma şaftından ses geçmesi bilinir",
+   "[h2 GUCLU haa7] AÇIK: Ses boşlukta üst kata da gider; ama soru yalnız Hayriye teyzeyi sorduğu için sorun yok. Türk apartmanlarında gerçekçi. | ELE: 'akşamları uzun uzun elde çamaşır yıkar' banyoyu gösteriyor.",
+   "[h3 GUCLU haa7] ELE: 'Akşamları uzun uzun elde çamaşır yıkar' fazla sivri ayrıntı."
+  ]
+ },
+ {
+  "kod": "K008",
+  "id": "E14",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'Her numarayı tuşlayarak arar; ekrana bakmadan açar' cevabı veriyor",
+   "[h2 GUCLU haa7] AÇIK: Yıllar içinde ninenin bir kez bile Emre'yi araması gerekmemesi biraz iddialı; ama 'ilk iki rakam' (herkesin 05'i) güzel bir ayrıntı.",
+   "[h3 GUCLU haa8] ELE: 'Ekrana bakmadan açar' gerekli ama yönü veriyor."
+  ]
+ },
+ {
+  "kod": "K009",
+  "id": "E06",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 3,
+  "haa": 8.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Gelenek bilgisi gerekiyor, çıkarımla çözülmüyor | BİLİNİR: Arkasından su dökme geleneği",
+   "[h2 GUCLU haa8] AÇIK: Su genelde yolcu gözden kaybolmadan hemen ardından dökülür; 'sırılsıklam' biraz bol ama tutarlı. | BİLİNİR: Töreyi bilen Türk okur hızlı yakalar; bilmece olarak yaygın değil.",
+   "[h3 GUCLU haa9] BİLİNİR: Arkadan su dökme töresi herkesçe bilinir; bilmece olarak bu tersine çevirmeyi tanımıyorum."
+  ]
+ },
+ {
+  "kod": "K010",
+  "id": "D03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Kaputa dokun' dikkat dağıtma, yine de adil | BİLİNİR: Arabanın altı kuru kalır klasiği",
+   "[h2 AT haa6] AÇIK: Gece yarısı park edilen arabanın sıcak motoru altındaki ince karı eritip ıslak zemin bırakabilir; ayrım kesin değil. | ELE: Kaput sıcaklığının bilerek yem olarak verilmesi okuru zemine yönlendiriyor. | BİLİNİR: Park yerinin altındaki kuru ya da karlı zemin klasik dedektif bilmecesi.",
+   "[h3 GUCLU haa7] BİLİNİR: Araç altındaki kuru alan dedektif bulmacalarında görülen bir ipucu, ama yaygın değil."
+  ]
+ },
+ {
+  "kod": "K011",
+  "id": "D06",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Şifre Ferhat Bey tarafından telefonla da verilmiş olabilir | DÜZ: Şifreyi Ferhat Bey'in kimseye söylemediğini ve yalnızca buzdolabında yazılı olduğunu ekle.",
+   "[h2 GUCLU haa8] AÇIK: Wi-Fi sinyali kapı önünde, merdivende de çeker; mesajların salonda değil kapıda başlaması daha gerçekçi. Şifre elle de eklenebilir ama yalnız buzdolabında yazılı olduğu için tutarlı. | ELE: Modem şifresinin buzdolabında olduğu cümlesi ve 'mobil interneti bitmişti' birlikte çok güçlü yönlendiriyor.",
+   "[h3 GUCLU haa8] AÇIK: Şifreyi Ferhat Bey ya da biri ona mesajla göndermiş olabilir; zayıf bir itiraz. | ELE: Modem şifresinin buzdolabında olduğu cümle erken sırıtıyor."
+  ]
+ },
+ {
+  "kod": "K012",
+  "id": "D32",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'İki kişi birlikte iş yaptığı düşünülüyor' cümlesi ele veriyor | BİLİNİR: Paylaşılan şemsiye omuz izi",
+   "[h2 GUCLU haa8] ",
+   "[h3 GUCLU haa7] BİLİNİR: Şemsiye/ıslaklık dedektif bulmacaları yaygın, ama bu dış omuz eşleşmesini hazır bir bilmece olarak bulamadım."
+  ]
+ },
+ {
+  "kod": "K013",
+  "id": "D28",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 5.3,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Birinci öğrenci neden mantıksız bir cevabı kopyalasın? | AÇIK: 'Harfi harfine aynı' ile 'Ali'nin kâğıdında yalnız sonuçlar' çelişiyor | DÜZ: 'Harfi harfine aynı' ifadesini 'sonuçları aynı' yap ve Ali'nin neden çekmek zorunda kaldığını bir cümleyle ver.",
+   "[h2 DUZELT haa6] AÇIK: Veli sonucu Ali'den alıp kenara uydurma bir hesap da yazmış olabilir; zayıf ama açık. | ELE: Birinci ve zayıf öğrenci karşıtlığı okuru doğrudan ters köşeye itiyor. | DÜZ: Ali'nin o gün neden kopyaya muhtaç olduğuna (ör. sınava hasta girdiği) bir dayanak ekle ki cevap yalnız ters köşe olmasın.",
+   "[h3 AT haa4] ELE: Hatanın satırının Veli'nin kâğıdında durduğu açıkça yazılmış; bilmece cevabı soruda veriyor. | BİLİNİR: Kopya çekeni hata zincirinden bulma klasik okul hikâyesi."
+  ]
+ },
+ {
+  "kod": "K014",
+  "id": "D01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Optik gözlük dışarıdan içeriyi göstermez, ama ters mercekli aletler var | BİLİNİR: Kapı deliği klişesi",
+   "[h2 DUZELT haa7] NASIL: Anahtar yalnız Tolga'da olduğu söyleniyorken kapıcı içeri nasıl girdi? | AÇIK: Televizyon sesi kapının dışından duyulabilir; yalnız 'salon bomboştu' kanıt. | BİLİNİR: Ters bakılan kapı dürbünü dedektif bilmecelerinde bilinen bir mekanizma. | DÜZ: Kapıcının yönetimde duran yedek anahtara erişimi olduğunu (ör. sayaç okumak için) soruya ekle.",
+   "[h3 DUZELT haa7] AÇIK: Televizyonun açık olduğu sesinden de anlaşılabilir; ifadenin yalnız görsel kısmı kanıt. | BİLİNİR: Kapı deliğinin tersten göstermemesi dedektif bilmecelerinde bilinen bir ipucu. | DÜZ: Kapıcının sözünü 'salonda kimse yoktu, komodin boştu' gibi yalnız görülebilecek bir ayrıntıya bağlayın, TV'yi çıkarın."
+  ]
+ },
+ {
+  "kod": "K015",
+  "id": "D09",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa7] ELE: Cam kırıkları içeride ayrıntısı zaten sahtekârlığı gösteriyor, ikinci ipucu çözümü iki kez söylüyor | BİLİNİR: Duvardaki tablo izi klasiği; çok bilinen",
+   "[h2 AT haa6] ELE: 'kırk yıl sigara, duvar hiç boyanmamış, sapsarı' cümlesi cevabı söylüyor. | BİLİNİR: Tablonun arkasında kalan açık dikdörtgen çok bilinen dedektif klişesi.",
+   "[h3 AT haa6] ELE: Kırk yıllık sigara ve 'hiç boyanmamış' cümlesi cevabı işaret ediyor. | BİLİNİR: Duvarda tablonun bıraktığı açık renkli iz polisiye klasik; çok bilinir."
+  ]
+ },
+ {
+  "kod": "K016",
+  "id": "D22",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Saadet fincanı çevirip geri dönmüş olabilir; sahnelemek mümkün",
+   "[h2 GUCLU haa7] AÇIK: Kapalı fincan yalnız Gönül'ün erken çıktığını gösterir, saat dört buçukta orada olmadığını kesin kanıtlamaz; soru 'yalan nerede' dediği için yeterli.",
+   "[h3 DUZELT haa6] AÇIK: Gönül beşe kadar orada kalıp falı unutmuş olabilir; kesin kanıtlanan yalnız Saadet'in 'baktım' yalanı. | DÜZ: Saadet falı ayrıntılı anlatsın ('fincanda yol, kuş gördüm'); böylece kapalı fincan kesin yalanı ortaya koysun."
+  ]
+ },
+ {
+  "kod": "K017",
+  "id": "D20",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Komşu içeri girip masaya koymuş olabilir | DÜZ: Komşunun eve girmediğini, kapıyı polisin kırdığını belirt.",
+   "[h2 DUZELT haa7] AÇIK: Masadaki gazete önceki günün gazetesi olabilir; sekizde gelen komşu içeri girip gazeteyi kaldırmış da olabilir. | DÜZ: Masadaki gazetenin o sabahın gazetesi olduğunu (tarih ya da manşet) ve komşunun içeri girmediğini açıkça yaz.",
+   "[h3 DUZELT haa7] AÇIK: Sekizde sesi duyan komşu içeri girip gazeteyi kaldırmış olabilir. | DÜZ: Komşunun içeri girmediğini, polisin kapıyı kırarak girdiğini ekleyin."
+  ]
+ },
+ {
+  "kod": "K018",
+  "id": "D04",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Kısa süreli bahçe dolaşması gözlüğü soğutup buğulatabilir | ELE: 'Gözlüklü müşteri' ve 'minicik etiketler' fazla belirgin | BİLİNİR: Gözlük buğusu klasiği",
+   "[h2 AT haa7] AÇIK: Buğu birkaç saniyede açılabilir; 'girer girmez' ile okuma arasındaki süre belirsiz. | ELE: 'Gözlüklü' sıfatı ve 'eksi beş' birlikte cevabı işaret ediyor. | BİLİNİR: Soğuktan gelen gözlüğün buğulanması bilinen bir dedektif bilmecesi.",
+   "[h3 AT haa6] ELE: 'Gözlüklü' sıfatı ve 'minicik etiketler' doğrudan gözlüğe yönlendiriyor. | BİLİNİR: Gözlük buğusu dedektif bilmecesi İngilizce bilmece sitelerinde dolaşıyor (Awkward 'Trapped' bilmecesi, ters yönlü hâli)."
+  ]
+ },
+ {
+  "kod": "K019",
+  "id": "D15",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Elif koltuğu geri itmiş ama aynayı bırakmış tutarsızlığı hafif zorlama",
+   "[h2 DUZELT haa6] AÇIK: Koltuğu bilerek eski yerine iten Elif'in aynayı unutması biraz kolaylık; Arda da aynayı kendi duruşuna göre oynatmış olabilir. | ELE: Boyların santimle verilmesi elemeyi bariz yapıyor. | DÜZ: Boyları sayıyla değil dolaylı ver ve Elif'in koltuğu neden geri ittiğine dair bir ipucu ekle.",
+   "[h3 GUCLU haa7] ELE: Boyların santimiyle verilmesi elemeyi kolaylaştırıyor. | BİLİNİR: Koltuk/ayna ayarı polisiyelerde görülür."
+  ]
+ },
+ {
+  "kod": "K020",
+  "id": "D12",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa4] NASIL: Kurye kapıdayken Tolga neden orada saklanıyor? | AÇIK: Telefon yankısı, hoparlör yankısı gibi başka açıklamalar da işler | ELE: Zilin telefonda duyulması | BİLİNİR: Arka plan sesi klişesi",
+   "[h2 DUZELT haa6] AÇIK: Tolga kapının önündeyse kurye ile birlikte görünürdü; merdiven boşluğunda saklanmış olmalı. Hat gecikmesi ayrıntısı doğru. | ELE: Çiçekli kurye cevabı 'sürpriz' diye hemen açıyor. | BİLİNİR: Telefonun arka planından ses duyma kalıbı tanıdık. | DÜZ: Kuryenin elindekini nötr bir paket yap; gecikmeli zil sesi tek ipucu olarak kalsın.",
+   "[h3 AT haa5] AÇIK: Kuryenin kendisi Tolga ile telefonda olabilir mi? Tolga'nın neden zile basmadan merdivende beklediği belirsiz. | ELE: Zil sesinin telefondan da gelmesi tek ipucu ve cevabın kendisi."
+  ]
+ },
+ {
+  "kod": "K021",
+  "id": "D29",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Kenan'ın neyi gizlediği net değil, cevap kesin değil | BİLİNİR: Yağmurda kâğıt klasiği | DÜZ: Soruyu 'Kenan'ın söylediği saat neden yalan?' diye netleştir.",
+   "[h2 AT haa5] NASIL: Dönüp itiraf notu bırakan biri neden saat konusunda yalan söylesin? | AÇIK: Silecek altındaki kâğıt kısmen korunabilir, not poşet içinde olabilir; 'neyi gizlediği' belirsiz kalıyor. | BİLİNİR: Yağmurda kuru kalan nesne klasik dedektif mekanizması.",
+   "[h3 DUZELT haa6] AÇIK: Tükenmez kalem mürekkebi yağmurda akmaz; not poşetli bırakılmış olabilir. | DÜZ: Mürekkebi bırakıp kâğıdın kupkuru ve dümdüz olmasını tek kanıt yapın."
+  ]
+ },
+ {
+  "kod": "K022",
+  "id": "D23",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Rahatsız etme modu ya da kapalı telefon da hızlı kesilme yapar | BİLİNİR: Reddedilen arama | DÜZ: Telefonun yalnızca sessizde olduğunu, rahatsız etme modunda olmadığını ekle.",
+   "[h2 AT haa5] AÇIK: Bazı telefonlarda rahatsız etme ya da bilinmeyen numara engelleme ayarı aramayı kendiliğinden keser; operatör de erken düşürebilir.",
+   "[h3 DUZELT haa6] AÇIK: Rahatsız etmeyin modu, şebeke kopması ya da şarj bitmesi de aramayı erken düşürebilir. | BİLİNİR: Reddedilen aramanın erken kesilmesi yaygın gündelik bilgi. | DÜZ: İkinci aramada telefonun 'meşgul' sesi verdiğini ekleyin ki tek açıklama elle reddetme olsun."
+  ]
+ },
+ {
+  "kod": "K023",
+  "id": "D26",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'Güneşli', 'ışıklar kapalı' fazla belirgin | BİLİNİR: Gündüz-gece cam klasiği",
+   "[h2 AT haa6] AÇIK: Kerem cama çok yakınsa silueti seçilebilir. | ELE: 'kalın tül, ışıklar kapalı, güneşli' üçlüsü cevabı yazıyor. | BİLİNİR: Gündelik bilgi; bilmece olarak zayıf.",
+   "[h3 GUCLU haa7] ELE: 'Kalın tül, ışıklar kapalı' cümlesi doğrudan cevabın şartlarını sayıyor."
+  ]
+ },
+ {
+  "kod": "K024",
+  "id": "D25",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Montlar karışır, yığın sırası güvenilmez; hırsızlığı kanıtlamaz | DÜZ: Montların tek tek yığına eklendiğini ve kimsenin dokunmadığını belirt.",
+   "[h2 AT haa6] AÇIK: Kalabalık kına gecesinde montlar karıştırılır, biri yatağa oturmak için yığını kaldırıp yer değiştirebilir; teyzeler montlarını sonra da bırakabilir. | BİLİNİR: Katman sırası mantığı bilinen.",
+   "[h3 GUCLU haa7] AÇIK: Kalabalıkta montlar karıştırılmış olabilir; zayıf."
+  ]
+ },
+ {
+  "kod": "K025",
+  "id": "D19",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Fikret eldivenli olabilir | DÜZ: Fikret'in eldivensiz olduğunu söylediğini ekle.",
+   "[h2 DUZELT haa7] AÇIK: Fikret eldivenle açmış olabilir; mevsim ya da eldiven belirtilmediği için kanıt çöker. | DÜZ: Mevsimi yaz yap ya da Fikret'e 'çıplak elimle açtım' dedirt.",
+   "[h3 DUZELT haa6] AÇIK: Fikret eldivenle açmış olabilir; ayrıca hırsız da silmiş olabilir ama o durumda Fikret'in sonradan izi kalmalıydı. | BİLİNİR: Silinmiş parmak izi polisiye klişesi. | DÜZ: Mevsimi yaz yapın ya da Fikret'in eldiven kullanmadığını belirtin."
+  ]
+ },
+ {
+  "kod": "K026",
+  "id": "D27",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa9] AÇIK: Babanın evde olup olmadığı belirsiz | BİLİNİR: Buğulu ayna yazısı bilinir | DÜZ: Babanın seyahatte olduğunu ekle.",
+   "[h2 GUCLU haa7] BİLİNİR: Buğulu aynada yeniden beliren yazı bilinen bir numara; ama kim ve ne zaman sorusu iyi kurulmuş.",
+   "[h3 DUZELT haa8] AÇIK: Evde baba var mı belirsiz; varsa o da yazmış olabilir. | BİLİNİR: Buğulu aynaya gizli mesaj yazma internette yaygın bir sürpriz hilesi. | DÜZ: Babanın o gece evde olmadığını (nöbette, yolda) ekleyin."
+  ]
+ },
+ {
+  "kod": "K027",
+  "id": "D18",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5,
+  "zorlama": 2,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa4] NASIL: Elif neden Emre'nin geldiğini söylemedi? | AÇIK: Işık yerini Elif söylemiş olabilir; aile 'ilk kez' dese de",
+   "[h2 DUZELT haa6] AÇIK: Elif ona önceden düğmenin yerini söylemiş olabilir; bu, cevaptan daha doğal bir açıklama. | DÜZ: Elif'in de düğmeyi hep unuttuğunu ya da Emre'ye evi hiç anlatmadığını belirten bir cümle ekle.",
+   "[h3 AT haa5] AÇIK: Elif ona ailenin meşhur 'solda, daha solda' şakasını anlatmış olabilir; ayrıca Emre'nin 'Evi biraz aradım' sözü tuhaf ve anlamsız. | ELE: Soruda 'ilk kez' vurgusu cevabı erken veriyor."
+  ]
+ },
+ {
+  "kod": "K028",
+  "id": "D31",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Ozan iki kez gitmiş olabilir | ELE: İzin içine basma cümlesi | BİLİNİR: İz sırası klasiği",
+   "[h2 AT haa6] ELE: 'içine basmıştı' cümlesi cevabı söylüyor. | BİLİNİR: Üst üste basan ayak izi sırası klasik dedektif bilmecesi.",
+   "[h3 GUCLU haa7] BİLİNİR: Karda iz sırası klasik polisiye ipucu; yine de temiz ve tek cevaplı."
+  ]
+ },
+ {
+  "kod": "K029",
+  "id": "D30",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Hırsız 3. kata girmiş de olabilir; kesin değil | BİLİNİR: İz silinme klasiği",
+   "[h2 AT haa5] ELE: 'kat kat siliniyor' cümlesi cevabı söylüyor; kapıcının sözü de çözümü önceden açıyor.",
+   "[h3 DUZELT haa5] AÇIK: Cevap yalnız 'olabilir' diyor; 3. kat da hâlâ mümkün, kesin sonuç yok. | ELE: 'Kat kat siliniyor' cevabı yazıyor. | DÜZ: Çatı katı kapısının kolunda ya da çatı merdiveninde başka bir kanıt (damla, çamur) ekleyin ki sonuç kesinleşsin."
+  ]
+ },
+ {
+  "kod": "K030",
+  "id": "D24",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Görevli saati kontrol ederdi | BİLİNİR: Defter sırası",
+   "[h2 AT haa6] AÇIK: Kargocu saati yanlış yazmış olabilir; boş satıra sonradan yazmak da mümkün. | BİLİNİR: Sıralı kayıt mantığı bilinen.",
+   "[h3 AT haa5] ELE: 'Alt alta yazdırır' ve 'hemen üstündeki satır' cevabı doğrudan veriyor."
+  ]
+ },
+ {
+  "kod": "K031",
+  "id": "D13",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: TV ya da uygulamadan ezan duyulabilir",
+   "[h2 GUCLU haa7] AÇIK: Fark gerçek (Diyanet vakitlerinde 13–15 dk). Volkan İstanbul'a komşu bir ilde de olabilir ama soru yalnız 'Ankara'da değil' diye sorduğu için sorun yok. | BİLİNİR: Şehirler arası vakit farkı Türk okurun bildiği bir bilgi; bilmece olarak taze.",
+   "[h3 GUCLU haa7] "
+  ]
+ },
+ {
+  "kod": "K032",
+  "id": "F01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Depo penceresizdir, ampul yanık' ayrıntısı",
+   "[h2 GUCLU haa7] AÇIK: Mert kâğıdı kapı aralığından sızan ışığa tutmuş olabilir. | ELE: 'güneşte sizi bekliyordum' vurgusu",
+   "[h3 DUZELT haa7] AÇIK: Mert kâğıdı aralık kapıdan sızan ışığa tutup okumuş olabilir. | BİLİNİR: Gözün karanlığa uyumu dedektif bilmecelerinde kullanılır. | DÜZ: Kâğıdın kapıdan en uzak köşede bulunup orada okunduğunu belirtin."
+  ]
+ },
+ {
+  "kod": "K033",
+  "id": "F02",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Parmak uçları düz ve gergin' ele veriyor | BİLİNİR: Suda buruşma",
+   "[h2 GUCLU haa7] ",
+   "[h3 GUCLU haa7] ELE: 'Üçünün de parmak uçları düz ve gergindi' cümlesi tek ipucu olarak sırıtıyor. | BİLİNİR: Buruşuk parmak ipucu bazı dedektif bulmacalarında var, çok yaygın değil."
+  ]
+ },
+ {
+  "kod": "K034",
+  "id": "F08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Kıvam süresi kesin değil; 7.10 sınırı keyfi | DÜZ: Çarpma saatini 7.25'e al ya da demliğin yarım saatlik olduğunu gösteren bir ayrıntı koy.",
+   "[h2 GUCLU haa7] AÇIK: Rıza termosta sıcak su getirmiş olabilir; ocağı erken yakmış olması çarpmayı gördüğünü kanıtlamaz, yalnız 'şimdi geldim' yalanını. | ELE: 'taze, tavşan kanı' vurgusu",
+   "[h3 DUZELT haa6] AÇIK: 7.10 ile 7.30 arası yirmi dakika; Rıza 7.08'de gelmiş olsa çay yine yetişir, kaza anında orada olduğu kesinleşmez. | DÜZ: Çarpmayı 7.25'e, muhtarın girişini 7.30'a çekin ki çayın kıvamı kesin kanıt olsun."
+  ]
+ },
+ {
+  "kod": "K035",
+  "id": "G01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ",
+   "[h2 GUCLU haa8] AÇIK: 'Başı dertte' kesinliği fazla; Yusuf'un eli yalnız burkulmuş olabilir. Ama ninenin sezgisi ve 'çok iyiyim' tezatı güçlü.",
+   "[h3 GUCLU haa8] ELE: 'Zarfını da yastığının altında saklar' doğru yöne itiyor ama gerekli."
+  ]
+ },
+ {
+  "kod": "K036",
+  "id": "G02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa9] AÇIK: Son görülme gizlenebilir, saat farkı var",
+   "[h2 GUCLU haa8] AÇIK: İkisinin de son görülmeyi açık bırakması gerekir (gizleyen karşıdakini göremez); annenin telefonu şarjsız kalmış da olabilir, dayıyı göndermek makul önlem.",
+   "[h3 GUCLU haa8] AÇIK: Telefon şarjı bitmiş olabilir; ama dayıyı göndermek makul bir önlem, cevabı bozmuyor."
+  ]
+ },
+ {
+  "kod": "K037",
+  "id": "G03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Birkaç katı ücret' ele veriyor",
+   "[h2 GUCLU haa8] AÇIK: PTT'nin elektronik alma haberinde imza Kaan'a görüntü olarak gelmeyebilir; kâğıt kart seçildiğini varsaymak gerekir. | ELE: 'normal mektubun birkaç katı ücret' cümlesi taahhütlüyü işaret ediyor.",
+   "[h3 GUCLU haa7] ELE: 'Normal mektubun birkaç katı ücret' ve 'kendi elinden' cevabı çok açık ediyor."
+  ]
+ },
+ {
+  "kod": "K038",
+  "id": "G08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ",
+   "[h2 GUCLU haa8] AÇIK: Kuzular bazen başka koyunu emer; ama yarım saatlik ısrarlı meleme yine ayırt edici. | ELE: 'O bahar sürüdeki her koyun kuzulamıştı' cümlesi kuzuya yönlendiriyor; gerekli bir ipucu.",
+   "[h3 GUCLU haa8] "
+  ]
+ },
+ {
+  "kod": "K039",
+  "id": "G12",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Elim ayağım titriyor' çok sırıtıyor | BİLİNİR: Müjdelik geleneği",
+   "[h2 GUCLU haa8] AÇIK: Üç aylık dershane taksidine yetecek bir müjdelik olağandan büyük; Hasan Efendi bunu sadaka sayabilir.",
+   "[h3 GUCLU haa8] "
+  ]
+ },
+ {
+  "kod": "K040",
+  "id": "G04",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 1,
+  "haa": 4.7,
+  "zorlama": 3,
+  "nasil": 3,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa5] NASIL: Rüstem neden Hilmi Amca'yı kollamak ister? | AÇIK: Damat Selim için neden değil | ELE: Hilmi'nin öğretmen olması | DÜZ: Rüstem'in Hilmi Amca'nın eski öğrencisi olduğunu soruya koy.",
+   "[h2 DUZELT haa6] NASIL: Bir yıl boyunca her akşam en iyi oyuncunun en kötüden de kötü bitirmesini Hilmi Amca ve masadakiler nasıl fark etmiyor? | AÇIK: Damat Selim'in bilerek kaybetmesi daha doğal cevap; soru onu yalnız Bayram'ın cümlesiyle eliyor. Rüstem'in nedeni (eski öğretmeni) soruda yok. | ELE: 'Bayram'a göre en çok çay parasını Rüstem ödüyor' cümlesi cevabı söylüyor. | DÜZ: Rüstem'in Hilmi Amca'nın eski öğrencisi olduğunu soruya göm, Bayram'ın cümlesini dolaylılaştır.",
+   "[h3 AT haa3] NASIL: Rüstem bir yıl boyunca her gece Hilmi'den kötü bitirmeyi nasıl garanti etti ve kimse fark etmedi? | AÇIK: Cevabın anahtarı (Hilmi'nin Rüstem'in öğretmeni olması) soruda hiç yok; elemeyle de bulunamaz."
+  ]
+ },
+ {
+  "kod": "K041",
+  "id": "G09",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Burcu neden her hafta gizli rol yapıyor? | ELE: 'Ben sana göstereyim' ele veriyor | DÜZ: Müzeyyen Hanım'ın yalnızlığını bir ayrıntıyla soruya koy.",
+   "[h2 GUCLU haa7] AÇIK: Yıllardır öğrenemeyen gelin kayınvalidenin gözünde beceriksiz kalır; arkadaşların övgüsü kayınvalideye ulaşabilir. | ELE: 'Burcu bu dersi hiç aksatmaz'",
+   "[h3 GUCLU haa7] "
+  ]
+ },
+ {
+  "kod": "K042",
+  "id": "A01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Seri numaraları kesin ardışık olmayabilir | ELE: 'Bir çırpıda' ifadesi çelişiyor | DÜZ: 'Bir çırpıda ayırdı' ifadesini 'hızlıca kontrol ederek ayırdı' yap.",
+   "[h2 DUZELT haa7] AÇIK: Soru 'bir çırpıda ayırdı' diyor, cevap 'numaraya bakıp bir iki banknot kaydırdı'; çelişkili. Bankadan çekilen her deste ardışık numaralı olmayabilir. | ELE: 'paketinden yeni çıkmış, hiç kullanılmamış' vurgusu | DÜZ: 'Bir çırpıda' yerine 'iki köşeye bakıp ayırdı' yaz ve destenin bantlı, sıra numaralı geldiğini dolaylı belirt.",
+   "[h3 DUZELT haa6] AÇIK: 'Bir çırpıda ayırdı' ile cevaptaki numara bakıp kaydırma çelişiyor; bankadan çekilen destede sıranın garanti olmaması da ayrı itiraz. | ELE: 'Paketinden yeni çıkmış' vurgusu yönü veriyor. | DÜZ: 'Bir çırpıda' yerine 'gözlüğünü takıp banknotların köşesine baktı, ayırdı' yazın."
+  ]
+ },
+ {
+  "kod": "K043",
+  "id": "A03",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ",
+   "[h2 GUCLU haa7] AÇIK: Bir arabanın dört park yerinin çizgisine basması çok aşırı yamukluk ister; 'iki' daha inandırıcı. | ELE: 'Ocak ayı' ve 'öbür arabaların hizasına'",
+   "[h3 GUCLU haa8] ELE: 'Ocak ayı' tek başına yönü veriyor."
+  ]
+ },
+ {
+  "kod": "K044",
+  "id": "A05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa6] ELE: 'Çok acelesi var' | BİLİNİR: Dolmuş boş koltuk hilesi bilinir",
+   "[h2 GUCLU haa7] ELE: 'Çok acelesi var' ilk cümlesi | BİLİNİR: Boş koltuğu ödeyip dolmuşu kaldırmak Türkiye'de bilinen bir pratik.",
+   "[h3 GUCLU haa7] ELE: 'Çok acelesi var' açılışı cevabı işaret ediyor. | BİLİNİR: Gerçek dolmuş alışkanlığı; bilmece olarak dolaştığını görmedim."
+  ]
+ },
+ {
+  "kod": "K045",
+  "id": "A07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] ELE: 'Yolcu sayısı aynı' vurgusu | DÜZ: 'Inmek daha zahmetli sayılmış gibi' cümlesini kaldır.",
+   "[h2 AT haa6] BİLİNİR: Kalabalık tahliyesi mühendislik bilgisi; sık anlatılır.",
+   "[h3 GUCLU haa7] "
+  ]
+ },
+ {
+  "kod": "K046",
+  "id": "A12",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa5] AÇIK: Görevli toplayıp eşleştirebilir; hırsız tek ayakkabıdan caydırılmayabilir | DÜZ: Mescitte görevlinin olmadığını ve hırsızın çifti aradığını ekle.",
+   "[h2 AT haa7] BİLİNİR: Ayakkabı teklerini ayırmak dolaşan bir hayat tüyosu.",
+   "[h3 GUCLU haa7] BİLİNİR: Aramada bu ipucunu bilmece olarak bulamadım; halk arasında söylenen bir öğüt olabilir."
+  ]
+ },
+ {
+  "kod": "K047",
+  "id": "A18",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Kayınvalideye iş bırakma gerekçesi de işler | ELE: 'Çatal değmeden' ele veriyor | DÜZ: Nedeni tek yanıta bağla.",
+   "[h2 GUCLU haa7] ELE: 'yemeğe daha çatal değmeden' cümlesi cevabı söylüyor; ama ipucu olarak gerekli.",
+   "[h3 GUCLU haa7] ELE: 'Çatal değmeden' gerekli ama açık."
+  ]
+ },
+ {
+  "kod": "K048",
+  "id": "A16",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ",
+   "[h2 DUZELT haa6] AÇIK: Servis zaten iki kez geçiyorsa 'kaçırma' hiç yok; soru 'çoktan geçip gitmiştir' diye okuru biraz kandırıyor. | DÜZ: Sokağın çıkmaz olduğunu sezdiren dürüst bir ayrıntı ekle (ör. sokağın sonunda bahçe duvarı).",
+   "[h3 DUZELT haa6] AÇIK: Çıkmaz sokak bilgisi soruda yok; servis başka sokaktan dolaşıp gelebilir, Kerem servisin şoförünün oğlu da olabilir. | DÜZ: Sokağın dibinde bir öğrencinin daha oturduğunu ya da sokağın tek girişli olduğunu bir ayrıntıyla ekleyin."
+  ]
+ },
+ {
+  "kod": "K049",
+  "id": "A35",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa6] BİLİNİR: Çok bilinen fotoğrafçı hilesi",
+   "[h2 AT haa7] BİLİNİR: Fotoğrafçıların 'gözler kapalı, üçte açın' tüyosu çok yaygın.",
+   "[h3 AT haa5] BİLİNİR: Fotoğrafçıların yaygın, internette çokça paylaşılan grup fotoğrafı hilesi (iPhone Photography School, Techlicious, DPS)."
+  ]
+ },
+ {
+  "kod": "K050",
+  "id": "A20",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 2,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Aynadan bebeği kontrol etmek de işleyen ikinci cevap | ELE: 'Bebek hep uyur' sırıtıyor | BİLİNİR: Asansör aynası tekerlekli sandalye",
+   "[h2 GUCLU haa7] AÇIK: Çift kapılı asansörde geri çıkış gerekmez; küçük itiraz. | BİLİNİR: Asansör aynasının tekerlekli sandalye için olduğu bilinen bilgi; bebek arabası uyarlaması taze.",
+   "[h3 AT haa6] BİLİNİR: Asansör aynasının tekerlekli sandalye ve bebek arabasıyla geri çıkmak için olduğu internette çok paylaşılan bir bilgi."
+  ]
+ },
+ {
+  "kod": "K051",
+  "id": "A22",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: Siftah geleneği",
+   "[h2 AT haa8] ELE: 'Sabah dükkânlar yeni açılırken' ve 'boş oturuyordu' | BİLİNİR: 'Ben siftah yaptım, komşudan al' hikâyesi Türkiye'de çok yaygın anlatılır.",
+   "[h3 AT haa6] ELE: 'Dükkânlar yeni açılırken' ve 'boş oturuyordu' cevabı veriyor. | BİLİNİR: Osmanlı esnafının siftah töresi sosyal medyada çok dolaşan bir anekdot."
+  ]
+ },
+ {
+  "kod": "K052",
+  "id": "A39",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa5] NASIL: Neden yüksek kira söyleyerek geçiyor, gerçek kiracı için ne yapıyor? | ELE: 'Saatlerce sohbet' ele veriyor",
+   "[h2 AT haa5] ELE: 'Çocukları yurt dışında' ve 'saatlerce sohbet' cevabı yazıyor.",
+   "[h3 AT haa4] ELE: 'Çocukları yurt dışında', 'saatlerce sohbet' cevabı doğrudan söylüyor. | BİLİNİR: Yalnız yaşlının bahaneyle misafir çağırması duygusal paylaşımlarda bilinen bir kalıp."
+  ]
+ },
+ {
+  "kod": "K053",
+  "id": "C37",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 8.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa9] ",
+   "[h2 GUCLU haa8] AÇIK: Osmanlı ve erken Cumhuriyet okullarında solak çocuklar çoğunlukla sağ elle yazmaya zorlanırdı; dedenin solla yazabilmesi ayrı bir şans.",
+   "[h3 GUCLU haa8] ELE: '1920' tarihi dikkatli okura hemen harf devrimini hatırlatıyor; kabul edilebilir."
+  ]
+ },
+ {
+  "kod": "K054",
+  "id": "C10",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa8] BİLİNİR: Yankesici tabelası bilinen gerçek",
+   "[h2 AT haa8] BİLİNİR: Yankesici tabelası yanında cüzdan yoklama çok dolaşan bir anekdot.",
+   "[h3 AT haa6] BİLİNİR: Yankesici uyarı tabelası ve cep yoklama, popüler psikoloji ve bilmece sitelerinde çok bilinir."
+  ]
+ },
+ {
+  "kod": "K055",
+  "id": "C09",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa7] ELE: Defne'nin 'bilerek' demesi cevabı veriyor | BİLİNİR: Kimlik avı filtre mantığı çok bilinir",
+   "[h2 AT haa7] BİLİNİR: 'Nijerya prensi' mesajlarının bilerek saçma yazıldığı bilinen bir araştırma ve internet bilgisi.",
+   "[h3 AT haa6] BİLİNİR: 'Nijeryalı prens' dolandırıcılığının bilerek saçma yazılması (Microsoft araştırması) çok yaygın bilinen bilgi."
+  ]
+ },
+ {
+  "kod": "K056",
+  "id": "C12",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Tarifler telif korumasına kolay girmez | ELE: 'Hiç pişirmedi' ele veriyor | BİLİNİR: Sahte girdi telif tuzağı",
+   "[h2 AT haa7] AÇIK: Ayva dolması gerçek bir Türk yemeği; rakip bildiği tarifi yazdığını söyleyebilir. Kanıt yalnız 'Kozan usulü' adı ve birebir ölçülerde. | BİLİNİR: Tuzak giriş (haritada uydurma sokak, sözlükte uydurma kelime) çok bilinen.",
+   "[h3 AT haa6] BİLİNİR: Harita tuzak sokakları ve sözlüklerdeki uydurma maddeler (Mountweazel) çok bilinen telif tuzağı."
+  ]
+ },
+ {
+  "kod": "K057",
+  "id": "C34",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 1,
+  "haa": 4.3,
+  "zorlama": 3,
+  "nasil": 2,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa3] NASIL: Neden delgeç kullanmıyor, kurşunla delik açmak makul mü?",
+   "[h2 AT haa5] NASIL: Delgeç varken neden her hafta iki kurşun harcıyor ve klasör deliği aralığını mermiyle her seferinde milimetrik tutturuyor? | AÇIK: Isınma ya da sıfırlama atışı daha doğal bir cevap; ilk iki atışın kenara yapılması da bununla açıklanabilir. | ELE: 'katlamadan alıp evine götürüyor'",
+   "[h3 AT haa5] AÇIK: Daha doğal cevap nişangah ayarı (sıfırlama) ya da kâğıdı imzalamak; ayrıca iki deliği her seferinde klasör aralığında açmak tuhaf bir iş. | ELE: 'Katlamadan alıp evine götürüyor' yönü veriyor."
+  ]
+ },
+ {
+  "kod": "K058",
+  "id": "C35",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Polis neden bara ceza kesiyor; yasal dayanak belirsiz | DÜZ: Barın alkollü fiyatla alkolsüz sattığını ikinci bir ipucuyla kanıtlanabilir yap.",
+   "[h2 DUZELT haa7] AÇIK: Türk okurda 'sahte içki' (metanol) çağrışımı güçlü; okur cevabı zehirli içki diye okuyabilir. Bara ceza için polisin notu değil denetim gerekir. | DÜZ: Şoförün iki kokteyle yüklü para ödediğini ekle ki mesele alkolsüzü alkollü fiyatına satmak olsun.",
+   "[h3 DUZELT haa6] NASIL: Tek bir sürücünün sıfır ölçümüyle ertesi gün bara ceza nasıl kesildi? | AÇIK: Ölçümün sıfır çıkması cihaz ya da zamanlama nedeniyle de olabilir; tek ölçüm ceza için yetersiz. | DÜZ: Polisin ertesi gün bara denetime gidip şişeleri incelediğini ekleyin."
+  ]
+ },
+ {
+  "kod": "K059",
+  "id": "C39",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 2,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Soba ya da doğalgaz ısıtması da kar eritir | DÜZ: Villada baca ve gaz aboneliği olmadığını ekle.",
+   "[h2 DUZELT haa7] AÇIK: İçeride gizlice odun ya da gaz sobasıyla kalan biri de karı eritir; o zaman elektrik değil polis meselesi. Koyu, güneye bakan bir çatı da daha önce eriyebilir. | BİLİNİR: Karı erimiş çatıdan kaçak sera bulunması dünyada çok paylaşılan bir haber. | DÜZ: Bacadan hiç duman çıkmadığını ve villanın bacasız olduğunu soruya ekle.",
+   "[h3 AT haa6] BİLİNİR: Karsız çatıdan kaçak sera bulunması İngiltere ve Hollanda'da viral haber (Keighley 2018, Haarlem)."
+  ]
+ },
+ {
+  "kod": "K060",
+  "id": "C41",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Yemek kitabında hiç leke olmaması kullanımla çelişiyor | BİLİNİR: Kitap kendiliğinden açılır hilesi",
+   "[h2 AT haa7] AÇIK: En çok açılan sayfa en sevilen değil en zor tarif de olabilir. | ELE: 'sayfaları çevirmeden' | BİLİNİR: Hep aynı yerden açılan kitap klişesi roman ve filmlerde bilinir.",
+   "[h3 AT haa6] BİLİNİR: Kitabın en çok okunan sayfada açılması polisiye ve romanlarda sık kullanılan bir motif."
+  ]
+ },
+ {
+  "kod": "K061",
+  "id": "C45",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa5] ELE: Son cümle soruyu cevaplıyor | BİLİNİR: Kurt geliyor masalı",
+   "[h2 AT haa7] BİLİNİR: Alarmı tekrar tekrar tetikleyip kapattırmak soygun filmlerinin bilinen numarası.",
+   "[h3 AT haa5] ELE: Dördüncü gece soyulması cevabı tamamen veriyor. | BİLİNİR: Soygun filmlerinin klasik 'yalancı çoban' alarm numarası; çok bilinir."
+  ]
+ },
+ {
+  "kod": "K062",
+  "id": "C46",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 2,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa4] AÇIK: Tek yüzükte de değiştirme yapılır",
+   "[h2 GUCLU haa7] BİLİNİR: Kuyumcu esnafının bilinen önlemi; bilmece olarak yaygın değil.",
+   "[h3 AT haa6] BİLİNİR: Kuyumcuda sahte ile değiştirme dolandırıcılığı haberlerde ve filmlerde bilinir."
+  ]
+ },
+ {
+  "kod": "K063",
+  "id": "C16",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: Zaman kilidi mantığı bilinir",
+   "[h2 AT haa6] ELE: 'kapısında büyük harflerle yazıyor' cümlesi caydırıcılığı ele veriyor. | BİLİNİR: Zaman kilitlerinin kaçırma soygunlarına karşı olduğu bilinen bilgi.",
+   "[h3 AT haa6] ELE: Kuralın kapıda büyük harflerle yazması cevabı açık ediyor. | BİLİNİR: Zaman kilidi ve 'personel kasayı açamaz' levhası market ve bankalarda bilinen uygulama."
+  ]
+ },
+ {
+  "kod": "K064",
+  "id": "C13",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: Perakende kuralı",
+   "[h2 DUZELT haa7] AÇIK: Türkiye'de 500 TL banknot yok (en büyük kupür 200 TL); 200'lük veren müşteri 'ben 500 vermiştim' diyemez. Cevap Türk okur için gerçeğe aykırı. | BİLİNİR: Kasiyerin banknotu ortada bırakması bilinen bir kasa pratiği. | DÜZ: Müşteri 100'lük uzatsın, cevaptaki itiraz 'ben 200 vermiştim' olsun.",
+   "[h3 AT haa6] BİLİNİR: Kasiyerlerin banknotu ortada bırakması bilinen bir para üstü dolandırıcılığı önlemi."
+  ]
+ },
+ {
+  "kod": "K065",
+  "id": "C02",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 1,
+  "haa": 5,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa3] NASIL: Neden sağır numarası yapıyor, ve Defne indiğinde ne olunca anladı? | AÇIK: Mantık tutarsız: adresi baştan duymasa gidemezdi",
+   "[h2 AT haa6] AÇIK: Şoförün adrese doğru gittiğini Defne yol boyunca görmeliydi, 'indiği anda' değil; adres uygulamadan ya da önceden yazılı da gelmiş olabilir. | BİLİNİR: Sağır numarası yapıp adrese doğru giden taksi şoförü dolaşan bir anekdot.",
+   "[h3 DUZELT haa6] AÇIK: Şoför kısmen duyuyor olabilir, yüksek sesle söylenen adresi duyup telefon konuşmasını duymamış olabilir; ayrıca fark varış anında olur, 'indiği anda' değil. | BİLİNİR: Aramada bu hikâyeyi bulamadım. | DÜZ: Adresi Defne'nin fısıltıyla, telefonla konuşurken yarım ağızla söylediğini yazın ki kısmi işitme itirazı kapansın."
+  ]
+ },
+ {
+  "kod": "K066",
+  "id": "C11",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: Gerçek fiş piyangosu uygulamaları",
+   "[h2 AT haa7] BİLİNİR: Fiş piyangosu Tayvan, Portekiz gibi ülkelerde gerçek ve bilinen bir uygulama.",
+   "[h3 AT haa6] BİLİNİR: Tayvan, Portekiz, Brezilya fiş piyangosu ekonomi yazılarında çok bilinen örnek."
+  ]
+ },
+ {
+  "kod": "K067",
+  "id": "C38",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Dikiş makinesi, org ya da piyanist de olabilir | DÜZ: Sol ayakkabıda debriyaj izi olmadığını ekle.",
+   "[h2 AT haa6] AÇIK: Sağ topuk aşınması araba kullanan herkeste olur; 'meslek' çıkarımı fazla iddialı. | BİLİNİR: Topuk aşınmasından şoför çıkarımı bilinen bir Sherlock tarzı çıkarım.",
+   "[h3 AT haa6] BİLİNİR: Sürücü topuğu aşınması Sherlock tarzı çıkarım olarak ve ayakkabıcılarda bilinen bir gözlem."
+  ]
+ },
+ {
+  "kod": "K068",
+  "id": "C43",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 GUCLU haa8] BİLİNİR: Goodhart yasası, gerçek ambulans kuyruğu",
+   "[h2 AT haa7] AÇIK: Yürüyerek gelen hastayı dışarıda tutmak zor; etki yalnız ambulanslı hastalarda. | ELE: 'Süre, hasta kapıdan girdiği an başlıyor' cümlesi cevabı söylüyor. | BİLİNİR: İngiltere'deki 4 saat hedefi ve ambulans kuyrukları, ölçüt bozulmasının bilinen örneği.",
+   "[h3 AT haa6] ELE: 'Süre kapıdan girince başlıyor' cevabı açıkça işaret ediyor. | BİLİNİR: İngiltere NHS dört saat hedefi ve ambulans kuyruğu, Goodhart yasasının en bilinen örneklerinden."
+  ]
+ }
+]

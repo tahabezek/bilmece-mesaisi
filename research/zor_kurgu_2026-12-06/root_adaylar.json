@@ -1,0 +1,21 @@
+[
+  {
+    "id": "R01",
+    "title": "Korsan metnin susturduğu üç isim",
+    "question": "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.\n\nEn fazla iki editör kitabı birlikte sızdırabilir. Korsan metni hazırlarken her işaretli noktada ellerindeki nüshalardan birindeki metni aynen seçmeleri gerekiyor; üçüncü bir seçenek uyduramıyorlar. Romancı bütün işaretleri ve hangi nüshaya ne yazdığını biliyor.\n\n“Yeterince işaret koyarsam, korsan metin nasıl birleştirilmiş olursa olsun, sızdıranlardan en az birinin adını masum birini suçlama riski olmadan kesin söyleyebilirim,” diyor.\n\nBunu garanti eden bir nüsha düzeni kurulabilir mi?",
+    "answer": "Hayır. İşaret sayısını artırmak bu garantiyi sağlayamaz. Her noktada üç nüshadan en az ikisi aynı seçeneği taşır. Şimdi her noktada o çoğunluk seçeneğini alan olası bir korsan metin düşün. Hangi iki editörü seçersen seç, bu iki kişinin elinde o noktadaki çoğunluk seçeneği mutlaka vardır. Dolayısıyla aynı korsan metin A ile B, A ile C veya B ile C tarafından hazırlanmış olabilir. Bu üç olasılığın hepsinde ortak olan tek bir editör yoktur. Herhangi bir isim söylersen, o kişinin masum kaldığı bir çift aynı metni üretebilir.",
+    "reasoning": "Önce tek noktaya bakılır: yalnız iki seçenek kullanıldığı için üçünün birbirinden farklı olması mümkün değildir; bir seçenek en az iki nüshada bulunur. Üç kişiden hangi ikisi alınırsa alınsın o seçeneği taşıyanlardan en az biri çifte girer. Bunu her noktada ayrı ayrı uygulayınca bütün çoğunluk metni her çiftin izinli seçimleriyle üretilebilir. Editörlerin üçüncü nüshayı görmesi veya çoğunluk metnini bilinçli tasarlaması şart değildir: gözlenen metnin bu üç ayrı çiftle de uyumlu olması kesin suçlamayı engeller. Soru bütün izinli birleştirmelerde garanti istediğinden, böyle bir ortak olasılığın varlığı yeterlidir.",
+    "mechanism": "Sınırsız sayıda ikili işaretin bile üç ayrı suçlu çifti için ortak bir çıktı bırakması; tek noktadaki çoğunluğu bütün metne taşıyıp ortak fail bulunmadığını göstermek.",
+    "misdirection": "Daha çok gizli farkın her zaman en az bir kişiyi kesin ele vereceğini sanmak; olası metnin iki kaynağını bilmenin bir ortak fail adı vereceğini varsaymak.",
+    "strongestObjection": "Konu önceki H01 nüsha işaretlerinden kaynak/kişi ayrımıyla akraba. Burada editörler birbirinin kopyasına erişemiyor; o eski açık kapı kapalı. Yeni soru herhangi sayıda iki seçenekli işaretle bütün olası karışımlara karşı tek kişi suçlaması garantisini soruyor. Çözüm, belirli bir iki-ad örneğine değil her düzen için çoğunluk metnine dayanıyor. Olasılık veya yüksek yakalama oranı değil kesinlik isteniyor. Üçüncü bir seçenek icat edebilen korsan veya üçlü sızıntı modeli kullanılmıyor.",
+    "alternativeAnswers": [],
+    "sourceUrls": [],
+    "sourceNote": "Bu tur için önce ikili işaretlerin bütün çiftlerde ortak kalabilecek metin üretmesi modeli kuruldu; ardından üç editörlü romancı öyküsü yazıldı. Önceki H01 referansının hangi iki nüshanın kullanıldığının kişi ihanetini kanıtlamaması konusundan ayrılıyor. Genel çoğunluk ve bilgi-belirsizliği ilkeleri bilinen ilkeler; yeni matematik teoremi veya dünyada ilk olduğu ileri sürülmüyor. Hazır bir tarihsel/edebî hikâye uyarlanmadı.",
+    "originality": "Bu çalışma için olay modeli ve kanıt kurgusu; genel belge parmak izi ailesi bilinen bir aile.",
+    "difficulty": 5,
+    "quality": 4,
+    "selfVerdict": "Denetim bekleyen zor aday: tek bir örnekten bütün olası işaret düzenlerine geçiş ve üç farklı fail dünyasını birlikte tutma gerekiyor.",
+    "needsVisual": false,
+    "archiveOverlap": "D5-H01 belirli iki ismin hangi nüshalardan gelebileceğini ve kişiye ihanet atfetmenin sınırını soruyordu. R01 tam özel erişimi kabul edip sınırsız sayıda ikili işarete rağmen her durumda bir fail adı garanti edilip edilemeyeceğini soruyor; çoğunluk metni bütün çiftler için ortak karşı örnek. S15 farklı özel listelerden açık iletişimle ortak sır üretme planı değil; burada bir gözlemin üç ayrı suçlu çiftini ayıramaması ispatlanıyor."
+  }
+]

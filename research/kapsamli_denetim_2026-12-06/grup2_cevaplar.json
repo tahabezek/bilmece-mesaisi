@@ -1,0 +1,566 @@
+[
+  {
+    "id": "B-001",
+    "question": "Açıklamadaki soru:\nYazılınca bir iş, baştaki harfi gidince bir şehir, bir harf daha gidince bir hayvan, bir harf daha gidince candan bir can. Bu kelime ne?\n\nHikmet Bey erken çıkışı ortaya koydu. Defne bulabilecek mi? Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Günaydın Defneciğim.\ndefne: Müdür Bey, yine mi bilmece?\nhikmet: Öyle bir kelime söyle ki, yazılınca bir iş olsun.\nhikmet: Baştaki harfi silince bir şehir.\nhikmet: Bir harf daha silince bir hayvan.\nhikmet: Bir harf daha silince, candan bir can kalsın.\nhikmet: Bilirsen bugün erken çıkarsın.\ndefne: Dur, sırayla gidelim. Baştan bir harf gidiyor, yine anlamlı bir kelime kalıyor. Hem de üç kere!\ndefne: Kasap? Asap… Öyle şehir yok. Terzi? Erzi… Hiç yok.\nhikmet: Saat dört oldu Defneciğim. Erken çıkış uçup gidiyor.\ndefne: Tersten gideyim o zaman. Önüne bir harf gelince bir iş olan şehir…\nnecmi: Hikmet Bey, hafta sonu odanıza badana yaptırıyorum.",
+    "referenceAnswer": "defne: Buldum! Badana!\ndefne: Bir harf gitti, Adana.\ndefne: Bir harf daha gitti, dana.\ndefne: Bir harf daha gitti, ana!\nhikmet: Ben bunu üç günde bulamamıştım…",
+    "questionHash": "94e6d6e4ab64bd5977c1afec455cda94ae44840a3f58e375e13ca36da8ca3b14"
+  },
+  {
+    "id": "B-005",
+    "question": "Açıklamadaki soru:\nDakikanın içinde iki tane var, saniyenin içinde bir tane var, yılın içinde hiç yok. Nedir?\n\nBilirsen bir ay çaylar Hikmet Bey'den. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, bir saniye gel.\ndefne: Bir saniye mi, bir dakika mı Müdür Bey?\nhikmet: Tam onu soracaktım.\nhikmet: Bir dakikanın içinde iki tane var.\nhikmet: Bir saniyenin içinde bir tane var.\nhikmet: Bir yılın içinde hiç yok. Nedir?\nhikmet: Bilirsen bir ay boyunca çaylar benden.\ndefne: Yelkovan mı? Akrep mi? Yok, onlar yılın içinde de var.\ndefne: Dakikada varsa saatte de var, günde de var. Yılda hiç olmaması imkânsız. Demek ki bu zamanla ilgili değil…\nnecmi: Maaş artışı olmasın? Yılın içinde hiç yok.\nhikmet: Necmi!\nnecmi: Bulmacada altı harfli zaman birimi: dakika. Tam oturdu!",
+    "referenceAnswer": "defne: Buldum! A harfi!\ndefne: Dakika kelimesinde iki a harfi var, saniye kelimesinde bir tane, yıl kelimesinde hiç yok.\nhikmet: Bir ay çay… Necmi, sen niye bardak uzatıyorsun?",
+    "questionHash": "afcaba663c41f4155939f0141d00ea932c2ee3890b92aafcc37355beaed21fb7"
+  },
+  {
+    "id": "B-010",
+    "question": "Açıklamadaki soru:\nNecmi stajyere bakıyor, stajyer de Hikmet Bey'e bakıyor. Necmi evli, Hikmet Bey bekâr. Stajyerin evli olup olmadığını bilmiyoruz. Evli biri, bekâr birine bakıyor mu?\n\nEvet, hayır, bilinemez? Çoğu kişi bu soruda yanılıyor. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, bu soruda çoğu kişi yanılıyor.\ndefne: Sorun bakalım Müdür Bey.\nhikmet: Bak: Necmi, stajyer Kerem'e bakıyor. Kerem de bana bakıyor.\nhikmet: Necmi evli, ben bekârım. Kerem evli mi, bilmiyoruz.\nhikmet: Soru şu: evli biri, bekâr birine bakıyor mu?\ngenc: Aslında ben…\nhikmet: Sus Kerem! Bilgi vermek yasak. Bilirsen yarın geç gelebilirsin Defne.\ndefne: Kerem evli mi bilmeden nasıl bileyim? Bilgi eksik…\ndefne: Bence cevap: bilinemez.\nhikmet: Yanlış! Çoğu kişi de böyle diyor.\nnecmi: Ben evliyim, çocuğa bakıyorum. Herkes birbirine bakıyor yani.\nhikmet: Kerem, kıpırdama! Defne'nin süresi doluyor.\nnecmi: Hanım kızgın mı, hiç bilmem. Kızgınsa çiçek alırım, değilse yine çiçek alırım. İki durumda da çiçekçiye gidiyorum!",
+    "referenceAnswer": "defne: Buldum! İki ihtimal!\ndefne: Kerem evliyse: evli Kerem, bekâr size bakıyor. Evet.\ndefne: Kerem bekârsa: evli Necmi Abi, bekâr Kerem'e bakıyor. Yine evet!\nhikmet: Bilmediğin şeyle bildin… Peki, yarın geç gel.",
+    "questionHash": "2ed6766e6de1a9e4579a71b1827046376f0bd75cde62e1d37dc33ba409ddf7eb"
+  },
+  {
+    "id": "B-012",
+    "question": "Açıklamadaki soru:\nNecmi köyden 100 kilo salatalık getirdi, salatalıkların %99'u su. Bir gün balkonda kalıp kurudular, artık %98'i su. Salatalıklar şimdi kaç kilo?\n\nİlk aklına gelen sayı büyük ihtimalle yanlış. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, sadece yüzde bir su gitti ama tartı bambaşka bir şey söylüyor!\ndefne: Ne söylüyor Müdür Bey?\nhikmet: Necmi köyden yüz kilo salatalık getirdi. Salatalıkların yüzde doksan dokuzu su.\nhikmet: Bir gün balkonda kalıp kurudular. Şimdi yüzde doksan sekizi su.\nhikmet: Salatalıklar şimdi kaç kilo?\nhikmet: Bilirsen cacık benden.\ndefne: Su yüzde doksan dokuzdan doksan sekize indi. Sadece yüzde bir…\ndefne: Doksan dokuz kilo mu? Yoksa doksan sekiz mi?\nhikmet: İkisi de yanlış! Biraz daha düşün.\nnecmi: Bence hiç değişmedi. Ben her sabah suladım.\nhikmet: Necmi, salatalık toplanmış, tarlada değil!\nhikmet: Cacık bekliyor Defneciğim.\nnecmi: Hamamda iki kilo vermişim! Hanım dedi ki: Sen su attın Necmi. Sen aynı sensin, kemiğin aynı.",
+    "referenceAnswer": "defne: Buldum! Kuru kısım değişmiyor!\ndefne: Yüz kilonun yüzde biri kuru: bir kilo. Salatalık ne kadar kurursa kurusun, o bir kilo aynı kalır.\ndefne: Şimdi o bir kilo yüzde iki ediyor. Bir kilo yüzde ikiyse, toplam elli kilo!\nhikmet: Elli kilo… Necmi, salatalıkların yarısı uçmuş!",
+    "questionHash": "0a44c5af1d3610f07b4c08ac03ee514064bf8c3ba50de38ce68a181dd0886226"
+  },
+  {
+    "id": "B-014",
+    "question": "Açıklamadaki soru:\nAynı klasörleri masanın kenarına üst üste diziyorsun. Her katta tek klasör, yapıştırmak yok. En üstteki klasör tamamen masanın dışında, boşlukta durabilir mi?\n\nÇoğu kişi \"düşer\" diyor. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, havada duran bir klasör gördün mü hiç?\ndefne: Havada mı Müdür Bey?\nhikmet: Aynı klasörleri masanın kenarına üst üste diziyorsun. Her katta bir klasör, yapıştırmak yok.\nhikmet: En üstteki tamamen masanın dışında durabilir mi?\nhikmet: Durursa bu hafta her gün erken çıkarsın.\ndefne: Bir klasör yarısından fazla taşarsa düşer. O zaman en fazla yarısı taşar…\ndefne: İkincisini de yarım kaydırsam?\nhikmet: Düştü işte! Necmi, topla şunları.\nnecmi: Bence yapıştıralım, kimse görmez.\nhikmet: Yapıştırmak yok dedim Necmi!\nhikmet: Hâlâ bekliyorum Defneciğim.\nnecmi: Dün torunum kitaplardan merdiven yaptı. Bana dedi ki: Dede, en üstten başla! Önce en üsttekini dengeledi, sonra altına bir tane daha.",
+    "referenceAnswer": "defne: Buldum! Yukarıdan aşağı!\ndefne: En üstteki yarım taşar. Bir alttakini dörtte bir, sonrakini altıda bir, en alttakini sekizde bir kaydırırım.\ndefne: Hepsi toplanınca bir klasör boyunu geçer. En üstteki tamamen havada!\nhikmet: Havada… Necmi, sakın nefes alma.",
+    "questionHash": "ee354c0b5bb0646efef02aa5ad1133844ba613ff2588baa05ae64edb7ff1b1fd"
+  },
+  {
+    "id": "B-015",
+    "question": "Açıklamadaki soru:\nHikmet Bey ile Defne'nin sırtına kırmızı ya da mavi kart yapıştırılacak. Herkes yalnız ötekinin kartını görüyor, konuşmak yasak. İkisi aynı anda kendi rengini yazacak; en az biri doğru yazarsa kazanıyorlar. Önceden plan yapabilirler. Garanti bir plan var mı?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, genel müdürlük ikimizi sınıyor.\ndefne: Nasıl bir sınav Müdür Bey?\nhikmet: Sırtımıza kırmızı ya da mavi kart yapıştıracaklar. Ben seninkini görürüm, sen benimkini.\nhikmet: Kendi kartımızı göremeyiz, konuşmak da yok. İkimiz aynı anda kendi rengimizi yazacağız.\nhikmet: En az birimiz doğru yazarsa geçiyoruz. Önceden plan yapabiliriz.\nhikmet: Şansa bırakırsak terfi uçar.\ndefne: Kendi rengimi hiç göremeyeceğim. Tek bilgim, sizin kartınız…\ndefne: İkimiz de kırmızı yazsak? Dörtte üç tutar…\nhikmet: Dörtte üç yetmez! Garanti istiyorum.\nnecmi: Ben olsam iki rengi birden yazarım.\nhikmet: Tek renk Necmi, tek!\nhikmet: Kartlar geliyor Defneciğim.\nnecmi: Ben hanımla hep böyle anlaşırım: hanım \"aynı\" der, ben \"farklı\" derim. Hangisi olursa olsun, birimiz haklı çıkar!",
+    "referenceAnswer": "defne: Buldum! Biri \"aynı\", biri \"farklı\"!\ndefne: Ben sizde gördüğüm rengi yazarım. Yani renklerimizin aynı olduğuna oynarım.\ndefne: Siz bende gördüğünüzün tersini yazarsınız; yani \"farklı\"ya oynarsınız. Renkler ya aynıdır ya farklı. Birimiz mutlaka doğru!\nhikmet: Senin sırtına bakıp kendimi bulacağım ha… Tamam, plan senin.",
+    "questionHash": "cde5ddcf66bdd60835da79c35ba06febfb1369116bf2f5e28b89695c4e44bda9"
+  },
+  {
+    "id": "B-016",
+    "question": "Açıklamadaki soru:\nÇay ocağında tencere kaynıyor. Necmi 5 avuç tuz atıyor, Kerem 5 avuç, Hikmet Bey de pişmesine yakın 2 avuç. Pişeni yiyorlar: tuzsuz! Kimse yalan söylemiyor, tuz da gerçekten tuz. Bu nasıl oldu?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, on iki avuç tuz attık, yine de tuzsuz çıktı!\ndefne: On iki avuç mu? Nasıl olur Müdür Bey?\nhikmet: Dün çay ocağında tencere kaynıyordu. Önce Necmi geldi, beş avuç tuz attı.\nhikmet: Sonra Kerem geldi, o da beş avuç attı. Tam inecekken ben de iki avuç attım.\nhikmet: Sonra oturduk, yedik: tuzsuz! Bu nasıl oldu?\nhikmet: Bilirsen yarın öğle yemeği benden. Tuzu da benden.\ndefne: On iki avuç tuz, yine de tuzsuz… Tuz mu değildi acaba?\ndefne: Şeker mi attınız? Su mu çoktu?\nhikmet: Hepsi gerçek tuzdu, su da yarım tencere. Kimse yalan söylemiyor.\nnecmi: Ben pek tuz sevmem, az atmışımdır galiba.\nhikmet: Beş avuç attın Necmi, saydım!\nnecmi: Portakalın kabuğuna şeker serptim, içi yine ekşi! Kabuktan geçmiyor ki.",
+    "referenceAnswer": "defne: Buldum! Tencerede yumurta vardı!\ndefne: Tencerede kabuklu yumurta haşlanıyordu. Kabuk sağlamdı; tuz suya karıştı ama içine geçmedi.\ndefne: Yumurtayı soydunuz, yediniz: tuzsuz! On iki avuç tuzun hepsi suda kaldı.\nhikmet: Haşlanmış yumurtaya on iki avuç tuz… Necmi, tuz da bitti.",
+    "questionHash": "f17ffa5a59dd01bfbe3146f19cbe7f8c3c2e6fb65b20a9b1b81097cdbfa440d7"
+  },
+  {
+    "id": "B-018",
+    "question": "Açıklamadaki soru:\nHikmet Bey'in yeğeni her doğum gününde kumbarasına 1 lira atıyor. 12 yaşına girdiği gün kumbarayı açıyor: içinden sadece 3 lira çıkıyor. Kimse para almamış, kumbara da sağlam. Nasıl?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, on iki yıl biriktirdik, kumbaradan üç lira çıktı!\ndefne: Üç lira mı? Hayırdır Müdür Bey?\nhikmet: Kardeşimin oğlu her doğum gününde kumbarasına bir lira atar. Ama yalnızca tam doğduğu tarihte atar.\nhikmet: On iki yaşına girdiği gün kumbarayı açtık. Sadece üç lira çıktı.\nhikmet: Kimse para almadı, kumbara da sapasağlam. Nasıl oldu?\nhikmet: Bilirsen doğum günü pastası senin.\ndefne: On iki yılda on iki lira olmalıydı. Ama üç…\ndefne: Kumbarada delik mi var? Yoksa birisi mi aldı?\nhikmet: Delik yok, kimse dokunmadı.\nnecmi: Bence çocuk da sizin gibi, parayı atmayı unutuyor.\nhikmet: Bir kere bile atlamadı dedim Necmi!\nnecmi: Benim bir arkadaşım var; elli iki yaşında ama ömründe on üç kere doğum günü pastası kesti!",
+    "referenceAnswer": "defne: Buldum! Doğum günü yirmi dokuz Şubat!\ndefne: Çocuk yirmi dokuz Şubat'ta doğmuş. O gün takvimde ancak dört yılda bir var.\ndefne: On iki yılda sadece üç doğum günü geldi: üç lira!\nhikmet: Üç pasta, on iki yaş… Bu çocuğa haksızlık olmuş.",
+    "questionHash": "46cc13197d6ad99fee3bde9186c4e9b84916ff38989245f9ea6d2e9e97b7d068"
+  },
+  {
+    "id": "B-025",
+    "question": "Açıklamadaki soru:\nÜç kişi 300 liralık yemek söyledi, herkes 100 verdi. Restoran 50 lira geri yolladı. Kurye 20'sini aldı, 30'unu herkese 10'ar dağıttı. Herkes 90 ödedi: 270. Kuryedeki 20 ile 290. Kayıp 10 lira nerede?\n\nZengin Kız Fakir Oğlan'ın bilmecelerinden. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: On lira kayıp! Üçümüz yüzer lira verdik.\nhikmet: Restoran elli lira geri yolladı. Kerem yirmisini aldı, bize onar lira verdi.\nhikmet: Herkes doksan ödedi, iki yüz yetmiş. Kerem'deki yirmiyle iki yüz doksan. On lira nerede?\ndefne: Kerem'in ceplerine bakalım!\nhikmet: Baktım. Cebinde yalnız yirmi lira var.\nnecmi: Dört kişiye beş çay getirmişim. Kerem'i iki kere saymışım!",
+    "referenceAnswer": "defne: Buldum! Kayıp para yok!\ndefne: Kerem'in yirmisi zaten o iki yüz yetmişin içinde.\ndefne: İki yüz elli restoranda, yirmi Kerem'de, otuz bizde. Hepsi üç yüz!\nhikmet: Kerem! O yirmiyi geri getir!",
+    "questionHash": "a6c6a184d290ee3a020cae48cff9a9be42cb7f19b8dc59a56047764cadd79bf7"
+  },
+  {
+    "id": "B-029",
+    "question": "Açıklamadaki soru:\nİki aynı 1 lira var. Biri sabit duruyor, öbürü kaymadan onun çevresinde bir tur yuvarlanıyor. Kendi etrafında kaç tur döner?\n\n1982'de ABD'deki üniversite sınavında bunun benzeri bir soruda, soruyu hazırlayanlar bile yanıldı. Cebindeki iki bozuk parayla hemen deneyebilirsin.\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Böyle bir soruda sınavı hazırlayanlar bile yanıldı!\nhikmet: Bu lira sabit. Öbürü kaymadan çevresinde bir tur dolaşacak.\nhikmet: Kendi etrafında kaç tur atar?\nhikmet: Bilirsen bu lira senin.\ndefne: Bir tur! Bakın, düz yolda tam bir tur.\nhikmet: Düz yolda doğru. Ama bu yol düz değil, yuvarlak.\nnecmi: Masanın çevresinde bir tur attım, kendi etrafımda da döndüm.",
+    "referenceAnswer": "defne: Buldum! İki tur!\ndefne: Yuvarlanırken bir tur döner.\ndefne: Çevresinde dolaştığı için bir tur daha döner!\nhikmet: Al bakalım. Bu lira iki tur attı, yorulmuştur.",
+    "questionHash": "fa24c24dbd3d3867315b6b0fdea14d05eae69c3f9825aa5dfdb26bad72f41ec2"
+  },
+  {
+    "id": "B-030",
+    "question": "Açıklamadaki soru:\nZam listesi kutuyla depodaki Necmi'ye gidecek ama kutuyu meraklı Kerem taşıyor. Kutu açıksa listeyi okur, yola çıkan anahtarın kopyasını çıkarır, kilitli kutuyu açamaz. Hikmet Bey'in de Necmi'nin de kendi kilidi ve anahtarı var; kutunun kapağında iki kilit halkası var. Liste okunmadan nasıl gider?\n\nİnternette şifreli mesajlaşmanın arkasındaki fikirlerden biri de buna benziyor. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Zam listesi depoya gidecek ama postacımız meraklı Kerem!\nhikmet: Açık kutudaki listeyi okur, kilitli kutuyu açamaz. Giden anahtarın kopyasını çıkarır.\nhikmet: Benim de Necmi'nin de kendi kilidi var. Liste nasıl gider?\ndefne: Anahtarı ayrı bir zarfla gönderin!\nhikmet: Zarfı da Kerem götürür. Bakın, kopyasını çıkardı bile!\nnecmi: Dolaba iki kilit taktım. Biri benim, biri bekçinin.",
+    "referenceAnswer": "defne: Buldum! Kutu üç kez yol alacak!\ndefne: Siz kilitleyin. Necmi kendi kilidini de takıp geri yollasın.\ndefne: Siz kilidinizi sökün, kutu yine gitsin. Necmi de kendi kilidini açar.\nhikmet: Kerem üç kez taşıdı, bir kez bile okuyamadı.",
+    "questionHash": "467ee5f447805e516f94bdd161009442083671be55ec42e30550e69d6fb552f7"
+  },
+  {
+    "id": "B-032",
+    "question": "Açıklamadaki soru:\nKerem bir gün sabah 9'da yokuşu çıkmaya başladı, yolda istediği kadar oyalandı, akşam 5'te depoya vardı. Ertesi gün sabah 9'da aynı yoldan indi, akşam 5'te vardı. Yolda iki gün de aynı saatte geçtiği bir nokta kesin var mı?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Kerem yokuşun bir noktasından iki gün de aynı saatte geçti!\nhikmet: Dün dokuzda ofisten çıktı, keyfince oyalandı, beşte depoya vardı.\nhikmet: Bugün dokuzda aynı yoldan indi, beşte ofise vardı. Neden eminim?\ndefne: Bence şans eseri, hızına bağlı!\nhikmet: Ne hızla yürürse yürüsün, o yer kesin var.\nnecmi: Geçen hafta ben inerken bekçi çıkıyordu. Yolda burun buruna geldik!",
+    "referenceAnswer": "defne: Buldum! İki günü üst üste koyalım!\ndefne: Dünkü Kerem çıksın, bugünkü Kerem aynı anda insin. Mutlaka karşılaşırlar!\ndefne: Karşılaştıkları yerden iki gün de aynı saatte geçti.\nhikmet: Keşke işe de bu kadar dakik gelse.",
+    "questionHash": "fdf7c7c43c1f725ba1b5cb82ec6aa291d0db2d76eb5a25adc2771b8c8ac03736"
+  },
+  {
+    "id": "B-035",
+    "question": "Açıklamadaki soru:\nKüp biçiminde bir kaşar kalıbı 27 eşit küçük küpe bölünecek. Düz kesimle bu iş 6 kesimde biter. Parçaları her kesimden sonra istediğin gibi üst üste dizebilirsen, 6'dan az kesimle yapabilir misin?\n\nİlk akla gelen cevap çoğu zaman yanlış. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi, bu kaşardan yirmi yedi küp çıkacak. Altı kesim lazım!\nhikmet: Ama her kesimden sonra parçaları istediğin gibi dizebilirsin.\nhikmet: Altıdan az kesimle olur mu?\nhikmet: Bilirsen ilk küp senin.\ndefne: Olur! Dilimleri yan yana dizerim, dört kesim yeter.\nhikmet: Dört kesim oldu ama şu küp hâlâ yapışık!\nnecmi: Ortadaki lokumun altı yüzü de pudralı. Hepsi kesilmiş.",
+    "referenceAnswer": "defne: Buldum! Olmaz, altı şart!\ndefne: Ortadaki küpün altı yüzü de içeride, hepsini bıçak açmalı.\ndefne: Düz bir kesim ona tek yüz açar. Altı yüz, altı kesim!\nnecmi: En çok emek bunda, Müdür Bey. Buyurun.",
+    "questionHash": "31ae2b63fa4bc6d6232b68c88a996835267a91e7ab66ab79bf325716caefd8bd"
+  },
+  {
+    "id": "B-036",
+    "question": "Açıklamadaki soru:\nYuvarlak bir masada oturan herkes ya her zaman doğru ya her zaman yalan söylüyor. Masadaki herkes aynı cümleyi kuruyor: \"Solumdaki kişi yalancı.\" Hikmet Bey masada 7 kişi olduğunu söylüyor. Bu hikâyede bir yanlış var. Ne?\n\nKimin yalancı olduğunu bulmaya çalışma, gerek yok. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Dün akşam yemeğinde yedi kişiydik, herkes yanındakini yalancılıkla suçladı!\nhikmet: Bu ofiste herkes ya hep doğru söyler, ya hep yalan.\nhikmet: Herkes aynı şeyi dedi: \"Solumdaki yalancı.\"\nhikmet: Bu hikâyede bir yanlış var, nedir?\ndefne: Dördünüz doğrucu, üçünüz yalancı!\nhikmet: Ama iki doğrucu yan yana olamaz!\nnecmi: Bir çay, bir su diye dizdim. Son bardak yine çay kaldı!",
+    "referenceAnswer": "defne: Buldum! Yedi kişi değildiniz!\ndefne: Doğrucunun solu yalancı, yalancının solu doğrucu. Sırayla oturmak zorundasınız.\ndefne: Sırayla dizilen bir masa çift kişiyle kapanır. Biri sayılmamış!\nhikmet: Kerem! Sen hangisisin?",
+    "questionHash": "c3416468478b61cfee8ccc952f473031db764287147fde47c9a8b46e61e3e4a1"
+  },
+  {
+    "id": "B-043",
+    "question": "Açıklamadaki soru:\nBir kutuda 9 çikolata ve 10 lokum var. Gözü kapalı iki parça çekiliyor. İkisi aynıysa ikisi de yeniyor ve kutuya bir lokum ekleniyor. Farklıysa lokum yeniyor, çikolata geri konuyor. Kutuda tek parça kalınca o parça hep çikolata çıkıyor. Neden?\n\nŞansa bağlı değil. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi başlamadan son parçayı bildi!\nhikmet: Bu kutuda dokuz çikolata, on lokum var. Gözü kapalı iki parça çekiliyor.\nhikmet: Aynıysa ikisi yenir, bir lokum eklenir. Farklıysa lokum yenir, çikolata geri konur.\nhikmet: Necmi çikolata dedi, yine haklı çıktı.\nhikmet: Necmi bunu nereden biliyor?\ndefne: Şans! Necmi hep şanslı!\nhikmet: Her seferinde şans olur mu?\nnecmi: Çikolataları hep ikişer ikişer yerim, Müdür Bey.",
+    "referenceAnswer": "defne: Buldum! Son parça çikolata!\ndefne: Çikolata ya hiç azalmıyor ya da ikişer azalıyor. Dokuz tek sayı.\ndefne: İkişer ikişer azalan tek sayı asla sıfır olmaz!\nhikmet: Hep benim lokumlarım yeniyor.",
+    "questionHash": "12e174726f1a9f272c4444a12cce6296f49f9a54d3438cb4c8774bdd6972ff9d"
+  },
+  {
+    "id": "B-045",
+    "question": "Açıklamadaki soru:\nBir odada 10 kişi var; her biri ya hep doğru ya hep yalan söylüyor. Hepsine \"Bu odada kaç yalancı var?\" diye soruluyor ve on kişi on farklı cevap veriyor: 1, 2, 3 … 10. Odada kaç yalancı var?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu odada herkes ya hep doğru söyler, ya hep yalan.\nhikmet: Herkese sordum: \"Burada kaç yalancı var?\"\nhikmet: On kişi birden ona kadar on farklı cevap verdi. Sence kaç yalancı var?\ndefne: Hepsi yalancı! On kişi, on yalancı!\nhikmet: O zaman on diyen doğru söylemiş olmaz mı?\nnecmi: Doğru saatler hep aynı saati gösterir, Müdür Bey.",
+    "referenceAnswer": "defne: Buldum! Dokuz yalancı var!\ndefne: Doğrucular aynı sayıyı söylerdi. Herkes farklı dediyse en fazla bir doğrucu var.\ndefne: Hepsi yalancı olamaz. Demek ki dokuz diyen doğru söylüyor!\nhikmet: Dokuz yalancıyla mı çalışıyorum?",
+    "questionHash": "53979a5d2fb7cac482c646a9a6334d6108d1d6b7827f3478d6209d2b9ad5761c"
+  },
+  {
+    "id": "B-051",
+    "question": "Açıklamadaki soru:\nHikmet Bey, Defne ile Necmi'ye 1'den 5'e kadar birer sayı fısıldadı ve \"Sayılarınız ardışık\" dedi. Defne: \"Kimin sayısı büyük, bilmiyorum.\" Necmi: \"Ben de bilmiyorum.\" Defne: \"Şimdi biliyorum!\" Necmi'nin sayısı kaç?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: İkinize birden beşe kadar birer sayı fısıldadım. Sayılarınız ardışık.\ndefne: Kimin sayısı büyük, bilmiyorum.\nnecmi: Ben de bilmiyorum, Müdür Bey.\ndefne: Şimdi biliyorum işte!\nhikmet: Söyleyin bakalım, Necmi'nin sayısı kaç?",
+    "referenceAnswer": "defne: Buldum! Necmi'nin sayısı üç!\ndefne: Benim sayım bir ya da beş olsaydı hemen bilirdim.\ndefne: Necmi'nin sayısı bir, iki, dört ya da beş olsaydı o da bilirdi. Bilmediğine göre sayısı üç!\nhikmet: Defne'nin sayısı kaçtı peki? Ben de unuttum.",
+    "questionHash": "4066793f7517711e3ec8a575732db0c372850271a55cbd4b6305c5085b98b700"
+  },
+  {
+    "id": "B-052",
+    "question": "Açıklamadaki soru:\nŞerbetli yüzler geri döndü! Bu sefer masada üç kişi var: Defne, Necmi ve Kerem. Baklava şerbeti yalnız ikisinin yüzüne bulaştı. Ayna yok, konuşmak yasak; herkes ötekilerin yüzünü görüyor ama kendi yüzünü göremiyor. Hikmet Bey \"En az birinizin yüzünde şerbet var\" dedi ve üçe kadar saymaya başladı. Şerbetli olduğundan emin olan elini kaldıracak, temiz olduğundan emin olan başını sallayacak. Kim, kaçıncı sayışta anlar?\n\nİlk bölümü izlemediysen önce \"Şerbetli yüzler\"i izle, sonra bunu dene.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Üç!\nhikmet: Bu sefer Kerem de masada. Şerbet yine iki kişide!\nhikmet: Ayna yok, konuşmak yasak.\nhikmet: En az birinizin yüzünde şerbet var.\nhikmet: Emin olan, şerbetliyse elini kaldırsın, temizse başını sallasın.\nhikmet: Ben üçe kadar sayacağım. Kim, kaçıncı sayışta anlar?\ndefne: Geçen seferki gibi, ikinci sayışta hepimiz!\nhikmet: Hepiniz mi? Kerem'in yüzü tertemiz.",
+    "referenceAnswer": "defne: Buldum! Biz ikinci, Kerem üçüncü sayışta!\ndefne: İkimiz de birer şerbetli yüz görüyoruz, ikinci sayışta anlarız.\ndefne: Kerem iki şerbetli yüz görür.\ndefne: Ellerimiz kalkınca, Kerem yüzünün temiz olduğunu anlar.\nhikmet: Kerem bu sefer şerbeti yememiş.",
+    "questionHash": "a58e799279fe219094183d03d7d3bb24b8cab46e6857571ba4266b30a81e3496"
+  },
+  {
+    "id": "B-054",
+    "question": "Açıklamadaki soru:\nSon vapurda 30 yolcu var. Tanışıklık karşılıklıdır: sen onu tanıyorsan o da seni tanır. Kaptan bahse giriyor: \"Bu vapurda, vapurdaki tanıdığının sayısı aynı olan iki yolcu yoktur.\" Simitçi Lâl kimseye sormadan bahsi kazanıyor. Nasıl?\n\nCevap kapakta: kesin var. Peki neden?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu vapurda otuz yolcu var, herkes birkaç kişiyi tanıyor.\nhikmet: Bahse girerim, vapurdaki tanıdığı sayısı aynı olan iki yolcu yoktur.\nhikmet: Bilirsen bütün simitlerini ben alırım.\ndefne: Herkese tek tek sorayım!\nhikmet: Vapur yanaşmadan bitmez. Saymadan bileceksin!",
+    "referenceAnswer": "defne: Buldum! Saymaya gerek yok!\ndefne: Herkesin tanıdığı sıfırdan yirmi dokuza kadar olabilir: otuz göz.\ndefne: Ama yirmi dokuz tanıyan herkesi tanır, sıfır tanıyan kalmaz.\ndefne: Otuz yolcuya yirmi dokuz göz kalır, iki bilet aynı göze düşer!\nhikmet: Bu uykucu kimseyi tanımıyor ki, sıfır!",
+    "questionHash": "da0172710790b0e2ef77b6f0e32535629ffbae46325041a030c22a4c6dca73e4"
+  },
+  {
+    "id": "B-059",
+    "question": "Açıklamadaki soru:\nNecmi \"Baklavayı Defne yemiş\" diyor, Defne \"Baklavayı Kerem yedi\" diyor. Biri olayı gözüyle gördü, öbürü dedikoduyu aktarıyor. Baklavayı kim yedi?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Dolaptaki baklavamı biri yedi.\nhikmet: Annemin baklavası. Sabah koydum, şimdi tepsi bomboş.\nhikmet: Necmi, sen ne diyorsun?\nnecmi: Baklavayı Defne yemiş.\nhikmet: Defne, ya sen ne diyorsun?\ndefne: Baklavayı Kerem yedi.\nhikmet: Biriniz olayı kendi gözüyle gördü. Öbürünüz duyduğu dedikoduyu anlatıyor.\nhikmet: Dedikodu da yanlış olabilir.\nhikmet: Birbirinizi suçluyorsunuz. Bu iş çözülmez.\nnecmi: Ne dediğimize değil, nasıl dediğimize bakın.",
+    "referenceAnswer": "defne: Buldum! Kerem.\ndefne: Gören yedi der, duyan yemiş der. Necmi duymuş, ben gördüm.",
+    "questionHash": "ec5c8a1ac35be7d7f53424022f28ee90e62de0829c4e4407cb90b4686499e6d4"
+  },
+  {
+    "id": "B-060",
+    "question": "Açıklamadaki soru:\nHikmet 1, 2 ya da 3'ü tuttu. Ona tek bir soru sorabilirsin, cevabı yalnızca \"evet\", \"hayır\" ya da \"bilmiyorum\" olabilir. Sayıyı kesin olarak nasıl bulursun?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bir, iki ya da üç. Birini tuttum.\nhikmet: Bana tek bir soru soracaksın. Ben hep doğruyu söylerim.\nhikmet: Cevabım ya evet, ya hayır, ya da bilmiyorum olacak.\ndefne: Sayınız bir mi diye sorsam?\nnecmi: Hayır derse, iki mi üç mü bilemezsin.\nnecmi: Evetle hayır iki sayı ayırır. Üçüncüye yetmez.\nhikmet: Zaten kendi sayımı biliyorum. Bilmiyorum demem ki.\ndefne: Ben tek soruyla sayıyı kesin bulacağım.\nhikmet: Hangi soruyla bulacaksın?\nnecmi: Bilmiyorum demek, bazen her şeyi söyler.",
+    "referenceAnswer": "defne: Buldum! Aklımdan sıfır ya da bir tutacağım.\ndefne: Benim sayımla sizinkinin toplamı ikiden büyük mü? Üçse evet, birse hayır, ikiyse bilmiyorum.",
+    "questionHash": "fcd023df4fffcacbc028d3acbb300ce01fdbfcfbd2a90451cbf7078c61ba7278"
+  },
+  {
+    "id": "B-061",
+    "question": "Açıklamadaki soru:\nNecmi renk körü ve iki kalemin aynı olduğunu söylüyor. Defne, hangisinin hangi renk olduğunu söylemeden, kalemlerin farklı olduğunu ona nasıl kanıtlar?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Bu iki kalem aynı. Neden ikisini birden kullanıyorsun?\ndefne: Biri kırmızı, biri yeşil.\nnecmi: Bende renk körlüğü var. Bana göre ikisi de tıpatıp aynı.\ndefne: Bakın, ikisiyle de bu rapora birer çizgi çekeyim.\nnecmi: İki çizgi de bana aynı gri görünüyor.\ndefne: Hangisinin kırmızı olduğunu söylesem, inanmazsınız.\nhikmet: Ben söyleyeyim, soldaki kırmızı.\nnecmi: Hikmet Bey, size de makineye de güvenmiyorum.\nhikmet: Gözü renkleri ayıramıyor, kimseye de güvenmiyor.\nhikmet: Defne, kalemlerin farklı olduğunu ona nasıl kanıtlarsın?\nnecmi: Bu sefer oyunu ben kuracağım galiba.",
+    "referenceAnswer": "defne: Buldum! Kalemleri arkanıza alın.\ndefne: Yerlerini değiştirin ya da değiştirmeyin. On kez üst üste bilirsem, kalemler farklıdır.",
+    "questionHash": "193c20bdec00da93bca7ad60ec3b569a0db8cc4c8c655a716a485f0ff2240e86"
+  },
+  {
+    "id": "B-062",
+    "question": "Açıklamadaki soru:\nDört iş arkadaşı maaş ortalamasını öğrenmek istiyor, ama kimse maaşını kimseye söylemeyecek ve kimse başkasının maaşını tahmin edemeyecek. Nasıl yaparlar?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu ofiste maaş ortalaması kaç, merak ediyorum.\ndefne: Ben de merak ediyorum. Ama maaşımı kimseye söylemem.\nnecmi: Ben ölsem de söylemem.\nhikmet: Dördümüz de söylemeyeceğiz. Kimse kimsenin maaşını tahmin bile edemeyecek.\nhikmet: Hesap makinesi yok, uygulama yok. Kâğıt, kalem ve fısıltı serbest.\nnecmi: Herkes kâğıda yazsın, kâğıtları karıştıralım.\ndefne: Olmaz, el yazısından kimin olduğu bilinir.\nhikmet: Öyleyse ortalamayı nasıl buluruz?\nnecmi: Bir sayı söylemek, maaşını söylemek değildir.",
+    "referenceAnswer": "defne: Buldum! İlk sayıyı Hikmet Bey uyduracak.\ndefne: Uydurduğu sayıya maaşını ekleyip fısıldayacak. Herkes ekleyip devredecek. Sonunda uydurduğu sayıyı çıkaracak.",
+    "questionHash": "c8f260e582b561745818fb2a8a8d051043271b8712f44725c1902f99a47f7c2b"
+  },
+  {
+    "id": "B-063",
+    "question": "Açıklamadaki soru:\nKaptan Rıza her iskelede Lâl'in simitlerinin yarısını alıp birini geri veriyor. Yedi iskele sonra Lâl'in elinde 3 simit kaldı. Lâl vapura kaç simitle bindi?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Her iskelede simitlerinin yarısı benim. Vergi.\ndefne: Yarısı mı, kaptan? Bu ne biçim vergi?\nhikmet: Merak etme, birini geri veririm. Ben vicdanlı adamım.\nhikmet: Sonraki her iskelede aynı hesap: yarısı bana, biri sana.\ndefne: Yedi iskele geçti, tepside üç simit kaldı.\nhikmet: Söyle bakalım, bu vapura kaç simitle bindin?\ndefne: Hiç saymadım ki, kaptan. Bir tabla doluydu.\nhikmet: Senin iki simidin olsa, ben hiç kâr etmezdim.",
+    "referenceAnswer": "defne: Buldum! Yüz otuz.\ndefne: İkinin fazlası her iskelede yarıya iniyor. Sonda bir fazla varsa, başta yüz yirmi sekiz fazla vardı.",
+    "questionHash": "ea310dba6937807b0e6f1fef0f3102cfefcceaab5de94e9e2ee0d04f004a86e1"
+  },
+  {
+    "id": "B-065",
+    "question": "Açıklamadaki soru:\nÜç kişi birer soru yazıp zarfı kendi eliyle kapattı. Necmi zarfları topladı, masaya koydu. En üstteki zarfı alnına dayayıp soruyu söyledi, sonra açıp \"Aynen böyle yazıyor\" dedi. Üç soruyu da bildi.\n\nTek yardımcısı Kerem'di; Kerem yalnızca el kaldırdı, başkalarının ne yazdığını bilmiyordu. Necmi bunu nasıl yaptı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Kapalı zarftaki soruyu, zarfı açmadan okurum.\nnecmi: Kimse kimsenin sorusunu bilmiyor.\nhikmet: Sorumu gizlice yazdım, zarfı da kendim kapattım.\nnecmi: Biri soruyor: Kayıp yüzüğümü bulacak mıyım?\ndefne: En arkada Kerem elini kaldırdı.\nnecmi: Açıp bakalım. Evet, aynen böyle yazıyor.\nnecmi: Sıradaki soru: Zam ne zaman gelecek?\nhikmet: Bu benim sorum!\ndefne: Benim sorumu da bildi. Tek yardımcısı Kerem'di; o da yalnızca elini kaldırdı.\nhikmet: Necmi sorularımızı nasıl okudu?\nnecmi: Bu zarfları hangi sırayla topladığımı hatırlayın.",
+    "referenceAnswer": "defne: Buldum! İlk soru uydurmaydı.\ndefne: Necmi her açtığı zarfta bir sonraki soruyu okudu. Hep bir zarf geriden geldi.",
+    "questionHash": "3cb658becef63fa42e1008aced1602330ef1a27c3193655ebaae62b5f9af6d24"
+  },
+  {
+    "id": "B-067",
+    "question": "Açıklamadaki soru:\nHikmet Bey'in odasına gün boyunca beş arkadaşı uğradı. Her biri bir kez geldi, bir süre oturdu, gitti; giden bir daha dönmedi. Hangi ikisini seçersen seç, o iki kişi bu odada karşılaşmış.\n\nBeşinin birden odada bulunduğu bir an oldu mu? Olduysa hangi an?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bugün beş eski arkadaşım odama uğradı. Beşini bir arada göremedim.\nhikmet: Her biri bir kez geldi, biraz oturdu, gitti.\nhikmet: Giden bir daha dönmedi.\nhikmet: Ben de gün boyu odaya girip çıktım.\ndefne: Beşini de aradım. Hangi ikisini seçerseniz seçin, o ikisi bu odada karşılaşmış.\nhikmet: İkişer ikişer karşılaşmışlar. Ama bu, beşinin birden burada olduğunu göstermez ki.\ndefne: Gösterir. Beşi aynı anda buradaydı. O anı da söyleyebilirim.\nnecmi: On çifti tek tek düşünmeyin. Tek bir kişiye bakmak yeter.",
+    "referenceAnswer": "defne: Buldum! Beşi birden buradaydı.\ndefne: Odadan ilk çıkanı düşünün. Öbür dördü onu burada gördüyse, o çıkarken hepsi içerideydi.",
+    "questionHash": "879bbd869de420f8af7d82276f7bf3c9e865280d85cfcdc173e2c3a2f7456660"
+  },
+  {
+    "id": "B-072",
+    "question": "Açıklamadaki soru:\nDefne üç oyun dama oynayacak, rakibi her oyunda değişecek. Hikmet Bey usta, Necmi acemi. Üst üste iki oyunu alırsa bir hafta çaylar Hikmet Bey'den.\n\nDefne hangi sırayı seçmeli: Hikmet–Necmi–Hikmet mi, Necmi–Hikmet–Necmi mi?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defne, üç oyunluk bir dama maçı yapacaksın. Üst üste iki oyun kazanırsan bir hafta çay benden.\nnecmi: Rakiplerin sırayla Hikmet Bey ve ben olacağız.\nhikmet: Ben ustayım, Necmi acemi. Sırayı sen seç: ben, Necmi, ben mi; yoksa Necmi, ben, Necmi mi?\ndefne: Acemiyle iki kez oynamak daha kolay gibi.\nnecmi: Mutlaka kazanman gereken oyun hangisi?",
+    "referenceAnswer": "defne: Buldum! Hikmet Bey, Necmi, Hikmet Bey.\ndefne: Ortadaki oyunu kazanmadan üst üste iki galibiyet olmaz. Kolay rakip ortada olmalı.",
+    "questionHash": "ae20b740051788130960f2fe214455c1b8847bb6b7ea212bd140400afe43b28b"
+  },
+  {
+    "id": "B-073",
+    "question": "Açıklamadaki soru:\nHikmet Bey'in üç misafiri var: Aysel, Necmi ve Kerem. Hikmet Bey ve Defne de sofraya oturacak; Defne beş tabak koydu. Kapıcı diyafondan haber veriyor: \"Önce Ayseller geldi. Arkalarından Necmiler. En son Kerem Bey, tek başına.\"\n\nMasaya en az kaç tabak lazım?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Akşam yemeğine üç misafirim var: Aysel, Necmi ve Kerem.\ndefne: Sizinle ve benimle beş kişi. Beş tabak koydum.\nhikmet: Hikmet Bey, önce Ayseller geldi. Arkalarından Necmiler. En son Kerem Bey, tek başına.\nhikmet: Misafirler tamam. Beş tabak yeter mi?\ndefne: Kapıcı adları nasıl söyledi, bir daha düşünün.",
+    "referenceAnswer": "defne: Buldum! En az yedi tabak.\ndefne: Ayseller, Aysel ve yanındakiler demek. Necmiler de öyle. İki tabak daha lazım.",
+    "questionHash": "9cfe02bfb3122879e1d42f76ecde0331864f0d34c1d26b0aa6f9792f7e414a2f"
+  },
+  {
+    "id": "B-079",
+    "question": "Açıklamadaki soru:\nNecmi, Hikmet Bey'e dönüp \"Siz bana tek kelime etmedikçe ben de size tek kelime etmem!\" dedi. Hikmet Bey de hemen ona dönüp \"Ben de sen bana tek kelime etmedikçe sana tek kelime etmem!\" dedi. İkisi de sözünü harfiyen tutar.\n\nİçlerinden biri şu an ötekiyle konuşabilir. Hangisi?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi yine benim kupamı kullanıyor!\nnecmi: Siz bana tek kelime etmedikçe ben de size tek kelime etmem!\nhikmet: Ben de sen bana tek kelime etmedikçe sana tek kelime etmem!\ndefne: İkiniz de sözünüzü harfiyen tutarsınız.\ndefne: Yine de içinizden biri şu an ötekiyle konuşabilir. Hangisi?\ndefne: Kim, kime, ne zaman konuştu?",
+    "referenceAnswer": "defne: Buldum! Necmi konuşabilir.\ndefne: Hikmet Bey, Necmi'nin sözünden sonra ona bir cümle kurdu. Necmi'nin şartı gerçekleşti.",
+    "questionHash": "f9da57babf259cc4edb417e09aa91ec9e6b231ad8f968d7a265284ad7a945040"
+  },
+  {
+    "id": "B-084",
+    "question": "Açıklamadaki soru:\nUzun bir koridorun sol ucunda muhasebe (4 kişi), sağ ucunda bilgi işlem (3 kişi), bilgi işleme yakın bir yerde insan kaynakları (2 kişi) var. Herkes günde aynı sayıda çay içiyor ve çayını ocaktan kendisi alıyor. Hikmet Bey ocağı koridora kuracak; toplam yürüyüş en az olsun.\n\nNecmi \"en kalabalık oda muhasebe, onun önüne\" diyor. Ocak nereye kurulmalı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Çay ocağını koridora kuracağım; toplam yürüyüş en az olsun.\nhikmet: Muhasebede dört, insan kaynaklarında iki, bilgi işlemde üç kişi.\nhikmet: Herkes aynı sayıda çay içiyor, çayını kendisi alıyor. Ocağı yalnız bu dokuz kişi kullanacak.\nnecmi: En kalabalık oda muhasebe. Ocağı muhasebenin önüne koyalım!\ndefne: Kalabalık yetmez. Ocak tam nereye kurulmalı?\ndefne: Ocak bir adım kayarsa ne olur?",
+    "referenceAnswer": "defne: Buldum! İnsan kaynaklarının kapısına.\ndefne: Oradan hangi yöne kayarsa kaysın, yolu uzayan kişi kısalandan fazla.",
+    "questionHash": "b9940c6444d7467e3c31cafb0bf38aef2d066e1c41deb18d47a830579c20e962"
+  },
+  {
+    "id": "B-094",
+    "question": "Açıklamadaki soru:\nÇay ocağındaki dolabın eski tuşlu kilidinde yalnız üç tuş var: 1, 2 ve 3. Şifre iki haneli ve aynı rakam iki kez de olabilir (11, 22, 33 gibi), yani dokuz olası şifre var. Kilidin onay tuşu yok. Ekranı başta boş; her tuşa basıldığında son basılan iki tuşa bakar, tutarsa açılır. Yanlışta kilitlenmez, tuşlar tek tek basılır. Hikmet Bey şifreyi unuttu, misafir geliyor. Necmi: \"Dokuz şifre, her biri iki tuş: 18 basış.\" Defne: \"Olmaz, daha azıyla açarız.\"\n\nKilidi kesin açmak için en az kaç tuşa basmak gerekir, hangi sırayla?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Misafir geliyor, dolap kilitli ve şifreyi unuttum.\nhikmet: Kilidin üç tuşu var: bir, iki, üç. Şifre iki haneli, aynı rakam iki kez olabilir.\nhikmet: Onay tuşu yok. Kilit son iki tuşa bakar, yanlışta kilitlenmez.\nnecmi: Dokuz şifre, her biri iki tuş: on sekiz basış.\ndefne: Olmaz, daha azıyla açarız. En az kaç tuşa basmalıyız?",
+    "referenceAnswer": "defne: Buldum! Her yeni tuş yeni bir şifre dener.\ndefne: İlk tuş hiçbir şeyi denemez; sonraki dokuz tuşun her biri bir şifre dener.",
+    "questionHash": "f04729ed9afe638ea0702cb9fdeac6e9125522c31ad02864f061e6a0d1c5c70f"
+  },
+  {
+    "id": "B-095",
+    "question": "Açıklamadaki soru:\nHikmet Bey ofise kare tepside revani getirdi. Tepsi 50 cm'ye 50 cm, revani her yerde aynı kalınlıkta. Beş kişiye birer parça kesilecek ve herkes kenarın çıtırını seviyor. Hikmet Bey'in şartı: herkes tek parça alacak; herkesin revanisi de kenar uzunluğu da eşit olacak. Elde bir bıçak ve bir mezura var, ölçmek serbest. Necmi \"Kolay, beş şerit, onar santim\" diyor. Defne kabul etmiyor: ortadaki şeritlere kenar düşmez.\n\nRevaniyi nasıl kesersin?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Size kare tepside revani getirdim. Beş tabak var, herkese tek parça.\ndefne: Kenarlar elli santim. Revani her yerde aynı kalınlıkta.\nhikmet: Herkes kenarın çıtırını sever. Revani de kenar da eşit olacak.\nnecmi: Kolay, beş şerit, onar santim.\ndefne: Olmaz, ortadaki şeritlere kenar düşmez. Nasıl keseceğiz?\nhikmet: Kenarı paylaştır, gerisi kendiliğinden gelir.",
+    "referenceAnswer": "defne: Buldum! Kenarı beşe bölelim, herkese kırk santim.\ndefne: Tepsinin ortası her kenara yirmi beş santim uzak. Kenarı kırkar santim işaretle, ortadan düz kes; herkesin revanisi eşit olur.",
+    "questionHash": "ce2873220ea19f70935382768d621d5d208c02e5311353ec5f341b04665c0868"
+  },
+  {
+    "id": "B-100",
+    "question": "Açıklamadaki soru:\nUsta Fikret, Hikmet Bey'in mutfağını yenilemeye başlarken bir kâğıda kendi eliyle \"İşi altı ay içinde teslim edeceğim\" yazıp imzaladı; kâğıt mutfak duvarına asıldı. İş hâlâ bitmedi. Hikmet Bey: \"Süren doldu!\" Fikret kâğıdı gösterdi: tarih 15.07.2026. \"Temmuzda yazdım, daha vaktim var.\" Hikmet Bey: \"Sen bunu kışın yazdın.\" Kâğıtta kazıntı, silinti yok. Defne tarihe yakından baktı: yılın son rakamı önce 5 yazılmış, sonra üstünden geçilip 6 yapılmış. Defne: \"Hikmet Bey haklı.\"\n\nDefne, kâğıdın temmuzda yazılmadığını nereden anladı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Altı ayda bitecekti, mutfağım hâlâ yarım!\nhikmet: Fikret Usta işe başlarken bu kâğıdı kendi eliyle yazıp imzaladı.\nhikmet: Bu yıl başladın, aylardır her gün buradasın. Süren çoktan doldu!\nhikmet: On beş temmuzda yazdım; daha vaktim var.\nhikmet: Hayır, sen bunu kışın yazdın!\nhikmet: Hikmet Bey, tarih ortada.\ndefne: Bir bakayım. Kazıntı yok, silinti yok. Yazı da kalem de sizin.\ndefne: Fikret Usta, Hikmet Bey haklı.\nhikmet: Bravo Defne! Bunu nereden anladın?",
+    "referenceAnswer": "defne: Buldum! Kâğıt ocakta yazılmış.\ndefne: Yılın ilk haftalarında el eski yılı yazar, sonra düzeltilir. Temmuzda kimse yılı şaşırmaz.",
+    "questionHash": "668ee345768ac91614c52853c365a690198064383e28c6e1569b2dbc643ba3d9"
+  },
+  {
+    "id": "B-103",
+    "question": "Açıklamadaki soru:\nOfisin duvar saati haftalardır duruyordu. Hikmet Bey \"Hurda bu, yenisini alırız\" dedi; saati çok seven Necmi'nin yüzü düştü. Necmi her sabah kol saatini radyodaki saat sinyaline göre ayarlar. Ertesi sabah duvar saati çalışıyordu: pili değişmiş, camı silinmiş. Ofisin anahtarı yalnız Hikmet Bey'de, Necmi'de ve Defne'de var; üçü de \"Ben yapmadım\" diyor. Duvar saati dokuzu yirmi geçiyor, Defne'nin telefonu dokuzu çeyrek.\n\nSaati kim onardı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Radyoya göre ayarladım; saniyesi saniyesine.\nhikmet: Haftalardır duruyor. Hurdaya atalım, yenisini alırız.\nnecmi: Ben bu ofise geldiğim gün asılmıştı.\nhikmet: Evet arkadaşlar, dokuz oldu, başlayalım!\nnecmi: Saat çalışıyor! Yeni pil takılmış, camı da silinmiş.\ndefne: Ofisin anahtarı yalnız üçümüzde var.\nnecmi: Bana bakmayın, ben yapmadım.\ndefne: Valla ben de yapmadım.\nhikmet: Ben de yapmadım; işinize bakın.\nnecmi: O zaman saati kim onardı?",
+    "referenceAnswer": "defne: Buldum! Saati Hikmet Bey onardı.\ndefne: Kendi kol saatine bakarak kurmuş; o saat beş dakika ileri.",
+    "questionHash": "4af965ff1539cf1856108fef2f6bd33b55eca9a026c428f4efe79f894365f563"
+  },
+  {
+    "id": "B-109",
+    "question": "Açıklamadaki soru:\nHikmet Bey'in dedesinden kalan vazo sabah kırık bulundu. Gece binada yalnız dört kişi vardı: İsmet, Gülten Abla, Rıfat ve Cemal. İsmet: \"Vazoyu kıran ben değilim.\" Gülten Abla: \"Rıfat kırdı; gece onu gördüm.\" Cemal: \"Hayır, kıran Gülten Abla'nın kendisi.\" Rıfat: \"Gülten Abla koca bir yalancı!\" Hikmet Bey: \"Dördünden yalnız biri doğru söylüyor.\"\n\nVazoyu kim kırdı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Dedemden kalan vazoyu kim kırdı? Akşam sağlamdı, sabah paramparça!\ndefne: Gece binada yalnız dört kişi vardı: İsmet, Gülten Abla, Rıfat ve Cemal.\nhikmet: Hepsi burada. Teker teker anlatın bakalım, gece ne oldu?\nhikmet: Vazoyu kıran ben değilim.\ndefne: Rıfat kırdı; gece onu gördüm.\nhikmet: Hayır, kıran Gülten Abla'nın kendisi.\nhikmet: Gülten Abla koca bir yalancı!\nhikmet: Dördünden yalnız biri doğru söylüyor.",
+    "referenceAnswer": "defne: Buldum! Gülten Abla ile Rıfat'tan biri mutlaka doğru söylüyor.\ndefne: Demek İsmet de yalan söylüyor; vazoyu o kırmış.",
+    "questionHash": "084c89820bac92ac14ef98a4478929b878dd600d4ac1fb011ed9f9d80652be03"
+  },
+  {
+    "id": "B-115",
+    "question": "Açıklamadaki soru:\nYıl 1994. Defne'nin babaannesi Zeliha Nine okuma yazma bilmezdi; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu. Nine her mektubu önce öper, zarfını da yastığının altında saklardı. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi.\n\nOkuma bilmeyen nine, mektup okunmadan neyi, nasıl anladı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\ndefne: Bin dokuz yüz doksan dört. Babaannem okuma yazma bilmezdi.\ndefne: Askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu.\ndefne: Her mektubu önce öper, zarfını yastığının altında saklardı.\ndefne: Mart ayında aynı kışladan yine bir zarf geldi.\ndefne: Babaannem zarfı eline alır almaz ağlamaya başladı.\ndefne: Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\ndefne: Benim Yusuf'um iyi değil kızım, ben bilirim.\ndefne: Babaannem haklıydı: Yusuf amcamın başı dertteydi.\nhikmet: Ninen okuma bilmiyordu; mektup okunmadan neyi, nasıl anladı?",
+    "referenceAnswer": "hikmet: Buldum! Zarfın üstündeki yazı başkasınındı.\nhikmet: Nine harfleri okuyamaz ama oğlunun yazısını resim gibi tanırdı.",
+    "questionHash": "172c88e76092d7c07a5e6d6031a0918d616550a2d589baa9e7af7dd9f714b3a6"
+  },
+  {
+    "id": "B-118",
+    "question": "Açıklamadaki soru:\nAyşe, kızı Nehir'e altı ay önce bir gitar aldı; ders parasını da her ay o veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor, kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sevdi, sonra gülümseyerek sordu: \"Bu sesler telefondan mı geliyor?\"\n\nAyşe nereden anladı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\ndefne: Anne, ben çalışmaya başlıyorum!\nhikmet: Nehir her akşam odasına kapanıp tam bir saat gitar çalışırdı.\nhikmet: Gitarı ona annesi Ayşe altı ay önce almıştı.\nhikmet: Her ay ders parasını da o veriyordu.\nhikmet: Bir akşam, kapının arkasından yine o acemi gitar sesi geliyordu.\nhikmet: Saat dolunca Nehir, annesinin yanına oturdu.\nhikmet: Annesi kızının elini avucuna aldı, bir süre sevdi.\ndefne: Bu sesler telefondan mı geliyor, kızım?\nhikmet: Ayşe, kızının çalmadığını nereden anladı?",
+    "referenceAnswer": "hikmet: Buldum! Nehir'in parmak uçları yumuşacıktı.\nhikmet: Her akşam gitar çalanın parmak uçları birkaç haftada sertleşir.",
+    "questionHash": "bc09e3cf360208250492ff7dfac5938154d2a20d4d75e95354b691b3b956919b"
+  },
+  {
+    "id": "B-124",
+    "question": "Açıklamadaki soru:\nBayram sabahı Hikmet Bey'in kapısını mahalleden bir kardeş grubu çalar. Kapıda yalnız ikisi var: Elif ile Emir; öbür kardeşler aşağıda, merdivende bekliyor. Hikmet Bey şeker kâsesini alıp sorar: \"Kaç kardeşsiniz, kaç şeker vereyim?\" Elif: \"Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\" Emir: \"Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\" Hepsi aynı ailenin çocukları; kimse kendini saymıyor.\n\nKaç kız, kaç erkek kardeşler?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Hoş geldiniz çocuklar! Kaç kardeşsiniz, kaç şeker vereyim?\ndefne: İyi bayramlar, Hikmet amca! Öbürleri aşağıda, merdivende bekliyor.\ndefne: Kaç kardeş olduğumuzu bilmeceyle söyleyeceğiz!\nhikmet: Bilmeceyle mi? Hadi bakalım, söyleyin.\ndefne: Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\ndefne: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\nhikmet: Siz beni sınıyorsunuz! Durun bakalım; kaç kız, kaç erkek kardeşsiniz?",
+    "referenceAnswer": "hikmet: Buldum! Dört kız, üç erkeksiniz.\nhikmet: Elif'in üç kız, üç erkek kardeşi var. Emir'in iki erkek kardeşi, dört kız kardeşinin yarısı.",
+    "questionHash": "22ed8560c52b6f1c4ed5b36de5bdf5e74675dcc77bdfad68e2324b312f1fe974"
+  },
+  {
+    "id": "B-126",
+    "question": "Açıklamadaki soru:\nHikmet Bey masasından bir çikolata çıkarır ve Defne'ye döner: \"Bunu bilirsen çikolata senin. Dokuzun yarısı dört. Kâğıtla, kalemle göster bakalım.\" Defne itiraz eder: \"Dokuzun yarısı dört buçuk!\" Hikmet Bey: \"Dört buçuk değil; tam dört. Sayıyı nasıl yazdığına bağlı.\" Yazmak serbest, bölmek serbest; kural yok.\n\nDokuzun yarısı nasıl dört olur?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bunu bilirsen çikolata senin. Dokuzun yarısı dört.\nhikmet: Kâğıtla, kalemle göster bakalım.\ndefne: Dokuzun yarısı dört buçuk!\nhikmet: Dört buçuk değil; tam dört. Sayıyı nasıl yazdığına bağlı.\ndefne: Yazmak da bölmek de serbest mi?\nhikmet: Hepsi serbest Defneciğim, hiçbir kural yok. Çikolata da seni bekliyor.\ndefne: Dokuzun yarısı nasıl dört olur ki?",
+    "referenceAnswer": "defne: Buldum! Dokuzu Roma rakamıyla yaz.\ndefne: Ortasından yatay kes; üst yarısı Roma rakamıyla dört olur.",
+    "questionHash": "2ecadee8a17a2566018b103c2b3ad49d0aec30c5a9ee2475ad04d8fd26dcc64a"
+  },
+  {
+    "id": "B-128",
+    "question": "Açıklamadaki soru:\nKargo kuralına göre kutunun hiçbir kenarı 1 metreyi geçemez. 1,5 metrelik ince bir çıtayı kırmadan, kesmeden, bükmeden bu kutuya nasıl sığdırırsın?\n\nZengin Kız Fakir Oğlan'ın bilmecelerinden. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bir buçuk metrelik çıta, bir metrelik kutuya sığar mı?\nhikmet: Kargo kuralı: kutunun hiçbir kenarı bir metreyi geçemez.\nhikmet: Çıtayı kırmak, kesmek, bükmek yok.\nhikmet: Bilirsen bugün erken çıkarsın.\ndefne: Kolay! Çapraz koyarım.\nhikmet: Olmaz! Kapağın çaprazı bir metre kırk bir. Yine taşıyor.\nnecmi: Benim şemsiye de dolaptan uzun. Ama bakın, içine sığdı!",
+    "referenceAnswer": "defne: Buldum! Köşeden köşeye!\ndefne: Bir ucunu alt köşeye koyup öbür ucunu karşıdaki üst köşeye doğru uzatırız.\ndefne: Bu köşegen bir metre yetmiş üç. Çıta rahat sığar!\nhikmet: Erken çıkabilirsin. Ama kutuyu kargoya sen götür.",
+    "questionHash": "de4ce6bdffce9970e50663e78571b198bd51f7917ff5365ead8fac36cd8f8157"
+  },
+  {
+    "id": "P-C37",
+    "question": "Dedem 1920'de on yaşında solak bir çocukmuş. Okulda kamış kalem ve mürekkeple yazarmış; eli hiç mürekkebe bulanmazmış. Ben de solağım. 1995'te okulda dolma kalemle yazarken elimin kenarı her gün lacivert olurdu. İkimiz de kalemi aynı biçimde tutuyoruz; mürekkeplerimiz de aynı çabuklukta kuruyor. Dedemin şansı neydi?",
+    "referenceAnswer": "Dedem 1928'deki harf değişikliğinden önce, eski harflerle, sağdan sola yazıyordu. Solak biri sağdan sola yazınca eli boş kâğıda doğru ilerler, yazdığının üstünden geçmez. Soldan sağa yazınca ise eli az önce yazdığı ıslak satırı süpürür.",
+    "questionHash": "0a6e62d09afe65b85e6823b6a08599dc3d424f1b2a3ea7baf72217ecdd14d95f"
+  },
+  {
+    "id": "P-D4-00",
+    "question": "Bir gezgin sarayın altında iki kapıyla karşılaşır. Biri özgürlüğe, diğeri zindana açılır. İki muhafızdan biri daima doğru, diğeri daima yalan söyler. İkisi de kapıları ve birbirinin nasıl cevap verdiğini bilir. Gezgin yalnızca bir muhafıza tek soru sorabilir. Özgürlük kapısını nasıl bulur?",
+    "referenceAnswer": "Birine 'Diğer muhafıza özgürlüğe açılan kapıyı sorsam hangisini gösterirdi?' diye sorar; gösterilenin tersini seçer.\n\nDoğrucu, yalancının göstereceği zindan kapısını bildirir. Yalancı, doğrucunun göstereceği özgürlük kapısını tersine çevirerek zindanı gösterir.",
+    "questionHash": "e36c7f83bad8016c713c374d0e08c033d1857b734f9e950e2696a9f929320a55"
+  },
+  {
+    "id": "P-D4-05",
+    "question": "Üç bilge sırada. Arkadaki iki şapkayı, ortadaki yalnız öndekini görür. Beş şapka 3 mavi ve 2 kırmızıdır; üçünün başına birer şapka takılır. Herkes bunu bilir. Arkadaki rengini bilmez, ortadaki de bilmez; öndeki ise bilir. Rengi nedir?",
+    "referenceAnswer": "Mavi. Arkadaki iki kırmızı görmedi. Öndeki kırmızı olsaydı ortadaki kendi renginin mavi olduğunu bilirdi.",
+    "questionHash": "b4ed82a5455ae06f234e7f36d3c3f6e7a164045e104dbc7ac982a89b1820f533"
+  },
+  {
+    "id": "P-D4-09",
+    "question": "Beş kişiden ikisi daima doğru, üçü daima yalan söyler; herkes birbirinin türünü bilir. Gezgin grupta iki türün de bulunduğunu bilir ama sayılarını bilmez. Herkese 'Aranızda kaç doğrucu var?' diye sorar. Yalancılar hangi ortak cevapla kimliklerinin kesin belirlenmesini engelleyebilir?",
+    "referenceAnswer": "Üçü de 3 der. Doğrucular 2 der. Gezgin için hem iki doğrucu-üç yalancı hem ters kimlik ataması tutarlıdır.",
+    "questionHash": "12aa0769f722eb1ccc715d5317052e15bb1876354cafe592f98056ab844b96cf"
+  },
+  {
+    "id": "P-D4-14",
+    "question": "A,B,C'den biri doğrucu, biri yalancı, biri rastgele cevap verendir. Her evet/hayır sorusuna da veya ja derler; sözcüklerin anlamı bilinmez. Toplam üç soruyla kimlikleri bul. Aynı kişiye yeniden soru sorulabilir; sonraki soru önceki cevaba göre seçilebilir.",
+    "referenceAnswer": "Q(P): 'Sana P diye sorsaydım da der miydin?' Rastgele olmayan için da, P'nin doğru olduğunu bildirir. A'ya Q(B rastgele mi?) sor. Da derse X=C, ja derse X=B olsun; X rastgele değildir. X'e Q(A rastgele mi?) sor; da ise A, ja ise X ve A dışındaki kişi rastgeledir. X'e Q(Sen doğrucu musun?) sor; da doğrucu, ja yalancı demektir. Kalan rol de belirlenir.",
+    "questionHash": "7fc804e798a3ba1bf4e0aae30fc9920a787bb1673e6680e81cbf281838f84bf8"
+  },
+  {
+    "id": "P-D5-H05",
+    "question": "Eski bir otelde özel yemek veriliyor. Konuklar da garsonlar da siyah takım elbise ve beyaz gömlek giyiyor. Vestiyer görevlisi, salonla personel bölümü arasındaki koridoru göremiyor; fakat aynı gıcırdayan ayakkabıyı tekrar tekrar duyuyor. Adımlar salona yaklaşırken hızlanıyor, personel bölümüne yaklaşırken ağırlaşıyor. Gece gümüş servis takımı kayboluyor. Garsonlar aralarında yabancı personel görmediklerini, konuklar da davetsiz bir misafir fark etmediklerini söylüyor. Bir hırsız kıyafet değiştirmeden iki grubun arasında nasıl dolaşmış olabilir?",
+    "referenceAnswer": "Salondaki konuklara yaklaşırken iş yetiştiren garson gibi hızlı, personelin yanına giderken ağırbaşlı bir konuk gibi yavaş yürümüştür. Konuklar onu garson, garsonlar konuk sanmıştır.\n\nİki gruptaki aynı kıyafet, kişiyi her iki role de uygun gösterir. Yönüne göre değişen yürüyüşü, karşılaşacağı grubun onu öteki gruba ait sanmasını sağlar. Gıcırdayan ayakkabı iki ayrı kişiyi tek kişide birleştirir.",
+    "questionHash": "3f89f5fe76f807338642db358e7385363ff71d89d73683f3833baa4c95d3c4bc"
+  },
+  {
+    "id": "P-D5-H06",
+    "question": "Bir atölyeye gelen tehdit notu inceleniyor. İlk polis, usta ile konuşurken tutanağının altına masadaki sipariş bloknotunu koyuyor; tehdidin cümlesini tutanağa aynen geçirip kâğıdını alıyor. Daha sonra başka bir polis, bloknotun boş yaprağında aynı cümlenin kalem baskısıyla oluşmuş izlerini buluyor. “Asıl tehdit notu bu masada yazılmış” diyor. Bu iz neden sandığı sonucu kanıtlamıyor?",
+    "referenceAnswer": "İzi tehdit yazarı değil, soruşturma sırasında aynı cümleyi tutanağa geçiren ilk polis bırakmış olabilir. Polis tutanağı yazarken altlık yaptığı bloknotta yeni bir iz oluşturabilir.\n\nİzin bulunduğu an ile oluştuğu an aynı değildir. Tehdit cümlesini sonradan yeniden yazan bir kişi açıkça gösterildiği için, iz asıl tehdidin burada yazıldığını tek başına kanıtlamaz.",
+    "questionHash": "df6c20e28945e552ee542feaf1c50c4762c3b1da9a9eeff3924791924c0bdbd3"
+  },
+  {
+    "id": "P-D5-H07",
+    "question": "Bir saat koleksiyoncusu kapalı teklif topluyor. En yüksek teklifi veren saati alacak ama kendi yazdığı tutarı değil, ikinci en yüksek teklifi ödeyecek. Ece saati belli bir tutardan fazlaya istemiyor; yalnız kendi kazancını düşünüyor, başkasının zarar etmesinden hoşlanmak gibi başka amacı yok. Arkadaşı, 'Ödeyeceğin tutarı sen belirlemiyorsun; çok yüksek yaz, kesin kazan' diyor. Ece bu öğüdün neden tehlikeli olduğunu açıklayıp kendi sınırını yazıyor. Hangi olasılığı görüyor?",
+    "referenceAnswer": "Başka birinin teklifi Ece'nin gerçek sınırını aşmışsa, çok yüksek yazıp kazanması onu sınırından daha fazla ödemeye zorlar. Kendi sınırını yazması bu zararlı kazanmayı önler; ödeyebileceği fiyattan kazanmasını da gereksiz yere engellemez.\n\nKazanma kararını kendi teklifi, kazanırsa ödeyeceği bedeli en yüksek rakip teklifi belirler. Kendi gerçek sınırını aşmak yalnız istemediği bir bedelden alış yapma riskini açar; sınırın altına inmek ise bedeli düşürmeden kazançlı bir alımı kaçırabilir.",
+    "questionHash": "5944e3412f8b62e031b62b0ad64351fa5326cc0753ba1c1bcac329524615eec0"
+  },
+  {
+    "id": "P-D5-H10",
+    "question": "Bir adamın atölyesi gözleniyor. Kapının karşısındaki esnaf, kapıcı ve kaldırımdaki işçi, aranan uzun boylu yabancının içeri girmediğini söylüyor. Yine de adam kayboluyor. O saatlerde kapıdan çıkan posta görevlisi ağır çantasını taşırken üçünün de önünden geçmiş. Tanıklar yalan söylemiyorsa aranan kişiyi nasıl gözden kaçırmış olabilirler?",
+    "referenceAnswer": "Aradıkları kişinin tanımına uyan posta görevlisini, günlük işini yapan sıradan görevli diye aranan yabancılar kümesine hiç katmamış olabilirler. Üniforma, onların zihnindeki arama filtresinden onu çıkarmıştır.\n\nTanıkların 'yabancı görmedik' sözü, önlerinden geçen bütün insanları saydıkları anlamına gelmez. Verilen görevlinin kıyafeti, sıradan hizmet rolünün sosyal görünmezliğini açıklayan ayrıntıdır.",
+    "questionHash": "e92fdde75db34adf7b820e2de5e0fefb205fcb362a8371aa5d15afe5c59b728e"
+  },
+  {
+    "id": "P-D5-H11",
+    "question": "Bir şantajcının evindeki bütün gizli bölmeler, kitap içleri ve çekmeceler aranıyor ama çaldığı mektup bulunamıyor. Mektubu gerektiğinde hemen gösterebildiği biliniyor. Daha sonra bir ziyaretçi, kapının yanındaki açık mektuplukta buruşturulmuş sıradan bir zarf görüyor ve aranan şeyin orada olabileceğini düşünüyor. Neden en görünür yer en iyi saklanma yeri olmuş olabilir?",
+    "referenceAnswer": "Arayanlar nesnenin mutlaka gizlenmiş olmasını bekleyip yalnız gizli yerleri sistemli biçimde aramıştır. Görünüşü değiştirilmiş mektup sıradan evrakın arasında dikkat çekmeden durabilir.\n\nMektubun erişilebilir olması onu gizli bölmelere saklama varsayımıyla gerilim yaratır. Aramanın kapsamı gizli yerler olarak tarif edildiğinde açıkta duran ve görünüşü değiştirilmiş bir nesne gözden kaçabilir.",
+    "questionHash": "08791bce88cc45cdf974ae893516b1efecf7e598f874e42c0be6e480ba377c21"
+  },
+  {
+    "id": "P-D5-H15",
+    "question": "Bir koleksiyoncu, yıllardır aynı yerde duran tablosunun dün gece çalındığını söylüyor. Sigortacı duvarda tablo biçiminde açık renkli bir iz görmediği için yalan söylediğini ilan ediyor. Oysa koleksiyoncu gerçekten de doğruyu söylüyor olabilir. Hangi sıradan bakım işlemi sigortacının çıkarımını bozabilir?",
+    "referenceAnswer": "Duvarın yakın zamanda boyanmış veya temizlenmiş olması. Tablo o sırada indirilip geri asılmışsa yıllardır aynı duvarda asılı olmasına rağmen altında belirgin bir eski renk izi kalmayabilir.\n\nBir nesnenin uzun süre orada bulunması, çevresinin aynı süre boyunca hiç yenilenmediği anlamına gelmez. Eksik izin açıklanması için suç veya yalan gerekmez.",
+    "questionHash": "938b64b48b03d8c72db273831700fe88a4a1853a7d2b9101f65f59342fe11b88"
+  },
+  {
+    "id": "P-D5-H16",
+    "question": "Bir gazeteci, ailesine gizli bilgileri açıklamayacağına söz vermiş. Ailesi ona baskı yapılırsa bunu haber vermesinin de yasaklanabileceğini biliyor. Gazeteci her pazar yalnızca doğru olduğu sürece 'Bu hafta bana böyle bir baskı yapılmadı' cümlesini kendi sitesine yazıyor. Bir pazar cümleyi yazmıyor. Hiçbir gizli olayı açıklamadan ailesinin kaygılanmasını nasıl sağlamış oluyor?",
+    "referenceAnswer": "Önceden düzenli olarak yayımlanan güvenceyi yenilemeyi bırakıyor. Yeni bir uyarı göndermek yerine eski güvencenin yokluğu, koşulların değişmiş olabileceğini gösteriyor.\n\nAile, hangi şartta güvencenin yayımlandığını önceden biliyor. Güvencenin beklenen zamanda gelmemesi, açık bir itiraf veya uyarı cümlesi olmadan bilgi taşır; fakat tek başına baskıyı kesin kanıtlamaz.",
+    "questionHash": "98df0cddf0db341c01f4daf7b6d58389f15dce3d04dc0b5f1cdf2deebc1c1163"
+  },
+  {
+    "id": "P-D5-H17",
+    "question": "Mahalleye yeni açılan kuru temizlemeci, tanışma kampanyasında paltoları evlerden ücretsiz alıp ertesi gün geri getiriyor. Ceplerde unutulan bozuk paraları, notları ve anahtarları da küçük bir poşette sahiplerine eksiksiz teslim ediyor. Haftalar sonra yalnız bazı müşterilerin evleri, kendileri dışarıdayken zorlanmadan açılıyor. Çalınan anahtar yok; üstelik herkes temizlemecinin ceplerden çıkan her şeyi geri verdiğini hatırlıyor. Aynı kişilerde iki ortak özellik bulunuyor: paltoları evden alınmış ve ceplerinde ev anahtarları unutulmuş. Geri verilen şeyleri gerçekten geri vermiş olması onu neden aklamaz?",
+    "referenceAnswer": "Almak istediği şey anahtarların kendisi değil, kopyalanabilecek biçimleri olabilir. Evden alım yapması hangi anahtarın hangi adrese ait olduğunu da öğrenmesini sağlar. Anahtarın eksiksiz geri gelmesi, ondan ikinci bir anahtar üretilmediğini göstermez.\n\nCepten çıkan bozuk para ve notlar dürüstlük görüntüsünü kurar; anahtarların geri verilmesi de dikkati yalnız kayıp nesnelere yöneltir. Adres bilgisiyle geçici anahtar erişimi birleşince sonraki zorlanmamış girişleri açıklayan bir yol oluşur.",
+    "questionHash": "9c2504cfaeea7f2d0f9ddb6a612150b85574f87148985ad21d28d51ce3ebbc28"
+  },
+  {
+    "id": "P-D5-H18",
+    "question": "Savaş yüzünden memleketine dönemeyen bir satranç ustası, normal turnuvalarda da başarı kazanabilecekken kendini çok daha yorucu bir işe zorluyor: tahtalara bakmadan çok sayıda kişiyle aynı anda oynuyor. Gösteriden sonra para ve kupa konuşmak yerine, haberin hangi ülkelerin gazetelerine ulaşacağını soruyor; özellikle doğduğu ülkenin adını tekrar ediyor. O ülkeye gönderdiği mektupların ulaşıp ulaşmadığını bile bilmiyor. Bu olağanüstü gösteriyi, satranç dışındaki hangi amaçla yapmış olabilir?",
+    "referenceAnswer": "Kendisinden haber alamayan yakınlarına hâlâ hayatta ve nerede olduğunu duyurmak için. Kendi mektubunu ulaştıramadığı yere, herkesin ilgisini çekecek bir haberin ulaşmasını umuyor olabilir. Gösteri, çok büyük bir açık mektup gibi işlev görür.\n\nGösterinin gereksiz görünen büyüklüğünü, hangi ülkede duyulacağına gösterdiği ilgiyi ve kişisel mektuplarının ulaşmamasını aynı amaç açıklar. Kazanılan oyunlar araç, ulaşılmak istenen uzak dinleyici ise asıl hedeftir.",
+    "questionHash": "4e77cf7908ad757353958aa01b44cfc3fcd05a229d5dbb3d0767e56041530060"
+  },
+  {
+    "id": "P-D5-H20",
+    "question": "Bir ajans aynı ödüllü bulmacayı birçok gazeteye satıyor. Hile olmasın diye cevapları gazetelere vermiyor; her gazetenin bildirdiği bir bankaya kapalı olarak yolluyor. Banka yarışma bitene kadar cevabı saklayacak. Bir grup insan farklı şehirlerdeki yarışmaları sürekli kazanıyor. Ne ajansın bir çalışanını satın almışlar ne de gerçek bir bankanın kasasına girmişler. Buna rağmen cevaplar kendilerine, ajansın olağan gönderme düzeniyle ulaşmış. Bunu nasıl sağlamış olabilirler?",
+    "referenceAnswer": "Gazete de bildirilen banka da kendilerine ait sahte kimlikler olabilir. Ajans, gazeteye cevap vermediği için güvende olduğunu sanırken cevabı gerçekte yine aynı kişilerin yönettiği adrese gönderir. İki ayrı kurum adı, iki bağımsız güvenilir taraf olduğu anlamına gelmez.\n\nCevapların gazeteden ayrı tutulması, ancak onları saklayan kurumun gerçekten ayrı ve güvenilir olduğu doğrulanırsa işe yarar. Soruda abonelik açanların emanet kurumunu da seçebilmesi bu varsayımı açıkta bırakır.",
+    "questionHash": "2670067cca68d182e50a00516f9829895ff5f203e75c51cc1124133ccbd2c7a6"
+  },
+  {
+    "id": "P-D5-H21",
+    "question": "Bir iş yerinde para kayboluyor. Bir yazarın el yazısıyla 'Parayı kasadan ben aldım' yazan bir kâğıt bulunuyor; yazar o kelimeleri gerçekten kendisinin yazdığını kabul ediyor ama hırsızlığı reddediyor. Kâğıdın üstünden dar bir şerit kesilmiş. Aynı masadaki boş kâğıtların da üstleri aynı biçimde kesilmiş; kesik şeritler çöpte, fakat yazılı yaprağa ait şerit eksik. Birisi yalnız tek yaprağı değiştirmek istediyse neden bütün boş yaprakları da kesmiş olabilir?",
+    "referenceAnswer": "Kesilen üst satır, kalan cümlenin bir alıntı veya kurgu repliği olduğunu açıklıyor olabilir. Örneğin üstte “Oyundaki hırsızın repliği şöyle:” yazıyorsa altındaki “Parayı kasadan ben aldım” bir itiraf değildir. Bütün boş yaprakları da aynı biçimde kesmek, o tek belirleyici kesintiyi sıradan bir kâğıt biçimi gibi gösterir. Yazarın gerçek el yazısı, cümlenin gerçek bir itiraf olduğunu kanıtlamaz.\n\nKaybolan tek şerit özellikle yazılı yaprağa aittir; bu, saklanmak istenenin kâğıt değil oradaki bilgi olabileceğini düşündürür. Bütün boş yaprakların benzer biçimde kesilmesi de o tek bilgi çıkarma hareketinin fark edilmesini zorlaştırır.",
+    "questionHash": "8e30229d518ee16388947c99c01640d29ebb198e4574080daba2e32bfaba07e3"
+  },
+  {
+    "id": "P-D5-H22",
+    "question": "Bir aile tatile gidince komşusu her akşam onların kapısına küçük bir çöp poşeti bırakıyor, ertesi sabah poşeti geri alıyor. Kendi arabasını da bazen onların park yerine koyup başka gün çekiyor. Kar yağdığı bir sabah evin kapısına kadar yürüyüp hiçbir şey almadan geri dönüyor. Aile döndüğünde bu yaptıkları için komşusuna teşekkür ediyor. Evin önünü kirletip park yerini işgal etmiş gibi görünen adam ne yapmaya çalışmış olabilir?",
+    "referenceAnswer": "Evin boş olduğunu dışarıdan izleyen birine belli etmemeye çalışıyor olabilir. Değişen çöp, hareket eden araba ve karda kapıya giden yeni ayak izleri, içeride yaşayan biri varmış gibi gündelik hareket görüntüsü verir.\n\nÜç eylemin de ortak sonucu, boş evde düzenli hayat işareti üretmesidir. Poşeti sabah geri alması ve eve girmeden dönmesi, asıl amacının atık bırakmak veya bir eşya almak olmadığını destekler.",
+    "questionHash": "1facc09aa030b45922899c87e48f136620bd31c6a6df5087c2285efcb3ebe998"
+  },
+  {
+    "id": "P-D5-S02",
+    "question": "Üç mahalle temsilcisi yeni kültür merkezini seçiyor: eski okul, han ya da istasyon. Ayla okulu hana, hanı istasyona tercih ediyor. Bora hanı istasyona, istasyonu okula tercih ediyor. Cem istasyonu okula, okulu hana tercih ediyor. Karar iki oylamada çıkacak: önce iki bina yarışacak, kazanan üçüncü binayla karşılaşacak. Herkes her oylamada gerçekten daha çok istediği binaya oy verecek. Sekreterin oy hakkı yok; yalnız ilk eşleşmeyi seçebiliyor. Sekreter, bu üç binadan istediği herhangi birini kazandırabilir mi?",
+    "referenceAnswer": "Evet. Okulu kazandırmak istiyorsa önce hanla istasyonu oylatır: han kazanır, sonra okula yenilir. Hanı istiyorsa önce okul ile istasyonu oylatır: istasyon kazanır, sonra hana yenilir. İstasyonu istiyorsa önce okul ile hanı oylatır: okul kazanır, sonra istasyona yenilir.\n\nÇoğunluk okulu hana, hanı istasyona, istasyonu okula tercih ediyor. Topluluğun tercihleri bir çember oluşturduğu için son oylamaya kimin kaldığı sonucu değiştiriyor.",
+    "questionHash": "9f9097a9178a8989f6d9697761dd79f44694e71c63145fafd111853b84f460c7"
+  },
+  {
+    "id": "P-D5-S04",
+    "question": "Bir koleksiyoner eski bir oyuncağı satıyor. Alıcılar gizlice tek teklif yazacak. En yüksek teklifi veren oyuncağı alacak ama kendi teklifini değil, ikinci en yüksek teklifi ödeyecek. Bir alıcının oyuncak için ödemeyi göze aldığı gerçek bir üst sınır var; başkasının teklifini bilmiyor ve anlaşmalı kimse yok. Teklifini küçültmek ona daha ucuza alma fırsatı verir mi? Yoksa gerçek üst sınırını yazmak neden daha güvenlidir?",
+    "referenceAnswer": "Teklifini küçültmek ödeyeceği bedeli düşürmez; kazanırsa bedeli zaten diğer insanların teklifleri belirler. Küçük teklif yalnız, aslında kârlı olacak bir alımı kaybettirebilir. Gerçek sınırından yüksek teklif ise istemediği bir bedeli ödemesine yol açabilir. Gerçek sınırı yazmak, hangi sonuçta kazanmak istediğini doğru ayırır.\n\nKendi teklifi bedeli değil, yalnız kazanıp kazanmadığını kontrol eder. Ödenecek bedel kendi değerinin altındaysa kazanmak, üstündeyse kaybetmek ister.",
+    "questionHash": "ca9aee72ff4827a9431e046d4d34aa6ba123fcebc14dfd30cb969abee65b5dd8"
+  },
+  {
+    "id": "P-D5-S12",
+    "question": "Seyirci normal desteden istediği beş kartı seçiyor. Sihirbaz bunları görmüyor. Asistan beş kartı görüyor; birini saklıyor, kalan dördünü sırayla açık veriyor. Sihirbaz hiçbir işaret, konuşma veya gizli cihaz olmadan saklanan kartı söylüyor. Kartlar işaretli değil; tek iletişim dört açık kartın hangileri olduğu ve sırası. Önceden nasıl bir yöntem kararlaştırmış olabilirler?",
+    "referenceAnswer": "Beş kartta aynı türden iki kart mutlaka vardır. Bu ikisinden birini saklar, diğerini ilk gösterir. On üç değeri halka sayarak gösterilenden saklanana ileri uzaklığı bir ile altı arasına düşürecek yönü seçer. Diğer üç kartı önceden kararlaştırılmış altı sıradan biriyle vererek bu uzaklığı bildirir. İlk kart türü ve başlangıç değerini, sonraki üçün sırası uzaklığı taşır.\n\nAsistanın iletişimi yalnız sıralama değildir; hangi kartı sakladığını da seçer. Aynı türden ikilinin kısa yönü altı olasılığa, kalan üç kartın sırası da altı mesaja karşılık gelir.",
+    "questionHash": "45b7edfd92ca5a9da285256203e294cddd13e87db403d4b5a3f8850b8ee2a823"
+  },
+  {
+    "id": "P-D5-S13",
+    "question": "Bir masal adasında dört aç aslan ve bir koyun var. Bir aslan koyunu yerse kendisi hemen koyuna dönüşecek. Aslanlar önce hayatta kalmak, sonra yemek yemek istiyor; hepsi kusursuz düşünüyor ve diğerlerinin de öyle düşündüğünü biliyor. Koyun yenir mi?",
+    "referenceAnswer": "Yenmez. Tek aslan olsa koyunu güvenle yerdi. İki aslan olsa biri yediğinde kalan tek aslan tarafından yenileceğinden hiçbiri yemezdi. Üç aslanda yiyen, gerideki ikisinin yemeyeceğini bildiğinden yiyebilirdi. Dört aslanda yiyen, geride üç aslan bırakır ve yenilir; bu yüzden hiçbiri başlamaz.\n\nHer olası ilk hamle daha küçük bir aynı probleme dönüşür; güvenli ve güvensiz durumlar sırayla değişir.",
+    "questionHash": "1f5912d6ba47297826fc603429ac70b920a9966bedcb404b47ceddb436f8490e"
+  },
+  {
+    "id": "P-D5-S17",
+    "question": "Bir savaşın ardından bir sanat taciri tutuklanıyor. Sattığı bir tablonun, ülkenin kayıp başyapıtlarından biri olduğu düşünülüyor; üstelik tablo işgal ordusunun bir yöneticisine gitmiş. Tacir, kendisini savunurken resmi değerinden düşürmeye çalışıyor: 'Büyük ustanın değil, benim elimden çıktı.' Uzmanlar itiraz edince gözetim altında aynı üslupta yeni bir resim yapmayı öneriyor. Neden kendisinin sahtekâr olduğunu kabul ettirmek için bu kadar uğraşıyor?",
+    "referenceAnswer": "Sahte tablo satmış olmakla, ülkenin gerçek kültür mirasını işgalciye teslim etmiş olmak farklı suçlamalar. Tacir, eserin sahte olduğunu kanıtlarsa daha ağır olan ikinci suçlamanın dayanağını ortadan kaldırabilir. Dolandırıcılığı kabul etmek, karşısındaki daha ağır tehlikeden kurtulma girişimi.\n\nGörünen terslik, bir kişinin kusurunu gizlemek yerine ispat etmeye çalışması. Ama masadaki seçenekler yalnız 'dürüst veya sahtekâr' değil. Tablonun işgalci yöneticide bulunması ve ulusal başyapıt sayılması birlikte düşünüldüğünde, sahtecilik itirafının savunmaya dönüşmesi anlaşılır.",
+    "questionHash": "16e5cb1e1700f46c0d5dfebe94e33665ce7630b01edfedfc3979239ee70ee457"
+  },
+  {
+    "id": "P-D5-S18",
+    "question": "Bir dükkân sahibi yıllarca işlettiği yerin kirasını yeniden görüşecek. Mal sahibi, onu yüz yüze sıkıştırdığında sonunda daha yüksek bedele razı olduğunu biliyor. Bu kez dükkân sahibi görüşmeye deneyimsiz yardımcısını gönderiyor; yardımcıya yalnız önceden hazırlanan teklif üzerinde anlaşma yetkisi veriyor. Kendisi de görüşme bitene kadar ulaşılamayacağı bir işe gidiyor. Neden pazarlık gücünü bilerek zayıflatıyor?",
+    "referenceAnswer": "Kendi adına yeni taviz verebilme imkânını ortadan kaldırıyor. Yardımcı daha yüksek bedeli kabul edemediğinde bu yalnız 'kabul etmek istemiyorum' sözü değil, gerçek bir yetki sınırı. Mal sahibi anlaşma istiyorsa mevcut teklifi değerlendirmek zorunda kalıyor; sahibini baskıyla son bir tavize ikna etme seçeneği kapanıyor.\n\nİnsan genellikle daha çok seçeneğin pazarlıkta güç olduğunu düşünür. Burada karşı tarafın kullandığı araç, dükkân sahibinin o anda karar verebilmesi. Yetkiyi sınırlandırıp erişimi kesince mal sahibi bu karar esnekliğini kullanamaz. Bu davranış anlaşmayı garanti etmez; yalnız belirli bir baskı yöntemini etkisizleştirebilir.",
+    "questionHash": "524b1146babe4f3de9bdc76ad43203ca0aaac4fbf35f52a90cfe6bca29398424"
+  },
+  {
+    "id": "P-D5-S19",
+    "question": "Bir resim tüccarı, pek ilgi görmeyen bir müze arşivine cömertçe yardım ediyor. Karşılığında ne sergi salonu ne de adının yazıldığı bir plaket istiyor; eski sergi kataloglarıyla çalışabilmek onu daha çok ilgilendiriyor. Bir süre sonra piyasaya, yıllardır görülmeyen ressamların bilinmeyen tabloları çıkıyor. Kuşkulanan alıcılar tüccarın sözüne güvenmiyor; müze arşivine gidip kataloglarda resimlerin eski fotoğraflarını buluyorlar ve rahatlıyorlar. Bu tüccar arşive neden bu kadar meraklı olabilir?",
+    "referenceAnswer": "Sahte tabloların geçmişini üretiyor olabilir. Alıcıya doğrudan sahte belge vermek yerine belgeleri önceden güvenilir sayılan arşive yerleştiriyor. Alıcılar bağımsız doğrulama yaptıklarını sanırken, tüccarın daha önce kurduğu ikinci bir sahneye gidiyorlar.\n\nBağış, kataloglara özel ilgi ve sonra beliren tablolar aynı amacın parçaları olabilir. Belgenin güvenilir kurumda bulunması, belgenin kuruma nasıl girdiği doğrulanmadıysa tek başına bağımsız köken yaratmaz. Tuzağın hedefi tablonun boyası kadar alıcının doğrulama yöntemidir.",
+    "questionHash": "b9c3e674ab444938e931de762d121e9cd12168b8310614c7229eee0fa0f0da06"
+  },
+  {
+    "id": "P-D5-Y04",
+    "question": "Bir oyuncak kasanın yalnız 1, 2, 3 tuşları var. Şifre iki haneli. Sistem her basışta yalnız son iki tuşu okuyor; yanlış denemeden sonra sıfırlanmıyor. Şifreyi bilmeden en çok on basışta kasayı nasıl açarsın?",
+    "referenceAnswer": "1121322331 dizisini girersin. Yan yana her iki hane, dokuz olası şifreden birini oluşturur: 11,12,21,13,32,22,23,33,31.\n\nİlk basış henüz iki hane oluşturmaz. Sonraki dokuz basışın her biri yeni bir ikiliyi sınar; dizi dokuz ikiliyi tekrar etmeden kapsar.",
+    "questionHash": "2ab29e821211a8367912e91c89c9f3219dda80e3a88881298399fefde9cc4dfe"
+  },
+  {
+    "id": "P-D5-Y07",
+    "question": "İki kampçı bir ip oyununa katılıyor. Her birinin iki bileğine, tek ipin iki ucundaki gevşek halkalar geçirilmiş. İpler birbirinin arkasından geçtiği için iki kişi birbirine bağlı görünüyor. Elleri halkadan çıkarmak, düğümleri çözmek ve ipi kesmek yasak. İplerde çift kat ipin geçebileceği boşluk var. Kampçılar yine de birbirlerinden ayrılabilir mi?",
+    "referenceAnswer": "Evet. Bir kişi diğerinin ipinin orta kısmından bir büküm alır. Bu çift kat bükümü kendi bilek halkasının altından parmaklara doğru geçirir; sonra bükümü elinin üzerinden öbür yana atar ve geri çeker. İpler ayrılır, bilek halkaları hiç çıkarılmaz.\n\nİki ipin görünürdeki bağlantısı kapalı metal halkalar gibi değildir. Bilek halkasının içinden diğer ipin bir bükümünü geçirip eli dolaştırmak, bağlantıyı çözmek için gereken geçişi sağlar.",
+    "questionHash": "1eca8883c7872ecaae319e7b7bb253ce8c9b238967a172fb646657d81511a66b"
+  },
+  {
+    "id": "P-D5-Y09",
+    "question": "Bir kuyumcunun önünde dörder değil, üçer halkalık dört küçük zincir parçası var. Müşteri bunların on iki halkalık tek bir kapalı kolye yapılmasını istiyor. Kuyumcu üç halkayı açıp yeniden kapatabilecek kadar işçilik ücreti alıyor. Müşteri, dört parçayı birleştirmek için dört bağlantı gerekeceğini söylüyor. Kuyumcu nasıl yapabilir?",
+    "referenceAnswer": "Dört parçadan birinin üç halkasını tamamen açar. O parçayı korumaya çalışmaz; üç halkayı bağlayıcı olarak kullanıp kalan üç zincir parçasını birbirine kapalı bir halka şeklinde ekler.\n\nBaşlangıçtaki dört parçanın dördünü de bütün korumak gerekmez. Bir parça bağlantı malzemesine dönüşünce geriye yalnız üç ana parça ve üç birleşme kalır.",
+    "questionHash": "ddfe9c15bdd2bdd146747440ace971ad355dd308ecd76ab80b70abf7f8899517"
+  },
+  {
+    "id": "P-D5-Y12",
+    "question": "Okul bahçesinde öğrenciler yerlerini değiştirmeden bir oyun oynuyor. Topu alan kişi, topu kendisine kimin attığına bakmadan, her seferinde kendisine en yakın öğrenciye atıyor. Bütün öğrenci çiftlerinin uzaklıkları birbirinden farklı. Bir çocuk, topun sonunda üç kişilik bir turda dönüp durduğunu anlatıyor: Ali'den Buse'ye, Buse'den Can'a, Can'dan Ali'ye. Öğretmen bunun olamayacağını söylüyor. Neden?",
+    "referenceAnswer": "Üçlüde en uzun olan bağlantıyı düşün. O bağlantı üzerinden top atan çocuğun üçlüdeki öteki komşusu ona daha yakındır. Bu yüzden o çocuk en uzun bağlantıyı zaten seçmezdi.\n\nAli Buse'yi seçtiyse AB<AC; Buse Can'ı seçtiyse BC<AB; Can Ali'yi seçtiyse AC<BC gerekir. Bu üçü birlikte AC<BC<AB<AC gibi imkânsız bir sıralama oluşturur.",
+    "questionHash": "b63ac9737cb725e35058f26d88133acaa84f0f673532d111347f1a1ef93853d6"
+  },
+  {
+    "id": "P-D5-Y18",
+    "question": "Bir çocuk dedesine küçük bir kartpostal ve makas veriyor: “Bu kartpostalda bir delik aç. Sonra o delikten bütün gövdenle geç. Kâğıt tek parça kalacak; kesilmiş parçaları yeniden birleştirmek, yapıştırmak ve yırtmak yok.” Dede kartpostalı büyütmeden bunu nasıl yapabilir?",
+    "referenceAnswer": "Kartı ikiye katlar. Kat yerinden ve karşı kenardan dönüşümlü, kenara kadar ulaşmayan sık kesikler açar. Kat yerini de iki uç bağlantısını koruyarak keser. Açılınca kartpostal büyük ve tek parça bir zikzak halka hâline gelir; gövde o halkanın içinden geçer.\n\nKartın alanını büyütmek gerekmiyor. Kesikler, kısa dış sınırı katlanıp açılabilen çok uzun bir iç sınıra dönüştürüyor.",
+    "questionHash": "27c519c05cd834b40bfc63be00d474804c947ed55015cda3c788941344417565"
+  },
+  {
+    "id": "P-D6-A06",
+    "question": "Bir koleksiyoncuya gelen eski zarf, posta damgasının bulunduğu köşeden yırtılmış ve saydam bantla onarılmış. Satıcı 'Posta damgası vurulduktan sonra taşıma sırasında yırtılmış; bu bant o hasarı kapatıyor' diyor. Yakından bakılınca damganın çizgilerinin hem kâğıtta hem bandın üst yüzünde aynı baskının devamı olarak bulunduğu görülüyor. Damganın sonradan elle tamamlanmadığı da biliniyor. Satıcının anlattığında hangi zaman sırası uyuşmuyor? Bu durum zarfın sahte olduğunu da kanıtlar mı?",
+    "referenceAnswer": "Damga gerçekten tek baskıyla hem kâğıda hem bandın üstüne vurulmuşsa bant o baskıdan önce oradaydı. Dolayısıyla mevcut bant, sözü edilen damgadan sonra meydana gelen bir yırtığı ilk kez onarmış olamaz. Ama zarf mutlaka sahte değildir: daha eski bir yırtık önceden onarılmış, satıcı hasarın zamanını yanlış anlatmış olabilir. Gerçek damga, satıcının bütün hikâyesini gerçek yapmaz.\n\nDamganın bandın üstünde bulunması onarım ile damgalama arasında sıra kurar. Bu sıra yalnız onarımın tarihiyle ilgilidir; bütün mektubun sahteliği veya satıcının kasıtlı dolandırıcılığı için yeterli değildir. Tek baskı ve sonradan tamamlama olmaması, kurguda verilmiş koşullardır; gerçek bir pul uzmanlığı testi yaptığımız iddia edilmiyor.",
+    "questionHash": "76bac12fa72420fc39b4f8318b95bbebacbd69f4a8ac5ccefc82b18f831b6871"
+  },
+  {
+    "id": "P-D6-A07",
+    "question": "Yıllardır altın takı üretilen eski bir atölye kapanıyor. Makineler ve eldeki bütün takılar satıldıktan sonra bir alıcı, eskimiş ahşap döşemeyi söküp götürmek için para teklif ediyor. Tahtaları mobilya yapmak veya antika diye satmak istemiyor; sağlam kalmalarına da önem vermiyor. Fakat sökümden önce araların süpürülmesine, yıkanmasına ve çıkan pisliğin atılmasına karşı çıkıyor. Hurdacıya benzeyen bu alıcının asıl satın aldığı ne olabilir?",
+    "referenceAnswer": "Yıllar boyunca kesme, eğeleme ve parlatma sırasında döşemeye, çatlaklara ve toza karışmış altın parçacıklarını satın alıyor olabilir. Tahtanın sağlamlığı değil, üzerinde ve arasında biriken malzeme değerlidir. Bu yüzden temizlik alımın değerini azaltabilir. Altının ne kadar olduğu veya alıcının kesin kâr edeceği soruda hesaplanmıyor.\n\nİşyerinin eski kullanım amacı, tahtanın sağlamlığına ilgisizlik ve temizlik yapılmasını istememek aynı hedefe bağlanır. Altın takının üretilmesiyle ince parçacıkların ortaya çıkması gündelik malzeme kaybı olarak düşünülebilir; özel kimya yöntemi bilmek gerekmez. Geri kazanımın teknik ayrıntıları cevap için gerekli değildir. Her eski kuyumcu zemininin mutlaka ekonomik olduğu sonucu çıkarılmıyor.",
+    "questionHash": "7ea1d7a4817f7f73dd8e178a0e41a6f77930b347684422814091cc87b71e25c4"
+  },
+  {
+    "id": "P-D6-B01",
+    "question": "Bir resim yarışmasında ödül için iki koşul var: eser hem özgün hem de teknik bakımdan başarılı bulunmalı. Üç jüri üyesinin kanaati kesinleşmiş. Aylin iki koşulun da sağlandığını düşünüyor. Bora eseri özgün, fakat teknik olarak yetersiz buluyor. Cem tekniği başarılı buluyor, fakat özgün olmadığını düşünüyor. Herkes aynı ödül koşulunu kabul ediyor; kimse fikrini değiştirmeyecek ve her oylamada içtenlikle cevap verecek. Oylama yöntemi henüz belirlenmemiş. Eserin sahibi, hiçbir jüri üyesini ikna etmeden, çoğunluk kararına dayanarak ödül alabileceği bir yöntem önerebilir mi?",
+    "referenceAnswer": "Ödül verelim mi diye tek oylama yerine iki koşulu ayrı ayrı oylatabilir. Özgünlüğe Aylin ile Bora, teknik başarıya Aylin ile Cem evet der. Kurul iki koşulu da çoğunlukla kabul ettiği için ödülü verir. Oysa her jüri üyesinin iki koşulu kendi içinde birleştirip yalnız ödüle oy vermesi halinde yalnız Aylin evet diyecekti.\n\nAynı kişiler aynı kanaatleri koruyor. Değişen şey, çoğunluğun doğrudan sonuca mı yoksa sonucun gerekçelerine ayrı ayrı mı uygulanacağı. İki koşulu destekleyen çoğunluklar aynı kişiler değil; bu yüzden ayrı ayrı çoğunluk bulunması, ikisini birden kabul edenlerin çoğunluk olması demek değil.",
+    "questionHash": "090701bccc208de91f6c6625ae6663bc3ab501fe63a751f27a55b2afb51e2398"
+  },
+  {
+    "id": "P-D6-B06",
+    "question": "Bir eleme maçında Mavi takımın tur atlaması için rakibini en az iki gol farkla yenmesi gerekiyor; başka sonuçlarda Kırmızı takım geçecek. Turnuvanın alışılmadık kuralı şu: beraberlikte uzatma oynanıyor, uzatmadaki ilk gol maçı bitiriyor ve skora iki gol olarak yazılıyor. Normal sürenin bitmesine az kala skor Mavi lehine 2–1. Mavi oyuncular önce kendi kalelerine bilerek gol atıyor. Sonra bir kısmı kendi kalesini, bir kısmı Kırmızı takımın kalesini savunuyor. Her iki takım da yalnız tur atlamak istiyorsa, Mavi takım neden bu iki tuhaf hareketi peş peşe yapıyor?",
+    "referenceAnswer": "Kendi golü skoru 2–2 yapıp uzatmayı mümkün kılıyor. Uzatmada atacağı tek gol iki yazılacağından Mavi aradığı farkı orada elde edebilir. Ama Kırmızı için normal sürede iki kaleden birine gol gitmesi de yararlı: rakibe atarsa kazanır; kendi kalesine atarsa yalnız bir farkla kaybedip yine tur atlar. Mavi bu nedenle kalan sürede iki kaleye de gol gitmesini önlemeye çalışır.\n\nMaçı kazanmak ile tur atlamak aynı hedef değil. İki sayılan uzatma golü, Mavi için beraberliği dar galibiyetten daha kullanışlı hale getirir. Kırmızı bu hamleye kendi kalesine gol atarak cevap verebildiği için Mavi'nin ilk ters hamlesi ikinci ters savunmayı da gerektirir.",
+    "questionHash": "5e973f6c547b8d11c17e894373c562428ac819a72048c551e4f6cd2dd9c12163"
+  },
+  {
+    "id": "P-D6-B07",
+    "question": "Bir otelin iki ayrı resepsiyon masası aynı ortak oda çizelgesini kullanıyor. Çizelge yalnız kayıt tutuyor: her tahsis yeni satır olarak ekleniyor, çakışan ikinci satırı engelleyen ayrı bir denetim yok. Görevliler, o gece için boş gördükleri odayı müşteriye verebiliyor; tahsis kaydını anahtarı teslim etmeden önce tamamlıyor. Akşam iki farklı görevli, o gece kalacak iki farklı müşteriye aynı odanın anahtarını veriyor. Çizelge anında güncelleniyor; yanlış okuma, yalan veya silinen kayıt yok. İkisi de oda gerçekten boşken baktığı ve kendi kaydını anahtardan önce girdiği hâlde bu nasıl olmuş olabilir?",
+    "referenceAnswer": "İki görevli de ilk tahsis yazılmadan önce boş odayı kontrol etmiş olabilir. Sonra biri odanın tahsisini yazar; öteki de daha önce yaptığı kontrolün hâlâ geçerli olduğunu varsayıp kendi kaydını girer. Her birinin boş okuması kendi anında doğrudur; fakat boşluk kontrolü ile ayırma tek ve bölünmez bir işlem değildir.\n\nOrtak çizelgenin anında güncellenmesi geçmişte okunmuş bilgiyi kendiliğinden güncellemez. İki kontrolün de iki tahsisten önce gelmesi yeterlidir. Kural anahtardan önce yazmayı istiyor, fakat yazmadan önce ikinci kontrolü veya ilk kontrol sırasında odayı başkasına kapatmayı istemiyor.",
+    "questionHash": "78c276cf79700a123ca13701b86371a078d2481fb1c845eec5f99758b03bc6a0"
+  },
+  {
+    "id": "P-D6-C02",
+    "question": "Bir atölye sahibi gizli fiyat teklifini, kâğıdı uzun şeritlere ayıran eski makineden geçiriyor. Şeritlerin yeniden yan yana konabileceğini bildiği için aynı renkte ve aynı boyda bir tomar boş kâğıdı da kesip aralarına karıştırıyor. Yardımcısı boş kâğıtları geri alıyor: 'Bunlar düşündüğün kadar işe yaramaz. Fazladan kâğıt kullanacaksak üzerlerine de yazı basmalıyız.' Neden? Yazılı kâğıtlarla neyi zorlaştırmaya çalışıyor olabilir?",
+    "referenceAnswer": "Boş şeritler, üzerinde teklif metni taşıyan şeritlerden kolayca ayıklanabilir. Aynı yazı tipi ve benzer yerleşimle hazırlanmış ilgisiz metinlerin şeritleri karışırsa, yalnız yazılı parçaları seçmek yetmez; hangi şeritlerin asıl teklife ait olduğunu da ayırmak gerekir. Amaç sırf parça sayısını değil, anlamlı görünen adayları artırmaktır.\n\nİlk yöntemin eklediği parçalar görünüşlerinden elenebilir. İkinci yöntem eklenen parçaları asıl belgenin parçalarıyla aynı gözlenebilir sınıfa sokmaya çalışır. Bu, yeniden kurmayı imkânsız yapmaz; daha önce kolay olan ön ayıklamayı zorlaştırabilir.",
+    "questionHash": "2d189936e8e0d4a792bbaf55c7c912aa63d1478c1153464852ce650ab74ec2bd"
+  },
+  {
+    "id": "P-D6-C03",
+    "question": "Bir çarşıdaki dükkânlar ortak bir sundurma istiyor. İşin başlaması için bütün dükkânların imza atması gerekiyor. Her dükkân sahibi, sundurmanın kendisine sağladığı yararı kendi payından değerli buluyor; yine de 'Ötekiler yanaşmazsa uğraştığımla kalırım' diyerek bekliyorlar. Katılmanın, payını emanetçiye yatırmak dışında ayrıca bir masrafı veya işi yok. Yüklenici yeni teklifini güvenilir bir emanetçiye yatırdığı parayla güvenceye alıyor: Herkes katılırsa herkes kendi payını ödeyecek, sundurma yapılacak. Biri bile katılmazsa, katılanların yatırdığı para bütünüyle geri verilecek; ayrıca yalnız katılanlar yükleniciden küçük bir ek ödeme alacak. Yüklenici neden projenin başarısızlığına ödül koyuyor? Bu, herkesi başarısızlığı beklemeye teşvik etmez mi?",
+    "referenceAnswer": "Başarısızlığı beklemek ile katılmamak aynı tercih değil. Bir dükkân sahibi ötekilerin katılmayacağını düşünüyorsa ek ödemeyi almak için yine katılmak ister. Ötekilerin hepsi katılacaksa, onun da katılması kendi gözünde payından değerli olan sundurmayı sağlar. Dükkân sahibi diğerlerinin davranışını verilmiş sayıp kendi kararını karşılaştırdığında, iki durumda da kenarda durmaktansa katılmak lehinedir. Herkes aynı ayrımı yaparsa, başarısızlık için konan ödeme başarıya yardım eder.\n\nBurada her dükkânın imzası gerekli. Bu nedenle herkes katılmışken bir kişinin bedavacı olup aynı sundurmadan yararlanması mümkün değil. Başka biri katılmazsa katkısı emanetçiden geri döner ve ek ödeme kazanır; bütün ötekiler katılırsa sundurmanın net yararı vardır. Ödül başarısızlıkta herkese değil yalnız katılanlara verilir.",
+    "questionHash": "b723b6125f55ff0d1784e55ec757e147a45083f187c9b6147d1a6fd2e5b34c55"
+  },
+  {
+    "id": "P-D6-C04",
+    "question": "Bir resim atölyesine çocuklar gün boyunca tek tek giriyor. Her çocuğa girişte atölye mührünü taşıyan bir boş kâğıt veriliyor; yaptığı resmi çıkarken görevliye bırakması gerekiyor. Kâğıtlarda çocuğa özel numara yok ve görevli yalnız mührü kontrol ediyor. Çocuklar içeride yalnız; dışarıdan kimse girip onların yerine resim yapamıyor. Buna rağmen bir ressam, çocuklarla önceden anlaşarak bir dizi resmi kendi elinden çıkmış olarak teslim ettirebiliyor. Ressamın başlangıçta elinde yalnız bir tane kullanılmamış resmî kâğıt var; yeni resmî kâğıt çalamıyor veya mühür uyduramıyor. Çocukların gelişleri arasında onun bir resim yapmasına yetecek zaman bulunuyor. Elindeki tek kâğıt bu düzeni nasıl sürdürebilir?",
+    "referenceAnswer": "İlk resmî kâğıda ilk resmi önceden yapar ve ilk çocuğa verir. Çocuk içeride bu hazır resmi teslim eder; girişte aldığı yeni boş resmî kâğıdı dışarı çıkarıp ressama verir. Ressam sonraki resmi bu kâğıda yapar ve sonraki çocukla aynı işlem sürer. Görevli her seferinde gerçek mühürlü bir resim alır, fakat girişte o çocuğa verilen kâğıtla çıkanın aynı yaprak olduğunu kontrol etmez.\n\nResmî kâğıtların toplamı artmıyor. Her adımda bir çizilmiş yaprak atölyeye giriyor ve bir boş yaprak dışarı çıkıyor; sonraki adımın malzemesi bu boş yaprak oluyor. Tek başlangıç yaprağı, ardışık değişimin sürekli tamponudur. Çocukların içeride yalnız kalması eserin içeride üretildiğini tek başına göstermez.",
+    "questionHash": "a483f845066e909422ab92eb8f0b757db11f9274c0edfe2bc874f65041c50b98"
+  },
+  {
+    "id": "P-E14",
+    "question": "Hacer nine on iki torununun telefon numarasını ezbere bilir. Rehber kullanmaz, her numarayı tuşlayarak arar; telefon çalınca da ekrana bakmadan açar. Bir tek Emre'nin numarasını bilmez; sorsan ilk iki rakamdan öteye gidemez. Oysa Emre onun en sevdiği torunu, her gün konuşurlar. Emre numarasını yıllardır değiştirmedi. Hacer nine en çok konuştuğu torununun numarasını neden bilmiyor?",
+    "referenceAnswer": "Çünkü onu hiç aramak zorunda kalmadı. Emre her gün, nine aklından geçirmeden önce arıyor. İnsan tuşladığı numarayı ezberler; Hacer nine öteki torunları kendisi aradığı için onların numaralarını biliyor. Emre'ninkini hiç tuşlamadı, ekrana da bakmadığı için hiç görmedi.",
+    "questionHash": "492cf72a41fdc0a86da4d0a1c833dd64088ff0fa07e892918a45123845ed7e26"
+  },
+  {
+    "id": "P-G08",
+    "question": "Rabia Nine'nin yüz seksen koyunu var; hiçbirinde çan yok, ninenin gözleri de eskisi gibi görmüyor. Baharda koyunlar sabah dağa çıkar, o yıl doğan kuzular gün boyu ağılda kalır. Bir akşam çoban sürüyü ağıla soktu; nine kapının önünde oturuyordu, tek bir koyuna bakmadı. O bahar sürüdeki her koyun kuzulamıştı. Yarım saat sonra nine çobana \"Bir koyun eksik\" dedi. Çoban saydı: nine haklıydı. Nine nasıl anladı?",
+    "referenceAnswer": "Kulağıyla. Sürü ağıla girince her kuzu meleyerek anasını bulur, emmeye başlayınca susar. Yarım saat sonra ağılda tek bir kuzu hâlâ meliyordu: anası dönmemişti. Bir kuzunun anası yoksa bir koyun eksiktir.",
+    "questionHash": "acf3569f8934390d4bb91e0de340ad6d24e48e0da03e43c122a089068780373f"
+  },
+  {
+    "id": "P-O6-P03",
+    "question": "Küçük bir çayevinin mutfağa açılan kapısı, tutulmazsa kendi kendine kapanıyor. Garson mutfaktan iki eli dolu tepsilerle çıkıyor. Kapının dibinde eski bir tabure duruyor; üzerinde hiç müşteri görülmüyor. Bir müşteri bu tabureyi dışarıdaki arkadaşına götürünce garsonun servisleri uzuyor: kapının yanında tepsisini bir yere bırakıp yeniden alması gerekiyor. Garson tabureyi geri istiyor, fakat müşterinin arkadaşına boşta duran başka bir sandalyeyi hemen götürüyor. Tabureyi müşteriden esirgemesine rağmen ona oturacak yer sağlaması neden çelişki değil?",
+    "referenceAnswer": "Tabure o sırada oturak değil, kapıyı açık tutan dayanak olarak kullanılıyor olabilir. Alınınca iki eli dolu garson kapıyı açıp geçmek için tepsiyi bırakmak zorunda kalır. Onu geri istemesi müşterinin oturmasını önlemek için değildir; servis yolundaki başka bir işi geri getirmek içindir. Başka sandalye de müşterinin oturma ihtiyacını karşılar.\n\nTaburenin kapının dibinde durması, üstünde kimsenin oturmaması ve alınmasıyla kapı yanında ek duraklama başlaması aynı işleve bağlanıyor. Garsonun başka sandalyeyi hemen vermesi de genel bir oturma yasağı veya müşteriye karşı isteksizliğe uymuyor. Açıklama yeni bir gizli mesleğe, anlaşmaya veya nesne özelliğine ihtiyaç duymuyor; taburenin durduğu yer ve kapının davranışı verilmiş.",
+    "questionHash": "6c21bcb9f541780293118cbbb812e58a7395d04a22d16accd7cd299bf8f03a21"
+  },
+  {
+    "id": "P-O6-P04",
+    "question": "Bir bisikletçi, mahalle okulunun birikmiş patlak iç lastiklerinin her ay ücretsiz onarılmasını üstlenmiş; bunu şimdiye kadar kendisi yapıyormuş. Bu iş ona kazanç getirmiyor ama iş saatini alıyor. Karşı sokağa yeni bir tamirci açılıyor ve bütün hafta, getirilen her iç lastiğe ücretsiz yama yapacağını ilan ediyor; miktar sınırı koymuyor. Eski bisikletçi ilanı görünce kendi dükkânını kapatmıyor, fiyatlarını da indirmiyor. Ertesi sabah okulun el arabasını iterek yeni tamircinin önüne gidiyor; sonra kendi dükkânına dönüp para ödeyen müşterilerinin işlerini yapıyor. Rakibinin kampanyasına neden katkıda bulunmuş olabilir? Bunu rakibinin mutlaka zarar edeceğini söylemeden açıkla.",
+    "referenceAnswer": "Zaten bedelsiz yapacağı, kendi zamanını alan işi rakibinin açık kampanyası kapsamında oraya aktarmış olabilir. Okulun lastikleri onarılır; eski bisikletçinin de ücretli işleri için zamanı açılır. Yeni tamircinin ücretsiz iş kuyruğu uzayabilir, fakat onun mutlaka zarar ettiği veya kampanyanın başarısız olduğu sonucu çıkmaz. Aynı işlem okula ücretsiz onarım, eski dükkâna zaman ve yeni dükkâna tanıtım ya da iş yükü getirebilir.\n\nOkulun işi için önceden verilmiş ücretsiz söz ve kampanyada miktar sınırı bulunmaması, arabayı rakibe götürmeyi rastgele iyilik olmaktan çıkarıyor. Eski bisikletçi para ödeyen müşterilerini göndermiyor; geliri olmayan yükünü açık koşulları sağlayan başka bir hizmete yönlendiriyor. Planın olası kazancı rakibin kesin kaybına bağlı değil.",
+    "questionHash": "6f87a5e75f01bd7bb724d3e6ec6c765e36b7f055baef7696ea023fc7e847ab4b"
+  },
+  {
+    "id": "P-O6-Q04",
+    "question": "Yan yana iki şapkacı, farklı yükseklikteki geniş teşhir tezgâhlarını birbirleriyle değiştirmek istiyor. Tezgâhlar boşaltılmadan taşınamıyor; iki dükkân da bütün şapkalarını ezilmeden ve yere koymadan tutmak zorunda. Taşımaya yardım edecek kişiler var, ama başka bir tezgâh veya sehpa ödünç alamıyorlar. Bir dükkânda son sevkiyattan kalmış geniş bir ahşap sandık duruyor; düz kapağı kapatıldığında o dükkânın şapkalarının hepsi üzerine yan yana sığabiliyor. Sandığı parçalamadan ve iki dükkânın şapkalarını birbirine karıştırmadan tezgâh değişimini nasıl yapabilirler?",
+    "referenceAnswer": "Sandığı ilk dükkânda geçici tezgâh olarak kullanırlar: ilk dükkânın şapkaları kapağa alınır ve boş tezgâh ikinci dükkâna taşınır. İkinci dükkân kendi şapkalarını gelen tezgâha aktarınca onun eski tezgâhı boşalır. Bu tezgâh ilk dükkâna götürülür; sandıktaki şapkalar üzerine alınır. Sandık yeniden boşalır; hiçbir şapka yere konmamış ve dükkânlar arası taşınmamıştır.\n\nİki tezgâhı doğrudan takas etmek için önce birinin boşalması gerekir. Sandığın taşıma kabı olmasının yanında düz bir geçici yüzey sunması ilk boşluğu yaratır. Ondan sonra tezgâhların yer değiştirmesi sırayla sürdürülebilir; şapkalar kendi dükkânlarında kaldığı için karışmaz.",
+    "questionHash": "fa43aacbd3581724316243411764571bc50dd95ef83c19843ed05a2da6a05d26"
+  },
+  {
+    "id": "P-O6-Q05",
+    "question": "Bir kafe sahibi duvardaki büyük ve ayrıntılı süs desenini yeni bir panoya aynen kopyalatmak istiyor. İki usta aynı ücretle işi istiyor ve her biri kendi çiziminin doğru olacağını söylüyor. Kafe sahibinin bütün çizgileri tek tek karşılaştıracak zamanı yok; ama biri belirli bir yeri gösterirse asıl desenle o küçük bölümü karşılaştırıp gerçekten farklı olup olmadığını görebiliyor. İki usta da işi ötekinin almasını istemiyor. Kafe sahibi taslakları tek toplantıda teslim alıp orada inceleyecek; teslimden sonra kimse kendi taslağını değiştiremeyecek. Bu rekabeti, taslaklardaki hataların ortaya çıkmasına yardımcı olacak biçimde nasıl kullanabilir?",
+    "referenceAnswer": "İki taslağı da önce teslim alıp değiştirilmeyecek şekilde masaya koyar; ancak bundan sonra her ustaya ötekinin taslağını gösterir. Her biri itiraz ettiği yerleri asıl desendeki karşılığıyla somut olarak işaretlesin. Kafe sahibi yalnız bu yerleri karşılaştırır; uydurma itirazı doğrulamadan kabul etmez. İlk teslimi rakibin çizimini görmeden yapmak, ikinci aşamadaki eleştiriyi kendi taslağını gizlice düzeltmek için kullanmayı da engeller.\n\nKendi işinin doğru olduğunu söylemenin yerine, rakibinin somut bir yanlışını gösterme fırsatı verilir. Yarışı kazanma isteği incelemeye ek bir amaç yaratabilir. Kafe sahibi uzmanlığın bütününü devralmıyor; yalnız işaretlenen küçük uyuşmazlığı bağımsız denetleyebildiği için iki iddiayı yerel kanıtla karşılaştırabiliyor. Her iki taslak önce sabitlenirse eleştirilerden öğrenilen bilgiler teslim edilmiş taslakları değiştirmez.",
+    "questionHash": "6249bedea320abe011864bd0405ae42393c75061fe2c3c07d87be2928de329fa"
+  },
+  {
+    "id": "P-O6-T06",
+    "question": "Bir toplantı yeri sahibi, üç odasının da aynı anda kullanıma hazır olduğunu göstermek için aynı gün çekilmiş üç gerçek fotoğraf gönderiyor. Her fotoğrafta farklı oda ve masanın çevresinde yeterli sayıda sandalye görülüyor. Görüntülerde hiçbir oynama yok. Alıcı, fotoğrafların saatlerine bakıyor: odalar beşer dakika arayla çekilmiş. Sonra bir ayrıntı fark ediyor: firmanın her sandalyeye yalnız bir kez verdiği K17 numaralı metal etiket, üç fotoğrafta da bir sandalyenin arkasında görünüyor. Bu durum bütün fotoğraflar doğru olsa bile hangi iddiayı kanıtlamaya yetmediklerini gösterir?",
+    "referenceAnswer": "Her oda kendi fotoğrafının çekildiği anda hazır görünmüş olabilir; fakat üçünün aynı anda bu halde olduğunu göstermez. K17 sandalyenin bir fotoğraftan sonra öteki odaya taşınmış olması mümkündür. Tek tek doğru üç görüntü, ayrı anları aynı anmış gibi birleştirdiğimizde yanıltıcı bir bütün oluşturabilir.\n\nTekil envanter numarası, üç yerde görülenin aynı fiziksel sandalye olduğunu bağlar. Fotoğraflar arasındaki zaman ise o sandalyenin taşınmasına izin verir. Bu iki ayrıntı birlikte, her görüntünün doğruluğu ile bütün odaların eşzamanlı hazır olması arasında boşluk bulunduğunu gösterir. Sahibin elinde hiç başka sandalye olmadığı veya kesin dolandırıcı olduğu sonucu çıkmaz.",
+    "questionHash": "122c3b33e4ad17c0d1d9f802e269928c43df0739f7c18bd9beb6ef35a348aa0a"
+  },
+  {
+    "id": "P-U01",
+    "question": "Depo sorumlusu Sinan, Hikmet Bey'in masasına iki izin kâğıdı koydu; ikisinin altında da Hikmet Bey'in tükenmez kalemle atılmış imzası var. Hikmet Bey ikincisini hatırlamıyor. Defne inceledi: ikinci kâğıtta tarih başka kalemle yazılmış, ama tarihleri hep sekreter yazıyor. Kâğıt aynı, kaşe yerinde. İki kâğıdı üst üste koyup cama tuttu: imzalar çizgisi çizgisine, kıvrımı kıvrımına aynı. Sinan: \"Gördünüz mü, ikisi de sizin.\" Defne: \"Biri sahte.\" Defne neden emin?",
+    "referenceAnswer": "Kimse aynı imzayı iki kez çizgisi çizgisine aynı atamaz; elle atılan imzalar hep biraz ayrışır. Tam örtüşüyorsa biri öbürünün üstünden, cama tutularak kopyalanmıştır.",
+    "questionHash": "ad31eb990fbebd729d038ceada1fb10216c617288f72eb2942a8e029a68772ca"
+  },
+  {
+    "id": "P-U02",
+    "question": "Usta Fikret, Hikmet Bey'in mutfağını yenilemeye başlarken bir kâğıda kendi eliyle \"İşi altı ay içinde teslim edeceğim\" yazıp imzaladı; kâğıt mutfak duvarına asıldı. İş hâlâ bitmedi. Hikmet Bey: \"Süren doldu!\" Fikret kâğıdı gösterdi: tarih 15.07.2026. \"Temmuzda yazdım, daha vaktim var.\" Hikmet Bey: \"Sen bunu kışın yazdın.\" Kâğıtta kazıntı, silinti yok. Defne tarihe yakından baktı: yılın son rakamı önce 5 yazılmış, sonra üstünden geçilip 6 yapılmış. Defne: \"Hikmet Bey haklı.\" Defne, kâğıdın temmuzda yazılmadığını nereden anladı?",
+    "referenceAnswer": "İnsan yeni yılın ilk haftalarında alışkanlıkla eski yılı yazar, sonra düzeltir; temmuzda kimsenin eli geçen yıla gitmez. Kâğıt ocakta yazılmış (15.01.2026). Fikret sonradan ay hanesindeki 1'e bir çizgi ekleyip 7 yapmış.",
+    "questionHash": "21031d5b3fac7c0ce75c6256620c8ea23375d3cdb527e99fc43790423242c1e1"
+  },
+  {
+    "id": "P-U06",
+    "question": "Ofis hep birlikte sinemaya gitti; film yabancı bir komedi. Salon çoğu espride, oyuncu daha cümlesini bitirmeden kahkahayı basıyor. Kerem ise hep bir an sonra gülüyor. Necmi dalga geçti: \"Bizim Kerem'in jetonu geç düşüyor.\" Geçen hafta yerli filmde Kerem herkesle aynı anda gülmüştü. Defne: \"Bu salonda esprileri en iyi anlayan o.\" Kerem neden herkesten sonra gülüyor?",
+    "referenceAnswer": "Salon espriyi altyazıdan okuyup oyuncu cümlesini bitirmeden gülüyor. Kerem filmin dilini biliyor; filmi kulağıyla izliyor, espriyi oyuncunun ağzından, en son duyuyor.",
+    "questionHash": "e698966c46f103d9b722d6f5230ed3581fe136c3f4c30b6b2afd819bec34002c"
+  },
+  {
+    "id": "P-U07",
+    "question": "Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gitti, yüzüne uzun uzun baktı; çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\" Hikmet Bey bu adamı nereden tanıyor?",
+    "referenceAnswer": "Adam, Hikmet Bey'in yirmi yıldır bindiği servisin şoförü. Hikmet Bey hep onun arkasındaki koltukta oturur: yüzünü bir an, ensesini yarım saat görür. Şoför de onu yalnız dikiz aynasından, bir çift göz olarak bilir.",
+    "questionHash": "57760ae0527fea28ce02bdb480ac4a85ba06f417e62eb0472b567d06b46398b6"
+  },
+  {
+    "id": "P-U08",
+    "question": "Mahallenin eski usul fotoğrafçısı Hikmet Bey'in vesikalığını getirdi. Hikmet Bey yüzünü buruşturdu: \"Bu ben değilim. Bir tuhaflık var ama ne olduğunu söyleyemiyorum.\" Defne ile Necmi: \"Tıpatıp sizsiniz.\" Fotoğrafçı: \"Elimi bile sürmedim.\" Fotoğrafta rötuş yok, hata yok. Fotoğraf doğruysa Hikmet Bey kendini neden tanımıyor?",
+    "referenceAnswer": "İnsan kendi yüzünü en çok aynada, yani ters görür. Hikmet Bey'in bildiği yüz aynadaki yüzdür; düz fotoğraf ona yabancı gelir. Ötekiler onu hep düz görür.",
+    "questionHash": "e5702564a51d24c2537c30963b6c4450519523abcd7b721750dd1e303452ce1a"
+  },
+  {
+    "id": "P-U11",
+    "question": "Kaçış odasında yan yana beş kapı var: beyaz, kırmızı, mavi, sarı, siyah. Yalnız biri dışarı açılıyor. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\" Çıkış hangi renk kapıda?",
+    "referenceAnswer": "Soldan sağa mavi, siyah, beyaz, kırmızı, sarı. Çıkış mavi kapı.",
+    "questionHash": "75b6297f1022978fa9cd10d9726bbe3d6ac21412735a013007fe8d96a864685f"
+  },
+  {
+    "id": "P-U12",
+    "question": "Necmi'nin torunu Elif oyun oynuyor: \"Ben haftanın altı günü yalan söylerim, yalnız bir günü doğruyu.\" Üç gün art arda ofise uğruyor. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\" Elif haftanın hangi günü doğruyu söylüyor?",
+    "referenceAnswer": "Cuma. Üç gün çarşamba, perşembe ve cumadır: çarşambaki ve perşembedeki sözler yalan, cumaki söz doğru.",
+    "questionHash": "a23d673f4eba43575a9ddfa9da5d4745cdd9ef50dd9138d7791919c4e56b0657"
+  },
+  {
+    "id": "P-V02",
+    "question": "Necmi, Defne'ye soruyor: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne \"Sır mı?\" diyor, \"Rüya mı?\" diyor. Necmi: \"Söyleyince kaybolur dedim, anlatınca değil.\" Nedir?",
+    "referenceAnswer": "Sessizlik. Adını söylediğin an ses çıkarmış olursun.",
+    "questionHash": "54ba28557654bfec84b0fa1f164e21fcb002ee3eadf3219377ea10ebac2bd803"
+  },
+  {
+    "id": "P-Z6-S01",
+    "question": "Bir okul, sahneye sabitlenmiş üç ışıklı dekoru teslim alacak. Her dekor, dışarıdan takılıp çıkarılan kendi güç kutusuyla çalışıyor; okul üçünün de güç kutusunun gerçekten çalıştığını görmek istiyor. Satıcı kutuları istediği sırayla dekorlara takıp gösteri yapabiliyor. Dekorlar ayrı odalarda olduğu için hepsini aynı anda izlemek mümkün değil; satıcının dekorlar arasında parça taşımasına da engel olunmuyor. Müdür gösteri sırasında kullanılan güç kutusunu kendisi çıkarıp incelemek ve küçük teslim çantasında tutmak hakkına sahip. Ek bir ölçüm aracı olmadan, satıcının tek sağlam kutuyu odalar arasında dolaştırıp üç ayrı kutu çalışmış gibi göstermesini nasıl engeller? Sonunda gerçekten kullanılan üç kutuyu da teslim almak istiyor.",
+    "referenceAnswer": "İlk dekor çalıştıktan sonra müdür, o anda bağlı olan güç kutusunu kendisi çıkarıp teslim çantasına koyar; satıcıya geri vermez. İkinci odada çalışmayı sağlayan kutuyu da aynı biçimde alır. Son dekor için de gösteri ve çıkarma yapılır. Satıcı tek sağlam kutuyu yeniden kullanamaz; önceki gösteride çalışan kutu artık müdürün elindedir. Sonunda teslim alınanlar gösteride sırayla gerçekten kullanılan üç ayrı kutu olur. Yalnız kutulara bakıp üçünün çalışmasını sırayla seyretmek, aynı çalışan parçanın üç kez kullanılmış olmasını dışlamaz.\n\nGösteri sonucunu bir not veya etiketle kaydetmek yerine, o sonucu üreten parçanın kendisi sonraki gösteriden önce satıcının kullanımından çıkarılır. Böylece ilk kontrol ikinci gösterinin koşullarını değiştirir. Üç ayrı gösterinin gerçekten üç ayrı çalışan parçaya ait olması, satıcının iyi niyeti veya kutuların dış görünüşüyle değil, kullanılan parçanın müdürün elinde kalmasıyla sağlanır.",
+    "questionHash": "ac99c99337a92523fa766c799e8c620ce9e2bcff82a17632a2f65e9604203329"
+  },
+  {
+    "id": "P-Z6-S02",
+    "question": "Bir tasarımcı altı ayrı kâğıttaki çizimleri matbaaya gönderecek. Taşıyıcı yolda herhangi bir sayfayı, aynı boydaki onaysız bir sürümle değiştirebilir. Tasarımcının mavi mührünü taklit edemiyor; sayfalardan mühürlü bir parçayı kesip başka yere taşıması da mümkün değil. Tasarımcı mührü yalnız bir kez basabilecek, fakat kâğıtları basmadan önce masada istediği gibi düzenleyebilir. Zarf, ip, zımba veya başka bir bağlama malzemesi yok. Matbaa, her sayfanın ön yüzünü ve mühür izini kontrol edebiliyor. Tek basışla yapılacak nasıl bir düzen, sonradan değiştirilen herhangi bir sayfayı izsiz bırakmaz?",
+    "referenceAnswer": "Kâğıtları tam üst üste kapatmak yerine basamak gibi kaydırarak her birinin ön yüzünden dar bir şerit görünür bırakır. Bu şeritleri mührün kesintisiz kenar izinin hepsini kesebileceği biçimde bir araya getirip mührü bir kez basar. Sonra sayfalar ayrılır; her birinin önünde aynı basıştan kalmış bir iz parçası vardır. Yeni onaysız sayfa mühürsüz olacağından, kendi yerine konduğunda bu sayfanın izi eksik çıkar. Sayfaları yeniden basamak düzeninde birleştirmek de parçaların aynı mühre ait olduğunu gösterir.\n\nBir mühür basışını bir tek sayfaya ayrılmış işlem sanmak gerekmiyor. Sayfalar aynı anda mühür yüzeyine açık olursa tek hareket birden çok kâğıda fiziksel iz bırakabilir. İlk aşamada kâğıtların geçici konumu değiştirilir; ikinci aşamada bunun bıraktığı ayrı izler, sayfalar tekrar ayrıldıktan sonra da taşınır. Yalnız en üst sayfayı veya bütün kâğıtların arka yüzünü mühürlemek, aradaki ön yüzleri aynı biçimde bağlamaz.",
+    "questionHash": "1810682c7184c616cf0b888c6c6e866160ffd5919af2d32faeeeadbe072571b5"
+  }
+]

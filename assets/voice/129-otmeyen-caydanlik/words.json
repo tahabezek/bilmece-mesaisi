@@ -1,0 +1,530 @@
+{
+ "h1": {
+  "key": "50a2d3eb2978",
+  "trimmed": "50a2d3eb2978",
+  "wkey": "50a2d3eb2978",
+  "heard": "Saniye babaannenin komodinindeki bayram parası kayboldu.",
+  "words": [
+   {
+    "w": "Saniye",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "w": "Babaannenin",
+    "t0": 0.62,
+    "t1": 1.26
+   },
+   {
+    "w": "komodinindeki",
+    "t0": 1.26,
+    "t1": 1.96
+   },
+   {
+    "w": "bayram",
+    "t0": 1.96,
+    "t1": 2.38
+   },
+   {
+    "w": "parası",
+    "t0": 2.38,
+    "t1": 2.74
+   },
+   {
+    "w": "kayboldu.",
+    "t0": 2.74,
+    "t1": 3.36
+   }
+  ],
+  "dur": 3.49
+ },
+ "h2": {
+  "key": "12c1a9f577d7",
+  "trimmed": "12c1a9f577d7",
+  "wkey": "12c1a9f577d7",
+  "heard": "Evde dört torun vardı, Henry, Zeynep, Kam ve Elif.",
+  "words": [
+   {
+    "w": "Evde",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "dört",
+    "t0": 0.32,
+    "t1": 0.56
+   },
+   {
+    "w": "torun",
+    "t0": 0.56,
+    "t1": 0.88
+   },
+   {
+    "w": "vardı.",
+    "t0": 0.88,
+    "t1": 1.2
+   },
+   {
+    "w": "Emre,",
+    "t0": 1.2,
+    "t1": 2.18
+   },
+   {
+    "w": "Zeynep,",
+    "t0": 2.18,
+    "t1": 2.62
+   },
+   {
+    "w": "Kaan",
+    "t0": 2.62,
+    "t1": 3.007
+   },
+   {
+    "w": "ve",
+    "t0": 3.007,
+    "t1": 3.2
+   },
+   {
+    "w": "Elif.",
+    "t0": 3.2,
+    "t1": 3.5
+   }
+  ],
+  "dur": 3.538
+ },
+ "h3": {
+  "key": "307188c6afd0",
+  "trimmed": "307188c6afd0",
+  "wkey": "307188c6afd0",
+  "heard": "Babaanne, odun ocağında kullandığı eski düdüklü çaydanlı karanlık kilerin rafından indirdi.",
+  "words": [
+   {
+    "w": "Babaanne,",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "odun",
+    "t0": 0.88,
+    "t1": 1.16
+   },
+   {
+    "w": "ocağında",
+    "t0": 1.16,
+    "t1": 1.56
+   },
+   {
+    "w": "kullandığı",
+    "t0": 1.56,
+    "t1": 2.22
+   },
+   {
+    "w": "eski",
+    "t0": 2.22,
+    "t1": 2.6
+   },
+   {
+    "w": "düdüklü",
+    "t0": 2.6,
+    "t1": 3.0
+   },
+   {
+    "w": "çaydanlığı",
+    "t0": 3.0,
+    "t1": 3.58
+   },
+   {
+    "w": "karanlık",
+    "t0": 3.58,
+    "t1": 4.04
+   },
+   {
+    "w": "kilerin",
+    "t0": 4.04,
+    "t1": 4.42
+   },
+   {
+    "w": "rafından",
+    "t0": 4.42,
+    "t1": 4.82
+   },
+   {
+    "w": "indirdi.",
+    "t0": 4.82,
+    "t1": 5.2
+   }
+  ],
+  "dur": 5.43
+ },
+ "s1": {
+  "key": "6e67b0fd4ccf",
+  "trimmed": "6e67b0fd4ccf",
+  "wkey": "6e67b0fd4ccf",
+  "heard": "Bakın çocuklar, parayı alan dokunursa bu çaydanlık öter.",
+  "words": [
+   {
+    "w": "Bakın",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "çocuklar,",
+    "t0": 0.36,
+    "t1": 0.96
+   },
+   {
+    "w": "parayı",
+    "t0": 1.18,
+    "t1": 1.48
+   },
+   {
+    "w": "alan",
+    "t0": 1.48,
+    "t1": 1.7
+   },
+   {
+    "w": "dokunursa",
+    "t0": 1.7,
+    "t1": 2.4
+   },
+   {
+    "w": "bu",
+    "t0": 2.4,
+    "t1": 2.54
+   },
+   {
+    "w": "çaydanlık",
+    "t0": 2.54,
+    "t1": 3.14
+   },
+   {
+    "w": "öter.",
+    "t0": 3.14,
+    "t1": 3.48
+   }
+  ],
+  "dur": 3.68
+ },
+ "h4": {
+  "key": "e71794e923df",
+  "trimmed": "e71794e923df",
+  "wkey": "e71794e923df",
+  "heard": "4 torun tek tekkilere girip çaydanlığı avuçladı, sonra sofraya oturdu.",
+  "words": [
+   {
+    "w": "Dört",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "torun",
+    "t0": 0.22,
+    "t1": 0.62
+   },
+   {
+    "w": "tek",
+    "t0": 0.62,
+    "t1": 0.71
+   },
+   {
+    "w": "tek",
+    "t0": 0.71,
+    "t1": 0.8
+   },
+   {
+    "w": "kilere",
+    "t0": 0.8,
+    "t1": 1.38
+   },
+   {
+    "w": "girip",
+    "t0": 1.38,
+    "t1": 1.68
+   },
+   {
+    "w": "çaydanlığı",
+    "t0": 1.68,
+    "t1": 2.3
+   },
+   {
+    "w": "avuçladı,",
+    "t0": 2.3,
+    "t1": 2.84
+   },
+   {
+    "w": "sonra",
+    "t0": 3.14,
+    "t1": 3.46
+   },
+   {
+    "w": "sofraya",
+    "t0": 3.46,
+    "t1": 4.06
+   },
+   {
+    "w": "oturdu.",
+    "t0": 4.06,
+    "t1": 4.42
+   }
+  ],
+  "dur": 4.56
+ },
+ "h5": {
+  "key": "ae6cd68fb8fe",
+  "trimmed": "ae6cd68fb8fe",
+  "wkey": "ae6cd68fb8fe",
+  "heard": "Çaydanlık bir kez bile ötmedi.",
+  "words": [
+   {
+    "w": "Çaydanlık",
+    "t0": 0.0,
+    "t1": 0.66
+   },
+   {
+    "w": "bir",
+    "t0": 0.66,
+    "t1": 0.92
+   },
+   {
+    "w": "kez",
+    "t0": 0.92,
+    "t1": 1.18
+   },
+   {
+    "w": "bile",
+    "t0": 1.18,
+    "t1": 1.36
+   },
+   {
+    "w": "ötmedi.",
+    "t0": 1.36,
+    "t1": 1.74
+   }
+  ],
+  "dur": 1.98
+ },
+ "h6": {
+  "key": "a2ae31141fdc",
+  "trimmed": "a2ae31141fdc",
+  "wkey": "a2ae31141fdc",
+  "heard": "Babaanne sofraya şöyle bir baktı.",
+  "words": [
+   {
+    "w": "Babaanne",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "sofraya",
+    "t0": 0.58,
+    "t1": 1.18
+   },
+   {
+    "w": "şöyle",
+    "t0": 1.18,
+    "t1": 1.36
+   },
+   {
+    "w": "bir",
+    "t0": 1.36,
+    "t1": 1.62
+   },
+   {
+    "w": "baktı.",
+    "t0": 1.62,
+    "t1": 2.08
+   }
+  ],
+  "dur": 2.24
+ },
+ "s2": {
+  "key": "ed888f9327b6",
+  "trimmed": "ed888f9327b6",
+  "wkey": "ed888f9327b6",
+  "heard": "Bayram Parası 'nda emre aldı.",
+  "words": [
+   {
+    "w": "Bayram",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "parasını",
+    "t0": 0.44,
+    "t1": 0.86
+   },
+   {
+    "w": "Emre",
+    "t0": 1.06,
+    "t1": 1.38
+   },
+   {
+    "w": "aldı.",
+    "t0": 1.38,
+    "t1": 1.76
+   }
+  ],
+  "dur": 1.88
+ },
+ "h7": {
+  "key": "212395763b67",
+  "trimmed": "212395763b67",
+  "wkey": "212395763b67",
+  "heard": "Çaydanlık hiç ötmedi. Babaanne nasıl anladı?",
+  "words": [
+   {
+    "w": "Çaydanlık",
+    "t0": 0.0,
+    "t1": 0.68
+   },
+   {
+    "w": "hiç",
+    "t0": 0.68,
+    "t1": 0.84
+   },
+   {
+    "w": "ötmedi.",
+    "t0": 0.84,
+    "t1": 1.28
+   },
+   {
+    "w": "Babaanne",
+    "t0": 1.7,
+    "t1": 2.24
+   },
+   {
+    "w": "nasıl",
+    "t0": 2.24,
+    "t1": 2.58
+   },
+   {
+    "w": "anladı?",
+    "t0": 2.58,
+    "t1": 3.06
+   }
+  ],
+  "dur": 3.278
+ },
+ "d3": {
+  "key": "17ee496f05d0",
+  "trimmed": "17ee496f05d0",
+  "wkey": "17ee496f05d0",
+  "heard": "buldum, çaydanlık yıllarca odun ateşinde kapkara olmuştu.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.6
+   },
+   {
+    "w": "Çaydanlık",
+    "t0": 0.82,
+    "t1": 1.54
+   },
+   {
+    "w": "yıllarca",
+    "t0": 1.54,
+    "t1": 2.1
+   },
+   {
+    "w": "odun",
+    "t0": 2.1,
+    "t1": 2.4
+   },
+   {
+    "w": "ateşinde",
+    "t0": 2.4,
+    "t1": 2.84
+   },
+   {
+    "w": "kapkara",
+    "t0": 2.84,
+    "t1": 3.34
+   },
+   {
+    "w": "olmuştu.",
+    "t0": 3.34,
+    "t1": 3.78
+   }
+  ],
+  "dur": 3.948
+ },
+ "d4": {
+  "key": "9ab965ced4a9",
+  "trimmed": "9ab965ced4a9",
+  "wkey": "9ab965ced4a9",
+  "heard": "Dokunan her torunun abucu karardı, emle korkup dokunmadı.",
+  "words": [
+   {
+    "w": "Dokunan",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "w": "her",
+    "t0": 0.62,
+    "t1": 0.84
+   },
+   {
+    "w": "torunun",
+    "t0": 0.84,
+    "t1": 1.24
+   },
+   {
+    "w": "avucu",
+    "t0": 1.24,
+    "t1": 1.66
+   },
+   {
+    "w": "karardı;",
+    "t0": 1.66,
+    "t1": 2.14
+   },
+   {
+    "w": "Emre",
+    "t0": 2.46,
+    "t1": 2.72
+   },
+   {
+    "w": "korkup",
+    "t0": 2.72,
+    "t1": 3.14
+   },
+   {
+    "w": "dokunmadı.",
+    "t0": 3.14,
+    "t1": 3.64
+   }
+  ],
+  "dur": 3.86
+ },
+ "d6": {
+  "key": "12b06882e5ac",
+  "trimmed": "12b06882e5ac",
+  "wkey": "12b06882e5ac",
+  "heard": "Bunu bayramda kuzenlerine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "bayramda",
+    "t0": 0.26,
+    "t1": 0.84
+   },
+   {
+    "w": "kuzenlerine",
+    "t0": 0.84,
+    "t1": 1.52
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.52,
+    "t1": 1.9
+   }
+  ],
+  "dur": 2.07
+ }
+}

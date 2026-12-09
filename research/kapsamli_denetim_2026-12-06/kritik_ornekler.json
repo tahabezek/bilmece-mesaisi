@@ -1,0 +1,30 @@
+[
+  {
+    "sources": [
+      "P-U05",
+      "B-104"
+    ],
+    "title": "Dilekçe",
+    "decision": "Güvenilir seçkiden çıkar",
+    "referenceClaim": "Dilekçeyi yalnız yerini bilen Necmi almış olmalı.",
+    "whyInvalid": "Yerini bilmek, doğru zarfı seçmenin tek fiziksel yolu değildir. Soruda tesadüfi seçim dışlanmıyor. Son durumda kapalı olan zarfların süreçte hiç açılmadığı da verilmiş değil.",
+    "counterexample": "İsmet veya Defne desteden rastgele bir zarf alır; bu zarf dilekçe çıkar. Geri kalanların hepsi kapalı davetiyedir. Sorudaki bütün gözlemler aynı, alan kişi farklıdır.",
+    "repairBoundary": "Soruyu yalnız “kim almış olabilir?” diye değiştirmek belirli kişiyi bulduracak yeni bir düşünme mekanizması yaratmaz. Bu metin seçkiye alınmamalı."
+  },
+  {
+    "sources": [
+      "B-061"
+    ],
+    "title": "Renk körü",
+    "decision": "Mekanizma var; kesinlik dili denetlensin",
+    "referenceClaim": "On gizli değişimi art arda bilirse kalemler farklıdır.",
+    "validCore": "Gizli değiştir/değiştirme kararını Necmi bilir; Defne’nin gözlemine dayalı yanıtı sınanabilir. Mutlak renk adı söylemesi gerekmez.",
+    "conditions": [
+      "Kararlar Defne için gizli ve öngörülemez olmalı.",
+      "Yalnızca tahmin başarısı için1/1024 hesabı,10adil ve bağımsız ikili seçim varsayar.",
+      "Defne’nin hareket, işaret veya başka duyudan ek bilgi almadığı test için önemlidir."
+    ],
+    "limit": "Tamamen tahmin eden biri de10/10başarabilir; olasılığı1/1024=yaklaşık%0.098. Bu, kalemlerin aynı olma olasılığı veya renk farkının mantıksal kesinliği değildir.",
+    "alternatives": "Soru kısıtlamıyorsa uygun kırmızı filtre veya uygun mürekkebin üst üste çizilmesi gibi fiziksel yollar da, koşulları açıklanarak kabul edilebilir."
+  }
+]

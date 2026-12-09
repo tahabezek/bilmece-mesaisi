@@ -364,194 +364,209 @@
   "dur": 4.78
  },
  "a1": {
-  "key": "1e0f5abda688",
-  "trimmed": "1e0f5abda688",
-  "wkey": "1e0f5abda688",
-  "heard": "dede bir değnek ve bir çakı ile nasıl",
+  "key": "335c65f82911",
+  "trimmed": "335c65f82911",
+  "wkey": "335c65f82911",
+  "heard": "Ada, sence bir değnek ve bir çakıyla kavgayı nasıl bitirdiler?",
   "words": [
    {
-    "w": "Dede,",
+    "w": "Ada,",
     "t0": 0.0,
-    "t1": 0.36
+    "t1": 0.5
+   },
+   {
+    "w": "sence",
+    "t0": 0.5,
+    "t1": 0.82
    },
    {
     "w": "bir",
-    "t0": 0.36,
-    "t1": 0.48
+    "t0": 0.82,
+    "t1": 1.0
    },
    {
     "w": "değnek",
-    "t0": 0.48,
-    "t1": 0.9
+    "t0": 1.0,
+    "t1": 1.44
    },
    {
     "w": "ve",
-    "t0": 0.9,
-    "t1": 1.03
+    "t0": 1.44,
+    "t1": 1.63
    },
    {
     "w": "bir",
-    "t0": 1.03,
-    "t1": 1.16
+    "t0": 1.63,
+    "t1": 1.82
    },
    {
     "w": "çakıyla",
-    "t0": 1.16,
-    "t1": 1.46
+    "t0": 1.82,
+    "t1": 2.24
    },
    {
-    "w": "nasıl?",
-    "t0": 1.58,
-    "t1": 1.82
+    "w": "kavgayı",
+    "t0": 2.24,
+    "t1": 2.74
+   },
+   {
+    "w": "nasıl",
+    "t0": 2.74,
+    "t1": 3.0
+   },
+   {
+    "w": "bitirdiler?",
+    "t0": 3.0,
+    "t1": 3.7
    }
   ],
-  "dur": 2.02
+  "dur": 3.87
  },
  "d3": {
-  "key": "0eaa029c8f69",
-  "trimmed": "0eaa029c8f69",
-  "wkey": "0eaa029c8f69",
-  "heard": "Buldum. Dneyi boyuna ikiye yardılar.",
+  "key": "ec9102fc7ec9",
+  "trimmed": "ec9102fc7ec9",
+  "wkey": "ec9102fc7ec9",
+  "heard": "buldum, deneyi boyuna ikiye yardılar.",
   "words": [
    {
     "w": "Buldum!",
     "t0": 0.0,
-    "t1": 0.56
+    "t1": 0.72
    },
    {
     "w": "Değneği",
-    "t0": 0.56,
-    "t1": 1.2
+    "t0": 0.9,
+    "t1": 1.44
    },
    {
     "w": "boyuna",
-    "t0": 1.2,
-    "t1": 1.54
+    "t0": 1.44,
+    "t1": 1.76
    },
    {
     "w": "ikiye",
-    "t0": 1.54,
-    "t1": 1.98
+    "t0": 1.76,
+    "t1": 2.18
    },
    {
     "w": "yardılar.",
-    "t0": 1.98,
-    "t1": 2.42
+    "t0": 2.18,
+    "t1": 2.62
    }
   ],
-  "dur": 2.628
+  "dur": 2.798
  },
  "d4": {
-  "key": "60bf6d9abf68",
-  "trimmed": "60bf6d9abf68",
-  "wkey": "60bf6d9abf68",
-  "heard": "Her sabah iki yarıya tek çentik attılar, biri gizlice çentik eklese işi tutmazdı.",
+  "key": "c6e92f1a1936",
+  "trimmed": "c6e92f1a1936",
+  "wkey": "c6e92f1a1936",
+  "heard": "Her sabah iki yarıya tek çentik attılar, biri gizlice çentik eklese eşi tutmazdı.",
   "words": [
    {
     "w": "Her",
     "t0": 0.0,
-    "t1": 0.18
+    "t1": 0.2
    },
    {
     "w": "sabah",
-    "t0": 0.18,
-    "t1": 0.6
+    "t0": 0.2,
+    "t1": 0.72
    },
    {
     "w": "iki",
-    "t0": 0.6,
-    "t1": 0.8
+    "t0": 0.72,
+    "t1": 0.9
    },
    {
     "w": "yarıya",
-    "t0": 0.8,
-    "t1": 1.22
+    "t0": 0.9,
+    "t1": 1.3
    },
    {
     "w": "tek",
-    "t0": 1.22,
-    "t1": 1.34
+    "t0": 1.3,
+    "t1": 1.46
    },
    {
     "w": "çentik",
-    "t0": 1.34,
-    "t1": 1.8
+    "t0": 1.46,
+    "t1": 1.92
    },
    {
     "w": "attılar,",
-    "t0": 1.8,
-    "t1": 2.2
+    "t0": 1.92,
+    "t1": 2.36
    },
    {
     "w": "biri",
-    "t0": 2.54,
-    "t1": 2.72
+    "t0": 2.74,
+    "t1": 2.88
    },
    {
     "w": "gizlice",
-    "t0": 2.72,
-    "t1": 3.2
+    "t0": 2.88,
+    "t1": 3.36
    },
    {
     "w": "çentik",
-    "t0": 3.2,
-    "t1": 3.62
+    "t0": 3.36,
+    "t1": 3.78
    },
    {
     "w": "eklese",
-    "t0": 3.62,
-    "t1": 4.04
-   },
-   {
-    "w": "eşi",
-    "t0": 4.04,
+    "t0": 3.78,
     "t1": 4.18
    },
    {
-    "w": "tutmazdı.",
+    "w": "eşi",
     "t0": 4.18,
-    "t1": 4.78
+    "t1": 4.44
+   },
+   {
+    "w": "tutmazdı.",
+    "t0": 4.44,
+    "t1": 4.98
    }
   ],
-  "dur": 4.9
+  "dur": 5.09
  },
  "d6": {
-  "key": "61ab38f70179",
-  "trimmed": "61ab38f70179",
-  "wkey": "61ab38f70179",
-  "heard": "Bunu ve Resi 'ye defteri tutan birine gönder.",
+  "key": "8c9993d59340",
+  "trimmed": "8c9993d59340",
+  "wkey": "8c9993d59340",
+  "heard": "Bunu ve resiye defteri tutan birine gönder.",
   "words": [
    {
     "w": "Bunu",
     "t0": 0.0,
-    "t1": 0.22
+    "t1": 0.26
    },
    {
     "w": "veresiye",
-    "t0": 0.22,
-    "t1": 0.74
+    "t0": 0.44,
+    "t1": 0.82
    },
    {
     "w": "defteri",
-    "t0": 0.74,
-    "t1": 1.16
+    "t0": 0.82,
+    "t1": 1.26
    },
    {
     "w": "tutan",
-    "t0": 1.16,
-    "t1": 1.48
+    "t0": 1.26,
+    "t1": 1.6
    },
    {
     "w": "birine",
-    "t0": 1.48,
-    "t1": 1.78
+    "t0": 1.6,
+    "t1": 1.94
    },
    {
     "w": "gönder.",
-    "t0": 1.78,
-    "t1": 2.18
+    "t0": 1.94,
+    "t1": 2.32
    }
   ],
-  "dur": 2.34
+  "dur": 2.48
  }
 }

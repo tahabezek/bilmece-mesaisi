@@ -1,0 +1,1429 @@
+[
+  {
+    "id": "P-Z6-R01",
+    "merit": "guclu",
+    "meritReason": "İşaret sayısını artırmanın neden yetmeyeceği tek bir çoğunluk metniyle bütün olası tasarımlar için gösteriliyor; çözüm yalnız bir vakayı hesaplamaktan ileri gidiyor.",
+    "solutionMechanism": "Her noktadaki çoğunluk sembolü her editör çiftince üretilebilir;AB,AC,BColasılıklarının ortak suçlusu yoktur.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Açık iki-seçenek ve birleştirme kuralları genel imkânsızlık kanıtına yeter; güçlü bir bilgi sınırı bilmecesi.",
+    "duplicateCandidates": [],
+    "notes": "Korsanların çoğunluk metnini hesaplaması gerekmiyor; aynı çıktının her çiftçe mümkün olması yeterli.",
+    "questionHash": "35f9b3640fca67dc640ab89bc5b9a83672d966634143f542e9e18e9ae5505eea",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-Z6-Y01",
+    "merit": "guclu",
+    "meritReason": "Altı hareketin20içiçegeçişini ezberlemek yerine yerlerle nesnelerin farklı türden adresler olduğunu keşfetmek gerekiyor; görünür karmaşa tek ilkeyle çözülüyor.",
+    "solutionMechanism": "Yer permütasyonları ile nesne adı permütasyonları değişmelidir; iki kısa dizinin bileşkesi başlangıç düzenini geri verir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "İç sıra, tam birer uygulama ve eşzamanlı hareket olmaması açık; genel kanıt ile somut son sıra birlikte veriliyor.",
+    "duplicateCandidates": [],
+    "notes": "Önceki hesapta20izinli içiçegeçişin tümü başlangıç sırasını verdi; yalnız örneklerin değil genel değişmelilik kanıtının değeri var.",
+    "questionHash": "f5c2fabdfbc2f1ecc84262d4de8e5535c2c6ef7fe2e189f565a2026d2abe0a01",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-O6-T01",
+    "merit": "orta",
+    "meritReason": "Hediyelerin gerçekten karışmadığını, yalnız dairesel sıranın başlangıcının gizlendiğini görmek küçük ama gerçek bir keşif. İki aktarım ve blok kesimi takip yükü yaratıyor; tek başına üst düzey bir şaşırtmaca değil.",
+    "solutionMechanism": "İki ters çevirme ve aradaki döndürme dairesel komşuluğu korur; açılan tek kimlik kaydırmayı sabitler.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Yığma yönleri ve başka hareket yapılmadığı açık; kalan beş kimliği çıkarmaya yeter. Tam listede orta güçte tutulabilir.",
+    "duplicateCandidates": [],
+    "notes": "Önceki daraltmadaki editör görüşü zorunlu eleme kabul edilmedi; doğruluk ile ilgi gücü ayrı değerlendirildi.",
+    "questionHash": "b999a600373f40bebe3bfb04f0a0248580ede89362323b1e6b5457aae1679908",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-O6-P01",
+    "merit": "zayif",
+    "meritReason": "Ölçü almak için geçici yerleştirme yapıp mobilyayı geri çekmek sıradan montaj işidir; anlatılan çıkmaz büyük ölçüde rutin iş sırasını geri alınamaz saymaktan doğuyor.",
+    "solutionMechanism": "Prova yerleştirme→işaretleme→çıkarma/delme→boya→kalıcı montaj.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Plan geçerli fakat kullanıcıya vaat edilen bilmece keşfi zayıf; yeni bir mantık veya fizik ilkesi kazandırmıyor.",
+    "duplicateCandidates": [],
+    "notes": "Mantık hatası nedeniyle değil editöryel sıradanlık nedeniyle önerilmiyor; kayıt tam arşivde görünür kalmalı.",
+    "questionHash": "af6acd387313771f4a322bb606505fefb655a316fcfb9f4f3ffaf1eda7888caa",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-O6-T05",
+    "merit": "orta",
+    "meritReason": "Tabureyi tek görev saymak yerine temiz zemine değecek ayakları önce bitirmek, temas bağımlılıklarını çözen somut bir plan gerektiriyor. Bağlam gündelik olduğu için şaşırtıcılığı sınırlı.",
+    "solutionMechanism": "Kirli tezgâhta ayakları temizle; zemini sil; temiz ayaklarla indir; oturağı ve en son tezgâhı temizle.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Her yüzeyin bir kez silinmesi ve temiz yüzeyin yeniden kirletilmemesi aynı planla sağlanıyor; uygulanabilir fiziksel sıralama sorusu.",
+    "duplicateCandidates": [],
+    "notes": "Kitaplık sorusundan farklı olarak temas eden yüzeyleri ayırmak gerekiyor; ikisini aynı bulmaca saymadım.",
+    "questionHash": "b6da679f7346cfa58c1d47bd767c43dfd10e8f68561602f39514830c711078f1",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-O6-P06",
+    "merit": "zayif",
+    "meritReason": "Yağmur, kapalı bekleme salonu ve yalnız müşteriye oturma izni birlikte çayın oturacak yer satın aldığı sonucunu hemen söylüyor. İçeceğin yan faydası dışında çözülmesi gereken engel yok.",
+    "solutionMechanism": "En ucuz sipariş, kuru ve otobüsü gören bekleme yerine erişim sağlar.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "İpuçlu ve makul olmasına rağmen gündelik tüketici davranışı düzeyinde; kullanıcının sıradan açıklama itirazına yakın.",
+    "duplicateCandidates": [],
+    "notes": "Gizli hastalık/şifre gerekmediği doğru; bu olumlu özellik tek başına güçlü bilmece yapmıyor.",
+    "questionHash": "1214adee46d1fa52a32e5359661d07c167bd85df69ee685beab3fa40f423eb60",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-A01",
+    "merit": "guclu",
+    "meritReason": "Sabit yer, gittikçe uzayan spor ve bazen boş gövde ayrıntıları aynı kaçış mekanizmasında farklı işlevlere sahip. Boş görülmenin kullanımı bütünüyle çürütmediğini ayırmak ikinci bir düşünme adımı katıyor.",
+    "solutionMechanism": "Jimnastik sehpası sabit tünel ağzını örter; tünel uzadıkça kazı/taşıma süresi büyür; gövdenin her anda dolu olması gerekmez.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Açık olası mekanizma sorusu bütün önemli gözlemleri olağan fiziksel işlemlerle bağlayan yanıt alıyor; tek özel geçmiş zorlanmıyor.",
+    "duplicateCandidates": [],
+    "notes": "Kazıcıyı gövdede taşımak olası ek kullanım; güçlü kısmı örtülen zemin ile süre değişiminin birlikte açıklanması.",
+    "questionHash": "16a86d33de49bc2b9e7dbfc6ac47b82b16044a202c285c9ef57ff9d9656e4726",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-A03",
+    "merit": "orta",
+    "meritReason": "Gerçek olmayan bir haberi işaretleyici olarak kullanıp düşmanın yer kodunu eşlemek iyi bir bilgi fikri. Ancak iki su haberi yan yana verildiği için çözümün kilit bağı büyük ölçüde gösterilmiş durumda.",
+    "solutionMechanism": "Tek adadan kontrollü sahte arıza yayını çıkar; düşmanın aynı ayırt edici bilgiyi K9adıyla tekrar etmesini eşleme deneyi olarak kullan.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Deneyin amacı ve kanıtın sınırı açık; kesin kod çözümü iddiası yerine güçlü olası açıklama olarak yayımlanabilir.",
+    "duplicateCandidates": [],
+    "notes": "Düşman karşı aldatması gibi ihtimaller genel sonucu kesinleştirmez; cevap zaten bu sınırı belirtiyor.",
+    "questionHash": "15d90d230e52c364bc21a60c603e7d60d6c46f3aae4878358b75e1015dbf433c",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-A05",
+    "merit": "orta",
+    "meritReason": "Cam altındaki kesintisiz izden yerleşme sırasını okumak doğrudan; ilk kırılma ile son yerleşmeyi ayırmak ise yüzeysel dedektif cevabından daha iyi bir çıkarım disiplini sağlıyor.",
+    "solutionMechanism": "Ayak tabanı camın kapattığı zemine basamaz; o parçaların mevcut konumu izden sonradır, bütün vitrinin kırılma zamanı aynı şey değildir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Somut katman izi yeterli; gizli fail/niyet uydurulmadan neyin çıktığı ve çıkmadığı açıklanıyor.",
+    "duplicateCandidates": [],
+    "notes": "Önceki dar seçkiden çıkarılmış olması tam arşivde görünmesini engellemez; orta güçte fiziksel çıkarım.",
+    "questionHash": "44ced2f6b6ce8c44ca718625396c79786f2326686237810a7ba5742a3b7ef323",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-A08",
+    "merit": "guclu",
+    "meritReason": "Üst işaret sabitken sağ-solun değişmesi, yalnız ters takılmış camı düşününce izin iç/dış yüz anlamını değiştiriyor. İki ayrı geometrik ipucu tek mekanizmayla bağlanıyor.",
+    "solutionMechanism": "Camı düşey eksen etrafında180derece çevirip geri takmak üstü korur, sağı-solu ve yüzleri değiştirir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Mevcut fiziksel işaretlerle masum açıklama kuruluyor; olası oluş ile kesin aklanma açıkça ayrılmış.",
+    "duplicateCandidates": [],
+    "notes": "Fotoğrafın aynalanmadığı ve aynı çatlağın izlendiği koşulları gerekli; kaynak metinde mevcut.",
+    "questionHash": "d9dddd1f1f0a30914d5398cbed56011dfb9c6cd4eac312727a6b46ba632af0fc",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-D01",
+    "merit": "orta",
+    "meritReason": "Düşmanın ilk kez doğru bilgi edinmesini ikinci aldatmanın aracı yapmak hoş bir tersine dönüş. Gizli sevkiyat verildiğinden gerçek silahla değiştirme fikrine geçiş çok uzun değil.",
+    "solutionMechanism": "Bilinen maketleri gece gerçek toplarla değiştir; gözcünün eski doğru sınıflandırmayı güncellememesinden yararlan.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Örtüleri onarmama ile sevkiyatı birlikte açıklayan uygulanabilir plan var; başarı garantisi diye sunulmuyor.",
+    "duplicateCandidates": [],
+    "notes": "Genel insan alışkanlığı evrensel yasa sayılmadan planın neden yararlı olabileceği anlatılıyor.",
+    "questionHash": "ffaf7f64e505833fa41a0ec0bbf67d255f98ae800d576b16043018197eb1c9d2",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-C01",
+    "merit": "orta",
+    "meritReason": "Aynı dosya kabının aynı içerik sürümü sanılması, iki doğru yerel onayı geçersiz bir sonuca bağlayan anlamlı güvenilirlik fikri. Sahte imzasız sürüm değişimi bulununca kalan iş kolaylaşıyor.",
+    "solutionMechanism": "Ayrı onay yapraklarını koruyup içerikleri kontroller arasında ve güvenlik onayından sonra değiştir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Dosyanın sahibine geri verilmesi ve ayrı imza yaprakları mekanizmayı destekler; son güvenlik değişikliği yanıtta atlanmıyor.",
+    "duplicateCandidates": [],
+    "notes": "Bir ihtimali açıklıyor; başvuranın gizli niyetini kesin kanıtladığı iddia edilmiyor.",
+    "questionHash": "436588617d4b8be1c86db4655767116ae09fb117c70047fbc566106aada257a5",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-C05",
+    "merit": "orta",
+    "meritReason": "Bilinen kontrol göreviyle bilinmeyen gerçek görevi aynı turda kullanma, tüm cevapları bilme zorunluluğunu kaldıran anlamlı bir tasarım. Soru ikilileri ve bağımsız tekrarı belirttiğinden keşif payı kısmen önceden açılmış.",
+    "solutionMechanism": "Bilinen sözcüğü süzgeç yap; geçenlerin bilinmeyen sözcük okumalarını bağımsız tekrarlarla karşılaştır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Hata ayıklama ile yeni bilgi üretimini birlikte sağlayan uygulanabilir plan; uzlaşma kesin doğruluk diye sunulmuyor.",
+    "duplicateCandidates": [],
+    "notes": "Salt çoğunluk doğruyu zorunlu kılmaz; yanıt aday ve süzgeç ayrımını koruyor.",
+    "questionHash": "ac123ca4ae46b9351b3c30dc92289c8f0beba7d00d0dd1d02cf9b575975a1af4",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-B08",
+    "merit": "zayif",
+    "meritReason": "Önceki açık yayının tekelleştirmeyi engellediği kuralı verildikten sonra, yayının kullanım özgürlüğünü koruduğu sonucu neredeyse doğrudan tekrar ediliyor. Ticari terim bağlamı düşünme derinliğini artırmıyor.",
+    "solutionMechanism": "Yöntemi açık önceki bilgi yaparak başkasının sonradan tekel kurmasını önleme.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Kurmaca kuralla tutarlı fakat kullanıcı için keşifli plan gücü sınırlı; açıklayıcı örnek olarak daha iyi, bilmece olarak zayıf.",
+    "duplicateCandidates": [],
+    "notes": "Gerçek patent hukuku iddiası yok; önerilmeme nedeni mantık yanlışlığı değil sorunun cevabı fazla açık vermesi.",
+    "questionHash": "edc9735e35c9e460a7ddd01f5c64ff0d12e2bf395f9cd5a389b64115c6ef5910",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D6-C07",
+    "merit": "orta",
+    "meritReason": "Zararsız şekerden teknik güvenliğe doğrudan sıçramak yerine, ikisinin ortak talimat uygulama sürecine bağlı olduğunu bulmak gerekiyor. Basit ama yerinde bir kontrol fikri.",
+    "solutionMechanism": "Önemsiz ve görünür talimatı uzun sözleşmenin uygulanmasına dair kontrol işareti yapma.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Yanlış şekerin kesin tehlike değil yeniden kontrol gerekçesi olduğu açık; fiziksel riskten süreç işaretine geçiş açıklanıyor.",
+    "duplicateCandidates": [],
+    "notes": "Müdürün keyfî huysuzluğu yerine verilen uzun teknik sözleşme ayrıntısı çözümü taşıyor.",
+    "questionHash": "c4b3472dbcc38deeda03108eb246d3d2639818ee0f52150d15db51eb26f096ee",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-H04",
+    "merit": "guclu",
+    "meritReason": "Beş doğru tahminin tek alıcının seçilmiş geçmişi olabileceğini keşfetmek, görünür başarıyı tersine çeviriyor. Ağaç gibi bölünen alıcı planı maç sonucu bilmeden çalışıyor.",
+    "solutionMechanism": "32veya daha çok alıcıyı her tur karşıt tahminlere böl; yalnız doğru dalda kalanlara devam et.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Önceden okunma, değiştirilmeme ve maç ayarlamama koşulları hileli kestirmeleri kapatıyor; geriye açık ve doğrulanabilir seçilim mekanizması kalıyor.",
+    "duplicateCandidates": [],
+    "notes": "En az bir alıcının beştebeş görmesi garanti edilebilir; belirliDeryanın bu dala düşmesi tek tek garanti edilmez, soru zaten Derya gibi birini soruyor.",
+    "questionHash": "561f6fe0383cca359b49abeea3a4ae5b6078eccd2fc6a270dbb468ec834528dc",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-H12",
+    "merit": "zayif",
+    "meritReason": "Aynı öksürük, aynı yanlış nota ve aynı korna peş peşe tekrarlanınca kayıt açıklaması doğrudan görünür. Canlı sesi kayıttan ayırmak dışında ek engel veya kurulacak plan yok.",
+    "solutionMechanism": "Çevresel rastlantıları da içeren aynı ses kaydının tekrar çalınması.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "İpucu gerçekten çözümü destekliyor ancak mevcut kullanıcı ölçütünde çok az keşif sunuyor; sıradan açıklama seviyesinde.",
+    "duplicateCandidates": [
+      "P-M08"
+    ],
+    "notes": "P-M08ile gitar/piyano-kayıt ailesi ortak; bu sürüm somut tekrar ipucuyla mantıken daha iyi. Duyulmayan saat başlığı içerikle uyumsuz.",
+    "questionHash": "896963509513fcdd7db3c0a8d47863390664a91b62f75175047a6dc189b4a733",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S05",
+    "merit": "guclu",
+    "meritReason": "Beceri eksikliğini iki rakibin becerisini birbirine aktararak aşan, gerçekten uygulanabilir ve beklenmedik bir plan. İki ayrı oyun tek oyunun tamamlayıcı sonuçlarına dönüşüyor.",
+    "solutionMechanism": "Ustaların hamlelerini karşı renklerde iki tahtaya aynen taşıma; galibiyet/kayıp veya iki beraberlik toplam1puan verir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Renkler, saatsizlik ve hamleleri kaydetme açıkça planı mümkün kılıyor; puan garantisi kanıtlanıyor.",
+    "duplicateCandidates": [
+      "P-Y02"
+    ],
+    "notes": "Aynı kopyalama mekanizmalı dama sürümü yeni bilmece sayılmamalı; ikisi arşivde görünür ama tekrar bağı işaretli.",
+    "questionHash": "c01773437da783c66df46724ab8d98ea8065f8786bdf63e10a934dcbe0733bf7",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S07",
+    "merit": "guclu",
+    "meritReason": "Herkese açık konuşmanın iki kişiye kesin bilgi verirken dinleyene her kart için belirsizlik bırakması güçlü bir kombinatoryal keşif. Kısa bir Fano ailesi bütün koşulları birlikte taşıyor.",
+    "solutionMechanism": "Gerçek eli içeren7üçlüden uygun Fano ailesini açıklama; Bora tek ayrık üçlüyü bulup Cemin kartını söyler; Cem4olası elde kalır.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Uygun aileyi rastgele seçme ve gizli şifre olmaması yanıt içinde karşılanıyor; önceki840aile/el dağılımı kontrolü bilgi koşullarını doğruladı.",
+    "duplicateCandidates": [],
+    "notes": "Sunumu ileri düzey olabilir; bu insan zorluk ölçümü değil. Tek örnek aileyi her gerçek ele uyacak biçimde yeniden etiketlemek gerekir.",
+    "questionHash": "8eb7fe5582cc2085de4bc4e030e0561eb14d1f2ba1bd371bf78f99031a06100e",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S08",
+    "merit": "guclu",
+    "meritReason": "Bir kazandıran hamleyi hesaplamadan varlığını kanıtlamak gündelik tahmin sorularından farklı ve doyurucu bir fikir. Rakibin varsayılan cevabını ilk hamleye taşıma yapısal keşif istiyor.",
+    "solutionMechanism": "Sağ üst tek kare hamlesi kaybettiriyorsa rakibin kazanma cevabı başlangıçta da uygulanabilir; bu cevap doğrudan ilk hamle seçilir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Soru çözüm varlığını soruyor; cevap belirli dikdörtgen için hamle bulmuş gibi davranmadan genel strateji çalma kanıtı veriyor.",
+    "duplicateCandidates": [],
+    "notes": "Başlangıçta en az2kare olması ve oyunun sonlu/beraberliksiz yapısı önemli.",
+    "questionHash": "fe3d076e43d8800c79800d0529352718943e1587d5c4aa211d4bca1974f1c8f1",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S09",
+    "merit": "guclu",
+    "meritReason": "En büyük uç değeri kovalamak yerine başlangıç konumlarının tek/çift toplamını seçmek, rakibin tercihlerini etkisizleştiren şaşırtıcı bir garantidir.",
+    "solutionMechanism": "Değeri yüksek parite grubunu hedefle; kendi hamlenden sonra rakibe öteki pariteden iki uç bırak.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Çift uzunluk ve yalnız uçtan alma koşulları değişmezi kurmaya yeter; toplamın en az yarısı kanıtlanıyor.",
+    "duplicateCandidates": [],
+    "notes": "En iyi toplamı maksimize eden bütün stratejileri bulmak gerekmiyor; en az yarı garantisi doğru hedef.",
+    "questionHash": "88fd709ffaa4e4cf14665c11c7fca315f01eb56887826b9e67494fd36f7a6023",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S14",
+    "merit": "orta",
+    "meritReason": "Yarışı bırakmanın finalden çekilme olmaması, öteki iki kişinin aynı tercihi üzerinden ters bir taktik yaratıyor. İki olası kazananı düşününce çözüm kısa kalıyor.",
+    "solutionMechanism": "Bora da Cem de kazanırsa Ardayı seçecek; Arda enerjisini harcamadan finalist olarak kalır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Rakip seçme tercihleri ve bırakana izin açık olduğundan niyet uydurmadan plan kuruluyor; final kazanma garantisi ileri sürülmüyor.",
+    "duplicateCandidates": [],
+    "notes": "Somut karar kuralı sayesinde makul; yalnız Arda kurnazdı gibi kişilik açıklaması değil.",
+    "questionHash": "fb49b4242d8247a5132a0640ade7ff158da38a6d790a4d4193a72a50ca0b610a",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y02",
+    "merit": "guclu",
+    "meritReason": "Çarpışmaları tek tek saymak yerine robot kimliklerini değiştirip yürüyüşleri geçirgen düşünmek, sayısız karşılaşmayı bir anda kaldırıyor. Son süreyi ilk bakışta ters gelen biçimde sabitliyor.",
+    "solutionMechanism": "Eşit hızlı karşılaşıp dönmeler kimlik değişimli geçişlere eşdeğerdir; her doğrusal yol en çok bir ray uzunluğudur.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Eşit hız, duraksamasız dönüş ve uçta çıkış açık; bir dakikalık üst sınır mekanizmayla açıklanıyor.",
+    "duplicateCandidates": [],
+    "notes": "Noktasal/ihmal edilebilir boydaki standart robot modeliyle okunmalı; animasyon kullanılırsa gereksiz durma eklenmemeli.",
+    "questionHash": "cd4348a52fc8e0d5a8045a2550cbe0d061b1df38ab3df6e96baf9917cf0ca10c",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y03",
+    "merit": "guclu",
+    "meritReason": "Her kişinin yerel numara takibini bütün yerleşimin döngü yapısıyla birleştiren ciddi bir plan var. Tek takasın bütün başarısızlıkları nasıl kaldırdığı kolay bir aritmetik sonuç değil.",
+    "solutionMechanism": "Kendi çekmecenden numara zincirini izle; yardımcı tek uzun döngüyü4ve kalan biçiminde bölerek bütün döngüleri en çok4yapar.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Görüşme yasağına uyan ortak strateji ve yardımcı tek takası yeterli;8elemanda iki ayrı4ten uzun döngü olamaz.",
+    "duplicateCandidates": [],
+    "notes": "Hiç uzun döngü yoksa takas gerekmemesi, izin en çok bir takas diye okununca doğrudan uyumlu; zorunlu bir takas yorumunda da uygun kısa döngü düzenlemesi mümkün.",
+    "questionHash": "0f43337bc07748e611564d941db670d8ecc57ff9974d78ab3e8c52530ed734c0",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y06",
+    "merit": "guclu",
+    "meritReason": "Rastgele yerleşime bakmadan kesişmesiz eşleşmenin varlığını en kısa toplam fikriyle kanıtlamak gerçek bir yapısal sıçrama. Çizgi çizerek denemeyi değil bir iyileştirme ilkesini ödüllendiriyor.",
+    "solutionMechanism": "En küçük toplam uzunluklu eşleşmede kesişen iki kabloyu çapraz değiştirince üçgen eşitsizliğiyle daha kısa toplam çıkacağı çelişkisi.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Üç noktanın doğrusal olmaması kesin kısalmayı, sonlu eşleştirme sayısı minimumun varlığını sağlar; karşımodel aralığı kapalı.",
+    "duplicateCandidates": [],
+    "notes": "Belirli eşleşmeyi hızlı hesaplama değil her yerleşimde çözüm varlığı soruluyor.",
+    "questionHash": "9a6ea4186cfcfdd17c47e149dfb77a5080f00076a87f8af6560ada90b6caf0a0",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y08",
+    "merit": "guclu",
+    "meritReason": "Uçları bırakmama engelini ipi tutmadan önceki kol duruşuna taşıyan fiziksel keşif var. Cevap tek fikirli olsa da masada doğrudan denenebilen bir mekanizma ve kullanıcı ölçütüne uygun.",
+    "solutionMechanism": "Kolları önce çaprazla; uçları o duruşta al; kolları açınca çaprazlığı ipe aktar.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Başlangıç duruşu yasaklanmamış; el değiştirme veya uç bırakma gerekmiyor. Gösterimde hangi elin hangi ucu aldığı açık olmalı.",
+    "duplicateCandidates": [],
+    "notes": "Salt sözcük kaçamağı değil vücut/ipi birlikte kullanan uygulanabilir hareket planı.",
+    "questionHash": "ddfd27b0e48713ed18d4f289343f326483e9b45665c846ec471238b78e45ae0f",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y11",
+    "merit": "guclu",
+    "meritReason": "Kimlerin gönüllü olduğunu bilmeden iki çizelgeyi garanti etmek, ilişkileri çift çevrim olarak görmeyi gerektiriyor. Tek tek isim denemesinin yerine tekrarlanabilir bir yapım planı koyuyor.",
+    "solutionMechanism": "Nöbet-hemşire iki taraflı2dereceli grafının çift çevrimlerini dönüşümlü iki çizelgeye ayırma.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Her nöbet ve hemşirenin derece2olması yeterli; her çevrimde dönüşümlü dağıtım her düğüme çizelge başına tam bir görev verir.",
+    "duplicateCandidates": [],
+    "notes": "Yanıtta bağlantılar nöbet-hemşire çifti olarak okunmalı; yalnız nöbet adlarını iki listeye yazmak değil.",
+    "questionHash": "5180193cca214626df08d4a6104c745b1b5aeafb113b1a0115d2d74d27b49e7d",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y15",
+    "merit": "guclu",
+    "meritReason": "Çizgileri denemek yerine önce kesişme paritesini, sonra toplam taş bütçesini kullanmak iki katmanlı bir kanıt kuruyor.18taşın20zorunlu kesişmeye yetmemesi tatmin edici bir sonuca bağlanıyor.",
+    "solutionMechanism": "Her iç hattı geçen domino sayısı çift;10hattın hepsi doluysa en az20domino gerekir, oysa18var.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "6kçift kare alanı pariteyi, her domino yalnız bir iç hattı geçtiği gerçeği sayımı gerekçelendiriyor.",
+    "duplicateCandidates": [
+      "B-039"
+    ],
+    "notes": "B-039ile domino-parite ailesi ortak; bu sürüm ayrıca10hat üzerindeki toplam bütçe sayımını kullandığından aynı soru değil.",
+    "questionHash": "57a3be823e4b3c6f1ad3bb99a26e5c47c8be46c2035053fa957108c895e3ba5d",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-Y16",
+    "merit": "guclu",
+    "meritReason": "Yakıtı tek tek dağıtmak yerine kümülatif eğrinin minimumundan başlamak, keyfî aralık ve payları tek ilkeyle çözüyor. Boş depodan yola çıkış engeli gerçekten aşılmış oluyor.",
+    "solutionMechanism": "Bir turda yakıt−tüketim kısmi toplamlarının en düşük noktasını yeni başlangıç yap; tüm sonraki farklar negatif olmaz.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Toplam yakıtın tam tur tüketimine eşitliği ve tam-tur kapasite net değişim/kısıtları karşılar; garanti plan açık.",
+    "duplicateCandidates": [],
+    "notes": "Başlangıç istasyonuna varıştaki yakıt seviyesi minimumu kullanılmalı; yakıt aldıktan sonraki yanlış nokta seçilmemeli.",
+    "questionHash": "e4ed5f86ef7f010559eefd3e513b8ad5d12c2706a3015951032e704c6ad4e55c",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-R01",
+    "merit": "guclu",
+    "meritReason": "İlk bağlantıyı sonradan okunacak ikinci bağlantının hafızası yaparak tek gidiş-dönüş sınırını aşan somut mühendislik planı.1+2+2bölmesinin tekli kökü simetriyi kırıyor.",
+    "solutionMechanism": "Çatıda ikişer çift+tekli; bodrumda çapraz2+2+tekli bağlantı; dönüşte ilk çift bilgisini yeni süreklilik testleriyle sırayla zincirleme.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Yardımcı/telefon yasağına uyuyor, test cihazı ve geçici bağlar yeterli; son bağlantı sökümü sınav dışı açıkça verilmiş.",
+    "duplicateCandidates": [],
+    "notes": "Beş etiketi aynı sırada iki uçta yazmayı gerçekten sağlıyor; yalnız grup tanıma ile yetinmiyor.",
+    "questionHash": "aa986e5d1a1314af59a374f181837ac3b927e032b126c8a7d26f0dad72a62d05",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-H24",
+    "merit": "orta",
+    "meritReason": "Arabanın işlevsel değeriyle olay-kalıntısı değerini ayırmak hoş bir yeniden çerçeveleme. Ancak gökyüzü çizgisi ve taş birlikte göktaşını çok belirgin söylediği için bulunacak mekanizma sınırlı.",
+    "solutionMechanism": "Belgelendirilen meteor çarpmasının özgün izi, tamir edilmemiş arabaya koleksiyon/tarihsel ilgi kazandırır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Taş, ışık videosu, delik ve tamir istememe birlikte açıklanıyor; belirli piyasa fiyatı veya kesin meteor doğrulaması iddia edilmiyor.",
+    "duplicateCandidates": [],
+    "notes": "Mümkün değer kaynağı var; arabanın tamir edilmemesi tek başına finansal kazanç garantisi değil.",
+    "questionHash": "b022ec08579b2c6e0f78c0bf58f760d58142ceba8c31464a12589a39d7806752",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D5-S21",
+    "merit": "orta",
+    "meritReason": "Görsel anonimliği sağlanmış seçmede ayak sesinin bilgi sızdırmasını fark etmek iyi bir ikinci kanal keşfi. Ayakkabı çıkarma ile refakatçinin yürümesi aynı işlevde birleşiyor.",
+    "solutionMechanism": "Kadının ayırt edici ayakkabı sesini kaldırıp sahneye geliş sesini görevlinin daha standart adımlarıyla sağlama.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Olası amaç sorusunda gözlenmiş hareketler açıklanıyor; jüri mutlaka cinsiyet ayırır veya kesin önyargılıdır denmiyor.",
+    "duplicateCandidates": [],
+    "notes": "Görevlinin nota çalmadan ayrılması, müzik üretme değil yan kanal düzenleme görevini destekliyor.",
+    "questionHash": "fd92b1da56f4659065a7e574c3ae49a95bfd58e3e740ea905e857559cae65f66",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D4-01",
+    "merit": "uygun-degil",
+    "meritReason": "Cümle doğru/yanlış dallarıyla gerçekten çalışsa da kullanıcı bu kral örneğini açıkça beğenmedi. Yalnız mantıksal sağlamlık gerekçesiyle yeniden önerilmesi tercihi ihlal eder.",
+    "solutionMechanism": "Bakırı vermeyeceksiniz önermesi hiçbir-ödeme ve bakır seçeneklerini çelişkiye sokar; yalnız altın tutarlı kalır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Kullanıcının açık editöryel reddi nedeniyle önerilmez; doğruluk hatası varmış gibi gösterilmeden tam arşivde kayıtlı tutulmalı.",
+    "duplicateCandidates": [
+      "B-009"
+    ],
+    "notes": "Öz gönderimli yaptırım/ödül ailesi B-009la akraba. Kullanıcı tercihine karşın güçlü listeye geri alınmadı.",
+    "questionHash": "b9921f2e58e8b87af779a52e21dc33759ad458ba4c6f8646c962849fbe2cf46f",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D4-02",
+    "merit": "guclu",
+    "meritReason": "Yüzleri göremeden ve tanımadan eşit yazı sayısını garanti eden çok kısa fiziksel plan, doğrudan uygulanabilir bir tersleme fikri taşıyor. Grup büyüklüğü eşitliği gerekmemesini fark etmek kilit.",
+    "solutionMechanism": "10sikkeyi ayırıp tamamını çevir; baştaki kyazı kalan90da10−k, çevrilen10da da10−kyapılır.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Sayı, çevirme ve yüz ayıramama koşullarıyla tam uyumlu; her olası yerleşim için aynı plan çalışır.",
+    "duplicateCandidates": [],
+    "notes": "Dene-gör olasılığı değil bütün başlangıç dağılımları için cebirsel garanti.",
+    "questionHash": "549d0dc6dba3750eeaf2b05b076898eaa47dfdb172e35640cda0b4b4775650a4",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D4-06",
+    "merit": "orta",
+    "meritReason": "Soruların değil cevapların doğru/yanlış olduğu klasik yalancı adası alışkanlığını tersine çeviriyor. İki olası adam türünden aynı eş türünün çıkması kısa ama düzgün keşif.",
+    "solutionMechanism": "Adam evetçiyse eşi farklı=hayırcı; adam hayırcıysa eşi aynı=hayırcı.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Soru seçme kuralı açık ve iki durum bütün seçenekleri kapsıyor; adamın türünü de belirlediği iddia edilmiyor.",
+    "duplicateCandidates": [],
+    "notes": "Kısa orta güçte bir mantık sorusu; uzun planlarla aynı derinlikte sayılmadı.",
+    "questionHash": "fa832b567ceba42bfdf7c723da2f6d939694fd1859512db2a880149127fedd5e",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D4-08",
+    "merit": "guclu",
+    "meritReason": "Dokuz farklı sayının eş çiftlerini dıştan içe zorlaması, kişinin eşini hiç sormadan bulduran güzel bir yapısal eleme. Tek sayım yerine tekrar eden tamamlayıcı çift fikri gerekiyor.",
+    "solutionMechanism": "0ile8eş; bunları çıkarınca1ile7,2ile6,3ile5eşleşir; ev sahibinin eşine4kalır.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Eşle tokalaşmama, tekrarsızlık ve dokuz ayrı cevap aralığı kanıtı tamamlıyor; sonuç tek.",
+    "duplicateCandidates": [
+      "B-050"
+    ],
+    "notes": "B-050el sıkışma ailesinden; burada tek derece paritesinden farklı olarak eş ilişkileriyle yinelemeli eleme var.",
+    "questionHash": "995255ea3451856c026303c3021e35b6de0c93f30f9f6b0d4eaf847620a8b4c0",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D4-11",
+    "merit": "guclu",
+    "meritReason": "Tek bitlik ortak nesneyi kalıcı sayaca dönüştürmek için görev ayrımı ve tek kullanımlık sinyal disiplini gerekiyor. Herkesin girmiş olduğunu kimlikleri görmeden kesinleştiren gerçek haberleşme planı.",
+    "solutionMechanism": "99kişi birer kez ampul yakar; yalnız sayıcı söndürüp99sinyali toplar.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Başlangıç sönük ve herkesin tekrar tekrar girmesi açık olduğundan hem güvenlik hem sonunda tamamlanma gerekçeleniyor.",
+    "duplicateCandidates": [],
+    "notes": "Belli gün sayısında kurtulma iddiası yok; herkesin sonsuz tekrar garantisi sonlanma koşuludur.",
+    "questionHash": "860875607851a3fe420fdb4c4c26112f348de73858b87095f0dd62cd009d3af3",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-Y02",
+    "merit": "guclu",
+    "meritReason": "Kavgalı iki ustayı kendilerine fark ettirmeden aynı oyunun taraflarına dönüştüren fiziksel hamle aktarma planı işliyor. Bilgi eksikliğini ustaların kararlarıyla kapatması buluş taşıyor.",
+    "solutionMechanism": "İki tahtada karşı tarafları oynayıp bir ustanın hamlesini diğerine taşıma; iki mağlubiyet aynı anda mümkün olmaz.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Ayrı alanlar ve aynı akşam oyunları mekanizmaya uygun; bir masayı kazanma şartı değil ikisine birden yenilmeme hedefi var.",
+    "duplicateCandidates": [
+      "P-D5-S05"
+    ],
+    "notes": "Satranç-aracı sürümüyle aynı çözüm ailesi; yeni bağımsız bilmece sayısı olarak çift sayılmamalı. Aynı mekanizmanın dama anlatımı.",
+    "questionHash": "c4a817fb5818c4ca4dededa99ab993c1166b4a507e91c2d26f8e0c38ba60e4df",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-U09",
+    "merit": "orta",
+    "meritReason": "Ferhat doğruysa üç sözün de doğru çıkması iyi bir ilk eleme; ardından iki özel-veya koşulu çözüyor. Kısa bir mantık zinciri var fakat büyük bir plan veya fiziksel keşif değil.",
+    "solutionMechanism": "Ferhatın doğru dalını ele; diğer iki sözden Kerem=Mecnun=değilFerhat çıkar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Aşk durumlarını konu alan küçük doğruluk tablosu kendi içinde tutarlı; orta güçte arşiv kaydı olarak kalabilir.",
+    "duplicateCandidates": [
+      "B-108"
+    ],
+    "notes": "B-108aynı üç ifade ve tek yalancı kuralını ofis rolleriyle tekrar eder.",
+    "questionHash": "709fb594de3d11a7b48145b1026fbabe363d5ac0e20fa4db1cb74e6d8ea03672",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-U10",
+    "merit": "orta",
+    "meritReason": "Birbirinin değili iki ifadeyle tek doğruyu tüketip masumiyet iddiasını tersine çevirme küçük ama izlenebilir bir çıkarım. Mevcut genel yalancı nitelemesi bunu bulanıklaştırıyor.",
+    "solutionMechanism": "Gültenin tek iddiası ile Rıfatın o iddiayı reddi tamamlayıcı olursa İsmetin ben kırmadım sözü yanlış kalır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "duzelt",
+    "publicationReason": "Rıfatın genel karakter yargısı, o anki ifadenin mantıksal değili biçiminde netleştirilmeli; küçük düzeltmeyle işler.",
+    "duplicateCandidates": [
+      "B-020"
+    ],
+    "notes": "Aynı tamamlayıcı-iki-söz ailesi; dedektif atmosferi özgün bir fiziksel delil eklemiyor.",
+    "questionHash": "130865b202d5c30c2f4d41a45545bb699c5ad34616e026d185f9c1f6c3707ee4",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Gültenin Rıfat kırdı sözü ile Rıfatın onu yalanlaması birbirinin değiliyse aralarında tam bir doğru vardır. Yalnız bir doğru toplamı için İsmetin ben kırmadım sözü yanlış olmalı: İsmet kırmıştır. Cemalin Gülten kırdı sözü de bu durumda yanlıştır; yalnız Rıfat doğrudur.",
+      "counterexample": "Gülten geçmişte sık yalan söyleyen biri olsa da bu kez Rıfat kırdı diyerek doğru söylemiş olabilir; genel yalancı nitelemesi ile bu ifade aynı anda doğru olabilir. Genel sözün doğruluk koşulu verilmemiştir.",
+      "questionEdit": "Rıfatın Gülten Abla koca bir yalancı sözünü Gültenin Rıfat kırdı sözü yanlıştır diye değiştir.",
+      "answerEdit": "Tamamlayıcı önermeler ancak Rıfatın o tek ifadeyi reddetmesi hâlinde elde edilir. Genel karakter nitelemesi böyle bir mantık kuralı değildir."
+    }
+  },
+  {
+    "id": "P-U04",
+    "merit": "uygun-degil",
+    "meritReason": "Beş dakikalık farkı Hikmetin saati ve şefkat niyetiyle bağlayan temel bilgiler soruda yok. Okur çıkarım yapmak yerine yazarın özel geçmişini tahmin etmek zorunda kalıyor.",
+    "solutionMechanism": "Kaynak çözüm ileri kol saatiyle ayar yapıldığını iddia ediyor; bu ayırt edici mekanizma metinden bulunamıyor.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Mevcut üç erişim sahibinden herhangi biri pili değiştirmiş olabilir; kesin Hikmet için yeni temel ipucu gerekir.",
+    "duplicateCandidates": [],
+    "notes": "Necminin doğru kol saati kullanması, duvar saatini yalnız bir başka kişinin yanlış ayarlayabileceği anlamına gelmez.",
+    "questionHash": "a586f50242abdcd41a68698f679f11779e213c9a55f546963d8efe73874325e7",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Duvar saatinin telefondan5 dakika ileri olması onu kimin ayarladığını göstermiyor. Necmi saatini doğru ayarlasa da duvar saatini yanlış koyabilir, durmuş saat sonradan sapabilir veya telefonun zamanı yanlış olabilir. Hikmet ve Defnenin de anahtarı var; üç inkârın doğruluk sayısı verilmemiş. Duygusal bağlılık Necmiyi aday yapar ama fail kanıtı değildir.",
+      "counterexample": "Defne pili değiştirip kadranı5dakika ileri ayarlamış ve ben yapmadım demiş olabilir; herkesin sözleri, anahtar erişimi ve iki saatin gösterdiği değerler aynıdır. Hikmetin gizli saati gerekmez.",
+      "questionEdit": "Hikmetin saatinin5dakika ileri olduğu ve ayar yapılan saatin buna dayandığı gibi temel yeni kanıtlar gerekir. Mevcut kesin fail sorusunu seçme.",
+      "answerEdit": "Hikmetin kol saati,5dakikalık sapması ve Necmi üzülmesin niyeti soruda yok. Necminin her sabah doğru saat ayarlaması, başka hiçbirinin doğru/yanlış duvar ayarı yapamayacağını göstermez."
+    }
+  },
+  {
+    "id": "P-Z02",
+    "merit": "orta",
+    "meritReason": "Borcu ödemek ile parayı geçici olarak eline vermek arasındaki fark, gazeteyi işlevli bir fiziksel taşıyıcı yapıyor. Sözcük ayrımı tek başına değil verilen hareket sırasıyla bulunuyor.",
+    "solutionMechanism": "500lirayı katlı gazetede geçici teslim edip aynı gazeteyle geri alma; yemin dar anlamda doğru kalır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Gazetenin yemin öncesi verilmesi ve hemen geri alınması mekanizmayı destekler; sırf gizli niyet ataması değil somut hareket planı var.",
+    "duplicateCandidates": [],
+    "notes": "Mevcut işaretler parayı arada taşıma açıklamasına gider; Hasan her gizli düşünceyi kesin okumuş sayılmamalı.",
+    "questionHash": "ca5bf5c7940b29487c937619be1b2508bc51619f01920b8151bb72331b4da0f5",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-D01",
+    "merit": "uygun-degil",
+    "meritReason": "Kapıcının içeri bakma iddiasını çürütmekle hırsızı bulmak birbirine karıştırılmış; çözüm ayrıca soruda olmayan televizyon ayrıntısını ekliyor. Okura yeterli fail kanıtı verilmemiş.",
+    "solutionMechanism": "Dürbün yönünden yalan şüphesi kurulabilir; bileziği alanı zorunlu ayıran mekanizma yok.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Kapıyı açmış olmak hırsızlıkla eşdeğer değil; Tolganın mevcut anahtar/inkâr seçeneği elenmiyor.",
+    "duplicateCandidates": [],
+    "notes": "Görüş tekniği hakkındaki iddia doğru olsa bile kesin fail sonucu çıkmaz; sorun yalnız optik ayrıntı değil.",
+    "questionHash": "281983c04453c69b4a0d3d90f074f141e043ec2d19ad13d43a5d1d8e0f1c68dc",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Standart kapı dürbünü içeriden dışarı bakış içindir; dışarıdan salon ve perde ayrıntısı gördüğü iddiası teknik kuşku yaratır. Fakat kapı deliğinin optiği anlatılmamış; Hasan kapıyı açmış olsa bile hırsız olduğu çıkmaz. Tolganın borcu da kanıt değildir. Yalan söylemek ile bileziği almak eşdeğer değildir.",
+      "counterexample": "Hasan anahtarıyla faturayı bırakmak için içeri girip bunu gizlemiş olabilir; bileziği ise o gün anahtarıyla girenTolga almış ve uğramadım diye yalan söylemiş olabilir. Mevcut iki kişi/anahtar yeterlidir.",
+      "questionEdit": "Kapıcının o gün içeri girdiğini hırsızlıkla ilişkilendiren ek somut kanıt olmadan kesin fail bulmacası olarak kullanma. Kapı deliğinin türü de tanımlanmalı.",
+      "answerEdit": "Referansın televizyon açık kaldı ayrıntısını çıkar; soruda televizyon yok. Kapıdaki görüş iddiası yalan olsa bile bileziği aldığını kanıtlamaz."
+    }
+  },
+  {
+    "id": "P-N02",
+    "merit": "guclu",
+    "meritReason": "Tek değneği fiziksel olarak iki taraflı doğrulanan kayda çevirmek somut ve yaratıcı bir plan. Ayrı kayıtların güvensizliğini lif/çentik eşleşmesiyle çözüyor; okuryazarlık gerekmiyor.",
+    "solutionMechanism": "Boyuna ayrılmış iki yarıyı her alışverişte birlikte çentikle; taraflar birer yarı saklayıp sonunda çentik ve yüz uyumunu karşılaştırsın.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Ana yöntem güçlü ve geçerli; başka bütün yöntemlerin işlemediği ve hiçbir çentiğin değiştirilemeyeceği gereksiz mutlak genellemeler kaldırılmalı.",
+    "duplicateCandidates": [],
+    "notes": "Bir geçerli çözüm isteniyor; güçlü bulunması alternatif fiziksel kayıt planlarını dışlamaz.",
+    "questionHash": "98af228ba61fc173af25c4615ca4c266e1cd23da63dc9f1405f66537b6d93bab",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Çentik sayıları ve düzensiz konumları iki parçada eşleşir. Birinin sonradan tek başına çentik eklemesi ya da silmesi öbür parçayla uyumu bozar. Böylece kayıt ortak oluşturulur ama iki taraf ayrı kanıt saklar; okuryazarlık veya üçüncü kişi gerekmez.",
+      "counterexample": "Taşla tutulan alternatif bir ortak kayıt uygun eşleştirme/kontrol eklenirse çalışabilir; referans bütün başka yöntemleri incelemeden eliyor. Soru bir yöntem istiyor, benzersizlik değil.",
+      "questionEdit": "",
+      "answerEdit": "İki eş yarının çentik ve yarık yüz uyumu kontrolünü koru; ötekiler işlemez ve çentik asla silinemez gibi genellemeleri çıkar. Tamir/oynama, eşleşme denetiminde fark edilir diye açıkla."
+    }
+  },
+  {
+    "id": "P-G01",
+    "merit": "uygun-degil",
+    "meritReason": "Zarfta gözlenen bir yazı farkı bile verilmeden annede el yazısı tanıma, oğulda yaralı el/hastane geçmişi üretiliyor. Duygusal kurgu, çözülür ipucu zincirinin yerini almış.",
+    "solutionMechanism": "Kaynak yazı tanıma→başkası yazdı→yaralı diye ilerliyor; ilk gözlem yok, son geçiş zorunlu değil.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Anlatıcı Yusufun başının dertte olduğunu söylüyor; bu kabul edilse de derdin yaralanma olduğu veya annenin bunu zarftan nasıl bildiği çıkmıyor.",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Yusufun gerçekten dertte olması anlatıcı olgusudur; bundan elinin yaralı olduğu çıkmaz. Zarftaki adresin farklı elden olduğu da soruda gözlenmemiş. Cevap temel ipucunu ve belirli geçmişi sonradan ekliyor.",
+      "counterexample": "Yusufun derdi idari veya parasal olabilir; aynı kışladan gelen zarf bunu yaralı el/hastane durumundan ayırmaz. Adresin başka el yazısında olduğu varsayılsa bile bir başkasına yazdırmak yazamayacak durumda olmayı gerektirmez.",
+      "questionEdit": "Zarfta gerçekten gözlenen ayırt edici işareti ver ve sonuç iddiasını onun gösterebildiği sınırda tut; mevcut kesin yaralanma çıkarımını kullanma.",
+      "answerEdit": "Yazı değişikliği, yazamama ve yaralanmayı eşitleyen zinciri kaldır."
+    },
+    "duplicateCandidates": [],
+    "notes": "Önceki denetimdeki Yusuf sağlıklıdır örneği başı dertte anlatıcı olgusuna karşı kullanılmamalı; burada sorun derdin türünün ve gözlemin belirlenmemesi olarak düzeltildi.",
+    "questionHash": "4be4022cefe3442fccb54421a90d28bd97ab35f228a1ae1117104c7fb351808b"
+  },
+  {
+    "id": "P-L03",
+    "merit": "orta",
+    "meritReason": "Aynı tek aracın iki yöndeki ziyaretleri neden asimetrik kıldığını sefer başlangıcıyla görmek kısa ve temiz bir keşif. Yine de iki hareketlik gündelik tarife fikriyle çözülüyor.",
+    "solutionMechanism": "Sabah köy→şehir, akşam şehir→köy düzeni köylüye günübirlik, şehirliye gecelik ziyaret sağlar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "duzelt",
+    "publicationReason": "Ana mekanizma uygun; şoförün köylü olduğuna ve başka türlü olamayacağına ilişkin gereksiz kesinlikler çıkarılmalı.",
+    "duplicateCandidates": [
+      "B-121"
+    ],
+    "notes": "B-121aynı minibüs mekanizmasının Necmili anlatımı; farklı isimler yeni bilmece değil.",
+    "questionHash": "18bd4eef179db8e10044d28dc567e2f403acb63179e755c30e27709c6015161c",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Yusuf sabah şehre inip akşam eve döner. Hasan köye ancak akşam ulaşır ve şehre dönüş minibüsü ertesi sabahtır. Aynı tek günlük gidiş dönüş iki yerleşim yeri için farklı konaklama sonucu doğurur.",
+      "counterexample": "Şoförün ikametini değiştirmek, aynı minibüs saatleri ve iki kardeşin seyahat sonuçlarını değiştirmez; şoförün köylü olması çözüm koşulu değildir.",
+      "questionEdit": "",
+      "answerEdit": "Gerekli olan minibüsün sabah köyden, akşam şehirden hareket etmesidir. Şoförün köylü olduğu anlatıdan çıkmaz; bu gereksiz kişisel ayrıntıyı ve başkatürlüolamaz ifadesini kaldır."
+    }
+  },
+  {
+    "id": "P-M08",
+    "merit": "uygun-degil",
+    "meritReason": "Parmakların yumuşak olduğu çözümde ekleniyor, nasır gelişimi evrensel yasa sayılıyor ve sesin tam olarak hangi videodan geldiği uyduruluyor. Bir plan ya da güvenilir çıkarım sunmuyor.",
+    "solutionMechanism": "Gitar çalışmasında parmak sertleşmesi şüphe yaratabilir; gözlenmemiş yumuşaklık telefon kaydını kanıtlamaz.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Aynı mevcut olgular canlı çalışma ve farklı el tutulmasıyla uyumlu. Kayıt fikri için P-D5-H12deki gerçek ses tekrar ipucu daha doğru fakat o da düşük keşifli.",
+    "duplicateCandidates": [
+      "P-D5-H12"
+    ],
+    "notes": "Anlatıcının çalışıyor ifadesini sonradan çalışmıyorduya çevirmek de sorunlu; dokunma sonucu soruda yok.",
+    "questionHash": "09e11b0072e4c8a47c636079c1680159f8e99b4e0ab6ae0a56287dab4938760b",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Altı ay her gün tellerle çalışan kişinin basan parmaklarında sertleşme beklenebilir; elini tutmak böyle bir gözlem fırsatı verir. Ancak metin nasırsızlık/yaralanma gibi hiçbir dokunma sonucunu söylemiyor. Kızın hangi eli tutulduğu, tel türü ve çalışma biçimi de yok. Nasır olmaması dahi telefon kaydını tek açıklama yapmaz.",
+      "counterexample": "Ayşe kızının pena tutan sağ elini tutmuş, tellere basan sol eline bakmamış olabilir; Nehir gerçekten çalışmıştır. Sorudaki aynı el tutma ve acemi sesleri olguları korunur.",
+      "questionEdit": "Nasır yokluğuna dayalı kesin suçlama yerine kayıt oynatıldığını ayıran gözlenebilir bir ipucu eklemek gerekir. Yalnız elini tuttu anlatımı yeterli değil.",
+      "answerEdit": "Parmak uçlarının yumuşak olduğu soruda yok; altıay çalışan herkesin aynı nasırı taşıması evrensel yasa değil. Sesin özellikle başlangıç dersi videosu olması da çıkmaz."
+    }
+  },
+  {
+    "id": "P-H01",
+    "merit": "guclu",
+    "meritReason": "Günün saati, sabit duvar ve arkasını dönmeden yakalama aynı fiziksel gölge düzeninde birleşiyor. Dedeye yeni duyu veya gizli anlaşma vermeden gözlem imkânı yaratması iyi bir mekanizma.",
+    "solutionMechanism": "Öğleden sonra çocukların arkasındaki güneş hareket gölgelerini dedenin baktığı duvara düşürür; sabah yön değişir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "duzelt",
+    "publicationReason": "Olası gölge açıklaması uygun; kaynak bunu zorunlu bahçe yönü gibi anlatmamalı ve diğer tüm ses/yansıma mekanizmalarının elendiğini iddia etmemeli.",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Doğu duvarı/batı ışığı verilenlere uyan somut mümkün yerleşimdir, soru bu yönleri gözlem olarak vermiyor. Gölge uzunluğu güneş açısına bağlıdır;2-3kat evrensel değil. Alternatif aydınlatma/yansıma açıklamaları topluca elenemez.",
+      "counterexample": "Uygun açıdaki bir yansıtıcı yüzey öğleden sonra hareket görüntüsünü gösterebilirken sabah göstermeyebilir; sabah-akşam farkı bütün yansıma mekanizmalarını mantıken dışlamaz.",
+      "questionEdit": "Nasıl olmuş olabilir biçiminde ipuçlarını bağlayan olası mekanizma sorusu olarak tut.",
+      "answerEdit": "Doğu duvarı düzenini bir olası yerleşim olarak sun;2-3kat mutlaklığını ve diğer bütün açıklamaları dışlayan son genellemeyi kaldır."
+    },
+    "duplicateCandidates": [
+      "B-117"
+    ],
+    "notes": "B-117aynı heykel/gölge sorusudur. Buradaki güçlü sınıf iki kaydın ayrı keşif sayıldığı anlamına gelmez.",
+    "questionHash": "ed04c9074528be3d0f91751f41bc10b36946d2f6db7b87794b14e77f6974ec53"
+  },
+  {
+    "id": "P-P07",
+    "merit": "orta",
+    "meritReason": "Bir kişinin bilmediğini ötekinin bildiği parçaya ekleyerek menüyü bulmak gerçek bir bilgi elemesi. Altı seçenekli küçük yapı ve tek benzersiz tavukla çözüm kısa kalıyor.",
+    "solutionMechanism": "Defnenin bilmemesi tavuğu eler; Necminin sonradan bilmesi yalnız ezogelin satırını tekleştirir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Kim hangi bileşeni duydu ve söz sırası açık; ezogelin+kuru fasulyeden başka uyumlu menü kalmıyor.",
+    "duplicateCandidates": [
+      "P-Z6-H01"
+    ],
+    "notes": "Anahtar sorusuyla bilgi-beyanından çıkarım ailesi ortak; nesne koşulları ve eleme yapısı birebir aynı değil.",
+    "questionHash": "a5013b0c1b79f196f90be3d94685fd6b47064d7de3745e8d05c3eb28fe613953",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-A03",
+    "merit": "orta",
+    "meritReason": "Araç ve çizgiler değişmeden yanlış parkın görünür olmasını zemini örten karla açıklamak hoş bir ortam değişimi. Ocak ve başka araçlara hizalama iki işe yarayan ipucu veriyor.",
+    "solutionMechanism": "Kar çizgileri gizler; araçlar birbirine göre yanlış hizalanır; kar kalkınca tek kalan eski parkın çizgi ihlali görünür.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Araca dokunma veya yeni çizgi gerekmeyen olağan fiziksel mekanizma bütün ana ayrıntıları bağlar; olası açıklama olarak uygundur.",
+    "duplicateCandidates": [],
+    "notes": "Karın erimesi veya temizlenmesi aynı işlevi görür; çözüm bunlardan birini zorunlu tek tarihçe diye dayatmamalı.",
+    "questionHash": "bc9f81e7197b65356fa74aead32dc2d24b11b4476d0ffd1d430cf1aea69fc7f6",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-Z6-H01",
+    "merit": "orta",
+    "meritReason": "Boranın yalnız gördüğü anahtarı değil, kesin bildiği iddiasını kanıt olarak kullanmak küçük bir ikinci düzey çıkarım getiriyor. Altı yerleşim içinde kısa fakat temiz bir keşif.",
+    "solutionMechanism": "YdeAda olsaydı Bora iki dünyada kalırdı; bilmeme dalı elenir, Y=Cem ve Adanın Xte olmamasından Z=Ada çıkar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Doğru bilgi beyanları ve yalnız anlatılanı bilme koşulu açık; gizli bakış/özel kanıt olmadan sonuç tekleşiyor.",
+    "duplicateCandidates": [
+      "P-P07"
+    ],
+    "notes": "Önceki dar seçkide derin bulunmaması bu tam değerlendirmede otomatik eleme sayılmadı; orta güçte uygun.",
+    "questionHash": "fa28ec7fad26dc0d63a2702a30d0c1127e81742928048434d7dca04dcb8d8397",
+    "logicCorrection": null
+  },
+  {
+    "id": "P-Z6-Y02",
+    "merit": "orta",
+    "meritReason": "İki kişinin bütünü bilmeden bildikleri boş kutuyu elemesi anlaşılır bir ortak plan. İki hamleli yapı çok karmaşık değil; düzgün yazılınca orta güçte bir koordinasyon keşfi.",
+    "solutionMechanism": "Derya kırmızı doluysa beyazı, değilse kırmızıyı eler; Emre mavi doluysa diğerini, değilse maviyi eler.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "duzelt",
+    "publicationReason": "Plan3konumda da kazanır fakat hareket sonucu diğerinin gözlemini öğrenmeyeceği şartını sağlamaz; izinli hamleden bilgi çıkarma serbest diye netleştirilmeli.",
+    "duplicateCandidates": [],
+    "notes": "Başarı garantisi, tam yerleşimi başlangıçta bilmek ve sonradan gözlem bilgisi edinmemek farklı koşullardır; sonuncu mevcut metinde sorunlu.",
+    "questionHash": "902f1ef35cdc4706875e6cd38a168bbdafc6df55580d129f5822c2cc7436a6e2",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Derya ilk hamlede madalyayı asla atmaz. Emre mavinin dolu olup olmadığını zaten bilmektedir; doluysa onu tutar, boşsa kalan öteki kutuyu tutar. Böylece üç konumda da madalya kalır. Ancak bu plan Deryanın seçimi üzerinden Emreye kırmızı gözlemi hakkında dolaylı bilgi verir; son cümledeki birbirlerinin gördüğünü öğrenmeden şartı tam anlamıyla bilgi edinmeme yasağıysa aynı plan bu ek şartı sağlamaz.",
+      "counterexample": "Emre maviyi boş görmüş ve Derya beyazı çıkarmışsa, plandan kırmızının dolu olduğunu ve Deryanın bunu gördüğünü kesin öğrenir. Dolayısıyla soru sonundaki bilgi edinmeme şartının lafzı sağlanmaz.",
+      "questionEdit": "Birbirlerinin gördüğünü öğrenmeden yerine gözlemlerini ayrıca söylemeden veya işaret göndermeden de; izinli eleme hamlelerinden sonuç çıkarmak serbesttir diye netleştir.",
+      "answerEdit": "Üç durumlu eleme planı doğru ve kazanmayı garanti eder. Ancak Emre eleme renginden Deryanın kırmızıda ne gördüğünü çıkarabilir; bunu gerçek bilgi edinmeme diye sunma."
+    }
+  },
+  {
+    "id": "B-002",
+    "merit": "zayif",
+    "meritReason": "İş sözcüğünün istihdam/ziyaret amacı anlamlarıyla kurulan çok kısa bir kelime şakası. İş arayan gencin sözü çözümü zaten açıkça işaret ediyor; kurulacak yeni plan yok.",
+    "solutionMechanism": "İŞKURun işsizlere hizmeti ile işi olmayan giremez tabelasının iki anlamını çarpıştırma.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Tek kurum/asamaz kesinliği hatalı ve cevapta herkes işsiz genellemesi var; düzeltilse bile kullanıcının aradığı keşif gücü düşük.",
+    "duplicateCandidates": [],
+    "notes": "Gülmece olarak işleyebilir; güvenilir mekanizma/kurallı bilmece önerisi olarak zayıf.",
+    "questionHash": "f80f88d50a7ad691fe524f6292a5442fef44ce7f0a4ce12b42caa19e69fa5922",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "İş arayanın işi yoktur; işsizlere hizmet veren kurumun girişinde sözcüğün istihdam anlamıyla çelişir. Diyalogdaki iş arayan kişi bunu destekler.",
+      "counterexample": "İşi olan bir işveren veya iş değiştirmek isteyen çalışan da İŞKURa gidebilir.",
+      "questionEdit": "Tek kurum/asamaz yerine tabelanın hangi kurumda iş sözcüğünün iki anlamıyla komik bir çelişki yaratacağını sor.",
+      "answerEdit": "İŞKUR işsizlere de hizmet verir; oraya gelen herkes işsiz değildir. Tabela hukuken/fiziken yasak değil, kelime oyunudur."
+    }
+  },
+  {
+    "id": "B-004",
+    "merit": "zayif",
+    "meritReason": "Bütün nakit giriş çıkışlarını toplamak rutin aritmetik; yanlış ara yorumu düzeltmek dışında yapısal bir buluş yok. Aynı1liralık kârın üç kez tekrarı zaten konuşmada söyleniyor.",
+    "solutionMechanism": "−5+6−7+8−9+10=3nakit artışı.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Doğru ve çözülebilir fakat basit kasa hesabı seviyesinde; sırf mantık hatası yok diye temiz öneri listesine alınmamalı.",
+    "duplicateCandidates": [],
+    "notes": "İnsanların çoğu1der iddiası bu denetimde ölçülmüş bir sonuç değil.",
+    "questionHash": "c03acd62af4d6611398fa0d233e3e9e50ee168059ea2b8a6a917d42ed32f9fd6",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-006",
+    "merit": "zayif",
+    "meritReason": "Örneklerden harf sayısını ikiyle çarpmak basit bir kod örüntüsü.17harf ipucu son aritmetiği de hazır veriyor; yaş bağlamı yeni mekanizma eklemiyor.",
+    "solutionMechanism": "Boşluksuz ad-soyad harf toplamını2ile çarpma:17→34.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "En basit örüntüye uyan cevap var ama gerçek yaşı zorunlu çıkarmıyor; kullanıcı için keşif payı küçük kelime-sayı alıştırması.",
+    "duplicateCandidates": [],
+    "notes": "Örüntü aileleri sonsuz olabileceği genel itirazıyla haksız yere yanlış sayılmadı; editöryel zayıflık ayrı.",
+    "questionHash": "667f788bfbe46ec05f5c8a7c3ad378542c26128479267051e57ff474415851ff",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-009",
+    "merit": "zayif",
+    "meritReason": "Öz gönderimli cümleyle yetkiliyi kurala takma, kullanıcıya geri önerilmemesi gereken kral ailesine çok yakın. Uzun diyalog yalancı paradoksunu önceden açıkça anlattığından keşif etkisi azalıyor.",
+    "solutionMechanism": "Beni çay ocağına göndereceksiniz cümlesi tek hedefli iki yaptırım dalını çelişkiye sokar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Kuralın tutarsızlığı ile hiçbir yere göndermeme sonucu ayrılmamış; düzelse de bu anlatımda kullanıcıya uygun güç/yenilik sunmuyor.",
+    "duplicateCandidates": [
+      "P-D4-01"
+    ],
+    "notes": "Kralın mantıken geçerli olmasını bu akraba sürümü önermenin gerekçesi yapmadım.",
+    "questionHash": "a4d658ae60d5cb4be2df36641ec01c566f82fd26942c112edf144aaf666e659f",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Çay ocağına gönderirse cümle doğru olur ve arşiv gerekir; arşive gönderirse cümle yanlış olur ve çay ocağı gerekir. İki yerin tek ve birbirini dışlayan kararlar olması altında tutarlı gönderme yoktur.",
+      "counterexample": "İki yere sırayla gönderme yasaklanmazsa cümle doğruyken arşive de göndererek doğru dalını sağlayabilir.",
+      "questionEdit": "Yalnız tek bir yere gönderebileceğini ve tutarlı karar verememesi durumunda Defnenin masasına döneceğini açıkla.",
+      "answerEdit": "Cümle iki gönderme seçeneğini de kuralla çelişkiye sokar; hiç göndermemek de cümleyi yanlış yapar. Sonuç bütün vaatlerin birlikte uygulanamamasıdır."
+    }
+  },
+  {
+    "id": "B-013",
+    "merit": "guclu",
+    "meritReason": "Hileyi ifşa edememe engelini kalan taşı kanıt haline getirerek tersine çeviren uygulanabilir bir hamle var. Sadece cevabı bilmek değil görünür delilin hangi nesnede kalacağını seçmek gerekiyor.",
+    "solutionMechanism": "Çekilen taşı gösterilmeden kaybet; ilan edilen beyaz/siyah dağılımında kalan siyah üzerinden çekileni beyaz saydır.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Saksıdaki çakıllar taşı ayırt edilemez yapma aracını önceden veriyor; hileli yöneticinin ilanını korumaya yönelik somut sosyal plan açıklanıyor.",
+    "duplicateCandidates": [],
+    "notes": "Fiilen beyaz taş çekildiği kanıtlanmaz; yöneticinin kendi ilanıyla uyumlu davranması hedeflenir. Karşıt hileyi kullanma planı olarak okunmalı.",
+    "questionHash": "50785849bf5289ac1edeb11ee37e885de8a3b5d676a87d7a7934c6dd7b0cecb9",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-020",
+    "merit": "orta",
+    "meritReason": "Necmi ve Keremin sözlerinin tamamlayıcı olduğunu fark edip üçüncü sözü yanlışlama kısa bir mantık zinciri. Rastgele şüpheli davranışı değil söz ilişkisini kullanması olumlu, yapı küçük.",
+    "solutionMechanism": "İlk iki sözden tam biri doğru olduğundan Defnenin Necmi yemedi sözü yanlış; Necmi yemiştir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Tek yiyen ve yalnız1doğru koşulu kesin faili belirler; karakter niyeti veya arşive kaçma davranışı kanıt sayılmıyor.",
+    "duplicateCandidates": [
+      "P-U10"
+    ],
+    "notes": "Rıfatın genel yalancı sözü içeren vazo sürümünden daha temiz tamamlayıcı önerme kurgusu.",
+    "questionHash": "b59b69d4c5ac62f2db5a67d6f1489723607a2dba4a1934df440fe207ef3e06ba",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-021",
+    "merit": "zayif",
+    "meritReason": "Cuma ile Salının takvim yerine sözlükte sıralanması tek sözcük düzlemi değişikliği. Arşivde isim sırası ipucu çözümü neredeyse veriyor; fiziksel veya kurallı plan yok.",
+    "solutionMechanism": "Alfabetik sıralamadaC,Sten önce gelir.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Kelime oyunu olarak geçerli fakat beklenen keşif derinliği düşük; herhafta ifadesi de yalnız süs işlevinde.",
+    "duplicateCandidates": [],
+    "notes": "Sözlük baskısında yüzlerce sayfa mesafesi gerekli veya evrensel değil; yalnız harf sırası çözümü taşır.",
+    "questionHash": "26a749e2dfe654ce38ce577d634db9378f4bf42a0db7b747d95b3f69571bc6e8",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-023",
+    "merit": "zayif",
+    "meritReason": "Dört sönen mumun kalacağı ters sayım fikri tek adımda bitiyor ve kalan altı mumun tümüyle tükenmesini varsayıyor. Zaman bilgisi tek başına bu fiziksel sonucu garanti etmiyor.",
+    "solutionMechanism": "Yanan6mum tamamen tüketilirse sönen4mum korunur.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Eksik yanma süresi ve diplerin sayılması koşulları var; bunları eklemek de basit ters sayımı güçlü bir keşfe dönüştürmüyor.",
+    "duplicateCandidates": [],
+    "notes": "Koşullu4cevabı mümkün; mevcut metinden zorunlu sayı değildir.",
+    "questionHash": "2a90a145f935395851f4f66c9daad92b69046589f084d72d479bb8e957ccdff4",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Sönen dördün mumu korunur, yanmaya devam eden altı mum zamanla tükenir. Bu koşulla sabah dört mum kalır.",
+      "counterexample": "On uzun ömürlü mumdan4ü sönse, diğer6sı sabah hâlâ yanıyor olabilir; pastada10mum kalır.",
+      "questionEdit": "Altı yanan mumun sabaha tamamen tükenip sayılamaz hâle geldiğini, sönenlerin kaldığını ekle; yahut nasıl4mum kalmış olabilir diye sor.",
+      "answerEdit": "Dört cevabı yanan altı mumun tamamen tüketilmesi koşuluyla geçerlidir."
+    }
+  },
+  {
+    "id": "B-024",
+    "merit": "zayif",
+    "meritReason": "Hafta adlarını söylemek yerine dün-bugün-yarın demek tek dilsel kaçış. Takvim yaprağı ipucu cevabı daha da yaklaştırıyor; yeni fiziksel ya da kurallı plan oluşmuyor.",
+    "solutionMechanism": "Gün adları yerine ardışık göreli gün ifadeleri kullanma.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "İsim söyleme yasağıyla tutarlı, fakat kullanıcının istediği keşif/plan derinliği düşük.",
+    "duplicateCandidates": [],
+    "notes": "Günlerin kendisi değil üç özel adın söylenmesi yasaklandığı için cevap mantıken geçerli.",
+    "questionHash": "81e40262b66d27b9bb3193c482e3b87a11205f02dad707e963ce25077e709806",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-027",
+    "merit": "orta",
+    "meritReason": "İki gün ve iki takvim yılı sınırını birlikte yerleştirmek, yaş farkı ilk izlenimini bozan küçük bir zaman çizelgesi keşfi. Sıradan tarih hesabından biraz daha yapı gerektiriyor.",
+    "solutionMechanism": "Bugün1Ocak, doğum31Aralık:30Aralık25; dün26; bu yılsonu27; gelecek yılsonu28.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Seneye açıkça gelecek takvim yılı, yalan yok; çözüm yalnız verilen zaman ifadelerini uyumlu yerleştiriyor.",
+    "duplicateCandidates": [],
+    "notes": "Temiz metinde eski yıl tarihi gibi cevabı açık eden replik çıkarılabilir; yeni koşul gerekmez.",
+    "questionHash": "a2f8ea4b2adca23b8695a8b44d2415b412131659edfb1049797ededac92acbc2",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-033",
+    "merit": "guclu",
+    "meritReason": "İlk hamleyi merkezde yapıp rakibin bütün hamlelerine hazır cevap üreten simetri stratejisi güçlü bir fiziksel oyun planı. Rakibin tek tek yer seçimini tahmin etmeyi gerektirmiyor.",
+    "solutionMechanism": "Merkezi altlık ve sonraki180derece karşılıklarıyla doluluğu merkezi simetrik tutma.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Aynı boy yerine özdeş daire altlık ve merkeze en az1inin sığması açık olmalı; bu modelde garanti kanıtı doğru.",
+    "duplicateCandidates": [],
+    "notes": "Güçlü fikir, eksik şekil/sığma koşulunu yok sayma gerekçesi değil. Metin revizyonu onaylanmadan kesin herseferinde iddiasıyla yayımlanmamalı.",
+    "questionHash": "fd023bfb26c6f2400855bc3280148fd1d81e97a3c011fd7009a25c9edfa9093c",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Merkezdeki altlık kendi simetri eşidir. Sonraki doluluk merkezi simetrik kaldığından rakibin yasal yerinin karşılığı da boştur ve masanın içindedir. Son hamle ilk oyuncuda olur.",
+      "counterexample": "Altlık masadan büyükse ilk oyuncu ilk hamlede yer bulamaz. Merkez simetrili olmayan genel şekiller için belirtilen kısa ispat yeterli değildir.",
+      "questionEdit": "Altlıkların özdeş daireler olduğunu ve masanın merkezine bir altlığın sığdığını belirt.",
+      "answerEdit": "Merkez hamlesi ve180derece eşleme, özdeş daire altlıklar için kazandırır; aynı boy bilgisi tek başına şekli tanımlamaz."
+    }
+  },
+  {
+    "id": "B-039",
+    "merit": "guclu",
+    "meritReason": "62alanı31halıya bölme tuzağını dama renkleri değişmeziyle aşmak kısa fakat gerçek bir yapısal buluş. Alanın yeterli olmasının döşemeye yetmediği gözle görünür kanıtlanıyor.",
+    "solutionMechanism": "Karşı köşeler aynı renktir;2çıkarılınca30/32kalır, her domino1+1örter.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "8×8, karşılıklı köşeler ve yan yana2karo halısı kanıtı tam belirliyor; ek geçmiş veya gizli kural yok.",
+    "duplicateCandidates": [
+      "P-D5-Y15"
+    ],
+    "notes": "Dama boyama ipucu temiz soruda çıkarılabilir; yüzeylerin gerçekten boyalı olması gerekmez, analiz için zihnen boyanır.",
+    "questionHash": "0f1186d02944514865b00028cb8d8b48eabaf49a5e75aa7711310c9e5389f974",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-041",
+    "merit": "guclu",
+    "meritReason": "Tek ölçümde çuval kimliğini ağırlık eksikliğine kodlamak, birer örnek alma alışkanlığını tersine çeviren net bir plan. Örnek sayısını bilgi taşıyıcısı yapmak keşifli.",
+    "solutionMechanism": "içuvalındaniküp al; normal550gramdan jgram eksikse sahteçuvaljdir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Küp sayısı serbest, ağırlıklar ve tek dijital ölçüm açık;10farklı sahte durum10farklı ağırlıkla ayırt edilir.",
+    "duplicateCandidates": [],
+    "notes": "Terazi doğal olarak550gramı taşıyıp gram farkı gösterebilmeli. Sayı-oda repliği temiz metinden çıkarılmalı.",
+    "questionHash": "e01ac610af6def62857ea643033460bf95a19caf20443873111b2e2177c005cf",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-042",
+    "merit": "guclu",
+    "meritReason": "Yanlılığın yönünü öğrenmeden ters sıradaki iki olayı eşleştirip adil seçim üretmek güçlü bir olasılık planı. Paranın kötü özelliği uygun koşullandırmayla etkisizleştiriliyor.",
+    "solutionMechanism": "YTveTYolaylarını eşleştir;YY/TTyi atıp yenile; sabit bağımsız atışlarda iki kararın olasılığı p(1−p)eşittir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Bağımsız atış, sabit0<p<1yanlılığı metinde açık olmalı; aksi hâlde tam adil ve sonunda sonuç verme iddiası garanti değil.",
+    "duplicateCandidates": [],
+    "notes": "Fikir güçlü olsa da sonlu belirli atış sayısında bitiş garantisi yok. Yeni varsayımlar sessizce eklenmemeli.",
+    "questionHash": "70c460ddf167df31a238a0391e52c6074fde4f614d25533b109d64c7f845880f",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Sabit yazı olasılığı p ve bağımsız atışlarda YT ile TY olasılıkları p(1-p) olarak eşittir. Karar verilen çiftin koşullu olasılığı yarı yarıyadır.",
+      "counterexample": "Atışlar bağımlıysa YT ve TY olasılıkları eşit olmak zorunda değildir; iki yüzü de aynı olan para ise yöntem hiç sonuç vermez.",
+      "questionEdit": "Atışların bağımsız olduğunu, yazı olasılığının bütün atışlarda aynı0<p<1değeri olduğunu ekle.",
+      "answerEdit": "YT ve TY olasılıkları sabit ve bağımsız atışlarda p(1-p)eşittir; aynı yüz çiftlerini at. Sonlu sürede kesin bitiş sınırı yoktur."
+    }
+  },
+  {
+    "id": "B-049",
+    "merit": "orta",
+    "meritReason": "Farklı pozitif sayıların en küçük toplamını görmek, dağıtımı tek tek aramak yerine alt sınır kurduruyor. Matematik kısa; yine de düz100/14hesabından farklı bir düşünme adımı var.",
+    "solutionMechanism": "14farklı pozitif tam sayının en az toplamı1+…+14=105tir;100yetmez.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "duzelt",
+    "publicationReason": "Sonuç doğru; cevap gerçek içişleri mutlaka1..14diye ilan etmek yerine en az105alt sınırını açıkça söylemeli.",
+    "duplicateCandidates": [],
+    "notes": "Başka çay dağılımları olabilir fakat hepsinin toplamı en az105tir; sorudaki100imkânsızlığını bu kanıtlar.",
+    "questionHash": "f76d92f054a42d30dfd1eb5cd637c3d2a246772bb39c072010e1f8e79914ce0c",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "14 farklı pozitif tam sayının en küçük toplamı1+2+…+14=14×15/2=105tir;100 olamaz.",
+      "counterexample": "1..13 ve20de farklı pozitif sayılardır; son kişinin mutlaka14içtiği çıkmaz. Bu örnek100ü yine mümkün kılmaz.",
+      "questionEdit": "",
+      "answerEdit": "Farklı pozitif bardak sayılarının en küçük olası toplamı1+…+14=105tir. Gerçek sayılar mutlaka1..14değildir."
+    }
+  },
+  {
+    "id": "B-050",
+    "merit": "orta",
+    "meritReason": "Yüzlerce satır saymadan tek derecelilerin sayısının çiftliğini görmek düzgün bir değişmez keşfi. Kanıt çok kısa olduğu için büyük plan sorularıyla aynı güçte değil.",
+    "solutionMechanism": "Her el sıkışma derece toplamına2ekler; tek sayıdaki tek dereceler çift toplam veremez.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Karşılıklı ilişki ve tek sayıda5kişi iddiası yeterli; hiç bilinmeyen toplam kişi sayısına ihtiyaç yok.",
+    "duplicateCandidates": [
+      "P-D4-08"
+    ],
+    "notes": "Tokalaşma eşleri bilmecesiyle konu ortak; burada sonuç yalnız derece toplamı paritesinden gelir.",
+    "questionHash": "d383e16254f147d064c3a9dc4852691b8bbad90224a3863b62d7a3639992e0d5",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-053",
+    "merit": "zayif",
+    "meritReason": "İki saatin ortalamasını alıp60/20hesaplamak kısa bir aritmetik bağlantı. Üç geçişi zorlamak için bekleme olmaması eksik; uyku da çözümde özel olay olarak ekleniyor.",
+    "solutionMechanism": "Simetrik saat sapmaları gerçek zamanı08.20yapar; geçiş sayısı ancak bütün60dakika seyirde geçtiyse3olur.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Mevcut veriler1geçiş+40dakika beklemeyi dışlamıyor; ek koşulla kurtarılsa bile keşif gücü sınırlı ve anlatı gereksiz uzuyor.",
+    "duplicateCandidates": [],
+    "notes": "Kapakta3denmiş olması süre verilerinden bu sayının ispatı yerine geçmez.",
+    "questionHash": "8d856afae9c29d670eff491114788d3310a21660fbcc0f0bb02c617121cffd04",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Saatlerin ortalaması08.20dir; gerçek geçen süre60 dakikadır.60/20=3 ancak bütün sürenin geçişte harcanması halinde geçerli. Başlangıç ve bitiş karşı kıyılar olduğundan geçiş sayısı tektir; beklemeyle1 de mümkündür.",
+      "counterexample": "07.20debinip40dakika iskelede bekledikten sonra20dakikadaKadıköye ulaşmış olabilir. İki saat yine08.21ve08.19gösterir, yalnız1geçiş vardır.",
+      "questionEdit": "Yolculuk boyunca bütün sürenin20dakikalık geçişlerden oluştuğunu ve iskelede bekleme olmadığını belirt. Uyuduğu sonuç için gerekli değil.",
+      "answerEdit": "Saatlerden60dakika geçtiği bulunur; aralıksız üç20dakikalık geçiş varsayımıyla3çıkar. Uyuyakalma metinden çıkmaz."
+    }
+  },
+  {
+    "id": "B-055",
+    "merit": "orta",
+    "meritReason": "İki düğme hamlesinin pariteyi koruduğunu görmek, lamba düzenlerini denemeden imkânsızlığı gösteriyor. Küçük ama açık kurallı bir değişmez oyunu.",
+    "solutionMechanism": "Yanan sayısı her hamlede−2,0,+2değişir;0dan5tek hedefine ulaşılamaz.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Ana kanıt geçerli; son replikte3lambanın3vapurda yanacağı iddiası aynı pariteye aykırı olduğu için çıkarılmalı.",
+    "duplicateCandidates": [
+      "B-050"
+    ],
+    "notes": "Tek/çift değişmezi ailesi benzer; fiziksel düğme oyunu ayrı uygulama. Cevabı kapakta veren bölüm ifadesi temiz sorudan çıkarılabilir.",
+    "questionHash": "468553e76e20eaa209228c7223182eedf5ef03e921c401110fa0c941d09867aa",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Bir hamle yananların sayısını+2,0 veya-2 değiştirir. Başlangıç0 çift olduğundan hep çift kalır;5e ulaşamaz.",
+      "counterexample": "0dan başlayıp her hamlede iki düğme çevrilirse3lambanın tümünün yanması da pariteyle imkânsızdır.",
+      "questionEdit": "",
+      "answerEdit": "Ana parite kanıtını koru; son replikteki3lamba3vapurda yanardı cümlesini çıkar. Üç lamba da tek sayıdır ve aynı kuralla hepsi yanamaz."
+    }
+  },
+  {
+    "id": "B-056",
+    "merit": "guclu",
+    "meritReason": "Eşit sefer sıklığının ilk otobüse binme şanslarını eşitlemediğini, aradaki faz farkının bekleme pencerelerini belirlediğini keşfetmek güçlü bir olasılık sezgisi düzeltmesi.",
+    "solutionMechanism": "Kadıköy00/10da, Üsküdar01/11de geçerse dönemin9dakikasında sıradakiKadıköy,1dakikasındaÜsküdardır.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Bir dakika faz farkı bütün önemli seyahat olgularına uyan olağan mekanizma;10pazar gözlemini kesin olasılık ölçümü diye sunmadan anlatılabilir.",
+    "duplicateCandidates": [],
+    "notes": "Temiz yanıtta 9/10ancak düzgün rastgele geliş modeli altında olasılıktır; sonlu örneklemden faz farkı kesin bulunmuş sayılmaz.",
+    "questionHash": "9203bcaa6953191f540040959fe0be0b10b92c8e8fbb26431998f7e36eb2015f",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-057",
+    "merit": "orta",
+    "meritReason": "Bir kişinin iki grup ortalamasını aynı yönde değiştirmesi, ortalamaya göre iki farklı konumunu birlikte düşününce çözülüyor. Güzel ama iki basit eşitsizlikle biten bir yeniden çerçeveleme.",
+    "solutionMechanism": "Kaynak ortalamasından genç kişiyi çıkar, hedef ortalamasından yaşlı olarak ekle; iki ortalama da artar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Birim aktarımıyla şirket kadrosu değişmemesi tutarlı; kaynak ve hedef ortalamaları arasındaki yaş koşulu yeterli.",
+    "duplicateCandidates": [],
+    "notes": "Dedeler/torunlar repliği çözümü açıyor; sade sorudan çıkarılmalı. Sayısal tanık verilebilir ama yeni soru koşulu değil.",
+    "questionHash": "65b79bcee9685b5ebb75c758cc98f4f502d4bd0e8cc03b5c5c18dcb12f3013c3",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-068",
+    "merit": "orta",
+    "meritReason": "Gizli iki özelliği tam olarak öğrenmeden ikinci kesin içeceği bulmak küçük bir bilgi ayrımı. Dört durum ve özel-veya kuralı iki adayda ortak sonucu çıkartıyor.",
+    "solutionMechanism": "Demlişekerli içiliyorsa gizliçift demlişekersiz veya açıkşekerlidir; açıkşekersiz ikisinde de tam1eşleşir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Dört bardak ve yalnız1özellik şartı açık; seçenekler tamamen taranıp tek garanti bardak bulunuyor.",
+    "duplicateCandidates": [],
+    "notes": "İki ihtimali deneyin repliği temiz metinde gereksiz; koşullar korunarak soru tek başına çözülebilir.",
+    "questionHash": "f21b241a3cd0111f14f7b527337c5ff745f82e9b7dc191026c3b953e05db9eef",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-069",
+    "merit": "guclu",
+    "meritReason": "En büyük minimum ile en küçük maksimumu sayıları bilmeden tek kesişim koltuğundan sıralamak güçlü bir yapısal fikir. Bütün matrisi bilme ihtiyacını ortadan kaldırıyor.",
+    "solutionMechanism": "Defnenin satırı ile Necminin sütunu kesişimix için Defne≤x≤Necmi; farklı sayılar ve kişiler sonucu katı yapar.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Sonuç doğru ama cevap kesişim kişisini mutlaka ikisinin arasında katı sayıyor; kesişim Defne/Necminin kendisi olabileceğinden zayıf eşitsizlikle kanıt düzeltilmeli.",
+    "duplicateCandidates": [],
+    "notes": "Tek koltuk repliği çözümün ana fikrini söylüyor; sade metinde çıkarılmalı. Yeni soru koşulu gerekmeyen kanıt onarımı.",
+    "questionHash": "12dca71e389d4d87673c3a9723bc11aa0e5e472f935f489cbf54eca129935cd7",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Defnenin satırı ile Necminin sütununun kesişimindeki sayı x olsun. Defne satır minimumu olduğundan Defne≤x; Necmi sütun maksimumu olduğundan x≤Necmi. Farklı kişiler ve herkesin sayısı farklı olduğundan Defne<Necmi.",
+      "counterexample": "Defne ve Necmi aynı sıradaysa kesişimdeNecmi oturabilir; o kişi Necmiden az yürüdü sözü yanlış olur, ana sonuç yine doğrudur.",
+      "questionEdit": "",
+      "answerEdit": "Kesişimdeki kişi için Defne≤x≤Necmi yaz; kesişim Defne veya Necminin kendi koltuğu olabilir. İki kişinin farklı ve sayılarının farklı olmasından sonuç Defne<Necmidir."
+    }
+  },
+  {
+    "id": "B-070",
+    "merit": "guclu",
+    "meritReason": "15toplamı oyunuyla XOXun aynı kazanma üçlülerine sahip olduğunu görmek gerçek bir oyun eşlemesi keşfi. Sayı seçimi ile tahta hücresi seçimini aynı yapıya dönüştürüyor.",
+    "solutionMechanism": "1..9u3×3sihirli kareye yerleştir;15eden8üçlü tam3satır,3sütun,2köşegendir.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Kurallar karşılaştırılabilir; cevapta somut sihirli kare ve sekiz üçlüyle eşdeğerlik açıklanmalı. Yüz beraberlik tek başına kanıt değil.",
+    "duplicateCandidates": [],
+    "notes": "Temiz yanıtta2-7-6/9-5-1/4-3-8örneği eklemek yeni soru ipucu değil, mevcut mekanizmanın açıklamasıdır.",
+    "questionHash": "35efc9a4c34c75d78444b4a3f19d3a2013862abec53b54629827830debe1b68c",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-075",
+    "merit": "orta",
+    "meritReason": "Geri ve ileri koşma ihtimallerini aynı tren giriş anında buluşturmak, köprü uzunluğunu bilmeden hız oranını çıkartıyor. İki durumlu düzgün hareket problemi; derin plan yerine kısa geometrik oran buluşu.",
+    "solutionMechanism": "Tren girişe gelene dek koşucu3/8Lkoşar, ileride6/8Ldedir; kalan2/8Lsüresinde trenLgeçer, hız4kat olur.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Trenin henüz girmediği ve sabit hızı soru-aşaması diyalogda var; sade soruda bu gerekli koşul korunmalı.",
+    "duplicateCandidates": [],
+    "notes": "Başlangıçtaki tren uzaklığı ayrıca bilinmek zorunda değil. Açıklanan fikir repliği çözümden önce verilmemeli.",
+    "questionHash": "1be2843748916ce952e68a99e6a4674f052029353db78f3a1cdcd922d1eccec2",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-080",
+    "merit": "uygun-degil",
+    "meritReason": "Ölçüler ideal noktalar için0yatay uzaklığı zorluyor; fiziksel olarak ayrı iki direğin yan yana olduğu hikâyeyle uyuşmuyor. Şaşırtıcı cevap, gerçekçi engeli çözmek yerine kurgu tutarsızlığına dayanıyor.",
+    "solutionMechanism": "İki7,5metrelik düşey iniş toplam15i tüketir; pozitif yatay açıklık ek ip gerektirir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "onerilmez",
+    "publicationReason": "İdeal geometriye çevirmek sorunun fiziksel hikâyesini değiştirecek; kullanıcıya temiz ve güçlü soru diye önermek yerine mevcut sürümü dışarıda tutmak daha doğru.",
+    "duplicateCandidates": [],
+    "notes": "Sıfır matematik hesabı doğru olabilir; iki ayrı kalın direğin uygulanabilir yerleşimi bulunduğu anlamına gelmez.",
+    "questionHash": "4ac32ed3424572dff9fa0f5a7efee80bb33f4ab6aa9b414c1096b1d5f720366a",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Her tepeden en alçak noktaya düşey fark7,5 metredir. İki ip parçasının toplamı en az7,5+7,5=15tir; verilen15 ancak iki parçanın da tamamen düşey olmasıyla mümkündür. Dolayısıyla tepeler aynı düşey doğru üzerindedir.",
+      "counterexample": "Yatay uzaklık pozitifse iki iniş parçasının toplamı düşey farklar toplamı15metreden kesin büyüktür;15metrelik ip yetmez.",
+      "questionEdit": "İki ayrı gerçek direk anlatısı yerine ideal iki bağlantı noktasının yatay uzaklığını sor; ya da ölçülerin fiziksel tutarlılığını sorgula.",
+      "answerEdit": "İdeal modelde tepeler aynı düşey doğruda olmak zorundadır: mesafe0. Yan yana gerçek iki kalın direk0mesafeyle aynı konumda olamaz; verilen ölçülerin ayrı direklerle bağdaşmadığını belirt."
+    }
+  },
+  {
+    "id": "B-081",
+    "merit": "guclu",
+    "meritReason": "Oranın sıçrayabilmesine rağmen özel3/4eşiğini atlayamamasını tam sayı farkıyla kanıtlamak şaşırtıcı ve genel bir düşünce. Süreklilik sanısı yerine doğru ayrık değişmez kuruluyor.",
+    "solutionMechanism": "W−3Lnegatiften pozitife geçer; galibiyet yalnız+1, yenilgi−3yapar, bu yüzden0zorunlu görülür.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Bütün geçmişin tutulması, her maç sonrası oran ve beraberlik yokluğu yeterli; yalnız gerçek yüzde ile yuvarlama ayrımı açıklamada korunmalı.",
+    "duplicateCandidates": [],
+    "notes": "Çoğu oran için benzer geçişte tam eşik şart değildir; burada75yüzdesinin payı/paydasından doğan özel adım yapısı kullanılıyor.",
+    "questionHash": "123b957f3e0a70830db71dc837e364388dd714c027c79d4fdc99be5479841309",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-083",
+    "merit": "orta",
+    "meritReason": "Hamle toplamları tek başına yetersiz görünürken hiç aynı hamle atılmaması,4makasın karşılarını zorlayarak bütün kazanma sayılarını belirliyor. Kısa fakat gerçek bir kısıt tamamlama bulmacası.",
+    "solutionMechanism": "Defnenin4makası Necminin3taş+1kâğıdına zorunlu gelir; kalan6makas2taş+4kâğıtla eşleşir;7-3çıkar.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Hamle adetleri ve beraberliksiz10el, sonuç dağılımını tekleştiriyor; el sırası uydurulmadan çözülür.",
+    "duplicateCandidates": [],
+    "notes": "Cevapta sadece yedi/üç demek yerine zorunlu eşleşmenin nedeni gösterilmeli; temiz metinde ek temel ipucu gerekmiyor.",
+    "questionHash": "f8b35258c80c0d86c56302ece1f959f2e66de977bb632f4592fd3d5580d211ba",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-086",
+    "merit": "orta",
+    "meritReason": "Yolcuların boş seferler hakkında tanıklık üretemeyeceğini fark etmek, iki ortalama ifadesini uyumlu hale getiriyor. Tek örneklem kör noktasına dayalı kısa ama temiz bir keşif.",
+    "solutionMechanism": "Toplam4×7=28yolcu; her dolu sefer14ise2dolu+2boş sefer vardır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Duraksızlık, bir kez binme ve herkesin doğruluğu açık;14,14,0,0sırası dışında başka dağılım kalmıyor.",
+    "duplicateCandidates": [],
+    "notes": "Seferlerin hangi sırada boş olduğu çıkmaz; cevap dağılımı veriyor, günün kronolojisini değil.",
+    "questionHash": "37105935d2ab773b20b1bfcacc959dcb1b930ae4423038eaa3d866e96b380700",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-088",
+    "merit": "guclu",
+    "meritReason": "Kendi hesabını ödeyeni bilmeden birebir öz-eşleşmesiz ödeme kurmak, dört numarayla gizli bir döngü inşa etmeyi gerektiriyor. Hem eksiksiz eşleme hem kişisel gizlilik aynı planda sağlanıyor.",
+    "solutionMechanism": "Gizlice farklı1..4numara çek; adını sonraki numaralı kılıfa koy; kendi numaralı kılıftaki adı okuyup onun hesabını gizlice öde.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Kılıf, peçete ve gizli çekme verilen araçlar; yerleştirme/okumayı da gizli yaparak sayı eşleşmeleri ifşa edilmeden plan uygulanabilir.",
+    "duplicateCandidates": [],
+    "notes": "Temiz cevap kendi kılıfının çekilen numaralı kılıf olduğunu ve numaraların tekrarsız çekildiğini işlem adımı olarak açıklamalı; ödeme sırasında da kimliği açığa vurmamalı.",
+    "questionHash": "c9388c1a7c9068fd4685fd90ea0f4fb823b9c4c48451aff70683d51dacba8cdc",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-090",
+    "merit": "guclu",
+    "meritReason": "Eşit bölüşüm kuralını2:1öznel paylara uyarlayan, karşı tarafın bıçağına güvenmeden çalışan fiziksel plan. İki kişinin farklı zevkine rağmen ayrı garantiler kuruluyor.",
+    "solutionMechanism": "Necmi kendi gözünde3eşit parça keser; Defne kendi gözünde en değerli2parçayı seçer; kalanNecmiye tam1/3eder.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "uygun",
+    "publicationReason": "Kesilebilir/toplanabilir pide değeriyle kendi gözünde pay garantisi elde ediliyor; terazi veya dış fiyat ölçümü gerekmiyor.",
+    "duplicateCandidates": [
+      "B-091"
+    ],
+    "notes": "Defnenin3eşit kesip Necminin1seçtiği ters rollü yöntem de geçerli. Makine sorusuyla adil bölüşüm ailesi ortak ama mekanik işlem farklı.",
+    "questionHash": "6afd075738392776d929d318b3a85b06691694e5976065cc968fba998fceec7c",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-091",
+    "merit": "guclu",
+    "meritReason": "Bölünemeyen makineyi para ve seçim hakkıyla iki kişinin öznel değerinde adil hale getiren uygulanabilir protokol. Fiyatı belirleyen ile sonucu seçeni ayırmak gerçek bir mekanizma.",
+    "solutionMechanism": "Biri toplam fiyat söyler; diğeri yarısını verip makineyi alma veya yarısını alıp bırakma seçimini yapar.",
+    "reasoningDepth": "yapisal-fikir",
+    "publication": "duzelt",
+    "publicationReason": "Protokol geçerli; fiyatı söyleyenin dürüstlüğe zorlandığı yanlış. Doğru değer söylemenin kendi garanti stratejisi olduğu açıklanmalı.",
+    "duplicateCandidates": [
+      "B-090"
+    ],
+    "notes": "Bu bir teşvik uyumlu gerçek değer açıklatma garantisi değil; iki tarafa kendi ölçüsünde güvence verebilen bölüşüm yöntemi.",
+    "questionHash": "7cafcd399a80874a5e525af941ccff0d26ec1499064f017fd3398d51ca0f4431",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Fiyatı koyan kendi değerinin yarısını fiyat yaparsa her iki sonucu da kendince adildir. Seçen kişi makinenin kendi değerinin yarısı ile teklif edilen parayı karşılaştırıp uygun seçeneği alır. Defne5000 derse yarı pay2500; Necmi2500 alıp ayrılır, Defne5000 değerli makine için2500 öder.",
+      "counterexample": "Necmi kendi değeri1000iken4000derse Defne5000değerlediği için2000ödeyip alabilir. Necmi dürüst söylememiş, buna rağmen kendi yarı değerinden çok para almıştır.",
+      "questionEdit": "",
+      "answerEdit": "Fiyatı söyleyen dürüst değerini seçerse iki sonuçta da kendi gözünde yarı payını güvenceye alır; dürüst fiyat söylemek zorunda değildir. Diğer kişi seçme hakkıyla korunur."
+    }
+  },
+  {
+    "id": "B-098",
+    "merit": "uygun-degil",
+    "meritReason": "Birebir örtüşen imzadan şüphe duyulabilir ama bağımsız el yazısı olasılığı ile yetkisizlik birbirine karıştırılıyor. Kesin sahte sonucu okurun bulabileceği yeterli delile dayanmıyor.",
+    "solutionMechanism": "Tam örtüşme kopyalamaya işaret edebilir; kopyalayanın yetkisiz olduğu veya kendisinin imzalamadığı çıkmaz.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Kesinlik azaltılırsa basit bir adli şüphe örneğine dönüşür; yeni ayırt edici kanıt olmadan mevcut sahte-imza bulmacası uygun değil.",
+    "duplicateCandidates": [],
+    "notes": "Hikmet kendi eski imzasını cama tutup kendisi geçirebilir; iki yetkili imza aynı çizgileri taşıyabilir. Fiziksel kopya ile sahteyi ayırmak gerekir.",
+    "questionHash": "c5860ed54cad310bd9969da5a38e20505a4b98a0206b91e10f4e9a0826003961",
+    "logicCorrection": {
+      "decision": "duzelt",
+      "reasoning": "Serbest elle atılan imzalar normalde değişir; tam örtüşme iz sürme/kopyalama belirtisidir. Ama yetkili şablonla/imza makinesiyle çoğaltma, aynı izinli imzanın suretleri veya ölçüm çözünürlüğünde örtüşme dışlanmamış. Hikmetin hatırlamaması da yetkisizliği kanıtlamaz.",
+      "counterexample": "Hikmet kendi önceki imzasını cama tutup kendisi ikinci belgeye geçirmişse ikisi örtüşür ve ikisi de yetkilidir. Mevcut kişi/araçlar yeterlidir.",
+      "questionEdit": "Defne neden kopyalama ihtimalinden şüphelendi diye sor; sahte olduğundan emin dili kaldırılmalı.",
+      "answerEdit": "Birebir örtüşme bağımsız serbest el imzaya karşı güçlü belirti olabilir; iz sürmeyi veya yetkisizliği tek başına kanıtlamaz."
+    }
+  },
+  {
+    "id": "B-101",
+    "merit": "uygun-degil",
+    "meritReason": "Kahve tercihini önceden bildiği bile kesin olmayan annenin iki genci tanıştırdığı sonucu özel geçmiş uyduruyor. Gülümseme ve çok şekerli kahve aradaki nedensel boşluğu kapatmıyor.",
+    "solutionMechanism": "Kaynak önceden tanışıklık ve tanıştırma niyeti iddia ediyor; bunu ayıran gözlenebilir mekanizma yok.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "Aynı kahve sunumu tesadüf/nezaketle uyumlu; kesin bir özel ilişki sonucuna yeni temel delil gerekir.",
+    "duplicateCandidates": [],
+    "notes": "Emrenin annesine anlatmadığı olgusu korunur; bu durum annesinin tanıştıran kişi olmasını zorunlu kılmaz.",
+    "questionHash": "d159d998932c950cddb84b17f2772dfe8148ed22eff8bb92d23e9a9e630fd1e2",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Zeynepin belirtmediği çok şekerli tercihini Nerminin bilmesi ve karşılıklı gülümseme önceden tanışıklığa uyumludur. Ancak çok şekerli sevdiği anlatıcı tarafından verilmemiş; şaşırmış da olabilir. Gülümseme tanışıklığın ya da akrabalığın kanıtı değildir.",
+      "counterexample": "Nermin çok şekerli kahveyi tesadüfen yapmış, Zeynep buna şaşırıp nezaketle gülümsemiş olabilir. Bütün anlatılanlar aynı kalır ve tanıştırma olmamıştır.",
+      "questionEdit": "Zeynepin çok şekerli sevdiği ve Nerminin bunu bilmesini sağlayan belirli bir önceki ilişkiyi ayıran temel ipucu gerekir; mevcut soruyu kesin geçmiş bulmacası olarak kullanma.",
+      "answerEdit": "Kahve tercihini bildiği bile kesin değil; tanıştıranın Nermin olduğu sonucunu kaldır."
+    }
+  },
+  {
+    "id": "B-104",
+    "merit": "uygun-degil",
+    "meritReason": "Hangi zarfın dilekçe olduğunu bilmekle o zarfı alan kişi olmak eşitleniyor; Necminin vazgeçmesi ayrıca gizli niyet olarak ekleniyor. Kullanıcının açık kötü örnek olarak işaretlediği türden çözüm.",
+    "solutionMechanism": "Doğru zarfı seçme bilgisinden fail ve vazgeçme sonucu çıkarma girişimi; zorunlu fail mekanizması bulunamıyor.",
+    "reasoningDepth": "bulunamiyor",
+    "publication": "onerilmez",
+    "publicationReason": "İsmet veya Defne aynı zarflardan yanlışlıkla doğru olanı almış olabilir; Necmi dışındaki mevcut kişiler elenmiyor.",
+    "duplicateCandidates": [],
+    "notes": "Dilekçenin desteye konduğu anlatıcı olgusu gerçek kabul edilir. Sorun bunu yok saymak değil zarfı bilmeyenin de alabilmesi.",
+    "questionHash": "a7e94a15e76d5253be11ee70bd6fc40a7954a8e57cf896d7f71dc22b4b33a366",
+    "logicCorrection": {
+      "decision": "ele",
+      "reasoning": "Zarfın yerini bilen ve sonra tekrar giren Necmi kendi dilekçesini alabilir. Ötekiler kapalı, aynı zarflardan hedefi ayırt edemez; fakat rastgele veya yanlışlıkla doğru zarfı almaları da verilen olgularla uyumludur. Bu yüzden Necmi güçlü aday olsa da rakipler kesin elenmez.",
+      "counterexample": "İsmet masadaki aynı krem zarflardan birini yanlışlıkla almış ve bu zarf dilekçe çıkmış olabilir. Zarfın desteye konduğu, odaya girenler ve kalan kapalı zarfların davetiye olması değişmez. Doğru zarfı bilmesi gerekmez.",
+      "questionEdit": "Kesin fail sorusunu korumak için aynı mevcut olgularla İsmet/Defnenin de alabileceğini dışlayan yeni temel kanıt gerekir; mevcut hâliyle seçme.",
+      "answerEdit": "Necmi hedef zarfı bilen güçlü adaydır; zarfı kesin onun aldığı veya vazgeçtiği söylenemez."
+    }
+  },
+  {
+    "id": "B-105",
+    "merit": "orta",
+    "meritReason": "Yerli filmde kaybolan gecikme ile oyuncu bitirmeden salonun gülmesi aynı altyazı/dinleme farkında birleşiyor. Rutin yavaş anlama yargısını tersine çeviren anlaşılır bir teknik açıklama.",
+    "solutionMechanism": "Salon altyazıdaki espri sonunu önceden okur; dili bilenKerem repliği kulağıyla sonuna kadar izler.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "İpuçlarını birlikte bağlayan olağan olası düzen var; yalnız en iyi anlayanın kesinKerem olduğu sözü karakter yorumu olarak tutulmalı.",
+    "duplicateCandidates": [
+      "P-U06"
+    ],
+    "notes": "Diğer kaynakta aynı yabancıfilm/altyazı örüntüsü var; farklı isim veya diyalog yeni bilmece değil. Temiz cevap olasılık sınırını açık tutmalı.",
+    "questionHash": "663e38fd4f743659c376e6eea8ebba67f655fef846f177fdce1a7fc0b8212c1a",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-106",
+    "merit": "guclu",
+    "meritReason": "Düzenli iki yarımsaatlik yakınlık, enseyle tanıma ve göz aşinalığı aynı servis/dikizaynası yerleşiminde somutlaşır. Kullanıcının özellikle makul bulduğu, tek özel niyet değil gözlem düzeni açıklayan mekanizma.",
+    "solutionMechanism": "Hikmet şoförün hemen arkasındaki düzenli yolcudur; enseyi doğrudan, şoför de onun yüz/gözünü aynadan görür.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Bütün önemli ayrıntılar olağan yolculuk düzeniyle bağlanır; tek zorunlu meslek ispatı yerine makul açıklama olarak yayımlanmalı.",
+    "duplicateCandidates": [
+      "P-U07"
+    ],
+    "notes": "P-U07aynı yirmiyıl/ense/göz hikâyesi. Alternatif aynı görüş düzenleri kabul edilir; sahte tekillik üretilmiyor.",
+    "questionHash": "c788ed47e8ebb19af201b5597054387be25480254d8b9e1479bda0de917141d2",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-108",
+    "merit": "orta",
+    "meritReason": "Tek yalancıyı bulmak için Ferhatın doğru dalının ötekileri de doğru yaptığı çelişki ve ardından iki eşitsizlik gerekiyor. İzlenebilir küçük mantık sorusu; oyuncu rolleri yeni fikir eklemiyor.",
+    "solutionMechanism": "Ferhatdoğru→3doğru çelişkisi; Ferhatyalancı ve diğer2doğru→Kerem/Mecnunâşık.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Üç söz ve yalnız1yalancı kuralı sonucu tekleştiriyor; sahne rolleri soyut isimlerle sadeleştirilebilir.",
+    "duplicateCandidates": [
+      "P-U09"
+    ],
+    "notes": "P-U09la aynı mantıksal metin; oyuncu isimlerine ikinci katman eklemek ayrı bilmece sayılmamalı.",
+    "questionHash": "674b15aa61692fed36375d90a92802ce2824085994d4fb61b69ea2ab589dedf6",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-110",
+    "merit": "orta",
+    "meritReason": "Beş renkli kapının sırasını birden fazla konumsal kısıttan kurup sonra iki çıkış adayını elemek düzgün bir zincir. Her koşul işe yarıyor; genel strateji yerine küçük bir yerleştirme bulmacası.",
+    "solutionMechanism": "Sarı5→beyaz3→mavi1→siyah2/kırmızı4; çıkış1veya5ten kırmızı mesafesiyle1kalır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Sıraların bilinmediği, bütün notların doğru olduğu ve tek çıkış açık; bütün adaylar elenerek tek sonuç bulunur.",
+    "duplicateCandidates": [
+      "P-U11"
+    ],
+    "notes": "P-U11aynı kapı yazıları; önceki revizyonda eksik doğruluk koşulu eklenmişti. Bu bölüm metninde koşul zaten var.",
+    "questionHash": "bc4d8f9d7265ec1d57522a14d922a3d021bb0d20af7c4c4b8c7b2ed0296a3224",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-111",
+    "merit": "orta",
+    "meritReason": "Üç ayrı günün sözlerini sabit haftalık doğru günle birlikte düşünmek birkaç farklı doğru-gün dalını elemeyi gerektiriyor. Kısa doğruluk tablosundan biraz daha zaman örgüsü var.",
+    "solutionMechanism": "İlk/üçüncü birleşik sözler doğru gün adaylarını daraltır; ikinci günün salı/çarşamba/pazar koşulu yalnızcumayı bırakır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Haftalık yalan/doğru düzeni oyun/narratör kuralı olarak açık olmalı; bu captionda anlatıcı olgusu. Temiz yanıtta bütün alternatiflerin elemesi verilebilir.",
+    "duplicateCandidates": [
+      "P-U12"
+    ],
+    "notes": "Gün sözleri alıntı olarak korunmalı; oyun kuralını çocuğun kendi doğruluğu belirsiz sözüne dönüştürmemek gerekir. Güncel seslendirme metni ayrıca okunacak.",
+    "questionHash": "d6974644a206b0fe80e9c7e647b888ab0703033d6afd5fc32643af71a6df9ddd",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-117",
+    "merit": "guclu",
+    "meritReason": "Dedenin duvara bakarken hareket görmesini sağlayan gölgeler, aynı yerin sabah/öğleden sonra farklı sonuç vermesini fiziksel olarak açıklar. Görünürde kapalı gözlem yolunu başka yüzeyde açan iyi mekanizma.",
+    "solutionMechanism": "Okul çıkışı güneş çocukların arkasında olur ve gölgelerini dedenin baktığı duvara düşürür; sabah yön farklıdır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Olası yerleşim olarak bütün ana ipuçlarını bağlar; yeni gözlük/işitme veya özel anlaşma gerekmez.",
+    "duplicateCandidates": [
+      "P-H01"
+    ],
+    "notes": "P-H01aynı heykel/gölge sorusu; bu kısa cevap oradaki gereksiz bütünalternatiflerelendi iddiasını taşımıyor.",
+    "questionHash": "da90a7034251535fd754ecc9baa5a69baf9ba42c844c86eca4d72147841c723c",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-121",
+    "merit": "orta",
+    "meritReason": "Aynı günlük seferin köyde ve şehirde yaşayanlara farklı gidiş-dönüş olanağı sağlaması küçük bir tarife keşfi. Kısa fakat koşulları gerçekten bağlayan ulaşım mekanizması.",
+    "solutionMechanism": "Minibüs sabah köyden şehre, akşam şehirden köye gider; şehirli köye varınca sonraki dönüş ertesi sabahtır.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "Tek günlük gidiş-dönüş ve başka araç olmaması anlatılan asimetriyi destekler; şoförün ikameti gibi ek özel geçmiş gerekmiyor.",
+    "duplicateCandidates": [
+      "P-L03"
+    ],
+    "notes": "40km, araç dışı olağan acele dönüşü de güçleştiriyor; amaç minibüs ulaşım düzenini açıklamak, fiziksel yürüme imkânsızlığı ispatı değil.",
+    "questionHash": "c7fb5a647ab6243a2ddeb8fd433cc62ae8972a1167ac162bf06196f5bb309e2f",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-122",
+    "merit": "guclu",
+    "meritReason": "Aynı sol el tutuşu ve mürekkep koşullarına rağmen farkı yazı yönünün tarih içindeki değişimiyle açıklamak, zaman ipucunu fiziksel temas mekanizmasına bağlayan iyi keşif.",
+    "solutionMechanism": "1920de sağdan sola eskiyazı sol eli boş tarafa taşır;1970lerde soldan sağa yazarken el taze satırdan geçebilir.",
+    "reasoningDepth": "birden-cok-adim",
+    "publication": "uygun",
+    "publicationReason": "1920/1970tarihleri ve aynı tutuş/kuruma karşılaştırması açıklamayı destekler; önceki incelemede alfabe geçişi MEB/TDKile doğrulandı.",
+    "duplicateCandidates": [],
+    "notes": "Bütün solaklarda evrensel bulaşmama yasası değil, anlatılan iki kişi için mümkün yazı düzeni mekanizması. Tarih bilgisi gerektirir ama cevapta yeni özel geçmiş uydurulmuyor.",
+    "questionHash": "a716dab97640695f36230cccdf25a4b088d57b3089e5ffe8a5ad0939c40f7230",
+    "logicCorrection": null
+  },
+  {
+    "id": "B-125",
+    "merit": "zayif",
+    "meritReason": "Sessizlik adını sesli söyleyince sessizliğin bozulması tek kelimelik, çok kısa bir anlam oyunu. Ek kısıtları çözen bir plan veya çok adımlı keşif yok.",
+    "solutionMechanism": "Adını söyleme eylemi ses üreterek sessizliği bozar.",
+    "reasoningDepth": "tek-adim",
+    "publication": "onerilmez",
+    "publicationReason": "Bilmece geleneğinde geçerli olsa da kullanıcının aradığı mekanizma/kurallı plan çıtasının altında; uzun ofis diyalogu gücünü artırmıyor.",
+    "duplicateCandidates": [],
+    "notes": "Söylemek ile yazmak farkı korunmalı; mevcut konuşmanın zaten sessizlik olmaması yalnız koşullu bilmece dili olarak tolere edilir.",
+    "questionHash": "e382310856e8ec3af838901e8d2808cc4f9b4f13a01a9ff979c62e7474f9a117",
+    "logicCorrection": null
+  }
+]

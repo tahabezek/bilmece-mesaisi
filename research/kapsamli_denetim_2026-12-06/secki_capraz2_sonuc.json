@@ -1,0 +1,135 @@
+[
+  {
+    "id": "G6-006",
+    "sourceAuditId": "P-D5-S15",
+    "contentHash": "aee05395ac60f3a3cbf51b02baafbddf3a8c2db3a2e59162cf69193db04f413e",
+    "decision": "kabul",
+    "reasoning": "Yeni protokol geçerli. Farklı listelerde ikinci komiserin gerçek ikilisi ilk bölümlemedeki iki çifte,sahte ikilisi kalan iki çifte dokunur. Birinci komiserin kendi çifti iki ilan edilen ikiliden yalnız gerçekle kesişir. Son ilan,gerçek ikilinin dokunduğu çiftlerden yalnız birini ve sahte ikilinin dokunduğu çiftlerden birini içerir;ikinci komiser kendi listesiyle tek kesişimi bulur. Dinleyici için gerçek/sahte rollerini değiştirip son ilandaki öteki çifti ilk liste yapmak aynı konuşmayı ve farklı suçluyu verir. İlan sırasıyla gerçekliği açığa çıkarmama koşulu son metinde açık;seçimlerin uygun olasılıkları rastgele desteklediği belirtilmiş.",
+    "counterexample": "Kuralların mevcut hâlinde karşıörnek bulunmadı. Gerçek ikili her zaman önce söylenirse mahremiyet bozulur;son cümle bunu zaten yasaklıyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Mevcut doğrulama dosyalarını kullanmadan105ayrık çift bölümlemesi bağımsız üretildi.",
+      "40320farklı-liste yürütmesi yeniden kuruldu;iki komiserin çözümünde0hata.",
+      "20160farklı açık konuşmanın her birinde tam2olası suçlu bulundu.",
+      "Aynı-listeler dalında105×4×2=840gizli dünya sayıldı;her sabit bölümleme için ortak liste ve suçlu belirsizliği korunur.",
+      "Örnek konuşmanın AB/AC/AveEF/EG/Edünyaları ayrı ayrı kontrol edildi."
+    ]
+  },
+  {
+    "id": "G6-017",
+    "sourceAuditId": "P-D5-Y05",
+    "contentHash": "2b8289a1fad7effb88367ad62012d8e4d74fb9d074ffda0c2d068605b1a3cdc6",
+    "decision": "kabul",
+    "reasoning": "Kapalı,kendini kesmeyen sınırda gerçek bir geçiş iki tarafı değiştirir. Dışarıda olduğu kesin kamp nihai durum için çapa sağlar. Tek geçiş başlangıç içeri,çift geçiş dışarı anlamına gelir. Yalnız değip geri dönmenin sayılmaması teğet temas belirsizliğini doğru kapatır;ipin tamamını görme şartı yok.",
+    "counterexample": "Verilen tek kapalı sınır ve gerçek geçiş sayımı altında karşıörnek yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "0,1,2,3gerçek geçişte tarafın sırayla dış/iç/dış/içbaşlangıç verdiği kontrol edildi.",
+      "Teğet dokunup aynı tarafa dönme0taraf değişimi olarak ele alındı."
+    ]
+  },
+  {
+    "id": "G6-020",
+    "sourceAuditId": "P-D5-S03",
+    "contentHash": "690115fb231dc4ffe4d253161b91ae897ccf3b69b46d855e2b84b85698b7f54f",
+    "decision": "kabul",
+    "reasoning": "Ali'nin üç olası oda arkadaşı bütün eşleşmeleri tüketiyor. AB/CDyerleşiminde BveC,AC/BDyerleşiminde AveB,AD/BCyerleşiminde AveCmevcut eşini karşılıklı bırakmak ister. Bu üç engelleyici çift Deniz'i içermez;onun tercihi sonucu değiştiremez.",
+    "counterexample": "Üç paylaşımın hiçbiri kararlı değil;Deniz'in herhangi bir tercihi engelleyici çiftleri kaldıramaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "AB/CD:BCengelleyici çifti doğrulandı.",
+      "AC/BD:ABengelleyici çifti doğrulandı.",
+      "AD/BC:ACengelleyici çifti doğrulandı."
+    ]
+  },
+  {
+    "id": "G6-021",
+    "sourceAuditId": "P-D5-S06",
+    "contentHash": "783d908845495c6cea87291c3d447127d9d293d75936f37a7c8c382d3c891ef8",
+    "decision": "kabul",
+    "reasoning": "Mesajların kaybolabildiği ve teslim bilgisinin gönderene görünmediği modelde sonlu kesin eşzamanlı başlama protokolü yoktur. Başarıyla başlayan bir sonlu yürütmenin son mesajını silersek gönderenin yerel bilgisi ve davranışı değişmez. Kesinlik kuralını çiğnememesi için öteki de bu son mesaj olmadan başlayabilmelidir. Aynı kaldırma daha kısa bir başarılı yürütmeye ve sonunda ilk ortak saat bilgisinin bulunmadığı sıfır-mesaj durumuna götürür. Bu garanti olanaksızlığı,tesadüfen ulaşan mesajlarla düşük riskli uygulamayı reddetmez.",
+    "counterexample": "Güvenilir teslim bildirimi veya ortak önceden bilinen başlangıç saati eklense sonuç değişebilir;ikisi de mevcut soruda özellikle verilmemiştir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Son mesajı silme adımında gönderenin ayırt edemediği iki yürütme karşılaştırıldı.",
+      "İmkânsızlık iddiası sonlu ve mutlak garantiyle sınırlandı;yüksek olasılıklı başarıyla karıştırılmadı."
+    ]
+  },
+  {
+    "id": "G6-024",
+    "sourceAuditId": "P-D4-07",
+    "contentHash": "249838c9bb6daf6ab2d1379e372f2592c5c9af07d361b8c8dc68ba3da87de19e",
+    "decision": "kabul",
+    "reasoning": "2,3,4,2,3,4sırası verilen her-gece-komşuya-geçiş kuralında garantilidir. İlk gün çift konumda başlayan2ve4ilk üç aramada yakalanır. Başta tek olup kaçanlar üç gece sonra4.günde çift konumda olur ve ikinci2,3,4taraması yakalar. Tilkinin kalabileceği veya birden fazla yuva atlayabileceği bir kural kullanılmadı.",
+    "counterexample": "Verilen hareket kurallarında altı günlük kaçış yolu bulunmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "5başlangıç yuvasından5gecelik bütün72komşu-hareket yolu bağımsız üretildi.",
+      "72yolun hiçbirisi2,3,4,2,3,4kontrol dizisinden kaçamadı."
+    ]
+  },
+  {
+    "id": "G6-027",
+    "sourceAuditId": "P-D4-13",
+    "contentHash": "6de817e7756734996d2c8a2f705f3bdcdac19f5bc417655d6d2c32efad08026f",
+    "decision": "kabul",
+    "reasoning": "Sonsuz modelde alt sınırlar sırayla yükselir:ilk A-bilmiyorum a≥1;ilk B-bilmiyorum b≥2;ikinci A-bilmiyorum a≥3;ikinci B-bilmiyorum b≥4bırakır. Bu aşamada Aancak a=3veya4ise kendisinin küçük olduğunu bilir;her a≥5için hem b=4<ahem b=a+1>aseçeneği hâlâ mümkündür. Açıklaması a∈{3,4}bırakır. B=4ise a≠bşartından A=3ü bulur;her B≥5için hem A3hem A4mümkün olduğundan iki sayıyı bilemez. Böylece A3,B4tekdir ve son A-biliyorum sözü de tutar. Referansın sonucu doğru;sonlu üst sınır gerekmiyor.",
+    "counterexample": "Sonsuz dünyada alternatif kalmıyor. Sonlu0..Ntablosu kullanılıp N'deki kişinin büyük olduğunu hemen bildiği varsayılsa yapay çözümler/eleme oluşurdu;bu inceleme böyle bir sınır kullanmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dört bilgisizlik adımı sınırsız tam sayılar üzerinde sembolik alt sınırlarla çıkarıldı.",
+      "Her a≥5için iki zıt büyüklük tanığı b=4veb=a+1açık kuruldu.",
+      "Her b≥5için A3veA4iki ayırt edilemeyen dünya kuruldu;yalnız b4te A3tekleşti.",
+      "SonA'nın iki sayıyı bilmesi mevcut tek dünyada kontrol edildi."
+    ]
+  },
+  {
+    "id": "G6-031",
+    "sourceAuditId": "P-U13",
+    "contentHash": "14f21f1085f006e0658c984bb4e999c156aee4d3d6238076c68eaad3a44fb25f",
+    "decision": "kabul",
+    "reasoning": "Revize soru gözlenmeyen alışkanlığı değil kuralların her molada zorladığı seçimi soruyor;bu doğru hedef. Necmi sade olsaydı Hikmet ve Defne aynı içmek zorunda. İkisi sade olduğunda Defne'nin kuralı Necmi-Hikmet farklılığını isteyip bozulur;ikisi sütlü olduğunda Hikmet'in kuralı Defne-Necmiaynılığını isteyip bozulur. Necmi sade olamaz. Necmi sütlü iken diğer iki kişinin her birinin iki seçeneği farklı izinli durumlarda görülür;onlar için sabit tercih zorunlu değil.",
+    "counterexample": "Revize kurallarda Necmi'nin sade içtiği model yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "8kahve üçlüsü bağımsız tam tarandı.",
+      "Yalnız(sütlü,sade,sade),(sütlü,sade,sütlü),(sütlü,sütlü,sütlü)kaldı;referansın3durumuyla eşleşti."
+    ]
+  },
+  {
+    "id": "G6-032",
+    "sourceAuditId": "P-U14",
+    "contentHash": "42fd183801d91e9bac3a0bdef42fd3d63e4085f097a1d54e989e39cc7332c750",
+    "decision": "kabul",
+    "reasoning": "Aynı kadın ve erkeğin29olabilmesini açıklaştıran revizyon çelişkiyi kaldırıyor. Verilen çözümde Taha33>Şükriye31;Kıraç'ın eşi Nuriye25<Taha'nın eşi Kadriye26;Atıf29<Cüneyt30ve>Nuriye'nin eşi27;Bedriye'nin eşi29=Şükriye31-2;Kadriye26ileCüneyt30arasında4yaşvar. Bütün yaş dağılımları ve evlilikler tarandığında başka çözüm yok.",
+    "counterexample": "Güncel grup-içi farklı yaş koşulunda karşıörnek veya ikinci çözüm bulunmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kadın yaşları24permütasyon×erkek yaşları24×evlilik24=13824model bağımsız tarandı.",
+      "Tek model:Bedriye29-Atıf29,Kadriye26-Taha33,Nuriye25-Kıraç27,Şükriye31-Cüneyt30.",
+      "Beş ilişkisel ipucu çözüm üzerinde tek tek sayısal doğrulandı."
+    ]
+  },
+  {
+    "id": "G6-033",
+    "sourceAuditId": "P-P05",
+    "contentHash": "5df4a700f6fe43c9620aac1bbddc397790e99690e255a9e4e64bdcedc6654337",
+    "decision": "duzelt",
+    "reasoning": "Dört davetlinin kuralları Hayri,Cemile,Rasim'in gelmesini dışlar;geriye Nurten gelebilir veya hiç davetli gelmeyebilir. 'Sofra boş kalmadı' cümlesi davet edilenlerden en az birinin geldiği anlamındaysa yalnızNurten sonucu doğru. Ama annem ve anlatıcı zaten metinde bulunduğundan sofranın dolu olması dört davetliden birinin gelmesini kelimesi kelimesine zorlamaz. Tek kısa cümleyle bu kapsam belirsizliği kaldırılmalı.",
+    "counterexample": "Dört davetlinin hiçbiri gelmez;annenin ve anlatıcının bayram yemeğiyle sofra yine boş değildir. Dört koşullu söz de tutulur fakat Nurten gelmemiştir.",
+    "requiredEdit": "'Sofra boş kalmadı' yerine 'Davet edilen bu dört kişiden en az biri geldi' yaz. Cevap ve diğer kurallar değişmeden kalabilir.",
+    "confidence": "yuksek",
+    "tests": [
+      "Davetliler için16katılım modeli tarandı;en-az-bir-davetli koşuluyla tek modelNurtenvar,ötekiler yok.",
+      "En-az-bir koşulu kaldırılınca tüm davetlilerin yokluğu da koşulları sağlar;anlatılan anne/anlatıcı ile sofra ifadesinin dar yorumu sınandı."
+    ]
+  }
+]

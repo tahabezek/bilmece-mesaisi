@@ -1,0 +1,606 @@
+{
+ "hn1": {
+  "key": "0636b47ec876",
+  "trimmed": "0636b47ec876",
+  "wkey": "0636b47ec876",
+  "heard": "Kulaklarım turp gibi, doktora gitmem.",
+  "words": [
+   {
+    "w": "Kulaklarım",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "turp",
+    "t0": 0.54,
+    "t1": 0.88
+   },
+   {
+    "w": "gibi!",
+    "t0": 0.88,
+    "t1": 1.04
+   },
+   {
+    "w": "Doktora",
+    "t0": 1.48,
+    "t1": 1.92
+   },
+   {
+    "w": "gitmem.",
+    "t0": 1.92,
+    "t1": 2.34
+   }
+  ],
+  "dur": 2.558
+ },
+ "d1": {
+  "key": "e2b44ffa48d4",
+  "trimmed": "e2b44ffa48d4",
+  "wkey": "e2b44ffa48d4",
+  "heard": "Gerçekten de sofra da onu hiç söz kaçırırken görmedik.",
+  "words": [
+   {
+    "w": "Gerçekten",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "de",
+    "t0": 0.56,
+    "t1": 0.7
+   },
+   {
+    "w": "sofrada",
+    "t0": 0.7,
+    "t1": 1.04
+   },
+   {
+    "w": "onu",
+    "t0": 1.04,
+    "t1": 1.39
+   },
+   {
+    "w": "hiç",
+    "t0": 1.39,
+    "t1": 1.565
+   },
+   {
+    "w": "söz",
+    "t0": 1.565,
+    "t1": 1.74
+   },
+   {
+    "w": "kaçırırken",
+    "t0": 1.74,
+    "t1": 2.3
+   },
+   {
+    "w": "görmedik.",
+    "t0": 2.3,
+    "t1": 2.8
+   }
+  ],
+  "dur": 2.88
+ },
+ "d2": {
+  "key": "26a5c55cfad9",
+  "trimmed": "26a5c55cfad9",
+  "wkey": "26a5c55cfad9",
+  "heard": "Ama yaz akşamı bahçede güneş batınca iş değişiyor.",
+  "words": [
+   {
+    "w": "Ama",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "yaz",
+    "t0": 0.24,
+    "t1": 0.36
+   },
+   {
+    "w": "akşamı",
+    "t0": 0.36,
+    "t1": 0.8
+   },
+   {
+    "w": "bahçede",
+    "t0": 0.8,
+    "t1": 1.18
+   },
+   {
+    "w": "güneş",
+    "t0": 1.18,
+    "t1": 1.5
+   },
+   {
+    "w": "batınca",
+    "t0": 1.5,
+    "t1": 1.88
+   },
+   {
+    "w": "iş",
+    "t0": 1.88,
+    "t1": 2.08
+   },
+   {
+    "w": "değişiyor.",
+    "t0": 2.08,
+    "t1": 2.54
+   }
+  ],
+  "dur": 2.66
+ },
+ "s1": {
+  "key": "f480f2af8197",
+  "trimmed": "f480f2af8197",
+  "wkey": "f480f2af8197",
+  "heard": "Yarın pazara kim gelecek?",
+  "words": [
+   {
+    "w": "Yarın",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "pazara",
+    "t0": 0.4,
+    "t1": 0.82
+   },
+   {
+    "w": "kim",
+    "t0": 0.82,
+    "t1": 1.02
+   },
+   {
+    "w": "gelecek?",
+    "t0": 1.02,
+    "t1": 1.28
+   }
+  ],
+  "dur": 1.621
+ },
+ "hn2": {
+  "key": "17a2ee8b5f33",
+  "trimmed": "17a2ee8b5f33",
+  "wkey": "17a2ee8b5f33",
+  "heard": "ne dediniz evladım",
+  "words": [
+   {
+    "w": "Ne",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "dediniz,",
+    "t0": 0.16,
+    "t1": 0.64
+   },
+   {
+    "w": "evladım?",
+    "t0": 0.64,
+    "t1": 1.26
+   }
+  ],
+  "dur": 1.58
+ },
+ "dla": {
+  "key": "c5111b9e1dcf",
+  "trimmed": "c5111b9e1dcf",
+  "wkey": "c5111b9e1dcf",
+  "heard": "lamba yakılana kadar hep böyle sorar",
+  "words": [
+   {
+    "w": "Lamba",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "yakılana",
+    "t0": 0.4,
+    "t1": 0.78
+   },
+   {
+    "w": "kadar",
+    "t0": 0.78,
+    "t1": 1.0
+   },
+   {
+    "w": "hep",
+    "t0": 1.0,
+    "t1": 1.3
+   },
+   {
+    "w": "böyle",
+    "t0": 1.3,
+    "t1": 1.56
+   },
+   {
+    "w": "sorar.",
+    "t0": 1.56,
+    "t1": 1.96
+   }
+  ],
+  "dur": 2.08
+ },
+ "s2": {
+  "key": "cc6a2b443e57",
+  "trimmed": "cc6a2b443e57",
+  "wkey": "cc6a2b443e57",
+  "heard": "Niğne çay koyayım mı?",
+  "words": [
+   {
+    "w": "Nine,",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "çay",
+    "t0": 0.38,
+    "t1": 0.74
+   },
+   {
+    "w": "koyayım",
+    "t0": 0.74,
+    "t1": 1.1
+   },
+   {
+    "w": "mı?",
+    "t0": 1.1,
+    "t1": 1.32
+   }
+  ],
+  "dur": 1.45
+ },
+ "dlb": {
+  "key": "efb1772a0951",
+  "trimmed": "efb1772a0951",
+  "wkey": "efb1772a0951",
+  "heard": "Lamba yanınca yine her şeyi duyar.",
+  "words": [
+   {
+    "w": "Lamba",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "yanınca",
+    "t0": 0.42,
+    "t1": 0.8
+   },
+   {
+    "w": "yine",
+    "t0": 0.8,
+    "t1": 1.0
+   },
+   {
+    "w": "her",
+    "t0": 1.0,
+    "t1": 1.28
+   },
+   {
+    "w": "şeyi",
+    "t0": 1.28,
+    "t1": 1.48
+   },
+   {
+    "w": "duyar.",
+    "t0": 1.48,
+    "t1": 1.86
+   }
+  ],
+  "dur": 1.96
+ },
+ "d5": {
+  "key": "48a014c122e5",
+  "trimmed": "48a014c122e5",
+  "wkey": "48a014c122e5",
+  "heard": "Biz önce akşam yorgunluğu sandık.",
+  "words": [
+   {
+    "w": "Biz",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "önce",
+    "t0": 0.22,
+    "t1": 0.48
+   },
+   {
+    "w": "akşam",
+    "t0": 0.48,
+    "t1": 0.94
+   },
+   {
+    "w": "yorgunluğu",
+    "t0": 0.94,
+    "t1": 1.54
+   },
+   {
+    "w": "sandık.",
+    "t0": 1.54,
+    "t1": 1.9
+   }
+  ],
+  "dur": 1.99
+ },
+ "dsb": {
+  "key": "158847d85aa4",
+  "trimmed": "158847d85aa4",
+  "wkey": "158847d85aa4",
+  "heard": "Ama sabah namazından sonra ortalık aydınlanmadan da aynısı oluyor.",
+  "words": [
+   {
+    "w": "Ama",
+    "t0": 0.0,
+    "t1": 0.16
+   },
+   {
+    "w": "sabah",
+    "t0": 0.16,
+    "t1": 0.52
+   },
+   {
+    "w": "namazından",
+    "t0": 0.52,
+    "t1": 1.0
+   },
+   {
+    "w": "sonra,",
+    "t0": 1.0,
+    "t1": 1.26
+   },
+   {
+    "w": "ortalık",
+    "t0": 1.26,
+    "t1": 1.98
+   },
+   {
+    "w": "aydınlanmadan",
+    "t0": 1.98,
+    "t1": 2.64
+   },
+   {
+    "w": "da",
+    "t0": 2.64,
+    "t1": 2.78
+   },
+   {
+    "w": "aynısı",
+    "t0": 2.78,
+    "t1": 3.16
+   },
+   {
+    "w": "oluyor.",
+    "t0": 3.16,
+    "t1": 3.36
+   }
+  ],
+  "dur": 3.62
+ },
+ "d7": {
+  "key": "d8a4036433a1",
+  "trimmed": "d8a4036433a1",
+  "wkey": "d8a4036433a1",
+  "heard": "Nene, simit alayım mı?",
+  "words": [
+   {
+    "w": "Nine,",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "simit",
+    "t0": 0.4,
+    "t1": 0.7
+   },
+   {
+    "w": "alayım",
+    "t0": 0.7,
+    "t1": 0.96
+   },
+   {
+    "w": "mı?",
+    "t0": 0.96,
+    "t1": 1.08
+   }
+  ],
+  "dur": 1.21
+ },
+ "hn4": {
+  "key": "24f927b0279e",
+  "trimmed": "24f927b0279e",
+  "wkey": "24f927b0279e",
+  "heard": "Ne dediniz kızım?",
+  "words": [
+   {
+    "w": "Ne",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "dediniz,",
+    "t0": 0.18,
+    "t1": 0.68
+   },
+   {
+    "w": "kızım?",
+    "t0": 0.68,
+    "t1": 1.02
+   }
+  ],
+  "dur": 1.4
+ },
+ "d8": {
+  "key": "c4b4119f3a3f",
+  "trimmed": "c4b4119f3a3f",
+  "wkey": "c4b4119f3a3f",
+  "heard": "Sizden inemin kulakları gerçekten Türk gibi mi?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "ninemin",
+    "t0": 0.38,
+    "t1": 0.66
+   },
+   {
+    "w": "kulakları",
+    "t0": 0.66,
+    "t1": 1.18
+   },
+   {
+    "w": "gerçekten",
+    "t0": 1.18,
+    "t1": 1.5
+   },
+   {
+    "w": "turp",
+    "t0": 1.5,
+    "t1": 1.92
+   },
+   {
+    "w": "gibi",
+    "t0": 1.92,
+    "t1": 2.1
+   },
+   {
+    "w": "mi?",
+    "t0": 2.1,
+    "t1": 2.28
+   }
+  ],
+  "dur": 2.4
+ },
+ "d3": {
+  "key": "b1684b951bd1",
+  "trimmed": "b1684b951bd1",
+  "wkey": "b1684b951bd1",
+  "heard": "Buldum, ninem çoktan ağır işitiyor, dudaklardan okuyor.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "Ninem",
+    "t0": 0.7,
+    "t1": 0.98
+   },
+   {
+    "w": "çoktan",
+    "t0": 0.98,
+    "t1": 1.34
+   },
+   {
+    "w": "ağır",
+    "t0": 1.34,
+    "t1": 1.68
+   },
+   {
+    "w": "işitiyor,",
+    "t0": 1.68,
+    "t1": 2.08
+   },
+   {
+    "w": "dudaklardan",
+    "t0": 2.28,
+    "t1": 2.82
+   },
+   {
+    "w": "okuyor.",
+    "t0": 2.82,
+    "t1": 3.2
+   }
+  ],
+  "dur": 3.358
+ },
+ "d4": {
+  "key": "f328df214ed2",
+  "trimmed": "f328df214ed2",
+  "wkey": "f328df214ed2",
+  "heard": "Işık gidince dudakları göremiyor. Duyması da bitiyor.",
+  "words": [
+   {
+    "w": "Işık",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "gidince",
+    "t0": 0.28,
+    "t1": 0.6
+   },
+   {
+    "w": "dudakları",
+    "t0": 0.6,
+    "t1": 1.08
+   },
+   {
+    "w": "göremiyor,",
+    "t0": 1.08,
+    "t1": 1.5
+   },
+   {
+    "w": "duyması",
+    "t0": 1.72,
+    "t1": 2.06
+   },
+   {
+    "w": "da",
+    "t0": 2.06,
+    "t1": 2.18
+   },
+   {
+    "w": "bitiyor.",
+    "t0": 2.18,
+    "t1": 2.5
+   }
+  ],
+  "dur": 2.67
+ },
+ "d6": {
+  "key": "b88f0cf04141",
+  "trimmed": "b88f0cf04141",
+  "wkey": "b88f0cf04141",
+  "heard": "Bunun inesini seven bir arkadaşına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "ninesini",
+    "t0": 0.2,
+    "t1": 0.62
+   },
+   {
+    "w": "seven",
+    "t0": 0.62,
+    "t1": 0.84
+   },
+   {
+    "w": "bir",
+    "t0": 0.84,
+    "t1": 1.08
+   },
+   {
+    "w": "arkadaşına",
+    "t0": 1.08,
+    "t1": 1.64
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.64,
+    "t1": 1.98
+   }
+  ],
+  "dur": 2.14
+ }
+}

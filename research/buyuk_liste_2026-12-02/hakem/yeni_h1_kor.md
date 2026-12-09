@@ -1,0 +1,21 @@
+# Kör aşama tahminleri (H1)
+
+- **Y001** — ilk5: Gölgeler. / cozum: Okul çıkışı güneş çocukların arkasında; gölgeleri dedenin baktığı duvara düşüyor, kımıldayanı duvardan görüyor. Sabah güneş öbür tarafta. (Çözdüm sanırım.)
+- **Y002** — ilk5: Toprak farklı/sıkışmış. / cozum: Sardunya ışığa, pencereye doğru eğilmiş büyür; Kerem saksıyı izin üstüne koydu ama döndürerek koydu, bitki artık odaya bakıyor. (Emin değilim.)
+- **Y003** — ilk5: Telefonun kamerasıyla fotoğraf çekip yakınlaştırır. / cozum: Aynı; miyop yakını net görür, odanın fotoğrafını çekip ekranı burnuna yaklaştırarak büyütür.
+- **Y004** — ilk5: Fileyi pencereden sepetle indirip çıkarıyor (?) / cozum: Bina yokuşta; dördüncü katın arka kapısı üst sokağa düz açılıyor. Cuma pazarı üst sokakta, salı pazarı ise ön taraftaki alt sokakta, dört kat aşağıda.
+- **Y005** — ilk5: Bodrum katında oturuyor, pencereden yalnız ayakları görüyor. / cozum: Aynı; komşuları ayakkabılarından tanıyor, yeni ayakkabı onu şaşırttı.
+- **Y006** — ilk5: İkili öğretim: biri sabahçı, biri öğlenci. / cozum: Aynı.
+- **Y007** — ilk5: Akşam bir araçla (dolmuş/füniküler) evinin üstüne kadar çıkıp evine yokuş aşağı yürüyor. / cozum: Aynı.
+- **Y008** — ilk5: Klavyenin kelime önerisi "Burak"ı çıkardı. / cozum: Annem "Bu" yazınca Ece'nin klavyesi öğrendiği kelimeyi, "Burak"ı (belki kalpli) önerdi.
+- **Y009** — ilk5: Bilezikler sahte; gerçekleri satmış. / cozum: Gerçek altınları gizlice satıp/bozdurup yerine kaplama taktırmış; kaplama suyla deterjanla kararır, o yüzden çıkarıyor.
+- **Y010** — ilk5: Soldan trafik akan bir yerde araba kullandı (Kıbrıs/İngiltere). / cozum: Bir hafta sağdan direksiyonlu araba kullandı; Antalya'da değil, KKTC'deydi (belki kumarhane oteli).
+- **Y011** — ilk5: Gizlice ehliyet kursuna gidiyor. / cozum: Aynı; sol ayak debriyaja basma alışkanlığı.
+- **Y012** — ilk5: Mesajın üstünde "İletildi" yazıyordu. / cozum: Aynı.
+- **Y013** — ilk5: Okuma yazma bilmiyordu, şimdi okuma kursuna gidiyor. / cozum: Aynı.
+- **Y014** — ilk5: Mantık: üç kişide kalan kişi. / cozum: Üç kişide kimse kendini çekmeyince tek bir döngü olur; Ece'nin çekmediği kişi Ece'ye hediye alır.
+- **Y015** — ilk5: Torbada. / cozum: Can top sorduğuna göre topu Can çekmedi; Ece Can'ınkini bildiğine göre Ece bebeği çekti, Can araba; top torbada.
+- **Y016** — ilk5: Hece sayısını bilip saymaya uygun kişiden başlıyor. / cozum: Çocuk sayısına ve tekerlemenin hece sayısına göre başlangıcı (ya da tekerlemeyi) seçiyor.
+- **Y017** — ilk5: Selin. / cozum: Selin kebap yazdıysa ötekiler pide yazmıştır, ona belli; Kerem pide yazdığı için kebapçıyı bilemez. Kebap: Selin.
+- **Y018** — ilk5: Oy satın alma ve baskı. / cozum: Oyunu kanıtlayabilen herkesten kanıt istenebilir; kanıt mümkünse oy satılır, baskıyla zorlanır. Yasak herkes için.
+- **Y019** — ilk5: Geç gelen, çıkandan soruları öğrenir. / cozum: Aynı; dokuz buçuğa kadar giriş serbest olduğu için çıkan biri soruları dışarı taşıyabilir.

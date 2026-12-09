@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "G6-003",
+    "no": 1,
+    "ad": "Perde arkasındaki iki liste",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir tiyatro sahnesinde soldan sağa 1, 2, 3, 4 diye işaretlenmiş dört yerde sırasıyla tahta kuş, kâğıt gül, bakır kupa ve maske duruyor. Perde kapanınca iki görevli şu işleri yapıyor:\n\nAylin önce 1 ile 2 numaralı yerlerdeki eşyaları, sonra 2 ile 3’tekileri, en son 3 ile 4’tekileri değiştirecek.\n\nBora ise önce kuşla gülün, sonra gülle kupanın, en son kupayla maskenin yerini değiştirecek; bu eşyaları o anda nerede bulursa bulsun.\n\nİkisi de kendi listesinin sırasını koruyor, ama birinin iki hareketi arasına ötekinin hareketleri girebiliyor. Aynı anda hareket yapılmıyor ve altı değişimin hepsi tam bir kez tamamlanıyor. Sahne amiri hareketlerin hangi sırayla iç içe geçtiğini kaybetmiş. Perde açılınca ne göreceğimizi yine de kesin söyleyebilir miyiz?",
+    "cevap": "Evet: eşyalar yine kuş, gül, kupa, maske sırasında olur. Aylin’in herhangi bir hareketiyle Bora’nın herhangi bir hareketi, hangi sırada yapılırsa yapılsın aynı sonucu verir: biri belirli iki yeri, öteki belirli iki eşyayı değiştirir. Bu nedenle iki kişinin kendi iç sırasını bozmadan Aylin’in bütün hareketlerini önce, Bora’nınkileri sonra yapılmış gibi düşünebiliriz. Aylin tek başına bitirince sıra gül, kupa, maske, kuş olur. Bora’nın üç değişimi bunu kuş, gül, kupa, maske sırasına geri getirir. Araya girmelerin sayısı bu sonucu değiştirmez.\n\nKritik fark, yer numarasıyla eşya adının farklı türden adresler olmasıdır. Aylin’in iki yere uyguladığı değişim, Bora eşyaları önce değiştirse de sonra değiştirse de aynı son düzene varır. Her komşu Aylin/Bora hareketini bu nedenle sırada yer değiştirebiliriz. Tek tek bu değişikliklerle bütün Aylin hareketleri sola, bütün Bora hareketleri sağa toplanır; hiç kimsenin kendi listesindeki sıra ters dönmez. Bundan sonra yalnız iki kısa diziyi izlemek yeterlidir. Yalnız birkaç örnek hareket sırası denemek bütün izinli iç içe geçişler için kanıt olmaz.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-Z6-Y01",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Konumları değiştirme ile eşya kimliklerini değiştirme birbiriyle değişmelidir. Kendi iç sıraları bozulmadan A hareketleri başa taşınabilir. A'nın toplam döndürmesini B'nin toplam kimlik değişimi geri alır. Metindeki evrensel çıkarım geçerli.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/zor_kurgu_2026-12-06/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bu çalışma için ortak geliştirilmiş olay ve işlem modeli; genel sıralama ilkeleri yeni teorem olarak sunulmuyor.",
+      "kaynakNotu": "Kaynak kimliği: P-Z6-Y01. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Aylin konumları, Bora nesne adlarını permüte eder; bu iki işlem türü birbirleriyle değişmelidir, dolayısıyla iç içe sıra sonuç değiştirmez. Aylinin3 hareketi tek başına başlangıç sırasını gül,kupa,maske,kuş yapar. Boranın3 nesne değişimi bu sıralamayı tekrar kuş,gül,kupa,maske yapar. Her iki kişinin kendi iç sırası korunduğundan tüm iç içe geçişlerde aynı sonuç elde edilir.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 7cadd9fb8e34",
+          "summary": "Konumları değiştirme ile eşya kimliklerini değiştirme birbiriyle değişmelidir. Kendi iç sıraları bozulmadan A hareketleri başa taşınabilir. A'nın toplam döndürmesini B'nin toplam kimlik değişimi geri alır. Metindeki evrensel çıkarım geçerli.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-Z6-Y01",
+      "questionHash": "f5c2fabdfbc2f1ecc84262d4de8e5535c2c6ef7fe2e189f565a2026d2abe0a01",
+      "contentHash": "7cadd9fb8e34bbf1712631c3112faa48470dba670c4fb9c9858909698680abcc",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-004",
+    "no": 2,
+    "ad": "Üç editörün nüshaları",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir romancı, yayımlanmamış kitabının üç nüshasını üç editöre verecek. Her editör yalnız kendisine verilen nüshaya erişebiliyor. Romancı istediği kadar küçük fark yerleştirebilir; fakat işaretlediği her noktada yalnız iki olası metin kullanacak ve üç nüshaya bunlardan birini yazacak.\n\nKitabı ya tek bir editör ya da birlikte hareket eden iki editör sızdırıyor. Korsan metni hazırlarken her işaretli noktada ellerindeki nüshalardan birindeki metni aynen seçmeleri gerekiyor; üçüncü bir seçenek uyduramıyorlar. Romancı bütün işaretleri ve hangi nüshaya ne yazdığını biliyor; elindeki tek kanıt korsan metin.\n\n“Yeterince işaret koyarsam, korsan metin nasıl birleştirilmiş olursa olsun, sızdıranlardan en az birinin adını masum birini suçlama riski olmadan kesin söyleyebilirim,” diyor.\n\nBunu garanti eden bir nüsha düzeni kurulabilir mi?",
+    "cevap": "Hayır. İşaret sayısını artırmak bu garantiyi sağlayamaz. Her noktada üç nüshadan en az ikisi aynı seçeneği taşır. Şimdi her noktada o çoğunluk seçeneğini alan olası bir korsan metin düşün. Hangi iki editörü seçersen seç, bu iki kişinin elinde o noktadaki çoğunluk seçeneği mutlaka vardır. Dolayısıyla aynı korsan metin A ile B, A ile C veya B ile C tarafından hazırlanmış olabilir. Bu üç olasılığın hepsinde ortak olan tek bir editör yoktur. Herhangi bir isim söylersen, o kişinin masum kaldığı bir çift aynı metni üretebilir.\n\nÖnce tek noktaya bakılır: yalnız iki seçenek kullanıldığı için üçünün birbirinden farklı olması mümkün değildir; bir seçenek en az iki nüshada bulunur. Üç kişiden hangi ikisi alınırsa alınsın o seçeneği taşıyanlardan en az biri çifte girer. Bunu her noktada ayrı ayrı uygulayınca bütün çoğunluk metni her çiftin izinli seçimleriyle üretilebilir. Editörlerin üçüncü nüshayı görmesi veya çoğunluk metnini bilinçli tasarlaması şart değildir: gözlenen metnin bu üç ayrı çiftle de uyumlu olması kesin suçlamayı engeller. Soru bütün izinli birleştirmelerde garanti istediğinden, böyle bir ortak olasılığın varlığı yeterlidir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-Z6-R01",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Her iki editörlü koalisyon her konumdaki üçlü çoğunluk seçeneğini üretebilir. Böylece tüm işaretlerin çoğunluk metni AB,AC,BC kaynak gruplarının her biriyle uyumludur;bu üç grubun ortak editörü yoktur. Editörün üçüncü metni bilmesi gerekmediği açıklaması da doğru:imkânsızlık,aynı kanıtın mümkün oluşuna dayanır.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/zor_kurgu_2026-12-06/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bu çalışma için olay modeli ve kanıt kurgusu; genel belge parmak izi ailesi bilinen bir aile.",
+      "kaynakNotu": "Kaynak kimliği: P-Z6-R01. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Her noktada3 nüshadaki iki sembolden çoğunlukta olanı seçerek bir korsan metin oluştur. Her iki editör çiftinin elinde her noktada bu çoğunluk sembolü bulunur:3 kişinin2si çoğunluğu taşıdığı için hiçbir çift ikisini de dışlayamaz. Dolayısıyla aynı korsan metin AB,AC veBC çiftlerinin her birince üretilebilir. Bu üç şüpheli kümesinin ortak kişisi yoktur; kimin adı verilirse onu dışlayan bir çift mümkündür. Masumu suçlamadan bir isim garanti etmek imkânsızdır.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 7837a8da8325",
+          "summary": "Her iki editörlü koalisyon her konumdaki üçlü çoğunluk seçeneğini üretebilir. Böylece tüm işaretlerin çoğunluk metni AB,AC,BC kaynak gruplarının her biriyle uyumludur;bu üç grubun ortak editörü yoktur. Editörün üçüncü metni bilmesi gerekmediği açıklaması da doğru:imkânsızlık,aynı kanıtın mümkün oluşuna dayanır.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-Z6-R01",
+      "questionHash": "35f9b3640fca67dc640ab89bc5b9a83672d966634143f542e9e18e9ae5505eea",
+      "contentHash": "7837a8da83256912afa2e6fb7addb7c1657026a29fd57901021a7317d832565c",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-005",
+    "no": 3,
+    "ad": "Çatıdaki beş isimsiz kablo",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir elektrikçi çatıda, bodruma kadar inen beş kablonun uçlarını buluyor. Bodrumdaki beş uçla hangilerinin eşleştiği bilinmiyor. Kablolar sağlam, aynı renkte ve duvarın içinde izlenemiyor. Elektrik kapalı. Elektrikçi uçları geçici olarak birbirine bağlayabilir; elindeki test cihazı, aynı yerdeki iki uç arasında bir bağlantı yolu olup olmadığını gösteriyor. Çatıda başlayan elektrikçi yalnızca bir kez bodruma inip çatıya dönerek, aynı kablonun iki ucuna aynı etiketi yapıştırabilir mi? Yardımcı, telefon ve uzaktan kumandalı cihaz yok. İş yalnız etiketlemek; geçici bağlantıları sonradan sökmek bu sınava dahil değil.",
+    "cevap": "Evet. Çatıda iki ayrı kablo çifti oluşturup bir kabloyu tek bırakır; hangi uçların ilk çiftler olduğunu not eder. Bodruma iner: test cihazıyla iki çifti ve tek ucu ayırt eder. Tek uca 1, çiftlerden birinin uçlarına 2 ve 3, öbür çiftin uçlarına 4 ve 5 etiketlerini takar. Bodrumda 1'i 2'ye, 3'ü 4'e bağlar; 5'i tek bırakır. Çatıya dönünce ilk bağlantıları söker. Başta tek bıraktığı kablo 1'dir. Testte ona bağlanan uç 2'dir. 2'nin ilk eşinin 3 olduğunu eski notundan bilir. Testte 3'e bağlanan uç 4'tür. Onun ilk eşi de 5'tir.\n\nİlk ve ikinci eşleştirmeler tek uzun zincir oluşturur. Başlangıçtaki tek kablo zincirin bilinen başlangıcıdır; eski çift ve yeni çift bilgilerini sırayla kullanmak bütün etiketleri belirler. Her kabloyu başlangıçta tek başına tanımak gerekmez.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-R01",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "İlk çatı eşlemesi ve ikinci bodrum eşlemesi,başta tek kalan kablodan başlayıp eski/yeni bağlantıyı sırayla izleyen beşli zincir oluşturuyor. Üst bağlantılar kaldırılınca test alt çiftleri okur;ilk çift notları yönü sürdürür. Bir iniş-bir çıkış yeterli;son bodrum bağlantılarını sökmek sınavdan açıkça çıkarılmış.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı problem; özgünlük iddiası yok",
+      "kaynakNotu": "Kaynak kimliği: P-D5-R01. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Çatıda başlangıç tekli ucun A olduğu bilinir. A ile bağlı uç X1dir; X1in ilk çatı grubundaki eşi X2dir. X2 ile bağlı öteki uç Y1, onun ilk çatı grubundaki eşi Y2dir. Böylece bütün uçlar bodrumdaki geçici etiketlerle eşleşir. Bodrum testleri başlangıçtaki çatı bağlantılarıyla grupları verir; dönüşte onları sökmek alttaki çapraz bağlantıların ayırt edilmesini sağlar.",
+          "objections": [
+            "Bodrumdaki bağlantılar yapılırken geçici test kabloları dışında ek yollar kalmamalı.",
+            "Güvenli enerji kesimi soruda sağlanmış."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 4f2e1d00f131",
+          "summary": "İlk çatı eşlemesi ve ikinci bodrum eşlemesi,başta tek kalan kablodan başlayıp eski/yeni bağlantıyı sırayla izleyen beşli zincir oluşturuyor. Üst bağlantılar kaldırılınca test alt çiftleri okur;ilk çift notları yönü sürdürür. Bir iniş-bir çıkış yeterli;son bodrum bağlantılarını sökmek sınavdan açıkça çıkarılmış.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-R01",
+      "questionHash": "aa986e5d1a1314af59a374f181837ac3b927e032b126c8a7d26f0dad72a62d05",
+      "contentHash": "4f2e1d00f131a8aaa2834922e04fb4ddc69d0f6b334faaf5dddc4d7e2b589e28",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-006",
+    "no": 4,
+    "ad": "Dinlenen hatta gizli anlaşma",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Dinleyenlerin komiserlerin özel kanıtları veya listeleri hakkında ek bilgisi yok. Komiserlerin önceden ortak şifresi yok; telefondaki bütün yöntem ve sözler dinleniyor. Listeleri farklı olduğunda ikisi de ortak tek kişiyi öğrenirken, dinleyenlerin en az iki kişi arasında kararsız kalmasını sağlayabilirler mi? Listeler aynıysa mevcut bilgiyle kişiyi ayıramayacaklarını fark edip durmaları yeterli.",
+    "cevap": "Evet. Şüphelileri A–H diye adlandıralım. İlk komiser, kendi iki kişisi bu çiftlerden biri olacak biçimde sekiz kişiyi dört ayrık çifte böler ve dört çifti de söyler. Hangi çiftin kendi listesi olduğunu söylemez. Bütün seçimlerin uygun seçenekler arasından rastgele yapılacağı açıkça kararlaştırılır.\n\nİkinci komiserin iki ismi aynı çiftin içindeyse listelerin aynı olduğunu anlar: gerçek suçlu iki listede de olduğundan başka bir ayrık çift olamaz. Yalnız “Listelerimiz aynı” der; hangi çift olduğunu söylemeden dururlar.\n\nİki ismi farklı çiftlerdeyse, bu iki çifte değmeyen öteki iki çiftten birer isim seçip sahte bir ikili kurar. Gerçek listesi ile sahte ikiliyi, hangisinin hangisi olduğunu açıklamadan birlikte söyler. İlk komiserin kendi çifti bu ikililerden yalnız biriyle kesişir; o kesişimdeki kişi suçludur. İlk komiser böylece suçluyu öğrenmiştir.\n\nŞimdi ilk komiser, kendi çiftini ve sahte ikilinin değdiği çiftlerden rastgele birini, hangisinin kendisininki olduğunu belirtmeden söyler. İkinci komiserin gerçek listesi bu iki çiftten yalnız biriyle kesişir; o da suçluyu bulur.\n\nÖrnek konuşma: İlk komiser “AB / CD / EF / GH” der. İkinci komiser “AC veya EG benim listem” der. İlk komiser “AB veya EF benim çiftim” der. Bu konuşma ilk liste AB, ikinci liste AC, suçlu A iken de; ilk liste EF, ikinci liste EG, suçlu E iken de çıkabilir. İki komiser kendi özel bilgisinden doğru dünyayı ayırır; dinleyen ayıramaz.\n\nGenel olarak son iki açıklama, ilk bölmedeki dört ayrı çifti simetrik biçimde kullanır. Gerçek ve sahte ikilinin rolleri değiştirilince aynı açık konuşmayı veren, farklı suçlulu ikinci bir dünya kalır. Dinleyene hangi ikilinin gerçek olduğunu açan bir seçim veya sıralama kuralı kullanılmamalı.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-S15",
+      "revision": true,
+      "revisionNote": "İlk çözüm turunda bulunan farklı protokol,40320izinli yürütmede sınandı; nihai bağımsız kontrol ayrıca kaydedilir.",
+      "summary": "Yeni protokol geçerli. Farklı listelerde ikinci komiserin gerçek ikilisi ilk bölümlemedeki iki çifte,sahte ikilisi kalan iki çifte dokunur. Birinci komiserin kendi çifti iki ilan edilen ikiliden yalnız gerçekle kesişir. Son ilan,gerçek ikilinin dokunduğu çiftlerden yalnız birini ve sahte ikilinin dokunduğu çiftlerden birini içerir;ikinci komiser kendi listesiyle tek kesişimi bulur. Dinleyici için gerçek/sahte rollerini değiştirip son ilandaki öteki çifti ilk liste yapmak aynı konuşmayı ve farklı suçluyu verir. İlan sırasıyla gerçekliği açığa çıkarmama koşulu son metinde açık;seçimlerin uygun olasılıkları rastgele desteklediği belirtilmiş.",
+      "alternatives": [
+        "Kaynak kaydındaki yedi satırlı eşleştirme tablosuna dayalı yöntem de bütün 336 farklı kesişen liste çiftinde ayrıca doğrulandı; tam anlatım revizyon geçmişinde korunur."
+      ],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı protokolün ayrıntılı Türkçe anlatımı; yeni icat değil.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S15. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. İlk çözüm turunda bulunan farklı protokol,40320izinli yürütmede sınandı; nihai bağımsız kontrol ayrıca kaydedilir.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [
+        "Kaynak kaydındaki yedi satırlı eşleştirme tablosuna dayalı yöntem de bütün 336 farklı kesişen liste çiftinde ayrıca doğrulandı; tam anlatım revizyon geçmişinde korunur."
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Her satır ayrık dört çift ve tabloda28 farklı çift var. Farklı özel listelerin ortak tek kişisi olduğundan ikinci liste ilk satırın iki farklı çiftine dokunur. İki komiser gerçek dörtlü grubu özel bilgileriyle bilir; dinleyen grup kimliğini bilmez. Son iki indeks iki grupta da aynı pozisyonlara uygulanabildiği için farklı suçlulu iki dünya aynı konuşmayı üretir. Verilen tablonun bütün336 farklı,kesişen sıralı liste çifti için konuşmalarını hesapladım:84 açık konuşmanın her birinde tam2 suçlu adayı kaldı;komiser çıkarımında hata çıkmadı.",
+          "objections": [
+            "Kanonik çift/grup sıralaması açık ve herkeste aynı.",
+            "Konuşmacılar gizli doğru grubun numarasını yanlışlıkla açıklamıyor.",
+            "Dinleyenin özel listelere ek bilgisi yok."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: aee05395ac60",
+          "summary": "Yeni protokol geçerli. Farklı listelerde ikinci komiserin gerçek ikilisi ilk bölümlemedeki iki çifte,sahte ikilisi kalan iki çifte dokunur. Birinci komiserin kendi çifti iki ilan edilen ikiliden yalnız gerçekle kesişir. Son ilan,gerçek ikilinin dokunduğu çiftlerden yalnız birini ve sahte ikilinin dokunduğu çiftlerden birini içerir;ikinci komiser kendi listesiyle tek kesişimi bulur. Dinleyici için gerçek/sahte rollerini değiştirip son ilandaki öteki çifti ilk liste yapmak aynı konuşmayı ve farklı suçluyu verir. İlan sırasıyla gerçekliği açığa çıkarmama koşulu son metinde açık;seçimlerin uygun olasılıkları rastgele desteklediği belirtilmiş.",
+          "objections": [
+            "Kuralların mevcut hâlinde karşıörnek bulunmadı. Gerçek ikili her zaman önce söylenirse mahremiyet bozulur;son cümle bunu zaten yasaklıyor."
+          ]
+        }
+      ],
+      "ilkSoru": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Dinleyenlerin komiserlerin özel kanıtları veya listeleri hakkında ek bilgisi yok. Komiserlerin önceden ortak şifresi yok; telefondaki bütün yöntem ve sözler dinleniyor. Listeleri farklı olduğunda ikisi de ortak tek kişiyi öğrenirken, dinleyenlerin en az iki kişi arasında kararsız kalmasını sağlayabilirler mi? Listeler aynıysa mevcut bilgiyle kişiyi ayıramayacaklarını fark edip durmaları yeterli.",
+      "ilkCevap": "Evet. Açık tablo her olası çifti tam bir kez içerir; her satır sekiz kişiyi dört ayrık çifte böler. İlk komiser kendi çiftinin satırını açıklar. İkinci komiserin çifti o satırdaki çiftlerden biriyse 'Listelerimiz aynı' deyip dururlar: ortak suçlu şartı nedeniyle başka bir ayrık çift olamaz. Değilse, ikinci komiserin iki şüphelisi o satırın iki farklı çiftindedir. Bu iki çifti bir grup, kalan iki çifti ikinci grup yapıp yalnız bu bölümlemeyi açıklar. Her iki komiser de kendi özel listesinden hangi dört kişilik grubun doğru olduğunu bilir; dinleyen bilmez. Birinci komiser doğru grubun kendi listesini içeren ilk mi ikinci mi çiftini belirtir. İkinci komiser böylece ilk komiserin çiftini ve ortak suçluyu bilir; suçlunun o çiftte ilk mi ikinci mi isim olduğunu söyler. Birinci de suçluyu öğrenir.\n\nAçık eşleştirme tablosu (A–H sekiz şüphelinin sabit harfleri):\n1: AB / CD / EF / GH\n2: AC / BD / EG / FH\n3: AD / BC / EH / FG\n4: AE / BF / CG / DH\n5: AF / BE / CH / DG\n6: AG / BH / CE / DF\n7: AH / BG / CF / DE\n\nSıralama kuralı:\nİsimlerin açık sırası A,B,C,D,E,F,G,H. Bir çiftin içindeki isimler bu sırada yazılır. Bir grubun iki çifti, çiftlerin ilk isimleriyle sıralanır. İki grup da içlerindeki en küçük isimle sıralanır. 'İlk grup' hiçbir zaman 'doğru grup' demek değildir. İkinci komiser yalnız iki grubu açıklar; hangi grubun kendi listesini içerdiğini açıklamaz.\n\nÖrnek: Birinci liste AB, ikinci liste BC; ortak suçlu B.\nBirinci komiser: “Listem AB / CD / EF / GH satırında.”\nİkinci komiser: “O satırı AB+CD ve EF+GH diye iki gruba ayırıyorum.”\nBirinci komiser: “Benim listem doğru grubun ilk çifti.”\nİkinci komiser: “Suçlu, senin çiftindeki ikinci isim.”\n\nAynı açık konuşma ilk liste EF, ikinci liste FG ve suçlu F iken de çıkar. Dinleyen bu iki dünyayı ayıramaz.\n\nListeler aynıysa:\nİkinci komiserin kendi çifti açıklanan satırda ise, her iki listede gerçek suçlu olduğu ve satırın çiftleri ayrık olduğu için listeler aynıdır. 'Listelerimiz aynı' sözü hangi çiftin ortak olduğunu söylemez. Dinleyici dört olası ortak çift ve bu çiftlerde sekiz olası suçlu ile kalır; komiserler kendi ortak iki kişisini bilir ama hangisinin suçlu olduğunu öğrenemez. Problem bu dalda onlardan kişi seçmelerini istemiyor.\n\nİlk satırdaki dört çift ayrık olduğu için iki farklı özel liste ortak suçluda kesişiyorsa, ikinci listenin iki ucu iki ayrı çifte dağılır. İlk listenin çifti bunlardan biri olmak zorundadır; böylece iki komiser aynı dört kişilik grubu özel olarak tanır. Açık konuşmadaki her tamamlanmış daldan, öteki grupta aynı yerleri seçerek ikinci bir geçerli dünya kurulabilir. Bu ikinci dünya farklı bir suçlu içerir ama aynı açık sözleri üretir. Dinleyen yalnız yöntem bildiği için bu iki dünyayı ayıramaz.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S15",
+      "questionHash": "6f963a106fa489e30b09327087c12ac900a2bba4f40f45d4dfaf59393e46def6",
+      "contentHash": "aee05395ac60f3a3cbf51b02baafbddf3a8c2db3a2e59162cf69193db04f413e",
+      "firstAttemptFamiliarity": "yeni"
+    }
+  },
+  {
+    "id": "G6-007",
+    "no": 5,
+    "ad": "Herkes duydu, yalnız iki kişi anladı",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Birden yediye kadar numaralı yedi kart dağıtılıyor. Ada ve Bora üçer, Cem bir kart alıyor. Herkes yalnız kendi kartlarını görüyor. Ada ile Bora herkesin duyduğu açıklamalar yaparak birbirinin bütün kartlarını öğrenmek istiyor. Cem ise kendi kartı dışındaki hiçbir kartın kime ait olduğunu kesin öğrenmemeli. Önceden gizli şifreleri yok; kullanacakları yöntemi Cem de biliyor. Böyle bir konuşma mümkün mü?",
+    "cevap": "Mümkün. Ada kendi elini içeren ve her iki kartı yalnız bir kez birlikte bulunduran yedi üçlüden oluşan bir liste seçip açıklar. Örnek liste: 123,145,167,246,257,347,356. 'Elim bunlardan biri' der. Bora'nın eline değmeyen tek üçlü Ada'nın elidir. Bora sonra Cem'in kartının numarasını açıklar; Ada kalan üç kartın Bora'da olduğunu bulur.\n\nAda'nın gerçek eli listedeki bir çizgidir; Bora'nın üç kartı o çizginin dışında olduğu için yalnız gerçek çizgiyle kesişmez. Cem kendi numarasını içeren üçlüleri çıkarınca dört olası el kalır; bilmediği her kart bu ellerin ikisinde bulunur ve ikisinde bulunmaz. Listenin gerçek ele göre mümkün seçenekler arasından rastgele seçilmesi, liste seçiminin gizli ek kural olarak bilgi sızdırmasını engeller.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-S07",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Verilen yedi üçlü bir Fano düzlemi oluşturur. Bora'nın üç kartından kaçınan tek listedeki üçlü Ada'nın elidir. Cem numarasını öğrendiğinde Ada,Bora'nın elini tamamlar;Cem zaten kendi kartını bildiği için ikinci konuşma ona yeni kart bilgisi vermez. Cem'in numarasını içermeyen dört Ada eli,kalan her kartı iki kez içerip iki kez dışlar. Uygun listenin rastgele seçilmesi şartı yan kanalı kapatıyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı problem; yeni üretim değil.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S07. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Örnek Fano aile:123,145,167,246,257,347,356. Her iki üçlü kesişir; bu yüzden Boranın3 kartından kaçınan iki ayrı üçlü olamaz, yoksa kalan4 kart içinde iki üçlü en az2 ortak nokta taşır ve Fano özelliğini bozar. Gerçek Ada üçlüsü var olduğundan tek kalır. Cem kendi kartını içermeyen4 olası Ada üçlüsü görür; diğer her kart bu4 üçlünün tam2sinde bulunur. Böylece hiçbir kartın Ada/Bora sahibi kesinleşmez. Boranın duyurusu Cemin zaten bildiği karttır.",
+          "objections": [
+            "Yöntem her ele uygulanacak biçimde yeniden etiketlenmeli; Ada hangi üçlünün gerçek olduğunu söylemez.",
+            "Önceden gizli şifre gerekmez; mümkün bütün etiketlemeler açık yöntemin parçasıdır."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 7a4d8dd18f7b",
+          "summary": "Verilen yedi üçlü bir Fano düzlemi oluşturur. Bora'nın üç kartından kaçınan tek listedeki üçlü Ada'nın elidir. Cem numarasını öğrendiğinde Ada,Bora'nın elini tamamlar;Cem zaten kendi kartını bildiği için ikinci konuşma ona yeni kart bilgisi vermez. Cem'in numarasını içermeyen dört Ada eli,kalan her kartı iki kez içerip iki kez dışlar. Uygun listenin rastgele seçilmesi şartı yan kanalı kapatıyor.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S07",
+      "questionHash": "8eb7fe5582cc2085de4bc4e030e0561eb14d1f2ba1bd371bf78f99031a06100e",
+      "contentHash": "7a4d8dd18f7becc9366bf1346da9ed5973118cc45cb691e229e7271a15459a89",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-008",
+    "no": 6,
+    "ad": "Asistanın sakladığı beşinci kart",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Seyirci normal desteden istediği beş kartı seçiyor. Sihirbaz bunları görmüyor. Asistan beş kartı görüyor; birini saklıyor, kalan dördünü sırayla açık veriyor. Sihirbaz hiçbir işaret, konuşma veya gizli cihaz olmadan saklanan kartı söylüyor. Kartlar işaretli değil; tek iletişim dört açık kartın hangileri olduğu ve sırası. Önceden nasıl bir yöntem kararlaştırmış olabilirler?",
+    "cevap": "Beş kartın en az ikisi aynı türdendir: kupa, karo, sinek veya maça. Bu ikilinin değerlerini A,2,3,…,10,J,Q,K sıralı bir halka üzerinde düşün. İki yöndeki uzaklıkların toplamı13 olduğu için yönlerden biri1 ile6 arasındadır. Asistan o kısa yönün başlangıcını ilk kart olarak gösterir, sonundaki kartı saklar.\n\nKalan üç kartı önceden kararlaştırılan bir toplam sıraya göre küçük, orta, büyük diye ayırırlar; eşit değerlerde tür sırası kullanılır. Üç kartın altı olası dizilişini1–6 uzaklıklarına eşlerler. Örneğin küçük-orta-büyük=1, küçük-büyük-orta=2, orta-küçük-büyük=3, orta-büyük-küçük=4, büyük-küçük-orta=5, büyük-orta-küçük=6.\n\nSihirbaz ilk karttan saklanan kartın türünü öğrenir; sonraki üç kartın sırasından uzaklığı okur. İlk kartın değerinden halkada o kadar ilerler. Böylece saklanan kart tekleşir. Buradaki iletişim, gösterilen kartların seçimi ve sırasıdır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-S12",
+      "revision": true,
+      "revisionNote": "Uzaklığın nasıl kodlandığı, aynı değerlerin nasıl sıralandığı ve çözümün tamamı belirtildi.",
+      "summary": "Beş kart/dört tür güvercin yuvasıyla aynı türden çift verir.13lü halkada iki karşılıklı ileri uzaklık d ve13−ddir; başlangıcı uygun uç seçince1..6kodu elde edilir. Artan değer+tür toplam sırası kalan3farklı kartı bağsız sıralar ve6permütasyon tam6uzaklığı kodlar. Dekoder yalnız4açık karta bakar; gizli kart veya seçilen alternatif çift bilgisine ihtiyacı yoktur.",
+      "alternatives": [
+        "Altı permütasyona başka ortak1..6eşlemesi de seçilebilir."
+      ],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı klasik; yeni üretim olarak sayılmamalı.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S12. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Uzaklığın nasıl kodlandığı, aynı değerlerin nasıl sıralandığı ve çözümün tamamı belirtildi.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [
+        "Altı permütasyona başka ortak1..6eşlemesi de seçilebilir."
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Beş kart dört türe dağıldığından aynı türden iki vardır.13değeri çemberde düşünün; iki yöndeki pozitif farkların toplamı13olduğu için biri1..6dır. O yöndeki başlangıç kartını ilk gösterin, ilerideki kartı saklayın. Kalan üç kartı önceden ortak tam desteye göre küçük-orta-büyük diye sıralayın;123,132,213,231,312,321permütasyonları sırasıyla1..6kodlasın. Sihirbaz ilk kartın türünde değerini kod kadar mod13artırır.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: abc33068b3d9",
+          "summary": "Beş kart/dört tür güvercin yuvasıyla aynı türden çift verir.13lü halkada iki karşılıklı ileri uzaklık d ve13−ddir; başlangıcı uygun uç seçince1..6kodu elde edilir. Artan değer+tür toplam sırası kalan3farklı kartı bağsız sıralar ve6permütasyon tam6uzaklığı kodlar. Dekoder yalnız4açık karta bakar; gizli kart veya seçilen alternatif çift bilgisine ihtiyacı yoktur.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Seyirci normal desteden istediği beş kartı seçiyor. Sihirbaz bunları görmüyor. Asistan beş kartı görüyor; birini saklıyor, kalan dördünü sırayla açık veriyor. Sihirbaz hiçbir işaret, konuşma veya gizli cihaz olmadan saklanan kartı söylüyor. Kartlar işaretli değil; tek iletişim dört açık kartın hangileri olduğu ve sırası. Önceden nasıl bir yöntem kararlaştırmış olabilirler?",
+      "ilkCevap": "Beş kartta aynı türden iki kart mutlaka vardır. Bu ikisinden birini saklar, diğerini ilk gösterir. On üç değeri halka sayarak gösterilenden saklanana ileri uzaklığı bir ile altı arasına düşürecek yönü seçer. Diğer üç kartı önceden kararlaştırılmış altı sıradan biriyle vererek bu uzaklığı bildirir. İlk kart türü ve başlangıç değerini, sonraki üçün sırası uzaklığı taşır.\n\nAsistanın iletişimi yalnız sıralama değildir; hangi kartı sakladığını da seçer. Aynı türden ikilinin kısa yönü altı olasılığa, kalan üç kartın sırası da altı mesaja karşılık gelir.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S12",
+      "questionHash": "45b7edfd92ca5a9da285256203e294cddd13e87db403d4b5a3f8850b8ee2a823",
+      "contentHash": "abc33068b3d924ef4f2413ed9355bff6ce8f04cc3b26b062f8bea246705c552d",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-009",
+    "no": 7,
+    "ad": "Kazandıran hamleyi bilmeden kazanılabileceğini bilmek",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "İki kişi karelere ayrılmış dikdörtgen çikolatadan sırayla parça koparıyor. Seçilen kareyle birlikte onun sağındaki, üstündeki ve sağ üst bölgesindeki bütün kareler alınır. Sol alt kare acıdır; onu almak kaybettirir. Başlangıçta birden fazla kare vardır. İlk oyuncu, kazanacağı ilk hamleyi henüz bulamamış olsa bile doğru oynarsa kazanabileceğinden nasıl emin olabilir?",
+    "cevap": "Önce yalnız sağ üst kareyi aldığını düşünsün. Bu hamle kazandırıyorsa mesele bitti. Kaybettiriyorsa rakibin buna karşı kazandıran bir cevabı vardır. O cevap, ilk oyuncunun başlangıçta doğrudan yapabileceği bir hamledir; çünkü sağ üst kareyi de zaten kaldırır. İlk oyuncu o cevabı ilk hamlesi olarak kullanabilir. Dolayısıyla ilk oyuncunun en az bir kazandıran hamlesi mutlaka vardır.\n\nRakibin varsayılan kazanma planının ilk adımı başlangıçta da uygulanabilir; bu, ilk oyuncunun hiç kazanma yolu olmadığı varsayımını bozar.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D5-S08",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Oyun sonlu ve beraberliksizdir. Yalnız sağ üst kareyi almak ya kazanandır ya da rakibe kazandıran bir hamle bırakır. Rakibin böyle bir cevabı zehirli kareyi almaz;başlangıçta doğrudan uygulanınca sağ üstü de zaten kaldırdığı için aynı kaybeden konumu rakibe verir. Kanıt ilk hamleyi hesaplamaz ama kazandıran hamlenin varlığını sağlar.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen soyut oyun problemi.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S08. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Sonlu, beraberliksiz oyunda her konum kazanan veya kaybedendir. Üst sağ tek kareyi alma hamlesini düşün. Bu hamle kazanıyorsa yeter. Kaybettiriyorsa rakibin onu kazanan konuma götüren bir cevabı vardır. İlk oyuncu bu cevaptaki kareyi en baştan alabilirdi: her yasal kesim üst sağ kareyi de içerdiği için aynı son konum elde edilir. Böylece rakibe kaybeden konum bırakır. Dolayısıyla bütün ilk hamlelerin kaybetmesi imkânsızdır.",
+          "objections": [
+            "Dikdörtgenin en az2 kare olması ilk üst sağ karenin acı kare olmamasını sağlar."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 4cbf9e48d80a",
+          "summary": "Oyun sonlu ve beraberliksizdir. Yalnız sağ üst kareyi almak ya kazanandır ya da rakibe kazandıran bir hamle bırakır. Rakibin böyle bir cevabı zehirli kareyi almaz;başlangıçta doğrudan uygulanınca sağ üstü de zaten kaldırdığı için aynı kaybeden konumu rakibe verir. Kanıt ilk hamleyi hesaplamaz ama kazandıran hamlenin varlığını sağlar.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S08",
+      "questionHash": "fe3d076e43d8800c79800d0529352718943e1587d5c4aa211d4bca1974f1c8f1",
+      "contentHash": "4cbf9e48d80a82180031268bc6f3a565b510c8d74be2d9e88e57152958649758",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-010",
+    "no": 8,
+    "ad": "Hediyelerin yalnız uçları",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir masada yan yana çift sayıda açık hediye çeki var. Değerleri farklı olabilir ama negatif değildir. İki kardeş sırayla yalnız sol veya sağ uçtaki çeki alabilecek. İlk başlayan, çeklerin dizilişi ne olursa olsun toplam değerin en az yarısını alacağı bir plan kurabilir mi?",
+    "cevap": "Evet. Başlangıçtaki tek sıralı ve çift sıralı çekleri ayrı düşünür; toplamı daha büyük olan grubu hedefler. İlk uçtan doğru grubu alarak başladığında her kendi sırasında yine o gruptan bir uç bulur. Rakibin her hamlesi öteki gruptan olmak zorunda kalır. Böylece seçtiği başlangıç grubunun tamamını alır.\n\nÇift uzunluklu sıranın iki ucu farklı türdendir. İlk oyuncunun hamlesinden sonra kalan sıranın iki ucu aynı, rakibin zorunlu olarak alacağı türdendir; bu döngü sürer.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-S09",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "İlk çift uzunluklu dizinin uçları karşıt başlangıç pariteleridir. Hedef parite alınınca rakipte kalan uçların ikisi diğer paritedendir. Döngü her turda yeniden kurulur;ilk oyuncu büyük parite toplamını eksiksiz alır ve en az yarıya erişir.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen oyun stratejisinin yeniden anlatımı.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S09. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Başta uçlar zıt paritededir. Seçilen parite alınınca rakibe aynı öteki pariteden iki uç kalır; rakibin ardından tekrar zıt pariteli uçlar oluşur. İlk oyuncu seçtiği paritedeki bütün çekleri alır; bunların toplamı toplam değerin en az yarısıdır.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: dad10f1d66c2",
+          "summary": "İlk çift uzunluklu dizinin uçları karşıt başlangıç pariteleridir. Hedef parite alınınca rakipte kalan uçların ikisi diğer paritedendir. Döngü her turda yeniden kurulur;ilk oyuncu büyük parite toplamını eksiksiz alır ve en az yarıya erişir.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S09",
+      "questionHash": "88fd709ffaa4e4cf14665c11c7fca315f01eb56887826b9e67494fd36f7a6023",
+      "contentHash": "dad10f1d66c2ae0862ae4d1cdad2f9df8e9543c73344b3be0d463ea92eb49fb2",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-011",
+    "no": 9,
+    "ad": "Kesişmeyen kablolar",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir açık hava sergisinde zemine sabitlenmiş altı lamba ve altı priz var. Her lambaya bir priz bağlanacak, her priz yalnız bir kez kullanılacak. Zemin düz ve engelsiz; bütün bağlantı noktaları birbirinden ayrı. Kablolar yerde dümdüz uzanacak; yerden kaldırılamayacak ve birbirinin üzerinden geçemeyecek. Yerleri yeniden seçmek yasak. Teknik sorumlu, yerleşimi henüz görmeden 'Her durumda bunu yapabiliriz' diyor. Üç bağlantı noktasının aynı doğru üzerinde bulunmadığı biliniyorsa sorumlu haklı mı?",
+    "cevap": "Evet. Bütün olası eşleştirmeler içinde toplam kablo uzunluğu en kısa olanı seç. İki kablo kesişseydi o ikisinin prizlerini çapraz biçimde değiştirerek toplam yolu kısaltabilirdin. Bu, en kısa seçildiğiyle çelişir. Dolayısıyla en kısa eşleştirmede kesişme yoktur.\n\nKesişme noktasında iki bağlantının uçlarını yeniden eşleştirmek, iki kırık yolu iki düz kirişe dönüştürür; üç nokta doğrusal olmadığından toplam uzunluk kesin azalır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D5-Y06",
+      "revision": true,
+      "revisionNote": "Düz ve engelsiz zemin ile ayrı bağlantı noktaları açıklaştırıldı.",
+      "summary": "Revize metindeki düz,engelsiz zemin ve ayrı noktalar,minimum uzunluklu eşleşmenin bütün doğru parçalarını uygulanabilir yapıyor. Kesişen iki bağlantı prizleri değiştirince daha kısa olur;üç noktanın doğrusal olmaması sıkı üçgen eşitsizliğini sağlar. En kısa eşleme sonlu720 aday arasında var ve kesişmesizdir.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen geometrik eşleştirme ilkesine dayalı sergi kurgusu.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y06. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Düz ve engelsiz zemin ile ayrı bağlantı noktaları açıklaştırıldı.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Sonlu6! eşleştirmeden en kısa toplamlısını seç. İki kablo iç noktada kesişse, kesişen lamba-priz eşlerini çapraz değiştirince üçgen eşitsizliğiyle toplam uzunluk kesin azalır. Üç noktanın doğrusal olmaması eşitlik/üst üste gelme durumunu önler. Bu minimumluğa aykırıdır.",
+          "objections": [
+            "Düzlemde başka engeller veya dış sınır kısıtları verilmemiş."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 83d195c4f06b",
+          "summary": "Revize metindeki düz,engelsiz zemin ve ayrı noktalar,minimum uzunluklu eşleşmenin bütün doğru parçalarını uygulanabilir yapıyor. Kesişen iki bağlantı prizleri değiştirince daha kısa olur;üç noktanın doğrusal olmaması sıkı üçgen eşitsizliğini sağlar. En kısa eşleme sonlu720 aday arasında var ve kesişmesizdir.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Bir açık hava sergisinde zemine sabitlenmiş altı lamba ve altı priz var. Her lambaya bir priz bağlanacak, her priz yalnız bir kez kullanılacak. Kablolar yerde dümdüz uzanacak; yerden kaldırılamayacak ve birbirinin üzerinden geçemeyecek. Yerleri yeniden seçmek yasak. Teknik sorumlu, yerleşimi henüz görmeden 'Her durumda bunu yapabiliriz' diyor. Üç bağlantı noktasının aynı doğru üzerinde bulunmadığı biliniyorsa sorumlu haklı mı?",
+      "ilkCevap": "Evet. Bütün olası eşleştirmeler içinde toplam kablo uzunluğu en kısa olanı seç. İki kablo kesişseydi o ikisinin prizlerini çapraz biçimde değiştirerek toplam yolu kısaltabilirdin. Bu, en kısa seçildiğiyle çelişir. Dolayısıyla en kısa eşleştirmede kesişme yoktur.\n\nKesişme noktasında iki bağlantının uçlarını yeniden eşleştirmek, iki kırık yolu iki düz kirişe dönüştürür; üç nokta doğrusal olmadığından toplam uzunluk kesin azalır.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y06",
+      "questionHash": "9a6ea4186cfcfdd17c47e149dfb77a5080f00076a87f8af6560ada90b6caf0a0",
+      "contentHash": "83d195c4f06be80b2d432cad84722c87bcda81390518306dea21ca3a3c9a855c",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-012",
+    "no": 10,
+    "ad": "Kesilmeyen taş yolu",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir usta, 6'ya 6 küçük kareden oluşan avluyu ikişer kare kaplayan 18 dikdörtgen taşla boşluksuz döşemiş. Belediye, avluyu boydan boya düz bir çizgiyle iki parçaya ayıracak; çizgi yalnız kare sınırlarından geçebilir. Usta, 'Taşları öyle kilitledim ki hangi yatay veya dikey hattı seçersen seç en az bir taşı kesersin' diyor. Bu iddia doğru olabilir mi?",
+    "cevap": "Hayır. Avluda beş iç yatay ve beş iç dikey hat var: toplam on hat. Herhangi bir hat avluyu ikiye ayırdığında, bir tarafta 6×k kadar, yani çift sayıda kare kalır. Bu tarafta bütünüyle duran her taş iki kare kaplar. Hattı aşan her taş ise bu tarafta bir kare bırakır. Dolayısıyla hattı aşan taş sayısı çift olmalı. Sıfır değilse en az ikidir.\n\nOn hattın hepsi engellenseydi en az20 taş gerekirdi. Çünkü her1×2 taş, bu iç hatlardan yalnız birini aşabilir. Oysa18 taş var. En az bir hat hiçbir taşı kesmeden geçer.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D5-Y15",
+      "revision": true,
+      "revisionNote": "Parite gerekçesi ve her taşın yalnız bir hattı aşabilmesi açıkça yazıldı.",
+      "summary": "6×k taraf alanı her iç hatta çifttir. Tam domino taşları2,çizgiyi aşanlar1 kare katkısı verdiğinden aşan sayısı çifttir. Her engelli çizgi en az2 ayrı taş ister ve her1×2 taş yalnız bir iç çizgiyi aşar.10 çizgi için20 taş gerekirdi;18 yetmez. Revize parite açıklaması doğru.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı matematik problemi.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y15. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Parite gerekçesi ve her taşın yalnız bir hattı aşabilmesi açıkça yazıldı.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Beş yatay beş dikey10 iç hat vardır. Her hat bir tarafta6k kare bırakır; bu çift sayı olduğundan hattı geçen domino sayısı da çifttir. Her hattı en az bir taş kesse her hat en az2 taş keser ve toplam en az20 kesişme gerekir. Oysa her domino tam bir iç hattı geçer;18 domino yalnız18 kesişme sağlar. Çelişki.",
+          "objections": [
+            "İç hatlar kastedilir; dış kenarı seçmek zaten önemsizdir."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 0b223b58d8dd",
+          "summary": "6×k taraf alanı her iç hatta çifttir. Tam domino taşları2,çizgiyi aşanlar1 kare katkısı verdiğinden aşan sayısı çifttir. Her engelli çizgi en az2 ayrı taş ister ve her1×2 taş yalnız bir iç çizgiyi aşar.10 çizgi için20 taş gerekirdi;18 yetmez. Revize parite açıklaması doğru.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Bir usta, 6'ya 6 küçük kareden oluşan avluyu ikişer kare kaplayan 18 dikdörtgen taşla boşluksuz döşemiş. Belediye, avluyu boydan boya düz bir çizgiyle iki parçaya ayıracak; çizgi yalnız kare sınırlarından geçebilir. Usta, 'Taşları öyle kilitledim ki hangi yatay veya dikey hattı seçersen seç en az bir taşı kesersin' diyor. Bu iddia doğru olabilir mi?",
+      "ilkCevap": "Hayır. Her iç yatay veya dikey hat, kesişiyorsa en az iki taşı keser; bir taşın yalnız yarısı öte yana geçemez, yoksa kalan karelerin tekliği döşemeyi bozar. On iç hattın hepsini engellemek için en az 20 taş gerekirdi. Oysa 18 taş var. En az bir hat boştur.\n\nHer taş tam bir iç kare hattını örter. On çizgiyi en az ikişer taşla örtmek 20 ayrı taş gerektirir.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y15",
+      "questionHash": "57a3be823e4b3c6f1ad3bb99a26e5c47c8be46c2035053fa957108c895e3ba5d",
+      "contentHash": "0b223b58d8dd4ec1eb202be55ece970d11c4872a9d02b9d1384519ad5cb677a8",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-013",
+    "no": 11,
+    "ad": "Arşivde yalnız bir takas",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir arşiv oyununda sekiz çalışanın dosyaları 1–8 numaralı sekiz çekmeceye birer tane konmuştur. Dosyalar da 1–8 numaralıdır. Her çalışan tek başına girip en çok dört çekmece açarak kendi dosyasını bulmalıdır; çıktığında her şeyi eski yerine koyar ve kimseye haber vermez. Öncesinde ortak bir plan yapabilirler. Bir yardımcı, oyun başlamadan bütün çekmeceleri görebilir ve en fazla bir kez iki dosyanın yerini değiştirebilir. Yerleşim nasıl olursa olsun, bu tek takas herkesi kurtarabilir mi?",
+    "cevap": "Evet. Çalışan kendi numarasındaki çekmeceden başlar; içinden çıkan numaranın çekmecesine geçer ve bu zinciri izler. Yardımcı, dosyaların oluşturduğu numara döngülerini inceler. Dörtten uzun bir döngü varsa, döngüde aralarında dört adım bulunan iki çekmecenin içeriğini değiştirerek uzun döngüyü en çok dörderlik iki döngüye böler. Yoksa değişiklik yapması gerekmez.\n\nSekiz elemanda dörtten uzun iki ayrı döngü olamaz. Tek uzun döngü de bir takasla 4 ve kalan uzunluk olarak bölünür. Bundan sonra herkes kendi numarasını en çok dört adımda bulur.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-Y03",
+      "revision": true,
+      "revisionNote": "Takas yapmanın zorunlu olmadığı açıklaştırıldı.",
+      "summary": "Dört çekmece sınırı döngü uzunluğu sınırıdır. Sekiz elemanda5 veya daha uzun en fazla bir döngü bulunur. O döngüde dört adım aralıklı iki çıkış kenarını,içerikleri takas ederek kesmek4 veL-4 uzunluklu iki döngü üretir;ikisi de en çok4'tür. Revizyondaki 'en fazla bir kez' gerekli sıfır-takas dalını kapsıyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı döngü yönteminin garantili tek-takas varyantı.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y03. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Takas yapmanın zorunlu olmadığı açıklaştırıldı.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Yerleşim bir permütasyondur; çalışan kendi döngüsünü izler ve döngü uzunluğu≤4se dört açışta bulur.8 elemanda4ten uzun en fazla bir döngü bulunur. Uzunluğu5..8 olan döngüde yaklaşık karşılıklı iki konumdaki dosyaları takas etmek döngüyü floor(k/2),ceil(k/2) uzunluklarında iki döngüye böler; ikisi de≤4tür. Uzun döngü yoksa takasa ihtiyaç yok.",
+          "objections": [
+            "Yalnızca iki dosyanın yerini değiştirebilir ifadesi en çok bir takas diye okundu. Tam bir takas zorunluysa da uygun iki kısa döngü birleştirilerek veya≥2 döngü bölünerek sınır korunabilir."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 7c12f6b15ad2",
+          "summary": "Dört çekmece sınırı döngü uzunluğu sınırıdır. Sekiz elemanda5 veya daha uzun en fazla bir döngü bulunur. O döngüde dört adım aralıklı iki çıkış kenarını,içerikleri takas ederek kesmek4 veL-4 uzunluklu iki döngü üretir;ikisi de en çok4'tür. Revizyondaki 'en fazla bir kez' gerekli sıfır-takas dalını kapsıyor.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Bir arşiv oyununda sekiz çalışanın dosyaları 1–8 numaralı sekiz çekmeceye birer tane konmuştur. Dosyalar da 1–8 numaralıdır. Her çalışan tek başına girip en çok dört çekmece açarak kendi dosyasını bulmalıdır; çıktığında her şeyi eski yerine koyar ve kimseye haber vermez. Öncesinde ortak bir plan yapabilirler. Bir yardımcı, oyun başlamadan bütün çekmeceleri görebilir ve yalnızca iki dosyanın yerini değiştirebilir. Yerleşim nasıl olursa olsun, bu tek takas herkesi kurtarabilir mi?",
+      "ilkCevap": "Evet. Çalışan kendi numarasındaki çekmeceden başlar; içinden çıkan numaranın çekmecesine geçer ve bu zinciri izler. Yardımcı, dosyaların oluşturduğu numara döngülerini inceler. Dörtten uzun bir döngü varsa, döngüde aralarında dört adım bulunan iki çekmecenin içeriğini değiştirerek uzun döngüyü en çok dörderlik iki döngüye böler. Yoksa değişiklik yapması gerekmez.\n\nSekiz elemanda dörtten uzun iki ayrı döngü olamaz. Tek uzun döngü de bir takasla 4 ve kalan uzunluk olarak bölünür. Bundan sonra herkes kendi numarasını en çok dört adımda bulur.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y03",
+      "questionHash": "0f43337bc07748e611564d941db670d8ecc57ff9974d78ab3e8c52530ed734c0",
+      "contentHash": "7c12f6b15ad26353000593febcf9f61d8fbfd1fcc845b378662ef71e6fbe6834",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-014",
+    "no": 12,
+    "ad": "İki nöbet listesi",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir klinikte sekiz boş nöbet var. Her nöbet için gönüllü tam iki hemşire var; her hemşire de tam iki farklı nöbete gönüllü olmuş. Başhemşire iki ayrı çizelge hazırlamak istiyor. Her çizelgede her nöbete bir kişi yazılacak ve her hemşire tam bir nöbet alacak. Gönüllüler kim olursa olsun, bunu yapabilecek mi?",
+    "cevap": "Evet. Her nöbeti bir nokta, her hemşireyi başka türden bir nokta düşün; gönüllü olduğu nöbetlerle hemşire arasına çizgi çek. Her noktanın tam iki çizgisi vardır. Bu yüzden yapı ayrı ayrı kapalı halkalardan oluşur. Her halkada nöbet ve hemşire sırayla geldiğinden çizgi sayısı çifttir.\n\nBir halkada çizgileri sırayla kırmızı, mavi, kırmızı, mavi diye işaretle; diğer halkalarda da aynısını yap. Kırmızı bağlantılar ilk çizelgeyi, maviler ikinciyi versin. Her nöbete ve her hemşireye her renkten tam bir çizgi düştüğü için iki çizelge de bütün koşulları sağlar.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-Y11",
+      "revision": true,
+      "revisionNote": "Kısa zincir tarifinin yerine her adımı tanımlı dönüşümlü bağlantı kanıtı yazıldı.",
+      "summary": "Gönüllülük ilişkisi iki parçalı,her düğümü derece2 olan sonlu bir grafiktir;bu nedenle bileşenlerin tamamı döngüdür. Nöbet-hemşire dönüşümü döngüleri çift uzunluklu yapar. Dönüşümlü iki renklendirme her düğümde bir kırmızı,bir mavi verir;iki çizelge her iki tarafta da tam birer görevlendirmedir. Açıklama kapalı halkaların ve çift uzunluğun nedenlerini artık içeriyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen çift dereceli eşleştirme ilkesinden klinik kurgusu.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y11. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Kısa zincir tarifinin yerine her adımı tanımlı dönüşümlü bağlantı kanıtı yazıldı.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Nöbetler ile hemşireleri iki taraflı çizgede bağla. Her düğümün derecesi2 olduğundan her bileşen çift uzunluklu çevrimdir. Çevrim kenarlarını dönüşümlü1. ve2. çizelgeye verince her nöbet ve hemşire her çizelgede tam bir kenara sahip olur. Toplam16 gönüllülük ilişkisi8 hemşire olduğunu da verir.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: f84a5ec8d6de",
+          "summary": "Gönüllülük ilişkisi iki parçalı,her düğümü derece2 olan sonlu bir grafiktir;bu nedenle bileşenlerin tamamı döngüdür. Nöbet-hemşire dönüşümü döngüleri çift uzunluklu yapar. Dönüşümlü iki renklendirme her düğümde bir kırmızı,bir mavi verir;iki çizelge her iki tarafta da tam birer görevlendirmedir. Açıklama kapalı halkaların ve çift uzunluğun nedenlerini artık içeriyor.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Bir klinikte sekiz boş nöbet var. Her nöbet için gönüllü tam iki hemşire var; her hemşire de tam iki farklı nöbete gönüllü olmuş. Başhemşire iki ayrı çizelge hazırlamak istiyor. Her çizelgede her nöbete bir kişi yazılacak ve her hemşire tam bir nöbet alacak. Gönüllüler kim olursa olsun, bunu yapabilecek mi?",
+      "ilkCevap": "Evet. Bir nöbetten bir hemşire seçip ilk çizelgeye yaz; o hemşirenin öteki gönüllü olduğu nöbeti ikinci çizelgeye yaz. O nöbetteki öteki hemşireyi ilkine, onun öteki nöbetini ikinciye geçirerek zinciri sürdür. Zincir başlangıca döner. Kalan bağımsız zincirlerde de aynısını yap.\n\nHer nöbet ve her hemşire iki bağlantılı olduğu için yapı kapalı, nöbet-hemşire diye dönüşümlü döngülerden oluşur. Bağlantıları dönüşümlü iki listeye dağıtmak iki tarafta da birer bağlantı bırakır.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y11",
+      "questionHash": "5180193cca214626df08d4a6104c745b1b5aeafb113b1a0115d2d74d27b49e7d",
+      "contentHash": "f84a5ec8d6de471e6ac7f80f8b3b2a0e403ed9bfdfa7554edb31339f219aa573",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-015",
+    "no": 13,
+    "ad": "Boş depoyla tam tur",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Akaryakıt sıkıntısı sırasında bir adanın çevre yolunda tam tur atman gerekiyor. Yol üzerindeki istasyonlarda kalan yakıtların toplamı tam bir tura yetiyor. Depon boş; fakat yolculuğa hangi istasyondan başlayacağını seçebilirsin. Depo bir turluk yakıtı alabiliyor ve tüketim yol boyunca aynı. İstasyonların aralıkları ve yakıt payları nasıl dağılmış olursa olsun bir başlangıç noktası bulabilir misin?",
+    "cevap": "Evet. Önce depoda fazladan yakıt varmış gibi bir tam tur hayal et; her istasyona varıştaki yakıtı izle. Yakıtın en düşük olduğu istasyonu başlangıç yap. Hayalî yolculukta onun altına hiç inilmediğine göre o noktayı sıfır kabul ederek gerçek yolculuğu tamamlayabilirsin.\n\nToplam alınan ve harcanan yakıt eşit olduğundan bir turdaki net değişim sıfırdır. Yakıt çizgisinin en düşük noktasından başlamak bütün kısmi toplamları sıfır veya pozitif yapar.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-Y16",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Minimum,istasyona yakıt almadan önce varılan seviyeler arasından seçiliyor;bu doğru kesme noktasıdır. Toplam net değişim0 olduğu için buradan başlayan bütün çevrimsel kısmi toplamlar negatif değildir. İstasyonlar arasında yakıt yalnız azalır;en düşük ara değerler varışta oluşur. Gerçek başlangıçta0 yakıtla,toplam toplanan yakıt hiçbir anda bir turluk toplamı aşmayacağından depo sınırı da bozulmaz.",
+      "alternatives": [
+        "Başarısız olunan noktadan sonraki istasyona başlangıcı taşıyan tarama yöntemi"
+      ],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı matematiksel düşünce problemi.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y16. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [
+        "Başarısız olunan noktadan sonraki istasyona başlangıcı taşıyan tarama yöntemi"
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "İstasyon i yakıtı ai ve sonraki mesafenin tüketimi bi olsun. Toplam(ai-bi)=0. Bir turdaki kümülatif toplamın minimumundan başlayınca sonraki bütün kısmi toplamlar minimuma göre negatif olamaz; tur sonundan başa sarılan kısımda toplamın0 olması aynı sonucu verir. Depo negatif olmaz ve tüm yakıt bir turluk olduğundan kapasite de aşılmaz.",
+          "objections": [
+            "İstasyon yakıtı başlarken alınabilir ve yakıt birimi yol tüketimiyle uyumludur."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 4fc49dc4ac9d",
+          "summary": "Minimum,istasyona yakıt almadan önce varılan seviyeler arasından seçiliyor;bu doğru kesme noktasıdır. Toplam net değişim0 olduğu için buradan başlayan bütün çevrimsel kısmi toplamlar negatif değildir. İstasyonlar arasında yakıt yalnız azalır;en düşük ara değerler varışta oluşur. Gerçek başlangıçta0 yakıtla,toplam toplanan yakıt hiçbir anda bir turluk toplamı aşmayacağından depo sınırı da bozulmaz.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y16",
+      "questionHash": "e4ed5f86ef7f010559eefd3e513b8ad5d12c2706a3015951032e704c6ad4e55c",
+      "contentHash": "4fc49dc4ac9d587d5abe9b7afa9a3ef633b58239799ac269dee51210d11f99ee",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-018",
+    "no": 14,
+    "ad": "Tamir ettiği zinciri parçalayan kuyumcu",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir kuyumcunun önünde dörder değil, üçer halkalık dört küçük zincir parçası var. Müşteri bunların on iki halkalık tek bir kapalı kolye yapılmasını istiyor. Kuyumcu üç halkayı açıp yeniden kapatabilecek kadar işçilik ücreti alıyor. Müşteri, dört parçayı birleştirmek için dört bağlantı gerekeceğini söylüyor. Kuyumcu nasıl yapabilir?",
+    "cevap": "Dört parçadan birinin üç halkasını tamamen açar. O parçayı korumaya çalışmaz; üç halkayı bağlayıcı olarak kullanıp kalan üç zincir parçasını birbirine kapalı bir halka şeklinde ekler.\n\nBaşlangıçtaki dört parçanın dördünü de bütün korumak gerekmez. Bir parça bağlantı malzemesine dönüşünce geriye yalnız üç ana parça ve üç birleşme kalır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-Y09",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Bir3halkalı parçanın tüm halkalarını açınca o parça3bağımsız bağlayıcı olur. Kalan3zincir dokuzhalkadır. Bağlayıcıları üç zincirin uçları arasına döngü biçiminde koyup kapatmak9+3=12halkalık tek kapalı kolye üretir. Korunması istenen şey dört eski parçanın bütünlüğü değil12halkanın kullanımıdır.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı klasik; yeniden adlandırma.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-Y09. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Bir zinciri feda edince bağlanacak3sağlam parça kalır. Açılmış3tekil halkanın her biri iki sağlam parçanın uçlarını birleştirir; üçüncü bağlantı çemberi kapatır.9sağlam+3bağlayıcı=12halka, yalnız3açma-kapama.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 03e1b2a48779",
+          "summary": "Bir3halkalı parçanın tüm halkalarını açınca o parça3bağımsız bağlayıcı olur. Kalan3zincir dokuzhalkadır. Bağlayıcıları üç zincirin uçları arasına döngü biçiminde koyup kapatmak9+3=12halkalık tek kapalı kolye üretir. Korunması istenen şey dört eski parçanın bütünlüğü değil12halkanın kullanımıdır.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-Y09",
+      "questionHash": "ddfe9c15bdd2bdd146747440ace971ad355dd308ecd76ab80b70abf7f8899517",
+      "contentHash": "03e1b2a48779f9aba56ab478ab40f0e8038a59e0f5f2ea9b5a3edde566a1f4b4",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-019",
+    "no": 15,
+    "ad": "Oy hakkı olmayan sekreter",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Üç mahalle temsilcisi yeni kültür merkezini seçiyor: eski okul, han ya da istasyon. Ayla okulu hana, hanı istasyona tercih ediyor. Bora hanı istasyona, istasyonu okula tercih ediyor. Cem istasyonu okula, okulu hana tercih ediyor. Karar iki oylamada çıkacak: önce iki bina yarışacak, kazanan üçüncü binayla karşılaşacak. Herkes her oylamada gerçekten daha çok istediği binaya oy verecek. Sekreterin oy hakkı yok; yalnız ilk eşleşmeyi seçebiliyor. Sekreter, bu üç binadan istediği herhangi birini kazandırabilir mi?",
+    "cevap": "Evet. Okulu kazandırmak istiyorsa önce hanla istasyonu oylatır: han kazanır, sonra okula yenilir. Hanı istiyorsa önce okul ile istasyonu oylatır: istasyon kazanır, sonra hana yenilir. İstasyonu istiyorsa önce okul ile hanı oylatır: okul kazanır, sonra istasyona yenilir.\n\nÇoğunluk okulu hana, hanı istasyona, istasyonu okula tercih ediyor. Topluluğun tercihleri bir çember oluşturduğu için son oylamaya kimin kaldığı sonucu değiştiriyor.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D5-S02",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Ayla+Cem okulu hana, Ayla+Bora hanı istasyona, Bora+Cem istasyonu okula tercih eder. Bu2-1lik çevrimde hedef binayı ilk tur dışında bırakıp hedefin yendiği rakibi ilk turun galibi yapmak mümkündür. Verilen dürüst oy koşulu stratejik oyla karşımodel kurulmasını dışlar.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen mekanizmaya dayanan bu çalışma için kurgu; küresel özgünlük iddiası yok.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S02. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "İkili çoğunluklarda okul hanı2-1,han istasyonu2-1,istasyon okulu2-1yener. Bir çevrim vardır. Sekreter hedef binayı finale bırakarak ilk turda onun yenebildiği rakibin kazanmasını sağlar.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: ec3ea4b65b34",
+          "summary": "Ayla+Cem okulu hana, Ayla+Bora hanı istasyona, Bora+Cem istasyonu okula tercih eder. Bu2-1lik çevrimde hedef binayı ilk tur dışında bırakıp hedefin yendiği rakibi ilk turun galibi yapmak mümkündür. Verilen dürüst oy koşulu stratejik oyla karşımodel kurulmasını dışlar.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S02",
+      "questionHash": "9f9097a9178a8989f6d9697761dd79f44694e71c63145fafd111853b84f460c7",
+      "contentHash": "ec3ea4b65b3469e19e75e1dc3ab941c8750495eb8b1ffc04682e9c52ae9b0cc9",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-020",
+    "no": 16,
+    "ad": "Otelcinin oda planı",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Dört arkadaş bir gezide ikişer kişilik iki odaya yerleşecek. Ali oda arkadaşı olarak Bora’yı Cem’den daha çok istiyor. Bora, Cem’i Ali’den; Cem de Ali’yi Bora’dan daha çok istiyor. Üçü de Deniz’i son sıraya koyuyor. Otelci öyle bir paylaşım arıyor ki farklı odalardaki iki kişi mevcut oda arkadaşlarını bırakıp birbirleriyle kalmayı karşılıklı olarak tercih etmesin. Deniz’in tercihlerini öğrenmeden bile böyle bir paylaşım bulunup bulunamayacağını söyleyebilir misin?",
+    "cevap": "Böyle bir paylaşım yok. Ali–Bora aynı odadaysa Bora ile Cem; Ali–Cem aynı odadaysa Ali ile Bora; Ali–Deniz aynı odadaysa Ali ile Cem mevcut oda arkadaşlarını bırakıp birlikte kalmayı ister.\n\nAli’nin yalnız üç olası oda arkadaşı vardır ve her yerleşimde karşılıklı değişim isteyen bir çift bulunur. Bu çiftlerin hiçbirini belirlemek için Deniz’in ne istediğini bilmek gerekmez.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D5-S03",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Ali'nin üç olası oda arkadaşı bütün eşleşmeleri tüketiyor. AB/CDyerleşiminde BveC,AC/BDyerleşiminde AveB,AD/BCyerleşiminde AveCmevcut eşini karşılıklı bırakmak ister. Bu üç engelleyici çift Deniz'i içermez;onun tercihi sonucu değiştiremez.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kaynaklı karşı örneğin gündelik kurguya açık uyarlaması.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S03. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Üç paylaşımı ele al: Ali–Deniz ve Bora–Cem olursa Ali ile Cem birbirlerini mevcut eşlerine tercih eder. Bora–Deniz ve Ali–Cem olursa Ali ile Bora ayrılmak ister. Cem–Deniz ve Ali–Bora olursa Bora ile Cem ayrılmak ister. Her durumda Deniz dışındaki bir engelleyici çift vardır.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 690115fb231d",
+          "summary": "Ali'nin üç olası oda arkadaşı bütün eşleşmeleri tüketiyor. AB/CDyerleşiminde BveC,AC/BDyerleşiminde AveB,AD/BCyerleşiminde AveCmevcut eşini karşılıklı bırakmak ister. Bu üç engelleyici çift Deniz'i içermez;onun tercihi sonucu değiştiremez.",
+          "objections": [
+            "Üç paylaşımın hiçbiri kararlı değil;Deniz'in herhangi bir tercihi engelleyici çiftleri kaldıramaz."
+          ]
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S03",
+      "questionHash": "c8101b69ad998b93cb365fb054da48f0d4682ae50143b6be23b640203585a2a8",
+      "contentHash": "690115fb231dc4ffe4d253161b91ae897ccf3b69b46d855e2b84b85698b7f54f",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-021",
+    "no": 17,
+    "ad": "Son teyit",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "İki tiyatro grubu ayrı binalarda aynı anda başlayacak bir gösteri hazırlıyor. Başlangıç saatini yalnız ilk grubun yöneticisi seçmiş. Gruplar haberciyle mesajlaşabiliyor ama herhangi bir mesaj kaybolabilir; gönderen teslim edildiğini göremiyor. Önceden ortak bir başlangıç planları yok. İkisi de, diğer grubun da başlayacağından kesin emin olmadan başlamayacak. 'Mesajını aldım' ve 'Teyidini aldım' mesajlarını ne kadar uzatırlarsa bu kesinliği elde ederler?",
+    "cevap": "Hiçbir sonlu mesajlaşma bunu garanti etmez. Kesin anlaşma sağlayan bir son mesaj olduğunu varsayalım. O mesaj kaybolabilir ve gönderen bunu anlayamaz; öyleyse gönderenden aynı davranış beklenir. Son mesaj olmadan da anlaşma garanti ediliyor demektir. Aynı düşünce mesajları tek tek kaldırır ve başlangıçta anlaşma olmadığı gerçeğine çarpar.\n\nSon mesajın alındığını bilme sorunu, her yeni teyitte yeniden doğar. Bu, çok düşük riskle anlaşmayı değil, mutlak karşılıklı kesinlik isteğini olanaksızlaştırır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D5-S06",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Mesajların kaybolabildiği ve teslim bilgisinin gönderene görünmediği modelde sonlu kesin eşzamanlı başlama protokolü yoktur. Başarıyla başlayan bir sonlu yürütmenin son mesajını silersek gönderenin yerel bilgisi ve davranışı değişmez. Kesinlik kuralını çiğnememesi için öteki de bu son mesaj olmadan başlayabilmelidir. Aynı kaldırma daha kısa bir başarılı yürütmeye ve sonunda ilk ortak saat bilgisinin bulunmadığı sıfır-mesaj durumuna götürür. Bu garanti olanaksızlığı,tesadüfen ulaşan mesajlarla düşük riskli uygulamayı reddetmez.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen olanaksızlık sonucunun uyarlaması.",
+      "kaynakNotu": "Kaynak kimliği: P-D5-S06. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Son mesajın ulaşıp ulaşmadığını gönderen bilemez. O mesaj gerçekten gerekliyse kaybolduğu senaryoda taraflardan biri diğerinin başlayacağından emin olamaz. Gereksizse protokolden çıkarılabilir. Aynı çıkarma geriye doğru uygulanınca mesaj yokken bile koordinasyon garantisi gerektiği çıkar; oysa başlangıç saati ortak bilinmiyor ve ortak plan yok. Her yeni teyit yalnız son belirsizliği bir adım taşır.",
+          "objections": [
+            "Kesin koordinasyon isteniyor;önceden ortak başlangıç planı yok;sonlu protokol."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 783d90884549",
+          "summary": "Mesajların kaybolabildiği ve teslim bilgisinin gönderene görünmediği modelde sonlu kesin eşzamanlı başlama protokolü yoktur. Başarıyla başlayan bir sonlu yürütmenin son mesajını silersek gönderenin yerel bilgisi ve davranışı değişmez. Kesinlik kuralını çiğnememesi için öteki de bu son mesaj olmadan başlayabilmelidir. Aynı kaldırma daha kısa bir başarılı yürütmeye ve sonunda ilk ortak saat bilgisinin bulunmadığı sıfır-mesaj durumuna götürür. Bu garanti olanaksızlığı,tesadüfen ulaşan mesajlarla düşük riskli uygulamayı reddetmez.",
+          "objections": [
+            "Güvenilir teslim bildirimi veya ortak önceden bilinen başlangıç saati eklense sonuç değişebilir;ikisi de mevcut soruda özellikle verilmemiştir."
+          ]
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D5-S06",
+      "questionHash": "830b5981262de45f1e362ce5ae34c97ac4d30cacb9b036076a53796bf174e922",
+      "contentHash": "783d908845495c6cea87291c3d447127d9d293d75936f37a7c8c382d3c891ef8",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-022",
+    "no": 18,
+    "ad": "Sarayın iki kapısı",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir gezgin sarayın altında iki kapıyla karşılaşır. Biri özgürlüğe, diğeri zindana açılır. İki muhafızdan biri daima doğru, diğeri daima yalan söyler. İkisi de kapıları ve birbirinin nasıl cevap verdiğini bilir. Gezgin yalnızca bir muhafıza tek soru sorabilir. Özgürlük kapısını nasıl bulur?",
+    "cevap": "Birine 'Diğer muhafıza özgürlüğe açılan kapıyı sorsam hangisini gösterirdi?' diye sorar; gösterilenin tersini seçer.\n\nDoğrucu, yalancının göstereceği zindan kapısını bildirir. Yalancı, doğrucunun göstereceği özgürlük kapısını tersine çevirerek zindanı gösterir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D4-00",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Soruya iki kapıdan birini göstererek cevap verme şeklindeki doğal kural altında doğrucu diğer yalancının zindan yanıtını, yalancı doğrucunun özgürlük yanıtının tersini verir. İkisinde de gösterilen zindandır; tersini seçmek doğru kapıdır. Kapı bilgisi ve diğerinin davranışını bilme koşulları açık verilmiş.",
+      "alternatives": [
+        "'Sana bu kapı özgürlüğe açılır mı diye sorsam evet der miydin?' sorusuyla iç içe tersleme kullanılabilir."
+      ],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kullanıcı beğendi · klasik referans",
+      "kaynakNotu": "Kaynak kimliği: P-D4-00. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [
+        "'Sana bu kapı özgürlüğe açılır mı diye sorsam evet der miydin?' sorusuyla iç içe tersleme kullanılabilir."
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Doğrucu öteki yalancının yanlış kapısını dürüstçe bildirir. Yalancı öteki doğrucunun doğru cevabını tersleyerek yanlış kapıyı gösterir. İki durumda da gösterilen zindan kapısıdır.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: f27537d476d0",
+          "summary": "Soruya iki kapıdan birini göstererek cevap verme şeklindeki doğal kural altında doğrucu diğer yalancının zindan yanıtını, yalancı doğrucunun özgürlük yanıtının tersini verir. İkisinde de gösterilen zindandır; tersini seçmek doğru kapıdır. Kapı bilgisi ve diğerinin davranışını bilme koşulları açık verilmiş.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-00",
+      "questionHash": "e36c7f83bad8016c713c374d0e08c033d1857b734f9e950e2696a9f929320a55",
+      "contentHash": "f27537d476d000666ace2bc390deb484dfa6b8f0b6e2413c90ffabcbe82f53f7",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-023",
+    "no": 19,
+    "ad": "Karanlıkta yüz sikke",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Karanlıkta 100 sikkenin tam 10'u yazı tarafı yukarı duruyor. Dokunarak yüzlerini ayıramıyorsun; sayabilir ve çevirebilirsin. İki grupta eşit sayıda yazı olması nasıl garanti edilir? Grup büyüklükleri farklı olabilir.",
+    "cevap": "Herhangi 10 sikkeyi ayır ve bu 10'un hepsini çevir.\n\nAyırdığın 10 sikkenin başlangıçta kaç tanesi yazıysa, geri kalan grupta toplam 10'dan o kadar eksik yazı vardır. Ayrılan grubu çevirmek de aynı sayıda yazı üretir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D4-02",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Seçilen10 sikkede k yazı varsa diğer90'da10-k vardır. Seçilen10'un yüzlerini çevirmek orada10-k yazı oluşturur. Karanlık ve dokunarak ayıramama hiçbir adımda ihlal edilmiyor;boyutların eşitliği istenmediği açık.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Önceki öneri · yeni üretim değil",
+      "kaynakNotu": "Kaynak kimliği: P-D4-02. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Ayrılan10da k yazı varsa kalan90da10-k yazı vardır. Ayrılan grubu ters çevirmek yazı sayısını10-k yapar. İki grup eşitlenir; yüzlerin dokunarak tanınması gerekmez.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: d1b6c93b65e1",
+          "summary": "Seçilen10 sikkede k yazı varsa diğer90'da10-k vardır. Seçilen10'un yüzlerini çevirmek orada10-k yazı oluşturur. Karanlık ve dokunarak ayıramama hiçbir adımda ihlal edilmiyor;boyutların eşitliği istenmediği açık.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-02",
+      "questionHash": "549d0dc6dba3750eeaf2b05b076898eaa47dfdb172e35640cda0b4b4775650a4",
+      "contentHash": "d1b6c93b65e1f6945b07dd3905796032ddbf6d4fbbfaf0d20140b2515e49722b",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-024",
+    "no": 20,
+    "ad": "Beş yuva, bir tilki",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Yan yana 1–5 numaralı yuvalarda bir tilki var. Her gece mutlaka hemen yanındaki yuvaya geçer. Her gündüz bir yuvayı kontrol edebilirsin. Altı günde yakalamayı garanti eden sıra nedir?",
+    "cevap": "2, 3, 4, 2, 3, 4. İlk gün çift numaradaysa ilk üç kontrolde, tek numaradaysa son üç kontrolde yakalanır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D4-07",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "2,3,4,2,3,4sırası verilen her-gece-komşuya-geçiş kuralında garantilidir. İlk gün çift konumda başlayan2ve4ilk üç aramada yakalanır. Başta tek olup kaçanlar üç gece sonra4.günde çift konumda olur ve ikinci2,3,4taraması yakalar. Tilkinin kalabileceği veya birden fazla yuva atlayabileceği bir kural kullanılmadı.",
+      "alternatives": [
+        "Yuva numaraları simetrik yansıtılarak4,3,2,4,3,2 de çalışır."
+      ],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Önceki öneri · yeni üretim değil",
+      "kaynakNotu": "Kaynak kimliği: P-D4-07. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [
+        "Yuva numaraları simetrik yansıtılarak4,3,2,4,3,2 de çalışır."
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Her kaçırılan kontrolden sonra mümkün konumları komşulara taşıyarak denetlenebilir. İlk2 kontrolünden sonra kalanlar1,3,4,5; sonraki3 kontrolünden sonra2,4,5; sonraki4 kontrolünden sonra1,3,5; dördüncü gün2 kontrolünden sonra yalnız4; beşinci gün3 kontrolünden sonra yalnız5; altıncı gün4 kontrolü son olasılığı yakalar. Bu kümeler her günkü kontrolden hemen sonrasını gösterir.",
+          "objections": [
+            "Gece tam bir komşu adımı; kontroller arasında durma/atlama yok."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 249838c9bb6d",
+          "summary": "2,3,4,2,3,4sırası verilen her-gece-komşuya-geçiş kuralında garantilidir. İlk gün çift konumda başlayan2ve4ilk üç aramada yakalanır. Başta tek olup kaçanlar üç gece sonra4.günde çift konumda olur ve ikinci2,3,4taraması yakalar. Tilkinin kalabileceği veya birden fazla yuva atlayabileceği bir kural kullanılmadı.",
+          "objections": [
+            "Verilen hareket kurallarında altı günlük kaçış yolu bulunmadı."
+          ]
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-07",
+      "questionHash": "29bd6ecf7164805e58af16ce7b4323ae3b90fb322cf7d44b61de511ec9cec3ca",
+      "contentHash": "249838c9bb6daf6ab2d1379e372f2592c5c9af07d361b8c8dc68ba3da87de19e",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-025",
+    "no": 21,
+    "ad": "Davetin sessiz kaydı",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Ev sahibi çift dahil beş çift bir davette. Kimse kendisi veya eşiyle tokalaşmaz; aynı iki kişi birbiriyle en fazla bir kez tokalaşır. Ev sahibi diğer dokuz kişiye kaç kişiyle tokalaştıklarını sorar; dokuz ayrı cevap alır. Eşi kaç kişiyle tokalaşmıştır?",
+    "cevap": "Eşi4 kişiyle tokalaşmıştır. Kimsenin kendisiyle veya eşiyle tokalaşmadığı on kişide olası cevaplar0–8 dir. Dokuz farklı cevap verildiğine göre hepsi söylenmiştir.\n\n8 diyen kişi, eşi dışında herkesle tokalaşmıştır. O hâlde0 diyen kişi onun eşidir; başka biri olsaydı8 diyenle tokalaşmış olurdu. Bu çifti çıkarınca kalanlarda herkesin sayısı bir azalır: aynı düşünceyle ilk listedeki1 ve7 bir çift,2 ve6 bir çift,3 ve5 bir çifttir. Geriye4 diyen kişi ve soru soran ev sahibi kalır. Dolayısıyla4 diyen, ev sahibinin eşidir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D4-08",
+      "revision": true,
+      "revisionNote": "İki kişinin birbiriyle en fazla bir kez tokalaşması açıklaştırıldı; eşlerin neden tamamlayıcı sayılar verdiği kanıtlandı.",
+      "summary": "Dokuz farklı cevap tüm0–8 aralığını doldurur.8 ile0 zorunlu eş olur;bu ikisi çıkarılınca kalanların hepsi8 diyenle tokalaşmış,0 diyenle tokalaşmamıştır ve sayıları1 azalır. Aynı işlem1/7,2/6,3/5 çiftlerini çıkarır.4 diyen cevap sahibiyle ev sahibi son çift olarak kalır. Açıklama yalnız tamamlayıcı sayı kuralını ilan etmiyor,onun zorunluluğunu kuruyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Önceki öneri · yeni üretim değil",
+      "kaynakNotu": "Kaynak kimliği: P-D4-08. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. İki kişinin birbiriyle en fazla bir kez tokalaşması açıklaştırıldı; eşlerin neden tamamlayıcı sayılar verdiği kanıtlandı.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Cevaplar0dan8e kadardır.8 diyen herkesle eşi dışında tokalaşır;0 diyen onun eşidir. Bu çifti çıkarınca kalan cevaplar1 azalır;1 ile7,2 ile6,3 ile5 eş çiftleri olur. Geriye4 diyen ev sahibinin eşidir.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: c61951528e34",
+          "summary": "Dokuz farklı cevap tüm0–8 aralığını doldurur.8 ile0 zorunlu eş olur;bu ikisi çıkarılınca kalanların hepsi8 diyenle tokalaşmış,0 diyenle tokalaşmamıştır ve sayıları1 azalır. Aynı işlem1/7,2/6,3/5 çiftlerini çıkarır.4 diyen cevap sahibiyle ev sahibi son çift olarak kalır. Açıklama yalnız tamamlayıcı sayı kuralını ilan etmiyor,onun zorunluluğunu kuruyor.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Ev sahibi çift dahil beş çift bir davette. Kimse kendisi veya eşiyle tokalaşmaz; her çift kişi en fazla bir kez tokalaşır. Ev sahibi diğer dokuz kişiye kaç kişiyle tokalaştıklarını sorar; dokuz ayrı cevap alır. Eşi kaç kişiyle tokalaşmıştır?",
+      "ilkCevap": "4. Cevaplar 0–8'dir; eşler 0/8,1/7,2/6,3/5 biçiminde eşleşir. Geriye ev sahibinin eşi için 4 kalır.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-08",
+      "questionHash": "995255ea3451856c026303c3021e35b6de0c93f30f9f6b0d4eaf847620a8b4c0",
+      "contentHash": "c61951528e342efb29ef030ddae0655429e05d63f45de8874239cffe98e5bc24",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-026",
+    "no": 22,
+    "ad": "Tek ampulle haberleşmek",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "100 mahkûm önceden konuşabilir. Sonra görüşemezler; bir odaya sırayla tek tek alınırlar. Odanın başlangıçta sönük tek ampulünü açıp kapatabilirler. Herkes odaya tekrar tekrar girecektir. Birisi herkesin en az bir kez girdiğini kesin bilirse hepsi kurtulur. Plan nedir?",
+    "cevap": "Bir sayaç seçilir. Diğer 99 kişi hayatlarında yalnız bir kez, sönük buldukları ampulü yakarak sinyal bırakır. Ampul yanıyorsa beklerler. Yalnız sayaç ampulü söndürür ve her söndürüşü sayar. 99 sinyal tamamlanınca herkesin geldiği kesindir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kuralli-plan",
+      "sourceId": "P-D4-11",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Başlangıç sönük olduğundan her söndürme farklı bir mahkûmun tek kullanımlık gerçek sinyaline karşılık gelir.99 sayısı diğer99 kişinin en az bir ziyaretini kanıtlar;sayaç da o anda içeridedir. Tekrar tekrar ziyaret koşulu sürecin ilerlemesini sağlar:ampul yanınca sayaç sonunda söndürür;sönükken sinyal vermemişlerden biri sonunda yakar. Sahte veya iki kez sayılan sinyal yok.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Önceki öneri · yeni üretim değil",
+      "kaynakNotu": "Kaynak kimliği: P-D4-11. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kurallarla çalışan plan",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Her yakma farklı bir sayıcı dışı mahkûmun tek sinyalidir; sayıcı99 sinyal alınca99unu ve kendisini doğrular. Herkes tekrar tekrar girdiğinden açık sinyaller sonunda toplanır ve sinyalini vermeyenler sonunda sönük ampule rastlar.",
+          "objections": [
+            "Ampulün başlangıçta sönük olduğu ve müdahale eden başka kimsenin olmadığı önemli."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 022c21342cea",
+          "summary": "Başlangıç sönük olduğundan her söndürme farklı bir mahkûmun tek kullanımlık gerçek sinyaline karşılık gelir.99 sayısı diğer99 kişinin en az bir ziyaretini kanıtlar;sayaç da o anda içeridedir. Tekrar tekrar ziyaret koşulu sürecin ilerlemesini sağlar:ampul yanınca sayaç sonunda söndürür;sönükken sinyal vermemişlerden biri sonunda yakar. Sahte veya iki kez sayılan sinyal yok.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-11",
+      "questionHash": "860875607851a3fe420fdb4c4c26112f348de73858b87095f0dd62cd009d3af3",
+      "contentHash": "022c21342ceac0794a1a503fbd9e58ab016b1196ecf3e976a53e20b6f6869cca",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-027",
+    "no": 23,
+    "ad": "Bilmiyorum diyerek çözmek",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "İki mantıkçıya birbirinden farklı, sıfır veya daha büyük birer tam sayı verilir; herkes yalnız kendininkini görür. Kimin sayısının büyük olduğunu sırayla yanıtlarlar: A bilmiyor; B bilmiyor; A hâlâ bilmiyor; B hâlâ bilmiyor; A artık hangisinin büyük olduğunu biliyor; B artık iki sayıyı da biliyor; A da ikisini biliyor. Sayılar nedir?",
+    "cevap": "A=3,B=4. İlk dört bilmiyorum cevabı A için 0,1,2'yi; B için 0,1,2,3'ü eler. A'nın büyüğü öğrenmesi A'nın 3 veya 4 olmasıyla mümkün. B, kendi sayısı en az 4 olduğundan, ikisini de ancak kendisi 4 ise ayırır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D4-13",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Sonsuz modelde alt sınırlar sırayla yükselir:ilk A-bilmiyorum a≥1;ilk B-bilmiyorum b≥2;ikinci A-bilmiyorum a≥3;ikinci B-bilmiyorum b≥4bırakır. Bu aşamada Aancak a=3veya4ise kendisinin küçük olduğunu bilir;her a≥5için hem b=4<ahem b=a+1>aseçeneği hâlâ mümkündür. Açıklaması a∈{3,4}bırakır. B=4ise a≠bşartından A=3ü bulur;her B≥5için hem A3hem A4mümkün olduğundan iki sayıyı bilemez. Böylece A3,B4tekdir ve son A-biliyorum sözü de tutar. Referansın sonucu doğru;sonlu üst sınır gerekmiyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/derin_uretim_2026-12-05/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Önceki öneri · yeni üretim değil",
+      "kaynakNotu": "Kaynak kimliği: P-D4-13. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "A'nın ilk bilgisizliği a≥1 demektir. B bunu duyunca hâlâ büyük-küçük ayrımını yapamadığı için b≥2'dir; b0 veya1 olsaydı daha küçük olduğunu bilirdi. A'nın ikinci bilgisizliği a≥3; B'nin ikinci bilgisizliği b≥4 sonucunu verir. A artık hangisinin büyük olduğunu biliyorsa a3 veya4 olmalıdır ve kendisi küçüktür. B bu duyuruyla iki sayıyı da ancak b4 olduğunda öğrenebilir; o zaman farklılık nedeniyle a3'tür. b≥5 olsaydı a3 ve4'ü ayıramazdı. Son duyuru A'nın da b4'ü çıkarmasını sağlar.",
+          "objections": [
+            "Sıfır dahil farklı tam sayılar ve kusursuz ortak akıl yürütme."
+          ]
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 6de817e77567",
+          "summary": "Sonsuz modelde alt sınırlar sırayla yükselir:ilk A-bilmiyorum a≥1;ilk B-bilmiyorum b≥2;ikinci A-bilmiyorum a≥3;ikinci B-bilmiyorum b≥4bırakır. Bu aşamada Aancak a=3veya4ise kendisinin küçük olduğunu bilir;her a≥5için hem b=4<ahem b=a+1>aseçeneği hâlâ mümkündür. Açıklaması a∈{3,4}bırakır. B=4ise a≠bşartından A=3ü bulur;her B≥5için hem A3hem A4mümkün olduğundan iki sayıyı bilemez. Böylece A3,B4tekdir ve son A-biliyorum sözü de tutar. Referansın sonucu doğru;sonlu üst sınır gerekmiyor.",
+          "objections": [
+            "Sonsuz dünyada alternatif kalmıyor. Sonlu0..Ntablosu kullanılıp N'deki kişinin büyük olduğunu hemen bildiği varsayılsa yapay çözümler/eleme oluşurdu;bu inceleme böyle bir sınır kullanmadı."
+          ]
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D4-13",
+      "questionHash": "506f6eb975f74920a8ab3608df921d8a4b79bfd9fc3aaf303ed040b7ccb07427",
+      "contentHash": "6de817e7756734996d2c8a2f705f3bdcdac19f5bc417655d6d2c32efad08026f",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-030",
+    "no": 24,
+    "ad": "Haftada bir gün",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir oyunun kuralı şu: Elif haftanın sabit bir gününde bütün sözlerini doğru, diğer altı gününde bütün sözlerini yanlış söylüyor. Üç gün art arda ofise uğruyor. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\" Elif haftanın hangi günü doğruyu söylüyor?",
+    "cevap": "Cuma günü doğruyu söylüyor; ziyaretler çarşamba, perşembe ve cuma.\n\nDoğru günü salı, çarşamba veya pazar olsaydı hem ilk söz hem üçüncü söz doğru olurdu. Oysa iki ayrı günün birden doğru günü olması yasak. Bu üç gün elenir.\n\nDoğru günü pazartesi veya cumartesi olsaydı ilk söz doğru olur, ilk ziyaret o güne denk gelirdi. Ertesi gün sırasıyla salı veya pazar olurdu; ikinci söz de doğru çıkardı. Bu da iki doğru gün gerektirdiğinden olamaz.\n\nGeriye perşembe ve cuma kalır. İkisinde de ilk söz yanlış, üçüncü söz doğrudur; dolayısıyla üçüncü ziyaret doğru günündedir. Perşembe seçilirse ikinci ziyaret çarşambaya gelir ve ikinci söz de doğru çıkar: yine çelişki. Cuma seçilirse ikinci ziyaret perşembedir, ikinci söz yanlış çıkar ve bütün koşullar sağlanır.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-U12",
+      "revision": true,
+      "revisionNote": "Haftalık düzen açık oyun kuralı oldu; diğer altı günün neden elendiği eklendi.",
+      "summary": "Doğru günün salı/çarşamba/pazar olması1.ve3.ziyaretlerin ikisini de doğru gün yaparak elenir. Pazartesi/cumartesi olması1.ziyareti doğru güne,2.ziyareti de salı/pazara getirir; ikinci söz de doğru olduğundan elenir. Perşembe/cuma seçeneklerinde3.ziyaret doğru gündür; perşembe seçilirse2.ziyaret çarşamba olduğundan ikinci de doğru çıkar. Cuma ve çarşamba-perşembe-cuma dizisi tek kalır. V2artık yalnız uyumlu örnek değil diğer6günün elemesini veriyor.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Kıvrak Zeka 1, \"Pinokyo\" (uyarlama); 111 olarak üretim sırasında",
+      "kaynakNotu": "Kaynak kimliği: P-U12. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Haftalık düzen açık oyun kuralı oldu; diğer altı günün neden elendiği eklendi.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Tek doğru gün Tolsun. İlk önerme Tperşembe/cuma dışında ise doğrudur ve o zaman ilk ziyaret Tde olmalıdır. Üçüncü önerme o ziyaretten iki gün sonra yanlış olmalı,bu da Tyi pazartesi/cumartesi yapar; bu iki durumda ikinci gün salı/pazar olduğundan ikinci söz doğru çıkar ve çelişir. Demek ilk önerme yanlış,Tperşembe veya cuma. Üçüncü önerme bu iki Tde doğru olduğundan üçüncü ziyaret Tdir. Tperşembe olursa ikinci ziyaret çarşamba ve doğru söz çelişkisi; Tcuma olursa ikinci ziyaret perşembe ve yanlış söz uygundur.7×7gün başlangıcını ayrıca kodla taradım; tek model bu.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 20a3263dabe2",
+          "summary": "Doğru günün salı/çarşamba/pazar olması1.ve3.ziyaretlerin ikisini de doğru gün yaparak elenir. Pazartesi/cumartesi olması1.ziyareti doğru güne,2.ziyareti de salı/pazara getirir; ikinci söz de doğru olduğundan elenir. Perşembe/cuma seçeneklerinde3.ziyaret doğru gündür; perşembe seçilirse2.ziyaret çarşamba olduğundan ikinci de doğru çıkar. Cuma ve çarşamba-perşembe-cuma dizisi tek kalır. V2artık yalnız uyumlu örnek değil diğer6günün elemesini veriyor.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Necmi'nin torunu Elif oyun oynuyor: \"Ben haftanın altı günü yalan söylerim, yalnız bir günü doğruyu.\" Üç gün art arda ofise uğruyor. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\" Elif haftanın hangi günü doğruyu söylüyor?",
+      "ilkCevap": "Cuma. Üç gün çarşamba, perşembe ve cumadır: çarşambaki ve perşembedeki sözler yalan, cumaki söz doğru.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-U12",
+      "questionHash": "a23d673f4eba43575a9ddfa9da5d4745cdd9ef50dd9138d7791919c4e56b0657",
+      "contentHash": "20a3263dabe2d2df10b1faecc911c0db89876ada525d8b6c01ad958413c93492",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-034",
+    "no": 25,
+    "ad": "Esnaf lokantası",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Hikmet Bey, duvardaki altı menüden birini ısmarladı. Necmi ile Defne menü listesini ve birbirlerinin hangi bilgiyi duyduğunu biliyor; konuşurken doğru söylüyor ve doğru mantık yürütüyorlar. Necmi gürültüde yalnız çorbayı, Defne yalnız yemeği duydu.\nMenüler:\n- Mercimek + köfte\n- Mercimek + kuru fasulye\n- Ezogelin + tavuk\n- Ezogelin + kuru fasulye\n- Yayla + köfte\n- Yayla + kuru fasulye\n\nKonuşma:\n- Defne: \"Hangi menü olduğunu bilmiyorum.\"\n- Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\"\n\nHikmet Bey hangi menüyü ısmarladı?",
+    "cevap": "Ezogelin ile kuru fasulye.\n- Tavuk tahtada bir kez geçiyor. Defne \"tavuk\" duysaydı menüyü bilirdi; bilmediğine göre yemek tavuk değil, \"ezogelin + tavuk\" düşüyor.\n- Her çorba iki kez geçtiği için Necmi başta bilemezdi.\n- \"Ezogelin + tavuk\" düşünce ezogelinin tek menüsü kalıyor. Necmi'nin şimdi bilebilmesi ancak böyle olur. Mercimek ya da yayla duysaydı hâlâ iki seçeneği olurdu.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-P07",
+      "revision": true,
+      "revisionNote": "Bilgi diyaloğunun ortak kuralları açıklaştırıldı.",
+      "summary": "Defne'nin bilgisizliği tek başına tavuk menüsünü eler;köfte ve fasulye birden çok menüde bulunur. Başta her çorba iki kez vardır. Tavuk elendikten sonra yalnız ezogelin tek adaylı kalır;Necmi'nin yeni kesin bilgisi bu çorbayı zorunlu yapar. Son menü ezogelin+kurudur. Revize ortak bilgi ve doğruluk koşulları yeterli.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: özgün (çıkış noktası: esnaf lokantasının duvardaki menü tahtası; sipariş verilirken yanlış yerde duran iki kişi)",
+      "kaynakNotu": "Kaynak kimliği: P-P07. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Bilgi diyaloğunun ortak kuralları açıklaştırıldı.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Yemek tavuk olsaydı yalnız bir menü bulunduğundan Defne bilirdi; demek ki tavuk değil. Necmi ezogelin duymuşsa iki seçeneğinden tavuğu eleyip kuru fasulyeyi bulur. Mercimek veya yayla duymuşsa köfte/kuru fasulye ikilisi hâlâ kalır ve bilemezdi.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 90535fef754b",
+          "summary": "Defne'nin bilgisizliği tek başına tavuk menüsünü eler;köfte ve fasulye birden çok menüde bulunur. Başta her çorba iki kez vardır. Tavuk elendikten sonra yalnız ezogelin tek adaylı kalır;Necmi'nin yeni kesin bilgisi bu çorbayı zorunlu yapar. Son menü ezogelin+kurudur. Revize ortak bilgi ve doğruluk koşulları yeterli.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Hikmet Bey, duvardaki altı menüden birini ısmarladı. Necmi gürültüde yalnız çorbayı, Defne yalnız yemeği duydu.\nMenüler:\n- Mercimek + köfte\n- Mercimek + kuru fasulye\n- Ezogelin + tavuk\n- Ezogelin + kuru fasulye\n- Yayla + köfte\n- Yayla + kuru fasulye\n\nKonuşma:\n- Defne: \"Hangi menü olduğunu bilmiyorum.\"\n- Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\"\n\nHikmet Bey hangi menüyü ısmarladı?",
+      "ilkCevap": "Ezogelin ile kuru fasulye.\n- Tavuk tahtada bir kez geçiyor. Defne \"tavuk\" duysaydı menüyü bilirdi; bilmediğine göre yemek tavuk değil, \"ezogelin + tavuk\" düşüyor.\n- Her çorba iki kez geçtiği için Necmi başta bilemezdi.\n- \"Ezogelin + tavuk\" düşünce ezogelinin tek menüsü kalıyor. Necmi'nin şimdi bilebilmesi ancak böyle olur. Mercimek ya da yayla duysaydı hâlâ iki seçeneği olurdu.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-P07",
+      "questionHash": "a5013b0c1b79f196f90be3d94685fd6b47064d7de3745e8d05c3eb28fe613953",
+      "contentHash": "90535fef754b4a5698c9ec714fed1181e9dea46b9e81a99cb325b9dfc2757c0e",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  },
+  {
+    "id": "G6-035",
+    "no": 26,
+    "ad": "Yirmi yıllık yabancı",
+    "tur": "durum",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gitti, yüzüne uzun uzun baktı; çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\" Hikmet Bey bu adamı nereden tanıyor?",
+    "cevap": "İpuçlarına uyan bir açıklama: Adam, Hikmet Bey’in yıllardır bindiği servisin şoförü; Hikmet Bey de onun arkasındaki koltukta oturan bir yolcu. Sabah ve akşam yarımşar saatlik yakınlık, günlük servis yolculuklarından gelir. Hikmet Bey şoförün yüzünden çok başının arkasına aşinadır; adam arkasını dönünce onu çıkarır. Şoförün Hikmet Bey’in gözlerini tanıdık bulması da dikiz aynasından görüştükleri düzenle açıklanabilir.\n\nBu, verilen ayrıntıları birlikte açıklayan olağan bir düzendir. Metin tek bir geçmişi zorunlu kılmaz; aynı görüş düzenini kuran başka bir makul açıklama da kabul edilebilir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "mekanizmali-olasi",
+      "sourceId": "P-U07",
+      "revision": true,
+      "revisionNote": "Cevap, tek zorunlu kimlik iddiası yerine ipuçlarını bağlayan olası açıklama olarak yazıldı.",
+      "summary": "Haftada5gün sabah-akşam yarımşar saat yakınlık düzenli işe gidiş-gelişi, arkadan tanıma sürekli ense görüşünü, göz aşinalığı ise dikiz aynasını birlikte destekler. Şoför/yolcu yerleşimi bu üç bağımsız ayrıntıyı aynı sıradan mekanizmada birleştirir. Yüzden hemen tanıma insanlarda zorunlu yasa değildir; metin zaten olası açıklama ve makul alternatif izni veriyor.",
+      "alternatives": [
+        "Düzenli işe gidiş-gelişte aynı şoförün arkasındaki yolcu; isimlendirme değişse de arkadan/aynadan aşinalık aynı."
+      ],
+      "counterexample": "",
+      "sourceFile": "research/buyuk_liste_2026-12-02/bilmeceler.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: eski set; 106 olarak üretim sırasında",
+      "kaynakNotu": "Kaynak kimliği: P-U07. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Cevap, tek zorunlu kimlik iddiası yerine ipuçlarını bağlayan olası açıklama olarak yazıldı.",
+      "mekanizma": "İpuçlarını açıklayan olasılık",
+      "alternatifler": [
+        "Düzenli işe gidiş-gelişte aynı şoförün arkasındaki yolcu; isimlendirme değişse de arkadan/aynadan aşinalık aynı."
+      ],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Haftada5gün,sabah-akşam aynı yarım saat,işe gidiş-geliş düzenine uyar. Bir metrelik yakınlığa rağmen tam yüz aşinalığı gerekmeyen yerleşim yolcu-şofördür. Hikmet şoförün ense/arkadan görünüşünü,şoför de dikiz aynasındaki yolcu gözlerini tanır; düğünde yürüyen sırtı görmesi tanımayı tamamlar.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 43d48ac285cb",
+          "summary": "Haftada5gün sabah-akşam yarımşar saat yakınlık düzenli işe gidiş-gelişi, arkadan tanıma sürekli ense görüşünü, göz aşinalığı ise dikiz aynasını birlikte destekler. Şoför/yolcu yerleşimi bu üç bağımsız ayrıntıyı aynı sıradan mekanizmada birleştirir. Yüzden hemen tanıma insanlarda zorunlu yasa değildir; metin zaten olası açıklama ve makul alternatif izni veriyor.",
+          "objections": []
+        }
+      ],
+      "ilkSoru": "Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gitti, yüzüne uzun uzun baktı; çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\" Hikmet Bey bu adamı nereden tanıyor?",
+      "ilkCevap": "Adam, Hikmet Bey'in yirmi yıldır bindiği servisin şoförü. Hikmet Bey hep onun arkasındaki koltukta oturur: yüzünü bir an, ensesini yarım saat görür. Şoför de onu yalnız dikiz aynasından, bir çift göz olarak bilir.",
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-U07",
+      "questionHash": "57760ae0527fea28ce02bdb480ac4a85ba06f417e62eb0472b567d06b46398b6",
+      "contentHash": "43d48ac285cb6cf7d6016053f34acc07df6117ae337715c1ab36987e7c2d6807",
+      "firstAttemptFamiliarity": "öncedenbilinen"
+    }
+  },
+  {
+    "id": "G6-040",
+    "no": 27,
+    "ad": "Olmazsa para kazanacaklar",
+    "tur": "mantik",
+    "seri": "guvenilir-6-aralik",
+    "secki": "onerilen",
+    "soru": "Bir çarşıdaki dükkânlar ortak bir sundurma istiyor. İşin başlaması için bütün dükkânların imza atması gerekiyor. Her dükkân sahibi, sundurmanın kendisine sağladığı yararı kendi payından değerli buluyor; yine de 'Ötekiler yanaşmazsa uğraştığımla kalırım' diyerek bekliyorlar. Katılmanın, payını emanetçiye yatırmak dışında ayrıca bir masrafı veya işi yok. Yüklenici yeni teklifini güvenilir bir emanetçiye yatırdığı parayla güvenceye alıyor: Herkes katılırsa herkes kendi payını ödeyecek, sundurma yapılacak. Biri bile katılmazsa, katılanların yatırdığı para bütünüyle geri verilecek; ayrıca yalnız katılanlar yükleniciden küçük bir ek ödeme alacak. Yüklenici neden projenin başarısızlığına ödül koyuyor? Bu, herkesi başarısızlığı beklemeye teşvik etmez mi?",
+    "cevap": "Başarısızlığı beklemek ile katılmamak aynı tercih değil. Bir dükkân sahibi ötekilerin katılmayacağını düşünüyorsa ek ödemeyi almak için yine katılmak ister. Ötekilerin hepsi katılacaksa, onun da katılması kendi gözünde payından değerli olan sundurmayı sağlar. Dükkân sahibi diğerlerinin davranışını verilmiş sayıp kendi kararını karşılaştırdığında, iki durumda da kenarda durmaktansa katılmak lehinedir. Herkes aynı ayrımı yaparsa, başarısızlık için konan ödeme başarıya yardım eder.\n\nBurada her dükkânın imzası gerekli. Bu nedenle herkes katılmışken bir kişinin bedavacı olup aynı sundurmadan yararlanması mümkün değil. Başka biri katılmazsa katkısı emanetçiden geri döner ve ek ödeme kazanır; bütün ötekiler katılırsa sundurmanın net yararı vardır. Ödül başarısızlıkta herkese değil yalnız katılanlara verilir.",
+    "denetim": {
+      "decision": "kabul",
+      "label": "Son metin çapraz denetimden geçti",
+      "solutionType": "kesin-mantik",
+      "sourceId": "P-D6-C03",
+      "revision": false,
+      "revisionNote": "",
+      "summary": "Diğerlerinin kararını sabit tut: başka en az bir kişi katılmıyorsa katılma iade+pozitif bonus, katılmama0sağlar. Diğerlerinin hepsi katılıyorsa katılma kendi değerlemesinde pozitif V−C, katılmama ise proje yok/bonus yok0sağlar. Dolayısıyla katılma iki durumda da üstündür. Başarısız sonucu arzulamak ile kendisinin katılmaması ayrılmış; davranış garantisi tüm insanlara yüklenmemiş.",
+      "alternatives": [],
+      "counterexample": "",
+      "sourceFile": "research/devam_2026-12-06/panel_adaylar.json"
+    },
+    "arastirma": {
+      "koken": "Arşivdeki köken notu: Bilinen dominant assurance sözleşmesinin kendi Türkçe sahnesi. Yeni iktisadi mekanizma veya dünyada ilk soru değil.",
+      "kaynakNotu": "Kaynak kimliği: P-D6-C03. Kaynak sürümü ve önceki değerlendirmeler denetim raporunda korunur. Soru ve cevap kaynakla aynıdır.",
+      "mekanizma": "Kesin çıkarım",
+      "alternatifler": [],
+      "sonNot": "Çözüm, belirtilen türdeki kesinlik düzeyiyle okunmalı. Alternatif bir çözüm de kuralları ve ipuçlarını karşılıyorsa kabul edilir.",
+      "denetimler": [
+        {
+          "reviewer": "İlk çözüm ve kaynak karşılaştırması",
+          "verdict": "Metin geçerli",
+          "reviewType": "Referans dosyası açılmadan ilk deneme, ardından cevap karşılaştırması",
+          "summary": "Diğer herkes katılmışsa kişinin katılması yararı payından fazla olan sundurmayı sağlar; katılmaması0getirir. Diğerlerinden biri katılmamışsa katılması tüm parasını geri almanın yanında pozitif bonus getirir; katılmaması yine0dır. İki durumda da katılmak daha iyi. Bonus sadece katılanlara verildiğinden tek taraflı başarısızlık yaratma kazanç sağlamaz.",
+          "objections": []
+        },
+        {
+          "reviewer": "Farklı ajanla nihai metin denetimi",
+          "verdict": "Kabul",
+          "reviewType": "Soru ve cevabın son içerik özeti: 16f102122cf9",
+          "summary": "Diğerlerinin kararını sabit tut: başka en az bir kişi katılmıyorsa katılma iade+pozitif bonus, katılmama0sağlar. Diğerlerinin hepsi katılıyorsa katılma kendi değerlemesinde pozitif V−C, katılmama ise proje yok/bonus yok0sağlar. Dolayısıyla katılma iki durumda da üstündür. Başarısız sonucu arzulamak ile kendisinin katılmaması ayrılmış; davranış garantisi tüm insanlara yüklenmemiş.",
+          "objections": []
+        }
+      ],
+      "kaynaklar": []
+    },
+    "denetimKaydi": {
+      "sourceAuditId": "P-D6-C03",
+      "questionHash": "b723b6125f55ff0d1784e55ec757e147a45083f187c9b6147d1a6fd2e5b34c55",
+      "contentHash": "16f102122cf95d4a09714e327054c5fe421bfe887e6974a5d5ab03ae0ff4e520",
+      "firstAttemptFamiliarity": "aile-tanıdık"
+    }
+  }
+]

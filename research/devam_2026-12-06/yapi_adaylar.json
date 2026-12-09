@@ -1,0 +1,208 @@
+[
+  {
+    "id": "C01",
+    "title": "Aynı dosyadaki iki imza",
+    "question": "Bir sergi için hem bütçe hem güvenlik onayı gerekiyor. Başvuran, çizimleri ve harcama listesini aynı dosyayla iki memura sırayla götürüyor. Her memur kendi alanını kontrol edip ayrı onay yaprağını imzalıyor; başvuru dosyası arada sahibine geri veriliyor. İmzalar gerçek. İki memur da önündeki dosyayı doğru değerlendirmiş, kendi görevini atlamamış. Buna rağmen son dosyada bütçe sınırı aşılmış ve güvenlik şartı da bozulmuş. Sahte imza, yanlış hesap veya dikkatsiz memur olmadan bu nasıl mümkün olabilir?",
+    "answer": "Memurlar dosyanın aynı sürümünü görmemiş olabilir. Başvuran bütçesi uygun bir planla bütçe onayı alır; sonra daha pahalı fakat güvenlik şartına uygun bir plan göstererek güvenlik onayı alır. Sonunda çizimi güvenli olmayan bir biçime de çevirmiş olabilir. İki ayrı onay yaprağını son sürümün yanına koymak, o sürümün iki kontrolden geçtiği anlamına gelmez.",
+    "reasoning": "Onayların kime ve hangi başvuru başlığına ait olduğu biliniyor; hangi çizim ve listeye bağlı oldukları sabitlenmiş değil. Her kontrol kendi anında doğruyken, kontrol edilen içerik daha sonra değişebilir. Son dosyanın iki koşulu da kaybetmesi için ikinci onaydan sonra güvenlikle ilgili bir değişiklik daha gerekir; cevabın bu son adımı atlamaması önemlidir.",
+    "mechanism": "Yetkili onayı başvuru kimliğine bağlayıp onaylanan somut sürümü sabitlememek; kontrol edilen nesne ile son kullanılan nesneyi ayırmak.",
+    "misdirection": "Aynı dosya adı ve gerçek imzaları görünce bütün imzaların aynı içeriğe ait olduğunu sanmak.",
+    "strongestObjection": "Açık bir mümkün açıklama, zorunlu bir olay rekonstrüksiyonu değil. Dosyada her sayfayı kapsayan değişmez bir ek veya sürüme bağlı onay olsaydı çözüm çalışmazdı; sorudaki ayrı onay yaprakları ve dosyanın başvurana dönmesi bu olasılığı açık tutuyor. Cevap son dosyanın iki alanda da yanlış olmasını açıklamak için en az bir son değişikliği daha gerektiriyor; basit tek sayfa değiştirme sahnesi kadar kısa değil.",
+    "alternativeAnswers": [
+      "Başvuran iki memura farklı çizimler ve listeler sunup sonradan ikisinden de kötü bir üçüncü dosya hazırlamış olabilir; aynı sürüm bağlama eksikliğinin bir çeşidi.",
+      "İmzaları gerçekten memurlar atmış olsa bile imzalı yapraklar başka bir başvurudan alınmış olabilir. Sorudaki aynı başvuru akışını değiştirmeyen sürüm değişikliği daha ekonomik açıklama."
+    ],
+    "sourceUrls": [
+      "https://cwe.mitre.org/data/definitions/367.html"
+    ],
+    "sourceNote": "MITRE CWE-367'nin kontrol ile kullanım arasında kaynağın durumunun değişmesi açıklaması okundu. Bu kaynak sergi dosyası öyküsünü anlatmıyor; yalnız değişken durumun eski onayı geçersizleştirmesi için kavramsal ilham. Olay bu çalışma için kuruldu. Gerçek bir kamu kurumunun mevzuatı veya dosyalama uygulaması olduğu iddia edilmiyor.",
+    "originality": "Kendi kısa kurgu denemesi; mekanizmanın bilgisayar güvenliğinde bilinen bir ailesi var. Dünyada ilk olduğu iddia edilmiyor.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "GELİŞTİR: Mantığı tam ama sonradan içerik değiştirme çok kolay bir çıkış olarak görülebilir. B07 ile aynı geniş kontrol/kullanım ailesi; ikisini sırf sahneleri farklı diye bağımsız büyük keşif sayma.",
+    "estimatedReadSeconds": 44,
+    "archiveOverlap": "H01 kaynak sürümünü yanlış adlardan çıkarıyordu; burada gerçek onayın hangi sürüme ait olduğunun sabitlenmemesi var. B01 aynı anda sabit kanaatleri farklı topluyor; bu adayda içerik zamanla değişiyor. B07 bir odayı iki kişinin ayrı doğru kontrolden sonra ayırması; aynı geniş zaman ailesi fakat dosya sürümü ve onay yetkisi daha dar çekirdek.",
+    "needsVisual": false
+  },
+  {
+    "id": "C02",
+    "title": "Çöpe giden boş sayfalar",
+    "question": "Bir atölye sahibi gizli fiyat teklifini, kâğıdı uzun şeritlere ayıran eski makineden geçiriyor. Şeritlerin yeniden yan yana konabileceğini bildiği için aynı renkte ve aynı boyda bir tomar boş kâğıdı da kesip aralarına karıştırıyor. Yardımcısı boş kâğıtları geri alıyor: 'Bunlar düşündüğün kadar işe yaramaz. Fazladan kâğıt kullanacaksak üzerlerine de yazı basmalıyız.' Neden? Yazılı kâğıtlarla neyi zorlaştırmaya çalışıyor olabilir?",
+    "answer": "Boş şeritler, üzerinde teklif metni taşıyan şeritlerden kolayca ayıklanabilir. Aynı yazı tipi ve benzer yerleşimle hazırlanmış ilgisiz metinlerin şeritleri karışırsa, yalnız yazılı parçaları seçmek yetmez; hangi şeritlerin asıl teklife ait olduğunu da ayırmak gerekir. Amaç sırf parça sayısını değil, anlamlı görünen adayları artırmaktır.",
+    "reasoning": "İlk yöntemin eklediği parçalar görünüşlerinden elenebilir. İkinci yöntem eklenen parçaları asıl belgenin parçalarıyla aynı gözlenebilir sınıfa sokmaya çalışır. Bu, yeniden kurmayı imkânsız yapmaz; daha önce kolay olan ön ayıklamayı zorlaştırabilir.",
+    "mechanism": "Bir aramayı zorlaştırırken yalnız seçenek sayısını değil, kolayca elenemeyen seçenek sayısını artırmak.",
+    "misdirection": "Daha çok çöp parçasının otomatik olarak daha çok gizlilik demek olduğunu sanmak.",
+    "strongestObjection": "Güvenli belge yok etme yöntemi veya imkânsızlık kanıtı değildir. Şerit kenarları, sayfa boşlukları ve metnin devamı yine eşleştirme sağlayabilir. Verilen öneri yalnız eklenen boş parçaların kolay ayıklanmasına yöneliyor. Soru 'neye yarar' düzeyinde kaldığı için mümkün açıklama temiz; etkili gizlilik garantisi diye sunulamaz.",
+    "alternativeAnswers": [
+      "Yazılı kâğıtlar aynı renkteki boş arka yüzleri de ayırt etmeyi zorlaştırabilir; yine metinli parçaların sınıfını büyütme ailesi.",
+      "Belgeleri tamamen farklı bir yöntemle yok etmek daha uygun olabilir; fakat sorunun istediği, yardımcının mevcut önerisinin mantığıdır."
+    ],
+    "sourceUrls": [
+      "https://jacobsschool.ucsd.edu/news/release/1150?id=1150",
+      "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/DARPA/15-F-0059_SHREDDER_CHALLENGE_FISCAL_YEAR_2012_RPT.pdf"
+    ],
+    "sourceNote": "UC San Diego'nun kendi Shredder Challenge takımını anlattığı kurum sayfası okundu; kesilmiş belgelerin yeniden kurulabildiğini ve insan/bilgisayar eşleştirmesini destekler. DARPA mali yıl raporunun indekslenmiş program özeti de kontrol edildi; tam PDF doğrudan açılamadı. Bu kaynaklar 'yazılı dolgu mutlaka güvenlidir' demiyor. Boş/görünüşü benzer dolgu karşılaştırması bu çalışmanın kurgu denemesi.",
+    "originality": "Kendi kurgu ve çıkarım denemesi; parçaları benzer dolguyla karıştırmak yeni bir güvenlik buluşu olarak sunulmuyor.",
+    "difficulty": 2,
+    "quality": 2,
+    "selfVerdict": "ELE/YÖNTEM NOTU: Mantık geçerli ama yardımcının son sözü cevabı fazla yaklaştırıyor. H21'deki zararsız değişikliklerle belirleyici değişikliği perdeleme temasına yakın. Ana seçki düzeyinde bulmadım.",
+    "estimatedReadSeconds": 43,
+    "archiveOverlap": "H21'de kesilen anlamlı parçayı, başka kâğıtlara uygulanan aynı kesimle olağan göstermek vardı. Burada yeniden kurma aramasındaki kolay filtreyi kaldırma var; doğrudan aynı çözüm değil fakat benzer kâğıt/gizleme öyküsünü yeniden seçkiye taşımak için yeterince kuvvetli fark yok.",
+    "needsVisual": false
+  },
+  {
+    "id": "C03",
+    "title": "Olmazsa para kazanacaklar",
+    "question": "Bir çarşıdaki dükkânlar ortak bir sundurma istiyor. İşin başlaması için bütün dükkânların imza atması gerekiyor. Her dükkân sahibi, sundurmanın kendisine sağladığı yararı kendi payından değerli buluyor; yine de 'Ötekiler yanaşmazsa uğraştığımla kalırım' diyerek bekliyorlar. Yüklenici yeni teklifini güvenilir bir emanetçiye yatırdığı parayla güvenceye alıyor: Herkes katılırsa herkes kendi payını ödeyecek, sundurma yapılacak. Biri bile katılmazsa, katılanların yatırdığı para bütünüyle geri verilecek; ayrıca yalnız katılanlar yükleniciden küçük bir ek ödeme alacak. Yüklenici neden projenin başarısızlığına ödül koyuyor? Bu, herkesi başarısızlığı beklemeye teşvik etmez mi?",
+    "answer": "Başarısızlığı beklemek ile katılmamak aynı tercih değil. Bir dükkân sahibi ötekilerin katılmayacağını düşünüyorsa ek ödemeyi almak için yine katılmak ister. Ötekilerin hepsi katılacaksa, onun da katılması kendi gözünde payından değerli olan sundurmayı sağlar. Böylece iki durumda da kenarda durmaktansa katılmak lehinedir. Herkes aynı ayrımı yaparsa, başarısızlık için konan ödeme başarıya yardım eder.",
+    "reasoning": "Burada her dükkânın imzası gerekli. Bu nedenle herkes katılmışken bir kişinin bedavacı olup aynı sundurmadan yararlanması mümkün değil. Başka biri katılmazsa katkısı emanetçiden geri döner ve ek ödeme kazanır; bütün ötekiler katılırsa sundurmanın net yararı vardır. Ödül başarısızlıkta herkese değil yalnız katılanlara verilir.",
+    "mechanism": "Başarısız ortak girişimde yer alan kişiyi ödüllendirerek, başarısızlık beklentisini katılmamanın gerekçesi olmaktan çıkarmak.",
+    "misdirection": "Başarısızlık ödülü isteyen kişinin projeye katılmayacağını sanmak; hangi eylemin ödüllendirildiğini sonuçla karıştırmak.",
+    "strongestObjection": "Bütün dükkânların katılması şartı kritik; 'yeterli sayıda kişi katılırsa' biçimine gevşetilirse herkes için aynı basit iki durum kanıtı geçmez. Güvence, güven ve masraf koşulları da verilmiş olmalı. Gerçek insan davranışını kesin öngörmez; çıkarları bu şekilde olan kişiler için seçenekleri karşılaştırır. İktisat alıştırması hissi verebilir.",
+    "alternativeAnswers": [
+      "Yüklenici pazarlama için zarar etmeyi göze almış olabilir; fakat katılımı artıran somut çıkar yapısı varken yalnız reklam açıklaması eksik kalır.",
+      "Dükkân sahipleri anlaşarak bir kişiyi dışarıda tutup ek ödemeyi paylaşmaya çalışabilir. Bu, sorudaki her birinin kendi kararını ve kendine sağlanan yararı karşılaştırdığı bağımsız teşvik iddiasından farklı, ayrıca kurulmuş bir ortak plan olur."
+    ],
+    "sourceUrls": [
+      "https://marginalrevolution.com/marginalrevolution/2005/05/assurance_contr.html",
+      "https://mason.gmu.edu/~atabarro/PrivateProvision.pdf"
+    ],
+    "sourceNote": "Alex Tabarrok'un kendi yazdığı 2005 Assurance Contracts açıklaması tam metinden okundu; başarısızlıkta katkı iadesi artı ek ödül fikrini açıkça anlatıyor. 1998 makalenin başlığı ve model metni indekslenmiş akademik kopyalardan karşılaştırıldı; asıl yazar PDF'sinin tamamı bu tur okunmuş sayılmıyor. Hikâye, herkesin katılımı gereken daha dar bir duruma kuruldu; genel kamu malı teoremi iddia edilmiyor.",
+    "originality": "Bilinen dominant assurance sözleşmesinin kendi Türkçe sahnesi. Yeni iktisadi mekanizma veya dünyada ilk soru değil.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "ÇAPRAZ DENETİME DEĞER: Gerçek bir çıkar tersliği var. Hesap yok, ama iki durumu karşılaştıran strateji açıklaması olduğu için kanal zevki bakımından matematik/iktisat dersi gibi hissedilip hissedilmediği katı değerlendirilmeli.",
+    "estimatedReadSeconds": 57,
+    "archiveOverlap": "S14'te rakibin mevcut tercihinden yararlanmak için yarışmadan çekilme; S18'de taviz yetkisini kısıtlama vardı. Burada başarısızlık ek ödemesinin kime bağlı olduğuyla katılım kararını değiştirme var. 091 kes-seç ve S04 ihale ödemesinden ayrı.",
+    "needsVisual": false
+  },
+  {
+    "id": "C04",
+    "title": "Dışarıda kalan ressam",
+    "question": "Bir resim atölyesine çocuklar gün boyunca tek tek giriyor. Her çocuğa girişte atölye mührünü taşıyan bir boş kâğıt veriliyor; yaptığı resmi çıkarken görevliye bırakması gerekiyor. Kâğıtlarda çocuğa özel numara yok ve görevli yalnız mührü kontrol ediyor. Çocuklar içeride yalnız; dışarıdan kimse girip onların yerine resim yapamıyor. Buna rağmen bir ressam, çocuklarla önceden anlaşarak bir dizi resmi kendi elinden çıkmış olarak teslim ettirebiliyor. Ressamın başlangıçta elinde yalnız bir tane kullanılmamış resmî kâğıt var; yeni resmî kâğıt çalamıyor veya mühür uyduramıyor. Çocukların gelişleri arasında onun bir resim yapmasına yetecek zaman bulunuyor. Elindeki tek kâğıt bu düzeni nasıl sürdürebilir?",
+    "answer": "İlk resmî kâğıda ilk resmi önceden yapar ve ilk çocuğa verir. Çocuk içeride bu hazır resmi teslim eder; girişte aldığı yeni boş resmî kâğıdı dışarı çıkarıp ressama verir. Ressam sonraki resmi bu kâğıda yapar ve sonraki çocukla aynı işlem sürer. Görevli her seferinde gerçek mühürlü bir resim alır, fakat girişte o çocuğa verilen kâğıtla çıkanın aynı yaprak olduğunu kontrol etmez.",
+    "reasoning": "Resmî kâğıtların toplamı artmıyor. Her adımda bir çizilmiş yaprak atölyeye giriyor ve bir boş yaprak dışarı çıkıyor; sonraki adımın malzemesi bu boş yaprak oluyor. Tek başlangıç yaprağı, ardışık değişimin sürekli tamponudur. Çocukların içeride yalnız kalması eserin içeride üretildiğini tek başına göstermez.",
+    "mechanism": "Bir adet geçerli başlangıç nesnesiyle ardışık değiştirme zinciri kurmak; türü doğrulayıp tekil nesnenin giriş-çıkış eşleşmesini izlememek.",
+    "misdirection": "Her çocuğa tek resmî kâğıt verilmesinin, teslim edilen resmin o çocuğun yeni aldığı yaprak üzerinde içeride yapıldığını garanti ettiğini sanmak.",
+    "strongestObjection": "Hazır resmi içeri sokmak ve yeni boş yaprağı dışarı çıkarmak yasak veya fiziksel olarak engellenmiş olsaydı çözüm işlemezdi; soru bunları engelleyen bir arama/tekil kayıt kuralı koymuyor. Bu bir mümkün yöntem sorusu. Kaynak oy zinciri mekanizması; bunu yeni buluş diye etiketlememeli. Başlangıç yaprağının nereden geldiği ayrı bir gizem değil, açık verilmiş.",
+    "alternativeAnswers": [
+      "Çocuklar aynı resmî yaprakta önceden çizili resmin üstünü geçebilir; fakat bu yöntem bir yaprağın her adımda görevliye bırakılması yüzünden diziyi tek başına sürdüremez.",
+      "Görevlinin rüşvetle işbirliği yapması başka bir açıklama olabilir; burada görevlinin normal mühür kontrolü değiştirilmeden çalışan yöntem var."
+    ],
+    "sourceUrls": [
+      "https://people.csail.mit.edu/rivest/pubs/RS07.pdf",
+      "https://homepage.divms.uiowa.edu/~jones/voting/nist2005chain.pdf"
+    ],
+    "sourceNote": "Rivest ve Smith'in Three Voting Protocols makalesinin 2.3.9 Chain Voting bölümü tam metinden okundu; önceden doldurulan geçerli yaprağın içeri, yeni boş yaprağın dışarı taşındığı zinciri anlatıyor. Douglas Jones'un Chain Voting yazısının indekslenmiş metni de karşılaştırıldı. Oy baskısı ve gerçek seçim kuralları taşınmadı; atölye sahnesi bu çalışma için kuruldu.",
+    "originality": "Bilinen zincir değiştirme mekanizmasına kendi kurgu; somut kâğıt akışı yeni değil. Daha önce sorulmamış iddiası yok.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "GELİŞTİREREK ADAY: Kâğıt sayısı değişmeden resmîlik zincirinin nasıl aşılacağını somutlaştırıyor. Ancak 065 bir-önden-gitme ailesiyle dürüst karşılaştırma gerekli; aynı temel hareket sayılırsa yeni seçkide ele.",
+    "estimatedReadSeconds": 58,
+    "archiveOverlap": "065-zarflar mentalistin bir önceki içeriği sonraki zarfa yüklediği one-ahead yöntemi. Burada bilginin değil geçerli boş nesnenin bir tur ileriden taşınması var; seri sahtecilik farklı sonuç verse de temel tampon/zincir akrabalığı güçlü. H20'de sahte kurum üzerinden gerçek cevap alma vardı; burada hiçbir mühür sahte değil.",
+    "needsVisual": false
+  },
+  {
+    "id": "C05",
+    "title": "Cevabını bilmediği soru",
+    "question": "Bir arşivci, silinmiş yazıları okuyabilen gönüllüler arıyor. Gelenlere ikişer sözcük gösteriyor; hangisinin ne olduğunu kendisi bilmeden bir sözcüğün cevabını kabul etmiş gibi davranıyor. Buna rağmen gelişigüzel cevap verenleri ayıklayabiliyor. Sonra aynı bilinmeyen sözcüğü, birbirinden habersiz başka gönüllülere farklı ikililer içinde yeniden gösteriyor. Arşivci bütün cevapları baştan bilmiyorsa hem gönüllüleri sınayıp hem yeni sözcükleri nasıl çözmeye çalışıyor olabilir?",
+    "answer": "Her ikilide bir kontrol sözcüğü vardır: arşivci onun doğru okunuşunu önceden bilir. Diğer sözcük gerçekten çözülememiştir. Bilinen sözcüğü yanlış okuyan kişinin yeni önerisini ayırabilir; doğru okuyanların bilinmeyen sözcüğe verdiği cevapları da bağımsız tekrarlarla karşılaştırabilir. Böylece bir görevi kişiyi sınamak, ötekini arşivi tamamlamak için kullanır.",
+    "reasoning": "Her cevabı aynı anda değerlendirmek zorunda değildir. Cevabı bilinen görev kişinin o turdaki dikkatine/okuma yeteneğine dair süzgeç olur; bilinmeyen görevin cevabı ise başkalarının bağımsız okumalarıyla sınanacak bir adaydır. İlk kabul bir kesin doğruluk hükmü değil, sonraki aşamaya alınmış öneri olarak anlaşılmalı.",
+    "mechanism": "Cevabı bilinen kontrol görevi ile cevabı bilinmeyen üretim görevini aynı pakette sunmak; birini giriş denetimi, diğerini yeni bilgi edinme için kullanmak.",
+    "misdirection": "Bir sınayıcının herkese sorduğu her sorunun doğru cevabını önceden bilmek zorunda olduğunu düşünmek.",
+    "strongestObjection": "Kontrol sözcüğünü doğru okumak diğer sözcüğü de kesin doğru okuduğunu kanıtlamaz. Bağımsız insanlar aynı belirsiz harfte sistemli biçimde yanılabilir. Cevap yalnız hatalı/rastgele cevapları ayıklamaya ve güvenilirliği artırmaya yönelik yöntemdir. Soru iki sözcük ile tekrarı birlikte vererek çözümü oldukça daraltıyor; büyük zorluk iddiası uygun değil.",
+    "alternativeAnswers": [
+      "Arşivci hiçbir kontrol sözcüğü kullanmadan yalnız çok kişinin uzlaşmasına bakabilir; bu yeni sözcükleri çözmeye yardımcı olur fakat gelişigüzel cevap verenleri o turda sınama ayrıntısını daha zayıf açıklar.",
+      "Önceden tanıdığı deneyimli gönüllülerin cevaplarını kontrol gibi kullanması başka bir mümkün düzen; referans yöntem kişinin itibarına değil o turdaki bilinen göreve dayanıyor."
+    ],
+    "sourceUrls": [
+      "https://www.cs.cmu.edu/~biglou/reCAPTCHA_Science.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/18703711/"
+    ],
+    "sourceNote": "Von Ahn ve arkadaşlarının Science 321 (2008), 1465–1468 makalesi yazarın CMU sayfasındaki tam PDF'den okundu. Özellikle s.1466'daki bilinen kontrol sözcüğü/bilinmeyen sözcük ayrımı ve farklı kullanıcılara yeniden gönderme açıklaması karşılaştırıldı. Bu öykü güncel CAPTCHA sistemlerinin nasıl çalıştığı iddiası değil; 2008 mekanizmasının kâğıt arşiv sahnesi.",
+    "originality": "Bilinen reCAPTCHA işbölümünün kısa kurgu sorusu; yeni yöntem değil. Tarih bilgisi çözüm için gerekmiyor.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "YEDEK/GELİŞTİR: İki işin birbirini tamamlaması temiz ve sayısız; fakat soru yöntemi fazla tarif ediyor. Yararlı bir düşünme öyküsü, güçlü bir sürpriz olduğu iddiasında değilim.",
+    "estimatedReadSeconds": 40,
+    "archiveOverlap": "H04'te tek başarılı tahmin dalını seçerek sahte uzmanlık vardı; burada bilinen bir sorudan gerçekten kontrol bilgisi elde etmek var. S15'te farklı özel listelerden ortak sır üretiliyordu; burada gizli anlaşma veya kodlama yok. B04'ün bilinçsiz insan ipuçlarıyla aynı somut hareket değil.",
+    "needsVisual": false
+  },
+  {
+    "id": "C06",
+    "title": "Sırasını bozmadan öne geçen adam",
+    "question": "Bir tamirhanede işler geliş sırasına göre yapılıyor. Sıra, müşteriye değil bırakılmış bisiklete ait: bisiklet satılırsa yeni sahibi aynı tamir fişiyle işi teslim alabiliyor. Bora'nın bisikletinin önünde pek çok iş var. Bora usta ile konuşmuyor, hiçbir fişi değiştirmiyor ve hiçbir bisikletin listedeki yeri oynamıyor. Yine de akşama, kendisinden önce bırakılmış bisikletlerden birini kendi bisikleti olarak alıp gidebiliyor. Nasıl?",
+    "answer": "O bisikleti eski sahibinden satın almış veya kendi bisikletiyle takas etmiş olabilir. İş sırası değişmemiştir; sırada önde bulunan bisikletin sahibi değişmiştir.",
+    "reasoning": "Bora'nın kendi bisikleti ifadesini, başlangıçta getirdiği fiziksel bisikletle özdeş saymak gerekmiyor. Soru sahiplik devrinin fişi bozmadığını açıkça veriyor; aynı nesne kimliğini korurken sahibi değişebilir.",
+    "mechanism": "Nesnenin listedeki yerini değiştirmek yerine, o nesneye sahip olan kişiyi değiştirmek.",
+    "misdirection": "Bir kişinin ilerlemesini yalnız başlangıçta getirdiği nesnenin ilerlemesiyle özdeş görmek.",
+    "strongestObjection": "Sahiplik devri kuralı cevabı neredeyse doğrudan söylüyor. Gizlersek de cevapta yeni bir kurum kuralı uydurmuş oluruz. Dolayısıyla mevcut çekirdek hem tam hem şaşırtıcı olamıyor. Bu giriş düşünsel olarak doğru ama kullanıcı çıtasında basit.",
+    "alternativeAnswers": [
+      "Önce bırakılmış başka bir bisiklet zaten Bora'ya ait olabilir; sorunun başındaki kendi bisikleti tekliğine rağmen birden çok mülk ihtimali açık. Bu da sorunun tek iyi açıklama taşımadığını gösteriyor.",
+      "Bir yakını bisikletini ona hediye etmiş olabilir; aynı sahiplik değişimi ailesi."
+    ],
+    "sourceUrls": [
+      "https://us.macmillan.com/books/9780374533656/whatmoneycantbuy/"
+    ],
+    "sourceNote": "Sandel'in kitabının yayınevi sayfasındaki Jumping the Queue örnek bölümü okundu; sırada bekleme hakkının başkasına devredilebilmesi ve ücretli sıra tutucular tartışılıyor. Kaynak bisiklet hikâyesi anlatmıyor. Nesneye bağlı sırayı sahiplik devriyle ayırma bu çalışmanın zayıf kurgu denemesi.",
+    "originality": "Kendi sahnesi; sıra hakkını satın alma veya nesnenin sahibini değiştirme yeni fikir değil.",
+    "difficulty": 1,
+    "quality": 1,
+    "selfVerdict": "ELE: Sırf sekiz kayıt tamamlandı diye önerilmemeli. Gerekli şartı açık söylemek çözümü ele veriyor; gizlemek hile yaratıyor.",
+    "estimatedReadSeconds": 36,
+    "archiveOverlap": "Önceki havuzda birebir aynı sıra/sahiplik sahnesi görülmedi; tekrar bulunmaması kalite sağlamıyor. İki at yarışı klasiğindeki araç/sahiplik teşvik değişimiyle de geniş akrabalık var.",
+    "needsVisual": false
+  },
+  {
+    "id": "C07",
+    "title": "Şekere bakıp gösteriyi durduran müdür",
+    "question": "Gezici bir gösterinin sahnesi ağır donanımla kuruluyor. Teknik şartların bulunduğu uzun sözleşmenin ortasında, kulisteki şekerlerin belli bir renginin ayrılması da istenmiş. Gösteri müdürü gelir gelmez önce şeker kâsesine bakıyor. Yanlış rengi bulunca şekeri çöpe atıp geçmek yerine sahnenin ayrıntılı yeniden incelenmesini istiyor. Şekerler tehlikeli olmadığına göre neden?",
+    "answer": "Önemsiz görünen istek, uzun talimat listesinin dikkatle okunup uygulanıp uygulanmadığına dair küçük bir kontrol olabilir. Bu açık şart gözden kaçmışsa, güvenlikle ilgili daha önemli şartlar da atlanmış olabilir. Şeker kusuru sahnenin tehlikeli olduğunu kesin kanıtlamaz; yeniden inceleme istemek için bir uyarıdır.",
+    "reasoning": "Şekerin kendisi ile onun yerine getirilmesinin gösterdiği süreç farklıdır. Müdür şekerden mekanik güvenlik ölçmüyor; uygulayıcının sözleşmeyi işleme disiplinine dair bir belirti arıyor.",
+    "mechanism": "Doğrudan gözlenmesi pahalı bir sürecin özenini, içine konmuş ucuz ve görünür bir kontrol maddesiyle sınamak.",
+    "misdirection": "Küçük ayrıntıya takılmayı kişisel kapris veya ayrıntının kendisinden duyulan korku sanmak.",
+    "strongestObjection": "Van Halen'in kahverengi M&M hikâyesinin doğrudan uyarlaması. Yeni yaratıcı üretim değil, çok yaygın bir anlatı. Şekerler doğruysa teknik kuralların tümünün doğru olduğu çıkmaz; yanlışsa da tehlike kesinleşmez. Bazı popüler aktarım bu sınırlı uyarıyı garantili test gibi şişiriyor.",
+    "alternativeAnswers": [
+      "Müdür sözleşme ihlalini gösteriyi iptal edip ücretini almak için bahane ediyor olabilir; bu, teknik inceleme istemesini uyarı açıklaması kadar doğrudan açıklamaz.",
+      "Renk belirli bir ekip/taşıma partisinin işareti olarak önceden anlaşılmış olabilir; böyle bir anlaşma soruda yok."
+    ],
+    "sourceUrls": [
+      "https://www.thisamericanlife.org/433/transcript",
+      "https://www.vhnd.com/2020/04/04/never-before-heard-alex-van-halen-interview-from-1981/",
+      "https://www.smithsonianmag.com/arts-culture/why-did-van-halen-demand-concert-venues-remove-brown-mms-from-the-menu-180982570/"
+    ],
+    "sourceNote": "This American Life 433 dökümündeki Roth otobiyografisinden aktarılan kontrol açıklaması ve 1981 Alex Van Halen röportajının yayımlanan dökümü karşılaştırıldı; röportaj şekere ilişkin kişisel tercihler de anlatıyor. Smithsonian 2023 incelemesi kuralın varlığı ile sonradan anlatılan gerekçeyi ayırmaya yardımcı oluyor. Dolayısıyla kusursuz tarihsel nedensellik iddiasıyla değil kaynaklı anlatı olarak bile dikkatli kullanılmalı.",
+    "originality": "Bilinen öykünün yeni olmadığı açık olan kısa aktarımı.",
+    "difficulty": 2,
+    "quality": 1,
+    "selfVerdict": "ELE: Kaynak araştırması için karşılaştırma; kullanıcıya yeni ve yaratıcı bilmece diye sunulmasın.",
+    "estimatedReadSeconds": 35,
+    "archiveOverlap": "B04'te bilinçsiz ipucundan sonuç çıkarma var; burada önceden konmuş kontrol maddesi var. Mekanizmaları ayrı olsa bile bu örnek kendi başına çok yaygın. Mevcut havuzda yok diye yeni icat sayılamaz.",
+    "needsVisual": false
+  },
+  {
+    "id": "C08",
+    "title": "Saatin gösterdiği kanıt",
+    "question": "Bir koleksiyoner, uzakta satılan tek ve ayırt edilebilir bir masa saatinin fotoğraflarından kuşkulanıyor. Satıcıyla görüntülü bağlantı kurup o anda seçtiği saati söyleyerek ibreleri oraya getirmesini istiyor. Satıcı kamerayı kesmeden, gerçekten o saatin ibrelerini istenen yere getiriyor; görüntüde sahtecilik olmadığı da kabul ediliyor. Koleksiyoner 'Artık saatin ona ait olduğunu biliyorum' diyor. Arkadaşı, yapılan denemenin daha dar bir şeyi gösterdiğini söylüyor. Ne doğrulandı, hangi sonuç hâlâ çıkmıyor?",
+    "answer": "O anda o saatle etkileşim kurabildiği doğrulandı; yalnız eski bir katalog fotoğrafını tekrar gösterdiği açıklaması elendi. Fakat eşyaya erişebilmek onun sahibi olmak veya satmaya yetkili olmak demek değil. Bir tamirci, ödünç alan kişi ya da saat sahibinin yanında bulunan bir aracı da aynı görüntüyü verebilir.",
+    "reasoning": "O anda seçilmiş hareket eski kaydı kullanmayı dışarıda bırakır; canlı ve sahte olmayan görüntü şartı bunu sağlamlaştırır. Bunun kanıtladığı fiziksel erişim ile mülkiyet/satış yetkisi farklı iddialardır. Birincisini doğrulayan deney ikincisini kendiliğinden doğrulamaz.",
+    "mechanism": "Taze tepkiyle erişimi doğrulamak; erişim, sahiplik ve işlem yetkisini birbirine karıştırmamak.",
+    "misdirection": "Bir eşyayı canlı olarak kontrol edebilmenin o eşyayı satma hakkını da ispatladığını sanmak.",
+    "strongestObjection": "Soru doğru sonuç ile daha güçlü yanlış sonucu zaten yan yana verdiği için bir mantık eleştirisi olarak temiz, gizem olarak kolay. H17'de erişim imkânı ile nesneyi geri verme arasındaki fark düşünülüyordu; burada hak/erişim ayrımı farklı ama aynı güven teması yeni seçkide tekrarlı hissedilebilir. Yalnız fotoğrafla kursaydık eski fotoğrafın yeniden fotoğraflanması gibi başka açıklar kalırdı; canlı ve kesintisiz eylem koşulu bu yüzden açık.",
+    "alternativeAnswers": [
+      "Satıcının gerçek sahip adına hareket eden yetkili bir aracı olması mümkündür; bu, yetkisi olduğunu ayrıca gösterebilir ama canlı deneyin tek başına yetkiyi kanıtlamadığı hükmünü değiştirmez.",
+      "Saat çalıntı da olabilir; örnek için bir suç varsaymak gerekmez. Tamirci veya ödünç alan kişi yeterli karşı örnektir."
+    ],
+    "sourceUrls": [
+      "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    ],
+    "sourceNote": "NIST SP 800-63B-4'ün Replay Resistance ve authenticator possession/control bölümleri okundu; yeni bir meydan okumanın eski mesajın tekrarını önlemesi ile kontrolün neyi doğruladığı kavramsal çıkış noktası. Kaynak masa saati satışı anlatmıyor veya bunun güvenli alışveriş yöntemi olduğunu söylemiyor. Sahne ve erişim/mülkiyet karşılaştırması bu çalışmaya ait.",
+    "originality": "Kendi kısa kanıt-eleştirisi sahnesi; meydan okuma/yanıt veya erişim-yetki ayrımı yeni değil.",
+    "difficulty": 2,
+    "quality": 2,
+    "selfVerdict": "GELİŞTİR/YEDEK: Temiz bir yanlış çıkarım eleştirisi. Ancak kullanıcının aradığı yaratıcı kurguya kıyasla fazla öğretici ve kolay; ana öneri diye şişirilmesin.",
+    "estimatedReadSeconds": 40,
+    "archiveOverlap": "H17 anahtarı geri vermenin erişim bilgisini geri vermediğini gösteriyordu. Burada anahtar kopyalama veya hizmet birleştirme yok; taze fiziksel erişimin satış yetkisine kanıt olamaması var. H13 popüler otel çıkarımına itiraz türüne biçimsel yakınlık taşıyor.",
+    "needsVisual": false
+  }
+]

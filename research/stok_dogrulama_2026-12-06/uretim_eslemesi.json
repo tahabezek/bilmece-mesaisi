@@ -1,0 +1,2542 @@
+{
+  "counts": {
+    "panel": 150,
+    "existingSnapshotEpisodeFamilies": 73,
+    "newlyMatchedProduction": 2,
+    "hasEpisodeNow": 75,
+    "hasRenderNow": 75,
+    "noEpisodeMatchNow": 75,
+    "ledgerSentNotDeleted": 35,
+    "renderWithNoSuchLedgerRecord": 40
+  },
+  "rows": [
+    {
+      "id": "G6-004",
+      "title": "Üç editörün nüshaları",
+      "sourceId": "P-Z6-R01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-003",
+      "title": "Perde arkasındaki iki liste",
+      "sourceId": "P-Z6-Y01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-002",
+      "title": "İlk açılan hediye",
+      "sourceId": "P-O6-T01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-Q02",
+      "title": "İkinci karşılaştırma",
+      "sourceId": "P-O6-Q02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-P02",
+      "title": "Yardım gelince duran iş",
+      "sourceId": "P-O6-P02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-Q01",
+      "title": "Ustanın ikinci listesi",
+      "sourceId": "P-O6-Q01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-T05",
+      "title": "Tabureyi tezgâha koyan temizlikçi",
+      "sourceId": "P-O6-T05",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-Q03",
+      "title": "Prova çantasındaki kart",
+      "sourceId": "P-O6-Q03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "O6-T04",
+      "title": "Korumasını istediği sandık",
+      "sourceId": "P-O6-T04",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-B06",
+      "title": "Rakibin kalesini koruyan takım",
+      "sourceId": "P-D6-B06",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-A01",
+      "title": "Avludaki değişmeyen yer",
+      "sourceId": "P-D6-A01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-A02",
+      "title": "Geciken doğru haber",
+      "sourceId": "P-D6-A02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-B01",
+      "title": "Ödülün iki koşulu",
+      "sourceId": "P-D6-B01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-A03",
+      "title": "Olmayan arıza",
+      "sourceId": "P-D6-A03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-A08",
+      "title": "İç taraftaki parmak izi",
+      "sourceId": "P-D6-A08",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-B05",
+      "title": "Üç kişinin istemediği bina",
+      "sourceId": "P-D6-B05",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-D01",
+      "title": "Onarılmayan toplar",
+      "sourceId": "P-D6-D01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-B04",
+      "title": "Atın yeni sınavı",
+      "sourceId": "P-D6-B04",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-C01",
+      "title": "Aynı dosyadaki iki imza",
+      "sourceId": "P-D6-C01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-040",
+      "title": "Olmazsa para kazanacaklar",
+      "sourceId": "P-D6-C03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-C04",
+      "title": "Dışarıda kalan ressam",
+      "sourceId": "P-D6-C04",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-C05",
+      "title": "Cevabını bilmediği soru",
+      "sourceId": "P-D6-C05",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-A07",
+      "title": "Sökülen döşeme",
+      "sourceId": "P-D6-A07",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D6-C07",
+      "title": "Şekere bakıp gösteriyi durduran müdür",
+      "sourceId": "P-D6-C07",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H20",
+      "title": "Bulmaca çözmeyen kazananlar",
+      "sourceId": "P-D5-H20",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-006",
+      "title": "Dinlenen hatta gizli anlaşma",
+      "sourceId": "P-D5-S15",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S19",
+      "title": "Plaket istemeyen bağışçı",
+      "sourceId": "P-D5-S19",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S20",
+      "title": "Haritadaki yalanın gerçek adresi",
+      "sourceId": "P-D5-S20",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H05",
+      "title": "Oteldeki tek ayak sesi",
+      "sourceId": "P-D5-H05",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H21",
+      "title": "Yazarın el yazısı",
+      "sourceId": "P-D5-H21",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-019",
+      "title": "Oy hakkı olmayan sekreter",
+      "sourceId": "P-D5-S02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-020",
+      "title": "Otelcinin oda planı",
+      "sourceId": "P-D5-S03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H04",
+      "title": "Hiç yanılmayan yabancı",
+      "sourceId": "P-D5-H04",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H03",
+      "title": "Kötü yazılmış kusursuz ilan",
+      "sourceId": "P-D5-H03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S16",
+      "title": "Matbaacının yeni müşterisi",
+      "sourceId": "P-D5-S16",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H02",
+      "title": "Açılmayan teklif",
+      "sourceId": "P-D5-H02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H07",
+      "title": "Ucuz tokmak",
+      "sourceId": "P-D5-H07",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "B-091",
+      "title": "Makineyi paylaşmak",
+      "sourceId": "B-091",
+      "episodes": [
+        {
+          "id": "B-091",
+          "episode": "091-makine"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "091-makine",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "D5-H09",
+      "title": "Yarısı sende, yarısı bende",
+      "sourceId": "P-D5-H09",
+      "episodes": [
+        {
+          "id": "B-119",
+          "episode": "119-yarik-degnek"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "119-yarik-degnek",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "D5-S01",
+      "title": "Gizli bağışçı",
+      "sourceId": "P-D5-S01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S05",
+      "title": "Satranç bilmeyen aracı",
+      "sourceId": "P-D5-S05",
+      "episodes": [
+        {
+          "id": "B-113",
+          "episode": "113-kus-ustalar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "113-kus-ustalar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-021",
+      "title": "Son teyit",
+      "sourceId": "P-D5-S06",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-007",
+      "title": "Herkes duydu, yalnız iki kişi anladı",
+      "sourceId": "P-D5-S07",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-009",
+      "title": "Kazandıran hamleyi bilmeden kazanılabileceğini bilmek",
+      "sourceId": "P-D5-S08",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-010",
+      "title": "Hediyelerin yalnız uçları",
+      "sourceId": "P-D5-S09",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S11",
+      "title": "İtiraf etmeyen anket",
+      "sourceId": "P-D5-S11",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-008",
+      "title": "Asistanın sakladığı beşinci kart",
+      "sourceId": "P-D5-S12",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S13",
+      "title": "Aç aslanların yemediği koyun",
+      "sourceId": "P-D5-S13",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S14",
+      "title": "Finale kalmak için bıraktığı yarış",
+      "sourceId": "P-D5-S14",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-Y02",
+      "title": "Çarpışmalarla bitmeyen köprü",
+      "sourceId": "P-D5-Y02",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-013",
+      "title": "Arşivde yalnız bir takas",
+      "sourceId": "P-D5-Y03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-016",
+      "title": "Üç tuşla bütün şifreler",
+      "sourceId": "P-D5-Y04",
+      "episodes": [
+        {
+          "id": "B-094",
+          "episode": "094-kilit"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "094-kilit",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-011",
+      "title": "Kesişmeyen kablolar",
+      "sourceId": "P-D5-Y06",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-Y08",
+      "title": "İpi bırakmadan düğüm",
+      "sourceId": "P-D5-Y08",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-018",
+      "title": "Tamir ettiği zinciri parçalayan kuyumcu",
+      "sourceId": "P-D5-Y09",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-Y10",
+      "title": "Aşağı inerken ipini geri almak",
+      "sourceId": "P-D5-Y10",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-014",
+      "title": "İki nöbet listesi",
+      "sourceId": "P-D5-Y11",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-Y12",
+      "title": "Topun dönmediği üçgen",
+      "sourceId": "P-D5-Y12",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-Y13",
+      "title": "Çakışmayan iki kaçış koridoru",
+      "sourceId": "P-D5-Y13",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-012",
+      "title": "Kesilmeyen taş yolu",
+      "sourceId": "P-D5-Y15",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-015",
+      "title": "Boş depoyla tam tur",
+      "sourceId": "P-D5-Y16",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-005",
+      "title": "Çatıdaki beş isimsiz kablo",
+      "sourceId": "P-D5-R01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H17",
+      "title": "Geri getirilen anahtarlar",
+      "sourceId": "P-D5-H17",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H22",
+      "title": "Komşunun kapısındaki çöp",
+      "sourceId": "P-D5-H22",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-H24",
+      "title": "Tamir edilirse ucuzlayacak araba",
+      "sourceId": "P-D5-H24",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S18",
+      "title": "Pazarlığa gelmeyen dükkân sahibi",
+      "sourceId": "P-D5-S18",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D5-S21",
+      "title": "Çalmayan adamın ayak sesleri",
+      "sourceId": "P-D5-S21",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-022",
+      "title": "Sarayın iki kapısı",
+      "sourceId": "P-D4-00",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-023",
+      "title": "Karanlıkta yüz sikke",
+      "sourceId": "P-D4-02",
+      "episodes": [
+        {
+          "id": "B-011",
+          "episode": "011-ters-dosya"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "011-ters-dosya",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "011-ters-dosya",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-06T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DfZSh3zDdoM/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "D4-03",
+      "title": "Dağdaki iki gün",
+      "sourceId": "P-D4-03",
+      "episodes": [
+        {
+          "id": "B-032",
+          "episode": "032-iki-gun"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "032-iki-gun",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "032-iki-gun",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-15T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DfwdntRArP-/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-056",
+      "title": "Necmi’nin iki annesi",
+      "sourceId": "B-056",
+      "episodes": [
+        {
+          "id": "B-056",
+          "episode": "056-iki-anne"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "056-iki-anne",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "056-iki-anne",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-23T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DgF-8TrnFGU/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "D4-05",
+      "title": "Görmeyen bilgenin cevabı",
+      "sourceId": "P-D4-05",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D4-06",
+      "title": "Soru soranlar adası",
+      "sourceId": "P-D4-06",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-024",
+      "title": "Beş yuva, bir tilki",
+      "sourceId": "P-D4-07",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-025",
+      "title": "Davetin sessiz kaydı",
+      "sourceId": "P-D4-08",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D4-09",
+      "title": "Yalancıların anlaşması",
+      "sourceId": "P-D4-09",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-026",
+      "title": "Tek ampulle haberleşmek",
+      "sourceId": "P-D4-11",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D4-12",
+      "title": "Saklanan doğum günü",
+      "sourceId": "P-D4-12",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "G6-027",
+      "title": "Bilmiyorum diyerek çözmek",
+      "sourceId": "P-D4-13",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "D4-14",
+      "title": "Üç tanrı, bilinmeyen dil",
+      "sourceId": "P-D4-14",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "V01",
+      "title": "Bayram kapısı",
+      "sourceId": "P-V01",
+      "episodes": [
+        {
+          "id": "B-124",
+          "episode": "124-bayram-kapisi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "124-bayram-kapisi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-035",
+      "title": "Yirmi yıllık yabancı",
+      "sourceId": "P-U07",
+      "episodes": [
+        {
+          "id": "B-106",
+          "episode": "106-yirmi-yillik-yabanci"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "106-yirmi-yillik-yabanci",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-028",
+      "title": "Kim âşık",
+      "sourceId": "P-U09",
+      "episodes": [
+        {
+          "id": "B-108",
+          "episode": "108-kim-asik"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "108-kim-asik",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "108-kim-asik",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-12-06T18:00:00.000Z"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "Z02",
+      "title": "Kahvede yemin",
+      "sourceId": "P-Z02",
+      "episodes": [
+        {
+          "id": "B-116",
+          "episode": "116-kahvede-yemin"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "116-kahvede-yemin",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-107",
+      "title": "Vesikalık",
+      "sourceId": "B-107",
+      "episodes": [
+        {
+          "id": "B-107",
+          "episode": "107-vesikalik"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "107-vesikalik",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-029",
+      "title": "Beş kapı",
+      "sourceId": "P-U11",
+      "episodes": [
+        {
+          "id": "B-110",
+          "episode": "110-bes-kapi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "110-bes-kapi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-036",
+      "title": "Geç gülen",
+      "sourceId": "P-U06",
+      "episodes": [
+        {
+          "id": "B-105",
+          "episode": "105-gec-gulen"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "105-gec-gulen",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "105-gec-gulen",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-12-07T09:30:00.000Z"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-030",
+      "title": "Haftada bir gün",
+      "sourceId": "P-U12",
+      "episodes": [
+        {
+          "id": "B-111",
+          "episode": "111-haftada-bir-gun"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "111-haftada-bir-gun",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "C37",
+      "title": "Solak kâtip",
+      "sourceId": "P-C37",
+      "episodes": [
+        {
+          "id": "B-122",
+          "episode": "122-solak-katip"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "122-solak-katip",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "S03",
+      "title": "Derbi iddiası",
+      "sourceId": "P-S03",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "B-120",
+      "title": "Bir koyun eksik",
+      "sourceId": "B-120",
+      "episodes": [
+        {
+          "id": "B-120",
+          "episode": "120-bir-koyun-eksik"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "120-bir-koyun-eksik",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-032",
+      "title": "Bacanaklar",
+      "sourceId": "P-U14",
+      "episodes": [
+        {
+          "id": "B-123",
+          "episode": "123-bacanaklar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "123-bacanaklar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-121",
+      "title": "Kardeş ziyareti",
+      "sourceId": "B-121",
+      "episodes": [
+        {
+          "id": "B-121",
+          "episode": "121-kardes-ziyareti"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "121-kardes-ziyareti",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-117",
+      "title": "Okul çıkışı ebesi",
+      "sourceId": "B-117",
+      "episodes": [
+        {
+          "id": "B-117",
+          "episode": "117-okul-cikisi-ebesi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "117-okul-cikisi-ebesi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "117-okul-cikisi-ebesi",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-12-06T12:53:00.000Z",
+          "link": "https://www.instagram.com/reel/Dgm5hQOAmNz/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-034",
+      "title": "Esnaf lokantası",
+      "sourceId": "P-P07",
+      "episodes": [
+        {
+          "id": "current",
+          "episode": "127-esnaf-lokantasi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "127-esnaf-lokantasi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "A03",
+      "title": "Karlı otopark",
+      "sourceId": "P-A03",
+      "episodes": [
+        {
+          "id": "current",
+          "episode": "130-karli-otopark"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "130-karli-otopark",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "G6-001",
+      "title": "Bora'nın görmediği anahtarlar",
+      "sourceId": "P-Z6-H01",
+      "episodes": [],
+      "assets": [],
+      "ledger": [],
+      "alreadyProduced": false
+    },
+    {
+      "id": "B-001",
+      "title": "Badana",
+      "sourceId": "B-001",
+      "episodes": [
+        {
+          "id": "B-001",
+          "episode": "001-badana"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "001-badana",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-007",
+      "title": "Şalter",
+      "sourceId": "B-007",
+      "episodes": [
+        {
+          "id": "B-007",
+          "episode": "007-salter"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "007-salter",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "007-salter",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-07T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Dfcx6OqkgIm/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-008",
+      "title": "Tütsü",
+      "sourceId": "B-008",
+      "episodes": [
+        {
+          "id": "B-008",
+          "episode": "008-tutsu"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "008-tutsu",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "008-tutsu",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-08T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DffXIShoIoj/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-010",
+      "title": "Kim kime bakıyor?",
+      "sourceId": "B-010",
+      "episodes": [
+        {
+          "id": "B-010",
+          "episode": "010-bakis"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "010-bakis",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "010-bakis",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-05T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DfXohv2AYcl/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-012",
+      "title": "Kuruyan salatalık",
+      "sourceId": "B-012",
+      "episodes": [
+        {
+          "id": "B-012",
+          "episode": "012-salatalik"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "012-salatalik",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "012-salatalik",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-07T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/Dfb3R9jmKzD/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-015",
+      "title": "Yaka kartları",
+      "sourceId": "B-015",
+      "episodes": [
+        {
+          "id": "B-015",
+          "episode": "015-yaka-kartlari"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "015-yaka-kartlari",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "015-yaka-kartlari",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-10T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DfkgfcAHDRp/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-019",
+      "title": "Son gelen kazanır",
+      "sourceId": "B-019",
+      "episodes": [
+        {
+          "id": "B-019",
+          "episode": "019-araba-yarisi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "019-araba-yarisi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-020",
+      "title": "Kayıp baklava",
+      "sourceId": "B-020",
+      "episodes": [
+        {
+          "id": "B-020",
+          "episode": "020-baklava"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "020-baklava",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-022",
+      "title": "Buzlu limonata",
+      "sourceId": "B-022",
+      "episodes": [
+        {
+          "id": "B-022",
+          "episode": "022-limonata"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "022-limonata",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-025",
+      "title": "Kayıp on lira",
+      "sourceId": "B-025",
+      "episodes": [
+        {
+          "id": "B-025",
+          "episode": "025-kayip-lira"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "025-kayip-lira",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-026",
+      "title": "Şişedeki armut",
+      "sourceId": "B-026",
+      "episodes": [
+        {
+          "id": "B-026",
+          "episode": "026-armut"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "026-armut",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-027",
+      "title": "Evvelsi gün yirmi beş yaşındaydım",
+      "sourceId": "B-027",
+      "episodes": [
+        {
+          "id": "B-027",
+          "episode": "027-yilbasi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "027-yilbasi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-028",
+      "title": "Çıta ve kargo",
+      "sourceId": "B-028",
+      "episodes": [
+        {
+          "id": "B-028",
+          "episode": "028-cita"
+        },
+        {
+          "id": "B-128",
+          "episode": "028f-cita-fable"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "028-cita",
+          "prebuilt": true,
+          "out": true
+        },
+        {
+          "episode": "028f-cita-fable",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "028f-cita-fable",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-11-12T09:30:00.000Z"
+        },
+        {
+          "episode": "028f-cita-fable",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-12T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DfovPCsAdLu/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-029",
+      "title": "İki bir lira",
+      "sourceId": "B-029",
+      "episodes": [
+        {
+          "id": "B-029",
+          "episode": "029-iki-lira"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "029-iki-lira",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "029-iki-lira",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-12T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Dfpp-xvnH8i/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-030",
+      "title": "Kilitli kutu",
+      "sourceId": "B-030",
+      "episodes": [
+        {
+          "id": "B-030",
+          "episode": "030-kilitli-kutu"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "030-kilitli-kutu",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "030-kilitli-kutu",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-13T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DfsO1Z_gDvQ/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-031",
+      "title": "Kitap kurdu",
+      "sourceId": "B-031",
+      "episodes": [
+        {
+          "id": "B-031",
+          "episode": "031-kitap-kurdu"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "031-kitap-kurdu",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "031-kitap-kurdu",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-13T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DfrUF7cGXSV/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-034",
+      "title": "Çay ile süt",
+      "sourceId": "B-034",
+      "episodes": [
+        {
+          "id": "B-034",
+          "episode": "034-cay-sut"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "034-cay-sut",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "034-cay-sut",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-14T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DfuzbN4kYAO/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-035",
+      "title": "Kaşar kalıbı",
+      "sourceId": "B-035",
+      "episodes": [
+        {
+          "id": "B-035",
+          "episode": "035-kasar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "035-kasar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "035-kasar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-15T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DfxYW_yAWKh/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-036",
+      "title": "Yemekteki yalancılar",
+      "sourceId": "B-036",
+      "episodes": [
+        {
+          "id": "B-036",
+          "episode": "036-yalancilar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "036-yalancilar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "036-yalancilar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-16T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DfzCb8AAITa/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-038",
+      "title": "Kâğıt top",
+      "sourceId": "B-038",
+      "episodes": [
+        {
+          "id": "B-038",
+          "episode": "038-kagit-top"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "038-kagit-top",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "038-kagit-top",
+          "status": "failed",
+          "deleted": false,
+          "dueAt": "2026-11-17T09:30:00.000Z"
+        },
+        {
+          "episode": "038-kagit-top",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-17T16:08:00.000Z",
+          "link": "https://www.instagram.com/reel/Df2U9xCAVu-/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-039",
+      "title": "Kolonlu oda",
+      "sourceId": "B-039",
+      "episodes": [
+        {
+          "id": "B-039",
+          "episode": "039-kolonlu-oda"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "039-kolonlu-oda",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "039-kolonlu-oda",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-17T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Df2iFpGkbB7/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-041",
+      "title": "Sahte şeker çuvalı",
+      "sourceId": "B-041",
+      "episodes": [
+        {
+          "id": "B-041",
+          "episode": "041-seker-cuvali"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "041-seker-cuvali",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "041-seker-cuvali",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-19T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/Df6xFUvAe1t/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-043",
+      "title": "Lokum kutusu",
+      "sourceId": "B-043",
+      "episodes": [
+        {
+          "id": "B-043",
+          "episode": "043-lokum"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "043-lokum",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "043-lokum",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-21T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/Df_6a3RAWZC/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-044",
+      "title": "Şerbetli yüzler",
+      "sourceId": "B-044",
+      "episodes": [
+        {
+          "id": "B-044",
+          "episode": "044-serbet"
+        },
+        {
+          "id": "B-052",
+          "episode": "052-serbet2"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "044-serbet",
+          "prebuilt": true,
+          "out": true
+        },
+        {
+          "episode": "052-serbet2",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "044-serbet",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-18T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Df5G45qD-Fd/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-045",
+      "title": "Farklı sayılar",
+      "sourceId": "B-045",
+      "episodes": [
+        {
+          "id": "B-045",
+          "episode": "045-farkli-sayilar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "045-farkli-sayilar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "045-farkli-sayilar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-19T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Df7rrHtDcUk/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-046",
+      "title": "Taş, kâğıt, zar",
+      "sourceId": "B-046",
+      "episodes": [
+        {
+          "id": "B-046",
+          "episode": "046-tas-kagit-zar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "046-tas-kagit-zar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "046-tas-kagit-zar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-20T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/Df-QfJAGl50/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-047",
+      "title": "Kerem’in bardakları",
+      "sourceId": "B-047",
+      "episodes": [
+        {
+          "id": "B-047",
+          "episode": "047-bardaklar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "047-bardaklar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "047-bardaklar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-22T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DgDZz8wjLJS/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-049",
+      "title": "Yüz çay",
+      "sourceId": "B-049",
+      "episodes": [
+        {
+          "id": "B-049",
+          "episode": "049-yuz-cay"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "049-yuz-cay",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-050",
+      "title": "Bayramlaşma",
+      "sourceId": "B-050",
+      "episodes": [
+        {
+          "id": "B-050",
+          "episode": "050-bayramlasma"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "050-bayramlasma",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "050-bayramlasma",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-22T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgCfN_2DhLm/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-051",
+      "title": "Kimin sayısı büyük?",
+      "sourceId": "B-051",
+      "episodes": [
+        {
+          "id": "B-051",
+          "episode": "051-kimin-sayisi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "051-kimin-sayisi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "051-kimin-sayisi",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-23T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgFEIhBko7T/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-054",
+      "title": "Vapurdaki tanıdıklar",
+      "sourceId": "B-054",
+      "episodes": [
+        {
+          "id": "B-054",
+          "episode": "054-vapur-tanidik"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "054-vapur-tanidik",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "054-vapur-tanidik",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-25T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgKNro6NNIq/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-055",
+      "title": "İskele lambaları",
+      "sourceId": "B-055",
+      "episodes": [
+        {
+          "id": "B-055",
+          "episode": "055-vapur-lambalar"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "055-vapur-lambalar",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "055-vapur-lambalar",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-25T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DgLIfMRI2Ad/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-057",
+      "title": "Hikmet birim değiştirdi",
+      "sourceId": "B-057",
+      "episodes": [
+        {
+          "id": "B-057",
+          "episode": "057-birim"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "057-birim",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "057-birim",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-24T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgHo1hTiuU-/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-060",
+      "title": "Tek soruyla üç sayı",
+      "sourceId": "B-060",
+      "episodes": [
+        {
+          "id": "B-060",
+          "episode": "060-bilmiyorum"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "060-bilmiyorum",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "060-bilmiyorum",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-27T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgPXND9gluh/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-063",
+      "title": "Simit vergisi",
+      "sourceId": "B-063",
+      "episodes": [
+        {
+          "id": "B-063",
+          "episode": "063-vapur-simit"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "063-vapur-simit",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-064",
+      "title": "Islak nottaki şifre",
+      "sourceId": "B-064",
+      "episodes": [
+        {
+          "id": "B-064",
+          "episode": "064-islak-not"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "064-islak-not",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "064-islak-not",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-28T18:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DgS2s-9BD3M/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-067",
+      "title": "Beş misafir",
+      "sourceId": "B-067",
+      "episodes": [
+        {
+          "id": "B-067",
+          "episode": "067-besi-birden"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "067-besi-birden",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "067-besi-birden",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-12-02T09:30:00.000Z"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-068",
+      "title": "Hikmet Bey’in bardağı",
+      "sourceId": "B-068",
+      "episodes": [
+        {
+          "id": "B-068",
+          "episode": "068-bardak"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "068-bardak",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-069",
+      "title": "Adım yarışması",
+      "sourceId": "B-069",
+      "episodes": [
+        {
+          "id": "B-069",
+          "episode": "069-adim"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "069-adim",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "069-adim",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-12-03T09:30:00.000Z"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-070",
+      "title": "Necmi’nin oyunu",
+      "sourceId": "B-070",
+      "episodes": [
+        {
+          "id": "B-070",
+          "episode": "070-on-bes"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "070-on-bes",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-071",
+      "title": "Erken gelen yolcu",
+      "sourceId": "B-071",
+      "episodes": [
+        {
+          "id": "B-071",
+          "episode": "071-erken-yolcu"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "071-erken-yolcu",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-074",
+      "title": "Bilek güreşi",
+      "sourceId": "B-074",
+      "episodes": [
+        {
+          "id": "B-074",
+          "episode": "074-bilek"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "074-bilek",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-075",
+      "title": "Köprüdeki tren",
+      "sourceId": "B-075",
+      "episodes": [
+        {
+          "id": "B-075",
+          "episode": "075-kopru-tren"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "075-kopru-tren",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "075-kopru-tren",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-29T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgUg1VJof7x/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-081",
+      "title": "Tavla karnesi",
+      "sourceId": "B-081",
+      "episodes": [
+        {
+          "id": "B-081",
+          "episode": "081-tavla-karnesi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "081-tavla-karnesi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-083",
+      "title": "Taş, kâğıt, makas çetelesi",
+      "sourceId": "B-083",
+      "episodes": [
+        {
+          "id": "B-083",
+          "episode": "083-tkm-cetele"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "083-tkm-cetele",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-084",
+      "title": "Çay ocağının yeri",
+      "sourceId": "B-084",
+      "episodes": [
+        {
+          "id": "B-084",
+          "episode": "084-cay-ocagi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "084-cay-ocagi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-085",
+      "title": "Eğri terazi",
+      "sourceId": "B-085",
+      "episodes": [
+        {
+          "id": "B-085",
+          "episode": "085-egri-terazi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "085-egri-terazi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "085-egri-terazi",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-11-30T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgXFljlP-Wo/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-086",
+      "title": "Servis defteri",
+      "sourceId": "B-086",
+      "episodes": [
+        {
+          "id": "B-086",
+          "episode": "086-servis-defteri"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "086-servis-defteri",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-088",
+      "title": "Gizli çekiliş",
+      "sourceId": "B-088",
+      "episodes": [
+        {
+          "id": "B-088",
+          "episode": "088-cekilis"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "088-cekilis",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "088-cekilis",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-12-01T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/DgZqVtYKvbZ/"
+        },
+        {
+          "episode": "088-cekilis",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-12-01T20:00:00.000Z",
+          "link": "https://www.instagram.com/reel/DgayiQqvUxm/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-089",
+      "title": "Yüzük",
+      "sourceId": "B-089",
+      "episodes": [
+        {
+          "id": "B-089",
+          "episode": "089-yuzuk"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "089-yuzuk",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-090",
+      "title": "Pideyi bölüşmek",
+      "sourceId": "B-090",
+      "episodes": [
+        {
+          "id": "B-090",
+          "episode": "090-pide"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "090-pide",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "090-pide",
+          "status": "skipped",
+          "deleted": false,
+          "dueAt": "2026-12-04T09:30:00.000Z"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-093",
+      "title": "Amca ve dayı",
+      "sourceId": "B-093",
+      "episodes": [
+        {
+          "id": "B-093",
+          "episode": "093-amca-dayi"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "093-amca-dayi",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [
+        {
+          "episode": "093-amca-dayi",
+          "status": "sent",
+          "deleted": false,
+          "dueAt": "2026-12-03T09:30:00.000Z",
+          "link": "https://www.instagram.com/reel/Dge0BMShgmE/"
+        }
+      ],
+      "alreadyProduced": true
+    },
+    {
+      "id": "B-095",
+      "title": "Revani",
+      "sourceId": "B-095",
+      "episodes": [
+        {
+          "id": "B-095",
+          "episode": "095-revani"
+        }
+      ],
+      "assets": [
+        {
+          "episode": "095-revani",
+          "prebuilt": true,
+          "out": true
+        }
+      ],
+      "ledger": [],
+      "alreadyProduced": true
+    }
+  ],
+  "limits": "Defterde gönderilmiş ve silindi işareti olmayan kayıt, bugün Instagramda görünürlük için canlı teyit yerine geçmez. Instagramprofili web aracıyla açılamadı. Hazırmedya ve kaynak üretimi yeni adaydan ayrı tutulur."
+}

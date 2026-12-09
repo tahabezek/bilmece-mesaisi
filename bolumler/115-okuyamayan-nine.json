@@ -61,10 +61,9 @@
     "id": "g1",
     "who": "defne",
     "gap": 0.9,
-    "rate": "+10%",
-    "pitch": "+30Hz",
-    "text": "Anneciğim, merak etme, çok iyiyim, ellerinden öperim.",
-    "not": "Gül (komşu kızı, 15 yaşında; mektubu okur): sahnede who = b115_gul; ses Emel +30 Hz, +10% (son işlem yok)"
+    "text": "Gül okudu: \"Anneciğim, merak etme, çok iyiyim.\"",
+    "tts": "Gül okudu. Anneciğim, merak etme, çok iyiyim.",
+    "not": "Anlatıcı (Defne, normal ses): mektubu anlatıcı aktarır; Gül ekranda okur, ağzı kapalı, balon kuyruksuz (6 Ara: çocuk seslendirilmez)"
    },
    {
     "id": "z1",
@@ -140,14 +139,14 @@
   "HASTANE"
  ],
  "cevapsiz": {
-  "kesim": 43.636,
-  "kart": 54.514,
+  "kesim": 43.634,
+  "kart": 54.512,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "ed66deb6",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: bağımsız göz UYGUN; nine Mart planında düğme sütunundan çekildi; zarflarda yazı yok"
+  "sha": "fcb2e714",
+  "tarih": "2026-12-06",
+  "not": "6 Ara: çocuk sesi kaldırıldı (söz yetişkine geçti); koordinatör şeridi gözle kontrol etti"
  }
 }

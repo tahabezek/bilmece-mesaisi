@@ -1,0 +1,44 @@
+[
+  {
+    "id": "R01",
+    "attemptType": "Yalnız soru metninden ilk çözüm denemesi",
+    "readFiles": [
+      "research/zor_kurgu_2026-12-06/root_sorular.json"
+    ],
+    "referenceAnswerOpened": false,
+    "conclusion": "Verilen iki-seçenekli nokta kuralıyla böyle bir garanti kurulamaz.",
+    "solution": "Her işaretli noktada, üç nüshadan en az ikisinde bulunan metni seçerek bir korsan sonuç düşünelim. Bu sonuç, sızdıran ikili kim olursa olsun o ikilinin elindeki seçeneklerle üretilebilir: bir noktada aynı metni taşıyan en az iki kişi varsa, seçilecek herhangi bir iki kişilik ikilide o metni taşıyan en az bir kişi bulunur. Bu yüzden aynı korsan metin A+B, A+C veya B+C ikililerinin her biriyle uyumludur. Romancı bu metinden A adını kesin suçlu diye seçerse gerçek ikili B+C olabilir; B derse A+C, C derse A+B olabilir. Üç olası ikilinin ortak bir kişisi yok. İşaret sayısını artırmak bu yerel özelliği değiştirmez.",
+    "reasoningSteps": [
+      "Bir noktada yalnız iki metin seçeneği var ve üç nüshaya bunlardan biri konuyor. Dolayısıyla en az iki nüsha o noktada aynı metni içerir.",
+      "Bu en az iki nüshadaki metin, üç editörden seçilen her ikilinin elinde bulunur; aksi için ikilinin ikisinin de o metni taşımayan tek kişi olması gerekirdi.",
+      "Her nokta için bu ortak-erişilebilir seçeneği kullanarak tek bir tüm korsan metin belirlenebilir. Seçim, her olası ikilinin izinli nokta seçimlerinden oluşur.",
+      "Ortaya çıkan tek metin, birbirinden farklı üç suçlu ikilisiyle bağdaşır. Herhangi bir kişinin masum olduğu bir geçerli dünya vardır.",
+      "Sonuç bu nedenle yalnız örnek bir nüsha dağılımını değil, üç nüshanın ikili her noktadaki bütün mümkün düzenlerini kapsar."
+    ],
+    "example": {
+      "note": "Genel ispatın yerine geçmeyen küçük örnek; 0 ve 1 her noktadaki iki yerel metni temsil ediyor.",
+      "copies": {
+        "A": "100",
+        "B": "010",
+        "C": "001"
+      },
+      "samePirateText": "000",
+      "AB": "Birinci noktayı B'den, ikinciyi A'dan, üçüncüyü ikisinden herhangi birinden alabilir.",
+      "AC": "Birinciyi C'den, ikinciyi herhangi birinden, üçüncüyü A'dan alabilir.",
+      "BC": "Birinciyi herhangi birinden, ikinciyi C'den, üçüncüyü B'den alabilir."
+    },
+    "adversarialChecks": [
+      "Sızdıranların üçüncü nüshayı görmesi veya çoğunluk metnini bilinçli olarak hesaplaması gerektiği ileri sürülmüyor. Garanti, nasıl birleştirmiş olurlarsa olsun geçerli olacaksa, ellerindeki yerel seçeneklere uyan bu sonuç da kapsanmalı. Her sonlu işaret kümesinde uygun rastgele veya tesadüfî seçimler bu sonucu verebilir.",
+      "İki editörün birlikte sızdırdığı her dünyada, metin her noktada gerçekten ellerindeki nüshalardan seçiliyor; üçüncü bir metin uydurmaya gerek yok.",
+      "En fazla iki editör şartını ihlal eden üçlü bir sızdırma varsayılmıyor. Üç farklı olası dünyada üç farklı ikili var; bu dünyalar aynı görünen korsan metni üretir.",
+      "Tek editörlü olasılıklar incelenmese bile garanti çürür; izinli iki editörlü dünyalar arasında güvenli tek kişi seçilememesi yeterlidir.",
+      "Romancının 'bu iki kişiden en az biri suçlu' gibi bir grup iddiası, sızdıran birinin adını masumu suçlamadan kesin söyleme hedefiyle aynı şey değildir."
+    ],
+    "wordingNotes": [
+      "Noktalardaki seçimlerin birbirinden bağımsız olarak izinli olduğu doğal okuma kullanıldı. Bazı seçim birleşimlerini yasaklayan dilbilgisi, haricî tutarlılık veya ek erişim koşulu verilmedi.",
+      "'Birinin adını söylemek' tekil, güvenle suçlanabilir bir kimlik olarak okundu. Bir aday kümesi verip içinden en az birinin suçlu olmasını sağlamak hedefleniyorsa problem değişir."
+    ],
+    "confidence": "Genel karşı örnek yapısı nedeniyle sonuçtan eminim. Bu, insan çözüm deneyi veya ölçülmüş zorluk sonucu değildir.",
+    "reviewScope": "Cevap dosyası ve R01_dogrulama.json açılmadan yazılmış ilk soru üzerinden mantık denemesi."
+  }
+]

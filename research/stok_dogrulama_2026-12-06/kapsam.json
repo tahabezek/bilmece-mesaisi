@@ -1,0 +1,12 @@
+{
+  "panel": 150,
+  "alreadyProducedFamily": 73,
+  "noEpisodeMatch": 77,
+  "newEpisodeFiles": [
+    "bolumler/127-esnaf-lokantasi.json",
+    "bolumler/129-otmeyen-caydanlik.json",
+    "bolumler/130-karli-otopark.json",
+    "bolumler/131-bayram-sofrasi.json"
+  ],
+  "notes": "150 mevcut listeden73adayın aile eşlemesinde bölümJSONu+engineJS+prebuiltMP4+outMP4 var.77yalnız bölümle eşleşmeyen adaydır; özgün/onaylı stok olduğu anlamına gelmez. Instagramwebkatmanında profile doğrudan erişilemedi; yayın durumu yerel defter kayıtlarıyla ayrı raporlanacak."
+}

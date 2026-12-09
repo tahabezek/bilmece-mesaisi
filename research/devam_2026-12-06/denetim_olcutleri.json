@@ -1,0 +1,38 @@
+{
+  "degerlendirme": "Ajanların çözümü açık incelemesi; gerçek izleyici veya süre deneyi değil.",
+  "olcutler": [
+    {
+      "ad": "Sorudan çözülebilirlik",
+      "soru": "Referans cevap, soru metninde bulunmayan zorunlu bir koşula dayanıyor mu?"
+    },
+    {
+      "ad": "Mantığın kapsamı",
+      "soru": "Cevap sadece bir mümkün senaryo mu, zorunlu sonuç mu? Metin bu ayrımı doğru yapıyor mu?"
+    },
+    {
+      "ad": "İpuçlarının işi",
+      "soru": "Çözüm, dekor dışındaki ayrıntıları birlikte açıklıyor mu? Başlık veya son cümle cevabı ele veriyor mu?"
+    },
+    {
+      "ad": "Mekanizma çeşitliliği",
+      "soru": "Önceki havuzla veya başka yeni adayla aynı zihinsel adıma mı dayanıyor?"
+    },
+    {
+      "ad": "Kaynak ve uyarlama",
+      "soru": "Bilinen problem veya tarihsel esin, özgün icat gibi mi sunuluyor?"
+    },
+    {
+      "ad": "Karşı örnek",
+      "soru": "Kurallara uyan bir örnek, iddia edilen garantiyi bozabiliyor mu?"
+    },
+    {
+      "ad": "Yayın değeri",
+      "soru": "Kısa anlatıda düşünülecek bir gerilim var mı, yoksa açıklaması baştan görünen bir ders örneği mi?"
+    }
+  ],
+  "etiketler": {
+    "onerilen": "Bu turda önce incelenmesi önerilen aday.",
+    "gelistir": "Mantık veya anlatım üzerinde çalışma isteyen taslak.",
+    "elenen": "Geçersizlik, belirgin tekrar veya düşük yayın değeri nedeniyle seçilmeyen deneme."
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "B01",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "İki koşulu ayrı çoğunluklarla kabul etmek, her kişinin iki koşulu birleştirip sonuca oy vermesinden gerçekten farklı sonuç üretiyor. Özgünlük Aylin+Bora, teknik başarı Aylin+Cem; doğrudan ödül yalnız Aylin. Yöntemin baştan açık bırakılması yetki sorununu kapatıyor. Kurul sahnesi mekanizmanın doğal ortamı; yalnız kostüm eklenmiş hesap sorusu değil.",
+    "objections": [
+      "Sonuç 'çoğunluğun her biri eserin tüm koşulları sağladığına inanıyor' diye anlatılmamalı; bunun tam tersi bu örneğin özelliği.",
+      "Oylama yöntemi önceden kesinleşmiş olsaydı eserin sahibinin tek taraflı değiştirme yetkisi olmazdı. Mevcut soru bu açığı önceden kapatmış.",
+      "Kararı değişmeyen jüri başlığı, kurul kararının değil bireysel kanaatlerin sabit kaldığı anlamında okunmalı. Büyük mantık hatası değil, küçük bir başlık bulanıklığı.",
+      "Bilinen discursive dilemma örneği; yeni dünya fikri etiketi verilmemeli. İki koşullu tabloyu işiterek izlemek, yazıyla okumaktan daha zor olabilir."
+    ],
+    "proposedFix": "Ana soru ve cevap korunabilir. Başlık için 'Aynı jüri, başka sonuç' veya daha nötr 'Ödülün iki koşulu' düşünülebilir. Çözüm görselinde yalnız üç kişinin iki yargısını göster; genel imkânsızlık teoremi anlatma.",
+    "duplicateNote": "S02 ile ortak üst aile toplu karar olsa da somut çözüm aynı değil: önceki adayda karşılaştırmaların sırası ve döngü; burada bileşik yargının hangi aşamada çoğunlukla birleştirildiği belirleyici. B05'te insanların bilgisi değişiyor; burada değişmiyor. A01–A08 ile somut tekrar yok.",
+    "needsVisual": true,
+    "validationNote": "Jüri yargıları bağımsız olarak yeniden çıkarıldı; iki gerekçe çoğunluğu evet, kişisel sonuç çoğunluğu hayır. List–Pettit birincil makalesinin Matrix 1 bölümü açılarak karşılaştırıldı. Çözüm açık denetimdir; gerçek izleyici denemesi değildir."
+  },
+  {
+    "id": "B02",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Kimsenin yalan söylemeden başkalarını memnun etmek için katılması tutarlı. Fakat sıcak gündeki aile yolculuğu, sonradan hiç kimsenin istemediğinin anlaşılması ve ilk öneriyi yapanın da başkaları sıkılıyor sanması, Abilene anlatısının neredeyse aynı olay dizisi. Yeni diyaloglar doğruluk koşulunu iyileştiriyor; kullanıcıya aranan yeni düşünme adımını eklemiyor.",
+    "objections": [
+      "Kimin ne istediğini söylemeyip yalnız uyum gösterdiği cümleler, cevap olan karşılıklı nezaketi zaten çok yakından işaret ediyor.",
+      "Bu gündelik sosyal yanılgı şaşırtıcı olabilir, fakat mevcut biçim bir iletişim örneğini bilmeceye dönüştürüyor; çok katmanlı yeni kurgu değil.",
+      "Yanıt mümkün açıklama olarak doğru; tek neden diye sunulsa sonradan sorumluluktan kaçma gibi alternatifler dışlanmazdı. Mevcut metin ihtiyatı koruyor.",
+      "Kaynak etiketi dürüst. Bununla birlikte doğru kaynak göstermek, aynı sahneyi yalnız sözcükleri değiştirerek aktarmayı yaratıcı yeni aday haline getirmiyor."
+    ],
+    "proposedFix": "Araştırma kaydı ve kaynaklı sosyal düşünce örneği olarak koru; yeni güçlü bilmeceler arasında seçme. Küçük bir cümle düzeltmesiyle bu mekanizma daha yaratıcı olmayacak. Yeni sürüm için başkalarının isteğini varsaymanın somut bir planı nasıl tersine çevirdiğine ek bir sonuç veya eylem katmanı gerekir.",
+    "duplicateNote": "85 kayıtlık önceki havuzla birebir tekrar görünmüyor. Asıl yakınlık, kullanılan Harvey kaynağının olay örgüsüyle birebirliğe yakın oluşu. B05 ile de toplu karar/gizli özel durum teması ortak, fakat orada tercihten ayrı belge bilgisi var.",
+    "needsVisual": false,
+    "validationNote": "Harvey'nin kaynak PDF'sinin ilk iki sayfası açılarak okundu; sıcak gün, aile gezisi, hiçbirinin istememesi ve ilk önerinin başkaları sıkılıyor varsayımından doğması mevcut sahneyle karşılaştırıldı. Eleme mantık yanlışından değil yayın yeniliği/zorluk ölçütünden."
+  },
+  {
+    "id": "B03",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Ceza yerine satın alınabilir izin algısı, verilmiş artışı mümkün biçimde açıklıyor. Ancak kostüm kiralama zaten ücretli bir alışveriş olduğu için ek bir günün küçük bedelle kullanılmasını tercih etmek pek gizemli değil. İlk soru mahcubiyetten rahatça ödemeye geçişi de söyleyerek cevabın psikolojik dönüşümünü büyük ölçüde tarif ediyor.",
+    "objections": [
+      "Gerçekten tahsil edilen küçük bir bedel, bazı müşterilere ek kiralamaya değebilir. Bunun için mutlaka sosyal normun çökmesi gibi derin bir değişim gerekmiyor.",
+      "Kreşten kiralık kostüme geçmek, kaynaktaki bakım sorumluluğu ve emeği geciktirme gerilimini zayıflatıyor. Kurgu yalnız ad değiştirmekten uzaklaşırken paradoksun kuvvetini de azaltmış.",
+      "Ulaşım, kitle ve saatleri sabit tutmak başka olası nedenleri azaltır; referans psikolojik nedeni zorunlu yapmaz. Cevabın olabilir dili doğru.",
+      "Yönetim/teşvik dersi hissi güçlü. Yeni bir akıl oyunu diye ön sıraya alınmamalı."
+    ],
+    "proposedFix": "Kolay açık öykü olarak tut veya çıkar. Geliştirmede parasını ödediği ek hizmete gerçekten erişme ile karşı tarafın gözünde hesabı kapattığını sanma arasındaki çatışmayı bir sonraki eylemde göster; sadece 'mahcupken rahatladı' ifadesini uzatma. Bütün ücretlerin davranışı artırdığı sonucu verilmesin.",
+    "duplicateNote": "H03/S16/S18 ile aynı somut çözüm yok. B02 gibi davranışın görünen ifadesiyle gerçek amaç/anlamı farklı, ancak ücretin izin sayılması ayrı adım. A grubunda doğrudan karşılığı yok.",
+    "needsVisual": false,
+    "validationNote": "Gneezy–Rustichini birincil metninin özeti ve giriş bölümü açılarak okundu; olgunun bir kreş araştırması olduğu ve yazarların bilgi/eksik sözleşme yorumunu ayırdığı doğrulandı. Atölyede aynı etkinin deneysel olarak bulunduğu iddiası yapılmıyor."
+  },
+  {
+    "id": "B04",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Sahibi olmadan da süren başarıdan dürüst yabancının istemsiz ipuçlarına geçiş, iyi bir ikinci katman. Açıklama mantıken mümkün ve kaynakta sözcük levhası görevi gerçekten var. Yine de soru, değiştirilen tek şeyi 'insanın cevabı bilmesi' diye adlandırarak yanıt kanalını çok daraltıyor; başlık da aynı değişkeni öne çıkarıyor. Şu haliyle orta zorlukta kaynaklı deney gizemi, ustalık düzeyi değil.",
+    "objections": [
+      "'Önceden bilmiyor', 'deneme boyunca bilmiyor' ile aynı koşul değil. Sınayıcı deneme sırasında levhaları okuyup konumu öğrenebiliyorsa tam körleme kurulmuş olmaz.",
+      "Kaynak deneyde sözcüğü görebilmekle sıra içindeki yerini bilememek ayrılıyor. Kısa Türkçe kurulum bu ayrımı doğal biçimde açık kılmalı; 'her sözcük aynı yerde' demek tek başına yeterli değil.",
+      "Sorunun son cümlesi bilinçli hileyi dışladıktan sonra insan bilgisini tek değişken ilan ediyor. Bu adil ama çok kuvvetli ipucu; bunu gizleyip gelişigüzel bir açıklama istemek de doğru çözüm olmaz.",
+      "Başarının çökmesi tek başına belirli bir baş/bakış hareketini kesin kanıtlamaz. Cevap olası ipucu ailesi diyerek doğru sınırı koruyor."
+    ],
+    "proposedFix": "Başlığı 'Atın yeni sınavı' gibi nötrleştir. Görevliyi 'deneme boyunca doğru levhanın yerini öğrenemeyecek şekilde duran' kişi olarak tanımla; bilenlerin hayvana görünmediği şartını koru. Bu küçük koşul açıklığı dışında mekanizma kurtarması gerekmiyor. Orta zorlukta deney öyküsü olarak puanla; 'yeni icat' veya kör insan testi etiketi verme.",
+    "duplicateNote": "S21'de adayın ayak sesi bilinçli maskeleniyordu; burada dürüst bilgi sahibinin istemsiz yardımı var ve onu körlemek ayırıcı işlem. Aynı somut çözüm değil. A grubu ve ilk paneldeki gizli bilgi örnekleriyle yalnız geniş tema ortak.",
+    "needsVisual": false,
+    "validationNote": "Pfungst'un birincil kitabı açıldı; özellikle basılı s.36'daki sözcük levhası ve soru soranın yerleri bildiği/bilmediği karşılaştırma okundu. Bu rapor deneyin tarihsel bütün koşullarını yeniden yürütmüyor; mevcut mümkün açıklamayı ve sorunun açıklığını denetliyor."
+  },
+  {
+    "id": "B05",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Her üyenin yalnız kendi engelinin kalktığını bilip öteki ikisini sürüyor sanması, üç hayırı ve belgeler paylaşılınca gelen üç eveti tutarlı açıklıyor. Ancak üç engel, üç ayrı sorumlu, üç yeni yazı ve yazıları birleştirme eylemi neredeyse birebir çözüm boşlukları. İyi bir bilgi paylaşımı örneği, zorlu veya çok yaratıcı bilmece değil.",
+    "objections": [
+      "Başkanın doğrudan yazıları masaya istemesi, yeni bilginin nereden geleceğini açıkça söylüyor. Son soru da sadece bu yazılarda ne yazdığını doldurtuyor.",
+      "Her üyenin ötekilerin sorunlarının hâlâ sürdüğünü sandığı soru koşulu değil, geçerli bir mümkün kurgu. Cevap tek açıklama diye sunulmadığı için mantık hatası oluşturmuyor.",
+      "Kaynak çalışmanın tartışma ve ortak/özel bilgi yanlılığı bütünüyle bu basit örneğe indirgenemez. Mevcut kaynak notu birebir araştırma sonucu iddiasından kaçınıyor.",
+      "B01, B02 ve B05 art arda gelirse toplantı/yargı örneklerinin birbirine benzemesi, mekanizmaları farklı olsa da izleyici çeşitliliğini azaltır."
+    ],
+    "proposedFix": "Yedek tut. Daha güçlü yeni sürümde üç belgeyi üç soruna doğrudan eşlemekten farklı, belgelerin tek tek olumsuz görünüp birlikte neyi mümkün kıldığına dair gerçek bir ek adım gerekebilir. Gerekli bilginin saklanmasıyla yapay zorluk yaratma. Ana B01'in önüne koyma.",
+    "duplicateNote": "B01'in kanaatleri hiç değişmiyordu; burada gerçek bilgi paylaşımı onları değiştiriyor. B02'de nesne bilgisi değil karşıdakinin isteği hakkında hata var. A adaylarıyla somut tekrar yok; üç toplantı örneğinin yayın çeşitliliği bakımından yakınlığı yine kaydedilmeli.",
+    "needsVisual": false,
+    "validationNote": "Stasser–Titus makalesi açılarak özeti ve bilgi dağılımı bölümü okundu. Kurgu, kısmi bilgileri toplamanın ilkesine uygun; kaynak deneyde bu bina veya aynı oylama yaşanmış gibi bir iddia yok."
+  },
+  {
+    "id": "B06",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "İki ters davranış birbirini gerektiriyor: dar galibiyetten beraberliğe dönüp iki değerli uzatma golünü aramak; sonra rakibin iki kaleden birine atacağı golle uzatmayı önlemesine karşı iki kaleyi savunmak. Hesap yükü birer golün etkisi kadar ve hikâye sporun kendi hedef çatışmasından doğuyor. Bu kolun en güçlü adayı.",
+    "objections": [
+      "Mavi'nin kendi kalesine atması turu garanti etmez. Yalnız uzatmada aradığı farkı tek golle bulma ihtimalini açar; mevcut cevap garanti iddia etmiyor.",
+      "Kırmızı'nın bir kaleye gol atmasının yararlı olması, kalan sürede başka gol olmayacağı/yeni skorun son düdüğe taşınacağı bağlamındadır. 'Normal sürenin bitmesine az kala' doğal olarak bunu destekliyor; her atılan golün bütün geleceği kesinleştirdiği söylenmemeli.",
+      "Normal futbolu bilen izleyici bile uzatma ilk golünün iki yazıldığını duymalı. Tüm ekranlarda tek değerli normal gol ve çift değerli uzatma golü ayrımı tutarlı olmalı.",
+      "Bilinen Barbados–Grenada olayından kaynaklı; gerçek maçın kural tersliği güçlü, fakat yeni icat diye sunulamaz. Sayı görüldüğü için otomatik matematik sayılmaz; yine de kullanıcının tür tercihinin nihai olduğu korunmalı."
+    ],
+    "proposedFix": "Ana metni koru. Mavi'nin 'normal sürenin kalanını golsüz geçirip uzatmaya kalmak istediği' hedefini çözümde açık tut. Uzun puan tablosu veya turnuva geçmişi ekleme. Görselde 2–1→2–2, ardından iki kaleye yönelen Kırmızı ve iki kaleyi koruyan Mavi yeterli.",
+    "duplicateNote": "S14'te rakibin final eşini seçme tercihi kullanılıyordu; burada evreye göre gol değerinin değişmesi ve rakibin kendi kalesine gol karşı hamlesi var. Eski Derbi iddiası da farklıdır. A01–A08 ile somut tekrar yok.",
+    "needsVisual": true,
+    "validationNote": "Sonuçlar bağımsız yeniden hesaplandı: 2–1 ve normal süredeki 3–2/2–3 Kırmızı'yı geçirir; 2–2 uzatmayı açar; Mavi'nin iki yazılan golü 4–2 ile Mavi'yi geçirir. Cornell notunun dördüncü sayfası son kısmı ve Swissinfo'nun tarihsel yazısı açılarak kontrol edildi; ikisi de bu maç dizisini gerçekten içeriyor."
+  },
+  {
+    "id": "B07",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Geçerli bir olay dizisi var: A boş görür; B boş görür; A kayıt ekler; B önceki kontrolüne dayanarak kayıt ekler; anahtarlar sonra verilir. Böylece iki doğru okuma ve anında güncellenen tek çizelge çelişmez. Fakat aynı gece/dönem tahsisi ile ikinci aynı-oda satırının otomatik reddedilmediği soru metninde yeterince açık değil; mevcut cevap bu yoruma dayanıyor.",
+    "objections": [
+      "İki müşterinin aynı oda için farklı gecelerde rezervasyonu olması, soruda açıkça dışlanmış değil. Akşam yapılmış iki tahsis aynı konaklama dönemine zorunlu olarak ait olmaz.",
+      "Her tahsisin yeni satır olması, veri yazılımının çakışmayı ayrıca reddetmediğini tek başına söylemez. Okur normal bir rezervasyon yazılımını varsayarsa cevap yazılım bozukluğu yasağıyla gerilimli görünür.",
+      "Boş görürse verebilir kuralı, son teslim anında tekrar bakma yükümlülüğü diye de okunabilir. Soru ilk kontrol sonucunun kayıt için yeterli sayıldığı anlamı sabitlemeli.",
+      "Bu çözüm belli bir sıralamada olabilirliği gösterir; her iki memurun aynı odayı her koşulda vereceğini veya hatanın kaçınılmazlığını kanıtlamaz. Mevcut soru yalnız olabilirlik istediği için uygun."
+    ],
+    "proposedFix": "Soruya 'Aynı gece konaklamak isteyen iki müşteri' ekle. Çizelgenin yalnız görevlinin eklediği satırı kaydettiğini, ikinci tahsis satırını kendiliğinden onaylamadığını/reddetmediğini doğal dille belirt. Örneğin: 'Görevliler ortak çizelgeye satır ekliyor; çizelge boşluğu kontrol edip karar vermiyor.' Kuralı 'boşluk kontrolünü yaptıktan sonra kaydı girer, sonra anahtarı verir' diye açık sıraya dönüştür. Başlıktaki 'iki doğru izin' yerine 'Aynı odanın iki anahtarı' daha doğal ve sızdırmayan bir seçenek.",
+    "duplicateNote": "D01 eski doğru bilginin sonradan değişen nesneye uygulanmasıyla geniş tema ortak, ama D01'de kasıtlı aldatma, B07'de kontrol ve ayırma arasındaki iki görevlinin yarışı var. H14/H15'te mevcut iz geri sıfırlanıyordu; burada kayıtlar silinmiyor. A05/A08 izin zaman/yön bağlamını inceliyor, aynı işlem sırası değil.",
+    "needsVisual": true,
+    "validationNote": "Altı olaylı somut sıra bağımsız kuruldu ve her görevlinin kontrol→kayıt→anahtar şartını sağladığı denetlendi. Apple'ın birincil teknik rehberinde kontrol/kullanım arasına başka işlemin girmesi ilkesi açılarak karşılaştırıldı. Rapor gerçek otel yazılımı hakkında hata veya garanti iddiası taşımıyor."
+  },
+  {
+    "id": "B08",
+    "reviewer": "Hikâye kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Açık kurgu kuralıyla savunmacı yayın çözümü doğru. Ancak 'önceden yayımlanan yöntem sonradan tekelleştirilemez' koşulu ile 'kullanmayı sürdürmek için daha rahatım' sözü yan yana gelince cevap neredeyse verilmiş oluyor. Gizli bırakılırsa da hukuk bilgisi sınavına dönüşecek. Bu ikilem mevcut soruyu iyi bir kavram örneği yapıyor, güçlü bir bilmece yapmıyor.",
+    "objections": [
+      "Gizlenen tek adım, atölyenin bu açık kuraldan yararlanmak isteyebileceği. Bunun için olay sırası veya birden çok bağımsız ipucu gerekmiyor.",
+      "Başlığın 'herkese dağıtan' sözü eylemi bildiriyor, cevabı tek başına vermiyor. Asıl cevap sızıntısı son kural ve ustabaşının kullanım rahatlığı ifadesinin birleşiminde.",
+      "Gerçek patent sistemlerinde önceki haklar ve daha geniş yöntemler ayrıca değerlendirilebilir. Sorunun kapalı kurgu kuralı bu ayrıntıları dışarıda tutuyor; buradan gerçek hukuki garanti çıkarılmamalı.",
+      "Kaynaklı stratejinin etiketi dürüst ve mantıkta sahte bir paradoks yok. Eleme, kurgu ve düşündürme gücünden."
+    ],
+    "proposedFix": "Güçlü yeni seçkiden çıkar; kavram/araştırma kaydı olarak koru. Yalnız kuralı metinden silerek zorlaştırma. Yeni aday yapılacaksa yayımlama kararı ile atölyenin hangi somut tehdidi önceden gördüğünü birkaç olay üzerinden çözdüren gerçek bir ek katman gerekir.",
+    "duplicateNote": "S16/S19/S20'nin somut eylem ve çıkarımlarıyla aynı değil. Yeni mekanizma var, fakat yeni mekanizmanın bulunması tek başına yayın kalitesine yetmiyor. A grubunda doğrudan eşdeğer yok.",
+    "needsVisual": false,
+    "validationNote": "WIPO SSS'nin defensive publication bölümü açılarak okundu ve kurgu kuralının bu bilinen fikirle bağlantısı doğrulandı. Gerçek başvuru veya hukuki hak değerlendirmesi yapılmadı; yalnız verilmiş kapalı kuraldan çıkan mümkün amaç incelendi."
+  }
+]

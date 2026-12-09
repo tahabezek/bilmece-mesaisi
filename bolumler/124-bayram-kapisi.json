@@ -17,7 +17,7 @@
   "Kardeşlerden ikisi kapıya geldi.",
   "Kaç kız, kaç erkek kardeşler?"
  ],
- "caption": "Zeka sorusu: Bayram sabahı Hikmet Bey'in kapısını mahalleden bir kardeş grubu çalar. Kapıda yalnız ikisi var: Elif ile Emir; öbür kardeşler aşağıda, merdivende bekliyor. Hikmet Bey şeker kâsesini alıp sorar: \"Kaç kardeşsiniz, kaç şeker vereyim?\" Elif: \"Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\" Emir: \"Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\" Hepsi aynı ailenin çocukları; kimse kendini saymıyor.\n\nKaç kız, kaç erkek kardeşler?",
+ "caption": "Zeka sorusu: Bayram sabahı Hikmet Bey'in kapısını mahalleden bir kardeş grubu çalar. Kapıda yalnız ikisi var: Elif ile Emir; öbür kardeşler aşağıda, merdivende bekliyor. Hikmet Bey sorar: \"Kaç kardeşsiniz, kaç şeker vereyim?\" Emir ona bir kâğıt uzatır. Kâğıda Elif şunu yazmış: \"Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.\" Emir de şunu yazmış: \"Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.\" Hepsi aynı ailenin çocukları; kimse kendini saymıyor.\n\nKaç kız, kaç erkek kardeşler?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -30,46 +30,32 @@
     "not": "Hikmet kapıda, şeker kâsesi elinde; Emir elini öper"
    },
    {
-    "id": "e1",
-    "who": "defne",
-    "gap": 0.4,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "İyi bayramlar, Hikmet amca! Öbürleri aşağıda, merdivende bekliyor.",
-    "not": "Elif (10 yaşında): sahnede who = b124_elif; ses Emel +28 Hz, +2% (117 Ada ayarı, son işlem yok)"
-   },
-   {
-    "id": "m1",
-    "who": "defne",
-    "gap": 0.35,
-    "rate": "+6%",
-    "pitch": "+50Hz",
-    "text": "Kaç kardeş olduğumuzu bilmeceyle söyleyeceğiz!",
-    "not": "Emir (8 yaşında): sahnede who = b124_emir; ses Emel +50 Hz, +6% (117 Efe ayarı, son işlem yok)"
-   },
-   {
-    "id": "h2",
+    "id": "hm",
     "who": "hikmet",
-    "gap": 0.4,
-    "text": "Bilmeceyle mi? Hadi bakalım, söyleyin."
+    "gap": 1,
+    "text": "Demek öbürleri aşağıda, merdivende bekliyor.",
+    "not": "Çocuklar seslendirilmez (YAYIN_KURALLARI §4): Elif sözsüz merdiveni gösterir, Hikmet Bey anlar"
    },
    {
-    "id": "e2",
-    "who": "defne",
-    "gap": 0.45,
-    "rate": "+2%",
-    "pitch": "+28Hz",
-    "text": "Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.",
-    "not": "Elif, Emir'e bakıp kıkırdar"
+    "id": "hb",
+    "who": "hikmet",
+    "gap": 1.6,
+    "text": "Kâğıda mı yazdınız? Hadi okuyayım bakalım.",
+    "not": "Emir cebinden katlanmış kâğıdı çıkarıp uzatır, Hikmet Bey alır"
    },
    {
-    "id": "m2",
-    "who": "defne",
+    "id": "he",
+    "who": "hikmet",
     "gap": 0.45,
-    "rate": "+6%",
-    "pitch": "+50Hz",
-    "text": "Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.",
-    "not": "Emir, Elif'e bakıp kıkırdar"
+    "text": "Elif yazmış: Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.",
+    "not": "Hikmet Bey kâğıttan okur; Elif kıkırdar, başını sallar"
+   },
+   {
+    "id": "hr",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Emir de yazmış: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.",
+    "not": "Emir başını sallar"
    },
    {
     "id": "h3",
@@ -125,8 +111,8 @@
   "DÖRT KIZ KARDEŞİM"
  ],
  "cevapsiz": {
-  "kesim": 38.792,
-  "kart": 51.468,
+  "kesim": 39.154,
+  "kart": 51.83,
   "tarih": "2026-11-20"
  },
  "denetim": {

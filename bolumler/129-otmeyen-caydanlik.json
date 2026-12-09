@@ -1,0 +1,167 @@
+{
+ "id": "129-otmeyen-caydanlik",
+ "num": 129,
+ "sira": 101,
+ "bpm": 120,
+ "slug": "otmeyen-caydanlik",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#hikaye",
+  "#babaanne",
+  "#bayram"
+ ],
+ "card": [
+  "Çaydanlık hiç ötmedi.",
+  "Babaanne suçluyu nasıl buldu?"
+ ],
+ "caption": "Zeka sorusu: Saniye Babaanne'nin komodinindeki bayram parası kayboldu. Evde dört torun vardı: Emre, Zeynep, Kaan ve Elif. Babaanne, yıllar önce odun ocağında kullandığı eski düdüklü çaydanlığı karanlık kilerin rafından indirdi: \"Parayı alan dokunursa bu çaydanlık öter.\" Torunlar tek tek kilere girdi, çaydanlığı avuçlayıp çıktı ve sofraya oturdu. Çaydanlık bir kez bile ötmedi. Babaanne sofraya şöyle bir baktı: \"Parayı Emre aldı.\"\n\nBabaanne nasıl anladı?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Saniye Babaanne'nin komodinindeki bayram parası kayboldu.",
+    "tts": "Saniye Babaannenin komodinindeki bayram parası kayboldu.",
+    "not": "Anlatıcı: Hikmet Bey'in sesi (ekranda yok, balon kuyruksuz)"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Evde dört torun vardı: Emre, Zeynep, Kaan ve Elif.",
+    "tts": "Evde dört torun vardı. Emre, Zeynep, Kaan ve Elif.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Babaanne, odun ocağında kullandığı eski düdüklü çaydanlığı karanlık kilerin rafından indirdi.",
+    "not": "Anlatıcı; adil ipucu sözü"
+   },
+   {
+    "id": "s1",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "-8%",
+    "pitch": "-8Hz",
+    "text": "Bakın çocuklar: parayı alan dokunursa bu çaydanlık öter.",
+    "tts": "Bakın çocuklar, parayı alan dokunursa bu çaydanlık öter.",
+    "not": "Saniye Babaanne (yan karakter): sahnede who = b129_saniye; ses Emel -8 Hz, -8% (son işlem yok; 115'teki Zeliha Nine -18 Hz, -6%)"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Dört torun tek tek kilere girip çaydanlığı avuçladı, sonra sofraya oturdu.",
+    "not": "Anlatıcı (torunlar konuşmaz)"
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Çaydanlık bir kez bile ötmedi.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "h6",
+    "who": "hikmet",
+    "gap": 0.9,
+    "text": "Babaanne sofraya şöyle bir baktı.",
+    "not": "Anlatıcı"
+   },
+   {
+    "id": "s2",
+    "who": "defne",
+    "gap": 0.45,
+    "rate": "-8%",
+    "pitch": "-8Hz",
+    "text": "Bayram parasını Emre aldı.",
+    "not": "Saniye Babaanne: sahnede who = b129_saniye"
+   },
+   {
+    "id": "h7",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Çaydanlık hiç ötmedi. Babaanne nasıl anladı?",
+    "not": "Anlatıcı: soru"
+   },
+   {
+    "id": "d3",
+    "who": "hikmet",
+    "gap": 10.3,
+    "text": "Buldum! Çaydanlık yıllarca odun ateşinde kapkara olmuştu.",
+    "not": "arşiv (cevapsız kesimde çıkar)"
+   },
+   {
+    "id": "d4",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Dokunan her torunun avucu karardı; Emre korkup dokunmadı.",
+    "not": "arşiv"
+   },
+   {
+    "id": "d6",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bunu bayramda kuzenlerine gönder.",
+    "not": "arşiv"
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "h7>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "İSLİ",
+  "İSLE",
+  "İS İÇİNDE",
+  "İS LEKESİ",
+  "KURUM",
+  "KARARDI",
+  "KARARMIŞ",
+  "KAPKARA",
+  "SİMSİYAH",
+  "AVUCU",
+  "AVUÇLARI",
+  "AVUÇ İÇİ",
+  "TEMİZ EL",
+  "ELİ TEMİZ",
+  "ELLERİ TEMİZ",
+  "DOKUNMADI",
+  "DOKUNMAMIŞ",
+  "KORKTU",
+  "KORKUP"
+ ],
+ "cevapsiz": {
+  "kesim": 45.306,
+  "kart": 56.454,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "0b8194f4",
+  "tarih": "2026-12-06",
+  "not": "Koordinatör göz denetimi 6 Ara: avuç kilerden sonra hiç görünmüyor, dört geçiş eşit, Emre'ye kamera yok, komodinindeki düzeldi; ikinci göz 5–8."
+ }
+}

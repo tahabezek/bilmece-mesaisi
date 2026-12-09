@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-06",
+  "talep": "Kendi kurgularında daha zor, cevabı görünce düşünme biçimini değiştiren bilmeceler; alt ajan denetiminden sonra yalnız en iyileri panele eklemek.",
+  "yontem": [
+    "Önce çözüm planını ve doğal olay modelini kurma; en az iki çıkarımın birlikte gerekmesi.",
+    "Bilgi eksiltmeyle yapay zorluk yaratmadan gerekli bütün olguları soruya koyma.",
+    "Üretici dışında bir ajanla, cevap dosyası açılmadan soru-metni çözüm denemesi.",
+    "Daha sonra çözümü açık karşı örnek ve varsayım incelemesi.",
+    "Genel garanti iddialarını bütün durumlar için kanıt ve gerektiğinde sonlu modelle kontrol etme.",
+    "Son revizyonların yeniden incelenmesi.",
+    "Yalnız seçilen metinlerin panel serisine alınması; ham/elenen denemelerin araştırma dosyalarında saklanması."
+  ],
+  "sinirlar": [
+    "Ajanların çözüm denemesi gerçek insan veya süreye göre zorluk testi değil.",
+    "Kendi kurgu dünya çapında ilk olma garantisi değil.",
+    "Çözümün doğru olması tek başına güçlü bilmece olduğunu göstermiyor."
+  ],
+  "oncekiKayit": 154
+}

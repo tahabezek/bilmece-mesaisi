@@ -1,0 +1,344 @@
+[
+ {
+  "kod": "Y001",
+  "id": "H01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Bulutlu günlerde, kışın güneş batmışken ya da bahçe ağaç gölgesindeyse 'hep' bozulur; çocukların da yerdeki uzun gölgelerini fark etmemesi biraz zor. | ELE: 'Hafta sonu sabah' ile 'okul çıkışı' karşıtlığı doğrudan güneşin yönünü düşündürüyor. | BİLİNİR: Gölgeden arkayı görme hilesi çocuk oyunlarında ve bilmecelerde rastlanan bir fikir, ama bu kurguyla tanımıyorum.",
+   "[h2 GUCLU haa7] AÇIK: Gölgenin dedenin görüş alanına girmesi için çocukların epey yaklaşması gerekir; ekim–mayıs arası 15.30'da gölge boyun 2–5 katı, ama bulutlu günde düzenek çöker ('hep' iddiası fazla). Duvarın doğuda olduğu soruda yok, cevapta var. | ELE: 'Hafta sonu sabah' ile 'okul çıkışı' karşıtlığı günün saatini hemen işaret ediyor. | BİLİNİR: Gölgeden arkadakini görme saklambaç/heykel oyununda bilinen bir hile, ama bu kurulumla yaygın değil.",
+   "[h3 GUCLU haa8] AÇIK: Çocuklar gölgeyi öğrenince kendi gölgelerini de dondurur; küçük itiraz. | ELE: 'Bahçe aynı, duvar aynı' ve 'okul çıkışı / sabah' ayrımı güneşe götürüyor ama bu adil bir ipucu. | BİLİNİR: Bu gölge mekanizmasını Heykel oyununda bir bilmeceden tanımıyorum; web aramasında da çıkmadı."
+  ]
+ },
+ {
+  "kod": "Y002",
+  "id": "H05",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Daha basit bir kanıt da işliyor: avuçlanan topraktan halıda kalan kırıntılar, ezilmiş yapraklar ya da düşen çiçekler. Kerem şansla saksıyı doğru yönde de koyabilirdi. | DÜZ: Kerem'in halıyı süpürüp kırıntıları ve düşen yaprakları topladığını ekle ki geriye tek kanıt dalların yönü kalsın.",
+   "[h2 DUZELT haa6] AÇIK: Tek cevap değil: halıda/kenarda toprak kırıntısı, bastırılınca düşen toprak seviyesi, ezilen yaprak da kanıt olur. Ayrıca yuvarlak saksının şans eseri doğru yöne konma ihtimali var; soru Kerem'in yöne bakmadığını söylemiyor. Fotototropizm gerçek ve saatler içinde düzelmez, olgu doğru. | ELE: 'Pencerenin önündeki' ışığı düşündürüyor; iyi bir ipucu, fazla değil. | BİLİNİR: Saksı çiçeklerinin ışığa yönelmesi bahçecilikte bilinen olgu; bilmece olarak tanımıyorum. | DÜZ: Kırıntı cevabını kapatmak için 'Halıyı da süpürdü, tek tane toprak bırakmadı' cümlesini ekle.",
+   "[h3 DUZELT haa7] AÇIK: Anne bitkiyi kendisi sık çeviriyor olabilir; kedi/başka biri de çevirmiş olabilir. Ayrıca Kerem'in devirdiği ortada, 'oynatmadı' savı kanıtla çürümüyor, devrilmiş olmak zaten oynamak. | ELE: 'Saksıyı da halıdaki izinin tam üstüne koydu' izi eliyor, bitkiye götürüyor ama sırıtmıyor. | BİLİNİR: Fototropizm ile saksı çevirme tanıdık bir bahçe bilgisi; bilmece olarak tanımıyorum. | DÜZ: Evde yalnız Kerem vardı ve anne bitkiyi hiç çevirmediği (pencereye hep aynı yüzünü verdiği) bilgisini ekle."
+  ]
+ },
+ {
+  "kod": "Y003",
+  "id": "H03",
+  "n": 3,
+  "ilk5": 1,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa5] AÇIK: Gözlük koltuk minderinin arasında, masanın altında ya da kameranın açısı dışında olabilir; 'bulurum' kesin değil. Yöntem bilmeceden çok pratik bir hayat ipucu. | ELE: 'Defne telefonda' ayrıntısı telefonu doğrudan sahneye koyuyor. | BİLİNİR: 'Gözlüğünü telefon kamerasıyla bul' internette dolaşan bilinen bir hayat ipucu. | DÜZ: Telefonu öne çıkaran sahneyi kaldır (Defne'nin sözü önceden söylenmiş olsun) ve kamerada görünmesini kesinleştirecek bir ayrıntı ekle, örneğin gözlüğün açık bir yüzeyde olduğunu bildiği.",
+   "[h2 GUCLU haa7] AÇIK: Optik olarak doğru: uzak noktası 50 cm olan göz (~-2 D) 20–30 cm'deki ekranı net görür. Küçük itiraz: o anda Defne'yle sesli görüşmede, kamera açmak için aramayı arka plana atması gerekir; olağan bir işlem. | ELE: Defne'nin telefonda olması telefonu akla getiriyor; kabul edilebilir. | BİLİNİR: Telefon kamerasını büyüteç olarak kullanmak (yaşlılar için) bilinir; miyopun uzağı ekrana taşıması tersine çevrilmiş hâli, bilmece olarak tanımıyorum.",
+   "[h3 GUCLU haa7] AÇIK: Telefon zaten elinde (Defne telefonda); hile gibi durmuyor ama kamera çözümü gözlüksüzler için internette yaygın tavsiye. | ELE: 'Yarım metreden ötesini bulanık görür' hem engeli hem çözümü (yakın net) veriyor; 'Defne telefonda' telefonu hatırlatıyor. | BİLİNİR: Miyopların telefon kamerasıyla gözlük aradığı fikri sosyal medyada dolaşıyor; kitap bilmecesi olarak tanımıyorum."
+  ]
+ },
+ {
+  "kod": "Y004",
+  "id": "I01",
+  "n": 3,
+  "ilk5": 0,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Sahanlıktan arka kapıya çıkışın basamaksız olması ve cuma pazarının tam o üst sokakta kurulması iki ayrı denk geliş; yine de İstanbul yokuşlarında gerçekçi. | BİLİNİR: Girişi üst kattan olan yokuş binaları bilinen bir şehir gerçeği; bilmece olarak tanımıyorum.",
+   "[h2 DUZELT haa7] NASIL: Üst sokaktan alt sokağa basamaksız bir yol (araba yolu, yokuş) ya da taksi neden yok? | AÇIK: Gerçek şehirde iki sokak çoğunlukla bir araç yokuşuyla da bağlanır; Hacer Teyze o yokuştan yürüyerek ya da taksi/dolmuşla dolaşıp salı pazarına gidebilir. 'Yalnız merdivenli geçit' bilgisi soruda yok, sadece cevapta. | BİLİNİR: Yokuş binasının üst kattan sokağa açılması İstanbul/Ankara'da bilinen bir durum; bilmece olarak yaygın değil. | DÜZ: 'Arabaya binemiyor, iki sokak arası dolaşınca yarım saatlik dik yokuş' gibi bir cümleyle dolaşma yolunu soru içinde kapat.",
+   "[h3 GUCLU haa8] AÇIK: Yok; 'dördüncü kat' hizasında düz giriş yamaç binalarında gerçek (İstanbul, İzmir). | ELE: 'Binada asansör yok' hafif fazla; 'evinin tam önünde' ön cepheyi işaret ediyor ama sırıtmıyor. | BİLİNİR: Yamaca kurulu binada üst katın sokağa açılması tanıdık ama bu kurulumla bilmece olarak tanımıyorum."
+  ]
+ },
+ {
+  "kod": "Y005",
+  "id": "I03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Pantolon, yürüyüş, çanta, saat de görünür; yirmi yıllık komşuyu yalnız ayakkabı değişti diye hiç tanımaması biraz zorlanmış. | ELE: 'Yirmi yıldır kimsenin yüzünü görmedi; gözleri sapasağlam' cümlesi cevabı neredeyse söylüyor. | BİLİNİR: Bodrum penceresinden insanları ayaklarından tanıma, edebiyatta ve filmlerde sık kullanılan bir imge. | DÜZ: 'Bu da kim?' yerine ters çevir: Orhan Bey eski ayakkabılarını kapıcıya vermiş, Saadet Teyze geçen kapıcı için 'Orhan Bey işe gidiyor' diyor.",
+   "[h2 DUZELT haa5] AÇIK: 'Yirmi yıl bir kez bile yüz görmedi' fazla mutlak: ayakkabı bağlamak için eğilen, pencereye bakan çocuk, yere düşen bir şeyi alan olur. Ayrıca yalnız ayaktan 'pazara gidiyor' bilgisi zayıf (file görünse de). | ELE: 'Değişen tek şey ayağındaki yeni ayakkabılardı' cevabı doğrudan veriyor; soru son cümlede kendi kendini çözüyor. | BİLİNİR: Bodrum katın insanları ayakkabıdan tanıması yaygın bir sahne/klişe (film ve sosyal medya). | DÜZ: Ayakkabı cümlesini çıkar, yerine dolaylı bir ipucu koy (ör. 'Orhan Bey o gün sakalını kesmiş, gözlük takmıştı, Saadet Teyze yine tanıdı; ertesi gün yağmur çizmesiyle geçince tanımadı').",
+   "[h3 DUZELT haa6] AÇIK: Yeni ayakkabı tek başına tanımayı bozmaz: yürüyüş, paça, çorap, ayakkabı dışındaki her şey aynı. 'Bu da kim?' diyecek kadar bozulması zorlama. | ELE: 'Orhan Bey'de değişen tek şey ayağındaki yeni ayakkabılardı' cümlesi cevabı ayağa kilitliyor, elemeyle sırıtıyor. | BİLİNİR: Bodrum penceresinden yalnız ayak görme, edebiyatta ve mizahta sık geçen bir imge; internette benzer anlatılar var (arama sonuçlarında denemeler çıktı). | DÜZ: Ayakkabı ayrıntısını at; Orhan Bey'in yerine kardeşi/oğlu aynı ayakkabıyla geçsin ve Saadet Teyze onu Orhan Bey sanıp selam versin."
+  ]
+ },
+ {
+  "kod": "Y006",
+  "id": "I02",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Aynı derslikte iki ayrı şube 'aynı sınıf' sayılır mı, küçük bir kelime oyunu; sıra gözündeki notu temizlikçinin ya da başka öğrencinin alması olası. | ELE: 'Cevabı ertesi sabah hep oradaydı' zaman kaymasını ele veriyor. | BİLİNİR: Sabahçı-öğlenci sıra arkadaşları arasında not yazışması Türkiye'de bilinen bir anı ve hikâye kalıbı.",
+   "[h2 GUCLU haa7] AÇIK: İkili öğretim Türkiye'de hâlâ var, olgu doğru. Küçük açık: 'aynı sınıf' iki şubenin aynı sınıf düzeyinde olduğunu da ima ediyor; ikili öğretimde aynı dersliği paylaşan şubeler çoğunlukla farklı düzeyde olur, ama aynı düzey de mümkün. | ELE: 'Cevabı ertesi sabah hep oradaydı' zaman kaymasını iyi ve adil biçimde gösteriyor. | BİLİNİR: Türk izleyici için ikili öğretim çok tanıdık; sıra gözünden mektuplaşma film/dizi motifi.",
+   "[h3 DUZELT haa7] NASIL: Aynı okulda yıl boyu vardiya değişiminde hiç karşılaşmayıp yüzünü bile görmemek makul değil. | AÇIK: 'Aynı sınıfta' ifadesi yanıltıcı (aslında aynı derslik, farklı şube); teneffüste, okul çıkışında, bahçede mutlaka karşılaşırlar. Okul resmi olarak ayrı vardiya yürütür, yüz bilmeme abartı. | ELE: 'Hiç yan yana oturmadılar' ve 'yüzünü bilmiyorlar' vardiya ihtimalini hemen getiriyor. | BİLİNİR: Sıra gözüne bırakılan notlarla tanışan ikili eğitim öğrencileri hikâyesi Türkiye'de çok anlatılıyor, hatta sosyal medyada paylaşılan gerçek anılar var. | DÜZ: 'Yüzünü bilmiyorlar' yerine 'birbirinin adını yalnızca sıradaki notlardan biliyorlar' de ve 'aynı sınıf' yerine 'aynı derslik' kullan."
+  ]
+ },
+ {
+  "kod": "Y007",
+  "id": "I08",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 1,
+  "nasil": 2,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Araç neden onu evinin hizasında bırakmıyor? Cevap ara durağı olmayan fünikülerle açıklıyor ama soruda bu yok. | ELE: 'Yürüdüğü her yer' ifadesi yürünmeyen bir parçanın olduğunu açıkça işaret ediyor. | BİLİNİR: 'İki yön de yokuş' şakasının tersi; araçla yukarı çıkma çözümü bilinen bir kalıp. | DÜZ: Soruya yokuşun başından sahile inen ara durağı olmayan bir füniküler hattı olduğunu sezdiren bir ayrıntı koy, yoksa cevap 'neden evinde inmedi' sorusunu doğuruyor.",
+   "[h2 GUCLU haa7] AÇIK: Olgu doğru: F1 Kabataş–Taksim fünikülerinin yalnız iki istasyonu var; Taksim'den Cihangir'e iniş yokuş aşağı. Sorun yok. | ELE: 'Yürür' ile 'yürüdüğü her yer' farkı kilit; adil. | BİLİNİR: Asansörle üst kata çıkıp merdivenle inen adam türü bilmecelere akraba, ama bu kurulum özgün.",
+   "[h3 AT haa4] NASIL: Eve dönüşte neden evinin üstünde inen bir araca biniyor ve oradan geri yokuş aşağı yürüyor? | AÇIK: Soru 'evle iş arasında yürünecek başka yol yok' diyor; cevap ise evin üstünden başka bir yürüyüş rotası kuruyor, yani verilen kural kendi cevabıyla çelişiyor. | ELE: 'Tek adım yokuş çıkmaz' ifadesi ve 'yürüdüğü' sözcüğü hile olduğunu ele veriyor; sözcük oyunu. | BİLİNİR: 'İki yönde de yokuş aşağı' fikri eski bir şaka ('okula giderken ve dönerken yokuş yukarı') ve yürüme-araç ayrımı klasik bilmece hilesi."
+  ]
+ },
+ {
+  "kod": "Y008",
+  "id": "J01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Annenin öneri şeridine bakıp fark etmesi gerekiyor; ama 'Burak'ım' gibi bir öneri göze çarpar. Gayet makul. | BİLİNİR: Klavye önerisinin sır ele vermesi internette espri olarak dolaşıyor, ama bu kurgu taze.",
+   "[h2 GUCLU haa8] AÇIK: Teknik olarak doğru: Gboard ve iOS klavyesi kişisel sözlükten ilk harflerde öneri yapar. 'Bu' çok sık bir kelime olduğu için önerilerde 'Bugün/Burada' gibi kelimeler de yarışır; Ece sık yazıyorsa 'Burak'ım' ilk üçe girer, makul. | BİLİNİR: Otomatik tamamlamanın sırları ele vermesi internette bilinen bir mizah konusu, ama bu temiz kurulumla değil.",
+   "[h3 AT haa3] NASIL: Klavye 'Burak'ı önerse bile annem Burak'ın kim olduğunu, teyzenin evinde olduğunu, selam isteneceğini nereden çıkarıyor? | AÇIK: 'Bu' yazınca öneri şeridinde 'Burak'ım' çıkması olağan değil (Bugün, Bunu daha olası); öneri bir isim verse bile kim olduğu bilgisi yok. Yeni sohbet listesi, bildirim önizlemesi, fotoğraf vs. başka çözümler de işliyor. | ELE: 'O arada ne bildirim ne başka ekran' eleme listesi bilmeceyi klavyeye zorluyor. | BİLİNİR: Klavye öğrenmesi/tahmin önerisi sızıntısı internette çok tartışılan bir gizlilik şakası."
+  ]
+ },
+ {
+  "kod": "Y009",
+  "id": "J02",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 2,
+  "haa": 5.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Babanın kırk yıl gördüğü bileziklerin renk ve ağırlık farkını hiç fark etmemesi biraz şans istiyor; yine de imitasyon burma çok benzer. | ELE: 'Neyi saklıyor' sorusu ile 'bollaşmadı, deterjan aynı' elemesi cevabı bileziğin kendisine daraltıyor.",
+   "[h2 GUCLU haa7] AÇIK: Olgu doğru: 22 ayar kararmaz, kaplama sıcak su ve deterjanla atar. Neden bozdurduğu açık kalıyor ama soru onu sormuyor. Babanın ağırlık farkını fark etmemesi makul. | ELE: 'Kırk yıldır hiç çıkarmaz' + 'neyi saklıyor' bilezikte bir değişiklik olduğunu hemen düşündürüyor. | BİLİNİR: Gizlice altın bozdurup imitasyon takmak Türk aile dramalarında bilinen bir motif.",
+   "[h3 AT haa3] NASIL: Neden gerçek bilezikleri bozdurup tam aynı burma modelini kırk yıllık görünümle taktı; ve neden babanın gözü önünde tezgâha dizerek ele veriyor? | AÇIK: Annenin gizlemek istediği şeyi tezgâha diziyor: imitasyon fark ettirmemek ile çıkarıp göstermek çelişiyor. Kararma/kaplama atma sorunuyla kırk yıllık görünüm tutmaz; başka makul cevap bol (bileği sıkıyor, ağrı, hediye edecek, zayıflamış vb.). | ELE: 'Bilezikler bollaşmadı', 'deterjan aynı', 'egzama yok' eleme cümleleri sırıtıyor ve cevabı beklenmedik tek yöne itiyor. | BİLİNİR: Gerçek altını bozdurup imitasyon takma haberleri/şakaları Türkiye'de çok dolaşıyor."
+  ]
+ },
+ {
+  "kod": "Y010",
+  "id": "J09",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 1,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Cevap 'nerede' sorusunu açık bırakıyor (Kıbrıs, İngiltere, başka bir ülke); ama soru 'ne yaptı' diye sorduğu için sorun değil. | BİLİNİR: Sağdan direksiyonlu araçtan dönünce kapıyı karıştırma bilinen bir gündelik deneyim.",
+   "[h2 DUZELT haa7] AÇIK: Rakip cevap: bir hafta boyunca başkasının arabasında yolcu koltuğunda (Türkiye'de sağ ön) gezdi; o da sağ ön kapıya yöneltir ve 'otelden çıkmadım' yalanını aynı şekilde çürütür. Sağ ön kapı tek başına sağdan direksiyonu kanıtlamıyor. KKTC'nin soldan trafiği doğru. | BİLİNİR: İngiltere/Kıbrıs dönüşü yanlış kapıya gitme bilinen bir anekdot. | DÜZ: Yolcu cevabını kapatmak için sürücüye özgü bir ipucu ekle: 'Oturunca sol eliyle kapıya doğru vites aradı, dikiz aynası için sola baktı.'",
+   "[h3 DUZELT haa6] NASIL: Kerem neden Antalya diye yalan söyledi? | AÇIK: Cevap tek değil: İngiltere, Malta, Japonya, Kıbrıs, Güney Afrika; 'Kıbrıs' resmî cevap olarak keyfi. Ayrıca bir haftada kapıyı yanlış açmak abartılı; sağ ön kapıyı açmak sürücü koltuğu aramak olmayabilir (yolcu). | ELE: 'Sağ ön kapıyı açtı; durdu, güldü, öbür tarafa geçti' ve 'dalgın değil' ele veriyor. | BİLİNİR: Sağdan direksiyon alışkanlığı kapı karıştırma, turist şakası olarak çok dolaşıyor. | DÜZ: Soruyu 'hangi tarafta direksiyon olan bir yerde araba kullandı' diye sabitle ve yalan motivasyonunu (örneğin sürpriz) bir cümleyle ver."
+  ]
+ },
+ {
+  "kod": "Y011",
+  "id": "J04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: 'Ehliyeti yok' ile 'salı ve perşembe sabahları' ipuçları üst üste binince fazla açık; debriyaj ayrıntısı tek başına yeterdi.",
+   "[h2 GUCLU haa7] AÇIK: Olgu doğru: debriyaj kırmızıda sonuna kadar basılır, yeşilde yavaş bırakılır; korkan yolcunun 'freni' sağ ayaktır. Küçük not: bugün otomatik vitesli ehliyet de alınabiliyor, ama kurs manuel olabilir. | ELE: 'Ehliyeti yok' + gizli salı-perşembe randevusu çift ipucu; ikisi birlikte cevabı ilk saniyede veriyor. Ayrıca Y013 ile aynı kalıp (gizli salı-perşembe kursu).",
+   "[h3 DUZELT haa6] AÇIK: Debriyaj çalışmak için arabada kırmızıda sol ayakla pedal kullanması, kurs arabası değil babanın arabasıyla fiilen doğru ama yolcu tarafında pedal yok; boşluğa basmak fiziksel olarak sorun (yolcu tarafı pedalsız). | ELE: 'Ehliyeti yok', 'sol ayak', 'salı perşembe teyzemdeyim' üçü de aynı yere işaret ediyor; çözüm 5 saniyede çıkıyor. | BİLİNİR: Yok; ama 'sürpriz ehliyet' kalıbı yaygın. | DÜZ: Pedalı yolcu koltuğunda gerçekleştirilemez ayrıntıdan çıkar (örneğin anne kasıtlı olarak sol ayağıyla yere basıyor) ve salı-perşembe ipucunu kaldır."
+  ]
+ },
+ {
+  "kod": "Y012",
+  "id": "J06",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] BİLİNİR: 'İletildi' etiketiyle yakalanan mesaj gündelik hayattan ve internet esprilerinden tanıdık.",
+   "[h2 GUCLU haa8] AÇIK: Olgu doğru: başkasından gelen mesajı iletince WhatsApp 'İletildi' etiketi koyar. Kerem'in kopyala-yapıştır yerine iletmesi soruda 'yolladı' ile belirsiz bırakılmış, adil. | BİLİNİR: Sosyal medyada bilinen bir mizah durumu, ama yine de temiz bir 'haa'.",
+   "[h3 GUCLU haa8] AÇIK: Başka makul cevap: Elif, Kerem'in üslubunu bildiği için fark etmiş olabilir; ama soru 'Selim kelimeleriyle' dediği için sınırlı. | ELE: 'Tek harfine dokunmadan' ve 'WhatsApp' ayrıntısı doğrudan 'ilet' ve etikete götürüyor; hafif. | BİLİNİR: WhatsApp 'İletildi' etiketi herkes bilir; bilmece olarak benzerini tanımıyorum."
+  ]
+ },
+ {
+  "kod": "Y013",
+  "id": "J03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] ELE: 'Anlattıkları hep bir önceki akşamın televizyon haberleri' güçlü bir ipucu, ama hikâyeye dokunaklılık da katıyor. | BİLİNİR: Okuma bilmeden gazete tutma, bilinen bir halk anlatısı.",
+   "[h2 DUZELT haa6] AÇIK: Kilit ipucu yanlış çalışıyor: sabah gazetesi zaten bir önceki günün olaylarını yazar; anlattıklarının önceki akşamın TV haberleriyle aynı olması okuma bilmediğini göstermez, gazete okuyan herkes için de doğrudur. | ELE: Parmakla satır izleme + dudak kıpırdatma + gizli salı-perşembe; üçü birlikte cevabı ilk saniyede veriyor. Y011 ile aynı kalıp. | BİLİNİR: Okuma yazma bilmediğini gizleyen yaşlı motifi bilinir. | DÜZ: TV ipucunu düzelt: 'Anlattıkları hep televizyonda çıkan haberler; gazetenin kendi köşe yazılarından, bulmacasından tek kelime etmez.'",
+   "[h3 DUZELT haa7] AÇIK: Yok; sadece çok açık. | ELE: 'Parmağıyla satır satır izliyor, dudakları kıpırdıyor' ve 'ne hasta ne unutkan' cevabı bir adımda veriyor. | BİLİNİR: Yaşlı kişinin okuma yazma öğrenip sır tutması haberlerde, filmlerde çok geçer. | DÜZ: Parmak ve dudak ipuçlarından birini at, gözlük/doktor eleme cümlesini kısalt."
+  ]
+ },
+ {
+  "kod": "Y014",
+  "id": "K01",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Sırayla çekişte son kişiye yalnız kendi adı kalabilir (Ece Can'ı, Can Ece'yi çekerse); 'geri atıp yeniden çek' kuralı bu durumu çözmüyor. | BİLİNİR: Gizli Noel Baba kurasının üç kişide anlamsız olduğu bilinen bir kombinatorik gözlem.",
+   "[h2 GUCLU haa7] AÇIK: Matematik doğru. Usul notu: 'geri at, yeniden çek' sırayla yapılırsa son kişiye yalnız kendi adı kalabilir, kura baştan yapılır; sonucu etkilemez. Tür olarak kombinatorik bulmaca; kullanıcının 'matematik problemi' kuralına takılabilir. | BİLİNİR: Üç kişilik yılbaşı kurasının gizli olmadığı internette bilinen bir gözlem.",
+   "[h3 AT haa6] AÇIK: Bir kişinin tam çekmeden önce (Can, Ece'yi çekerse Deniz'e kalan kendi adı) 'yeniden çek' kuralı kilitlenir; kural uygulamada tanımsız. Sıra bağımlı. | ELE: 'Kendi adını çeken, kâğıdı geri atıp yeniden çekiyor' kuralı çözümün ta kendisi. | BİLİNİR: Secret Santa / derangement problemi olarak internette ve bilmece kitaplarında yaygın; üç kişide tek halka olduğu bilinen bir numara."
+  ]
+ },
+ {
+  "kod": "Y015",
+  "id": "K03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa5] AÇIK: Can'ın sorusu topun onda olmadığını kesin kanıtlamaz; küçük bir çocuk elinde top varken de 'seninki de top mu' gibi sorabilir. İnsan durumu değil, çıkarım bulmacası.",
+   "[h2 GUCLU haa7] AÇIK: Mantık sağlam. Tek gerilim: 'Ece haklı' şansla da tutmuş olabilir, ama 'gülüyor' ve kesin söylemesi bildiğini ima ediyor. Tür olarak mantık bulmacası; kullanıcının 'matematik problemi' kuralına yakın.",
+   "[h3 GUCLU haa7] AÇIK: Can blöf için sorabilir (top çekmişken Ece'yi şaşırtmak); küçük kardeş için makul değil. | ELE: 'Can topu çok istiyor' hafif; zeki yetişkin yine de çözmek için bir iki dakika harcar. | BİLİNİR: Bilgi sızdıran soru mantığı (Cheryl'in doğum günü, şapka bulmacaları) türünden; bu kurulumu tanımıyorum."
+  ]
+ },
+ {
+  "kod": "Y016",
+  "id": "K02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Hikmet'in her seferinde farklı kişiden başlaması bütün yaz diğer çocukların dikkatini çekebilir. | BİLİNİR: Sayışmanın sayan tarafından yönlendirilebildiği, büyüyünce fark edilen bilinen bir çocukluk gerçeği.",
+   "[h2 DUZELT haa6] AÇIK: Bütün yaz her seferinde farklı kişiden başlaması diğer çocukların dikkatini çekerdi; yine de makul. Mekanizma çocukluktan bilinen bir hile. | ELE: 'Saymayı hep Hikmet yapıyor' cevabın yarısını veriyor. | BİLİNİR: Sayışmada sayanın sonucu ayarlaması çocuk oyunlarından bilinir (Josephus problemine de akraba). | DÜZ: Başlangıcı sabitle ('hep en küçükten başlanıyor') ve hileyi Hikmet'in halkada nerede duracağını seçmesine kaydır; bilinen hile yeni bir kılığa girer.",
+   "[h3 AT haa4] AÇIK: Çocuklar halka sayısı değişince hesabı yenilemeyi nasıl yapıyor; gerçekçi ama kimsenin fark etmemesi zorlama. | ELE: 'Tekerlemeyi hep aynı hızla söylüyor, kimseyi atlamıyor, kendini de sayıyor' cevabı doğrudan veriyor. | BİLİNİR: Sayışmanın sonucunu hesaplayıp sayışmayı yönetme hilesi çocuk oyunlarında ve internette çok bilinir."
+  ]
+ },
+ {
+  "kod": "Y017",
+  "id": "K04",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 0,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa5] BİLİNİR: Klasik bilgi-mantığı bulmacası kalıbı.",
+   "[h2 GUCLU haa7] AÇIK: Mantık doğru ve gerçek dünyada da geçerli (2–1'de azınlık oyun gizliliğini kaybeder). Tür olarak mantık bulmacası; kullanıcının 'matematik problemi' kuralına yakın.",
+   "[h3 GUCLU haa7] AÇIK: Selin'in 'belli' sözü çıkarımsal; kendi pide yazan Selin de 'belli' diyebilir mi? Hayır, bilmeyeceği için tutarlı. | BİLİNİR: Başkalarının bilgisinden çıkarım yapan mantık bulmacası türü (şapka/ihtiyar) tanıdık; bu kurulum yeni."
+  ]
+ },
+ {
+  "kod": "Y018",
+  "id": "K05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa6] BİLİNİR: Gizli oyun neden zorunlu olduğu, yurttaşlık bilgisinin bilinen gerekçesi.",
+   "[h2 AT haa6] AÇIK: Olgu doğru: YSK genelgesi kabine telefonla girmeyi yasaklıyor, pusula fotoğrafı yaptırım konusu. Ama bu bir bilmece değil, yurttaşlık bilgisi sorusu; gizli bir mekanizma yok, gerekçe açıklanıyor. (Bazı ülkelerde, ör. ABD'nin bazı eyaletlerinde, pusula fotoğrafı serbest; 'herkes için yasak' evrensel değil.) | BİLİNİR: Oy gizliliğinin satın alma/baskıyı önleme gerekçesi ders kitabı bilgisi.",
+   "[h3 AT haa6] AÇIK: Yok. | ELE: 'Isteyene gösteririm' ifadesi alıcıyı ele veriyor. | BİLİNİR: Seçim güvenliği temel bilgisi ve haber konusu (kabinde telefon yasağı); bilmece değil, açıklama sorusu."
+  ]
+ },
+ {
+  "kod": "Y019",
+  "id": "K06",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa6] ELE: Dokuz buçuk kuralının sorunun içinde iki kez geçmesi cevabı hemen kurduruyor. | BİLİNİR: Sınavlarda ilk yarım saat çıkış yasağının bilinen gerekçesi.",
+   "[h2 AT haa6] AÇIK: Cevap 'kime zararı' sorusuna yanlış özneyle cevap veriyor: geç kalanlar soruları öğrenirse zarar görmez, kazanır; zarar vaktinde gelenlere/sınavın adaletine. Kural mantığı doğru (çıkış, giriş kapanınca açılıyor); Türk üniversitelerinde çoğunlukla 15–30 dk çıkış yasağı var. Bilmece değil, gerekçe sorusu. | ELE: Soru kuralın iki saatini (giriş 9.30, çıkış 9.30) yan yana verip cevabı neredeyse söylüyor. | BİLİNİR: Sınavda ilk yarım saat çıkış yasağının gerekçesi öğrencilerin çoğunun bildiği bir şey.",
+   "[h3 DUZELT haa6] AÇIK: Geç gelen 9:25'te girerse ya da Necmi erken çıksa da soruyu aktarmak için kimseyle konuşmak zorunda değil; ama kural mantığı tutar. | ELE: 'Dokuz buçuğa kadar gelen geç kalan sınava alınır' cümlesi cevap kaynağını veriyor. | BİLİNİR: Üniversitelerde 'ilk 30 dakika salondan çıkılmaz' kuralı gerekçesi herkesçe bilinir. | DÜZ: Geç kalma kuralını soru metninden çıkar; yalnızca 'dokuz buçuktan önce çıkış yasak' bırak ve neden sorusunu bu haliyle sor."
+  ]
+ }
+]

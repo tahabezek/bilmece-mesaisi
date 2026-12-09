@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-06",
+  "method": "Bağımsız yürütülebilir tam tarama ve sınırsız model için analitik kanıt; bir insan çözme deneyi değildir.",
+  "checks": [
+    {
+      "id": "P-U09",
+      "model": "Üç aşk durumu için sekiz olasılık; üç önermeden tam ikisi doğru.",
+      "solutions": [
+        [
+          true,
+          true,
+          false
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "id": "P-P05",
+      "model": "Dört kişinin geliş/gelişmeme durumlarının tümü; dört koşullu söz ve boş olmayan sofra.",
+      "solutions": [
+        [
+          true,
+          false,
+          false,
+          false
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "id": "P-U13",
+      "model": "Sade=false, sütlü=true; üç koşullu kural.",
+      "solutions": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "notes": "Bu sonuç kuralların Necmi için zorunlu kıldığı seçimi gösterir. Diğerlerinin fiilen her gün değiştiğini göstermez."
+    },
+    {
+      "id": "P-U11",
+      "model": "Tüm 120 kapı sırası ve beş çıkış; bütün yazıların doğru olduğu açık koşuluyla.",
+      "solutions": [
+        {
+          "order": [
+            "mavi",
+            "siyah",
+            "beyaz",
+            "kirmizi",
+            "sari"
+          ],
+          "exit": "mavi"
+        }
+      ],
+      "notes": "Asıl metin bütün yazıların doğru olduğunu açık söylemiyor. Okuma sürümüne eklenmeden tam kabul sayılmaz."
+    },
+    {
+      "id": "P-U12",
+      "model": "Yedi doğru günü × yedi başlangıç günü; üç günün sözlerinin doğruluk değerleri.",
+      "solutions": [
+        {
+          "truth": 4,
+          "start": 2
+        }
+      ],
+      "notes": "Haftalık doğruluk düzeni anlatıcının kuralı olarak verilmeli."
+    },
+    {
+      "id": "P-P07",
+      "model": "İlk konuşmacının yemek bilgisiyle bilememesi, ardından çorbayı bilenin öğrenmesi.",
+      "solutions": [
+        [
+          "ezogelin",
+          "fasulye"
+        ]
+      ],
+      "notes": "İki kişinin menü listesini bildiği ve doğru çıkarım yaptığı açık olmalı."
+    },
+    {
+      "id": "P-U14",
+      "model": "24 kadın yaşı ×24 erkek yaşı ×24 eşleşme; altı ipucunun tümü.",
+      "solutions": [
+        {
+          "women": [
+            29,
+            26,
+            25,
+            31
+          ],
+          "men": [
+            29,
+            30,
+            27,
+            33
+          ],
+          "match": [
+            0,
+            3,
+            2,
+            1
+          ]
+        }
+      ],
+      "notes": "Hepsi birbirinden farklı ifadesi her grup kendi içinde şeklinde düzeltilmeli: iki ayrı kişi29yaşında."
+    },
+    {
+      "id": "P-D4-13",
+      "model": "Sınırsız doğal sayılarda analitik bilgi elemesi.",
+      "solutions": [
+        {
+          "A": 3,
+          "B": 4
+        }
+      ],
+      "proof": [
+        "A ilk turda bilmezse A≥1. A=0 olsaydı diğerinin daha büyük olduğunu bilirdi.",
+        "B, A≥1i bildiği halde bilmezse B≥2. B=0 veya1 için A daha büyüktür.",
+        "A, B≥2yi bildiği halde bilmezse A≥3. A=1 veya2 için B daha büyüktür.",
+        "B, A≥3ü bildiği halde bilmezse B≥4.",
+        "A şimdi büyüğü biliyorsa A=3 veya4. Her A≥5 için B=4 ve B=A+1 hâlâ mümkün ve zıt sıralama verir.",
+        "B artık iki sayıyı biliyorsa B=4: A=4 eşitlik yasağıyla elenir ve A=3 kalır. B≥5 için A=3 ile4 ikisi de mümkündür.",
+        "A da Bnin bilgiyi edinmesinden B=4ü öğrenir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+[
+  {
+    "id": "01",
+    "ad": "Ödüllü kuşlar",
+    "soru": "Bir okul etkinliğinde çocuklar, tek yüzü kullanılmış kâğıtların boş yüzü dışarıda kalacak şekilde kuşlar katlıyor. Farklı sınıflardan gelen kuşlar birlikte sergileniyor. Öğretmen dışarıdan görünen yüzlerini fotoğraflıyor, çocukları ödüllendiriyor. Sonra bir veli kuşlardan birinin kanadını açıp öğretmene gösteriyor. Öğretmen, çocuklardan izin aldıktan sonra yalnız bazı kuşları, kâğıtları okunamayacak biçimde parçalıyor. Öteki kuşlara, ödüllere ve çektiği fotoğraflara dokunmuyor. Beğendiği işlerin bir kısmını neden yok etmiş olabilir?",
+    "cevap": "Bazı kuşlarda kullanılan kâğıtların içe katlanan yüzlerinde öğrencilerin notları, veli telefonları veya benzeri özel bilgiler vardır. Veli kanadı açınca öğretmen sorunu fark eder. Yok edilen kuşları belirleyen şey katlama başarısı değil, kâğıtlarının taşıdığı bilgidir. Çocukların emeğini ödüllendirmiş olması bu bilgileri koruma ihtiyacını ortadan kaldırmaz. Dış yüzleri gösteren fotoğraflarda içteki yazılar görünmediği için fotoğraflar aynı bilgiyi açığa çıkarmaz; bu nedenle onları silmesi gerekmez.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Etkinliğin amacı kullanılmış kâğıtları yeniden değerlendirmektir. Kullanılmış yüzler katların içinde, boş yüzler dışarıda kalır. Farklı sınıfların işleri aynı sergide bulunduğundan kuşlar aynı görünse de bütün kâğıtların aynı kaynaktan geldiği söylenemez.",
+        "Öğretmen kuşları henüz açıp içlerini incelemeden, görünen katlama işlerini değerlendirir ve çocukları ödüllendirir. Çekilen fotoğraflarda yalnız dışarıdan görülebilen yüzler vardır; içte kalan yazılar fotoğraflarda seçilemez. Bu, kuşun içini gösteren başka görüntülerin bulunmadığını veya dünyadaki bütün kayıtların güvenli olduğunu iddia etmez.",
+        "Veli bir kanadı açıp iç yüzü öğretmene gösterir. İzleyiciye yazının içeriği henüz açıklanmaz. Öğretmen kâğıtları kontrol eder, yalnız bir bölümünün yeniden sergilenmesini sakıncalı bulur ve çocukların iznini alarak onları okunamayacak hâle getirir. Diğer kuşlar ve daha önce verilen ödüller kalır. Çocukların yeniden kuş yapmasına engel olan bir durum anlatılmaz."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Öğretmenin önce ödüllendirip sonra bazı işleri parçalaması, değerlendirmesinden vazgeçtiği anlamına gelir mi?",
+          "Yanıt": "Hayır. Ödül katlama işine, parçalama kararı kullanılan kâğıttaki bilgiye ilişkin olabilir. Bir nesne bir ölçüte göre başarılı, başka bir ölçüte göre sakıncalı olabilir."
+        },
+        {
+          "Soru": "Yalnız bazı kuşları seçebilmesi için neyi karşılaştırması gerekir?",
+          "Yanıt": "Kuşların iç yüzlerini ve taşıdıkları bilgiyi. Sınıf veya kâğıt kaynağı kontrolü yönlendirebilir; ancak yalnız aynı sınıftan gelmek, bütün kâğıtların hassas bilgi içerdiğini kanıtlamaz."
+        },
+        {
+          "Soru": "Kuşlar yok edilirken fotoğrafların kalması tutarlı mı?",
+          "Yanıt": "Verilen fotoğraflarda içteki yazılar görünmüyorsa tutarlıdır. Kuşun kendisi açılarak okunabilir; dış görünüşünün fotoğrafı aynı erişimi sağlamaz. Başka bir fotoğrafta yazı görünüyorsa onun ayrıca değerlendirilmesi gerekir."
+        }
+      ],
+      "Çözümün adımları": [
+        "Ödül ile sonradan verilen karar arasında yeni bir bilgi geldiği saptanır: veli kapalı duran bir yüzü açmıştır.",
+        "Yeni bilginin kuşun dış görünüşünde değil, katların arasında aranması gerekir. Veli yalnız sonucu beğenmediğini söylememiş; fiziksel olarak başka bir yüzü göstermiştir.",
+        "Kuşların bir kısmının seçilmesi, bütün katlamalarda ortak olan biçimden çok kâğıtların değişen bir özelliğine işaret eder.",
+        "Tek yüzü kullanılmış kâğıtların iç yüzleri bilgi taşıyabilir. Öğrenci notları veya veli telefonları, katlama için uygun görünse bile sergide elden ele dolaşması istenmeyecek örneklerdir.",
+        "Okunamayacak biçimde parçalama, nesneyi cezalandırmak yerine içindeki bilgiye erişimi önleme amacıyla uyumludur. Çocuklardan izin alınması da emeğe ilişkin ayrı bir karar bulunduğunu gösterir.",
+        "Fotoğraflarda bu yazılar görünmediği için aynı amaçla fotoğrafları yok etmek gerekmez. Bu açıklama bütün gözlemleri bağlar; hassas bilginin kesin olarak hangi tür olduğunu tekleştirmez."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "İç yüzlerde not listesi yerine bir öğrencinin özel mektubu, aileye ait bir belge veya kişisel bir sağlık bilgisi bulunabilir.",
+          "Uyan ipuçları": "İç yüzün açılmasıyla sorunun anlaşılması, yalnız bazı kuşların seçilmesi ve dış yüz fotoğraflarının kalması bu açıklamayla da uyumludur.",
+          "Ayrıştırma yolu": "Kâğıdın kaynağını sorumlu kişiyle kontrol etmek yeterlidir; bilmecenin çözümü için özel içeriği izleyiciye okutmak gerekmez.",
+          "Çıkarımın sınırı": "İzlerden yalnız bilgi türünü kesin olarak çıkaramayız. Referans çözüme aynı nedenle uyan gerçek bir alternatif olarak kabul edilmelidir."
+        },
+        {
+          "Açıklama": "Kâğıtların bir kısmı henüz uygulanmamış bir sınavın soru veya cevap taslağı olabilir; öğretmen içeriğin yayılmasını önlemek istiyordur.",
+          "Uyan ipuçları": "Kaynağa göre seçme, açılınca fark etme ve okunamayacak biçimde parçalama açıklanır. Çocukların el işi başarısı değişmez.",
+          "Ayrıştırma yolu": "Kâğıdın hangi çalışma veya basımdan arttığı kontrol edilir. Öğrenci bilgileriyle gelecekte kullanılacak sınav içeriği böyle ayrılabilir.",
+          "Çıkarımın sınırı": "Bu açıklama kişisel veriyle aynı şey değildir; ortak çekirdek, kullanılan yüzün başkalarınca okunmasının istenmemesidir."
+        },
+        {
+          "Açıklama": "İç yüzlerde çocuklar arasında tartışma çıkarabilecek hakaret veya incitici bir yazı bulunabilir.",
+          "Uyan ipuçları": "Yalnız yazıyı taşıyan kâğıtların kaldırılması ve eserlerin ödüllerinin korunması tutarlıdır.",
+          "Ayrıştırma yolu": "İlgili yetişkin kâğıtların içeriğini özel olarak değerlendirir; sınıfta herkese okutarak kontrol etmek aynı zararı yeniden üretir.",
+          "Çıkarımın sınırı": "Bir yazının katın içinde bulunması onu çocuğun yazdığını göstermez. Kullanılmış kâğıdın önceki sahibine ilişkin de ek bilgi gerekir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Öğretmen kuşları parçaladıysa ödül verirken yanılmıştır.",
+          "Düzeltme": "Biçimsel başarı ile kâğıdın taşıdığı bilginin korunması farklı kararlardır."
+        },
+        {
+          "Yanlış çıkarım": "Yalnız bazı kuşlar yok edildiğine göre o çocuklar yanlış bir şey yapmıştır.",
+          "Düzeltme": "Sorun, çocukların fark etmeden aldığı kullanılmış kâğıtlardan kaynaklanabilir."
+        },
+        {
+          "Yanlış çıkarım": "Fotoğraflar kaldıysa hiçbir mahremiyet sorunu yoktur.",
+          "Düzeltme": "Fotoğrafın göstermediği iç yüz kuş açılarak okunabilir."
+        },
+        {
+          "Yanlış çıkarım": "Fotoğraflar kaldığına göre mutlaka yalnız telefon numarası vardı.",
+          "Düzeltme": "Veriler bilgiye erişim sorununu destekler; içeriğin türünü tekleştirmez."
+        },
+        {
+          "Yanlış çıkarım": "Katlanmış olmak bilgiyi zaten güvenli biçimde saklar.",
+          "Düzeltme": "Veli kanadı açabildiğine göre katlama okunmayı zorlaştırmış, erişimi ortadan kaldırmamıştır."
+        }
+      ],
+      "İpucu sırası": [
+        "Öğretmenin kararını değiştiren şey, kuşun dış görünüşünde değildi.",
+        "Veli yeni bir kuş getirmedi; daha önce kapalı duran bir yüzü gösterdi.",
+        "Bütün kuşların biçimini değil, kullanılan kâğıtların geçmişini düşünün.",
+        "Ödüllendirilen şey ile yok edilmek istenen şey aynı özellik olmayabilir.",
+        "Bir kuş açıldığında okunabilen bir içerik, yalnız dış yüzünün fotoğrafında bulunmayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Bir masada farklı katlamalara sahip beyaz dış yüzlü kuşlar; çocukların elleri ve ödül kartları.",
+          "Amaç": "Eserlerin beğenildiğini ve çeşitli kaynaklardan geldiğini kurmak.",
+          "Çözümü erken açıklamamak için": "Kâğıtların iç yüzlerindeki yazılar görünmez; öğrenci adı, not ve telefon kullanılmaz."
+        },
+        {
+          "Aşama": "İlk dönüm",
+          "Görüntü": "Veli bir kanadı hafifçe açar; kamera öğretmenin yüzüne geçer.",
+          "Amaç": "Yeni bilginin kapalı bir yüzle ilişkisini göstermek.",
+          "Çözümü erken açıklamamak için": "İçte yazı bulunduğunu açıkça okutacak yakın plan yapılmaz."
+        },
+        {
+          "Aşama": "Çelişki",
+          "Görüntü": "Çocuklardan izin istendiğini belirten kısa konuşma; bazı kuşlar ayrılırken diğerleri ve ödüller masada kalır.",
+          "Amaç": "Seçimin bütün eserlere uygulanmadığını görünür kılmak.",
+          "Çözümü erken açıklamamak için": "Seçilen kuşlar başarısız veya farklı renkte gösterilerek sahte bir kalite ölçütü oluşturulmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Dış yüzleri gösteren aynı fotoğrafın yanında eksilmiş sergi.",
+          "Amaç": "Fiziksel nesne ile dış görünüş kaydını karşılaştırmak.",
+          "Çözümü erken açıklamamak için": "Sorudan önce çözüm çağrıştıran karartılmış belge veya gizli bilgi simgesi kullanılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Gerçek kişiye ait olmayan, açıkça temsili bir kâğıdın katlanmadan önceki ve sonraki hâli.",
+          "Amaç": "İçeriğin nasıl gizlendiğini ve açılınca erişilebilir olduğunu açıklamak.",
+          "Çözümü erken açıklamamak için": "Örnek bilgiler kurmacadır; çözüm öncesi plana eklenmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta. Tek yüzü kullanılmış kâğıt ayrıntısı erken fark edilirse ana cevap hızla bulunur. Esas ikinci katman, eser ile taşıdığı bilgiyi ve nesne ile fotoğrafını ayırmaktır.",
+        "Güçlü yanı": "Ödül verme ile parçalama görünüşte çatışır; açıklama iki kararın farklı gerekçelerini doğal biçimde birleştirir.",
+        "Kurgu riski": "Öğretmeni sebepsiz yere emeği yok eden biri gibi göstermek hikâyeyi haksızlaştırır. İzin alınması ve yalnız ilgili kâğıtların seçilmesi korunmalıdır.",
+        "Açık kalan olasılıklar": "Bu öncüller hangi özel bilginin bulunduğunu kesinleştirmez. Not listesi, telefon listesi, mektup ve benzeri tutarlı cevaplar kabul edilebilir.",
+        "Yayında korunacak çıkarım sınırı": "Fotoğrafların yalnız görünür dış yüzleri gösterdiği belirtilmeli; bütün dijital kopyaların güvenli olduğu iddia edilmemelidir."
+      }
+    }
+  },
+  {
+    "id": "02",
+    "ad": "Kahve halkası",
+    "soru": "Bir sahaf, satış defterindeki bir tutarın sonradan değiştirildiğini düşünüyor. Çalışan, deftere yapıştırılmış küçük notu gösteriyor: Kahve halkasının bir yarısı notta, öbürü defterde ve iki parça tam birleşiyor. Kahveyi, dükkândan ayrılmadan önce sahafın kendisi dökmüş. Çalışan, 'Bu not siz gitmeden önce buradaydı,' diyerek kendini savunuyor. Tutarın yazılı olduğu bölüme ise kahve hiç değmemiş. Halka çalışanın söylediğinin hangi kısmını destekler? Not kâğıdının o sırada orada olması, üzerindeki tutarın da o sırada yazılmış olduğunu gösterir mi?",
+    "cevap": "Halka, doğal açıklamasıyla not kâğıdının kahve dökülürken aynı konumda bulunduğunu destekler. Fakat not o anda boş olabilir; tutar daha sonra yazılmış olabilir. Leke yazıya değmediği için bu izden yazıyla kahvenin sırası da çıkarılamaz. Böylece çalışan kâğıdın konumuna ilişkin güçlü bir açıklama sunmuş, tutarın yazılma zamanını veya doğruluğunu kanıtlamamıştır. Sonradan yazmak da tek başına hile değildir: çalışan gerçek tutarı makbuzdan tamamlamış olabilir.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Bir satışın yanında küçük bir yapışkan not vardır. Dükkân sahibi nottaki tutarı kendi hatırladığı tutarla bağdaştıramaz ve çalışanın, kendisi ayrıldıktan sonra bir değişiklik yaptığından kuşkulanır. Bu kuşku olayın başında doğrulanmış bir suç değildir.",
+        "Kahve halkası notun kenarından defter sayfasına geçer. Lekenin iki bölümü aynı eğriyi tamamlar. Sahaf kahveyi kendi döktüğünü, bunun dükkândan ayrılmadan önce olduğunu hatırlamaktadır. Bu hatırlama, hikâyede bilinen olayın zamanını verir; yazının zamanını kendiliğinden vermez.",
+        "Çalışan bu fiziksel uyumu göstererek not kâğıdının daha önce de orada bulunduğunu savunur. Tutar, lekenin kaplamadığı bir bölgede yazılıdır. Yazının kahvenin altında veya üstünde olduğuna dair ek bir iz sunulmaz. Makbuzun içeriği de soru aşamasında açıklanmaz."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Kahve halkası bir tarihleme yapıyorsa, tam olarak neyi tarihlendiriyor?",
+          "Yanıt": "En doğal açıklamada iki kâğıdın kahve dökülürken birbirine göre konumunu. Notun üzerindeki bütün içeriklerin aynı anda mevcut olduğunu göstermez."
+        },
+        {
+          "Soru": "Tutarın daha sonra yazıldığını öğrenseydik, sahafın hile suçlaması doğrulanmış olur muydu?",
+          "Yanıt": "Hayır. Zaman ile doğruluk ayrı meselelerdir. Unutulmuş gerçek bir tutar sonradan eklenebilir; yanlış bir tutar ise kahveden önce de yazılmış olabilir."
+        },
+        {
+          "Soru": "Tutarı çözmek için hangi başka kayıt daha yararlı olur?",
+          "Yanıt": "Satışın müşteri nüshası, fişi veya bağımsız ödeme kaydı. Bunlar tutarın doğruluğunu sınar. Yazının hangi dakikada yazıldığını mutlaka göstermeleri gerekmez."
+        }
+      ],
+      "Çözümün adımları": [
+        "İlk iddia parçalara ayrılır: not kâğıdının bulunma zamanı, yazının yazılma zamanı ve tutarın doğruluğu aynı iddia değildir.",
+        "Birleşen halka, notun sonradan hiçbir bağlantısı olmayan rastgele bir yere konduğu açıklamasına karşı güçlü bir izdir.",
+        "Bu iz için yeterli olan basit bir geçmiş kurulabilir: not boşken defterdeydi; kahve döküldü; çalışan daha sonra tutarı yazdı.",
+        "Bu geçmişte halka kusursuz birleşir ama yazı sahaf ayrıldıktan sonra eklenmiştir. Dolayısıyla halkadan yazının eskiliği zorunlu olarak çıkmaz.",
+        "Yazı lekeye değmediğinden, yalnız bu sahnede mürekkep ile kahvenin hangisinin önce geldiğini söyleyen bir kesişim de yoktur.",
+        "Referans geçmişte tutar gerçek makbuzdan tamamlanmış olabilir. Aynı fiziksel iz hem dürüst bir tamamlamayla hem yanlış bir eklemeyle uyumludur.",
+        "Sonuç, çalışanı suçlu veya masum ilan etmek değil, eldeki izin hangi iddiaya ilişkin olduğunu sınırlamaktır."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Notta tutar baştan beri yazılıdır; sahaf tutarı veya notu yanlış hatırlamaktadır.",
+          "Uyan ipuçları": "Notun kahve dökülürken yerinde olması ve halkanın birleşmesi doğrudan açıklanır.",
+          "Ayrıştırma yolu": "Satış kaydı tutarı doğrulayabilir; eski bir fotoğraf veya o sırada notu okumuş bağımsız biri yazının önceden varlığına ek destek verebilir.",
+          "Çıkarımın sınırı": "Yalnız kahve halkası, sahafın belleğinin yanlış olduğunu kanıtlamaz."
+        },
+        {
+          "Açıklama": "Not kahve dökülürken yerindedir; sonra çıkarılmış, üzerine yazılmış veya başka işlem yapılmış ve aynı yere yeniden yapıştırılmıştır.",
+          "Uyan ipuçları": "Önceki konuma dikkatle geri konulduğunda halka yine birleşebilir.",
+          "Ayrıştırma yolu": "Yapışkanın veya kenarların durumu yeniden kaldırılmayı düşündürebilir; eski konumu gösteren kayıt daha değerlidir. Bu incelemeler yazının içeriğini tek başına doğrulamaz.",
+          "Çıkarımın sınırı": "Birleşme, notun hiç hareket etmediğinin kesin ispatı değildir. Ancak yeniden yapıştırma ek bir olay gerektiren açıklamadır."
+        },
+        {
+          "Açıklama": "Çalışan gerçekten yanlış bir tutarı daha sonra yazmıştır; eski not kâğıdı ile kahve halkasını eksik bir savunma olarak kullanmaktadır.",
+          "Uyan ipuçları": "Bu senaryo da fiziksel izle bütünüyle uyumludur; hileyi dışlayamamak ile hileyi kanıtlamak farklıdır.",
+          "Ayrıştırma yolu": "Tutar bağımsız satış ve ödeme kayıtlarıyla karşılaştırılır. Kayıt uyuşmazlığı bulunsa bile kasıt için ayrıca açıklama ve bağlam gerekir.",
+          "Çıkarımın sınırı": "Sahafın kuşkusu bu olasılığı gündeme getirir, halka ise onu ne doğrular ne dışlar."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Kâğıt eskiyse üzerindeki yazı da eskidir.",
+          "Düzeltme": "Bir yüzeyin ve ona sonradan eklenen bilginin geçmişleri ayrı olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Halka tam birleştiğine göre not hiç kaldırılmamıştır.",
+          "Düzeltme": "Aynı yere geri konma olasılığı vardır; iz sürekli yerinde kalmaya ilişkin kesin bir kayıt değildir."
+        },
+        {
+          "Yanlış çıkarım": "Tutar sonradan yazıldıysa dolandırıcılık vardır.",
+          "Düzeltme": "Geç ekleme dürüst bir tamamlama da olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Halka suçlamayı kanıtlamadığına göre çalışan kesin masumdur.",
+          "Düzeltme": "Bir delilin yetersizliği karşıt iddianın doğruluğunu kanıtlamaz."
+        },
+        {
+          "Yanlış çıkarım": "Kahvenin kimin döktüğünü bilmek tartışmayı çözer.",
+          "Düzeltme": "Bu yalnız kahve olayının zamanına bağ verir; yazının ve satışın doğruluğu için başka bağlar gerekir."
+        }
+      ],
+      "İpucu sırası": [
+        "Çalışanın tek bir cümlesiyle sahafın kuşkusu aynı iddiayı tartışmıyor olabilir.",
+        "Bir kâğıt, üzeri boşken de masada durabilir.",
+        "Kahvenin yazıyla kesişmediği bilgisi neden verilmiş?",
+        "Kâğıdın oraya konması, yazının yazılması ve tutarın doğru olması için üç ayrı soru sorun.",
+        "Eski bir not kâğıdına sonradan doğru bir bilgi eklemek, bütün fiziksel izleri açıklayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Sahafın satış defteri, not ve tartışan iki kişinin elleri.",
+          "Amaç": "İki tarafın kuşkusunu göstermek; suçluyu baştan işaretlememek.",
+          "Çözümü erken açıklamamak için": "Çalışana sinsi bakış, para saklama veya suç ima eden ek hareket verilmez."
+        },
+        {
+          "Aşama": "İz",
+          "Görüntü": "Halkanın not kenarında kesintisiz devam ettiği yakın plan.",
+          "Amaç": "Fiziksel uyumu açık ve anlaşılır kılmak.",
+          "Çözümü erken açıklamamak için": "Tutarın bölgesinde kahve bulunmaz; görsel yanlışlıkla mürekkep-leke sırası üretmez."
+        },
+        {
+          "Aşama": "İkinci katman",
+          "Görüntü": "Bir yanda kâğıt kenarı, öbür yanda lekenin uzağındaki yazı.",
+          "Amaç": "İz ile tartışılan içeriğin farklı bölgelerde olduğunu göstermek.",
+          "Çözümü erken açıklamamak için": "Sorudan önce notun boş hâline ait geriye dönüş verilmez."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Defter açık kalır; 'Kâğıt ne zamandır orada?' ve 'Yazı ne zaman yazıldı?' ayrı ayrı belirir.",
+          "Amaç": "Birleşmiş iddiaları ayırmak.",
+          "Çözümü erken açıklamamak için": "Doğru geçmiş henüz canlandırılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Boş not, kahve olayı, daha sonra yazılan tutar; ardından farklı olası geçmişler.",
+          "Amaç": "Aynı son görüntüye ulaşan birden çok yol olduğunu açıklamak.",
+          "Çözümü erken açıklamamak için": "Referans geçmiş, gerçekten kanıtlanmış tek geçmiş gibi etiketlenmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta; ikinci ve üçüncü sorular birlikte sorulduğunda orta-üst düzey bir çıkarım tartışması olur. Zorluk özel bilgiden değil, üç ayrı iddiayı ayırmaktan gelir.",
+        "Güçlü yanı": "Basit bir nesne üzerinden güçlü görünen kanıtın kapsamını sınırlar; hem acele suçlamayı hem acele aklamayı engeller.",
+        "Kurgu riski": "Yazı lekenin içine çizilirse izleyici mürekkep ve kahve sırasını aramaya başlar. Bu, onaylanan bilmeceden farklı ve teknik bir inceleme sorusu yaratır.",
+        "Açık kalan olasılıklar": "Referans çözüm mümkün bir geçmiştir. Eldeki bilgiler gerçek geçmişi tekleştirmez; burada doğru cevap delilin sınırını belirtmektir.",
+        "Yayında korunacak çıkarım sınırı": "Halka 'güçlü destek' olarak sunulmalı, kâğıdın kesintisiz orada kaldığının veya yazının yaşının kesin ispatı diye sunulmamalıdır."
+      }
+    }
+  },
+  {
+    "id": "03",
+    "ad": "Çizmeden büyüyen ağaç",
+    "soru": "Bir ressam, önceden çizilmiş büyük bir ağaç resminin yanına telefonunu sabitliyor. Gün boyunca resme tek çizgi eklemiyor; yalnız küçük parçalar siliyor. Her silmeden sonra elini çekip biraz bekliyor. Akşam tahta boşalıyor. Buna rağmen teslim ettiği filmde boş tahtada önce küçük bir gövde beliriyor, sonra dallar uzuyor ve ağaç tamamlanıyor. Görüntüde ressamın eli de kalem de yok. Çizmeden böyle bir film nasıl hazırlamış olabilir? Dal uçlarından başlayarak silmesi, filmin anlattığı şeyi nasıl değiştirir?",
+    "cevap": "Ressam önce tamamlanmış ağacın bir fotoğrafını çekmiş, ardından her küçük silmeden sonra eli kadrajdan çıkınca yeni bir kare almış ve bütün kareleri ters sırada göstermiş olabilir. En son çekilen boş tahta ilk görünür; silinen parçalar ters sırayla geri geldiği için ağaç oluşur. Önce dal uçlarını, sonra daha kalın dalları, en son gövdeyi silmişse filmde önce gövde, ardından dallar belirir. Böylece rastgele beliren şekiller yerine büyümeyi çağrıştıran bir sıra oluşur. Bu, gerçek bir ağacın biyolojik büyümesinin kaydı değil, onun görsel anlatımıdır.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "Günün başında tahtada tamamlanmış bir ağaç resmi vardır. Film için ilk kez o gün çizilmiş olması gerekmez. Ressam telefonu aynı yere bakacak biçimde sabitler; izleyici onun resim eklemediğini, yalnız var olan çizgileri kaldırdığını görür.",
+        "Silme tek hamlede bitmez. Ressam küçük bir bölüm siler, elini ve silgiyi görüntü alanından çeker, kısa süre bekler, sonra başka bir bölümü siler. Gün sonunda tahta boştur. Bu beklemeler, elin görünmediği durumları kaydetmek için elverişlidir; telefonun mutlaka fotoğraf modunda olduğunu kanıtlamaz.",
+        "Teslim edilen kısa filmde boş tahta giderek tamamlanmış ağaca dönüşür. Elde kalem, kendi kendine yürüyen bir araç veya görünür bir ressam yoktur. Filmdeki olay sırasının atölyedeki olay sırasıyla aynı olduğu söylenmemiştir. Sorunun dayandığı açık alan budur."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Kamera günün sonunda boş tahta görmüşken film neden boş tahtayla başlayabilir?",
+          "Yanıt": "Son kaydedilen görüntü ilk sıraya konmuş olabilir. Kayıt zamanı ile gösterim sırası aynı olmak zorunda değildir."
+        },
+        {
+          "Soru": "Dal uçlarından gövdeye doğru silmek neden anlamlıdır?",
+          "Yanıt": "Ters sırada gövde önce, dallar sonra, uçlar en son geri gelir. Rastgele silme ise tersinde ağacın farklı yerlerinde bağımsız parçaların belirmesine yol açar. İkisi de görüntü üretir; yalnız biri daha kolay büyüme olarak okunur."
+        },
+        {
+          "Soru": "Elin görünmemesi, çizgilerin kendiliğinden oluştuğunu veya hiç insan müdahalesi olmadığını gösterir mi?",
+          "Yanıt": "Hayır. Müdahale görüntüler arasında gerçekleşmiş olabilir. Gösterilen karelerin dışında kalan işlem, sonuçta görünmeyebilir."
+        }
+      ],
+      "Çözümün adımları": [
+        "Günün başı ile sonu arasında ağacın silindiği görülür; teslim edilen filmdeyse ters yönde değişim vardır.",
+        "Filmin zamanı yeniden düzenlenebilen bir kayıt olduğu hatırlanır. Olayın ters gösterilmesi, sonucun başa alınmasını mümkün kılar.",
+        "Silme başlamadan önce tamamlanmış ağacın da bir karesi alınır. Bu başlangıç karesi olmazsa ters film tam ağaca ulaşmadan biter.",
+        "Her silmeden sonra ressamın elini çekmesi, değişmiş ama elin bulunmadığı bir tahta görüntüsü sağlar.",
+        "Bu görüntüler son durumdan ilk duruma doğru sıralanır: boş tahta, kalan küçük gövde, daha fazla gövde ve dal, tamamlanmış ağaç.",
+        "Çekimler arasındaki silme işlemleri gösterilmez. Bu yüzden filmde çizgileri yapan veya kaldıran bir el bulunması gerekmez.",
+        "Silme sırası büyüme izlenimini tasarlar. Önce kaldırılan uçlar, ters gösterimde en son görünür; en son silinen gövde ilk görünür.",
+        "Filmdeki ağaç oluşumu bir temsil olarak tutarlıdır. Ne gerçek bir ağacın büyüdüğü ne de çekim sırasında tahtaya çizgi eklendiği sonucu çıkar."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Telefon tek tek fotoğraf çekmek yerine kesintisiz video kaydetmiştir. Ressamın elini çektiği anlar seçilmiş ve ters sırayla birleştirilmiştir.",
+          "Uyan ipuçları": "Beklemeler temiz görüntüler sağlar; elin filmde bulunmaması ve ağacın oluşması yine açıklanır.",
+          "Ayrıştırma yolu": "Ham kayıtta el ve silme hareketleri görünüyorsa video seçme yöntemi desteklenir. Bir dizi ayrı fotoğraf varsa kare kare çekim yöntemi desteklenir.",
+          "Çıkarımın sınırı": "Son film tek başına bu iki kayıt yöntemini kesin ayırmaz. İkisi aynı zaman sıralaması ilkesinin farklı uygulamalarıdır."
+        },
+        {
+          "Açıklama": "Ressam tamamlanmış ağacın bir görüntüsünü almış, filmde bu görüntünün kapalı bölümlerini aşamalı olarak açmıştır. Atölyedeki silme işlemi filmin doğrudan kaynağı olmayabilir.",
+          "Uyan ipuçları": "Filmde el olmadan aynı ağacın bölümleri belirebilir; gözlenen silme etkinliği bu yöntemi mantıken dışlamaz.",
+          "Ayrıştırma yolu": "Kaynak karelerin gerçek tahta yüzeyleriyle eşleşmesi ve çalışma dosyasındaki katmanlar incelenebilir. Sonuç filmi, atölyedeki işlemin kaynağını tek başına belgelemeyebilir.",
+          "Çıkarımın sınırı": "Bu alternatif ek bir görüntü işleme aşaması gerektirir; referans çözüm mevcut davranışları daha az ek varsayımla açıklar."
+        },
+        {
+          "Açıklama": "Teslim edilen film, önceden hazırlanmış başka bir çizim kaydından oluşmuştur; ressam o gün aynı resmi yalnız silmiştir.",
+          "Uyan ipuçları": "Sahnede filmin mutlaka o günkü telefon kaydından üretildiği doğrulanmamıştır.",
+          "Ayrıştırma yolu": "Tahtadaki küçük izler, çizimin ayrıntıları, kaynak dosyalar ve çekim kayıtları karşılaştırılır. Güncel süreçle filmin bağını kuran kayıt aranır.",
+          "Çıkarımın sınırı": "Yalnız 'mümkün' olması bu alternatifin gerçekleştiğini göstermez. Ek kaynak varsaydığı için ilk açıklama kadar ekonomik değildir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Filmin başında olan, çekimde de önce olmuştur.",
+          "Düzeltme": "Gösterim sırası kayıt sırasından farklı olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Çizgi eklemediyse çizgi oluşan bir film yapamaz.",
+          "Düzeltme": "Kaldırma işlemi ters sırayla gösterilerek ekleme görünümü üretilebilir."
+        },
+        {
+          "Yanlış çıkarım": "El görünmüyorsa müdahale yoktur.",
+          "Düzeltme": "Müdahale gösterilmeyen zaman aralıklarında yapılabilir."
+        },
+        {
+          "Yanlış çıkarım": "Her rastgele silme, tersinde doğal büyüme gibi görünür.",
+          "Düzeltme": "Parçaların görünme sırası anlatıyı belirler; rastgele belirme ile gövdeden dallanma farklı izlenimler verir."
+        },
+        {
+          "Yanlış çıkarım": "Ağaç dallanıyorsa gerçek büyüme kanıtlanmıştır.",
+          "Düzeltme": "Şeklin oluşması büyüme fikrini temsil eder; biyolojik sürecin kaydı değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "Telefonun kaydettiği sıra ile filmin gösterdiği sıra aynı olmak zorunda mı?",
+        "Ressamın her işlemden sonra elini çekmesi hangi görüntüyü elde etmeyi sağlar?",
+        "Boş tahta günün sonunda vardı; neden filmin başında bulunamasın?",
+        "Silinmiş parçaları ters sırada geri getirirseniz ne görürsünüz?",
+        "Önce dal uçları silinirse, ters gösterimde ağacın hangi kısmı önce ortaya çıkar?"
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Tamamlanmış ağaç ve karşısında sabit telefon.",
+          "Amaç": "Günün başlangıç durumunu açıkça kurmak.",
+          "Çözümü erken açıklamamak için": "Telefonda ters oynatma simgesi veya düzenleme çizelgesi gösterilmez."
+        },
+        {
+          "Aşama": "İşlem",
+          "Görüntü": "Ressam küçük bir alan siler, eli kadrajdan çıkar; birkaç farklı ara durum görülür.",
+          "Amaç": "Eklemek yerine kaldırdığını ve durakladığını göstermek.",
+          "Çözümü erken açıklamamak için": "Ekran üstünde kare numaraları geriye saydırılmaz."
+        },
+        {
+          "Aşama": "Çelişki",
+          "Görüntü": "Boş tahta ile teslim edilen filmin ağaç oluşan bölümünden kısa bir kesit.",
+          "Amaç": "Gerçek süreç ile sonuç görüntü arasındaki farkı kurmak.",
+          "Çözümü erken açıklamamak için": "Soru öncesi silme görüntüsü göz önünde ters oynatılmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Boş tahta, telefon ve silgi aynı sabit planda.",
+          "Amaç": "İzleyicinin çekim, seçim ve sıra ihtimallerini düşünmesine alan vermek.",
+          "Çözümü erken açıklamamak için": "Ağaç büyümesini olağanüstü güç gibi sunan efekt eklenmez."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Üç veya dört örnek kare önce silme, sonra ters sırada oluşma yönünde yan yana gösterilir.",
+          "Amaç": "Sıra mantığını anlaşılır kılmak; ardından dal uçları ile gövde sırasını açıklamak.",
+          "Çözümü erken açıklamamak için": "Çözüm öncesindeki görsel plana dâhil edilmez."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "İlk cevap kolay-orta; video düzenlemeye aşina izleyici ters sıralamayı erken bulur. Silme sırasının anlatıyı nasıl kurduğu ikinci soruyu daha değerli yapar.",
+        "Güçlü yanı": "Yaratmak için silmek görsel ve anlaşılır bir tersliktir. Fiziksel süreç ile onun kaydı açıkça ayrılır.",
+        "Kurgu riski": "Ters oynatma bilinen bir yöntemdir. Bilmecenin değeri tekniği dünyada ilk kez kullanmasında değil, iki zaman sırası ile düzenli görünme sırasını ilişkilendirmesindedir.",
+        "Açık kalan olasılıklar": "Son film, tek tek fotoğraf ile seçilmiş video karelerini tekleştirmez. Bunlardan biri zorunlu cevap diye dayatılmamalıdır.",
+        "Yayında korunacak çıkarım sınırı": "Filmdeki sıralı belirme, gerçek ağaç büyümesinin birebir modeli diye anlatılmamalı; bu bir görsel anlatım olarak kalmalıdır."
+      }
+    }
+  },
+  {
+    "id": "04",
+    "ad": "Doğru numara, yanlış kapı",
+    "soru": "Derya'nın paketlerinde adresi doğru yazdığı hâlde farklı kuryeler, bazı sabahlar paketleri aynı komşunun kapısına bırakıyor. Derya her defasında komşudan alıyor. Bir süre sonra, yanlış teslimat yapılan sabahlarla başka bir olayın sık sık çakıştığını fark ediyor: Üzerine kendi ev numarasını yazdığı tekerlekli çöp kovası, o sabahlar komşunun kapısına yakın duruyor. Kova kendi evinden nasıl uzaklaşmış olabilir ve doğru bir numara neden yanlış kapıya götürmüş olabilir? Bu örüntü, komşunun paketleri bilerek kendisine yönlendirdiğini gösterir mi?",
+    "cevap": "Çöp toplama sırasında yerinden alınan kova, işlemden sonra komşunun kapısına yakın bırakılmış olabilir. Derya'nın kovanın kime ait olduğunu belirtmek için dışına yazdığı ev numarası, bazı kuryelerce yakındaki kapının numarası sanılmıştır. Doğru numara yanlış nesne üzerinde, yanlış yerde görüldüğü için yanlış adres göstergesine dönüşmüştür. Derya numarayı kapağın iç yüzüne taşırsa sahiplik bilgisi korunur ama uzaktan kapı numarası gibi görünmez. Böyle bir denemeden sonra yanlış teslimatlar azalırsa bu açıklama desteklenir; tek başına kesin nedensellik veya komşunun niyeti kanıtlanmaz.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "İlk aşamada yalnız teslimat sorunu anlatılır. Paket etiketlerindeki adres doğrudur; hata bir kez ve tek bir kuryeyle sınırlı değildir. Yanlış teslim edilen yer de rastgele değişmez: paketler aynı komşunun kapısında bulunur. Bu durum ortak bir yönlendirme veya görsel işaret ihtimalini düşündürür, ancak nedenini tek başına vermez.",
+        "İkinci aşamada kova örüntüsü açıklanır. Derya, kovaların karışmaması için kendi ev numarasını kovasının dışına yazmıştır. Yanlış teslimat yapılan sabahların bir bölümünde bu kova komşunun kapısına yakın görülür. Kovalar çöp toplama sırasında yer değiştirebilen eşyalardır; bunu yapan kişinin mutlaka komşu olduğu söylenmez.",
+        "İlk soru çözüldükten sonra üçüncü aşama olarak şu ek olay açıklanır: Derya dışarıdan görünen numarayı kaldırıp aynı bilgiyi kapağın iç yüzüne yazar. Kova açıldığında sahipliği anlaşılabilir; uzaktan bakıldığında numara kapı adresi gibi görünmez. Bundan sonraki yanlış teslimatlar azalır. Hataların tamamen bittiği, bütün teslimat koşullarının aynı kaldığı veya başka hiçbir değişiklik olmadığı iddia edilmez."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Derya, kovasını tanınır bırakıp uzaktan yanlış adres işareti olmasını nasıl engelleyebilir?",
+          "Yanıt": "Numarayı kapağın iç yüzüne taşıyabilir. Böylece kovayı kontrol eden kişi sahiplik bilgisini bulabilir; yoldan bakan bir kurye aynı numarayı yakındaki kapıya mal etmez. Numaranın nerede durduğu, ne anlama geldiğini etkiler."
+        },
+        {
+          "Soru": "Numara iç yüze taşındıktan sonra hata azalırsa ne öğrenmiş oluruz?",
+          "Yanıt": "Dıştaki işaretin etkili olduğu açıklaması güçlenir. Ancak teslimat sayısı, kurye güzergâhı, kullanılan uygulama veya adres bilgisinin başka yerde düzelmesi de değişmiş olabilir. Tek bir önce-sonra karşılaştırması kesin ispat değildir."
+        },
+        {
+          "Soru": "Paketlerin aynı komşuya gitmesi ve kovanın orada bulunması kimi suçlamaya yeter?",
+          "Yanıt": "Bu bilgiler tek başına bir kişiyi kasıtla suçlamaya yetmez. Kova çöp toplama sırasında taşınmış, komşu da paketin yanlış geldiğini sonradan fark etmiş olabilir. Paketlerin orada bulunması ile oraya bilerek yönlendirilmesi ayrı olaylardır."
+        }
+      ],
+      "Çözümün adımları": [
+        "Etiketteki adresin doğruluğu, kuryenin kapıyı doğru tanıdığını garanti etmez. Adres yazısı ile fiziksel kapıya eşleme arasında ayrı bir karar vardır.",
+        "Kuryelerin değişmesine rağmen hatanın aynı kapıda tekrarlanması, kişisel bir hatanın yanında ortak bir işaret veya ortak veri kaynağı ihtimalini doğurur.",
+        "Kovanın üstündeki numara doğru olabilir ama kapının üzerinde değildir. Numara, Derya'nın sahiplik işaretiyken kovanın konumu yüzünden komşu kapısının adresi gibi yorumlanabilir.",
+        "Kova çöp toplamada yerinden alınır ve yakına geri bırakılırsa, yanlış işaret özellikle bazı sabahlarda ortaya çıkabilir. Bu, sabah örüntüsüne gündelik bir neden sağlar.",
+        "Numarayı iç yüze taşımak bilgiyi tamamen silmez. Bilgiyi farklı bir mesafeden ve farklı bir bağlamda erişilebilir hâle getirir.",
+        "Sonraki azalma, görsel işaret açıklamasıyla uyumludur. Etkiyi daha sağlam değerlendirmek için benzer teslimatlar ve diğer değişkenler de kontrol edilmelidir.",
+        "Hiçbir adım komşunun kovayı bilerek taşıdığını, paketi istediğini veya bir eşya çalmayı amaçladığını zorunlu kılmaz."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "Teslimat uygulamasında veya ortak adres verisinde konum işareti komşunun kapısındadır. Farklı kuryeler aynı hatalı noktayı izliyordur.",
+          "Uyan ipuçları": "Birden fazla kuryenin aynı kapıya gitmesini açıklar. Kova ile sabah örüntüsü eşlik eden ama doğrudan neden olmayan bir olay olabilir.",
+          "Ayrıştırma yolu": "Adresin uygulamadaki konumu, teslimat fotoğrafları ve kuryelerin hangi işareti kullandığı karşılaştırılır. Kovadaki numara görünmezken de aynı kapı seçiliyorsa bu alternatif güçlenir.",
+          "Çıkarımın sınırı": "Numara taşınınca hataların azalmasını tek başına açıklamak için teslimat koşullarında başka bir değişiklik veya doğal dalgalanma gerekir."
+        },
+        {
+          "Açıklama": "Komşu ya da çevredeki başka biri, kuryeleri o kapıya sözlü olarak yönlendirmektedir; bu iyi niyetli bir teslim alma alışkanlığı da olabilir.",
+          "Uyan ipuçları": "Aynı kapıda toplanan paketler ve farklı kuryeler açıklanabilir. Kovanın numarası bu yönlendirmeyi kolaylaştıran bir işaret olarak da rol oynayabilir.",
+          "Ayrıştırma yolu": "Kuryelerin teslim notları veya kendi anlatımlarıyla, birinin yönlendirme yapıp yapmadığı sorulur. Varsa Derya'nın böyle bir teslim talimatı verip vermediği ayrıca kontrol edilir.",
+          "Çıkarımın sınırı": "Birinin teslim alması kötücül amaç kanıtı değildir. Sözlü yönlendirme olduğuna dair veri de mevcut sahnede verilmemiştir."
+        },
+        {
+          "Açıklama": "Birden fazla etken birlikte çalışıyordur: hatalı konum veya eski teslim notu sürerken dıştaki kova numarası da bazı sabahlarda yanlışı pekiştiriyordur.",
+          "Uyan ipuçları": "Numara kaldırılınca hataların azalması ama tümüyle bitmemesi böyle bir birleşik nedenle uyumludur.",
+          "Ayrıştırma yolu": "Hatalı ve doğru teslimatlar, kovanın görünürlüğü ve kullanılan yönlendirme kaynağıyla birlikte değerlendirilir. Geriye kalan hataların aynı nedenle oluştuğu varsayılmaz.",
+          "Çıkarımın sınırı": "Bir müdahalenin işe yaraması, bütün olayların yalnız tek nedenden kaynaklandığını göstermez."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Adres doğruysa kurye yanlış kapıya gidemez.",
+          "Düzeltme": "Yazılı adresi fiziksel kapıyla eşlerken yanlış görsel işaret kullanılabilir."
+        },
+        {
+          "Yanlış çıkarım": "Numara doğruysa gösterdiği kapı da doğrudur.",
+          "Düzeltme": "Sahiplik numarası başka bir yere taşınan eşyanın üzerinde durabilir."
+        },
+        {
+          "Yanlış çıkarım": "Kova komşunun önündeyse onu mutlaka komşu taşımıştır.",
+          "Düzeltme": "Çöp toplama sırasında veya başka gündelik bir işlemde yer değiştirmiş olabilir."
+        },
+        {
+          "Yanlış çıkarım": "Numara içeri taşınınca azaldı; başka açıklama kalmadı.",
+          "Düzeltme": "Önce-sonra örüntüsü destek sağlar, bütün eşzamanlı değişiklikleri dışlamaz."
+        },
+        {
+          "Yanlış çıkarım": "Paketleri teslim alan komşu onları bilerek kendine yönlendirmiştir.",
+          "Düzeltme": "Yanlış teslimatın alıcısı olmak ile nedeni olmak aynı şey değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "Etiketteki adresle, kuryenin o adresi gördüğünü sandığı yer ayrı olabilir.",
+        "Aynı hatayı farklı insanların yapmasına hangi ortak işaret neden olabilir?",
+        "Bir ev numarası yalnız evin üzerinde mi bulunur?",
+        "Numaranın doğru olması, üzerinde bulunduğu nesnenin doğru yerde durduğu anlamına gelir mi?",
+        "Kovanın sahipliğini gösteren yazıyı koruyup uzaktan kapı numarası sanılmasını önlemek için yazının yerini değiştirin."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Doğru adresli paket etiketi ve farklı zamanlarda aynı komşu kapısına bırakılan paketler.",
+          "Amaç": "Yazılı adres ile gidilen kapı arasındaki uyuşmazlığı kurmak.",
+          "Çözümü erken açıklamamak için": "İlk planda kovanın numarasına yakın çekim yapılmaz; etiketlerde gerçek adres kullanılmaz."
+        },
+        {
+          "Aşama": "Örüntü",
+          "Görüntü": "Derya'nın fark ettiği sabahlarda kapıya yakın duran kova; ardından çöp toplama sırasında kovaların yer değiştirmesi.",
+          "Amaç": "Taşınabilir bir nesnenin konumunun değişebildiğini göstermek.",
+          "Çözümü erken açıklamamak için": "Komşu gizlice kova sürüklerken gösterilmez; kasıt sahneye eklenmez."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "Kapı, kova ve numara tek geniş planda.",
+          "Amaç": "Doğru işaretin yanlış yere mal edilmesi ihtimalini izleyiciye bırakmak.",
+          "Çözümü erken açıklamamak için": "Numaradan kapıya yönelen ok, çözüm öncesi kullanılmaz."
+        },
+        {
+          "Aşama": "Alt aşama",
+          "Görüntü": "Numaranın dışarıdan iç kapağa taşındığı işlem; ardından daha az yanlış teslimatı temsil eden kısa sıra.",
+          "Amaç": "Bilgiyi silmekle görünme bağlamını değiştirmeyi ayırmak.",
+          "Çözümü erken açıklamamak için": "Hataların sıfırlandığına veya bunun kontrollü deney olduğuna dair sayaç gösterilmez."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Bir kuryenin kova numarasını kapıya bağlayan olası görüş çizgisi; yanında uygulamadaki olası yanlış konum.",
+          "Amaç": "Referans nedeni ve geçerli alternatif kaynağı karşılaştırmak.",
+          "Çözümü erken açıklamamak için": "Kurgu açıklaması, gerçek bir kurye itirafı veya doğrulanmış olay kaydı gibi sunulmaz."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Orta. Kova-numara ayrıntısı verildiğinde ana mekanizma bulunabilir; iç yüze taşıma ve önce-sonra sonucunun sınırı asıl ikinci katmanı oluşturur.",
+        "Güçlü yanı": "Doğru bilgi yanlış bağlamda yanıltıcı olur. Taşınabilir nesne ile sabit adresin karıştırılması gündelik bir nedensellik sağlar.",
+        "Kurgu riski": "İç kapak müdahalesi ilk cümlede verilirse çözüm fazla açık olur. Önce teslimatlar, sonra kova örüntüsü, en son müdahale verilmelidir.",
+        "Açık kalan olasılıklar": "Kovanın ne zaman ve kim tarafından taşındığı her teslimatta aynı olmayabilir. Aynı izleri tek bir kasıtlı kişiye bağlamak gerekmez.",
+        "Yayında korunacak çıkarım sınırı": "Yanlış teslimatların azalması açıklamayı destekler; nedeni kesin ispatlamaz ve komşunun niyetine ilişkin hüküm kurdurmaz."
+      }
+    }
+  },
+  {
+    "id": "05",
+    "ad": "Rengi değişen buket",
+    "soru": "Bir gelin, çiçekçiye aynı buketin iki fotoğrafını gönderiyor. Öğleden sonra çekilende çiçekler krem rengi, düğün salonunda çekilende pembe görünüyor. Sapın düğümü ve kırık yaprak aynı yerde; arada buket değiştirilmemiş. Fotoğraflar ayrıca düzenlenmeden gönderilmiş. Çiçekçi, 'Önce çiçeğe değil, yanındaki şeylere bakalım,' diyor. Gerçekten de gelinin beyaz danteli ve masadaki beyaz peçete ikinci fotoğrafta pembeye dönmüş. Buket boyanmadan bu fark nasıl oluşabilir? Yanındaki beyazların da pembe görünmesi, çiçekçinin sipariş edilen rengi gönderdiğini kesin olarak kanıtlar mı?",
+    "cevap": "Salondaki pembe dekor ışığı hem buketi hem beyaz kumaşları pembe gösterebilir. Bir nesnenin fotoğrafta görünen rengi, yalnız yüzeyine değil üzerine düşen ışığa ve kameranın görüntüyü nasıl kaydettiğine de bağlıdır. Bu yüzden aynı buket boyanmadan farklı renkte görünebilir. Fakat beyaz dantel ile peçetenin de pembe olması, buketin gerçek rengini veya siparişe uygunluğunu tek başına kanıtlamaz. Yanlış renkteki bir buket de aynı ışık altında durabilir; sipariş, buketin uygun aydınlatmadaki görünümü ve mümkünse başka kayıtlar ayrıca karşılaştırılmalıdır.",
+    "detaylar": {
+      "Ayrıntılı sahne": [
+        "İlk fotoğraf öğleden sonra, ikinci fotoğraf düğün salonunda çekilmiştir. Fotoğraflarda sap düğümünün ve kırık yaprağın aynı yerde olması süreklilik işaretidir. Bu sahnede ayrıca buketin değiştirilmediği bilinir; mesele gizlice başka buket getirilmesi değildir.",
+        "İlk görüntüde çiçekler krem, ikinci görüntüde pembe görünür. Bu ifadeler fotoğraftaki görünüşü bildirir; ilk fotoğrafın gerçek rengi kusursuz kaydettiği henüz kurulmuş değildir. Fotoğrafların ayrıca düzenlenmeden gönderilmesi de telefonun otomatik renk ve parlaklık işlemlerini dışlamaz.",
+        "İkinci fotoğrafta yalnız çiçekler değil, beyaz olduğu bilinen dantel ve peçete de pembe görünür. Çiçekçi bu ortak değişime dikkat çeker. Bu karşılaştırma çiçeklere özgü bir değişiklik yerine ortak aydınlatma veya kayıt koşulu ihtimalini güçlendirir. Beyaz nesnelerin de renginin kayması, çiçekçinin siparişe doğru cevap verdiğinin bağımsız kaydı değildir.",
+        "Alt soruda iki ayrı tartışma ayrılır: Aynı buketin farklı görünmesi nasıl mümkün olur ve teslim edilen buket gerçekten istenen renkte midir? Birincisinin açıklanması ikincisini otomatik olarak çözmez."
+      ],
+      "Bağlı alt sorular": [
+        {
+          "Soru": "Buketle birlikte beyaz dantel ve peçete de pembe görünüyorsa, neden yalnız çiçeklerde bir değişim aramak eksik kalır?",
+          "Yanıt": "Farklı yüzeyler aynı yönde değişmişse, ortak ışık veya kamera koşulu daha geniş bir açıklama sağlar. Çiçek boyasının danteli ve peçeteyi etkilemesini varsaymak gerekmez."
+        },
+        {
+          "Soru": "Fotoğrafların düzenlenmemiş olması, renklerinin gözle görülene kusursuz uyduğunu gösterir mi?",
+          "Yanıt": "Hayır. Telefon çekim sırasında otomatik renk dengesi, pozlama ve benzeri işlemler yapabilir. Sonradan elle düzenleme yapılmaması bu işlemleri dışlamaz."
+        },
+        {
+          "Soru": "Ortamın pembe göstermesi kabul edilirse çiçekçi bütün itirazları çürütmüş olur mu?",
+          "Yanıt": "Hayır. Bu, farkın nasıl oluşabileceğine ilişkin bir açıklamadır. Gönderilen ürünün siparişe uygun gerçek rengini belirlemek için sipariş ve ortak, uygun aydınlatmadaki görünüm ayrıca karşılaştırılmalıdır."
+        }
+      ],
+      "Çözümün adımları": [
+        "Önce nesnenin devamlılığı ile görünüşünün değişmesi ayrılır: aynı buket farklı görüntüler verebilir.",
+        "Renk değişiminin yalnız çiçeklerde olmadığı fark edilir. Beyaz olduğu bilinen iki farklı yüzey de aynı fotoğrafta pembedir.",
+        "Buket, dantel ve peçetenin ortak olarak maruz kaldığı koşullar düşünülür: salondaki ışık ve görüntüyü oluşturan kamera.",
+        "Referans açıklamada pembe dekor ışığı üç yüzeyi de etkiler. Böylece çiçeklere boya eklenmesine gerek kalmadan pembe görünüş oluşur.",
+        "İlk fotoğrafın krem görünmesi bu açıklamayla uyumludur; ışık ve kayıt koşulları iki çekimde farklıdır.",
+        "Fotoğrafların elle düzenlenmemiş olması yalnız belirli bir işlemin yapılmadığını söyler. Otomatik kamera işlemlerinin veya renkli aydınlatmanın bulunmadığını söylemez.",
+        "Son olarak uygunluk iddiası ayrılır. Beyazlardaki renk kayması ortam etkisini destekler ama çiçekçinin gönderdiği asıl rengi doğrulamaz. Çiçekçinin haklı veya haksız olduğu ayrı veri gerektirir."
+      ],
+      "Alternatif açıklamalar ve ayrıştırma yolları": [
+        {
+          "Açıklama": "İkinci fotoğrafta telefonun otomatik renk dengesi veya genel renk işlemesi görüntüyü pembeye kaydırmıştır; etkinin tamamı doğrudan pembe spot ışığından kaynaklanmıyor olabilir.",
+          "Uyan ipuçları": "Çiçek, dantel ve peçetenin birlikte renk kayması ve fotoğrafın elle düzenlenmemiş olmasıyla uyumludur.",
+          "Ayrıştırma yolu": "Aynı sahneye gözle bakmak, farklı telefonla benzer açıdan çekmek veya çekim koşullarını karşılaştırmak kamera payını araştırır. Başka bir telefonun da otomatik işlem yapabileceği unutulmaz.",
+          "Çıkarımın sınırı": "Fotoğraftaki renklerden tek başına kameranın hangi ayarı kullandığı kesin çıkarılamaz."
+        },
+        {
+          "Açıklama": "Doğrudan pembe lamba yerine yakındaki pembe dekor veya kumaştan yansıyan renkli ışık yüzeyleri etkilemiştir.",
+          "Uyan ipuçları": "Buket ve yakındaki beyaz nesneler ortak bir renkli aydınlığa maruz kalabilir; çiçekler boyanmadan pembeleşir.",
+          "Ayrıştırma yolu": "Sahnede renkli yüzeylerin ve ışık yönlerinin konumu incelenir. Aynı buketin o yüzeylerden uzaktaki görünümü, dolaylı renk katkısını değerlendirmeye yardım eder.",
+          "Çıkarımın sınırı": "Bu, aynı genel ışık ilkesinin farklı bir kaynağıdır. İpuçları doğrudan lamba ile renkli yansımayı tekleştirmez."
+        },
+        {
+          "Açıklama": "Çiçekler gerçekte çok açık pembe olabilir; ilk fotoğrafın aydınlatması veya fazla parlak kaydı onları krem göstermiş, ikinci çekimdeki ışık da beyazları pembeye kaydırmış olabilir.",
+          "Uyan ipuçları": "Buket değişmeden kalır, her iki görünüş ve ikinci fotoğraftaki beyaz yüzeylerin kayması birlikte açıklanabilir.",
+          "Ayrıştırma yolu": "Buket aynı, uygun ve renkli dekor etkisinden uzak aydınlatmada siparişteki örnekle karşılaştırılır. İlk fotoğraf başlangıç renginin tartışılmaz ölçüsü sayılmaz.",
+          "Çıkarımın sınırı": "Bu alternatif daha fazla koşul içerir, fakat 'ilk görüntü doğru, ikinci yanlış' varsayımının zorunlu olmadığını gösterir."
+        }
+      ],
+      "Sık yapılan yanlış çıkarımlar": [
+        {
+          "Yanlış çıkarım": "Aynı buket farklı görünüyorsa mutlaka boyanmıştır.",
+          "Düzeltme": "Işık ve kamera koşulları görünüşü değiştirebilir."
+        },
+        {
+          "Yanlış çıkarım": "Düzenlenmemiş fotoğraf gerçek rengi doğrudan gösterir.",
+          "Düzeltme": "Çekim anındaki aydınlatma ve otomatik kamera işlemleri zaten görüntüyü biçimlendirir."
+        },
+        {
+          "Yanlış çıkarım": "Beyazlar da pembe olduğuna göre çiçekçi kesin doğru ürünü göndermiştir.",
+          "Düzeltme": "Bu bulgu ortak renk kaymasını destekler; ürünün asıl rengi ve sipariş uygunluğu ayrı konudur."
+        },
+        {
+          "Yanlış çıkarım": "İlk fotoğraf gündüz çekildiği için mutlaka kusursuz renk ölçüsüdür.",
+          "Düzeltme": "Gündüz çekimi de ışık, gölge ve pozlama koşullarından etkilenir."
+        },
+        {
+          "Yanlış çıkarım": "Bütün görüntüdeki her yüzey aynı derecede pembe olmalıdır.",
+          "Düzeltme": "Işık yönü, yüzeyin konumu ve yansıma özellikleri farklıdır. Ortak etki, her noktada birebir aynı renk demek değildir."
+        }
+      ],
+      "İpucu sırası": [
+        "İki fotoğrafta değişen yalnız çiçekler mi?",
+        "Rengi önceden bilinen başka yüzeyleri karşılaştırın.",
+        "Buket, dantel ve peçetenin ortak olarak değişebilen koşulu nedir?",
+        "Bir nesnenin görünen rengi, yalnız nesnenin kendisine mi bağlıdır?",
+        "Renk farkını açıklamakla siparişin doğruluğunu kanıtlamak için aynı bilgi yeterli olmayabilir."
+      ],
+      "Çözümü açıklamayan görsel plan": [
+        {
+          "Aşama": "Açılış",
+          "Görüntü": "Aynı buketin iki fotoğrafı; düğüm ve kırık yaprak seçilebilecek kadar görünür.",
+          "Amaç": "Nesnenin aynı kaldığını ve görünüşün değiştiğini kurmak.",
+          "Çözümü erken açıklamamak için": "İlk sunumda pembe spot lambaya veya kamera ayarına dikkat çeken yakın plan yapılmaz."
+        },
+        {
+          "Aşama": "Şikâyet",
+          "Görüntü": "Gelin ile çiçekçinin konuşması ve iki görüntü yan yana.",
+          "Amaç": "Renk farkını anlaşılır biçimde sunmak.",
+          "Çözümü erken açıklamamak için": "Taraflardan biri yalancı, beceriksiz veya suçlu gibi oynanmaz."
+        },
+        {
+          "Aşama": "İkinci ipucu",
+          "Görüntü": "İkinci fotoğraftaki dantel ve peçete vurgulanır.",
+          "Amaç": "Ortak renk kaymasını görünür kılmak.",
+          "Çözümü erken açıklamamak için": "Beyaz nesnelerin pembeleşmesi yalnız anlatıda söylenip görselde beyaz bırakılmaz."
+        },
+        {
+          "Aşama": "Soru anı",
+          "Görüntü": "İki buket görüntüsü ile iki küçük nötr yüzey detayı.",
+          "Amaç": "Nesne değişikliği, ortam etkisi ve kamera etkisini düşünmeye alan açmak.",
+          "Çözümü erken açıklamamak için": "Sorudan önce ışık rengini değiştiren bir gösterim yapılmaz."
+        },
+        {
+          "Aşama": "Çözüm sonrası",
+          "Görüntü": "Aynı kurmaca buket ile beyaz kumaş, farklı ışık altında yan yana gösterilir; ardından sipariş kartı ayrı tutulur.",
+          "Amaç": "Görünüş açıklamasıyla ürün uygunluğu iddiasını ayırmak.",
+          "Çözümü erken açıklamamak için": "Gösteri, hikâyedeki gerçek çiçekçinin haklılığının kanıtı gibi sunulmaz."
+        }
+      ],
+      "Zorluk ve kurgu değerlendirmesi": {
+        "Zorluk": "Ana soru kolay-orta. Üç farklı yüzeyin aynı yöne kayması ışık cevabını çağırır. İkinci ve üçüncü sorular kesinlik, kamera kaydı ve ürün uygunluğunu ayırdığı için daha güçlüdür.",
+        "Güçlü yanı": "Gündelik bir anlaşmazlığı, gözlemin neyi gösterdiği tartışmasına dönüştürür. Çiçekçiyi veya gelini otomatik olarak haksız çıkarmaz.",
+        "Kurgu riski": "Görselde yalnız buket pembe, bilinen beyaz nesneler nötr bırakılırsa kurgu kendi ipucunu bozar. Tersine ilk kare kusursuz renk ölçüsü diye etiketlenirse geçerli alternatifler haksız yere kapatılır.",
+        "Açık kalan olasılıklar": "Ortak renk kayması doğrudan pembe ışık, dolaylı renkli yansıma, kamera işlemesi veya bunların birleşimi olabilir. Son görüntüler kaynağı tek başına kesinleştirmez.",
+        "Yayında korunacak çıkarım sınırı": "Beyazların renk kayması, gönderilen buketin sipariş rengine uygun olduğunu kanıtlamaz. Açıklama ile aklama birbirine karıştırılmamalıdır."
+      }
+    }
+  }
+]

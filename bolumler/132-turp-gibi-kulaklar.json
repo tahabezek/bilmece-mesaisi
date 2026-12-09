@@ -1,0 +1,192 @@
+{
+ "id": "132-turp-gibi-kulaklar",
+ "num": 132,
+ "sira": 104,
+ "bpm": 120,
+ "slug": "turp-gibi-kulaklar",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#nine",
+  "#bulmaca"
+ ],
+ "card": [
+  "Ninem karanlıkta duymuyor.",
+  "Kulakları gerçekten turp gibi mi?"
+ ],
+ "caption": "Zeka sorusu: Hatice Nine \"Kulaklarım turp gibi\" diyor ve doktora gitmeyi reddediyor. Gerçekten de sofrada kimse onu bir sözü kaçırırken görmedi. Ama yaz akşamları bahçede, güneş batıp lamba yakılana kadar sohbeti kaçırıyor, durmadan \"Ne dediniz?\" diye soruyor. Lamba yanınca yine her şeyi duyuyor. Torunları önce akşam yorgunluğuna verdi. Ama sabah namazından sonra, ortalık daha aydınlanmadan da aynı şey oluyor.\n\nHatice Nine'nin kulakları gerçekten turp gibi mi?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "hn1",
+    "who": "defne",
+    "gap": 0.3,
+    "rate": "-12%",
+    "pitch": "-13Hz",
+    "text": "Kulaklarım turp gibi! Doktora gitmem.",
+    "not": "Hatice Nine (yan karakter): sahnede who = b132_nine; ses Emel -13 Hz, -12% (son işlem yok; 115 Zeliha -18 Hz -6%, 129 Saniye -8 Hz -8%)"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Gerçekten de sofrada onu hiç söz kaçırırken görmedik."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Ama yaz akşamı bahçede güneş batınca iş değişiyor."
+   },
+   {
+    "id": "s1",
+    "who": "hikmet",
+    "gap": 0.4,
+    "rate": "+2%",
+    "pitch": "+4Hz",
+    "text": "Yarın pazara kim gelecek?",
+    "not": "Kuzen (Defne'nin kuzeni, yetişkin, yan karakter): sahnede who = b132_kuzen; ses Ahmet +4 Hz, +2%"
+   },
+   {
+    "id": "hn2",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "-12%",
+    "pitch": "-13Hz",
+    "text": "Ne dediniz, evladım?",
+    "not": "Hatice Nine"
+   },
+   {
+    "id": "dla",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Lamba yakılana kadar hep böyle sorar."
+   },
+   {
+    "id": "s2",
+    "who": "hikmet",
+    "gap": 1,
+    "rate": "+2%",
+    "pitch": "+4Hz",
+    "text": "Nine, çay koyayım mı?",
+    "not": "Kuzen"
+   },
+   {
+    "id": "dlb",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Lamba yanınca yine her şeyi duyar."
+   },
+   {
+    "id": "d5",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Biz önce akşam yorgunluğu sandık."
+   },
+   {
+    "id": "dsb",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Ama sabah namazından sonra, ortalık aydınlanmadan da aynısı oluyor."
+   },
+   {
+    "id": "d7",
+    "who": "defne",
+    "gap": 0.6,
+    "text": "Nine, simit alayım mı?"
+   },
+   {
+    "id": "hn4",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "-12%",
+    "pitch": "-13Hz",
+    "text": "Ne dediniz, kızım?",
+    "not": "Hatice Nine"
+   },
+   {
+    "id": "d8",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Sizce ninemin kulakları gerçekten turp gibi mi?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum! Ninem çoktan ağır işitiyor, dudaklardan okuyor."
+   },
+   {
+    "id": "d4",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Işık gidince dudakları göremiyor, duyması da bitiyor."
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu ninesini seven bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "d8>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "d2-0.45"
+  ],
+  [
+   "swish",
+   "dsb-0.45"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "dudak",
+  "dudaktan",
+  "dudaklardan",
+  "ağız",
+  "ağzına",
+  "okuyor",
+  "okuyamıyor",
+  "göremiyor",
+  "görmüyor",
+  "göremez",
+  "işitme cihazı",
+  "sağır",
+  "ağır işitiyor",
+  "ağır işit",
+  "yüzleri göremiyor"
+ ],
+ "cevapsiz": {
+  "kesim": 43.489,
+  "kart": 52.927,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "0d79017c",
+  "tarih": "2026-12-06",
+  "not": "Koordinatör göz denetimi 6 Ara: nine eğilmiyor, ışık loşlaşıyor, lamba net; ikinci göz 5–8, düzeltmeler temas kâğıdında kontrol edildi."
+ }
+}

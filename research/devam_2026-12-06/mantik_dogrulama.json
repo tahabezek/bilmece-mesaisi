@@ -1,0 +1,59 @@
+{
+  "not": "Sonlu kurgu modelleri üzerinde yapılan doğruluk kontrolüdür; gerçek insan zorluğu, özgünlük veya yayın kalitesi ölçümü değildir.",
+  "B01": {
+    "juri": [
+      [
+        true,
+        true
+      ],
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ],
+    "evetOylari": {
+      "ozgunluk": 2,
+      "teknik": 2,
+      "dogrudanOdul": 1
+    }
+  },
+  "B06": {
+    "normalDarGalibiyet": [
+      2,
+      1
+    ],
+    "bilerekKendiKalesineGol": [
+      2,
+      2
+    ],
+    "normalSuredeKirmiziKendiKalesineAtarsa": [
+      3,
+      2
+    ],
+    "normalSuredeKirmiziMaviKalesineAtarsa": [
+      2,
+      3
+    ],
+    "MaviUzatmaIlkGolunuAtarsa": [
+      4,
+      2
+    ],
+    "sonuc": "Normal sürenin kalanında iki kaleden birine gelen gol de uzatma planını bozabilir; kalan süreyi golsüz geçirme hedefi iki kaleyi savunmayı açıklar. Sonraki başka gollerin olmayacağı garanti edilmez."
+  },
+  "B07": {
+    "kisiIciSiralariKoruyanTumOlasiSiralama": 20,
+    "ikiKontrolundeBosGorduguSiralama": 12,
+    "ornek": [
+      "A_kontrol",
+      "B_kontrol",
+      "A_kayit",
+      "B_kayit",
+      "A_anahtar",
+      "B_anahtar"
+    ]
+  }
+}

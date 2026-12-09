@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "B-013",
+    "sourceAuditId": "B-013",
+    "contentHash": "0076862671f9e9032b3fbc1cf1a0119308375b6ef3f8f30804119bac61f7b8c1",
+    "question": "Müdür torbaya bir beyaz, bir siyah taş koyduğunu söylüyor: Defne beyazı çekerse izni onaylanacak, siyahı çekerse iptal edilecek. Defne iki taşın da siyah olduğunu gördü. Çekmezse izni yanıyor; müdürünü açıkça yalancılıkla suçlayamıyor. Yakında çakıllarla dolu bir saksı var. Defne bu hileyi müdürün ilan ettiği kurala karşı nasıl kullanabilir?",
+    "answer": "Bir taşı çeker, rengini göstermeden saksının çakıllarına düşürüp hangisi olduğunu ayırt edilemez hale getirir. Sonra torbada kalana bakılmasını ister. Kalan siyah olduğundan, müdürün ilan ettiği bir beyaz-bir siyah dağılımına göre çekilenin beyaz sayılması gerekir. Müdür kendi ilanını koruyarak karar verirse izin onaylanır. Bu yöntem gerçekten beyaz çekildiğini kanıtlamaz; hileyi açığa vurmadan müdürü kendi ilanıyla karşı karşıya bırakan plandır.",
+    "editNote": "Ödül/video ve çözümü açık eden kayıp-kalem benzetmesi çıkarıldı; saksı soru-aşaması diyalogda zaten var. Sosyal planın izin garantisi ile fiziksel beyaz-taş kanıtı olmadığı ayrıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nMüdür torbaya iki taş koyuyor: beyazı çekersen iznin onaylı, siyahı çekersen iptal. Ama Defne gördü, iki taş da siyah! Müdürü yalancı çıkaramaz, çekmezse izin yanar. Defne iznini nasıl kurtarır?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defneciğim, iznin bir taşa bağlı.\ndefne: Nasıl yani Müdür Bey?\nhikmet: Bu torbaya iki taş koyuyorum: bir beyaz, bir siyah.\nhikmet: Beyazı çekersen iznin onaylı. Siyahı çekersen iptal.\ndefne: Bir dakika… İkisi de siyah!\nhikmet: Hadi çek bakalım. Çekmezsen izin yok.\ndefne: Hile var ama müdürümü yalancı çıkaramam. Çeksem siyah gelecek…\ndefne: Doğruyu söylesem kovulurum. Çekmesem izin yanar…\nnecmi: Bence saksıdan beyaz bir çakıl al, cebine koy.\nhikmet: Necmi! Duydum onu.\nhikmet: Torba bekliyor Defneciğim.\nnecmi: İki kalemimden biri kayboldu: biri kırmızı, biri mavi. Kalana baktım, mavi. Demek ki kaybolan kırmızıymış!",
+    "originalAnswer": "defne: Buldum! Kalana bakarız!\ndefne: Taşı çekerim, \"Eyvah!\" deyip saksının çakıllarına düşürürüm. Hangisi olduğu artık bilinmez.\ndefne: Torbada kalana bakarız. Kalan siyahsa, benim çektiğim beyazdı!\nhikmet: Kalan… siyah. Yani seninki beyaz. İznin onaylı…",
+    "previousAudit": {
+      "id": "B-013",
+      "questionHash": "50785849bf5289ac1edeb11ee37e885de8a3b5d676a87d7a7934c6dd7b0cecb9",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kuralli-plan",
+      "referenceStatus": "gecerli",
+      "solution": "Çektiği taşı göstermeden geri bulunamayacak şekilde düşürür; torbada kalan siyah taştan çekilenin beyaz sayılmasını ister.",
+      "reasoning": "Müdürün ilan ettiği bir beyaz bir siyah varsayımı korunursa kalan siyahın eşi beyaz sayılacaktır. Böylece hileyi doğrudan söylemeden kendi ilanıyla karşı karşıya bırakır.",
+      "evidence": [
+        "Açıklamadaki soru:\nMüdür torbaya iki taş koyuyor: beyazı çekersen iznin onaylı, siyahı çekersen iptal. Ama Defne gördü, iki taş da siyah! Müdürü yalancı çıkaramaz, çekmezse izin yanar. Defne iznini nasıl kurtarır?",
+        "defne: Buldum! Kalana bakarız!\ndefne: Taşı çekerim, \"Eyvah!\" deyip saksının çakıllarına düşürürüm. Hangisi olduğu artık bilinmez.\ndefne: Torbada kalana bakarız. Kalan siyahsa, benim çektiğim beyazdı!\nhikmet: Kalan… siyah. Yani seninki beyaz. İznin onaylı…"
+      ],
+      "hiddenAssumptions": [
+        "Taşı kaybetmesine izin verilmesi ve müdürün dolaylı çıkarımı kabul etmesi garanti değil."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Çekilen taşı gerçekten beyaz yapmaz; müdürün ilan ettiği dağılımı bozmadığını söylemek zorunda bırakan uygulanabilir sosyal plandır. Alternatif taktikler dışlanmamalı."
+    }
+  },
+  {
+    "id": "B-020",
+    "sourceAuditId": "B-020",
+    "contentHash": "3e5d229d40f7105ec7b65c2c1fc2cd8917409802b0f602a175e8f333e4c4c3c9",
+    "question": "Son baklavayı Necmi, Kerem ve Defne'den yalnız biri yedi. Necmi 'Kerem yedi', Kerem 'Ben yemedim', Defne 'Necmi yemedi' diyor. Bu üç sözden yalnız biri doğru. Baklavayı kim yedi?",
+    "answer": "Necmi. Necmi’nin Kerem yedi sözüyle Kerem’in ben yemedim sözü birbirinin tersidir; bu ikisinden tam biri doğrudur. Toplam yalnız bir doğru olduğuna göre Defne’nin Necmi yemedi sözü yanlış olmalı. Demek ki Necmi yedi. Bu durumda yalnız Kerem doğru söyler.",
+    "editNote": "Diyalog tekrarı, bahis ve kaçma davranışı çıkarıldı; kesinlik yalnız üç önerme ile tek-doğru kuralına dayandırıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nHikmet Bey'in baklavasını tek kişi yedi. Necmi \"Kerem yedi\" diyor, Kerem \"Ben yemedim\" diyor, Defne \"Necmi yemedi\" diyor. Üçünden yalnız biri doğru söylüyor. Baklavayı kim yedi?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Son baklavamı içinizden biri yemiş!\nhikmet: Necmi 'Kerem yedi' diyor. Kerem 'Ben yemedim' diyor. Defne 'Necmi yemedi' diyor.\nhikmet: Bu üç sözden yalnız biri doğru. Kim yedi?\nhikmet: Bulursan yeni tepsi senin.\ndefne: Kerem yemiştir. Necmi Abi de öyle diyor.\nhikmet: Olmaz! O zaman iki söz doğru çıkar.\nnecmi: Benim arşivde işim vardı. Ben kaçayım.",
+    "originalAnswer": "defne: Buldum! Baklavayı Necmi Abi yedi!\ndefne: Necmi Abi yediyse yalnız Kerem'in sözü doğru kalıyor!\ndefne: Ben de yanılmışım. Yemez sanıyordum!\nhikmet: Necmi! O kalemi nerede görsem tanırım.",
+    "previousAudit": {
+      "id": "B-020",
+      "questionHash": "b59b69d4c5ac62f2db5a67d6f1489723607a2dba4a1934df440fe207ef3e06ba",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Necmi.",
+      "reasoning": "Necmi ve Kerem sözleri birbirinin değili olduğundan tam biri doğrudur. Toplam yalnız bir doğru için Defnenin Necmi yemedi sözü yanlış olmalıdır; Necmi yemiştir. O durumda yalnız Kerem doğru söyler.",
+      "evidence": [
+        "Açıklamadaki soru:\nHikmet Bey'in baklavasını tek kişi yedi. Necmi \"Kerem yedi\" diyor, Kerem \"Ben yemedim\" diyor, Defne \"Necmi yemedi\" diyor. Üçünden yalnız biri doğru söylüyor. Baklavayı kim yedi?",
+        "defne: Buldum! Baklavayı Necmi Abi yedi!\ndefne: Necmi Abi yediyse yalnız Kerem'in sözü doğru kalıyor!\ndefne: Ben de yanılmışım. Yemez sanıyordum!\nhikmet: Necmi! O kalemi nerede görsem tanırım."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Kaçma davranışına gerek yok."
+    }
+  },
+  {
+    "id": "B-027",
+    "sourceAuditId": "B-027",
+    "contentHash": "dd76f01c9a55c87b2ebd4da300dbb9d064879055539d5a423ff73057ca436f40",
+    "question": "Kerem, “Evvelsi gün 25 yaşındaydım, seneye 28 olacağım” diyor. Yalan söylemiyor; seneye ile gelecek takvim yılını kastediyor. Bu nasıl olabilir?",
+    "answer": "Bugün 1 Ocak, Kerem’in doğum günü 31 Aralık olabilir. Evvelsi gün, 30 Aralık’ta 25 yaşındaydı; dün, 31 Aralık’ta 26 oldu. Bu yılın sonunda 27’ye, gelecek yılın sonunda 28’e girecek. Böylece iki gün önceki yaşla gelecek takvim yılındaki yaş arasında üç yaş farkı oluşur.",
+    "editNote": "Eski yıl tarihi ipucu, 29 Şubat yanlış önerisi ve ofis/ödül replikleri çıkarıldı; takvim yılı anlamı korunuyor.",
+    "originalQuestion": "Açıklamadaki soru:\nKerem diyor ki: \"Evvelsi gün 25 yaşındaydım, seneye 28 olacağım.\" Kerem yalan söylemiyor, \"seneye\" de gelecek yıl demek. Bu nasıl olur?\n\nZengin Kız Fakir Oğlan'ın bilmecelerinden. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Kerem evvelsi gün yirmi beş yaşındaymış. Seneye yirmi sekiz olacakmış!\nhikmet: Yalan yok, kimliğine baktım.\nhikmet: Seneye dediği de gelecek yıl. Bu nasıl olur?\nhikmet: Bilirsen bugün erken çıkarsın.\ndefne: Yirmi dokuz Şubat'ta doğmuştur!\nhikmet: Olmaz! Her yıl pasta kesiyor.\nnecmi: Evraka yine eski yılın tarihini atmışım. Elim alışmış!",
+    "originalAnswer": "defne: Buldum! Bugün bir Ocak!\ndefne: Kerem otuz bir Aralık doğumlu. Evvelsi gün yirmi beşti, dün gece yirmi altı oldu.\ndefne: Bu yılın sonunda yirmi yedi olacak. Seneye de yirmi sekizine basacak!\nhikmet: Bir Ocak mı? Bugün tatil! Neden buradayız?",
+    "previousAudit": {
+      "id": "B-027",
+      "questionHash": "a2f8ea4b2adca23b8695a8b44d2415b412131659edfb1049797ededac92acbc2",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Bugün 1 Ocak; doğum günü 31 Aralık.",
+      "reasoning": "Önceki 30 Aralıkta25, dün31 Aralıkta26, bu yılın31 Aralığında27, gelecek yıl31 Aralıkta28 olur.",
+      "evidence": [
+        "Açıklamadaki soru:\nKerem diyor ki: \"Evvelsi gün 25 yaşındaydım, seneye 28 olacağım.\" Kerem yalan söylemiyor, \"seneye\" de gelecek yıl demek. Bu nasıl olur?",
+        "defne: Buldum! Bugün bir Ocak!\ndefne: Kerem otuz bir Aralık doğumlu. Evvelsi gün yirmi beşti, dün gece yirmi altı oldu.\ndefne: Bu yılın sonunda yirmi yedi olacak. Seneye de yirmi sekizine basacak!\nhikmet: Bir Ocak mı? Bugün tatil! Neden buradayız?"
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Yıl değişimi iki doğum gününü geleceğe sığdırır."
+    }
+  },
+  {
+    "id": "B-039",
+    "sourceAuditId": "B-039",
+    "contentHash": "9fc2c55d52cd5bf038b80dec8f6729485d02b4b6f378f37198953d7dc55db9f0",
+    "question": "Bir oda 8×8 karodan oluşuyor. Birbirinin çapraz karşısındaki iki köşe karoda kolon var; geriye 62 karo kalıyor. Her biri yatay veya dikey yan yana iki karoyu kaplayan 31 dikdörtgen halıyla zeminin tamamını kesmeden ve üst üste bindirmeden kaplayabilir misin?",
+    "answer": "Hayır. Zemini dama tahtası gibi iki renge boya. Her halı bir açık, bir koyu karo örter. 8×8 zeminde başlangıçta her renkten 32 karo vardır; çapraz karşı köşeler aynı renktedir. O renkten iki karo çıkarılınca 30 ve 32 kalır. Eşit sayıda iki rengi örten halılar bu eşitsizliği gideremez; 62 karonun tamamı kapatılamaz.",
+    "editNote": "Dama boyama çözüm ipucu ve ödül replikleri çıkarıldı. Dikdörtgen/yan yana 2 karo ifadesinin doğal döşeme anlamı açık yazıldı; zihnen boyama yalnız cevabın kanıtıdır.",
+    "originalQuestion": "Açıklamadaki soru:\nBir oda 8x8 karodan oluşuyor. Karşılıklı iki köşe karoda kolon var, geriye 62 karo kalıyor. Her biri yan yana iki karoyu kaplayan 31 halıyla bu zemini kesmeden kaplayabilir misin?\n\n62 bölü 2, 31 eder. Ama... Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi, bu zemini otuz bir halıyla kaplayacaksın!\nhikmet: Oda sekize sekiz karo, karşı köşelerde kolon var.\nhikmet: Her halı yan yana iki karo kaplar, kesmek yok. Sığar mı?\ndefne: Altmış iki karo, otuz bir halı. Hepsi yerleşir!\nhikmet: Necmi denedi, sonunda iki ayrı karo kaldı.\nnecmi: Lekeler belli olmasın diye zemini dama gibi boyuyorum.",
+    "originalAnswer": "defne: Buldum! Asla sığmaz!\ndefne: Her bir halı bir koyu, bir açık karo kaplar. İki kolon da koyu karoda.\ndefne: Otuz koyu, otuz iki açık kaldı. İki açık karo hep boşta kalır!\nhikmet: Necmi, kolonlardan birini taşıyalım.",
+    "previousAudit": {
+      "id": "B-039",
+      "questionHash": "0f1186d02944514865b00028cb8d8b48eabaf49a5e75aa7711310c9e5389f974",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Hayır.",
+      "reasoning": "Dama boyamasında her halı bir siyah bir beyaz örter. Karşı köşe karoları aynı renktir; iki kolon o renkten ikisini çıkarır.30 ve32 renk sayısı31 eş çiftle örtülemez.",
+      "evidence": [
+        "Açıklamadaki soru:\nBir oda 8x8 karodan oluşuyor. Karşılıklı iki köşe karoda kolon var, geriye 62 karo kalıyor. Her biri yan yana iki karoyu kaplayan 31 halıyla bu zemini kesmeden kaplayabilir misin?",
+        "defne: Buldum! Asla sığmaz!\ndefne: Her bir halı bir koyu, bir açık karo kaplar. İki kolon da koyu karoda.\ndefne: Otuz koyu, otuz iki açık kaldı. İki açık karo hep boşta kalır!\nhikmet: Necmi, kolonlardan birini taşıyalım."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Alan sayımı tek başına yeterli değildir."
+    }
+  },
+  {
+    "id": "B-041",
+    "sourceAuditId": "B-041",
+    "contentHash": "1742def8d553bae2ee5b8a9cd8a5e54ea4f509e5d2989b77fda0415623f4ced7",
+    "question": "1’den 10’a numaralı 10 çuval küp şeker var. Yalnız bir çuvaldaki bütün küpler 9 gram, diğer çuvallardaki küpler 10 gram. Çuvallardan istediğin kadar küp alabilirsin. Dijital teraziyi yalnız bir kez kullanarak hafif küplerin bulunduğu çuvalı nasıl belirlersin?",
+    "answer": "Birinci çuvaldan 1, ikinciden 2, üçüncüden 3, bu şekilde onuncudan 10 küp alıp hepsini birlikte tart. Toplam 55 küpün hepsi normal olsaydı 550 gram gelirdi. Hafif çuvalın numarası j ise ondan j tane hafif küp alınmıştır; ölçüm 550 − j gram olur. 550’den kaç gram eksikse hafif çuvalın numarası odur.",
+    "editNote": "Birinci odaya bir şeker vb. çözümü doğrudan veren replik, video ve ödül çıkarıldı; tek ölçüm ve serbest örnek sayısı korunuyor.",
+    "originalQuestion": "Açıklamadaki soru:\nNumaralı 10 çuval küp şekerin birinde bütün küpler 1 gram hafif. Normal küp 10 gram, sahte küp 9 gram. Dijital terazi yalnızca bir kez kullanılabilir. Tek tartıda sahte çuvalı nasıl bulursun?\n\nHer çuvaldan birer küp tartmak işe yaramıyor. Cevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu on çuvaldan biri sahte, bütün küpleri hafif!\nhikmet: Normal küp on gram, sahtesi dokuz. Bu terazinin pili tek tartılık.\nhikmet: Küplerden istediğin kadar alabilirsin. Sahte çuvalı tek tartıda nasıl bulursun?\ndefne: Her çuvaldan birer küp tartarım!\nhikmet: Doksan dokuz gram çıkar. Biri sahte ama hangisi?\nnecmi: Birinci odaya bir şeker, ikinciye iki, üçüncüye üç koyarım.",
+    "originalAnswer": "defne: Buldum! Her çuvaldan numarası kadar alırım!\ndefne: Birinciden bir, ikinciden iki küp.\ndefne: Onuncudan on. Hepsi normalse beş yüz elli gram.\ndefne: Eksik gram, sahte çuvalın numarasını verir!\nhikmet: Emin olmak için bir kez daha tartalım.",
+    "previousAudit": {
+      "id": "B-041",
+      "questionHash": "e01ac610af6def62857ea643033460bf95a19caf20443873111b2e2177c005cf",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kuralli-plan",
+      "referenceStatus": "gecerli",
+      "solution": "i numaralı çuvaldan i küp al; toplamı tart.550 gramdan kaç gram eksikse sahte çuvalın numarası odur.",
+      "reasoning": "1+…+10=55 küp normalde550 gramdır. Sahte çuval j ise j tane birer gram eksik küp bulunur, sonuç550-j gramdır.",
+      "evidence": [
+        "Açıklamadaki soru:\nNumaralı 10 çuval küp şekerin birinde bütün küpler 1 gram hafif. Normal küp 10 gram, sahte küp 9 gram. Dijital terazi yalnızca bir kez kullanılabilir. Tek tartıda sahte çuvalı nasıl bulursun?",
+        "defne: Buldum! Her çuvaldan numarası kadar alırım!\ndefne: Birinciden bir, ikinciden iki küp.\ndefne: Onuncudan on. Hepsi normalse beş yüz elli gram.\ndefne: Eksik gram, sahte çuvalın numarasını verir!\nhikmet: Emin olmak için bir kez daha tartalım."
+      ],
+      "hiddenAssumptions": [
+        "Terazinin gram çözünürlüğü ve550 gram kapasitesi olduğu varsayılır."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Dijital tartı ölçüm verir; eşit kollu terazi değildir."
+    }
+  },
+  {
+    "id": "B-049",
+    "sourceAuditId": "B-049",
+    "contentHash": "1887edbc975154de5822f4c8993e56022eb6d06b75c5d1ed17f4a95cdbbed880",
+    "question": "Necmi bugün tam 100 bardak çay dağıttığını söylüyor. Ofisteki 14 kişinin her biri en az bir bardak içmiş ve hiçbiri bir başkasıyla aynı sayıda bardak içmemiş. Bu bilgiler birlikte doğru olabilir mi?",
+    "answer": "Hayır. İçilen miktarları küçükten büyüğe sırala. Farklı ve pozitif tam sayılar olduklarından en küçük miktar en az 1, ikincisi en az 2, devamı da sırasıyla en az 3, ..., 14 olmalıdır. Toplam en az 1+2+…+14=105 bardaktır. Bu yüzden 100 bardak yetmez. Gerçek miktarların mutlaka 1'den 14'e kadar olduğu söylenmiyor; 105, mümkün en küçük toplamdır.",
+    "editNote": "Soru verileri tam; yeni koşul eklenmedi. Kaynak cevaptaki herkes farklıysa mutlaka 1..14 içmiştir yanlış kesinliği, en az 105 alt sınır kanıtıyla düzeltildi. Ödül ve basamak ipucu çıkarıldı; kökün cevabı düzeltme yetkisiyle dahil edildi.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi bugün tam 100 bardak çay dağıttı. 14 kişilik ofiste herkes en az bir çay içti ve kimse bir başkasıyla aynı sayıda içmedi. Necmi doğru saymış mı?\n\nCevap videonun sonunda.\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi bugün tam yüz bardak çay dağıtmış!\nhikmet: On dört kişiyiz. Herkes en az bir çay içti, kimse aynı sayıda içmedi.\nhikmet: Necmi doğru mu saymış?\nhikmet: Bilirsen bir çay da sana.\ndefne: Olur! Kimine az, kimine çok verir.\nhikmet: Hadi bakalım, dağıt da görelim.\nnecmi: Her basamak bir öncekinden bir şeker fazla ister.",
+    "originalAnswer": "defne: Buldum! Necmi yanlış saymış!\ndefne: Herkes farklıysa biri bir, biri iki, biri de on dört bardak içmiştir.\ndefne: Birden on dörde kadar toplarsan yüz beş çıkar. Yüz bardak yetmez!\nhikmet: Necmi, eksik beş bardak nerede?",
+    "previousAudit": {
+      "id": "B-049",
+      "questionHash": "f76d92f054a42d30dfd1eb5cd637c3d2a246772bb39c072010e1f8e79914ce0c",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "duzelt",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "kismi",
+      "solution": "Hayır; en az105 bardak gerekir.",
+      "reasoning": "14 farklı pozitif tam sayının en küçük toplamı1+2+…+14=14×15/2=105tir;100 olamaz.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi bugün tam 100 bardak çay dağıttı. 14 kişilik ofiste herkes en az bir çay içti ve kimse bir başkasıyla aynı sayıda içmedi. Necmi doğru saymış mı?",
+        "defne: Buldum! Necmi yanlış saymış!\ndefne: Herkes farklıysa biri bir, biri iki, biri de on dört bardak içmiştir.\ndefne: Birden on dörde kadar toplarsan yüz beş çıkar. Yüz bardak yetmez!\nhikmet: Necmi, eksik beş bardak nerede?"
+      ],
+      "hiddenAssumptions": [
+        "Çay miktarı bardak tam sayısı olarak sayılıyor."
+      ],
+      "counterexample": "1..13 ve20de farklı pozitif sayılardır; son kişinin mutlaka14içtiği çıkmaz. Bu örnek100ü yine mümkün kılmaz.",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "Farklı pozitif bardak sayılarının en küçük olası toplamı1+…+14=105tir. Gerçek sayılar mutlaka1..14değildir.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Dağıtılan bütün çayların bu14 kişiye içirildiği anlatımından hareketle."
+    }
+  },
+  {
+    "id": "B-050",
+    "sourceAuditId": "B-050",
+    "contentHash": "1603c7f755a9069fa1279b7bdae7c95d4b468aa16714db5c77ff5fe7e10704d4",
+    "question": "Ofisteki kişiler bazı arkadaşlarıyla bayramlaşıyor. Bayramlaşma karşılıklı ve iki kişi en fazla bir kez bayramlaşabiliyor. Defterde, tek sayıda kişiyle bayramlaşan tam 5 kişi bulunduğu yazıyor. Bütün bayramlaşmaları tek tek saymadan bunun yanlış olduğunu nasıl anlarsın?",
+    "answer": "Herkesin bayramlaştığı kişi sayısını toplarsan her bayramlaşma iki kişide birer kez sayıldığı için toplam çifttir. Çift sayıların toplamı çifttir; tek sayıların toplamının da çift olması için tek sayıların adedi çift olmalıdır. Dolayısıyla tek sayıda kişiyle bayramlaşanların adedi 5 olamaz.",
+    "editNote": "Karşılıklılığı açık eden son Necmi benzetmesi ve ofis atışması çıkarıldı; bayramlaşmanın karşılıklı ilişki olması mevcut anlamı açık yazıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nBayram sabahı ofiste herkes bazı arkadaşlarıyla bayramlaştı; iki kişi en fazla bir kez bayramlaşabiliyor. Hikmet Bey \"Tek sayıda kişiyle bayramlaşan tam 5 kişi var\" diyor. Defne hiçbir şey saymadan \"Olamaz\" diyor. Neden?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bayramlaşma defterini tuttum: kim kiminle bayramlaşmış!\nhikmet: İki kişi en fazla bir kez bayramlaşır.\nhikmet: Defterde tek sayıda kişiyle bayramlaşan tam beş kişi var. Doğru mu?\ndefne: Defteri baştan sayalım; kim kiminle bayramlaşmış?\nhikmet: Saymadan bil, defterde yüzlerce satır var!\nnecmi: Ben kimin elini sıktıysam, o da benim elimi sıktı.",
+    "originalAnswer": "defne: Buldum! Beş olamaz!\ndefne: Her bayramlaşma iki kişinin sayısına birer ekler. Herkesin sayısını toplarsan hep çift çıkar.\ndefne: Bu toplam çiftse, tek sayıların adedi de çift olmalı. Beş ise tek!\nhikmet: Defterde bir kişiyi eksik yazmışım.",
+    "previousAudit": {
+      "id": "B-050",
+      "questionHash": "d383e16254f147d064c3a9dc4852691b8bbad90224a3863b62d7a3639992e0d5",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Tek sayıda kişiyle bayramlaşanların sayısı çift olmalıdır.",
+      "reasoning": "Her karşılıklı bayramlaşma toplam kişi sayılarına2 ekler; derece toplamı çifttir. Tek derecelilerin sayısı tek olursa toplam tek olur. Bu yüzden5 olamaz.",
+      "evidence": [
+        "Açıklamadaki soru:\nBayram sabahı ofiste herkes bazı arkadaşlarıyla bayramlaştı; iki kişi en fazla bir kez bayramlaşabiliyor. Hikmet Bey \"Tek sayıda kişiyle bayramlaşan tam 5 kişi var\" diyor. Defne hiçbir şey saymadan \"Olamaz\" diyor. Neden?",
+        "defne: Buldum! Beş olamaz!\ndefne: Her bayramlaşma iki kişinin sayısına birer ekler. Herkesin sayısını toplarsan hep çift çıkar.\ndefne: Bu toplam çiftse, tek sayıların adedi de çift olmalı. Beş ise tek!\nhikmet: Defterde bir kişiyi eksik yazmışım."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Basit el sıkışma değişmezi."
+    }
+  },
+  {
+    "id": "B-055",
+    "sourceAuditId": "B-055",
+    "contentHash": "6fd893eecc80f9ece372532066eb81387f0109e780b897d15f48bed4df5edc56",
+    "question": "Beş lambanın hepsi başlangıçta sönük. Her hamlede tam iki farklı lambanın düğmesine basılıyor: yanan sönüyor, sönük yanıyor. Kaç hamle sonunda beşinin de yanması sağlanabilir?",
+    "answer": "Hiçbir hamle sayısıyla sağlanamaz. Bir hamle iki sönük lambayı yakarsa yanan sayısı 2 artar; iki yananı söndürürse 2 azalır; biri yanık biri sönükse değişmez. Başlangıçta 0 olan sayı daima çift kalır. Beş tek olduğundan bütün lambalar aynı anda yanamaz.",
+    "editNote": "Soru verileri parite kanıtına yeterli. Kaynak cevabın üç lamba olsaydı üç vapurda yanardı yanlış son repliği çıkarıldı; yeni koşul eklenmedi. Vapur/yılbaşı dekoru ve cevap kapakta ifadesi kaldırıldı; iki farklı düğme doğal hamle anlamıyla yazıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nEski iskelede 5 lamba var, hepsi sönük. Her gelen vapurun kaptanı tam iki lambanın düğmesine basar: yanan lamba söner, sönük lamba yanar. Lâl yılbaşı gecesi beş lambanın hepsinin yanmasını istiyor. Kaç vapur gelmesi gerekir?\n\nCevap kapakta: asla. Peki neden?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu eski iskelede beş lamba var, beşi de sönük.\nhikmet: Her vapurun kaptanı gelince tam iki düğmeye basar.\nhikmet: Yanan lamba söner, sönük lamba yanar.\nhikmet: Lâl yılbaşında beşinin de yanmasını istiyor. Bahse girelim: kaç vapur gerekir?\ndefne: Üç vapur yeter, ikişerden altı düğme!\nhikmet: Üçüncü vapur beşinciyi yakar ama birinciyi söndürür.",
+    "originalAnswer": "defne: Buldum! Beşi asla yanmaz!\ndefne: Her vapur yanan sayıyı iki artırır, iki azaltır ya da değiştirmez.\ndefne: Sıfırdan başlayan sayı daima çift kalır. Beş ise tek!\nhikmet: El feneri sayılmaz! Kural üç lamba olsa, üç vapurda yanardı.",
+    "previousAudit": {
+      "id": "B-055",
+      "questionHash": "468553e76e20eaa209228c7223182eedf5ef03e921c401110fa0c941d09867aa",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "duzelt",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "kismi",
+      "solution": "Asla.",
+      "reasoning": "Bir hamle yananların sayısını+2,0 veya-2 değiştirir. Başlangıç0 çift olduğundan hep çift kalır;5e ulaşamaz.",
+      "evidence": [
+        "Açıklamadaki soru:\nEski iskelede 5 lamba var, hepsi sönük. Her gelen vapurun kaptanı tam iki lambanın düğmesine basar: yanan lamba söner, sönük lamba yanar. Lâl yılbaşı gecesi beş lambanın hepsinin yanmasını istiyor. Kaç vapur gelmesi gerekir?",
+        "defne: Buldum! Beşi asla yanmaz!\ndefne: Her vapur yanan sayıyı iki artırır, iki azaltır ya da değiştirmez.\ndefne: Sıfırdan başlayan sayı daima çift kalır. Beş ise tek!\nhikmet: El feneri sayılmaz! Kural üç lamba olsa, üç vapurda yanardı."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "0dan başlayıp her hamlede iki düğme çevrilirse3lambanın tümünün yanması da pariteyle imkânsızdır.",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "Ana parite kanıtını koru; son replikteki3lamba3vapurda yanardı cümlesini çıkar. Üç lamba da tek sayıdır ve aynı kuralla hepsi yanamaz.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Düğmelerin iki farklı lamba olması doğal yorum; aynı lambaya iki basış da pariteyi değiştirmez."
+    }
+  },
+  {
+    "id": "B-056",
+    "sourceAuditId": "B-056",
+    "contentHash": "ae452407df068075df643c6ce82ccfb28fd99dbc6f061ed1bbfd139c53ad9fe9",
+    "question": "Necmi pazar günleri durağa rastgele bir saatte geliyor ve ilk gelen otobüse biniyor. Kadıköy otobüsü de Üsküdar otobüsü de tam 10 dakikada bir, dakikası dakikasına geçiyor. Necmi 10 pazarın 9 unda Kadıköy’e gitmiş. İki hattın sefer sıklığı aynıyken bu sonucu açıklayan nasıl bir tarife düzeni olabilir?",
+    "answer": "Kadıköy otobüsü her 10 dakikalık dönemin başında, Üsküdar otobüsü ondan 1 dakika sonra geçiyor olabilir. Üsküdar otobüsünden sonraki 9 dakikada durağa gelenin sıradaki otobüsü Kadıköy olur; Kadıköy otobüsünden sonraki 1 dakikada gelenin sıradaki otobüsü Üsküdar olur. Geliş zamanı döneme eşit yayılıyorsa Kadıköy olasılığı 9/10’dur. Bu, anlatılan sonucu açıklar; yalnız 10 gözlem tarifenin mutlaka böyle olduğunu veya gerçek olasılığın tam 9/10 olduğunu kanıtlamaz.",
+    "editNote": "Kaynana/niyet yan hikâyesi çıkarıldı. Yeni tarife soru koşulu yapılmadı; cevapta ipuçlarıyla uyumlu olası mekanizma ve düzgün geliş modelinin koşullu olasılığı ayrıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi pazar günleri durağa rastgele bir saatte gelip ilk gelen otobüse biniyor. Kadıköy otobüsü de Üsküdar otobüsü de tam 10 dakikada bir geçiyor. Ama Necmi on pazarın dokuzunda Kadıköy'e gidiyor. Otobüsler dakikası dakikasına geliyor. Neden?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi'nin kaynanası ona küsmüş, sebebi bir otobüs!\nhikmet: Necmi durağa hep rastgele gelir, ilk gelen otobüse biner.\nhikmet: Kadıköy de Üsküdar da tam on dakikada bir geçiyor.\nhikmet: Ama on pazarın dokuzunda annesine, Kadıköy'e gidiyor. Neden?\ndefne: Necmi bilerek Kadıköy otobüsünü bekliyor!\nhikmet: Yemin ediyor, ilk gelene biniyor.\nnecmi: Durakta tabela var ama ben hiç bakmam.",
+    "originalAnswer": "defne: Buldum! Otobüsler arka arkaya geliyor!\ndefne: Üsküdar otobüsü, Kadıköy otobüsünden hep bir dakika sonra geçiyor.\ndefne: Üsküdar'a bir dakikalık şans kalıyor, Kadıköy'e dokuz dakikalık!\nhikmet: Necmi, kayınvalidene giderken saatine bak.",
+    "previousAudit": {
+      "id": "B-056",
+      "questionHash": "9203bcaa6953191f540040959fe0be0b10b92c8e8fbb26431998f7e36eb2015f",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "deney-olasilik",
+      "referenceStatus": "gecerli",
+      "solution": "Üsküdar otobüsü Kadıköyden1 dakika sonra geçiyor olabilir.",
+      "reasoning": "Örneğin Kadıköy00,10,20; Üsküdar01,11,21de gelsin. Her10 dakikalık dönemin9 dakikasında sıradaki otobüs Kadıköy,1 dakikasında Üsküdardır. Düzgün rastgele gelişte olasılıklar9/10 ve1/10 olur.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi pazar günleri durağa rastgele bir saatte gelip ilk gelen otobüse biniyor. Kadıköy otobüsü de Üsküdar otobüsü de tam 10 dakikada bir geçiyor. Ama Necmi on pazarın dokuzunda Kadıköy'e gidiyor. Otobüsler dakikası dakikasına geliyor. Neden?",
+        "defne: Buldum! Otobüsler arka arkaya geliyor!\ndefne: Üsküdar otobüsü, Kadıköy otobüsünden hep bir dakika sonra geçiyor.\ndefne: Üsküdar'a bir dakikalık şans kalıyor, Kadıköy'e dokuz dakikalık!\nhikmet: Necmi, kayınvalidene giderken saatine bak."
+      ],
+      "hiddenAssumptions": [
+        "Rastgele gelişin düzgün dağılımı belirtilmemiş.",
+        "On pazarın dokuzu gözlemi kesin olasılık değildir; eşit aralıklı fazlarda da tesadüfen görülebilir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "Sonlu örneklemde tesadüfi9/10 dağılım"
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Bir dakikalık faz farkı bütün önemli bilgileri açıklar ve kabul edilebilir olası mekanizmadır. On pazar gözlemi tek başına faz farkını ölçmez;9/10ancak düzgün rastgele gelişte olasılıktır."
+    }
+  },
+  {
+    "id": "B-057",
+    "sourceAuditId": "B-057",
+    "contentHash": "465e54ed6f90637a7c7b8a385ba0add9b77b6185cfb09bbf52bd073aacdae736",
+    "question": "Hikmet Bey muhasebeden bilgi işleme geçiyor. Şirkete kimse girip çıkmıyor, kimse yaş almıyor; buna rağmen iki birimin de yaş ortalaması yükseliyor. Bu nasıl olabilir?",
+    "answer": "Hikmet Bey muhasebenin önceki ortalamasından genç, bilgi işlemin önceki ortalamasından yaşlı olabilir. Ortalamanın altındaki kişiyi muhasebeden çıkarmak kalanların ortalamasını artırır; hedef ortalamanın üstündeki kişiyi bilgi işleme eklemek orayı da yükseltir. Örneğin muhasebe 40 ve 60, bilgi işlem 20 ve 30 yaşlarında kişilerden oluşsun. 40 yaşındaki geçerse ortalamalar 50’den 60’a ve 25’ten 30’a yükselir.",
+    "editNote": "Dedeler/torunlar benzetmesiyle verilen çözüm ipucu çıkarıldı. Sayısal örnek soruya yeni bilgi değil cevaba doğrulayıcı tanık olarak eklendi.",
+    "originalQuestion": "Açıklamadaki soru:\nHikmet Bey muhasebeden bilgi işleme geçti. Kimse yaş almadı, kimse işe girip çıkmadı. Ama iki birimin de yaş ortalaması yükseldi. Bu nasıl olur?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Ben birim değiştirdim, iki birim de yaşlandı!\nhikmet: Muhasebeden bilgi işleme geçtim. Kimse yaş almadı, kimse girip çıkmadı.\nhikmet: Ama iki birimin de yaş ortalaması yükseldi. Bu nasıl olur?\ndefne: İmkânsız! Biri artarsa öteki azalır!\nhikmet: Hesap makinesi yalan söylemez, bak.\nnecmi: Ben dedemlerin masasında genç, torunların masasında yaşlıyım.",
+    "originalAnswer": "defne: Buldum! Siz ikisinin arasındasınız!\ndefne: Muhasebenin ortalamasından gençsiniz, bilgi işleminkinden yaşlısınız.\ndefne: Siz gidince muhasebe yaşlandı, gelince bilgi işlem yaşlandı!\nhikmet: Demek ki her yerde ortalamayı ben bozuyorum.",
+    "previousAudit": {
+      "id": "B-057",
+      "questionHash": "65b79bcee9685b5ebb75c758cc98f4f502d4bd0e8cc03b5c5c18dcb12f3013c3",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Hikmet muhasebe ortalamasından genç, bilgi işlem ortalamasından yaşlıdır.",
+      "reasoning": "Ortalamanın altındaki kişiyi çıkarınca kaynak ortalaması artar; hedef ortalamasının üstündeki kişiyi ekleyince hedef de artar. Örneğin muhasebe40,60; bilgi işlem20,30 olsun.40 yaşındaki geçerse50→60 ve25→30 olur.",
+      "evidence": [
+        "Açıklamadaki soru:\nHikmet Bey muhasebeden bilgi işleme geçti. Kimse yaş almadı, kimse işe girip çıkmadı. Ama iki birimin de yaş ortalaması yükseldi. Bu nasıl olur?",
+        "defne: Buldum! Siz ikisinin arasındasınız!\ndefne: Muhasebenin ortalamasından gençsiniz, bilgi işleminkinden yaşlısınız.\ndefne: Siz gidince muhasebe yaşlandı, gelince bilgi işlem yaşlandı!\nhikmet: Demek ki her yerde ortalamayı ben bozuyorum."
+      ],
+      "hiddenAssumptions": [
+        "Kimse girip çıkmadı ifadesi şirket kadrosu için okunmalı; birim için okunursa aktarımın kendisiyle çelişir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Kaynak birimde aktarım sonrası en az bir kişi kalmalı."
+    }
+  },
+  {
+    "id": "B-068",
+    "sourceAuditId": "B-068",
+    "contentHash": "a2e984f1a8ab2d70c8fb51085181270c5d9ee805be557b4484f2087fbdcd6816",
+    "question": "Dört bardak çay var: demli şekerli, demli şekersiz, açık şekerli, açık şekersiz. Hikmet Bey bir kâğıda gizlice bir dem durumu ve bir şeker durumu yazdı. Yalnız bu iki özellikten tam birine uyan çayları içiyor; ikisine birden uyanı ve hiçbirine uymayanı içmiyor. Demli şekerli bardağı içtiğine göre öbür üç bardaktan hangisini kesinlikle içer?",
+    "answer": "Açık şekersizi. Demli şekerli tam bir özelliğe uyuyorsa kâğıtta ya demli-şekersiz ya da açık-şekerli yazıyordur. Açık şekersiz her iki ihtimalde de tam bir özelliğe uyar. Diğer iki bardaksa ihtimallerden birinde iki, diğerinde sıfır özellik eşleştirir; onlar için aynı garanti yoktur.",
+    "editNote": "İki ihtimali deneyin biçimindeki doğrudan çözüm ipucu ve bardakları tekrar sayan diyalog çıkarıldı; bütün özel-veya koşulu korunuyor.",
+    "originalQuestion": "Açıklamadaki soru:\nTezgâhta dört bardak çay var: demli şekerli, demli şekersiz, açık şekerli, açık şekersiz. Hikmet Bey bir kâğıda gizlice bir dem ve bir şeker durumu yazdı. Yazdığı iki özellikten yalnızca birine uyan çayı içiyor; ikisine de uyanı da hiçbirine uymayanı da içmiyor.\n\nDemli şekerli bardağı içti. Öbür üç bardaktan hangisini kesinlikle içer?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu kâğıda gizlice iki şey yazdım: çayın demini ve şekerini.\ndefne: Açık şekersiz, açık şekerli.\ndefne: Demli şekersiz, demli şekerli.\nhikmet: Yazdığım iki özellikten yalnızca birine uyan çayı içerim.\nhikmet: İkisine de uyanı içmem. Hiçbirine uymayanı da içmem.\nnecmi: Şansımı deniyorum. Demli ve şekerli.\nhikmet: Evet, bu bardağı içerim.\ndefne: Kâğıtta ne yazdığını hâlâ bilmiyoruz.\nhikmet: Geriye üç bardak kaldı. Hangisini kesinlikle içerim?\nnecmi: Kâğıtta yazanlar için yalnızca iki ihtimal var. İkisini de deneyin.",
+    "originalAnswer": "defne: Buldum! Açık ve şekersiz olanı.\ndefne: Kâğıtta ya demli şekersiz ya da açık şekerli yazıyor. İkisinde de açık şekersiz yalnızca birine uyar.",
+    "previousAudit": {
+      "id": "B-068",
+      "questionHash": "f21b241a3cd0111f14f7b527337c5ff745f82e9b7dc191026c3b953e05db9eef",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Açık şekersiz.",
+      "reasoning": "Demli şekerli tam bir özellik eşleştiriyorsa kâğıt demli-şekersiz veya açık-şekerli yazıyordur. Açık şekersiz her iki ihtimalde de tam bir özellik eşleştirir; diğer iki bardak bir ihtimalde0 öbüründe2 eşleşir.",
+      "evidence": [
+        "Açıklamadaki soru:\nTezgâhta dört bardak çay var: demli şekerli, demli şekersiz, açık şekerli, açık şekersiz. Hikmet Bey bir kâğıda gizlice bir dem ve bir şeker durumu yazdı. Yazdığı iki özellikten yalnızca birine uyan çayı içiyor; ikisine de uyanı da hiçbirine uymayanı da içmiyor.",
+        "defne: Buldum! Açık ve şekersiz olanı.\ndefne: Kâğıtta ya demli şekersiz ya da açık şekerli yazıyor. İkisinde de açık şekersiz yalnızca birine uyar."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "İki olası gizli çift yeterlidir."
+    }
+  },
+  {
+    "id": "B-069",
+    "sourceAuditId": "B-069",
+    "contentHash": "a093e4678b18ce38a23b146b7c377b5e67881ec5f32d4587af969f7a7a0fe917",
+    "question": "12 kişi üç sıra ve dört sütun halinde oturuyor; adım sayılarının hepsi farklı. Her sıranın en az yürüyenini seçince bu üç kişinin en çok yürüyeni Defne oluyor. Her sütunun en çok yürüyenini seçince bu dört kişinin en az yürüyeni Necmi oluyor. Defne mi, Necmi mi daha çok yürümüştür; yoksa bilinemez mi?",
+    "answer": "Necmi daha çok yürümüştür. Defne’nin sırası ile Necmi’nin sütununun kesişimindeki kişinin adım sayısı x olsun. Defne kendi sırasının en az yürüyeni olduğundan Defne≤x. Necmi kendi sütununun en çok yürüyeni olduğundan x≤Necmi. Dolayısıyla Defne≤Necmi. Kesişim Defne veya Necmi’nin kendisi olabilir; ara eşitsizlikler bu yüzden katı olmak zorunda değildir. Ama Defne ile Necmi ayrı kişiler ve bütün sayılar farklı olduğundan sonuç Defne<Necmi olur.",
+    "editNote": "Soru koşulları değiştirilmedi. Kaynak cevabın kesişim kişisini mutlaka ikisinin arasında katı sayan kanıt hatası zayıf eşitsizliklerle düzeltildi. Tek koltuk ipucu çıkarıldı; sonuç yeni kanıt eklemeden aynı kaynak verilerinden ispatlandı.",
+    "originalQuestion": "Açıklamadaki soru:\n12 kişi 3 sıra ve 4 sütun hâlinde oturuyor. Herkesin bugünkü adım sayısı farklı. Önce her sıranın en az yürüyeni ayağa kalkıyor; bu üç tembelin en çok yürüyeni Defne. Herkes oturuyor, sonra her sütunun en çok yürüyeni kalkıyor; bu dört şampiyonun en az yürüyeni Necmi.\n\nKimsenin sayısını bilmiyoruz. En çalışkan tembel mi çok yürüdü, en tembel şampiyon mu? Yoksa bilinemez mi?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Sayılara bakmadan kimin çok yürüdüğünü bulacağız.\nhikmet: Herkesin sayısı farklı.\nhikmet: Her sıranın en az yürüyeni kalksın.\ndefne: Üç tembelin en çok yürüyeni benim.\nhikmet: Her sütunun en çok yürüyeni kalksın.\nnecmi: Dört şampiyonun en az yürüyeni benim.\nhikmet: En çalışkan tembel mi çok yürüdü, en tembel şampiyon mu?\nnecmi: Bence bu kadarla bilinemez.\ndefne: Bilinir. İkimizi birden ilgilendiren tek bir koltuk var.",
+    "originalAnswer": "defne: Buldum! Necmi daha çok yürüdü.\ndefne: Benim sıramla Necmi'nin sütununun kesiştiği koltuğa bakın. O kişi benden çok, Necmi'den az yürüdü.",
+    "previousAudit": {
+      "id": "B-069",
+      "questionHash": "12dca71e389d4d87673c3a9723bc11aa0e5e472f935f489cbf54eca129935cd7",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "duzelt",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "kismi",
+      "solution": "Necmi daha fazla yürümüştür.",
+      "reasoning": "Defnenin satırı ile Necminin sütununun kesişimindeki sayı x olsun. Defne satır minimumu olduğundan Defne≤x; Necmi sütun maksimumu olduğundan x≤Necmi. Farklı kişiler ve herkesin sayısı farklı olduğundan Defne<Necmi.",
+      "evidence": [
+        "Açıklamadaki soru:\n12 kişi 3 sıra ve 4 sütun hâlinde oturuyor. Herkesin bugünkü adım sayısı farklı. Önce her sıranın en az yürüyeni ayağa kalkıyor; bu üç tembelin en çok yürüyeni Defne. Herkes oturuyor, sonra her sütunun en çok yürüyeni kalkıyor; bu dört şampiyonun en az yürüyeni Necmi.",
+        "defne: Buldum! Necmi daha çok yürüdü.\ndefne: Benim sıramla Necmi'nin sütununun kesiştiği koltuğa bakın. O kişi benden çok, Necmi'den az yürüdü."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "Defne ve Necmi aynı sıradaysa kesişimdeNecmi oturabilir; o kişi Necmiden az yürüdü sözü yanlış olur, ana sonuç yine doğrudur.",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "Kesişimdeki kişi için Defne≤x≤Necmi yaz; kesişim Defne veya Necminin kendi koltuğu olabilir. İki kişinin farklı ve sayılarının farklı olmasından sonuç Defne<Necmidir.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Sayıları bilmek gerekmez."
+    }
+  },
+  {
+    "id": "B-070",
+    "sourceAuditId": "B-070",
+    "contentHash": "27e6128a50088c810f05189f0c588275bc50e07666569e4e8b2c3ee1febe122b",
+    "question": "Masada 1’den 9’a numaralı dokuz taş var. İki kişi sırayla birer taş alıyor. Elindeki herhangi üç taşın toplamı 15 olan kazanıyor. Bu oyunun, çocukken oynanan hangi tanıdık oyunla aynı kazanma yapısına sahip olduğunu gösterebilir misin?",
+    "answer": "XOX. Sayıları 2-7-6 / 9-5-1 / 4-3-8 biçiminde 3×3 kareye yerleştir. Her satır, sütun ve köşegen 15 eder. 1–9 sayıları içindeki toplamı 15 olan farklı üçlülerin 8’inin tamamı bu 3 satır, 3 sütun ve 2 köşegendir. Taş almak o sayının hücresine işaret koymaya, 15 yapmak bir kazanma çizgisini tamamlamaya karşılık gelir. İki oyun böylece aynı karar ve kazanma yapısına sahiptir.",
+    "editNote": "Yüzkez beraberlik ve sekizüçlü sayın ipucu kaldırıldı; asıl sayı seçme kuralları korundu. Somut sihirli kare açıklaması cevaba eklenerek yalnız sonuç söylemekten kaçınıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nMasada 1'den 9'a dokuz taş var. İki kişi sırayla birer taş alıyor; elindeki herhangi üç taşın toplamı 15 olan kazanıyor. Yüz kez oynadılar, hepsi berabere bitti.\n\nNecmi: \"Bunu çocukken hep oynardınız, yalnız adı başkaydı.\" Bu aslında hangi oyun?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Necmi yeni bir oyun getirdi. Birden dokuza, dokuz taş.\nnecmi: Sırayla birer taş alıyoruz. Elindeki herhangi üç taşın toplamı on beş olan kazanır.\ndefne: Yüz kez oynadık. Hepsi berabere kaldı.\nnecmi: Bunu çocukken hep oynardınız. Yalnız adı başkaydı.\nhikmet: Bu aslında hangi oyun?\nnecmi: On beş eden üçlüleri sayın. Sekiz tane çıkacak.",
+    "originalAnswer": "defne: Buldum! XOX.\ndefne: Dokuz taşı sihirli kareye dizin. On beş eden her üçlü bir sıra olur.",
+    "previousAudit": {
+      "id": "B-070",
+      "questionHash": "35efc9a4c34c75d78444b4a3f19d3a2013862abec53b54629827830debe1b68c",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Üç taş / XOX (tic-tac-toe).",
+      "reasoning": "Sayıları2-7-6 /9-5-1 /4-3-8 sihirli karesine yerleştir.15 eden8 üçlü tam olarak3 satır3 sütun2 köşegendir. Sayı seçmek hücreye işaret koymaya,15 yapmak üçlü dizmeye eşittir.",
+      "evidence": [
+        "Açıklamadaki soru:\nMasada 1'den 9'a dokuz taş var. İki kişi sırayla birer taş alıyor; elindeki herhangi üç taşın toplamı 15 olan kazanıyor. Yüz kez oynadılar, hepsi berabere bitti.",
+        "defne: Buldum! XOX.\ndefne: Dokuz taşı sihirli kareye dizin. On beş eden her üçlü bir sıra olur."
+      ],
+      "hiddenAssumptions": [
+        "Türkçede üç taş adı taşların taşınabildiği farklı oyun için de kullanılır; burada yerleştirmeli XOX kastedilir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "XOX eşlemesi doğru; sihirli kare örneği2-7-6/9-5-1/4-3-8verilerek8kazandıran üçlü somutlaştırılmalı."
+    }
+  },
+  {
+    "id": "B-075",
+    "sourceAuditId": "B-075",
+    "contentHash": "819dad472f06240c075571c2d0785f6657c7327f31cdf867d78a82dafc2df2dd",
+    "question": "Necmi köprü girişinden köprü uzunluğunun 3/8’i kadar ilerlemişken arkasından sabit hızla bir tren geliyor; tren henüz köprüye girmemiş. Necmi o anda sabit 10 km/saat hızla geri koşsa köprünün girişine trenle aynı anda, ileri koşsa köprünün çıkışına trenle aynı anda varacak. Trenin hızı kaçtır?",
+    "answer": "40 km/saat. Necmi geri koşsa köprü uzunluğunun 3/8’ini alırken tren girişe gelir. Aynı sürede ileri koşsaydı başlangıçtaki 3/8 konumundan 6/8 konumuna ulaşırdı. O andan çıkışa kalan köprü uzunluğunun 2/8’ini koştuğu sürede tren köprünün tamamını geçer. Trenin hızı Necmi’ninkinin 1÷(2/8)=4 katıdır; 4×10=40 km/saat.",
+    "editNote": "Trenin sabit hızı ve henüz köprüye girmemiş olması caption+diyalogdan birlikte korundu. İleri koşsa tren girerken neredeydi ipucu kaldırıldı; sabit koşu hızı mevcut 10 km/saat varsayımının açık yazımıdır.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi demiryolu köprüsünün 3/8'ündeyken arkasından tren geliyor; tren henüz köprüye girmemiş. Geri koşsa köprünün girişine, ileri koşsa çıkışına trenle aynı anda varacak. Necmi saatte 10 km koşuyor.\n\nTren saatte kaç km gidiyor?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Dün demiryolu köprüsünden geçiyordum. Köprünün sekizde üçündeyken arkamdan tren sesi geldi.\nhikmet: O an tren köprüye girmiş miydi?\nnecmi: Henüz girmemişti, sabit hızla geliyordu. Hemen geri koşsam girişe, hemen ileri koşsam çıkışa trenle aynı anda varırdım.\nnecmi: Ben saatte on kilometre koşarım.\nhikmet: Sence tren saatte kaç kilometre gidiyordu?\ndefne: Necmi ileri koşsaydı, tren köprüye girerken nerede olurdu?",
+    "originalAnswer": "defne: Buldum! Saatte kırk kilometre.\ndefne: Tren girişe varınca Necmi sekizde altıda olurdu. Kalan sekizde ikiyi koşarken tren bütün köprüyü geçer.",
+    "previousAudit": {
+      "id": "B-075",
+      "questionHash": "1be2843748916ce952e68a99e6a4674f052029353db78f3a1cdcd922d1eccec2",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "40 km/saat.",
+      "reasoning": "Köprü uzunluğu L, koşu hızı u=10, trenin başlangıçta girişe uzaklığı d olsun. Geri koşma süresi3L/(8u)=d/v. İleri koşma süresi5L/(8u)=(d+L)/v. Farkından L/v=2L/(8u), yani v=4u=40 çıkar.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi demiryolu köprüsünün 3/8'ündeyken arkasından tren geliyor; tren henüz köprüye girmemiş. Geri koşsa köprünün girişine, ileri koşsa çıkışına trenle aynı anda varacak. Necmi saatte 10 km koşuyor.",
+        "defne: Buldum! Saatte kırk kilometre.\ndefne: Tren girişe varınca Necmi sekizde altıda olurdu. Kalan sekizde ikiyi koşarken tren bütün köprüyü geçer."
+      ],
+      "hiddenAssumptions": [
+        "Necminin her iki yönde sabit10 hızla koştuğu varsayılıyor."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Tren köprüye girerken Necmi ileri yönde köprünün6/8ine ulaşır."
+    }
+  },
+  {
+    "id": "B-081",
+    "sourceAuditId": "B-081",
+    "contentHash": "f6cc8df08cd79f6c901263684d136d6fa2a5659f9a1a540f56fc66de5de75b70",
+    "question": "Hikmet Bey’in ilk maçından beri bütün tavla maçlarındaki galibiyet oranı her maçtan sonra hesaplanıyor; beraberlik yok. Ocakta oran %75’in altındaydı, aralıkta üstündeydi. Aradaki bir maçın sonunda oranın tam %75 olması zorunlu mu, yoksa bu değeri atlamış olabilir mi?",
+    "answer": "Tam %75 olması zorunlu. Galibiyet sayısı W, yenilgi sayısı L olsun. Oran %75 iken W = 3 L olur. W − 3 L farkı önce negatif, sonra pozitiftir. Bir galibiyet bu tam sayıyı yalnız 1 artırır, bir yenilgi 3 azaltır. Negatiften pozitife çıkarken +1 adımla 0’ı atlayamaz. Demek ki bir maç sonunda W = 3 L, yani galibiyet oranı tam %75 olmuştur.",
+    "editNote": "Kaça kaç düşün ipucu ve kahve atışması çıkarıldı; bütün maç geçmişi, her maç sonrası hesap ve beraberlik yokluğu korunuyor. Yüzde gerçek orandır, yuvarlatılmış gösterge değil.",
+    "originalQuestion": "Açıklamadaki soru:\nKahvede Kerem, her tavla maçından sonra Hikmet Bey'in ilk maçından beri bütün maçlarındaki galibiyet oranını tahtaya yazıyor; tavlada beraberlik yok. Ocakta oran %75'in altındaydı, aralıkta üstünde.\n\nNecmi: \"Arada bir maçtan sonra oran tam %75 olmuş olmalı.\" Defne: \"Atlamış olabilir.\" Kim haklı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Her maçımdan sonra Kerem, ilk maçımdan beri toplam galibiyet oranımı tahtaya yazar.\ndefne: Beraberlik yok. Ocakta oranınız yüzde yetmiş beşin altındaydı.\nhikmet: Aralıkta yüzde yetmiş beşin üstüne çıktım.\nnecmi: Demek ki oran bir ara tam yüzde yetmiş beş olmuş.\ndefne: Atlamış olabilir. Bu oran tek maçta sıçrayabilir.\nhikmet: Hanginiz haklı?\nnecmi: Yüzde yetmiş beş, kaça kaç demek? Önce onu düşünün.",
+    "originalAnswer": "defne: Buldum! Necmi haklı.\ndefne: Yüzde yetmiş beş, galibiyetin yenilginin üç katı olması. Üç katın altından üstüne bir galibiyetle atlanmaz; tam üç katına basılır.",
+    "previousAudit": {
+      "id": "B-081",
+      "questionHash": "123b957f3e0a70830db71dc837e364388dd714c027c79d4fdc99be5479841309",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Necmi haklı.",
+      "reasoning": "W galibiyet L yenilgi için yüzde75 eşitliği W=3Ldir. W-3L başlangıçta negatif, sonda pozitiftir. Kazanılan maç bu tam sayıyı yalnız1 artırır; kayıp3 azaltır. Negatiften pozitife çıkarken0ı atlayamaz.",
+      "evidence": [
+        "Açıklamadaki soru:\nKahvede Kerem, her tavla maçından sonra Hikmet Bey'in ilk maçından beri bütün maçlarındaki galibiyet oranını tahtaya yazıyor; tavlada beraberlik yok. Ocakta oran %75'in altındaydı, aralıkta üstünde.",
+        "defne: Buldum! Necmi haklı.\ndefne: Yüzde yetmiş beş, galibiyetin yenilginin üç katı olması. Üç katın altından üstüne bir galibiyetle atlanmaz; tam üç katına basılır."
+      ],
+      "hiddenAssumptions": [
+        "Oranlar tam değer olmalı; yuvarlanmış yüzde gösterimi aynı iddiayı desteklemez."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Genel sürekli oran varsayımı değil tamsayı adımı kanıtıdır."
+    }
+  },
+  {
+    "id": "B-083",
+    "sourceAuditId": "B-083",
+    "contentHash": "3c88e6fc36dd608b085f1dd736df92c36c6b2d8bd1e09ccc139f792bcac300d3",
+    "question": "Necmi ile Defne on el taş-kâğıt-makas oynadı. Necmi toplam 3 taş, 6 makas ve 1 kâğıt; Defne 2 taş, 4 makas ve 4 kâğıt attı. Hiçbir elde ikisi aynı hamleyi yapmadı. Kim kaç el kazandı?",
+    "answer": "Necmi 7, Defne 3 el kazandı. Defne’nin 4 makasına, Necmi’nin taş veya kâğıdı gelmiş olmalı. Necmi’de toplam tam 3 taş ve 1 kâğıt bulunduğundan bunların hepsi Defne’nin makaslarına karşı oynandı. Necmi taşlarla 3 el kazandı, kâğıtla 1 el kaybetti. Kalan 6 makası Defne’nin 2 taşı ve 4 kâğıdına geldi: 2 kayıp, 4 galibiyet. Toplam Necmi 3+4=7, Defne 1+2=3 kazanır.",
+    "editNote": "Hamle toplamları ve beraberlik olmaması korundu; hangi makas neye geldi ipucu, bahis ve diyalog tekrarları çıkarıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi ile Defne on el taş-kâğıt-makas oynadı. Kerem yalnızca kimin ne attığını yazdı: Necmi 3 taş, 6 makas, 1 kâğıt; Defne 2 taş, 4 makas, 4 kâğıt. Hiçbir elde ikisi aynı şeyi atmadı.\n\nKim kaç el kazandı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bulaşığı kim yıkayacak? On el taş, kâğıt, makas oynayın.\ndefne: Kerem merakından kazananı değil, ikisinin attıklarını yazıyor.\nnecmi: Ben üç taş, altı makas, bir kâğıt attım.\ndefne: Ben iki taş, dört makas, dört kâğıt attım.\nhikmet: Hiçbir elde ikiniz aynı şeyi atmadınız. Kim kaç el kazandı?\nnecmi: Benim altı makasım, Defne'nin hangi hamlelerine denk geldi?",
+    "originalAnswer": "defne: Buldum! Necmi yedi, ben üç.\ndefne: Necmi'nin altı makası benim taşlarıma ve kâğıtlarıma geldi. Benim dört makasım da onun taşlarına ve kâğıdına.",
+    "previousAudit": {
+      "id": "B-083",
+      "questionHash": "f8b35258c80c0d86c56302ece1f959f2e66de977bb632f4592fd3d5580d211ba",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Necmi7, Defne3 el kazanır.",
+      "reasoning": "Defnenin4 makasına Necminin en çok3 taşı ve1 kâğıdı karşılık gelebilir; dolayısıyla hepsi tam bu biçimde eşleşir. Necminin1 kâğıdı Defne makasına,3 taşı Defne makasına gider. Geriye Necminin6 makası ile Defnenin2 taşı4 kâğıdı kalır. Necmi3+4=7, Defne1+2=3 kazanır.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi ile Defne on el taş-kâğıt-makas oynadı. Kerem yalnızca kimin ne attığını yazdı: Necmi 3 taş, 6 makas, 1 kâğıt; Defne 2 taş, 4 makas, 4 kâğıt. Hiçbir elde ikisi aynı şeyi atmadı.",
+        "defne: Buldum! Necmi yedi, ben üç.\ndefne: Necmi'nin altı makası benim taşlarıma ve kâğıtlarıma geldi. Benim dört makasım da onun taşlarına ve kâğıdına."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "El sıralaması gerekmiyor."
+    }
+  },
+  {
+    "id": "B-086",
+    "sourceAuditId": "B-086",
+    "contentHash": "051c57ab4a7a1fc110fc56d703a997dc392e40ff02c79bd16c9150fafe9626a1",
+    "question": "Bir şirket servisi duraksız dört sefer yaptı; her yolcu yalnız bir seferde bindi. Şoför, sefer başına ortalama tam 7 yolcu taşıdığını söylüyor. Binen yolcuların her biri ise 'Benim seferimde, ben dahil, 14 yolcu vardı' diyor. Herkes doğru söylediğine göre dört seferde kaçar yolcu vardı?",
+    "answer": "İki seferde 14'er, iki seferde sıfır yolcu vardı; seferlerin sırası belirlenemez. Şoför toplam 4×7=28 yolcu taşıdı. Dolu her seferin en az bir yolcusu vardır ve onun doğru ifadesi o seferde 14 kişi olduğunu gösterir. Toplam 28 kişi, iki dolu sefer eder. Kalan iki boş sefer hakkında konuşacak yolcu yoktur.",
+    "editNote": "Şoför her seferi sayar, yolcu hangisini anlatır ipucu çıkarıldı. Duraksızlık, bir kez binme ve bütün tanıkların doğruluğu korundu.",
+    "originalQuestion": "Açıklamadaki soru:\nŞirket servisi bugün 4 sefer yaptı; duraksız, herkes bir kez bindi. Şoför \"Sefer başına ortalama tam 7 yolcu taşıdım\" diyor. Binen her yolcu tek tek aynı şeyi söylüyor: \"Benim seferimde, ben dahil, 14 yolcu vardı.\" Herkes doğru söylüyor.\n\nDört seferde kaçar yolcu vardı?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Dört seferde, sefer başına ortalama yedi yolcu taşıdım.\ndefne: Herkese tek tek sordum. Hepsi aynı sayıyı söyledi: \"Benim seferimde, ben dahil, on dört yolcu vardı.\"\nhikmet: Servis duraksız; herkes bir kez bindi.\nnecmi: Yalan var! Ortalama yediyse herkes on dört diyemez.\ndefne: Kimse yalan söylemiyor. Dört seferde kaçar yolcu vardı?\ndefne: Şoför her seferi sayar. Yolcu hangisini anlatır?",
+    "originalAnswer": "defne: Buldum! On dört, on dört, sıfır, sıfır.\ndefne: Dört seferde toplam yirmi sekiz yolcu var; on dörtlük iki sefer eder. Boş seferi anlatacak kimse yok.",
+    "previousAudit": {
+      "id": "B-086",
+      "questionHash": "37105935d2ab773b20b1bfcacc959dcb1b930ae4423038eaa3d866e96b380700",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Sırası belirlenemeyen14,14,0,0 yolcu.",
+      "reasoning": "Şoför toplam4×7=28 yolcu taşımış. Dolu her seferde en az bir tanık vardır ve o tanığın sözü o seferin14 yolculu olduğunu söyler.28/14=2 dolu, kalan2 boş sefer olmalıdır.",
+      "evidence": [
+        "Açıklamadaki soru:\nŞirket servisi bugün 4 sefer yaptı; duraksız, herkes bir kez bindi. Şoför \"Sefer başına ortalama tam 7 yolcu taşıdım\" diyor. Binen her yolcu tek tek aynı şeyi söylüyor: \"Benim seferimde, ben dahil, 14 yolcu vardı.\" Herkes doğru söylüyor.",
+        "defne: Buldum! On dört, on dört, sıfır, sıfır.\ndefne: Dört seferde toplam yirmi sekiz yolcu var; on dörtlük iki sefer eder. Boş seferi anlatacak kimse yok."
+      ],
+      "hiddenAssumptions": [
+        "Şoför yolcu sayısına dahil değildir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "Bu sayıların bütün sıra permütasyonları"
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Boş seferin yolcu tanığı yoktur."
+    }
+  },
+  {
+    "id": "B-088",
+    "sourceAuditId": "B-088",
+    "contentHash": "8d2b8eb69d4a9bf39d56d822686617f684d3a92866a6a6169b23c5e2a1c56561",
+    "question": "Dört arkadaşın her biri başka birinin hesabını ödeyecek. Her hesabın bir ödeyeni olacak; kimse kendi hesabını ödemeyecek. Herkes kimin hesabını ödeyeceğini öğrenecek fakat kendi hesabını hangi arkadaşının ödediğini bilmeyecek. Masada bir sepet, peçeteler, bir kalem ve üstünde 1, 2, 3, 4 yazan dört boş hesap kılıfı var. Bunu nasıl düzenleyebilirler?",
+    "answer": "Peçetelere 1, 2, 3, 4 yazıp katlarlar. Herkes sepetten bir numara çeker ve yalnız kendisi okur. Sonra herkes adını bir sonraki numaralı kılıfa gizlice koyar; 4'ü çeken adını 1 numaralı kılıfa koyar. Herkes kendi çektiği numaralı kılıftaki adı gizlice okur ve o kişinin hesabını, ötekiler işlemi izlemeden öder. Kılıflara isim koyma ve okumalar da başkaları tarafından izlenmez. Her isim bir kez yerleşir ve kimse kendi adını bulmaz. n numarasını çeken, önceki numarayı çekenin adını öğrenir; kendi hesabını ödeyen sonraki numaranın sahibiyse kalan iki kişiden hangisi olduğunu bilemez.",
+    "editNote": "Hesap kavgası ve başarısız tekil yeniden-çekme konuşması çıkarıldı. Gizli işlem, çekilen numaralı kılıf ve tekrarsız numaralar çözümün işlem adımları olarak açıklandı; yeni özel kanıt eklenmedi.",
+    "originalQuestion": "Açıklamadaki soru:\nDört iş arkadaşı lokantada her seferinde \"Ben ödeyeceğim!\" diye yarım saat hesap kavgası ediyor. Bu sefer Hikmet Bey bir kural koyuyor: herkes başka birinin hesabını ödeyecek, kimse kendi hesabını ödemeyecek, herkes yalnızca kimin hesabını ödeyeceğini bilecek ve kimse kendi hesabını kimin ödediğini bilmeyecek, Hikmet Bey dahil. Masada bir ekmek sepeti, peçeteler, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört boş hesap kılıfı var. Sepetten isim çekip kendini çekenin geri atması işe yaramıyor: son çeken kendini çekerse sepette başka isim kalmıyor.\n\nBunu nasıl yaparlar?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Bırakın, bu hesabı ben ödeyeceğim!\nhikmet: Her seferinde kavga ediyoruz. Bu sefer herkes başka birinin hesabını ödeyecek.\nhikmet: Kendi hesabını kimin ödediğini kimse bilmeyecek; ben dahil.\nnecmi: Herkes sepetten bir isim çeksin. Kendini çeken geri atsın, yeniden çeksin.\ndefne: Olmaz, son çeken kendini çekerse sepette isim kalmaz. Nasıl yapacağız?",
+    "originalAnswer": "defne: Buldum! İsim değil, numara çekeceğiz.\ndefne: Herkes gizlice bir numara çeker; adını bir sonraki numaranın kılıfına koyar, dördü çeken birinciye. Sonra herkes kendi kılıfını açar, okur, geri koyar.",
+    "previousAudit": {
+      "id": "B-088",
+      "questionHash": "c9388c1a7c9068fd4685fd90ea0f4fb823b9c4c48451aff70683d51dacba8cdc",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kuralli-plan",
+      "referenceStatus": "gecerli",
+      "solution": "Her kişi gizlice farklı1..4numaradan birini alır; adını döngüde bir sonraki numaralı kılıfa gizlice koyar. Herkes kendi çektiği numaralı kılıftaki adı okuyup o kişinin hesabını gizlice öder.",
+      "reasoning": "Her numara bir kez alındığından her kılıfta tek ad vardır. Kişinin adı kendi kılıfına değil komşusuna gittiğinden öz ödeme yoktur. nnumaralı kişi n−1numarayı çekenin adını öğrenir; kendi hesabını ödeyen n+1numaranın sahibi kalan iki kişiden hangisi olduğunu bilemez.4lü döngünün hiçbir sahibi diğer numara eşleşmelerini görmemelidir.",
+      "evidence": [
+        "Açıklamadaki soru:\nDört iş arkadaşı lokantada her seferinde \"Ben ödeyeceğim!\" diye yarım saat hesap kavgası ediyor. Bu sefer Hikmet Bey bir kural koyuyor: herkes başka birinin hesabını ödeyecek, kimse kendi hesabını ödemeyecek, herkes yalnızca kimin hesabını ödeyeceğini bilecek ve kimse kendi hesabını kimin ödediğini bilmeyecek, Hikmet Bey dahil. Masada bir ekmek sepeti, peçeteler, bir kalem ve üstünde 1, 2, 3 ve 4 yazan dört boş hesap kılıfı var. Sepetten isim çekip kendini çekenin geri atması işe yaramıyor: son çeken kendini çekerse sepette başka isim kalmıyor.",
+        "defne: Buldum! İsim değil, numara çekeceğiz.\ndefne: Herkes gizlice bir numara çeker; adını bir sonraki numaranın kılıfına koyar, dördü çeken birinciye. Sonra herkes kendi kılıfını açar, okur, geri koyar."
+      ],
+      "hiddenAssumptions": [
+        "Numaralar tekrarsız çekilir; isim koyma ve ödemeler başkaları tarafından izlenmez.",
+        "Kendi kılıfı ifadesi kişinin çektiği numaralı kılıftır; önceden kimliğine bağlı kılıf değildir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "İsimleri gizlice çekip birisi kendini çekerse herkesin yeniden çekmesi; başarılı turda kimse ödeyenini belirleyemez."
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Referans ilk çözümden farklı ama4lü gizli döngüyle geçerli. Gizli koyma/okuma işlemi açıklamada somutlaştırılmalı."
+    }
+  },
+  {
+    "id": "B-090",
+    "sourceAuditId": "B-090",
+    "contentHash": "fe5803638780124b4557e405d43d681da39c5951c6798f58bbaf3161b479377b",
+    "question": "Defne ile Necmi 300 liralık bir pide alıyor. Defne 200, Necmi 100 lira ödedi. Pide kesilmemiş; terazi yok ve kimse diğerinin kesimine güvenmiyor. Pidenin farklı bölümlerine verdikleri değer de aynı değil. Her biri, kendi gözünde en az parası oranındaki payı aldığından nasıl emin olabilir?",
+    "answer": "Necmi pideyi kendi gözünde eşit üç parçaya böler. Defne kendi gözünde en değerli iki parçayı seçer, kalan Necmi’nin olur. Necmi hangi parça kalırsa kalsın kendi değerlemesine göre tam üçte bir alır. Defne’nin üç parçaya verdiği değerlerin toplamı bütün pidenin değeridir; en düşük değerli parça bunun en çok üçte biri olabilir. Diğer ikisini seçtiğinde kendi gözünde en az üçte iki alır. Ters yöntem de geçerli: Defne kendi gözünde eşit üç parça keser, Necmi en değerli birini seçer.",
+    "editNote": "Biri keser öbürü seçer yanlış ikiye bölme önerisi ve kesen payını bilmeli ipucu çıkarıldı; 2:1 ödeme ve öznel adalet koşulları korundu. İki geçerli plan birlikte belirtildi.",
+    "originalQuestion": "Açıklamadaki soru:\nPide salonunda kesilmemiş, uzun bir kıymalı pide 300 lira. Defne 200, Necmi 100 lira verdi. Hikmet Bey: \"Herkes parası kadar alsın.\" Ama kimse kimsenin bıçağına güvenmiyor, terazi yok ve ikisinin pideden zevki farklı. Her biri, kendi gözünde parası kadarını aldığından emin olmalı. Necmi \"Biri keser, öbürü seçer: Defne ikiye kessin, ben seçeyim\" diyor. Defne kabul etmiyor: Necmi büyüğünü seçer, Defne'ye yarısı kalır.\n\nPideyi parası kadar nasıl bölüşürler?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu pide üç yüz lira. Defne iki yüz, Necmi yüz lira verdi.\nhikmet: Herkes kendi gözünde parası kadar alsın. Terazi yok, kimse kimsenin bıçağına güvenmez.\nnecmi: Biri keser, öbürü seçer. Defne ikiye kessin, ben seçeyim.\ndefne: Olmaz, sen büyüğünü seçersin; bana yarısı kalır. Nasıl bölüşeceğiz?\nhikmet: Bence kesen, kendi payını bilmeli.",
+    "originalAnswer": "defne: Buldum! Necmi üçe kessin, ben ikisini seçeyim.\ndefne: Necmi kendi gözünde üç eşit parça keser; ben iki parça seçerim, kalan onun. İkimiz de payımızdan emin oluruz.",
+    "previousAudit": {
+      "id": "B-090",
+      "questionHash": "6afd075738392776d929d318b3a85b06691694e5976065cc968fba998fceec7c",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kuralli-plan",
+      "referenceStatus": "gecerli",
+      "solution": "Necmi kendi değerlemesine göre üç eşit parça keser; Defne kendi gözünde en değerli iki parçayı alır, kalanNecminin olur.",
+      "reasoning": "Necminin kalan parçası kendi gözünde tam1/3tür. Defneye göre üç parçanın toplamı bütün pide değeridir; en az değerli parça toplamın en çok1/3ü olduğundan seçtiği diğer iki parça en az2/3eder. Farklı beğeniler garantiyi bozmaz.",
+      "evidence": [
+        "Açıklamadaki soru:\nPide salonunda kesilmemiş, uzun bir kıymalı pide 300 lira. Defne 200, Necmi 100 lira verdi. Hikmet Bey: \"Herkes parası kadar alsın.\" Ama kimse kimsenin bıçağına güvenmiyor, terazi yok ve ikisinin pideden zevki farklı. Her biri, kendi gözünde parası kadarını aldığından emin olmalı. Necmi \"Biri keser, öbürü seçer: Defne ikiye kessin, ben seçeyim\" diyor. Defne kabul etmiyor: Necmi büyüğünü seçer, Defne'ye yarısı kalır.",
+        "defne: Buldum! Necmi üçe kessin, ben ikisini seçeyim.\ndefne: Necmi kendi gözünde üç eşit parça keser; ben iki parça seçerim, kalan onun. İkimiz de payımızdan emin oluruz."
+      ],
+      "hiddenAssumptions": [
+        "Parçalar mutlaka geometrik uzunluğa göre eşit değildir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "Defne kendi gözünde üç eşit parça keser; Necmi en değerli birini seçer. Defne2/3ünü, Necmi kendi gözünde en az1/3ünü alır."
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "İlk denemedeki kesen/seçen rolleri ters olan yöntem de geçerlidir; referansa uymuyor diye elenmemiştir."
+    }
+  },
+  {
+    "id": "B-091",
+    "sourceAuditId": "B-091",
+    "contentHash": "73f28001bde57d5be48dda1eb60011fd7a944c5ee52b7bd8da917eca48c2c173",
+    "question": "Defne ile Necmi bir kahve makinesine yarı yarıya ortak. Şimdi ayrılacaklar; ikisi de makineyi istiyor. Makine satılmayacak veya sırayla kullanılmayacak: biri makineyi alıp öbürüne para verecek. İkisinin de ödeme gücü var, makineye verdikleri değer farklı ve dış fiyat ya da hakem kullanılmayacak. Her biri kendi gözünde en az yarı payını alacağından nasıl emin olabilir?",
+    "answer": "Biri makinenin toplam değerine bir fiyat koyar; diğeri o fiyatın yarısını ödeyip makineyi almak veya aynı yarı fiyatı alıp makineyi bırakmak arasında seçim yapar. Fiyatı koyan kendi gerçek değerini söylerse, para alsa da makineyi alıp yarı fiyat ödese de kendi gözünde tam yarı değerini korur. Seçen taraf, teklif edilen yarı fiyatı kendi yarı değeriyle karşılaştırarak kendisine en az yarı pay sağlayan seçeneği alır. Fiyatı koyan dürüst olmaya zorlanmış değildir; gerçek değerini söylemek onun iki olası sonuçta da kendi payını güvenceye alma stratejisidir.",
+    "editNote": "İki tarafın yarı ortaklığı, ayrılmaz makine, ödeme gücü ve öznel adalet koşulları korundu; sadece 5000/1000 örnekleri ve pasta benzetmesi çıkarıldı. Kaynak cevabın dürüst fiyata zorlanır yanlış teşvik iddiası düzeltildi; soru için yeni varsayım gerekmiyor, kökün yetkisiyle doğru cevapla dahil edildi.",
+    "originalQuestion": "Açıklamadaki soru:\nDefne ile Necmi, çay ocağına bir Türk kahvesi makinesini yarı yarıya almıştı. Şimdi Defne başka şubeye geçiyor ve makineyi ikisi de istiyor; satmak da sırayla kullanmak da olmaz. Biri makineyi alacak, öbürüne para verecek; ikisinin de ödeyecek parası var. Makinenin değeri ikisinin gözünde farklı: Defne 5.000 lira der, Necmi 1.000. İnternet fiyatı geçmiyor, aracı yok, kimse kimsenin söylediği fiyata güvenmiyor. Necmi yazı tura önerdi; Defne şansa bırakmak istemiyor. Her biri, kendi gözünde makinenin en az yarısı kadarını aldığından emin olmalı.\n\nKimse kazıklanmadan nasıl anlaşırlar?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defne başka şubeye gidiyor. Makineyi ikiniz de istiyorsunuz.\nhikmet: Biri alır, öbürüne para öder. Kimse kendi gözünde kazıklanmaz. İnternet fiyatı geçmez.\nnecmi: Yazı tura atalım. Kazanan alır, değerinin yarısını öder.\ndefne: Olmaz, şansa bırakmam. Ben beş bin derim, sen bin dersin; nasıl anlaşacağız?\nnecmi: Pasta olsa biri keser, öbürü seçerdi.",
+    "originalAnswer": "defne: Buldum! Necmi fiyatı söylesin, ben seçeyim.\ndefne: Ya makineyi o fiyattan alıp yarısını öderim, ya bırakıp yarısını alırım. Necmi dürüst fiyat söylemek zorunda kalır.",
+    "previousAudit": {
+      "id": "B-091",
+      "questionHash": "7cafcd399a80874a5e525af941ccff0d26ec1499064f017fd3398d51ca0f4431",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "duzelt",
+      "solutionType": "kuralli-plan",
+      "referenceStatus": "kismi",
+      "solution": "Biri makinenin tamamına bir değer biçsin; öteki o değerin yarısını verip makineyi alma veya yarısını alıp hakkını satma seçeneğini seçsin.",
+      "reasoning": "Fiyatı koyan kendi değerinin yarısını fiyat yaparsa her iki sonucu da kendince adildir. Seçen kişi makinenin kendi değerinin yarısı ile teklif edilen parayı karşılaştırıp uygun seçeneği alır. Defne5000 derse yarı pay2500; Necmi2500 alıp ayrılır, Defne5000 değerli makine için2500 öder.",
+      "evidence": [
+        "Açıklamadaki soru:\nDefne ile Necmi, çay ocağına bir Türk kahvesi makinesini yarı yarıya almıştı. Şimdi Defne başka şubeye geçiyor ve makineyi ikisi de istiyor; satmak da sırayla kullanmak da olmaz. Biri makineyi alacak, öbürüne para verecek; ikisinin de ödeyecek parası var. Makinenin değeri ikisinin gözünde farklı: Defne 5.000 lira der, Necmi 1.000. İnternet fiyatı geçmiyor, aracı yok, kimse kimsenin söylediği fiyata güvenmiyor. Necmi yazı tura önerdi; Defne şansa bırakmak istemiyor. Her biri, kendi gözünde makinenin en az yarısı kadarını aldığından emin olmalı.",
+        "defne: Buldum! Necmi fiyatı söylesin, ben seçeyim.\ndefne: Ya makineyi o fiyattan alıp yarısını öderim, ya bırakıp yarısını alırım. Necmi dürüst fiyat söylemek zorunda kalır."
+      ],
+      "hiddenAssumptions": [
+        "Söylenen fiyatın stratejik olarak yanlış bildirilmesi seçenin garantisini bozmaz; fiyat koyan kendi garantisi için gerçek değerini seçmelidir."
+      ],
+      "counterexample": "Necmi kendi değeri1000iken4000derse Defne5000değerlediği için2000ödeyip alabilir. Necmi dürüst söylememiş, buna rağmen kendi yarı değerinden çok para almıştır.",
+      "validAlternatives": [
+        "Necmi1000 değer biçer, Defne500 ödeyip alır."
+      ],
+      "questionEdit": "",
+      "answerEdit": "Fiyatı söyleyen dürüst değerini seçerse iki sonuçta da kendi gözünde yarı payını güvenceye alır; dürüst fiyat söylemek zorunda değildir. Diğer kişi seçme hakkıyla korunur.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Aracı veya dış piyasa fiyatı gerekmiyor."
+    }
+  },
+  {
+    "id": "B-105",
+    "sourceAuditId": "B-105",
+    "contentHash": "d8eddf7a1af3b662b7b7743d98583bdbf228dcab7b04f421511f1fbdc53ba42f",
+    "question": "Yabancı bir komedi filminde salon, çoğu espride oyuncu daha cümlesini bitirmeden gülüyor. Kerem ise bir an sonra gülüyor. Geçen hafta yerli bir filmde herkesle aynı anda gülmüştü. Bu farkı, Kerem’in espriyi yavaş anlamasına bağlamadan açıklayan nasıl bir gösterim ve izleme düzeni olabilir?",
+    "answer": "Film altyazılı olabilir. Salonun çoğu esprinin sonunu altyazıdan önceden okuyup oyuncu bitirmeden güler. Filmin dilini bilen Kerem ise repliği dinler ve son sözü duyunca güler. Yerli filmde aynı altyazı-dinleme ayrımı oluşmadığından gecikme kaybolur. Bu mekanizma iki gözlemi birlikte açıklar; Kerem’in salondaki herkesten daha iyi anladığını tek başına kanıtlamaz.",
+    "editNote": "Aşağılayıcı jeton repliği ve en iyi anlayan şeklindeki kanıtlanmamış karakter yorumu çıkarıldı; erken gülme ve yerli film karşılaştırması korundu. Cevap olası mekanizma olarak sınırlandırıldı.",
+    "originalQuestion": "Açıklamadaki soru:\nOfis hep birlikte sinemada; film yabancı bir komedi. Çoğu espride salon, oyuncu daha cümlesini bitirmeden kahkahayı basıyor; Kerem ise hep bir an sonra gülüyor. Necmi: \"Bizim Kerem'in jetonu geç düşüyor.\" Defne: \"Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü. Bu salonda esprileri en iyi anlayan o.\"\n\nKerem neden herkesten sonra gülüyor?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bu oyuncu çok komik!\nnecmi: Bizim Kerem'in jetonu geç düşüyor.\nhikmet: Haklısın; her espride herkesten bir an sonra gülüyor.\ndefne: Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü.\ndefne: Bu salonda esprileri en iyi anlayan o.\nhikmet: O zaman neden hep herkesten sonra gülüyor?",
+    "originalAnswer": "defne: Buldum! Kerem filmin dilini biliyor.\ndefne: Salon espriyi alttaki yazıdan okuyor; Kerem oyuncunun ağzından duyuyor.",
+    "previousAudit": {
+      "id": "B-105",
+      "questionHash": "663e38fd4f743659c376e6eea8ebba67f655fef846f177fdce1a7fc0b8212c1a",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "mekanizmali-olasi",
+      "referenceStatus": "gecerli",
+      "solution": "Kerem yabancı dili dinliyor; diğerleri ekrandaki altyazıyı cümle bitmeden okuyup erken gülüyor olabilir.",
+      "reasoning": "Altyazı esprinin sonunu konuşmadan önce gösterirse okuyanlar erken güler. Dili bilen ve doğal konuşma ritmini izleyen Kerem son sözü bekler; yerli filmde böyle bir zaman farkı olmaz. Bu mekanizma anlatılan farkları birlikte açıklar.",
+      "evidence": [
+        "Açıklamadaki soru:\nOfis hep birlikte sinemada; film yabancı bir komedi. Çoğu espride salon, oyuncu daha cümlesini bitirmeden kahkahayı basıyor; Kerem ise hep bir an sonra gülüyor. Necmi: \"Bizim Kerem'in jetonu geç düşüyor.\" Defne: \"Hiç sanmam. Geçen hafta yerli filmde herkesle aynı anda gülmüştü. Bu salonda esprileri en iyi anlayan o.\"",
+        "defne: Buldum! Kerem filmin dilini biliyor.\ndefne: Salon espriyi alttaki yazıdan okuyor; Kerem oyuncunun ağzından duyuyor."
+      ],
+      "hiddenAssumptions": [
+        "Filmde altyazı olduğu ve Keremin dili bildiği doğrudan verilmemiş; Defnenin en iyi anlayan yorumu olgu değil."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "Kerem altyazıyı daha yavaş okuyor olabilir; bu Defnenin övgüsünü doğrulamaz."
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Altyazı ve dinleme zaman farkı önemli ipuçlarını birlikte bağlayan olağan olası mekanizmadır; tek mümkün geçmiş diye sunulmamalı."
+    }
+  },
+  {
+    "id": "B-106",
+    "sourceAuditId": "B-106",
+    "contentHash": "36728fe4a77c0f455063b7a149bcf659e4e3036da3b712550af665892cd4cd11",
+    "question": "Hikmet Bey bir düğünde yan masadaki adamı tanıdık buluyor, fakat yüzüne uzun uzun bakmasına rağmen kim olduğunu çıkaramıyor. Adam da Hikmet Bey’in gözlerini tanıdık buluyor ama onu çıkaramıyor. Oysa ikisi yirmi yıldır, haftanın beş günü, sabah ve akşam yarımşar saat birbirinden yaklaşık bir metre uzakta bulunuyor. Adam vestiyere yürürken Hikmet Bey arkasından bakınca onu tanıyor. Bu ayrıntıları birlikte açıklayan nasıl bir tanışıklıkları olabilir?",
+    "answer": "Adam, Hikmet Bey’in yıllardır bindiği servisin şoförü; Hikmet Bey de hemen arkasındaki koltukta oturan yolcu olabilir. Sabah-akşam yakınlık düzenli servis yolculuklarıdır. Hikmet Bey yüzünden çok ensesine aşinadır; arkasını görünce onu tanır. Şoförün gözleri tanıdık bulması da Hikmet Beyi dikiz aynasında görmesiyle açıklanabilir. Bu, ipuçlarını bağlayan olağan bir düzendir; aynı görüş düzenini sağlayan başka makul açıklamalar da kabul edilebilir.",
+    "editNote": "Tekrar eden düğün konuşması çıkarıldı. Yirmi yıl, beş gün, iki yarım saat, yakınlık, göz ve arkadan tanıma ipuçları korundu; tek zorunlu geçmiş iddiası kurulmadı.",
+    "originalQuestion": "Açıklamadaki soru:\nHikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"\n\nHikmet Bey bu adamı nereden tanıyor?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Defne, şu yan masadaki adamı ben tanıyorum.\ndefne: Kim o, Hikmet Bey?\nhikmet: İşte onu çıkaramıyorum. Gidip bir bakayım.\nhikmet: Kusura bakmayın, biz sizinle tanışıyor muyuz?\nhikmet: Bu gözleri bir yerden tanıyorum ama çıkaramadım.\ndefne: İkisi yirmi yıldır, haftanın beş günü, sabah yarım saat, akşam yarım saat, birbirinden bir metre uzakta bulunuyor.\nhikmet: Hay Allah, tabii ya! Nasıl da çıkaramadım?\ndefne: Hikmet Bey, bu adamı nereden tanıyorsunuz?",
+    "originalAnswer": "defne: Buldum! Adam, Hikmet Bey'in servis şoförü.\ndefne: Hikmet Bey yirmi yıldır onu arkadan görüyor; adam da onu yalnız dikiz aynasından.",
+    "previousAudit": {
+      "id": "B-106",
+      "questionHash": "c788ed47e8ebb19af201b5597054387be25480254d8b9e1479bda0de917141d2",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "mekanizmali-olasi",
+      "referenceStatus": "gecerli",
+      "solution": "Her iş günü bindiği servisin/otobüsün şoförü olabilir.",
+      "reasoning": "Yolcu sabah akşam yarım saat şoförün hemen arkasındaysa uzun yıllar yakın bulunur ama çoğunlukla ensesini görür. Şoför yolcunun gözlerini aynadan tanır. Arkadan görünüş tanımayı tetikler; iş dışı kıyafet ve bağlam yüz yüze tanımayı zorlaştırır.",
+      "evidence": [
+        "Açıklamadaki soru:\nHikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"",
+        "defne: Buldum! Adam, Hikmet Bey'in servis şoförü.\ndefne: Hikmet Bey yirmi yıldır onu arkadan görüyor; adam da onu yalnız dikiz aynasından."
+      ],
+      "hiddenAssumptions": [
+        "Araç ve oturma düzeni belirtilmemiş; bu bir mekanizma önerisidir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [
+        "Aynı düzenli yolculukta yüzünü değil arkasını gördüğü başka bir yolcu"
+      ],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Düzenli sabah/akşam yolculuk, arkadan tanıma ve göz aşinalığı servisşoförü/dikiz aynası mekanizmasına gider. Olası açıklama olarak kabul. İlk deneme kullanıcı örneğiyle ilgili sonraki mesaj gelmeden tamamlandı."
+    }
+  },
+  {
+    "id": "B-108",
+    "sourceAuditId": "B-108",
+    "contentHash": "dde88109aac07e9cae645f81ab514a466fe051e831affe2005db0e5792ee745a",
+    "question": "Bir oyunda Kerem, Mecnun ve Ferhat üç ifade söylüyor. Kerem: 'Ferhat ile Mecnundan yalnız biri âşık.' Mecnun: 'Kerem ile Ferhattan yalnız biri âşık değil.' Ferhat: 'Ne Kerem ne Mecnun; âşık olan yalnız benim.' Üç ifadeden yalnız biri yanlış. Kim ya da kimler âşık?",
+    "answer": "Kerem ve Mecnun âşık, Ferhat değil. Ferhat doğru söyleseydi yalnız kendisi âşık olurdu. Bu durumda Kerem’in de Mecnun’un da sözü doğru çıkardı; üç doğru olamayacağı için Ferhat’ın sözü yanlıştır. Diğer iki söz doğrudur: Ferhat ile Mecnun zıt, Kerem ile Ferhat da zıt durumdadır. Demek ki Kerem ile Mecnun aynı, Ferhat öteki durumdadır. Ferhat’ın âşık olduğu seçenek, başta elenen yalnız Ferhat âşık durumudur. Geriye Ferhat’ın âşık olmadığı, öteki ikisinin âşık olduğu seçenek kalır.",
+    "editNote": "Ofis provası, oyuncuların rol eşleştirmesi ve hâkim tekrarları çıkarıldı; rol adları ve tek yanlış kuralı korundu. Bütün çıkarım zinciri eklendi.",
+    "originalQuestion": "Açıklamadaki soru:\nOfisin yılbaşı oyunu \"Aşk Mahkemesi\"nin provası yapılıyor. Hâkim Hikmet Bey; sanıklar Ferhat rolünde Necmi, Mecnun rolünde Sinan, Kerem rolünde İsmet. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim Hikmet Bey: \"Üç sanıktan yalnız biri yalan söylüyor.\"\n\nAralarında âşık olan var mı; varsa kim ya da kimler?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Aşk Mahkemesi açılmıştır! Aranızda âşık olan var mı, varsa kim ya da kimler?\ndefne: Yılbaşı oyununun provası: Necmi Ferhat, Sinan Mecnun, bizim İsmet de Kerem oldu.\nhikmet: Sanıklar, sırayla ifade verin. Kâtip Hanım, zabta geçin!\nhikmet: Ferhat ile Mecnun'dan yalnız biri âşık.\nhikmet: Kerem ile Ferhat'tan yalnız biri âşık değil.\nnecmi: Ne Kerem ne Mecnun; âşık olan yalnız benim.\nhikmet: Üç sanıktan yalnız biri yalan söylüyor.",
+    "originalAnswer": "defne: Buldum! Ferhat doğru söyleseydi üçü de doğru olurdu.\ndefne: Yalancı Ferhat; Kerem de Mecnun da âşık.",
+    "previousAudit": {
+      "id": "B-108",
+      "questionHash": "674b15aa61692fed36375d90a92802ce2824085994d4fb61b69ea2ab589dedf6",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Kerem ve Mecnun âşık; Ferhat değil.",
+      "reasoning": "F,K,M âşık olma değişkenleri olsun. Ferhatın sözü F ve değilK ve değilMdir; bu söz doğru olursa öteki iki söz de doğru olur, tek yalancı koşulu bozulur. Dolayısıyla Ferhat yalan, diğer ikisi doğrudur. F ile M farklı; K ile F de farklıdır. K=M=değilF. F doğru seçeneği Ferhat sözünü doğru yapacağından elenir; F yanlış K ve M doğru kalır.",
+      "evidence": [
+        "Açıklamadaki soru:\nOfisin yılbaşı oyunu \"Aşk Mahkemesi\"nin provası yapılıyor. Hâkim Hikmet Bey; sanıklar Ferhat rolünde Necmi, Mecnun rolünde Sinan, Kerem rolünde İsmet. Kerem: \"Ferhat ile Mecnun'dan yalnız biri âşık.\" Mecnun: \"Kerem ile Ferhat'tan yalnız biri âşık değil.\" Ferhat: \"Ne Kerem ne Mecnun; âşık olan yalnız benim.\" Hâkim Hikmet Bey: \"Üç sanıktan yalnız biri yalan söylüyor.\"",
+        "defne: Buldum! Ferhat doğru söyleseydi üçü de doğru olurdu.\ndefne: Yalancı Ferhat; Kerem de Mecnun da âşık."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Rollerin isimleri kullanıldı; gerçek kişiler İsmet ve Sinandır."
+    }
+  },
+  {
+    "id": "B-110",
+    "sourceAuditId": "B-110",
+    "contentHash": "d74d4f05c6da3efcd9a4a51661601c78fd79f8b6fc4a3b924b09e36660610975",
+    "question": "Yan yana beş kapı var: beyaz, kırmızı, mavi, sarı, siyah; soldan sağa sıraları bilinmiyor. Yalnız biri çıkış. Üzerlerindeki beş notun hepsi doğru. Beyaz: 'Çıkış ile aramda yalnız bir kapı var.' Kırmızı: 'Çıkış ile aramda en az bir kapı var.' Mavi: 'Beyaz ve sarı kapılarla aramda en az bir kapı var.' Sarı: 'En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.' Siyah: 'Beyaz kapının solundayım.' Çıkış hangi renk kapıda?",
+    "answer": "Mavi. Yerleri soldan sağa 1–5 diye numarala. Sarı 5'te, beyaz onunla arasında bir kapı olduğundan 3'tedir. Mavi hem 3'ten hem 5'ten en az iki yer uzakta olmalı; yalnız 1 mümkündür. Siyah beyazın solunda boş kalan 2'ye, kırmızı 4'e yerleşir. Çıkış beyazdan iki yer uzakta olduğu için 1 veya 5'tir. Kırmızı 4'le arasında en az bir kapı olması 5'i eler. Çıkış 1'deki mavidir.",
+    "editNote": "Kaçış odası süre baskısı ve adsız tekrarlanan not konuşmaları çıkarıldı; bütün doğru-notlar ve bilinmeyen sıra koşulları korundu. Her yerleştirme adımı açıklandı.",
+    "originalQuestion": "Açıklamadaki soru:\nOfis, Hikmet Bey'in ısmarladığı kaçış odası oyununda. Son odada yan yana beş renkli kapı var: beyaz, kırmızı, mavi, sarı ve siyah; sıraları bilinmiyor. Yalnız biri dışarı açılıyor. Her kapının üstünde bir not var ve notların hepsi doğru. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\"\n\nÇıkış hangi renk kapıda?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Son oda! Beş kapıdan yalnız biri dışarı açılıyor.\ndefne: Kapılar yan yana; her kapının üstünde bir not var. Notların hepsi doğru.\nhikmet: Süre bitiyor! Okuyun bakalım, çıkış hangi renk kapıda?\ndefne: Çıkış ile aramda yalnız bir kapı var.\nnecmi: Çıkış ile aramda en az bir kapı var.\nhikmet: Beyaz ve sarı kapılarla aramda en az bir kapı var.\nnecmi: Beyaz kapının solundayım.\ndefne: En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.",
+    "originalAnswer": "defne: Buldum! Sarı en sağda, beyaz ortada; mavi ancak en solda durur.\ndefne: Beyazdan iki kapı uzakta, kırmızıdan da uzak: çıkış mavi kapı.",
+    "previousAudit": {
+      "id": "B-110",
+      "questionHash": "bc4d8f9d7265ec1d57522a14d922a3d021bb0d20af7c4c4b8c7b2ed0296a3224",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Mavi kapı.",
+      "reasoning": "Sarı5. Beyazla arasında bir kapı olduğundan beyaz3. Mavi hem3ten hem5ten en az2 uzaklıkta olmalı: yalnız1 olur. Siyah beyazın solunda olduğundan2, kırmızı4. Çıkış beyazdan2 uzakta1 veya5tir. Kırmızı4ten en az2 uzak olması5i eler,1 yani mavi kalır.",
+      "evidence": [
+        "Açıklamadaki soru:\nOfis, Hikmet Bey'in ısmarladığı kaçış odası oyununda. Son odada yan yana beş renkli kapı var: beyaz, kırmızı, mavi, sarı ve siyah; sıraları bilinmiyor. Yalnız biri dışarı açılıyor. Her kapının üstünde bir not var ve notların hepsi doğru. Beyaz: \"Çıkış ile aramda yalnız bir kapı var.\" Kırmızı: \"Çıkış ile aramda en az bir kapı var.\" Mavi: \"Beyaz ve sarı kapılarla aramda en az bir kapı var.\" Sarı: \"En sağdaki kapı benim; beyaz kapı ile aramda yalnız bir kapı var.\" Siyah: \"Beyaz kapının solundayım.\"",
+        "defne: Buldum! Sarı en sağda, beyaz ortada; mavi ancak en solda durur.\ndefne: Beyazdan iki kapı uzakta, kırmızıdan da uzak: çıkış mavi kapı."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Sol-sağ sıra mavi,siyah,beyaz,kırmızı,sarı."
+    }
+  },
+  {
+    "id": "B-111",
+    "sourceAuditId": "B-111",
+    "contentHash": "8beca84298e3f44d79bece136f5d81a691129e39be748f534b9da3ec7af519dc",
+    "question": "Elif bir oyun gereği haftanın sabit bir günü doğru, diğer altı günü yalan söylüyor. Üç gün art arda ofise geliyor. İlk gün 'Ben perşembe ve cuma günleri yalan söylerim' diyor. İkinci gün 'Bugün günlerden salı, çarşamba ya da pazar' diyor. Üçüncü gün 'Ben pazartesi ve cumartesi günleri yalan söylerim' diyor. Haftanın hangi günü doğruyu söylüyor?",
+    "answer": "Cuma. Doğru gün salı, çarşamba veya pazar olsaydı hem ilk hem üçüncü söz doğru olur, iki ayrı ziyaret doğru güne denk gelmek zorunda kalırdı; bunlar elenir. Doğru gün pazartesi veya cumartesi olsaydı ilk söz doğru olur, ilk ziyaret o gün olurdu. Ertesi gün salı veya pazar olduğundan ikinci söz de doğru çıkar; bu da olmaz. Geriye perşembe ve cuma kalır. Her ikisinde üçüncü söz doğru, ilk söz yanlıştır; üçüncü ziyaret doğru gündür. Perşembe seçilirse ikinci ziyaret çarşamba olur ve ikinci söz de doğru çıkar. Cuma seçilirse ziyaretler çarşamba-perşembe-cuma olur; ilk iki söz yanlış, son söz doğrudur. Tek uyumlu gün cumadır.",
+    "editNote": "guncel_alti_bolum.json içindeki yeni B-111 kullanıldı. Sözlerin Elif’e ait alıntılar olduğu korundu; bunları anlatan yetişkinlerin kendi sözleri sayılmadı. Haftalık oyun kuralı captiondaki anlatıcı olgusu olarak korundu; tam eleme kanıtı eklendi.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi'nin torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"\n\nElif haftanın hangi günü doğruyu söylüyor?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Benim torunum Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu.\ndefne: Elif üç gün art arda ofise uğradı ve her gün bize bir şey söyledi.\nnecmi: Elif diyor ki: Ben perşembe ve cuma günleri yalan söylerim.\nhikmet: Elif diyor ki: Bugün günlerden salı, çarşamba ya da pazar.\ndefne: Elif diyor ki: Ben pazartesi ve cumartesi günleri yalan söylerim.\nhikmet: Üç gün, üç söz. Elif haftanın hangi günü doğruyu söylüyor?",
+    "originalAnswer": "defne: Buldum! Hiçbirinde doğruyu söylemeseydi birinci ile üçüncü söz çelişirdi.\ndefne: Günler çarşamba, perşembe ve cuma; doğru gün cuma.",
+    "previousAudit": {
+      "id": "B-111",
+      "questionHash": "d6974644a206b0fe80e9c7e647b888ab0703033d6afd5fc32643af71a6df9ddd",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "kesin-mantik",
+      "referenceStatus": "gecerli",
+      "solution": "Cuma.",
+      "reasoning": "İlk sözün doğruluğu doğru günün perşembe/cuma dışında olmasına; üçüncü sözün doğruluğu pazartesi/cumartesi dışında olmasına bağlı. Doğru gün bu dört günün dışındaysa iki ayrı günde doğru söz olur, imkânsız. Perşembe veya cuma ise3.gün doğru gündür: perşembe seçilirse2.gün çarşamba ve ikinci söz doğru çıkarak bozar; cuma seçilirse günler çarşamba-perşembe-cuma olup yalnız son söz doğrudur. Pazartesi/cumartesi seçilirse1.gün doğru,2.gün salı/pazar olur ve ikinci de doğru çıkar. Yalnız cuma kalır.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi'nin torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"",
+        "defne: Buldum! Hiçbirinde doğruyu söylemeseydi birinci ile üçüncü söz çelişirdi.\ndefne: Günler çarşamba, perşembe ve cuma; doğru gün cuma."
+      ],
+      "hiddenAssumptions": [],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Yalancı günlerde bütün cümlenin yanlış olduğu kullanıldı."
+    }
+  },
+  {
+    "id": "B-117",
+    "sourceAuditId": "B-117",
+    "contentHash": "1e410dd76c68e45cf5ff1a257b31fb876814e5b50a19159acdd006cdff725215",
+    "question": "Hikmet dede çocuklarla bahçede Heykel oynuyor: duvara dönüp 'Bir, iki, üç' diyor, sonra arkasını dönüyor; hareket ederken yakalanan başa dönüyor. Sabah hafta sonu oynadıklarında çocuklar, okul çıkışı oynadıklarında dede hep kazanıyor. Bahçe, duvar ve dedenin baktığı yer aynı; gözlüğü veya işitmesi değişmiyor. Günün saati bu farkı nasıl yaratmış olabilir?",
+    "answer": "Okul çıkışı güneş çocukların arkasında olup gölgelerini dedenin baktığı duvara düşürüyor olabilir. Dede arkasına bakmadan gölge hareketlerini görür ve çocukları hareket anında yakalamak için döner. Sabah güneş başka yöndeyken gölgeler duvara düşmez; aynı avantaj oluşmaz. Böylece aynı yer ve aynı duyularla farklı sonuç, ışığın yönü üzerinden açıklanır.",
+    "editNote": "Oyun kuralları, sabah/okul çıkışı karşılaştırması ve değişmeyen gözlem koşulları korundu; diyalog tekrarları çıkarıldı. Duvarın pusula yönü yeni olgu olarak eklenmedi, gölge düzeni olası açıklama olarak verildi.",
+    "originalQuestion": "Açıklamadaki soru:\nHikmet dede torunları Ada ve Efe'yle bahçede \"Heykel\" oynuyor: duvara dönüyor, \"Bir, iki, üç!\" diyor, arkasını dönüyor; kımıldarken yakalanan başa dönüyor. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı.\n\nDede okul çıkışı neden hep kazanıyor?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Bir, iki, üç! Sen kımıldadın, Efe, haydi başa dön!\ndefne: Dede, hafta sonu sabah oynayınca hep biz kazanıyoruz.\ndefne: Okul çıkışı oynayınca hep sen kazanıyorsun!\nhikmet: Bir, iki, üç!\ndefne: Dede, seni yakaladım! Yine biz kazandık.\ndefne: Dede, yoksa gözlüğün mü değişti?\nhikmet: Ne gözlüğüm değişti ne kulağım. Bahçe aynı, duvar aynı, döndüğüm yer de aynı.\ndefne: Abla, dedem okul çıkışı neden hep kazanıyor?",
+    "originalAnswer": "defne: Buldum! Okul çıkışı gölgelerimiz dedemin duvarına düşüyor.\ndefne: Öğleden sonra ışık arkamızdan geliyor; dedem dönmeden kimin kımıldadığını görüyor.",
+    "previousAudit": {
+      "id": "B-117",
+      "questionHash": "da90a7034251535fd754ecc9baa5a69baf9ba42c844c86eca4d72147841c723c",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "mekanizmali-olasi",
+      "referenceStatus": "gecerli",
+      "solution": "Okul çıkışı güneş çocukların arkasında olup hareketli gölgelerini dedenin baktığı duvara düşürüyor olabilir.",
+      "reasoning": "Dede yüzü duvardayken gölgeleri görerek çocukların hareket anını izler ve döner. Sabah güneş diğer yöndeyse gölgeler duvara düşmez; aynı bahçe, duvar, gözlük ve kulakla sonuç farkı açıklanır.",
+      "evidence": [
+        "Açıklamadaki soru:\nHikmet dede torunları Ada ve Efe'yle bahçede \"Heykel\" oynuyor: duvara dönüyor, \"Bir, iki, üç!\" diyor, arkasını dönüyor; kımıldarken yakalanan başa dönüyor. Torunlar: \"Hafta sonu sabah oynayınca hep biz kazanıyoruz, okul çıkışı oynayınca hep sen.\" Bahçe aynı, duvar aynı, dede hep aynı yere dönüyor; ne gözlüğü değişti ne kulağı.",
+        "defne: Buldum! Okul çıkışı gölgelerimiz dedemin duvarına düşüyor.\ndefne: Öğleden sonra ışık arkamızdan geliyor; dedem dönmeden kimin kımıldadığını görüyor."
+      ],
+      "hiddenAssumptions": [
+        "Bahçe yönü, mevsim, güneş açıklığı ve çocuk konumları verilmemiş.",
+        "Hep kazanma fiziksel mekanizmanın zorunlu sonucu değildir."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Günün saati, sabit duvar ve dönmeden yakalama gölge mekanizmasını destekler. Olası açıklama olarak geçerli; görsel görülmüş sayılmadı."
+    }
+  },
+  {
+    "id": "B-121",
+    "sourceAuditId": "B-121",
+    "contentHash": "e1fcd5833285ea2a096c5234e76509816e08eb02f333d502e3b261641ac6fd18",
+    "question": "Necmi şehirde, kardeşi Yusuf kırk kilometre uzaktaki köyde yaşıyor. İkisinin de arabası yok. Köy ile şehir arasında günde bir gidiş-dönüş yapan tek minibüs var; bozuk köy yoluna taksi girmiyor, başka araç işlemiyor. Yusuf şehre inip işini görerek aynı akşam köye dönebiliyor. Necmi ise köye gidince acele etse de bir gece kalıyor. Bunu açıklayan minibüs düzeni nasıl olabilir?",
+    "answer": "Minibüs sabah köyden şehre gelip akşam şehirden köye dönüyor olabilir. Yusuf sabah binip akşam dönüşle evine gider. Şehirdeki Necmi ise köye ancak akşam seferiyle ulaşır; minibüsün yeniden şehre gidişi ertesi sabahtır. Bu yüzden minibüsle dönüş için köyde geceyi geçirmesi gerekir. Şoförün nerede yaşadığını bilmeye gerek yoktur.",
+    "editNote": "Annenin kal/yarın git konuşması ve tekrarlar çıkarıldı; kırk kilometre, araç yokluğu, tek günlük sefer ve iki kardeşin farklı ziyaret sonucu korundu. Zorunluluk minibüs ulaşımı bağlamında açıklandı.",
+    "originalQuestion": "Açıklamadaki soru:\nNecmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı akşam dönebiliyor; Necmi neden köyde en az bir gece kalmak zorunda?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nnecmi: Kardeşim Yusuf köyde oturur, ben şehirde. İkimizin de arabası yok.\nnecmi: Köy kırk kilometre uzakta. Günde bir kez gidip gelen tek bir minibüs var.\nnecmi: Yol bozuk; taksi girmez, minibüsten başka araç işlemez.\nnecmi: Yusuf şehre iner, işini görür, aynı akşam evine döner.\nnecmi: Ama ben köye her gidişimde, acelem olsa da en az bir gece kalmak zorundayım.\ndefne: Kal oğlum, yarın gidersin.\nnecmi: Kalıyorum anne, zaten kalıyorum!\nhikmet: Kardeşin aynı akşam dönüyor; sen neden hep bir gece kalıyorsun?",
+    "originalAnswer": "hikmet: Buldum! Minibüs geceyi köyde geçiriyor.\nhikmet: Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır.",
+    "previousAudit": {
+      "id": "B-121",
+      "questionHash": "c7fb5a647ab6243a2ddeb8fd433cc62ae8972a1167ac162bf06196f5bb309e2f",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "mekanizmali-olasi",
+      "referenceStatus": "gecerli",
+      "solution": "Minibüs sabah köyden şehre, akşam şehirden köye gidiyor.",
+      "reasoning": "Yusuf sabah biner ve akşam dönüşle eve gelir. Necmi şehirden ancak akşam köye gidebilir; aynı aracın sonraki şehir seferi ertesi sabahtır. Dolayısıyla ulaşım düzeni köylüye günübirlik şehir ziyareti, şehirliye gecelik köy ziyareti sağlar.",
+      "evidence": [
+        "Açıklamadaki soru:\nNecmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.",
+        "hikmet: Buldum! Minibüs geceyi köyde geçiriyor.\nhikmet: Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır."
+      ],
+      "hiddenAssumptions": [
+        "Yürüyerek gitme gibi araç dışı yollar fiilen dışlanmamış; zorunluluk minibüsle ulaşım bağlamındadır."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [],
+      "notes": "Günde tek gidiş dönüşün başlangıç tarafı belirleyicidir."
+    }
+  },
+  {
+    "id": "B-122",
+    "sourceAuditId": "B-122",
+    "contentHash": "49e88d953538605f6b49cecc2ffea1585da0259d88a906cf12850dfe8593a6c4",
+    "question": "Hikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün mürekkeple lacivert oluyordu. Dedesi de solaktı: 1920'de on yaşındayken okulda kamış kalem ve mürekkeple yazmasına rağmen eli mürekkebe bulanmıyordu. İkisi kalemi aynı biçimde tutuyordu; mürekkepleri de aynı çabuklukta kuruyordu. Yazdıkları dönemin hangi farkı bunu açıklayabilir?",
+    "answer": "Dede sağdan sola yazıyor olabilir. Türkiye'de 1920'de eski harflerle sağdan sola yazılırken 1970'lerde Latin harfleriyle soldan sağa yazılıyordu. Aynı normal solak tutuşta sağdan sola ilerleyen el henüz yazılmamış boş tarafa gider; soldan sağa ilerleyen el ise yeni yazılan ıslak satırın üstünden geçebilir. Böylece kuruma hızı ve tutuş aynı kalırken yazı yönü, anlatılan mürekkep farkını açıklar.",
+    "editNote": "guncel_alti_bolum.json içindeki yeni B-122 kaynak alındı; Ada hitabı, yaşlı anlatıcı tekrarları çıkarıldı. Tarihler, iki kalem, aynı tutuş ve aynı kuruma koşulu korundu. Tarih/yazı yönü önceki MEB/TDK doğrulamasına dayanır; olası mekanizma evrensel solaklık yasası yapılmadı.",
+    "originalQuestion": "Açıklamadaki soru:\nHikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: 1920'de on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.\n\nDedenin eli neden hiç mürekkebe bulanmıyordu?\n\nSoru aşamasındaki konuşma (çözüm cümlesinden önce):\nhikmet: Dedem de benim gibi solaktı, ama eli hiç mürekkebe bulanmazdı.\nhikmet: Bin dokuz yüz yirmide on yaşındaydı; okulda kamış kalem ve mürekkeple yazardı.\nhikmet: Ben yetmişlerde dolma kalemle yazardım; her gün elimin kenarı lacivert olurdu.\nhikmet: İkimiz de kalemi aynı biçimde tutardık; mürekkeplerimiz de aynı çabuklukta kururdu.\nhikmet: Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı?",
+    "originalAnswer": "hikmet: Buldum! Dedem sağdan sola yazıyordu.\nhikmet: Sol eli boş kâğıda doğru gidiyor, ıslak satırın üstünden hiç geçmiyordu.",
+    "previousAudit": {
+      "id": "B-122",
+      "questionHash": "a716dab97640695f36230cccdf25a4b088d57b3089e5ffe8a5ad0939c40f7230",
+      "reviewer": "Grup3 bağımsız son denetçisi",
+      "decision": "kabul",
+      "solutionType": "mekanizmali-olasi",
+      "referenceStatus": "gecerli",
+      "solution": "Dede1920de Osmanlı harfleriyle sağdan sola yazıyordu; Hikmet Latin harfleriyle soldan sağa.",
+      "reasoning": "Normal solak tutuşta soldan sağa ilerlerken sol el az önce yazılmış mürekkebin üstünden geçebilir. Sağdan sola ilerlerken el satırın henüz yazılmamış tarafında kalır. Aynı tutuş ve kuruma hızıyla farkı yazı yönü açıklar.",
+      "evidence": [
+        "Açıklamadaki soru:\nHikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: 1920'de on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.",
+        "defne: Buldum! Senin deden sağdan sola yazıyordu.\ndefne: Sol eli boş kâğıda doğru gidiyor, ıslak satıra hiç değmiyordu."
+      ],
+      "hiddenAssumptions": [
+        "Okulun yeri ve kullandığı alfabe belirtilmemiş; Türkçe tarih bağlamı destekler.",
+        "Her tutuşta sıfır bulaşma garanti edilmez."
+      ],
+      "counterexample": "",
+      "validAlternatives": [],
+      "questionEdit": "",
+      "answerEdit": "",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "sources": [
+        {
+          "title": "MEB — Harf Devrimi Yıllarından Belgeler",
+          "url": "https://turkmasha.meb.gov.tr/seckiler/harf-devrimi",
+          "supports": "1Kasım1928de Arap harflerinden Latin esaslı Türk alfabesine geçiş."
+        },
+        {
+          "title": "TDK Güncel Türkçe Sözlük — Arap alfabesi",
+          "url": "https://sozluk.gov.tr/gts?ara=Arap+alfabesi",
+          "supports": "Arap alfabesinin sağdan sola yazılması."
+        }
+      ],
+      "notes": "Tarih ve yazı yönü güvenilir kurumsal kaynaklarla doğrulandı. Sağdan sola hareketle sol elin ıslak çizginin ardından sürüklenmemesi geometrik mekanizmadır; bütün solaklarda evrensel sonuç iddia edilmiyor."
+    }
+  }
+]

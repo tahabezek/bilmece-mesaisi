@@ -1,0 +1,46 @@
+[
+  {
+    "id": "G6-029",
+    "sourceAuditId": "P-U11",
+    "contentHash": "7aff39718744f8d60fb629d91fe399c5481ba5372ddd197d9c3e0f4a3f1714eb",
+    "decision": "kabul",
+    "reasoning": "Sarı5→beyaz3; mavi hem3hem5ten en az2uzakta olduğundan1; siyah beyazın solunda boş kalan2; kırmızı4. Beyazın çıkışından2uzaklığı çıkışı1veya5yapar; kırmızı4ten en az2uzaklık5i eler. Sonuçmavi tektir. Yeni cevap bütün yerleştirme ve eleme adımlarını veriyor; sıraların başta bilinmediği ve bütün yazıların doğru olduğu açık.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Önceki600model taramasındaki mantıksal koşullar aynen korunuyor; tekmodel mavi-siyah-beyaz-kırmızı-sarı ve çıkış1=mavi.",
+      "V2cevabın her adımı soru koşuluna tek tek geri bağlandı; cevaba yeni temel ipucu eklenmemiş."
+    ]
+  },
+  {
+    "id": "G6-030",
+    "sourceAuditId": "P-U12",
+    "contentHash": "20a3263dabe2d2df10b1faecc911c0db89876ada525d8b6c01ad958413c93492",
+    "decision": "kabul",
+    "reasoning": "Doğru günün salı/çarşamba/pazar olması1.ve3.ziyaretlerin ikisini de doğru gün yaparak elenir. Pazartesi/cumartesi olması1.ziyareti doğru güne,2.ziyareti de salı/pazara getirir; ikinci söz de doğru olduğundan elenir. Perşembe/cuma seçeneklerinde3.ziyaret doğru gündür; perşembe seçilirse2.ziyaret çarşamba olduğundan ikinci de doğru çıkar. Cuma ve çarşamba-perşembe-cuma dizisi tek kalır. V2artık yalnız uyumlu örnek değil diğer6günün elemesini veriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Önceki49model taramasının bütün koşulları aynı; tek çözüm doğruCuma ve ziyaretlerÇarşamba,Perşembe,Cuma.",
+      "Birleşik yalan cümlenin yalnız bütün olarak yanlış olması kullanıldı; her altifadenin ayrı yalan olması gibi ek kural yok."
+    ]
+  },
+  {
+    "id": "G6-039",
+    "sourceAuditId": "P-D6-A06",
+    "contentHash": "24fa37daf8e95fa6eb9c7916f07ddf23b7e62794df5cffe7dd883cc5205c95c2",
+    "decision": "duzelt",
+    "reasoning": "Yeni koşullar bandın yapıştırıldıktan sonra sökülüp yeniden kullanılmasını ve satıcının ilkuygulama zamanının belirsizliğini kapatıyor. Ancak aynı tek baskı yalnız bandın baskı anında o konumda bulunduğunu gösterir; bandın henüz yapışmamışken damga alıp yırtıktan sonra ilk kez yapıştırılması yasaklanmamış. Baskı zamanı ile ilk yapıştırma zamanı bu dar karşımodelde ayrıdır. Dolayısıyla mevcut hâliyle satıcının damga→yırtık→ilk yapıştırma sırası hâlâ mümkün.",
+    "counterexample": "Saydam bant parçası çıkarılabilir koruyucu altlığı üzerindeyken kâğıdın üstünde sonradan yapıştırılacağı konumda tutulur. Tek damga baskısı hem kâğıda hem bandın üst yüzüne gelir. Henüz yapıştırılmamış bant kaldırılır. Taşıma sırasında zarf yırtılır; aynı parça koruyucu altlığı çıkarılarak eski konuma ilk kez yapıştırılır ve artık hiç sökülmez/kaydırılmaz/değiştirilmez. Son durumda tek baskı çizgileri aynen devam eder, elle tamamlama yoktur. BütünV2açıkkoşulları ve satıcının zaman sırası sağlanır.",
+    "requiredEdit": "Bant ilk kez yapıştırılmadan önce üzerinde hiçbir damga baskısı yoktu koşulunu ekle; yahut kullanılan bant malzemesinin ilk yapıştırmadan önce baskı alamayacağını açık kural yap. Böylece baskı→bant oradaydı çıkarımı, baskıdan önce yapıştırılmıştı sonucuna geçebilir.",
+    "confidence": "yuksek",
+    "tests": [
+      "Eski karşımodel: yapıştırılmış bandı söküp yırtıktan sonra geri yapıştırma artık açıkça yasak; düzeltme bu modeli kapatıyor.",
+      "Yeni karşımodel: baskı sırasında henüz yapıştırılmamış bant. Yapıştırıldıktan sonra hiç oynatılmama koşulunu ihlal etmiyor.",
+      "Tekbaskı, kâğıt+bantüstü kesintisiz çizgi, sonradan elle tamamlama yok ve satıcının ilk yapıştırma ifadesi yeni karşımodelde ayrı ayrı sağlanıyor.",
+      "Önerilen ekkoşul altında bantta baskı ancak ilk yapıştırmadan sonra oluşabilir; satıcının damgadan sonra ilkuygulama sırası çelişir. Bütün zarfın sahte veya satıcının kasıtlı dolandırıcı olduğu yine çıkmaz."
+    ]
+  }
+]

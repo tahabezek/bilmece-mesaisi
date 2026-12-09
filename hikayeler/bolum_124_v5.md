@@ -57,3 +57,27 @@ Sayaç (28,61'den): kartın hemen altında iki cümle yazılı kalır (Elif'in k
 **Süre:** "Buldum!" öncesi 54 kelime (sınır 80). "Buldum!" 38,91 sn (sınır 48). Kesilmiş film ≈ 41 sn.
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Elif'in cümlesi "Benim kız kardeşlerim kaç taneyse, erkek kardeşlerim de o kadar." whisper'da "kaç daha neyse" diye bozulduğu için aynı anlamla "Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var." diye kuruldu. Öbür kardeşlerin merdivende beklediği Elif'in sözüyle verilir ("Öbürleri aşağıda, merdivende bekliyor."); sayısı ve cinsiyeti söylenmez. Soru Hikmet Bey'e sordurulur.
+
+## 6 Ara revizyonu: çocuklar seslendirilmez (YAYIN_KURALLARI §4, 117 dersi)
+
+Yukarıdaki e1, m1, e2, m2 (Emel +28/+50 Hz) ve h2 **geçersiz**. Bütün sözler Hikmet Bey'in; Elif ile Emir'in ağzı hiç oynamaz, kıkırdar, bakar, başını sallar. Yerleşim: Elif x 220, Emir x 500 (iki kişilik planda kenarda yarım yüz kalmasın).
+
+1. Kanca (üçlü): h1 aynen; el öpme aynen. Son kelimede Elif sol koluyla merdiven boşluğunu gösterir, Hikmet Bey oraya bakar.
+2. Merdiven (iki çocuk, kısa plan, balon kuyruksuz): Elif gösterir; bakış kesmesiyle
+3. Hikmet yakın: hm. Elif'in gösterişi sürer, "merdivende" sonrası başını sallar.
+4. İki kişilik (Emir + Hikmet): Emir iki yan adımla yaklaşır, cebinden katlanmış kâğıdı çıkarıp uzatır, elden ele (elVer) Hikmet Bey sol eliyle alır ("Kâğıda"da iki el kâğıtta), Emir ablasının yanına döner. hb. Kâğıdın arka yüzü izleyiciye dönük: yazı görünmez.
+5. Üçlü: he. Hikmet Bey kâğıttan okur; Elif kıkırdar, sonra başını sallar.
+6. İki kişilik: hr. Emir kıkırdar, sonunda başını sallar. (Bu iki planda balon 130 px aşağıda: Emir'in yüzüne binmez.)
+7. Üçlü: h3 aynen. Sayaç planları aynen (kutular "Elif: …", "Emir: …"; Hikmet Bey kâğıdı elinde tutar).
+
+| id | Konuşan | Replik | sn (ölçülen) |
+|---|---|---|---|
+| h1 | Hikmet | Hoş geldiniz çocuklar! Kaç kardeşsiniz, kaç şeker vereyim? | 0,30–4,38 |
+| hm | Hikmet | Demek öbürleri aşağıda, merdivende bekliyor. | 5,38–8,41 |
+| hb | Hikmet | Kâğıda mı yazdınız? Hadi okuyayım bakalım. | 10,01–12,79 |
+| he | Hikmet | Elif yazmış: Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var. | 13,24–18,31 |
+| hr | Hikmet | Emir de yazmış: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar. | 18,76–23,49 |
+| h3 | Hikmet | Siz beni sınıyorsunuz! Durun bakalım; kaç kız, kaç erkek kardeşsiniz? | 23,99–28,97 |
+| d3 | Hikmet | (aynı, arşiv; gap 10,3) | 39,27–41,98 |
+
+**Süre:** "Buldum!" öncesi 52 kelime. "Buldum!" 39,27 sn; kesim ≈ 39,15; kesilmiş film ≈ 41,5 sn. Açıklama metni kâğıt kurgusuna göre güncellendi (iki cümle aynen, "kimse kendini saymıyor" aynen). Bilmece bilgisi: kapıda yalnız ikisi (görüntü + hm), öbürleri merdivende (hm), iki söz aynen, her söz kendi sahibinin kardeşleri için; cevap 4 kız 3 erkek değişmedi.

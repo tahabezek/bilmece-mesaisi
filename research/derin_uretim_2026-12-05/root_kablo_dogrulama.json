@@ -1,0 +1,7 @@
+{
+  "reviewer": "Yapı kolu bağımsız denetçisi",
+  "scope": "R01 beş kablo etiketleme",
+  "allBottomAssignments": 120,
+  "failures": [],
+  "limit": "Cihaz ve kablolar ideal bağlantı yolu modeliyle sınandı. Fiziksel tesisat testi veya yayın onayı değildir."
+}

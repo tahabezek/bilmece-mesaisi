@@ -1,32 +1,37 @@
 {
  "e1": {
-  "key": "a3a733761d0d",
-  "trimmed": "a3a733761d0d",
-  "wkey": "a3a733761d0d",
-  "heard": "Anne ben çalışmaya başlıyorum.",
+  "key": "990153fba398",
+  "trimmed": "990153fba398",
+  "wkey": "990153fba398",
+  "heard": "Hadi kızım, saat sekiz oldu.",
   "words": [
    {
-    "w": "Anne,",
+    "w": "Hadi",
     "t0": 0.0,
-    "t1": 0.3
+    "t1": 0.2
    },
    {
-    "w": "ben",
-    "t0": 0.3,
-    "t1": 0.54
+    "w": "kızım,",
+    "t0": 0.2,
+    "t1": 0.5
    },
    {
-    "w": "çalışmaya",
-    "t0": 0.54,
-    "t1": 1.04
+    "w": "saat",
+    "t0": 0.84,
+    "t1": 1.02
    },
    {
-    "w": "başlıyorum!",
-    "t0": 1.04,
-    "t1": 1.56
+    "w": "sekiz",
+    "t0": 1.02,
+    "t1": 1.44
+   },
+   {
+    "w": "oldu!",
+    "t0": 1.44,
+    "t1": 1.66
    }
   ],
-  "dur": 1.75
+  "dur": 1.88
  },
  "h1": {
   "key": "801bff59aa23",

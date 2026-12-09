@@ -1,0 +1,282 @@
+[
+  {
+    "id": "B-003",
+    "sourceQuestionHash": "6af6efb756ec363b64f6e77c4a25add6390ff33d765bad613909a6b230b73816",
+    "question": "Yunanistan ile Bulgaristan'ın tam arasında ne var? Cevap sınır da değil,Meriç Nehri de değil.",
+    "answer": "Bir kelime oyunu olarak İstanbul: iki ülke adını boşluksuz yan yana yazınca YUNAN[İSTANBUL]GARİSTAN oluşur. İlk adın sonundaki İSTAN ile ikinci adın başındaki BUL birleşir. Bu,coğrafi konum iddiası değildir.",
+    "editNote": "Video,ödül ve diyalog çıkarıldı;cevabı veren başlık kullanılmadı. Kaynaktaki kelime oyunu çözümü korundu. Ham sorunun ile/boşluk gibi başka metinsel okumaları olabileceği iç denetimde kayıtlı."
+  },
+  {
+    "id": "B-007",
+    "sourceQuestionHash": "590680537872dabd060fcaaad5c1ff679e8550ecbc488a35c7a2f0a4381da65e",
+    "question": "Kapısı kapalı bir arşivin içi dışarıdan görünmüyor. Kapının dışında üç şalter var;yalnız biri içerideki eski tip ampulü yakıyor. Şalterleri dışarıdan kullanabiliyorsun,ama arşive yalnız bir kez girebilirsin. Ampulü hangi şalterin yaktığını nasıl bulursun?",
+    "answer": "Önce bütün şalterleri kapatıp ampulün soğuması için yeterince bekle. Birinci şalteri ampulü ısıtacak kadar açık tut,sonra kapat. İkinciyi aç,üçüncüyü kapalı bırak ve içeri gir. Ampul yanıyorsa ikinci şalter;sönük ama sıcaksa birinci;sönük ve soğuksa üçüncü şalter bağlıdır. Işık ve kalan ısı üç ayrı gözlem durumu sağlar.",
+    "editNote": "Mantık kabul;yayın düzeltmesi yalnız çözümü açan sıcak ampulde el ısıtma repliğinin ve tekrarların çıkarılması. Kaynaktaki eski tip ampul ile tek giriş korundu. Başlangıç soğukluğu yeni koşul yapılmadı;planda önce soğutma var."
+  },
+  {
+    "id": "B-008",
+    "sourceQuestionHash": "b66fdc12b7767e60db619f5ea1fd193ad0687b1338a347e73607ab82571213f6",
+    "question": "İki tütsünün her biri tek ucundan yakıldığında tam bir saatte yanıp bitiyor. Düzensiz yandıkları için uzunluklarının yarısı yarım saat anlamına gelmiyor. Tütsüler iki uçtan da yakılabiliyor. Saat kullanmadan ve tütsüleri kesmeden tam 45 dakikayı nasıl ölçersin?",
+    "answer": "İlk tütsünün iki ucunu,ikincinin tek ucunu aynı anda yak. İlk tütsü 30 dakikada biter. O anda ikinci tütsünün tek uçla 30 dakikalık yanma süresi kalmıştır. Onun diğer ucunu da yakarsan kalan kısım 15 dakikada biter. Toplam 30+15=45 dakika ölçülür.",
+    "editNote": "Kaynaktaki iki uçtan yakılabilirlik diyalogdan taşındı;iki uç 30 dakika sonucunu açık eden Necmi repliği çıkarıldı. Düzensiz yanma,saat ve kesme yasakları korundu."
+  },
+  {
+    "id": "B-011",
+    "sourceQuestionHash": "2594ae18b86fec2e8fa8e937196612cea81e2594e705494039a5c780806f0404",
+    "question": "Zifiri karanlıkta masada 20 dosya var;tam 5'i ters duruyor. Hangilerinin ters olduğunu göremiyor,dokunarak da anlayamıyorsun. Dosyaları sayabilir ve istediğini çevirebilirsin. İki yığında ters duran dosya sayısının eşit olmasını nasıl garanti edersin? Yığınların büyüklükleri farklı olabilir.",
+    "answer": "Rastgele 5 dosyayı ayır ve bu 5'inin hepsini çevir. Seçilen grupta başlangıçta k ters dosya varsa,diğer 15 dosyada 5-k ters vardır. Beş dosyanın tümünü çevirmek,seçilen gruptaki ters sayısını da 5-k yapar. Hangilerinin ters olduğunu bilmeden eşitlik sağlanır.",
+    "editNote": "Mantık kabul;çözümü bire bir gösteren beş bardak analojisi çıkarıldı. Sayma/çevirme izni ve iki farklı yığın büyüklüğüne izin korunuyor. P-D4-02 ile aynı mekanizma;tek sürüm seçilmeli."
+  },
+  {
+    "id": "B-017",
+    "sourceQuestionHash": "f0141c4b63085340d852e605c4b1b4f722fc3cd00e73671cbd9d990d443a747b",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:mantık doğru fakat editör değerlendirmesinde hafif tümleyen sayımı ve B-048 mekanizma varyantı olarak zayıf bulundu. Yeni bir temiz öneri gibi yeniden sunulmadı."
+  },
+  {
+    "id": "B-019",
+    "sourceQuestionHash": "c3cfd618ee994594e70488822a00f52e8d1a0c008be92dcf97bef387becb2a69",
+    "question": "Necmi ile Kerem kendi arabalarındayken bir yarış kuralı açıklanıyor:arabası bitişe en son gelen kişi kazanacak. İkisi de kazanmak için başlangıç çizgisinden kıpırdamıyor. Kuralı değiştirmeden,tek cümlelik hangi öneri onları yarıştırır?",
+    "answer": "'Birbirinizin arabasını sürün.' Arabaların sahipleri değişmez. Her sürücü artık rakibinin arabasını önce bitişe götürmek ister;çünkü kendi arabasının geride kalması kendisini kazandırır. Aynı kural,bu kez hızlı sürmeyi teşvik eder.",
+    "editNote": "Çözümü açan yanlış arabaya binme repliği çıkarıldı. Sürücü değişimiyle mülkiyet değişimi karıştırılmadı;kaynak yarış kuralı aynen korundu."
+  },
+  {
+    "id": "B-022",
+    "sourceQuestionHash": "f368039aa6aad8602fc42f66c502ac14e6c3ac747eacb539821066e4c7ae6309",
+    "question": "Hikmet Bey ile Kerem aynı sürahiden,aynı buzlu limonatayı içiyor. Kerem bir dikişte içiyor ve etkilenmiyor;Hikmet Bey yavaş içiyor ve midesi bozuluyor. Bardaklar ve limonata temiz. Bu farkı açıklayabilecek bir olasılık nedir?",
+    "answer": "Sorun buzda olabilir. Buz kirli sudan yapılmışsa,eridikçe içindeki rahatsız edici madde limonataya karışabilir. Kerem içeceği buzlar erimeden bitirmiş,Hikmet Bey ise eriyen buzu da içmiş olabilir. Bu,temiz sıvı tabanı ve içme hızı farkını birlikte açıklar;tek mümkün tıbbi neden veya kasıtlı bir zehirleme kanıtı değildir.",
+    "editNote": "Kaynak olaylar korundu;kesin neden yerine olası mekanizma kapsamı açıklaştırıldı. Buzların erimediğini doğrudan söyleyen Necmi ipucu ve akvaryum esprisi çıkarıldı;akvaryum suyu yeni olay gibi eklenmedi."
+  },
+  {
+    "id": "B-026",
+    "sourceQuestionHash": "4aa2f2dec746fd5063e23f9e062950b57a4f7560f5f3b5858134f2657953453a",
+    "question": "Ağzı dar bir şişenin içinde koca bir armut var. Şişe kesilmemiş veya yapıştırılmamış;armut da bütün ve ezilmemiş. Armut şişenin içine nasıl girmiş olabilir?",
+    "answer": "Armut küçükken,dalındayken şişenin içine alınmış olabilir. Meyve şişenin içinde büyütülür;sonra dalından koparılır. Böylece bugünkü büyük armudun dar ağızdan geçirilmesi gerekmez;ne şişe ne armut zarar görür.",
+    "editNote": "Mantık kabul;cevabı doğrudan açıklayan büyüyen parmak/yüzük analojisi ve diyalog çıkarıldı. Sıradan büyüme mekanizması verildi;başka gizli geçmiş eklenmedi."
+  },
+  {
+    "id": "B-028",
+    "sourceQuestionHash": "1603dba18814dcf49142133364f51390a00996b2200e7ea078ec6fc39c042ba7",
+    "question": "Kargo kuralına göre paketin hiçbir kenarı 1 metreyi geçemez.1,5 metrelik ince bir çıtayı kırmadan,kesmeden veya bükmeden nasıl paketlersin?",
+    "answer": "Çıtayı uygun ince duvarlı bir küp kutunun uzay köşegeni boyunca,alt köşeden karşı üst köşeye yerleştir.1 metre kenarlı küpün bu köşegeni √(1²+1²+1²)=√3≈1,73 metredir;1,5 metrelik ince çıtaya yer sağlar. Bir yüzün köşegeni ise yalnız√2≈1,41 metredir ve yetmez.",
+    "editNote": "Köşeden köşeye şemsiye/dolap ipucu ve diyalog çıkarıldı. Boyut sınırı ve üç fiziksel işlem yasağı korundu;uygun kutu seçimi çözümün parçası."
+  },
+  {
+    "id": "B-031",
+    "sourceQuestionHash": "06fe3f43b9d28a3e3a72461f035663c1f7b9fae3d6ea98767973333acffbb05f",
+    "question": "Rafta yan yana iki cilt duruyor:sırtları bize dönük,birinci cilt solda. Her cildin sayfa bloğu 4 cm,her kapağı 0,5 cm kalınlığında. Bir güve birinci cildin ilk sayfasından ikinci cildin son sayfasına düz ilerliyor ama yalnız 1 cm yol alıyor. Bu nasıl olabilir?",
+    "answer": "Bu yerleşimde birinci cildin ilk sayfası sağ kapağın,ikinci cildin son sayfası sol kapağın hemen içindedir. Bu iki sayfa arasında sayfa blokları değil,iki komşu kapak bulunur. Güve 0,5+0,5=1 cm'lik iki kapağı geçer.",
+    "editNote": "Captiondaki gerekli raf yönü ve kalınlıklar korundu;görseli gösteren replikler ve yönü ele veren Necmi cümlesi çıkarıldı. Kaynakta verilmemiş fotoğrafı görmüş gibi davranılmadı."
+  },
+  {
+    "id": "B-034",
+    "sourceQuestionHash": "15dc93bb4516ca0e727326a9768bc497e21b2bf8465fc7fd5cfe02d831e79c38",
+    "question": "Başlangıçta bir bardakta çay,ötekinde aynı miktarda süt var. Sütten bir kaşık alıp çaya koyuyor ve iyice karıştırıyorsun. Sonra karışımdan aynı miktarda bir kaşık alıp süte geri koyuyorsun. Çaydaki süt miktarı mı,sütteki çay miktarı mı daha fazladır?",
+    "answer": "Miktarlar eşittir. Süt bardağının son hacmi ilk hacmine geri döner. Bu bardaktan net eksilen süt kadar yerine çay gelmiştir;net eksilen sütün tamamı da çay bardağındadır. Dolayısıyla çaydaki süt,sütteki çaya eşittir. Karışım oranını ayrı ayrı hesaplamak gerekmez.",
+    "editNote": "Eşit kaşık miktarı,başlangıç eşit hacim ve karıştırma korundu. Son hacme doğrudan dikkat çeken Necmi repliği,ödül ve tekrarlar çıkarıldı."
+  },
+  {
+    "id": "B-037",
+    "sourceQuestionHash": "030db1252f13ec7e52b5ba016bcb07585988d46212f345912b04ead0511ccbac",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:'kaç' çift anlamı geçerli olsa da editör değerlendirmesinde hafif kelime şakası bulundu. Ayrıca sadece Türkçede olma iddiası desteklenmiyor;temiz öneriye yeni bir güçlü soru diye alınmadı."
+  },
+  {
+    "id": "B-038",
+    "sourceQuestionHash": "cc5704ddfdeb628d71880e50e6166d37000d4aec8b4425b89f00940229b8df17",
+    "question": "Defne ile Necmi iki gün kâğıt top atıyor. Pazartesi de Salı da Defne'nin isabet oranı Necmi'ninkinden yüksek. Her biri iki günde toplam 10 atış yapıyor;toplamda Defne 4,Necmi 6 isabet buluyor. Hile ve hesap hatası yok. Bu nasıl olabilir?",
+    "answer": "Atışlar günlere eşit dağılmamıştır. Örneğin Pazartesi Defne 2/8,Necmi 0/2;Salı Defne 2/2,Necmi 6/8 isabet bulsun. Pazartesi%25>%0,Salı%100>%75 olduğu hâlde toplamlar Defne 4/10 ve Necmi 6/10 olur. Her günkü oranı büyük olsa da Defne atışlarının çoğunu düşük isabetli günde,Necmi ise yüksek isabetli günde yapmıştır.",
+    "editNote": "Gerekli gün,oran,toplam ve doğruluk koşulları korundu;Necmi'nin atışlarının çoğunu kolay gün yaptığı ipucu ve diyalog çıkarıldı. Cevapta tüm verileri sağlayan somut sayı dağılımı tamamlandı."
+  },
+  {
+    "id": "B-040",
+    "sourceQuestionHash": "15b7506ab58a354439e37e3e259d17c2fcd395ed01e9086d812daea6b38e02fa",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:mantığı geçerli 36 eleme=36 maç alıştırması editör incelemesinde hafif/zayıf bulundu;temiz öneriye alınmadı."
+  },
+  {
+    "id": "B-044",
+    "sourceQuestionHash": "4c265ae55a81fec19749c1dd98898e1c203d3df45fbbab941951f90756a0e561",
+    "question": "Defne'nin de Necmi'nin de yüzüne şerbet bulaşmış,ama ikisi de kendi yüzünü göremiyor. Birbirlerinin yüzünü görüyorlar;ayna yok,konuşmak ve dokunmak yasak. Hikmet Bey ikisine 'En az birinizin yüzünde şerbet var. Kendi yüzünde şerbet olduğundan emin olan,ben üç deyince elini kaldırsın' diyor. İlk sayışta kimse el kaldırmıyor;ikinci sayışta ikisi birden kaldırıyor. Nasıl anlıyorlar? İkisi de zaten şerbetli bir yüz görürken açıklama neden gerekli?",
+    "answer": "Defne şöyle düşünür:'Yüzüm temiz olsaydı Necmi temiz yüzümü görürdü. En az birimizin şerbetli olduğunu duyduğu için ilk sayışta kendi yüzünü bilip el kaldırırdı. Kaldırmadığına göre benim yüzümde de şerbet var.' Necmi de aynı çıkarımı yapar. Açıklama yalnız şerbetin varlığını bildirmez;herkesin bunu duyduğunu da açık hâle getirir. Böylece temiz yüz görenin ilk turda ne bileceği hesaplanabilir. İlk sessizlik,ikinci tur için yeni kanıt olur.",
+    "editNote": "Ana soruyla birlikte kaynakta ayrıca sorulan ortak bilgi sorusu da cevaplandı. Emin olmanın kendi yüzüne ilişkin hedefi açık yazıldı;üçüncü kişiymiş gibi görünen Kerem esprisi ve video çağrıları çıkarıldı."
+  },
+  {
+    "id": "B-046",
+    "sourceQuestionHash": "c4d0521bcac2584110b8b037c7c6af22a74e3d92578cf2f5e2a53848bb07ca91",
+    "question": "Üç adil zarın yüzleri şöyle:A=2,2,4,4,9,9;B=1,1,6,6,8,8;C=3,3,5,5,7,7. Önce sen bir zar seçiyorsun,sonra Hikmet Bey kalanlardan birini seçiyor;birer kez atılıyor ve büyük sayı kazanıyor. Hikmet Bey,sen hangi zarı seçersen seç kazanma olasılığını yarıdan büyük yapabiliyor. Nasıl?",
+    "answer": "Zarlar döngüsel üstünlük taşır:A,B'yi;B,C'yi;C,A'yı 5/9 olasılıkla yener. Bu nedenle sen A'yı seçersen C'yi,B'yi seçersen A'yı,C'yi seçersen B'yi alır. Her zarın üç farklı değeri eş olasılıklıdır. A-B karşılaştırmasında 2 yalnız 1'i,4 yalnız 1'i,9 üç değeri yener:9 eş olasılıklı karşılaştırmanın 5'i. B-C için 6 iki,8 üç değeri;C-A için 3 bir,5 iki,7 iki değeri yener. Üç üstünlük de 5/9'dur;bu avantaj her atışı kazanma garantisi değildir.",
+    "editNote": "Yüzler ve sonra seçme kuralı korundu. Karakterin 'hep/kimse yenemez' abartısı ve döngüyü açık eden taş-kâğıt-makas repliği çıkarıldı. Kaynak cevabın olasılık kapsamı verilen yüzlerden hesaplanarak düzeltildi; yeni oyun kuralı eklenmedi."
+  },
+  {
+    "id": "B-047",
+    "sourceQuestionHash": "4156962fa4d4b2d5f31c39f08bf03796f102c672eb10e4d37646040cf79ce511",
+    "question": "Anahtar 2×2 dolabın dört çekmecesinden birinde;yerini yalnız Kerem biliyor. Tepside de 2×2 konumda dört bardak var,bazıları ters,bazıları düz. Başlangıç dizilimini Kerem yapmadı;Necmi başlangıç dizilimini bilmiyor. Kerem tam bir bardağı ters/düz yönü değişecek şekilde çevirip çıkacak. Necmi yalnız son dizilime bakarak doğru çekmeceyi söyleyecek. Önceden ortak plan yapabiliyorlar,ama Kerem başka mesaj veremiyor. Plan nedir?",
+    "answer": "Sağ sütundaki ters bardak sayısının tek/çift oluşu sağ/solu;alt sıradaki ters bardak sayısının tek/çift oluşu alt/üstü kodlasın. Kerem mevcut iki pariteyi anahtarın hedefiyle karşılaştırır. Yalnız sağ/sol biti değişecekse sağ-üst;yalnız alt/üst biti değişecekse sol-alt;ikisi de değişecekse sağ-alt bardağı çevirir. İkisi zaten doğruysa sol-üst bardağı çevirir;bu bardak iki sayımı da etkilemez. Böylece her durumda tam bir çevirme yeter ve Necmi son paritelerden çekmeceyi bulur.",
+    "editNote": "2×2 tepsi düzeni ve Necmi'nin ilk dizilimi bilmemesi caption+soru konuşmasından taşındı. Kodlama ipucu çıkarıldı;cevapta kaynakta kısa geçilen 'pariteler zaten doğru' dalı da tamamlandı."
+  },
+  {
+    "id": "B-048",
+    "sourceQuestionHash": "0d4cba506e9c444f9fc7a9819650d5480cb88139b7e327af901ad5a9cb0b9806",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:B-017 ile aynı tümleyen sayımı mekanizmasının iki tür varyantı;editör değerlendirmesinde zayıf bulundu. Diyalogdaki kedi/köpek örneği de cevabı veriyor."
+  },
+  {
+    "id": "B-058",
+    "sourceQuestionHash": "a49afcd2fdbab137edd3ce05cf8eb91f41cfa7353d99b7ff6645abec7dbb99f2",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:hafif soru-odağı dilbilgisi alıştırması. Ayrıca cümle odağından kişinin başka bütün olguları bildiği kesin çıkmaz;bu kayıt yeni bir güçlü bilmece gibi kurtarılmadı."
+  },
+  {
+    "id": "B-064",
+    "sourceQuestionHash": "e19b773d73827be3fe3e1c341bbe185533091d1abab973fd0832ac19e737ad88",
+    "question": "Bir kasanın üç rakamlı şifresini yazan nottaki rakamlar silinmiş. Okunabilen metin şu:'Önce ●'u bul. Sonra ●'ya çevir. En son ●'ın üstünde bırak.' Kadranda 0–9 rakamları var ve her leke yalnız bir rakamı örtüyor. Şifre ne?",
+    "answer": "960. Türkçe rakam adlarıyla ilk ek dokuz'u,ikinci ek altı'ya,son ek sıfır'ın biçimlerini verir.0–9 arasında '-u' biçimi dokuzu;'-ya' biçimi altıyı;'-ın' biçimi sıfırı ayırır. Örneğin üç/dört farklı ünlü eki,iki/yedi ise farklı yardımcı ses ve ünlü ister. Rakamlar silinse de okunur ekler ses bilgisini korur.",
+    "editNote": "Üç leke,tek rakam ve 0–9 sınırı ile görünür ekler aynen korundu. Yüksek sesle okuma yönlendirmesi ve diyalog çıkarıldı;şifreye yeni ipucu eklenmedi."
+  },
+  {
+    "id": "B-066",
+    "sourceQuestionHash": "0fe48e65ddba032f54237f4b97954bdbb44c0fbdcfedffa1f1eb76cf583d16da",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:standart 'güle güle' kalıbına dayalı hafif dil oyunu,zayıf editör sınıfında. Kalıbın doğrudan/alışılmış anlamıyla söylendiği eksik bağlamı yeni koşul ekleyerek kesin olaya çevirmedim."
+  },
+  {
+    "id": "B-071",
+    "sourceQuestionHash": "cc15ec57bc5f9b6885eadd9f3f67332d09a2da81ed427f682312e9e6dc6f5cc9",
+    "question": "Necmi'yi eşi her akşam arabayla iskeleden alıyor;vapur yanaştığı anda eşi de iskeleye varıyor. Bir gün Necmi bir saat erken inip beklemeden eve doğru yürüyor. Eşi evden her zamanki saatte çıkıyor,her zamanki hızla sürüyor ve yolda Necmi'yi görünce hemen alıp geri dönüyor. Eve her zamankinden 20 dakika erken varıyorlar. Necmi kaç dakika yürümüştür?",
+    "answer": "50 dakika. Arabanın kazanmış olduğu 20 dakika,iskeleye kadar gitmediği son yol parçasının gidiş ve dönüşüdür. Bu yüzden Necmi'yle normal iskeleye varıştan 10 dakika önce karşılaşmıştır. Necmi ise normal varıştan 60 dakika önce yürümeye başlamıştı:60-10=50 dakika.",
+    "editNote": "Kaynakta verilen normal varış,aynı çıkış saati,aynı hız ve hemen dönüş koşulları korundu. 'Arabaya bakın' çözüm ipucu ve tekrarlar çıkarıldı;standart aynı güzergâh/sürüş modeli kullanıldı."
+  },
+  {
+    "id": "B-074",
+    "sourceQuestionHash": "9f3a64a40126951602e61d3abdc21bc6889fa0ce7389ad40eeec676f200bd5ab",
+    "question": "Sekiz kişi herkesle bir kez bilek güreşi yapmış;beraberlik yok. En çok maçı Hikmet Bey kazanmış,Necmi de Hikmet Bey'i yenmiş. Necmi bu galibiyetle kupayı isteyince Hikmet Bey cetvele bakmadan 'Benim yendiğim öyle biri var ki o da seni yenmiş' diyor. Kimin olduğunu bilmese de böyle birinin varlığından kesin emin olabilir mi?",
+    "answer": "Evet. Tersini varsayalım:Necmi,Hikmet Bey'in yendiği kişilerin hepsini yenmiş olsun. Necmi ayrıca Hikmet Bey'i de yendiği için Hikmet Bey'den en az bir galibiyet fazla kazanmış olurdu. Bu,Hikmet Bey'in en çok kazanan olmasıyla çelişir. Dolayısıyla onun yendiği kişilerden en az biri Necmi'yi yenmiştir.",
+    "editNote": "Necmi'nin 'Sizi yendim' sözünün anlattığı maç sonucu sade soruya taşındı;ödül ve saymaya yönlendiren replik çıkarıldı. Sonuç kişinin kimliği değil,varlığıdır."
+  },
+  {
+    "id": "B-076",
+    "sourceQuestionHash": "fa196109bbcc2fda0710392ae19d357b5848bab14dd40d1a32d1e5f777d69c4b",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:birbirini tamamlayan ilk iki cümleden üçüncünün yanlışlığını çıkarma çok kısa ve hafif bulundu. Mantık doğru,sayı 0;temiz güçlü/orta öneriye alınmadı."
+  },
+  {
+    "id": "B-077",
+    "sourceQuestionHash": "85c779b46f404952b5119e8b1609334576240600671d8b8dac6cf974f9175fe0",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:planın çalışması,bekçinin gerçek geliş tarafını değil yalnız yürüyüş yönünden sandığı geliş tarafını esas almasına bağlı. Kaynak 'geldiği tarafa' diyor;temiz metne yeni bir algı/karar kuralı eklenerek kurtarılmadı. Bu belirsizlik kaynak düzeyinde netleştirilmeden kullanılmamalı."
+  },
+  {
+    "id": "B-078",
+    "sourceQuestionHash": "0200e752b9294bd4c67a3d824a4cae266034a12fa8aa57eab274628732911a8d",
+    "question": "Bir anne,ilk kez okuduğu yeni bir kitabı yüksek sesle okuyor. Elektrik kesiliyor;bütün mahalle karanlık,ay yok,perdeler kapalı,telefonların şarjı bitmiş ve evde mum yok. Oda zifiri karanlık olduğu hâlde anne sayfaları çevirip kitapta yazanı kelimesi kelimesine okumayı sürdürüyor. Bunu nasıl yapmış olabilir?",
+    "answer": "Kitap kabartma yazıyla basılmış ve anne bu yazıyı biliyor olabilir. Parmaklarıyla kabarık işaretleri okuyorsa ışığa ihtiyaç duymaz. İlk kez gördüğü bir kitabı ezberden söylemesine veya gizli bir ışığa gerek kalmaz. Görme engelli olması zorunlu çıkarım değildir;dokunarak okuyabilmesi yeterlidir.",
+    "editNote": "Gerekli karanlık,yeni kitap,sayfa çevirme ve aynen okuma koşulları korundu. Kitabı eline alma ipucu çıkarıldı;cevaptaki zorunlu görme engellilik iddiası olası yöntemle sınırlandı."
+  },
+  {
+    "id": "B-082",
+    "sourceQuestionHash": "de95ffa46b18d75be36ac281a2d655697b91a7c70677ea26b2947067c1f68323",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:üç kişi arasında iki doğrudan eleme yapan hafif soru editör değerlendirmesinde zayıf bulundu. Mantığı geçerli;temiz öneriye alınmadı."
+  },
+  {
+    "id": "B-085",
+    "sourceQuestionHash": "5d053ea37e2035632c15f17371267f70bb6a75833c2e6ba28d41a67d6ca5ad49",
+    "question": "Bir kefeli terazinin kolları eşit değil,ama her dengede aynı konumda duruyor. Elinde yalnız 1 kilogramlık tek bir ağırlık ve bir çuval şeker var;başka araç veya ağırlık yok. Bu terazide tam 1 kilogram şekeri nasıl tartarsın?",
+    "answer": "1 kilogramlık ağırlığı bir kefeye koy;öbür kefeye denge kurulana kadar şeker dök. Sonra karşı kefedeki şekeri olduğu gibi bırakıp 1 kilogramlık ağırlığı kaldır. Onun yerine aynı kefeye,aynı denge yeniden kurulana kadar yeni şeker koy. Bu yeni şeker 1 kilogramdır:aynı karşı yükü,aynı kol ve aynı denge konumunda tuttuğu için yerine geçtiği ağırlıkla eşittir. Kol oranını bilmek gerekmez.",
+    "editNote": "Kararlı denge,tek 1 kg ağırlık,şeker ve başka araç yokluğu korundu. 'Şeker de ağırlıktır' ipucu ile ortalama tartışması çıkarıldı;karşı kefenin ilk yükünün korunması cevapta açıklandı."
+  },
+  {
+    "id": "B-087",
+    "sourceQuestionHash": "1fbf567157ddeafb4c1d805c7abfe50bf4f39f28f542559796b673fc78063fda",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:aynı iki bardağa eşit seviyede bölme yöntemi mantıklı fakat günlük ve hafif bulundu. Sırf fiziksel bir yöntem olması güçlü bilmece sayılmadı."
+  },
+  {
+    "id": "B-089",
+    "sourceQuestionHash": "e4a0de6d92979f05585aebdf3bea843d36f0bd5863396c95701aa5b1541b58ba",
+    "question": "Yüzük,Hikmet Bey,Necmi ve Kerem'den birinin kapalı avucunda. Üçü de yüzüğün kimde olduğunu biliyor. Yüzüğü tutan her soruya yalan,öteki ikisi doğru cevap veriyor. Defne üçünün birden aynı anda cevaplayacağı yalnız bir evet-hayır sorusu sorabilir. Evet için başlarını aşağı-yukarı,hayır için iki yana sallayacaklar. Hangi tek soruyla yüzüğün kimde olduğunu bulabilir?",
+    "answer": "Üçüne de 'Yüzük Hikmet Bey'de mi?' diye sorabilir. Sorulan önerme herkes için aynı doğruluk değerine sahiptir. İki dürüst aynı cevabı,yüzüklü yalancı tersini verir. Baş hareketi öteki ikisinden farklı olan kişi yüzüğü tutuyordur. Sonucun evet mi hayır mı olduğu değil,kimin farklı cevap verdiği kullanılır.",
+    "editNote": "Ortak bilgi,tek yalancı,yalancının yüzük sahibi olması ve üç ayrı eşzamanlı gözlenebilir cevap korundu. Aynı cevap veren dürüstleri açık eden Necmi ipucu ve tekrarlar çıkarıldı."
+  },
+  {
+    "id": "B-092",
+    "sourceQuestionHash": "ac61b6e9a6450edd18f077b4025c929545fc0e977813889cda54169a5bd18efa",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:65/56 sıralamalarını 11/66 ile karşılaştıran temel olasılık alıştırması zayıf bulundu. Doğru sonuç eşit şans;temiz öneriye alınmadı."
+  },
+  {
+    "id": "B-093",
+    "sourceQuestionHash": "e49e7ce13945d4c2e5e1016286fc94c74048f088692d4f21d33b2915f13545ac",
+    "question": "Rıza,Necmi'den bir yaş küçük ama onun hem amcası hem dayısı. Amca babanın,dayı annenin kardeşidir. Rıza'nın Necmi'nin hem annesiyle hem babasıyla kan bağı var;Necmi'nin anne ve babası arasında ise kan bağı yok. Süt kardeşlik veya evlatlık da söz konusu değil. Bu nasıl olabilir?",
+    "answer": "Necmi'nin baba tarafından dedesi ile anneannesi ortak bir çocuk sahibi olmuş olabilir;bu çocuk Rıza'dır. Rıza,Necmi'nin babasıyla aynı babayı,annesiyle aynı anneyi paylaşır. Böylece babasının baba bir kardeşi ve annesinin anne bir kardeşidir;Necmi'nin annesiyle babası kan akrabası olmak zorunda değildir. Bu ortak çocuk,Necmi doğduktan sonra doğmuşsa ondan bir yaş küçük de olabilir. Baba tarafından nine ile anne tarafından dedenin ortak çocuğu da simetrik bir çözümdür.",
+    "editNote": "Bütün kan bağı,evlatlık/süt kardeşlik ve yaş koşulları korundu;fotoğraf çerçevesine yönlendirme çıkarıldı. Kaynakta olmayan görsel kullanılmadı;iki olağan soy ağacı çözümü gösterildi."
+  },
+  {
+    "id": "B-107",
+    "sourceQuestionHash": "49c8b4e92f848260e9baa0da8820829fca205cd148398fcfc5de68e18cf511d7",
+    "question": "Fotoğrafçı,Hikmet Bey'in doğru ve rötuşsuz vesikalık fotoğrafını getiriyor. Defne ile Necmi fotoğrafı ona tıpatıp benzetiyor;Hikmet Bey ise bir tuhaflık hissediyor ve fotoğrafı yadırgıyor. Fotoğrafta hata yoksa,bu farklı tepki nasıl açıklanabilir?",
+    "answer": "Hikmet Bey aynadaki görünümüne daha alışık olabilir. Normal fotoğraf,yüzündeki asimetrileri onun aynada alıştığından farklı yönde gösterirken,başkaları zaten doğrudan görünümüne alışıktır. Bu yüzden doğru fotoğraf ona daha yabancı gelebilir. Bu olası bir aşinalık açıklamasıdır;kendisini gerçekten tanıyamadığına veya herkesin aynı tepkiyi vereceğine dair kesin bir sonuç değildir.",
+    "editNote": "Kaynakta bulunan 'bir tuhaflık var' ve doğru fotoğraf verisi korundu. 'Kendini neden tanımıyor' aşırı kesinliği yadırgama tepkisi kapsamına çekildi. Yeni bir tıbbi durum veya özel kişisel geçmiş eklenmedi."
+  },
+  {
+    "id": "B-112",
+    "sourceQuestionHash": "ec322dcdd8a6648feeab309035c49add8acd48c5cb31f2e33453820e98b2a039",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:P-U13 ile aynı kısa kahve-koşulları bulmacası;editör incelemesinde hafif ve tekrar bulundu. Doğru olması yeni ayrı bilmece sayılmasına yetmiyor."
+  },
+  {
+    "id": "B-113",
+    "sourceQuestionHash": "de0c1d36c1f942cebf58374b85defa5d5b9459f093fb9692b50e10177a6c72fb",
+    "question": "Dama bilmeyen İsmet,iki usta Hikmet Bey ile Hüsnü Usta'ya iki ayrı masada meydan okuyor. Ustalar birbirini görmüyor;İsmet iki masa arasında gidip gelebiliyor. Bahçedeki oyunda Hüsnü Usta ilk hamleyi yapıyor;içerideki oyunda İsmet başlıyor. İsmet yalnız ikisine birden yenilirse bir ay çay ısmarlayacak. Dama bilmeden iki oyunu birden kaybetmekten nasıl kurtulabilir?",
+    "answer": "Bahçede Hüsnü'nün yaptığı ilk hamleyi içeride kendi hamlesi olarak uygular. Hikmet Bey'in cevabını bahçede kendi cevabı olarak yapar ve bu aktarımı sürdürür. Aynı standart başlangıçlı iki tahtada ustalar dolaylı olarak birbirleriyle oynar. Bir usta kazanırsa İsmet öteki masada kazanır;beraberlikte de iki yenilgi yoktur. Bir oyunu kaybedebilir,ama ikisini birden kaybetmez.",
+    "editNote": "İki masa,zıt ilk hamle düzeni,ustaların birbirini görmemesi ve bahsin 'ikisine birden yenilme' şartı korundu. Yanlış 'hiç yenilmedi' izlenimi giderildi;oyunun standart başlangıcıyla hamle aktarımı açıklandı."
+  },
+  {
+    "id": "B-114",
+    "sourceQuestionHash": "c7fd75d99c1f0c1d605fa4e8a3c2396f52c6d6a0e8cf2f558d6dcc53e140123c",
+    "question": null,
+    "answer": null,
+    "editNote": "Hariç:kapı deliğinin yapısı ve görüşü verilmemiş;Hasan'ın yalan söylediği varsayılsa bile bu onun hırsızlığını kanıtlamaz,Tolga'yı elemez. Kesin fail için eksik delil yeni koşul olarak eklenmedi."
+  },
+  {
+    "id": "B-116",
+    "sourceQuestionHash": "3b4ad22046cc6294c254b9916b10b52898e9f8a1eb093bd900a9ce2015eb5a21",
+    "question": "Necmi,Cemil Bey'e 500 lira borç vermiş. Cemil parasını geri verdiğini söylüyor,Necmi ise almadığını. Cemil'in yalan yere yemin etmediği biliniyor. Cemil katlı gazetesini Necmi'ye 'Şunu bir tut' diye veriyor,sonra 'Vallahi o parayı Necmi'nin eline verdim' diye yemin ediyor. Ardından gazetesini geri alıyor. Bu yemin borcun gerçekten ödenmiş olduğunu neden garanti etmez;nasıl bir hile olabilir?",
+    "answer": "500 lira katlı gazetenin içinde olabilir. Gazeteyi Necmi'ye verdiğinde para da gerçekten onun eline geçer;dolayısıyla yeminin kelimesi kelimesine karşılığı doğrudur. Gazeteyi geri alınca parayı da geri alır. Geçici olarak parayı eline vermek,borcu kalıcı biçimde ödemekle aynı şey değildir.",
+    "editNote": "Katlı gazetenin yemin öncesinde verilmesi,tam yemin cümlesi ve sonrasında geri alınması korundu. Gazeteyi aç çağrısı cevabı belirginleştirdiği için çıkarıldı. Önceki 'ödedim' sözüyle yalan yere yemin etmeme kuralı karıştırılmadı."
+  },
+  {
+    "id": "B-119",
+    "sourceQuestionHash": "0422b002d35b1624ef979fd14d5e02997efd3c9e96365e029fd092d6804b1806",
+    "question": "Okuma yazma bilmeyen fırıncı Rıza ile çoban Musa,veresiye ekmek sayısında her ay tartışıyor. Ayrı ayrı çentik tutsalar bile birinin sonradan gizlice yeni çentik ekleyebileceği kuşkusu var;güvendikleri bir şahit de yok. Bir değnek ve bir çakı kullanarak,tek tarafın sonradan eklediği çentiğin fark edileceği ortak kaydı nasıl tutabilirler?",
+    "answer": "Değneği boyuna iki parçaya ayırırlar;her biri bir parçayı saklar. Her alışverişte iki parçayı yeniden birleştirip aynı yerde ikisini birden kesen tek bir çentik açarlar. Sonraki karşılaştırmada yalnız bir parçaya eklenmiş çentiğin ötekinde karşılığı bulunmaz. Ayrı ayrı sayım yerine,eşleşen iki fiziksel parçada aynı anda oluşturulmuş ortak kayıt vardır.",
+    "editNote": "Güncel altı bölüm paketindeki B-119 soru/cevabı kontrol edildi;yalnız seslendiren ve muhatap değişmiş,mekanizma aynı. sourceQuestionHash önceki 95-kayıt provenance hash'i olarak korundu;güncel kaynak hash'i e55a8ca0d53ab49b6ad571ff20618579f8c979c5f396b907fab9dcf4fabfc6b3. Tekrarlar ve çözümü açan başlık kullanılmadı. P-D5-H09 ile aynı mekanizma;tek sürüm seçilmeli."
+  },
+  {
+    "id": "B-120",
+    "sourceQuestionHash": "b5430a22731fbd904fb1e7017949cc70897b94f1b363204735c7f9f6089027e8",
+    "question": "Rabia Nine'nin 180 koyunu var;hiçbirinde çan yok. Baharda koyunlar gündüz dağa giderken o yıl doğan kuzular ağılda kalıyor. O bahar her koyun kuzulamış. Bir akşam sürü ağıla dönüyor. Nine kapının önünde oturuyor ve koyunlara hiç bakmıyor. Yarım saat sonra 'Bir koyun eksik' diyor;çoban sayınca 179 koyun olduğunu görüyor. Nine eksikliği nasıl fark etmiş olabilir?",
+    "answer": "Annesi dönmeyen bir kuzunun onu arayan sesini duymuş olabilir. Diğer kuzular anneleriyle buluşurken bu kuzu annesini aramayı sürdürüyor,nine de bu durumu ayırt ediyor olabilir. Bu olaydaki doğru uyarıyı açıklayan olağan bir mekanizmadır. 'Her kuzu annesini bulunca mutlaka susar' veya 'her meleme tam bir koyunun eksikliğini kanıtlar' biçiminde genel bir kural değildir.",
+    "editNote": "Kaynakta verilen sayı,anne-kuzu ayrılığı,bütün koyunların kuzulamış olması ve yarım saat bekleme korundu. Hatalı evrensel susma iddiası kaldırıldı;nasıl fark etmiş olabileceği açık olasılık çerçevesinde anlatıldı. Yeni özel tanıma geçmişi veya başka ses aracı eklenmedi."
+  },
+  {
+    "id": "B-123",
+    "sourceQuestionHash": "7b7d073cd2d42ade7d87b8a4f2f80e34a2f2e015d32257e60bb189b4074092ff",
+    "question": "Dört kız kardeş Gönül,Nermin,Sevim ve Türkan'ın yaşları 25,26,29,31;sıraları karışık. Eşleri Ahmet,Celal,Kemal ve Tarık'ın yaşları da 27,29,30,33;sıraları karışık. Tarık,Türkan'dan yaşlı. Kemal'in eşi,Tarık'ın eşinden genç. Ahmet,Celal'den genç ama Nermin'in eşinden yaşlı. Gönül'ün eşi,Türkan'dan iki yaş küçük. Tarık'ın eşi ile Celal arasında dört yaş fark var. Kim kiminle evli?",
+    "answer": "Gönül 29–Ahmet 29;Nermin 25–Kemal 27;Sevim 26–Tarık 33;Türkan 31–Celal 30. Gönül'ün eşi Türkan'dan 2 yaş küçük olduğundan Türkan 29 veya 31 yaşındadır. Tarık ondan yaşlı olduğu için 30 veya 33'tür. Tarık 30 olsa,Ahmet<Celal ve Nermin'in eşi<Ahmet zinciri Ahmet 29,Celal 33,Kemal 27'yi zorlar;Nermin'in eşi Kemal olur. Bu durumda Türkan 29,Gönül'ün eşi de 27 olur ve Kemal iki kişiyle evli çıkardı. Demek Tarık 33. Kalan erkek yaşlarından zincir Kemal 27<Ahmet 29<Celal 30'u verir;Nermin'in eşi Kemal'dir. Gönül'ün eşi 27 olamaz,çünkü Kemal Nermin'le evlidir;öyleyse Gönül'ün eşi Ahmet 29,Türkan 31'dir. Celal 30 ile Tarık'ın eşi arasındaki 4 yaş farkı,Tarık'ın eşini 26 yapar;bu kişi Sevim'dir. Kemal'in eşi Nermin,Sevim'den genç olduğundan 25;Gönül de 29 kalır. Son eşleşme Türkan–Celal'dir.",
+    "editNote": "Beş kısıt ve iki yaş listesi tam korundu;diyalog ve video dili çıkarıldı. Kaynak cevaptaki yalnız isim listesi,verilen koşullardan çıkarım adımlarıyla tamamlandı. P-U14 ile aynı yapı;bu sürümde yaş grupları arasında yanlış genel farklılık koşulu yok."
+  }
+]

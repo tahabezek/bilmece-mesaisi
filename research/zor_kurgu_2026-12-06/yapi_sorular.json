@@ -1,0 +1,12 @@
+[
+  {
+    "id": "Y01",
+    "title": "İki görevlinin sırası",
+    "question": "Bir tiyatro dekorunda üç eşya dar bir döner tabla üzerinde tek sıra duruyor. Seyircinin oturduğu sabit yönden bakıldığında solda tahta kuş, ortada kâğıt gül, sağda bakır kupa var. Perde kapalıyken iki görevli sırayla içeri giriyor; biri işini bitirmeden öteki girmiyor. Aylin yalnız tablayı yarım tur döndürüyor. Bora ise yalnız tahta kuşla kâğıt gülün yerlerini değiştiriyor; onları o anda nerede bulursa bulsun. İkisi de işini tam bir kez yapıyor, başka hiçbir hareket yok. Sahne amiri kimin önce girdiğini öğrenemiyor: 'Bu yüzden perde açıldığında hangi eşyanın nerede olacağını bilemeyiz' diyor. Haklı mı? Sıra bilgisi olmadan son diziliş hakkında ne kesin söylenebilir?"
+  },
+  {
+    "id": "Y02",
+    "title": "Bilmeyen iki yarışmacı",
+    "question": "Bir sahne oyununda kırmızı, beyaz ve mavi üç kapalı kutudan yalnız birinde madalya var. Derya ile Emre aynı takımda. Oyun başlamadan plan yapabilirler. Sonra Derya yalnız kırmızı kutunun, Emre yalnız mavi kutunun içine gizlice bakıyor; gördüklerini birbirlerine söylemeleri veya işaretle anlatmaları yasak. Bundan sonra yalnız şu iki hamle yapılacak: Önce Derya kırmızı ile beyaz kutudan birini oyundan çıkaracak. Ardından Emre kalan iki kutudan birini çıkaracak. Çıkarılan kutular açılmayacak; Emre yalnız hangi renk kutunun kaldığını görebilecek. En son kalan kutuda madalya varsa takım kazanacak. Birbirlerinin gördüğünü öğrenmeden ve beyaz kutuyu hiç açmadan kazanmayı garanti eden bir planları var mı?"
+  }
+]

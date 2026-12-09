@@ -1,0 +1,474 @@
+{
+ "d1": {
+  "key": "d408eaf1900d",
+  "trimmed": "d408eaf1900d",
+  "wkey": "d408eaf1900d",
+  "heard": "Annem bayram yemeğine 4 akraba davet etti.",
+  "words": [
+   {
+    "w": "Annem",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "bayram",
+    "t0": 0.34,
+    "t1": 0.66
+   },
+   {
+    "w": "yemeğine",
+    "t0": 0.66,
+    "t1": 1.12
+   },
+   {
+    "w": "dört",
+    "t0": 1.12,
+    "t1": 1.26
+   },
+   {
+    "w": "akraba",
+    "t0": 1.26,
+    "t1": 1.76
+   },
+   {
+    "w": "davet",
+    "t0": 1.76,
+    "t1": 2.08
+   },
+   {
+    "w": "etti.",
+    "t0": 2.08,
+    "t1": 2.26
+   }
+  ],
+  "dur": 2.46
+ },
+ "d2": {
+  "key": "7ac4345796a0",
+  "trimmed": "7ac4345796a0",
+  "wkey": "7ac4345796a0",
+  "heard": "4'dü de telefonda anneme birer söz verdi.",
+  "words": [
+   {
+    "w": "Dördü",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "de",
+    "t0": 0.32,
+    "t1": 0.48
+   },
+   {
+    "w": "telefonda",
+    "t0": 0.48,
+    "t1": 0.96
+   },
+   {
+    "w": "anneme",
+    "t0": 0.96,
+    "t1": 1.42
+   },
+   {
+    "w": "birer",
+    "t0": 1.42,
+    "t1": 1.7
+   },
+   {
+    "w": "söz",
+    "t0": 1.7,
+    "t1": 1.88
+   },
+   {
+    "w": "verdi.",
+    "t0": 1.88,
+    "t1": 2.18
+   }
+  ],
+  "dur": 2.44
+ },
+ "nr": {
+  "key": "370bfc512935",
+  "trimmed": "370bfc512935",
+  "wkey": "370bfc512935",
+  "heard": "Hayri gelirse ben gelmem.",
+  "words": [
+   {
+    "w": "Hayri",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "gelirse",
+    "t0": 0.34,
+    "t1": 0.76
+   },
+   {
+    "w": "ben",
+    "t0": 0.76,
+    "t1": 1.06
+   },
+   {
+    "w": "gelmem.",
+    "t0": 1.06,
+    "t1": 1.52
+   }
+  ],
+  "dur": 1.72
+ },
+ "hy": {
+  "key": "ef5bfda4e77d",
+  "trimmed": "ef5bfda4e77d",
+  "wkey": "ef5bfda4e77d",
+  "heard": "Nurten gelmezse ben de gelmem.",
+  "words": [
+   {
+    "w": "Nurten",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "gelmezse",
+    "t0": 0.46,
+    "t1": 1.06
+   },
+   {
+    "w": "ben",
+    "t0": 1.06,
+    "t1": 1.24
+   },
+   {
+    "w": "de",
+    "t0": 1.24,
+    "t1": 1.42
+   },
+   {
+    "w": "gelmem.",
+    "t0": 1.42,
+    "t1": 1.8
+   }
+  ],
+  "dur": 1.98
+ },
+ "cm": {
+  "key": "db99398f7513",
+  "trimmed": "db99398f7513",
+  "wkey": "db99398f7513",
+  "heard": "Hayri gelmezse bende gelmem.",
+  "words": [
+   {
+    "w": "Hayri",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "gelmezse",
+    "t0": 0.34,
+    "t1": 0.92
+   },
+   {
+    "w": "ben",
+    "t0": 0.92,
+    "t1": 1.1
+   },
+   {
+    "w": "de",
+    "t0": 1.1,
+    "t1": 1.28
+   },
+   {
+    "w": "gelmem.",
+    "t0": 1.28,
+    "t1": 1.7
+   }
+  ],
+  "dur": 1.85
+ },
+ "rs": {
+  "key": "1b47ad9320ea",
+  "trimmed": "1b47ad9320ea",
+  "wkey": "1b47ad9320ea",
+  "heard": "Annem gelmezse ben de gelmem.",
+  "words": [
+   {
+    "w": "Annem",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "gelmezse",
+    "t0": 0.44,
+    "t1": 1.04
+   },
+   {
+    "w": "ben",
+    "t0": 1.04,
+    "t1": 1.21
+   },
+   {
+    "w": "de",
+    "t0": 1.21,
+    "t1": 1.38
+   },
+   {
+    "w": "gelmem.",
+    "t0": 1.38,
+    "t1": 1.76
+   }
+  ],
+  "dur": 1.95
+ },
+ "dt": {
+  "key": "d16934eedaff",
+  "trimmed": "d16934eedaff",
+  "wkey": "d16934eedaff",
+  "heard": "Hepsi de verdiği sözü tuttu.",
+  "words": [
+   {
+    "w": "Hepsi",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "de",
+    "t0": 0.32,
+    "t1": 0.46
+   },
+   {
+    "w": "verdiği",
+    "t0": 0.46,
+    "t1": 0.88
+   },
+   {
+    "w": "sözü",
+    "t0": 0.88,
+    "t1": 1.16
+   },
+   {
+    "w": "tuttu.",
+    "t0": 1.16,
+    "t1": 1.46
+   }
+  ],
+  "dur": 1.58
+ },
+ "hk": {
+  "key": "2088eaa1663d",
+  "trimmed": "2088eaa1663d",
+  "wkey": "2088eaa1663d",
+  "heard": "O zaman kimse gelmemiştir.",
+  "words": [
+   {
+    "w": "O",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "zaman",
+    "t0": 0.18,
+    "t1": 0.48
+   },
+   {
+    "w": "kimse",
+    "t0": 0.48,
+    "t1": 0.92
+   },
+   {
+    "w": "gelmemiştir!",
+    "t0": 0.92,
+    "t1": 1.8
+   }
+  ],
+  "dur": 1.95
+ },
+ "dn": {
+  "key": "1136681072c5",
+  "trimmed": "1136681072c5",
+  "wkey": "1136681072c5",
+  "heard": "Gelen oldu, sofra boş kalmadı.",
+  "words": [
+   {
+    "w": "Gelen",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "oldu,",
+    "t0": 0.3,
+    "t1": 0.5
+   },
+   {
+    "w": "sofra",
+    "t0": 0.74,
+    "t1": 1.06
+   },
+   {
+    "w": "boş",
+    "t0": 1.06,
+    "t1": 1.2
+   },
+   {
+    "w": "kalmadı.",
+    "t0": 1.2,
+    "t1": 1.6
+   }
+  ],
+  "dur": 1.79
+ },
+ "dq": {
+  "key": "710cca164879",
+  "trimmed": "710cca164879",
+  "wkey": "710cca164879",
+  "heard": "Sizce sofraya kim geldi?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "sofraya",
+    "t0": 0.36,
+    "t1": 0.8
+   },
+   {
+    "w": "kim",
+    "t0": 0.8,
+    "t1": 0.98
+   },
+   {
+    "w": "geldi?",
+    "t0": 0.98,
+    "t1": 1.22
+   }
+  ],
+  "dur": 1.51
+ },
+ "d3": {
+  "key": "01463f3df3be",
+  "trimmed": "01463f3df3be",
+  "wkey": "01463f3df3be",
+  "heard": "Buldum. Sofraya yalnız Nurten teyze geldi.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "Sofraya",
+    "t0": 0.9,
+    "t1": 1.56
+   },
+   {
+    "w": "yalnız",
+    "t0": 1.56,
+    "t1": 1.92
+   },
+   {
+    "w": "Nurten",
+    "t0": 1.92,
+    "t1": 2.38
+   },
+   {
+    "w": "Teyze",
+    "t0": 2.38,
+    "t1": 2.76
+   },
+   {
+    "w": "geldi.",
+    "t0": 2.76,
+    "t1": 2.98
+   }
+  ],
+  "dur": 3.319
+ },
+ "d4": {
+  "key": "5fca3558b9ff",
+  "trimmed": "5fca3558b9ff",
+  "wkey": "5fca3558b9ff",
+  "heard": "Hayri gelseydi Nurten gelmezdi, o zaman hayri de gelmezdi.",
+  "words": [
+   {
+    "w": "Hayri",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "gelseydi",
+    "t0": 0.34,
+    "t1": 0.9
+   },
+   {
+    "w": "Nurten",
+    "t0": 0.9,
+    "t1": 1.34
+   },
+   {
+    "w": "gelmezdi,",
+    "t0": 1.34,
+    "t1": 2.02
+   },
+   {
+    "w": "o",
+    "t0": 2.02,
+    "t1": 2.42
+   },
+   {
+    "w": "zaman",
+    "t0": 2.42,
+    "t1": 2.7
+   },
+   {
+    "w": "Hayri",
+    "t0": 2.7,
+    "t1": 3.12
+   },
+   {
+    "w": "de",
+    "t0": 3.12,
+    "t1": 3.24
+   },
+   {
+    "w": "gelmezdi.",
+    "t0": 3.24,
+    "t1": 3.86
+   }
+  ],
+  "dur": 3.97
+ },
+ "d6": {
+  "key": "06f80810d1e0",
+  "trimmed": "06f80810d1e0",
+  "wkey": "06f80810d1e0",
+  "heard": "Bunu bayramda bir akrabağına gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.26
+   },
+   {
+    "w": "bayramda",
+    "t0": 0.26,
+    "t1": 0.84
+   },
+   {
+    "w": "bir",
+    "t0": 0.84,
+    "t1": 1.0
+   },
+   {
+    "w": "akrabana",
+    "t0": 1.0,
+    "t1": 1.56
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.56,
+    "t1": 1.98
+   }
+  ],
+  "dur": 2.15
+ }
+}

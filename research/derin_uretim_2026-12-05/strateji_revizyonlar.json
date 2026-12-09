@@ -1,0 +1,121 @@
+[
+  {
+    "id": "S15",
+    "revision": "Tam protokol, örnek konuşma ve aynı konuşmayı üreten iki dünya",
+    "title": "Dinlenen hatta gizli anlaşma",
+    "status": "Bağımsız yeniden denetime hazır; ilk veri dosyası değiştirilmedi",
+    "question": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Dinleyenlerin komiserlerin özel kanıtları veya listeleri hakkında ek bilgisi yok. Komiserlerin önceden ortak şifresi yok; telefondaki bütün yöntem ve sözler dinleniyor. Listeleri farklı olduğunda ikisi de ortak tek kişiyi öğrenirken, dinleyenlerin en az iki kişi arasında kararsız kalmasını sağlayabilirler mi? Listeler aynıysa mevcut bilgiyle kişiyi ayıramayacaklarını fark edip durmaları yeterli.",
+    "names": {
+      "A": "Aylin",
+      "B": "Bora",
+      "C": "Cem",
+      "D": "Deniz",
+      "E": "Ece",
+      "F": "Faruk",
+      "G": "Gaye",
+      "H": "Hakan"
+    },
+    "publicPairTable": [
+      [
+        "AB",
+        "CD",
+        "EF",
+        "GH"
+      ],
+      [
+        "AC",
+        "BD",
+        "EG",
+        "FH"
+      ],
+      [
+        "AD",
+        "BC",
+        "EH",
+        "FG"
+      ],
+      [
+        "AE",
+        "BF",
+        "CG",
+        "DH"
+      ],
+      [
+        "AF",
+        "BE",
+        "CH",
+        "DG"
+      ],
+      [
+        "AG",
+        "BH",
+        "CE",
+        "DF"
+      ],
+      [
+        "AH",
+        "BG",
+        "CF",
+        "DE"
+      ]
+    ],
+    "answer": "Evet. Açık tablo her olası çifti tam bir kez içerir; her satır sekiz kişiyi dört ayrık çifte böler. İlk komiser kendi çiftinin satırını açıklar. İkinci komiserin çifti o satırdaki çiftlerden biriyse 'Listelerimiz aynı' deyip dururlar: ortak suçlu şartı nedeniyle başka bir ayrık çift olamaz. Değilse, ikinci komiserin iki şüphelisi o satırın iki farklı çiftindedir. Bu iki çifti bir grup, kalan iki çifti ikinci grup yapıp yalnız bu bölümlemeyi açıklar. Her iki komiser de kendi özel listesinden hangi dört kişilik grubun doğru olduğunu bilir; dinleyen bilmez. Birinci komiser doğru grubun kendi listesini içeren ilk mi ikinci mi çiftini belirtir. İkinci komiser böylece ilk komiserin çiftini ve ortak suçluyu bilir; suçlunun o çiftte ilk mi ikinci mi isim olduğunu söyler. Birinci de suçluyu öğrenir.",
+    "orderingRule": "İsimlerin açık sırası A,B,C,D,E,F,G,H. Bir çiftin içindeki isimler bu sırada yazılır. Bir grubun iki çifti, çiftlerin ilk isimleriyle sıralanır. İki grup da içlerindeki en küçük isimle sıralanır. 'İlk grup' hiçbir zaman 'doğru grup' demek değildir. İkinci komiser yalnız iki grubu açıklar; hangi grubun kendi listesini içerdiğini açıklamaz.",
+    "example": {
+      "privateWorld": "İlk komiserin listesi Aylin–Bora (AB); ikinci komiserin listesi Bora–Cem (BC); gerçek suçlu Bora.",
+      "conversation": [
+        {
+          "speaker": "Birinci komiser",
+          "says": "Listem AB / CD / EF / GH satırında.",
+          "firstDetectiveLearns": "Kendi listesi AB zaten biliniyor.",
+          "secondDetectiveLearns": "BC'nin uçları AB ile CD çiftlerinde. İlk komiserin listesi AB veya CD olabilir.",
+          "listenerLearns": "İlk liste AB, CD, EF veya GH; hangisi bilinmiyor."
+        },
+        {
+          "speaker": "İkinci komiser",
+          "says": "O satırı AB+CD ve EF+GH diye iki gruba ayırıyorum.",
+          "firstDetectiveLearns": "AB listesi nedeniyle doğru grubun AB+CD olduğunu biliyor.",
+          "secondDetectiveLearns": "BC listesi nedeniyle doğru grubun AB+CD olduğunu biliyor.",
+          "listenerLearns": "İkinci liste, gruplardan birindeki iki çifti birbirine bağlayan bir çift. Hangi grup olduğu açıklanmadı."
+        },
+        {
+          "speaker": "Birinci komiser",
+          "says": "Benim listem doğru grubun ilk çifti.",
+          "firstDetectiveLearns": "Kendi çiftinin AB olduğunu biliyor; yalnız grup içindeki yerini açıklıyor.",
+          "secondDetectiveLearns": "Doğru grup AB+CD; ilk çift AB. BC ile ortak kişi B, yani Bora.",
+          "listenerLearns": "İlk liste AB veya EF. Doğru grup hâlâ bilinmiyor."
+        },
+        {
+          "speaker": "İkinci komiser",
+          "says": "Suçlu, senin çiftindeki ikinci isim.",
+          "firstDetectiveLearns": "AB'nin ikinci ismi B; Bora'yı öğreniyor.",
+          "secondDetectiveLearns": "Zaten Bora'yı biliyor.",
+          "listenerLearns": "Suçlu B veya F, yani Bora veya Faruk. İkisi de mümkün."
+        }
+      ],
+      "sameTranscriptOtherWorld": "İlk komiserin listesi Ece–Faruk (EF), ikinci komiserin listesi Faruk–Gaye (FG), gerçek suçlu Faruk olsaydı dört açık cümlenin tamamı aynı olurdu. İkinci komiser ilk satırı EF+GH ile AB+CD gruplarına böler; açık sıralama kuralıyla yine AB+CD ve EF+GH der. İlk komiser kendi grubunun ilk çiftinde EF olduğunu, ikinci de EF'nin ikinci isminde F olduğunu söyler. Dolayısıyla konuşma Bora'yı Faruk'tan ayırmaz."
+    },
+    "reasoning": "İlk satırdaki dört çift ayrık olduğu için iki farklı özel liste ortak suçluda kesişiyorsa, ikinci listenin iki ucu iki ayrı çifte dağılır. İlk listenin çifti bunlardan biri olmak zorundadır; böylece iki komiser aynı dört kişilik grubu özel olarak tanır. Açık konuşmadaki her tamamlanmış daldan, öteki grupta aynı yerleri seçerek ikinci bir geçerli dünya kurulabilir. Bu ikinci dünya farklı bir suçlu içerir ama aynı açık sözleri üretir. Dinleyen yalnız yöntem bildiği için bu iki dünyayı ayıramaz.",
+    "sameListBranch": "İkinci komiserin kendi çifti açıklanan satırda ise, her iki listede gerçek suçlu olduğu ve satırın çiftleri ayrık olduğu için listeler aynıdır. 'Listelerimiz aynı' sözü hangi çiftin ortak olduğunu söylemez. Dinleyici dört olası ortak çift ve bu çiftlerde sekiz olası suçlu ile kalır; komiserler kendi ortak iki kişisini bilir ama hangisinin suçlu olduğunu öğrenemez. Problem bu dalda onlardan kişi seçmelerini istemiyor.",
+    "mechanism": "Farklı özel bilgilerin kesişiminden, tamamı açık iletişim içinde ortak gizli yönelim oluşturma.",
+    "misdirection": "Her sözü duyanın aynı çıkarımları yapabilmesi için aynı başlangıç bilgilerine de sahip olması gerektiğini atlamak.",
+    "strongestObjection": "Bu bir kısa bilmece değil; tabloyu ve karşı dünyayı anlatmadan çözümü ikna edici sunmak zor. Dinleyicinin ek özel bilgisi varsa anonimlik garantisi değişir. Komiserlerin farklı listelerde oldukları ayrıca varsayılmaz; aynı liste dalı açık biçimde ayrılmalıdır.",
+    "alternativeAnswers": [
+      "Güvenilir aracı, özel telefon veya önceden ortak şifre problemi kolaylaştırır ama verilen çıkmazı çözmez.",
+      "Rastgele bir tablo yerine yukarıdaki tablo yeterli. Tablo gizli değildir; saklı kalan gruplardan hangisinin gerçek olduğudur."
+    ],
+    "sourceUrls": [
+      "https://www.cs.yale.edu/homes/jf/DIMACS-TR-1997-80.pdf",
+      "https://djvu.online/file/NuzJoEY5s9uXQ"
+    ],
+    "sourceNote": "Winkler'in 1997 DIMACS duyurusu ve Mathematical Puzzles: A Connoisseur's Collection içindeki The Two Sheriffs çözümü. İsimler ve örnek dünyalar burada yeniden kuruldu; protokol bilinen kaynaklı problem.",
+    "originality": "Kaynaklı protokolün ayrıntılı Türkçe anlatımı; yeni icat değil.",
+    "difficulty": 5,
+    "quality": 4,
+    "selfVerdict": "UZUN BÖLÜM YEDEĞİ: Bağımsız denetimden sonra dahi kısa sayısız hikâye seçkisinin yerine geçirilmemeli.",
+    "estimatedReadSeconds": 50,
+    "archiveOverlap": "İlk sürüm S15'in açıklaması tamamlandı; yeni aday sayılmamalı.",
+    "producerVerification": "İlk turda sekiz şüpheli üzerindeki 336 farklı, tek kişide kesişen sıralı çift dünyası programla tarandı. 84 açık konuşma dalının her birinde iki olası suçlu kaldı; özel listeyle çözümde hata yoktu. Bu üretici doğrulamasıdır, bağımsız veya kör deneme değildir.",
+    "reviewRequest": "Özellikle sıra kurallarını, aynı liste dalını ve iki örneğin kelimesi kelimesine aynı konuşmayı üretmesini yeniden kontrol edin."
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "id": "H01",
+    "title": "Korsan nüshanın iki izi",
+    "question": "Bir romancı kitabının üç nüshasını üç yardımcısına veriyor. A’nın nüshasında gemi Güneş, kahraman Meral; B’ninkinde gemi Güneş, kahraman Selin; C’ninkinde gemi Yıldız, kahraman Meral adını taşıyor. Korsan baskıda gemi Yıldız, kahraman Selin. Korsan baskıyı hazırlayanların bu iki adı ellerine geçen nüshalardan değiştirmeden seçip kopyaladıkları biliniyor. Romancı, “B ile C birlikte sızdırmış; ikisinin de ihaneti kanıtlandı” diyor. Gerçekte kanıtladığı şey ne?",
+    "answer": "B’ye ve C’ye verilen nüshaların ikisinden de yararlanılmış. Fakat iki yardımcının da sızdırdığı kanıtlanmış değil. Tek bir kişi, hatta yardımcıların dışındaki biri, iki nüshayı ele geçirip birleştirmiş olabilir.",
+    "reasoning": "Metindeki Yıldız adı C nüshasına, Selin adı B nüshasına dayanıyor. Bu, iki belge kaynağını belirler; bu belgelere erişen insanların kim veya kaç kişi olduğunu belirlemez.",
+    "mechanism": "Melez belgeden kaynakları saptama; belge kökeni ile insan failini birbirinden ayırma.",
+    "misdirection": "İki ayrı damga bulunduğu için otomatik olarak iki ayrı hain olduğuna inanmak.",
+    "strongestObjection": "Kaynakların aynen kopyalandığı şartı olmazsa adlar sonradan değiştirilebilir; iki nüshanın kullanıldığı bile kesin çıkmaz. Şart bu revizyonda açık. Bununla birlikte kanıt sınırını görme sorusu kolay gelebilir.",
+    "alternativeAnswers": [
+      "Bir yardımcı öbürünün nüshasını gizlice fotoğraflamış olabilir.",
+      "Yardımcıların dışında biri her iki nüshayı da çalmış olabilir.",
+      "İki yardımcı birlikte sızdırmış da olabilir; bu ihtimal dışlanmaz, yalnız kanıtlanmaz."
+    ],
+    "sourceUrls": [
+      "https://en.wikipedia.org/wiki/Canary_trap"
+    ],
+    "sourceNote": "Kanarya tuzağı eski bir yöntemdir ve kanal araştırmalarında daha önce geçer. Buradaki yeni kurgu denemesi, tuzağın çalışmasıyla hainin bulunduğunu ilan etmek yerine melez kopyanın niçin kişi sayısını kanıtlamadığını sordurur. Salt ad değiştirme iddiasıyla sunulmamalı.",
+    "originality": "Bu çalışma için kurgu; bilinen belge parmak izi mekanizmasının kanıt sınırı üzerine bir gelişme.",
+    "difficulty": 3,
+    "quality": 4,
+    "selfVerdict": "Güçlü aday; daha önceki kanarya bölümüyle somut karşılaştırma gerekir.",
+    "estimatedReadSeconds": 40,
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "H04",
+    "title": "Hiç yanılmayan yabancı",
+    "question": "Derya’ya tanımadığı birinden beş hafta üst üste mesaj geliyor. Her mesaj, ertesi gün oynanacak ve beraberlikle bitmeyecek bir maçın kazananını söylüyor. Beşi de doğru çıkıyor. Mesajlar maçlardan önce okunmuş; sonradan değiştirilmemiş ve maçlar ayarlanmamış. Altıncı hafta yabancı, “Sistemimin çalıştığını gördün; bundan sonrası ücretli” diyor. Yabancı tek bir maçın sonucunu bile önceden bilmeden, Derya gibi bir alıcıya bu kusursuz geçmişi nasıl göstermiş olabilir?",
+    "answer": "İlk hafta çok sayıda kişiyi ikiye ayırıp karşıt tahminler yollar. Sonraki hafta yalnız doğru tahmin gönderdiği kişilere devam eder, onları da ikiye ayırır. Yanlış tahmin alanlara artık yazmaz. Derya sürekli doğru tahmin gelen dalda kalmıştır; öbür dalları görmez.",
+    "reasoning": "Gönderenin bütün tahminlerinin kaydı ile Derya’nın gördüğü kayıt aynı şey değildir. Başarısız alıcıların sessizce bırakılması, geleceği bilmeden hatasız görünen bir müşteri geçmişi oluşturabilir.",
+    "mechanism": "Başarıyı tahminleri seçerek değil, başarısız alıcıları görünmez kılarak üretmek.",
+    "misdirection": "Bir kişinin gördüğü beş doğru tahmini, tahmincinin bütün faaliyetinin kaydı sanmak.",
+    "strongestObjection": "Bu bilinen tahminci/seçilim hilesidir; yeni icat diye sunulmamalı. Beş tahminin tesadüfen doğru olması da mümkündür. Soru, gösterilen geçmişi üretebilen bir yöntemi açıklatır; tek tek Derya’nın başına ne geldiğini kanıtlamaz.",
+    "alternativeAnswers": [
+      "Beş doğru tahmin şans eseri gerçekleşmiş olabilir.",
+      "Gizli bilgi kullanılmış olabilir; fakat referans çözüm, 'başka alıcılar' sorusunun neden önemli olduğunu açıklar."
+    ],
+    "sourceUrls": [
+      "https://tv.apple.com/gb/show/derren-brown-the-specials/umc.cmc.1pcdpyp610s46p4bdupb2m7io",
+      "https://www.rmjs.co.uk/derrenbrown/tv_specials_the_system.php"
+    ],
+    "sourceNote": "Derren Brown'ın The System programı bu seçilim mekanizmasını at yarışları üzerinden gösterir. Apple TV, yapım ve bölüm bilgisini doğrular; ayrıntılı yöntem programı aktaran ikincil dökümden de okundu. İki sonuçlu maç kurgusu bu çalışma içindir. Bu kaynak bağımsız düşünmenin yerine geçirilmedi.",
+    "originality": "Bilinen seçilim hilesinin kısa hikâye uyarlaması; mekanizmanın yeni olduğu iddia edilmez.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Güçlü kaynaklı örnek; popüler hileyi bilenler tanıyabilir. İlk kez bulunmuş gibi sunulmasın.",
+    "estimatedReadSeconds": 36,
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "H05",
+    "title": "Oteldeki tek ayak sesi",
+    "question": "Eski bir otelde özel yemek veriliyor. Konuklar da garsonlar da siyah takım elbise ve beyaz gömlek giyiyor. Vestiyer görevlisi, salonla personel bölümü arasındaki koridoru göremiyor; fakat aynı gıcırdayan ayakkabıyı tekrar tekrar duyuyor. Adımlar salona yaklaşırken hızlanıyor, personel bölümüne yaklaşırken ağırlaşıyor. Gece gümüş servis takımı kayboluyor. Garsonlar aralarında yabancı personel görmediklerini, konuklar da davetsiz bir misafir fark etmediklerini söylüyor. Bir hırsız kıyafet değiştirmeden iki grubun arasında nasıl dolaşmış olabilir?",
+    "answer": "Salondaki konuklara yaklaşırken iş yetiştiren garson gibi hızlı, personelin yanına giderken ağırbaşlı bir konuk gibi yavaş yürümüştür. Konuklar onu garson, garsonlar konuk sanmıştır.",
+    "reasoning": "İki gruptaki aynı kıyafet, kişiyi her iki role de uygun gösterir. Yönüne göre değişen yürüyüşü, karşılaşacağı grubun onu öteki gruba ait sanmasını sağlar. Gıcırdayan ayakkabı iki ayrı kişiyi tek kişide birleştirir.",
+    "mechanism": "İki grubun karşılıklı kimlik varsayımından yararlanarak aralarında görünmez kalmak.",
+    "misdirection": "Konuklar yabancı misafir, personel yabancı garson görmediyse arada yabancı kimse dolaşamaz sanmak.",
+    "strongestObjection": "Bu, Chesterton’ın The Queer Feet öyküsünün kaynaklı uyarlamasıdır; özgün icat diye sunulamaz. Ayak sesi gerçek bir davada suçluluğu kanıtlamaz; soru yalnız fark edilmeden dolaşmayı açıklayan yöntemi sorar.",
+    "alternativeAnswers": [
+      "İki ayrı suç ortağı da bulunabilir; fakat aynı gıcırdayan ayakkabı ve ortak kıyafet tek kişi çözümünü destekler."
+    ],
+    "sourceUrls": [
+      "https://www.gutenberg.org/files/204/204-h/204-h.htm"
+    ],
+    "sourceNote": "G. K. Chesterton, The Queer Feet, The Innocence of Father Brown (1911). Bu, kaynaktaki temel çözümün açıkça belirtilen kısa uyarlamasıdır. Yeni keşif veya özgün mekanizma olarak sunulmamalı.",
+    "originality": "Kaynaklı kısa polisiye uyarlama.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Güçlü kaynaklı anlatı; kullanıcının 'kitap klasiğine yeni isim' hassasiyeti nedeniyle kaynaklı vitrin örneği olarak değerlendirilmeli, özgün üretim diye öne çıkarılmamalı.",
+    "estimatedReadSeconds": 40,
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "H06",
+    "title": "Boş sayfadaki tehdit",
+    "question": "Bir atölyeye gelen tehdit notu inceleniyor. İlk polis, usta ile konuşurken tutanağının altına masadaki sipariş bloknotunu koyuyor; tehdidin cümlesini tutanağa aynen geçirip kâğıdını alıyor. Daha sonra başka bir polis, bloknotun boş yaprağında aynı cümlenin kalem baskısıyla oluşmuş izlerini buluyor. “Asıl tehdit notu bu masada yazılmış” diyor. Bu iz neden sandığı sonucu kanıtlamıyor?",
+    "answer": "İzi tehdit yazarı değil, soruşturma sırasında aynı cümleyi tutanağa geçiren ilk polis bırakmış olabilir. Polis tutanağı yazarken altlık yaptığı bloknotta yeni bir iz oluşturabilir.",
+    "reasoning": "İzin bulunduğu an ile oluştuğu an aynı değildir. Tehdit cümlesini sonradan yeniden yazan bir kişi açıkça gösterildiği için, iz asıl tehdidin burada yazıldığını tek başına kanıtlamaz.",
+    "mechanism": "İz ile nedenini karıştırma; soruşturmanın kendisinin ürettiği delil bulaşmasını fark etme.",
+    "misdirection": "Tehditteki cümlenin fiziksel izinin bulunmasını, otomatik olarak tehdidin orada yazılması saymak.",
+    "strongestObjection": "Sonuç ustanın kesin masumluğu değildir; bulunan izin tek başına suçlamayı desteklememesidir. Bloknota baskı izi bırakabilecek ikinci yazma eylemi soruda açıkça var. Cevabı bilen için kolay görünebilir; H02 ile aynı fiziksel olgu olsa da burada anahtar iz okumak değil nedenini ayırmaktır.",
+    "alternativeAnswers": [
+      "Usta tehdit notunu daha önce incelemek için kopyalamış da olabilir; fakat soruda açıkça gösterilen alternatif neden polisin tutanağıdır."
+    ],
+    "sourceUrls": [
+      "https://www.fbi.gov/file-repository/laboratory/handbook-of-forensic-services-pdf.pdf",
+      "https://www.irs.gov/irm/part9/irm_09-004-011"
+    ],
+    "sourceNote": "FBI'nin belge paketleme kuralları ve IRS'nin belge inceleme yönergeleri delillerin üzerine başka kâğıt konup yazılmamasını, yeni çöküntü izi oluşturulmamasını özellikle söyler. Atölye kurgusu bu çalışma için yazıldı; hukuki sonuç iddiası değil delilin kaynağına dair bir mantık sorusudur.",
+    "originality": "Bu çalışma için kurgu; gerçek delil koruma uyarısından hareketle.",
+    "difficulty": 3,
+    "quality": 4,
+    "selfVerdict": "Geçerli ve eğitici; H02'ye mekanizma kardeşi olduğu için ikisinden en iyi biri seçilsin.",
+    "estimatedReadSeconds": 32,
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "S03",
+    "title": "Otelcinin oda planı",
+    "question": "Dört arkadaş bir gezide ikişer kişilik iki odaya yerleşecek. Ali oda arkadaşı olarak Bora’yı Cem’den daha çok istiyor. Bora, Cem’i Ali’den; Cem de Ali’yi Bora’dan daha çok istiyor. Üçü de Deniz’i son sıraya koyuyor. Otelci öyle bir paylaşım arıyor ki farklı odalardaki iki kişi mevcut oda arkadaşlarını bırakıp birbirleriyle kalmayı karşılıklı olarak tercih etmesin. Deniz’in tercihlerini öğrenmeden bile böyle bir paylaşım bulunup bulunamayacağını söyleyebilir misin?",
+    "answer": "Böyle bir paylaşım yok. Ali–Bora aynı odadaysa Bora ile Cem; Ali–Cem aynı odadaysa Ali ile Bora; Ali–Deniz aynı odadaysa Ali ile Cem mevcut oda arkadaşlarını bırakıp birlikte kalmayı ister.",
+    "reasoning": "Ali’nin yalnız üç olası oda arkadaşı vardır ve her yerleşimde karşılıklı değişim isteyen bir çift bulunur. Bu çiftlerin hiçbirini belirlemek için Deniz’in ne istediğini bilmek gerekmez.",
+    "mechanism": "Bireysel olarak tutarlı tercihlerin birlikte istikrarlı bir eşleşme üretmemesi.",
+    "misdirection": "Otelcinin herkesi tanıyıp yeterince dikkatli davranırsa mutlaka kalıcı bir oda düzeni bulabileceği sezgisi.",
+    "strongestObjection": "Verilen tercihlerin gerçek arkadaşlık davranışını zorunlu olarak belirlediği iddia edilmiyor; bunlar bilmecenin koşulları. Hikâyenin sıralama alıştırması gibi hissedilme riski sürüyor, fakat uzun ve belirsiz tercih cümleleri kısaltıldı.",
+    "alternativeAnswers": [
+      "Tek kişilik oda açmak veya Deniz'in gönüllü olarak başka yerde kalması, iki çift oda şartının dışındadır."
+    ],
+    "sourceUrls": [
+      "https://www.cs.cmu.edu/~arielpro/15896s15/docs/896s15-14.pdf",
+      "https://doi.org/10.1137/0217048"
+    ],
+    "sourceNote": "Stable roommates problemi ve istikrarlı eşleşmenin her durumda var olmadığı sonucu, üniversite dersi ve araştırma kaydından kontrol edildi. Dört kişilik döngü klasik karşı örnek ailesidir; yeni icat diye sunulmamalı.",
+    "originality": "Kaynaklı karşı örneğin gündelik kurguya açık uyarlaması.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "ADAY: İyi mantık var; izleyiciye çizelge hissi verirse elenir. Kişi başına uzun sıralama yerine üç arkadaşın kısa konuşmasıyla sahnelenebilir.",
+    "estimatedReadSeconds": 38,
+    "archiveOverlap": "Mevcut bölüm başlıkları ve metinlerinde aynı istikrarsız eşleşme bulunmadı.",
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "S14",
+    "title": "Finale kalmak için bıraktığı yarış",
+    "question": "Bir yarışmada Arda, Bora ve Cem kalmış. Son dayanıklılık etabını kazanan, öteki ikisinden birini finaldeki rakibi olarak seçecek. Bu etabı bırakmak yarışmadan tamamen çekilmek değil; bırakan kişi finalist seçilebiliyor. Bora ile Cem finalde birbirleri yerine Arda’yla karşılaşmayı kesin olarak tercih ediyor ve seçimlerini bu tercihe göre yapacaklar. Arda’nın amacı gücünü koruyarak finale kalmak. Daha yorulmamışken etabı bırakıyor. Seyirciler şansını harcadığını düşünüyor. Arda neyi fark etti?",
+    "answer": "Yarışı Bora kazanırsa Arda'yı, Cem kazanırsa yine Arda'yı finale götürecek. Arda yarışı kazanmak zorunda değil; iki rakibinin de tercih ettiği finalist olduğu için yorulmadan aynı yere ulaşabilir.",
+    "reasoning": "Arda'nın finale geçişini kendi başarısı kadar kazananın seçeceği rakip belirler. Arda kendini seçilebilir rakip olarak tutup kazanma yükünü ötekilere bırakır.",
+    "mechanism": "Kazananın rakip tercihinden yararlanarak seçme hakkını bırakmak ve gücünü korumak.",
+    "misdirection": "Eleme yarışında kendi isteğiyle bırakmanın finalden vazgeçmek olduğu sezgisi.",
+    "strongestObjection": "Seçilme hakkının devam ettiği ve rakiplerin belirtilen tercihe göre seçtiği açıklandı. Bu koşullarda çözüm temiz ama kolaydır; zor veya yeni ustalık örneği diye öne çıkarılmamalı.",
+    "alternativeAnswers": [
+      "Bora veya Cem Arda'yı cezalandırmak için daha zor rakibi seçmeye razıysa garanti kalkar; verilen kesin tercih bu olasılığı kapatır."
+    ],
+    "sourceUrls": [
+      "https://blogs.cornell.edu/info2040/2014/09/25/outwit-outplay-outlast-survivor-and-its-use-of-game-theory/"
+    ],
+    "sourceNote": "Richard Hatch'in yarışmayı bırakması üzerine kaynak, ilham olarak incelendi. Gerçek olayda jüri, dostluk ve final tercihi ayrıntıları daha karmaşıktır; buradaki açık tercihler yeni kurguya aittir. Gerçek olayın birebir açıklaması olduğu iddia edilmiyor.",
+    "originality": "Bilinen teşvik fikrinden bu çalışma için kurgu; yeni mekanizma iddiası yok.",
+    "difficulty": 3,
+    "quality": 3,
+    "selfVerdict": "YEDEK: Doğal, sayısız ve temiz; fakat mevcut metin zor değil. Kanca güçlü, çözüm verilen tercihleri izlemekten ibaret.",
+    "estimatedReadSeconds": 40,
+    "archiveOverlap": "Üçlü Düello'nun bilerek ıskalama fikrinden farklı; orada tehdit ve atış sırası, burada finalisti seçenin tercihi belirleyici.",
+    "revisionNote": "İlk bağımsız denetimdeki somut itirazlar üzerine ana editör tarafından gözden geçirildi. Kaynak mekanizmasının yeni olduğu iddia edilmiyor."
+  },
+  {
+    "id": "S15",
+    "revision": "Tam protokol, örnek konuşma ve aynı konuşmayı üreten iki dünya",
+    "title": "Dinlenen hatta gizli anlaşma",
+    "status": "Bağımsız yeniden denetime hazır; ilk veri dosyası değiştirilmedi",
+    "question": "İki komiser aynı olayın sekiz şüphelisini araştırıyor. Her biri güvenilir kanıtlarla listeyi iki kişiye indirmiş; gerçek suçlu iki listede de var. Dinleyenlerin komiserlerin özel kanıtları veya listeleri hakkında ek bilgisi yok. Komiserlerin önceden ortak şifresi yok; telefondaki bütün yöntem ve sözler dinleniyor. Listeleri farklı olduğunda ikisi de ortak tek kişiyi öğrenirken, dinleyenlerin en az iki kişi arasında kararsız kalmasını sağlayabilirler mi? Listeler aynıysa mevcut bilgiyle kişiyi ayıramayacaklarını fark edip durmaları yeterli.",
+    "names": {
+      "A": "Aylin",
+      "B": "Bora",
+      "C": "Cem",
+      "D": "Deniz",
+      "E": "Ece",
+      "F": "Faruk",
+      "G": "Gaye",
+      "H": "Hakan"
+    },
+    "publicPairTable": [
+      [
+        "AB",
+        "CD",
+        "EF",
+        "GH"
+      ],
+      [
+        "AC",
+        "BD",
+        "EG",
+        "FH"
+      ],
+      [
+        "AD",
+        "BC",
+        "EH",
+        "FG"
+      ],
+      [
+        "AE",
+        "BF",
+        "CG",
+        "DH"
+      ],
+      [
+        "AF",
+        "BE",
+        "CH",
+        "DG"
+      ],
+      [
+        "AG",
+        "BH",
+        "CE",
+        "DF"
+      ],
+      [
+        "AH",
+        "BG",
+        "CF",
+        "DE"
+      ]
+    ],
+    "answer": "Evet. Açık tablo her olası çifti tam bir kez içerir; her satır sekiz kişiyi dört ayrık çifte böler. İlk komiser kendi çiftinin satırını açıklar. İkinci komiserin çifti o satırdaki çiftlerden biriyse 'Listelerimiz aynı' deyip dururlar: ortak suçlu şartı nedeniyle başka bir ayrık çift olamaz. Değilse, ikinci komiserin iki şüphelisi o satırın iki farklı çiftindedir. Bu iki çifti bir grup, kalan iki çifti ikinci grup yapıp yalnız bu bölümlemeyi açıklar. Her iki komiser de kendi özel listesinden hangi dört kişilik grubun doğru olduğunu bilir; dinleyen bilmez. Birinci komiser doğru grubun kendi listesini içeren ilk mi ikinci mi çiftini belirtir. İkinci komiser böylece ilk komiserin çiftini ve ortak suçluyu bilir; suçlunun o çiftte ilk mi ikinci mi isim olduğunu söyler. Birinci de suçluyu öğrenir.\n\nAçık eşleştirme tablosu (A–H sekiz şüphelinin sabit harfleri):\n1: AB / CD / EF / GH\n2: AC / BD / EG / FH\n3: AD / BC / EH / FG\n4: AE / BF / CG / DH\n5: AF / BE / CH / DG\n6: AG / BH / CE / DF\n7: AH / BG / CF / DE\n\nSıralama kuralı:\nİsimlerin açık sırası A,B,C,D,E,F,G,H. Bir çiftin içindeki isimler bu sırada yazılır. Bir grubun iki çifti, çiftlerin ilk isimleriyle sıralanır. İki grup da içlerindeki en küçük isimle sıralanır. 'İlk grup' hiçbir zaman 'doğru grup' demek değildir. İkinci komiser yalnız iki grubu açıklar; hangi grubun kendi listesini içerdiğini açıklamaz.\n\nÖrnek: Birinci liste AB, ikinci liste BC; ortak suçlu B.\nBirinci komiser: “Listem AB / CD / EF / GH satırında.”\nİkinci komiser: “O satırı AB+CD ve EF+GH diye iki gruba ayırıyorum.”\nBirinci komiser: “Benim listem doğru grubun ilk çifti.”\nİkinci komiser: “Suçlu, senin çiftindeki ikinci isim.”\n\nAynı açık konuşma ilk liste EF, ikinci liste FG ve suçlu F iken de çıkar. Dinleyen bu iki dünyayı ayıramaz.\n\nListeler aynıysa:\nİkinci komiserin kendi çifti açıklanan satırda ise, her iki listede gerçek suçlu olduğu ve satırın çiftleri ayrık olduğu için listeler aynıdır. 'Listelerimiz aynı' sözü hangi çiftin ortak olduğunu söylemez. Dinleyici dört olası ortak çift ve bu çiftlerde sekiz olası suçlu ile kalır; komiserler kendi ortak iki kişisini bilir ama hangisinin suçlu olduğunu öğrenemez. Problem bu dalda onlardan kişi seçmelerini istemiyor.",
+    "orderingRule": "İsimlerin açık sırası A,B,C,D,E,F,G,H. Bir çiftin içindeki isimler bu sırada yazılır. Bir grubun iki çifti, çiftlerin ilk isimleriyle sıralanır. İki grup da içlerindeki en küçük isimle sıralanır. 'İlk grup' hiçbir zaman 'doğru grup' demek değildir. İkinci komiser yalnız iki grubu açıklar; hangi grubun kendi listesini içerdiğini açıklamaz.",
+    "example": {
+      "privateWorld": "İlk komiserin listesi Aylin–Bora (AB); ikinci komiserin listesi Bora–Cem (BC); gerçek suçlu Bora.",
+      "conversation": [
+        {
+          "speaker": "Birinci komiser",
+          "says": "Listem AB / CD / EF / GH satırında.",
+          "firstDetectiveLearns": "Kendi listesi AB zaten biliniyor.",
+          "secondDetectiveLearns": "BC'nin uçları AB ile CD çiftlerinde. İlk komiserin listesi AB veya CD olabilir.",
+          "listenerLearns": "İlk liste AB, CD, EF veya GH; hangisi bilinmiyor."
+        },
+        {
+          "speaker": "İkinci komiser",
+          "says": "O satırı AB+CD ve EF+GH diye iki gruba ayırıyorum.",
+          "firstDetectiveLearns": "AB listesi nedeniyle doğru grubun AB+CD olduğunu biliyor.",
+          "secondDetectiveLearns": "BC listesi nedeniyle doğru grubun AB+CD olduğunu biliyor.",
+          "listenerLearns": "İkinci liste, gruplardan birindeki iki çifti birbirine bağlayan bir çift. Hangi grup olduğu açıklanmadı."
+        },
+        {
+          "speaker": "Birinci komiser",
+          "says": "Benim listem doğru grubun ilk çifti.",
+          "firstDetectiveLearns": "Kendi çiftinin AB olduğunu biliyor; yalnız grup içindeki yerini açıklıyor.",
+          "secondDetectiveLearns": "Doğru grup AB+CD; ilk çift AB. BC ile ortak kişi B, yani Bora.",
+          "listenerLearns": "İlk liste AB veya EF. Doğru grup hâlâ bilinmiyor."
+        },
+        {
+          "speaker": "İkinci komiser",
+          "says": "Suçlu, senin çiftindeki ikinci isim.",
+          "firstDetectiveLearns": "AB'nin ikinci ismi B; Bora'yı öğreniyor.",
+          "secondDetectiveLearns": "Zaten Bora'yı biliyor.",
+          "listenerLearns": "Suçlu B veya F, yani Bora veya Faruk. İkisi de mümkün."
+        }
+      ],
+      "sameTranscriptOtherWorld": "İlk komiserin listesi Ece–Faruk (EF), ikinci komiserin listesi Faruk–Gaye (FG), gerçek suçlu Faruk olsaydı dört açık cümlenin tamamı aynı olurdu. İkinci komiser ilk satırı EF+GH ile AB+CD gruplarına böler; açık sıralama kuralıyla yine AB+CD ve EF+GH der. İlk komiser kendi grubunun ilk çiftinde EF olduğunu, ikinci de EF'nin ikinci isminde F olduğunu söyler. Dolayısıyla konuşma Bora'yı Faruk'tan ayırmaz."
+    },
+    "reasoning": "İlk satırdaki dört çift ayrık olduğu için iki farklı özel liste ortak suçluda kesişiyorsa, ikinci listenin iki ucu iki ayrı çifte dağılır. İlk listenin çifti bunlardan biri olmak zorundadır; böylece iki komiser aynı dört kişilik grubu özel olarak tanır. Açık konuşmadaki her tamamlanmış daldan, öteki grupta aynı yerleri seçerek ikinci bir geçerli dünya kurulabilir. Bu ikinci dünya farklı bir suçlu içerir ama aynı açık sözleri üretir. Dinleyen yalnız yöntem bildiği için bu iki dünyayı ayıramaz.",
+    "sameListBranch": "İkinci komiserin kendi çifti açıklanan satırda ise, her iki listede gerçek suçlu olduğu ve satırın çiftleri ayrık olduğu için listeler aynıdır. 'Listelerimiz aynı' sözü hangi çiftin ortak olduğunu söylemez. Dinleyici dört olası ortak çift ve bu çiftlerde sekiz olası suçlu ile kalır; komiserler kendi ortak iki kişisini bilir ama hangisinin suçlu olduğunu öğrenemez. Problem bu dalda onlardan kişi seçmelerini istemiyor.",
+    "mechanism": "Farklı özel bilgilerin kesişiminden, tamamı açık iletişim içinde ortak gizli yönelim oluşturma.",
+    "misdirection": "Her sözü duyanın aynı çıkarımları yapabilmesi için aynı başlangıç bilgilerine de sahip olması gerektiğini atlamak.",
+    "strongestObjection": "Bu bir kısa bilmece değil; tabloyu ve karşı dünyayı anlatmadan çözümü ikna edici sunmak zor. Dinleyicinin ek özel bilgisi varsa anonimlik garantisi değişir. Komiserlerin farklı listelerde oldukları ayrıca varsayılmaz; aynı liste dalı açık biçimde ayrılmalıdır.",
+    "alternativeAnswers": [
+      "Güvenilir aracı, özel telefon veya önceden ortak şifre problemi kolaylaştırır ama verilen çıkmazı çözmez.",
+      "Rastgele bir tablo yerine yukarıdaki tablo yeterli. Tablo gizli değildir; saklı kalan gruplardan hangisinin gerçek olduğudur."
+    ],
+    "sourceUrls": [
+      "https://www.cs.yale.edu/homes/jf/DIMACS-TR-1997-80.pdf",
+      "https://djvu.online/file/NuzJoEY5s9uXQ"
+    ],
+    "sourceNote": "Winkler'in 1997 DIMACS duyurusu ve Mathematical Puzzles: A Connoisseur's Collection içindeki The Two Sheriffs çözümü. İsimler ve örnek dünyalar burada yeniden kuruldu; protokol bilinen kaynaklı problem.",
+    "originality": "Kaynaklı protokolün ayrıntılı Türkçe anlatımı; yeni icat değil.",
+    "difficulty": 5,
+    "quality": 4,
+    "selfVerdict": "UZUN BÖLÜM YEDEĞİ: Bağımsız denetimden sonra dahi kısa sayısız hikâye seçkisinin yerine geçirilmemeli.",
+    "estimatedReadSeconds": 50,
+    "archiveOverlap": "İlk sürüm S15'in açıklaması tamamlandı; yeni aday sayılmamalı.",
+    "producerVerification": "İlk turda sekiz şüpheli üzerindeki 336 farklı, tek kişide kesişen sıralı çift dünyası programla tarandı. 84 açık konuşma dalının her birinde iki olası suçlu kaldı; özel listeyle çözümde hata yoktu. Bu üretici doğrulamasıdır, bağımsız veya kör deneme değildir.",
+    "reviewRequest": "Özellikle sıra kurallarını, aynı liste dalını ve iki örneğin kelimesi kelimesine aynı konuşmayı üretmesini yeniden kontrol edin."
+  },
+  {
+    "id": "H19",
+    "title": "İki kusursuz kılık",
+    "question": "Birbirinden nefret eden iki hırsız aynı müzeyi, birbirinden habersiz iki ayrı gecede soyuyor. İkisi de tanınmamak için kusursuz bir kılığa bürünüyor. Güvenlik kameraları ikisini de çekiyor. Polis kılıkların sahte olduğunu fark etmiyor; görüntülerdeki yüzlerin sahiplerini gözaltına alınca gerçekten iki hırsızı da yakalamış oluyor. İki kılık da polisi yanıltmışsa, polis nasıl yine doğru iki kişiye ulaşmış olabilir?",
+    "answer": "Her biri öteki hırsızın kılığına girmiştir. Birincinin görüntüsü polisi ikinciye, ikincininki de birinciye götürür. Böylece iki suçlu da yakalanır; fakat polis başlangıçta hangisinin hangi soygunu yaptığını ters sanır.",
+    "reasoning": "İki rakibin iftira amaçları aynı anda uygulanınca her biri ötekinin kimliğini sahneye taşır. Kılıkların çözülmemesi yanlış olay eşleştirmesi yaratır ama yakalanan iki kişinin gerçekten de iki hırsız olmasına engel değildir.",
+    "mechanism": "Karşılıklı sahte kimliklerin hatalı eşleştirmeyi doğru fail kümesine dönüştürmesi.",
+    "misdirection": "Polis iki kılıkta da yanıldıysa yakaladığı iki kişinin de yanlış olması gerektiğini düşünmek.",
+    "strongestObjection": "Başka bir kanıt veya bilinen başka suç da gözaltıyı açıklayabilir; referans çözüm iki hırsızın düşmanlığı ile iki başarılı kılığı birlikte kullanır. Hangi kişinin hangi soygunu yaptığı başlangıçta ters anlaşılmıştır; görüntüler gerçek bir mahkûmiyet için tek başına yeterli değildir. Kaynaklı lateral bilmece olduğu açıkça belirtilir.",
+    "alternativeAnswers": [
+      "Polis başka kanıtlarla da iki hırsıza ulaşmış olabilir; referans çözüm iki düşmanı ve iki başarılı kılığı tek bir karşılıklı yer değiştirmeyle açıklar."
+    ],
+    "sourceUrls": [
+      "https://github.com/bshepherdson/futility-closet-puzzles/blob/master/index.md"
+    ],
+    "sourceNote": "Futility Closet podcastinin 20. bölümünde Eric Tressler kaynaklı benzer bilmece var; bağımsız dinleyici dökümünden okundu. Bu kaynak birincil podcast kaydı yerine ikincil transkripttir. Yeni icat olarak değil, az bilinen kaynaklı seçenek olarak saklanır.",
+    "originality": "Kaynaklı lateral bilmece uyarlaması; somut çözüm yeni değil.",
+    "difficulty": 4,
+    "quality": 3,
+    "selfVerdict": "Kaynaklı yedek; mantıklı ve komik, fakat gerçek kılık ve polis çıkarımı varsayımları yüzünden özgün doğal adayların önüne geçirilmemeli.",
+    "estimatedReadSeconds": 33,
+    "revisionNote": "İpucunu hazır cevap olarak veren cümleler ve başlık denetimden sonra gözden geçirildi; kaynak mekanizması değişmedi."
+  },
+  {
+    "id": "H20",
+    "title": "Bulmaca çözmeyen kazananlar",
+    "question": "Bir ajans aynı ödüllü bulmacayı birçok gazeteye satıyor. Hile olmasın diye cevapları gazetelere vermiyor; her gazetenin bildirdiği bir bankaya kapalı olarak yolluyor. Banka yarışma bitene kadar cevabı saklayacak. Bir grup insan farklı şehirlerdeki yarışmaları sürekli kazanıyor. Ne ajansın bir çalışanını satın almışlar ne de gerçek bir bankanın kasasına girmişler. Buna rağmen cevaplar kendilerine, ajansın olağan gönderme düzeniyle ulaşmış. Bunu nasıl sağlamış olabilirler?",
+    "answer": "Gazete de bildirilen banka da kendilerine ait sahte kimlikler olabilir. Ajans, gazeteye cevap vermediği için güvende olduğunu sanırken cevabı gerçekte yine aynı kişilerin yönettiği adrese gönderir. İki ayrı kurum adı, iki bağımsız güvenilir taraf olduğu anlamına gelmez.",
+    "reasoning": "Cevapların gazeteden ayrı tutulması, ancak onları saklayan kurumun gerçekten ayrı ve güvenilir olduğu doğrulanırsa işe yarar. Soruda abonelik açanların emanet kurumunu da seçebilmesi bu varsayımı açıkta bırakır.",
+    "mechanism": "Güvenlik görevlerini farklı adlara bölmenin, bu adların arkasındaki kontrol aynıysa ayrılık yaratmaması.",
+    "misdirection": "Cevabın gazete yerine 'bankaya' gönderilmesini doğrulanmış güven ilişkisi saymak.",
+    "strongestObjection": "Birden fazla posta veya kimlik hilesi düşünülebilir; soru açıkça olası bir yöntem istiyor. Referans çözüm iki ayrı kurum adının aynı kişilerin kontrolünde olabilmesi. Bankanın mutlaka gerçek olduğuna dair bir koşul yok. Bu tarihsel düzen modern banka kurallarının genel açıklaması olarak sunulamaz.",
+    "alternativeAnswers": [
+      "Gerçek bir bankanın bildirdiği adrese başka bir görevli erişmiş olabilir; fakat referans çözüm sahte iki kurumun aynı kontrol altında bulunmasıdır."
+    ],
+    "sourceUrls": [
+      "https://law.resource.org/pub/us/case/reporter/F2/318/318.F2d.288.15093.15094_1.html",
+      "https://oregonnews.uoregon.edu/lccn/sn99063813/1959-05-07/ed-1/seq-30.pdf",
+      "https://dailyiowan.lib.uiowa.edu/DI/1959/di1959-03-24.pdf",
+      "https://www.flexlaw.co/case/1184048/1963-united-states-v-johnston-318-f-2d-288"
+    ],
+    "sourceNote": "United States v. Johnston, 318 F.2d 288 (1963) kararının tam metni bu turda açıldı. 35–36. paragraflar, bulmacaları gazetelere satan ajansların cevapları gazetelerin bildirdiği bankalara yolladığını ve sanıkların hayalî gazete ile hayalî banka adları üzerinden cevapları elde ettiğini açıkça anlatıyor. 1959 tarihli çağdaş gazete arşivleri de karşılaştırıldı. Kurgu kurum adlarını ve yargılamanın diğer ayrıntılarını taşımıyor; gerçek bir dava hakkında hukuki tavsiye vermiyor.",
+    "originality": "Tarihsel suç düzeninden kaynaklı yeni kısa soru; mekanizmanın yeni olduğu iddia edilmez.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Güçlü kaynaklı seçenek; kayıp cevap değil yanlış güvenilen emanetçi katmanını düşündürüyor. Son cümledeki ipucu dozu denetlensin.",
+    "estimatedReadSeconds": 42,
+    "revisionNote": "İpucunu hazır cevap olarak veren cümleler ve başlık denetimden sonra gözden geçirildi; kaynak mekanizması değişmedi."
+  },
+  {
+    "id": "H21",
+    "title": "Yazarın el yazısı",
+    "question": "Bir iş yerinde para kayboluyor. Bir yazarın el yazısıyla 'Parayı kasadan ben aldım' yazan bir kâğıt bulunuyor; yazar o kelimeleri gerçekten kendisinin yazdığını kabul ediyor ama hırsızlığı reddediyor. Kâğıdın üstünden dar bir şerit kesilmiş. Aynı masadaki boş kâğıtların da üstleri aynı biçimde kesilmiş; kesik şeritler çöpte, fakat yazılı yaprağa ait şerit eksik. Birisi yalnız tek yaprağı değiştirmek istediyse neden bütün boş yaprakları da kesmiş olabilir?",
+    "answer": "Kesilen üst satır, kalan cümlenin bir alıntı veya kurgu repliği olduğunu açıklıyor olabilir. Örneğin üstte “Oyundaki hırsızın repliği şöyle:” yazıyorsa altındaki “Parayı kasadan ben aldım” bir itiraf değildir. Bütün boş yaprakları da aynı biçimde kesmek, o tek belirleyici kesintiyi sıradan bir kâğıt biçimi gibi gösterir. Yazarın gerçek el yazısı, cümlenin gerçek bir itiraf olduğunu kanıtlamaz.",
+    "reasoning": "Kaybolan tek şerit özellikle yazılı yaprağa aittir; bu, saklanmak istenenin kâğıt değil oradaki bilgi olabileceğini düşündürür. Bütün boş yaprakların benzer biçimde kesilmesi de o tek bilgi çıkarma hareketinin fark edilmesini zorlaştırır.",
+    "mechanism": "Gerçek metni bağlamından koparıp sahte anlam üretmek; tek değişikliği benzer zararsız değişikliklerin içine gizlemek.",
+    "misdirection": "El yazısı gerçekse itirafın da gerçek olması ve bütün kâğıtlar aynı kesikse kesmenin olağan bir alışkanlık olması gerektiğini düşünmek.",
+    "strongestObjection": "Yazar kelimeleri kurgu dışında başka bir nedenle de yazmış olabilir; sonuç yalnız itirafın güvenilir olmadığıdır. Ayrıca bu, Chesterton'ın The Wrong Shape çekirdeğine yakındır. Yeni icat diye sunulmamalı; boş sayfalara uygulanan perdeleme ve eksik tek kesik parça somut ipuçları öne çıkarılmıştır.",
+    "alternativeAnswers": [
+      "Üst satırda birisinin ondan yazmasını istediği yalan cümleye dair açıklama bulunabilir.",
+      "Kâğıt bir prova, çeviri veya başka birinin sözünün aktarımı olabilir. Bunların hepsi bağlamın kaldırılması ailesinde geçerli açıklamalardır."
+    ],
+    "sourceUrls": [
+      "https://www.gutenberg.org/files/204/204-h/204-h.htm",
+      "https://www.libraryofshortstories.com/storiespdf/the-wrong-shape.pdf"
+    ],
+    "sourceNote": "G. K. Chesterton, The Wrong Shape. Kaynaktaki ölüm/intihar çerçevesi çıkarılıp para kaybı ve bağlamı kesilen alıntı kuruldu. Asıl öyküde eksik küçük köşe tırnak işaretini gizler; bu kurguda üst satır daha geniş tutuldu. Eski araştırma notlarında 'yazar böyle kesmezdi' zevk çıkarımı zayıf bulunduğu için burada hiçbir karakterin estetik tercihine dayanılmadı.",
+    "originality": "Kaynaklı mekanizmanın açık uçlu uyarlaması; somut ana hile hâlâ klasiktir.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "Düşündürücü kaynaklı aday; yazar ve kesik sayfalar cevabı fazla yaklaştırabilir. Somut suçluluk hükmü kurulmamalı.",
+    "estimatedReadSeconds": 43,
+    "revisionNote": "İpucunu hazır cevap olarak veren cümleler ve başlık denetimden sonra gözden geçirildi; kaynak mekanizması değişmedi."
+  },
+  {
+    "id": "S19",
+    "title": "Plaket istemeyen bağışçı",
+    "question": "Bir resim tüccarı, pek ilgi görmeyen bir müze arşivine cömertçe yardım ediyor. Karşılığında ne sergi salonu ne de adının yazıldığı bir plaket istiyor; eski sergi kataloglarıyla çalışabilmek onu daha çok ilgilendiriyor. Bir süre sonra piyasaya, yıllardır görülmeyen ressamların bilinmeyen tabloları çıkıyor. Kuşkulanan alıcılar tüccarın sözüne güvenmiyor; müze arşivine gidip kataloglarda resimlerin eski fotoğraflarını buluyorlar ve rahatlıyorlar. Bu tüccar arşive neden bu kadar meraklı olabilir?",
+    "answer": "Sahte tabloların geçmişini üretiyor olabilir. Alıcıya doğrudan sahte belge vermek yerine belgeleri önceden güvenilir sayılan arşive yerleştiriyor. Alıcılar bağımsız doğrulama yaptıklarını sanırken, tüccarın daha önce kurduğu ikinci bir sahneye gidiyorlar.",
+    "reasoning": "Bağış, kataloglara özel ilgi ve sonra beliren tablolar aynı amacın parçaları olabilir. Belgenin güvenilir kurumda bulunması, belgenin kuruma nasıl girdiği doğrulanmadıysa tek başına bağımsız köken yaratmaz. Tuzağın hedefi tablonun boyası kadar alıcının doğrulama yöntemidir.",
+    "mechanism": "İddiayı doğrulayacak bağımsız görünüşlü kaynak üzerinde önceden etkide bulunmak; güveni nesneden onu destekleyen kayıtlar ağına taşımak.",
+    "misdirection": "Satıcının kendisinden bağımsız bir kurumda belge bulunmasını, belgenin satıcıdan gerçekten bağımsız olduğu sanmak.",
+    "strongestObjection": "Ayrıntılardan suçluluğu kesin çıkarmak mümkün değil. İyi niyetli bir uzman da arşive yardım edip kayıp eserler bulabilir. Soru özellikle 'olabilir' biçiminde açık kurgu; cevap zekice ve bütün ayrıntıları bağlayan olasılık olarak sunulmalı. Gerçek müzelere yönelik her belgenin şüpheli olduğu genellemesi yapılmamalı.",
+    "alternativeAnswers": [
+      "Tüccar gerçekten arşiv araştırmasıyla unutulmuş eserleri tanımlıyor olabilir. Bu masum açıklama mantıken açıktır.",
+      "Bağışçı eski kayıtlardaki kendi aile geçmişini arıyor olabilir; fakat piyasaya yeni çıkan tablolarla bağlantısı ayrıca açıklanmalıdır."
+    ],
+    "sourceUrls": [
+      "https://treasuresontrial.winterthur.org/proof/john-myatt/",
+      "https://archivaria.ca/index.php/archivaria/article/download/13128/14369/15342"
+    ],
+    "sourceNote": "John Drewe/John Myatt olayındaki sahte provenans üretiminden esinli. Winterthur sergisi Drewe'nin arşivlere erişip kayıtları değiştirmesini açıklar. Archivaria'nın 'Tainted Archives: Art, Archives, and Authenticity' incelemesi arşiv güveni sorununu tartışır. Bağışın belirli tutarı, tarihleri ve kurum adları kurguya taşınmadı. Kaynak metninden alıntı yok.",
+    "originality": "Bilinen dolandırıcılık mekanizmasının kurgu sorusu. H01'deki sızan belge sürümlerini ayırt etmekten ve H11'de nesneyi göz önünde saklamaktan farklı.",
+    "difficulty": 4,
+    "quality": 4,
+    "selfVerdict": "AÇIK ÖYKÜ ADAYI: Kancası kuvvetli; soru 'kesin sahtekârı bul' değil 'bu davranışın karanlık ama tutarlı açıklaması ne olabilir?' biçiminde kalmalı.",
+    "estimatedReadSeconds": 43,
+    "archiveOverlap": "H01 belge sürümleri ve H06 kanıtın soruşturma sırasında kirlenmesiyle geniş kanıt-güven teması ortak. Burada somut hareket gelecekteki inceleyicinin başvuracağı geçmişi önceden üretmek; aynı çözüm adımı değil.",
+    "revisionNote": "İpucunu hazır cevap olarak veren cümleler ve başlık denetimden sonra gözden geçirildi; kaynak mekanizması değişmedi."
+  }
+]

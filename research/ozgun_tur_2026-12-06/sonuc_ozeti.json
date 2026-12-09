@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-06",
+  "seri": "ozgun-6-aralik",
+  "yeniAday": 17,
+  "bagimsizDenetlenen": 17,
+  "revizeEdilen": 4,
+  "secim": {
+    "onerilen": 4,
+    "gelistir": 6,
+    "elenen": 7
+  },
+  "oncekiKayit": 137,
+  "panelToplam": 154,
+  "onerilenler": [
+    {
+      "id": "O6-T01",
+      "ad": "İlk açılan hediye"
+    },
+    {
+      "id": "O6-T03",
+      "ad": "Doğru paltolar, yanlış şemsiyeler"
+    },
+    {
+      "id": "O6-Q02",
+      "ad": "İkinci karşılaştırma"
+    },
+    {
+      "id": "O6-P04",
+      "ad": "Rakibin önündeki araba"
+    }
+  ],
+  "not": "Bu tur kendi kurgu üretimine ayrıldı; dünya çapında ilk olma veya her adayın yayıma hazır olması iddia edilmez. Kullanıcı kararları bu editöryel sınıflandırmadan ayrıdır."
+}

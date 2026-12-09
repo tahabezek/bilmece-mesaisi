@@ -1,0 +1,91 @@
+[
+  {
+    "id": "Q01",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Hiçbir doğru atölye adını bilmeden, iki cevabın aynı sabit işarete ait olmasının getirdiği ilişki sınanabiliyor. Aynı damgaya gerçekten farklı atölyeler denmişse cevaplardan en az biri yanlıştır; hangisinin doğru olduğunun bilinmesi gerekmez. Fazladan baskılar, makas ve ilk cevapların saklanması gereken müdahaleyi soru içinde sağlıyor. Bu kendi küçük olay modeli olarak çalışıyor; bir tutarsızlık yakalama aracıdır, uzmanlık sertifikası değildir.",
+    "objections": [
+      "Tutarlı biçimde yanlış cevap veren biri sınamayı geçebilir; çözüm bunu açıkça kabul ettiği için mantık hatası yok.",
+      "Birbiriyle bağdaşmayan iki cevap bulunması, hangisinin yanlış olduğunu tek başına göstermez. 'Bazı yanlışları ortaya çıkarma' ifadesi belirli yanlış cevabı seçme gibi okunursa sonuç fazla güçlü görünür.",
+      "Uzmanın ikinci çalışmada ilk yanıtını düzelttiğini söylemesi mümkündür; bu iki cevabın birden doğru olamayacağı sonucunu bozmaz ama bilerek yalan söylediğini kanıtlamaz.",
+      "Q02 ile aynı ana tasarım amacını kullanıyor: doğruluğu bilinmeyen iki cevabı bilinen bir ilişkiyle sınamak. İkisi farklı somut müdahaleler olsa da küçük seçkide art arda verilmeleri tekrarlı hissedebilir.",
+      "Tekrarları gizleme yeteneği sınırlıdır. Aynı fotoğrafı tanıyan uzman sırf tutarlı cevap vermeyi seçebilir; soru bütün uzmanları yakalayacağını vaat etmiyor."
+    ],
+    "proposedFix": "Kullanılabilir. İstenirse son soruyu 'yanıtlarının hepsinin birlikte doğru olamayacağını ortaya çıkarabilecek bir sınamayı nasıl kurabilir?' diye daralt. Cevaptaki 'en az biri yanlış' sınırını koru. Ustalığı, niyeti veya bütün yanıtların doğruluğunu bu testten kesinleme.",
+    "duplicateNote": "C05'te doğru cevabı bilinen kontrol sözcüğü vardı; burada hiçbir doğru etiket bilinmiyor ve aynılık ilişkisi kullanılıyor. B04'te sınayıcının bildiği cevap istemsiz ipucu üretiyordu; burada sınayıcıda cevap bilgisi yok. H01 kasıtlı farklı yanlışlarla kaynak nüsha saptıyordu; burada kaynak izleme veya sızıntı yok. Önceki 137 kaydın aynı somut planının ad değişimi görünmüyor; Q02 ile yakın yeni aile.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q02",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Yönetici gerçek ağırlığı değil, yaptığı değişimin yönünü biliyor; bu ayrım çözümü taşıyor. İlk A-ağır iddiası doğruysa, B'den A'ya pozitif ağırlıkta bir tahta parçası geçirmek A'nın üstünlüğünü geri çeviremez. Sonraki B-ağır iddiası bu yüzden ilk iddiayla birlikte doğru olamaz. Hiçbir kilogram değeri, eşit boş koli ağırlığı veya tartı bilgisi gerekmiyor. Sınama tutarlılık arıyor; iki uyumlu cevabı doğruluk kanıtı saymıyor.",
+    "objections": [
+      "İkinci kez A denmesi, ilk veya ikinci yanıtın doğru olduğuna dair garanti değildir. Tutarlı yanlış veya değişimin yönünü fark eden bir kişi testi geçebilir; mevcut gerekçe bu sınırı koruyor.",
+      "Bir parçanın gerçekten B'den A'ya geçtiğinin ve başka içerik/kimlik değişimi olmadığının korunması önemli. Yardımcının talimata uyduğu olağan modelde bu bir gizli beceri değil.",
+      "İkinci cevap 'eşit' olursa o da ilk kesin A-ağır iddiasıyla bağdaşmaz. Referans yalnız B-ağır örneğini veriyor; bütün uyumsuzluk türlerini tükettiğini söylememeli.",
+      "Soru uzun ve karşılaştırma alıştırması hissi verebilir. Sayı veya hesap yükü yok; yine de doğal öykü gerilimi sınırlı.",
+      "Q01'le birlikte ikisi ayrı büyük fikir diye şişirilmemeli. Birinde aynılık, diğerinde değişimin yönü sınama bağı kuruyor."
+    ],
+    "proposedFix": "Metin mantıken hazır. Cevaba 'B daha ağır veya ikisi eşit derse' eklenebilir; soru kısaltılacaksa yönü bilinen aktarım ve gerçek değerlerin bilinmemesi ayrımını koru. Gerçek beceriyi kesin ölçtüğü, hileyi her durumda yakaladığı veya doğru cevabı saptadığı iddiasını ekleme.",
+    "duplicateNote": "Q01 aynı sabit soruya farklı cevap arıyordu; Q02 nesneleri bilerek değiştirip hangi sonuç dönüşünün imkânsız olduğunu izliyor. C05'te bilinen kontrol cevabı, B04'te istemsiz bilgi sızması vardı. Burada kontrolün yönü biliniyor fakat cevabı bilinmiyor. Eski para, terazi ve aktarım aileleriyle geniş akrabalık olsa da mevcut somut kontrol planının aynısı görünmüyor.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q03",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": false,
+    "score": 2,
+    "summary": "Tek kartın sağlam/kopuk durumu, dürüst katılım altında 'itiraz yok/en az bir itiraz var' sonucunu doğru biriktirir. Bu bölüm çalışıyor. Mahremiyetin yalnız yönetmene karşı olduğu da korunabilir; oyuncuların önceki itiraz hakkında çıkarım yapmamasını istemiyorum. Ancak yönetmenin kopma anına dair ses veya başka yan gözlem edinmediği soru metninde henüz açık değil. Yalnız çantayı en sonda açması, kimin odadayken yırtılma sesi çıktığını duymasını dışlamaz. Bu yüzden mevcut tam mahremiyet sonucu verilen koşullardan eksiksiz çıkmıyor.",
+    "objections": [
+      "Oda yalnızca oyuncunun tek başına girdiği yer olarak belirtilmiş. Yönetmenin içerideki eylemi görmediği/dinlemediği veya yalnız son kart durumunu öğrendiği açıkça söylenmeli. Örneğin ilk kopma duyulursa ilk itiraz sahibini tanır.",
+      "Yönetmenin oyuncuların tercihleri hakkında önceden özel bilgi taşıdığı durumlarda herhangi bir toplam cevap kişiyi ele verebilir. Amaç süreçten ayrıca kimlik bilgisi çıkmaması olarak sınırlandırılmalı; dış bilgiye rağmen mutlak gizlilik vaat edilmemeli.",
+      "Daha sonraki oyuncu kopmuş köşeyi hissedip kendisinden önce en az bir itiraz olduğunu öğrenebilir. Bu, yalnız yönetmene karşı mahremiyet hedefini bozmaz; herkese karşı tam gizlilik iddiasına genişletilmemeli.",
+      "Önceden koparılabilir tek kart ve el yazısının yasaklanması cevabı güçlü biçimde tarif ediyor. Dar model düzelse bile şaşırtıcılık sınırlı.",
+      "Kişiye özgü izden kasıt yazı veya seçilmiş işaret olmalı; olağan elle tutmanın mikroskobik izlerini de mutlak olarak dışlayan adli bir garanti bu yöntemle kurulmaz."
+    ],
+    "proposedFix": "Soruda 'Yönetmen içerideki eylemleri görmeyecek veya duymayacak; süreç hakkında yalnız en sonda açılan çantadaki kartın durumunu öğrenecek' açıklığını ekle. Gizliliği bu gözlem sınırına ve yönetmenin ayrıca kişilerin tercihlerini bilmediği duruma bağla. Ondan sonra ana fiziksel OR modeli geçerli olur. Malzemenin cevabı fazla açması için yapay gizleme yerine kolay/orta taslak olarak etiketle.",
+    "duplicateNote": "D4-11 ampulle ortak bellek tutuyor ama ziyaretçi sayımı ve tamamlanma stratejisi vardı; burada tek geçişte itiraz varlığı biriktiriliyor. S01 anonim bağışta gizli çiftler ve tek/çift açıklamalar vardı; burada yalnız ortak tek durum var. Aynı somut plan değil; anonim toplulaştırma üst ailesi ortak.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q04",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": false,
+    "score": 2,
+    "summary": "Sandık kapağını geçici yüzey yaparak ilk tezgâhı boşaltma fikri doğal; yeterli kapasite ve geçici yer varsa verilen hareket sırası çalışır. Fakat cevap ikinci dükkânın bütün şapkalarının birinci dükkândan gelen tezgâha sığacağını kullanıyor. Soru yalnız her iki tezgâhın geniş olduğunu ve sandığın ilk dükkânın şapkalarına yettiğini söylüyor; bu ek kapasite ilişkisi verilmiş değil. Bu boşluk kapansa da sandığın düz kapağı ile bütün şapkaların sığması çözümü hemen tarif ettiği için ham taslak ana seçkiyi taşımıyor.",
+    "objections": [
+      "Birinci dükkânda az şapka ve görece küçük, ikinci dükkânda daha çok şapka ve daha büyük tezgâh olabilir. İlk tezgâh gelince ikinci dükkânın bütün şapkalarını ona aktarma adımı mümkün olmayabilir; referans plan bütün izinli boyutlarda doğrulanmış değil.",
+      "İkinci dükkânda eski ve gelen tezgâhı kısa süre birlikte tutacak geçici yer de verilmemiş. Dar mekânda işlem sırası yeniden tasarlanmak zorunda kalabilir.",
+      "Yardımcılar şapkaları ellerinde veya başlarında geçici tutabiliyorsa başka yollar açık. Açık çözüm sorusunda bu kusur değil, fakat sandığın zorunlu kurtarıcı nesne olduğu iddiasını zayıflatır.",
+      "Gerekli sandık uygunluğunu açık vermek cevabı neredeyse doğrudan söylüyor; kaldırmak ise aynı uygunluğu cevapta uydurmak olur. Bu çekirdeğin zorluk tavanı düşük."
+    ],
+    "proposedFix": "Elenen ham deneme olarak sakla. İşlem planı yeniden kullanılacaksa 'tezgâhların üst yüzeyleri aynı boyda ve her bir dükkânın şapkalarının tamamına yetiyor; geçici olarak ikisi de ikinci dükkânda durabiliyor' koşullarını ekle. Böylece kapasite açığı kapanır; fakat kolaylık sorunu ayrıca kalır.",
+    "duplicateNote": "C04 ve 065'te geçerli başlangıç nesnesiyle ardışık değiştirme zinciri vardı; burada herhangi bir taklit veya gizli kimlik değişimi yok, üçüncü geçici yüzeyle iki dolu eşya takası var. P01 işin geçici ve kalıcı aşamalarını ayırıyordu. Genel tampon/kaynak döngüsü ailesi bilinen bir aile; mevcut sahne yalnız bu planı çok açık bir sandık özelliğiyle gerçekleştirdiği için zayıf.",
+    "needsVisual": false
+  },
+  {
+    "id": "Q05",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "İki taslağı önce sabitleyip sonra rakibin belirli bir kusuru göstermesini istemek, yerel doğrulama gücü olan kafe sahibine yardımcı inceleme sağlayabilir. Gösterilen farkı kendi denetleyebilmesi, yalın 'öteki kötü yaptı' iddiasıyla kanıtı ayırıyor. Soru bütün hataları yakalayan bir garanti değil yardımcı yöntem istediği için kusursuz rekabet veya kusursuz uzman varsayımı gerekmez. Buna karşılık çözüm şu haliyle genel çapraz kontrol önerisi kadar doğrudan; güçlü bilmece gerilimi ve şaşırtıcı hamle henüz zayıf.",
+    "objections": [
+      "Rekabet aynı hatayı ikisinin de atlamasını, anlaşmalarını veya hiç hata fark etmemelerini dışlamaz. 'Bütün hatalar çıkar' sonucu verilmemeli.",
+      "İki taslak da kusurluysa bir ustanın diğerini eleştirip eleştirmemeyi nasıl değerlendireceği ödül kuralı ve tercihlerine bağlıdır. Mevcut soru yardımcı olasılığa izin veriyor; herkesin eleştireceği baskın strateji kanıtı taşımıyor.",
+      "Sahibin gösterilen küçük farkı gerçekten asıl desene bakarak ayırt edebilmesi verilmiş ve gerekli. Bu koşulu daha zor görünsün diye kaldırmak çözümü çözer.",
+      "Taslakların teslimden sonra değiştirilememesi ilk iddiayı sabitler; fakat eleştiri sayesinde ileride daha iyi ürün ortaya çıkmasını tek başına sağlamaz. Denetim ile düzeltme ayrı amaçlar olarak anlatılmalı.",
+      "Yalnız rakibinin eleştirmesine izin verme fikri tek hamlede geliyor. Ön teslim aşaması anlamlı ama doğal bir toplantı usulü gibi algılanabilir."
+    ],
+    "proposedFix": "Yardımcı inceleme taslağı olarak geliştir veya yedekte tut. Esas amacı 'sahibin baştan bütün çizgileri taramadan, iki tarafın bulduğu somut farkları denetleyebilmesi' diye koru. Mutlak başarı iddiası ekleme. Yeni bir somut gerilim kurulacaksa, iki tarafın da kusurlu olduğu dalda neyi tercih edeceklerini ayrıca açıklaştır; mevcut metne sonradan gizli ödül kuralı ekleyerek garanti türetme.",
+    "duplicateNote": "Q01/Q02 aynı kişinin iki cevabının bağdaşmasını sınar; burada iki ayrı rakibin gösterdiği yerel karşı örnek doğrulanır. C05 bilinen kontrol sözcüğü kullanıyordu; burada bütün taslağı bilme yok, gösterilen ayrıntıyı kontrol etme olanağı var. S05 rakiplerin oyun hamlelerini birbirine aktarıp yarışmayı tek oyuna indiriyordu; burada böyle bir kopyalama veya sonuç garantisi yok.",
+    "needsVisual": false
+  }
+]

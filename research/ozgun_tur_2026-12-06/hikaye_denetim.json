@@ -1,0 +1,109 @@
+[
+  {
+    "id": "P01",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "İki işin tamamını sıraya koymak yerine geçici yerleştirme ile kalıcı montajı ayırma çözümü, sorudaki iki koşulu birlikte koruyor. Kitaplık boyadan sonra duvar delmeden sabitlenebilir; arkasındaki duvara da kalıcı montajdan önce erişilir. Bu küçük ve doğal bir kendi kurgu denemesi olarak tutulabilir; zor veya büyük sürpriz diye sunulmamalı.",
+    "objections": [
+      "Soruda 'gerçek yerleri işaretlendikten sonra' denmesi işaretleme ile kalıcı montajın ayrı işler olabileceğini zaten hissettiriyor. Çözüm merak uyandırıyor ama deneyimli izleyici için 'çıkarıp geri takın' kadar hızlı olabilir.",
+      "Cevapta delikleri kitaplık henüz nişteyken açıp daha sonra çıkarmak seçilmiş. Arkaya el girmemesi duvara delik açılacak noktaya da erişimi engelleyebilir. Kitaplığın önünden bağlantı noktalarına ulaşılacağı gibi belirli bir marangozluk ayrıntısına dayanmamak için, işaretledikten hemen sonra çıkarıp delmeyi dışarıdayken yapmak daha sağlam.",
+      "Kitaplık ilk kez nişe girebiliyor ve henüz sabitlenmiyor. Aynı yoldan yeniden çıkarılabilmesi normal varsayım, fakat içine kurularak büyüyen veya yerinde yapıştırılan bir üniteye çözüm genellenemez. Güncel soru böyle bir işlem vermediği için gizli özel düzenek eklemek gerekmiyor.",
+      "Boyanın hiç çizilmemesi, dübellerin hangi aşamada takılacağı veya bütün montaj türleri için uygulanabilirlik gibi daha kuvvetli iddialar soruda yok. Bu detaylar eklenirse gereksiz bir ustalık prosedürüne dönüşebilir."
+    ],
+    "proposedFix": "Cevap sırasını 'Kitaplık nişe geçici konur; bağlantı noktaları işaretlenir. Kitaplık çıkarılır; duvar delinir ve boyanır. Boya kuruyunca hazır deliklere son montaj yapılır' olarak düzenleyin. Soruya ayrıca sökülebilir arka panel, özel matkap veya başka araç eklemeyin. Kolay/orta işlem sırası öyküsü etiketi yeterli.",
+    "duplicateNote": "B07'de kontrol ile sonraki tahsisi ayırmak bir çakışma yaratıyordu; burada yer belirleme ile kalıcı montajı ayırmak bağımlılık çıkmazını çözüyor. C04/065'in bir adım önde nesne veya bilgi devri yok; Y08'in kolları önceden çaprazlayarak düğümü sonradan açığa çıkarma somut hareketi de kullanılmıyor. Genel sıra/alt işlem ailesinin ortaklığı tekrar sayılmadı.",
+    "needsVisual": false,
+    "sourceCheck": "Kaynaklı olay iddiası yok; sourceUrls=[] ve dünya çapında ilk olmadığı sınırı doğru. İnceleme gündelik eylem sırasının tutarlılığına dayanıyor, yapılmış fiziksel marangozluk deneyi olarak sunulmuyor.",
+    "reviewType": "Çözümü açık bağımsız mantık ve anlatım incelemesi; kör veya insan çözüm testi değildir."
+  },
+  {
+    "id": "P02",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Masa ile ütünün iki yarım işte tutulması karşılıklı beklemeyi açıklayabilir. Tek kişinin sırayla kullandığı kaynakların iki kişi arasında bölünmesi fikri geçerli. Ancak güncel soru, aracı vermemek ile kendi işini bırakıp başka işe geçmemeyi aynı kabul ediyor; bunlar birebir aynı davranış değil. Açık mümkün açıklama olarak çalışıyor, bütün verilenlerden zorunlu bir kilitlenme çıkmıyor.",
+    "objections": [
+      "Yardımcının ütüyü hazırlaması onun ütüyü iş bitene kadar başkasına vermediği anlamına gelmez. Yardımcı kendi perdesini bırakmadan ütüyü terziye geçici verebilir; terzi de ötekinin perdesini araya almadan masayı boşaltabilir.",
+      "Soruda bütün perde için ölçme, işaretleme ve ütüleme gerektiği söyleniyor ama bunların hangi aşamada neyi mecburen tutacağı ayrıntılı değil. Cevaptaki kaynak rezervasyonu bir olası iş düzeni; metnin kanıtladığı tek düzen değil.",
+      "İşe tutunma ve iki ortak araç bilgisi çözümü oldukça yaklaştırıyor. Kaynakları vermeme koşulunu daha açık eklemek mantığı sıkılaştırırken cevabı da doğrudan verebilir.",
+      "Tek kişi/iki kişi farkı doğal görünse de ortaya çıkan durma, iki kişinin gerekli olmayan bir paylaşmama kuralına uymasına dayanıyor. Günlük kişilerle kurulmuş kaynak kilitlenmesi ders modeli hissi var."
+    ],
+    "proposedFix": "Kendi işini kesmeme ile ortak aracı serbest bırakmama arasındaki farkı netleştirin. 'İkisi de ayırdığı aracı kendi perdesi bitmeden ötekine vermiyor' denirse model tamamlanır; fakat bunu ekleyince bilmece kalmıyorsa bu çekirdek elenmeli. Sırf adı kaynak kilitlenmesi diye değil, mevcut anlatımın ayırt edici gizem üretip üretmediğine göre karar verin.",
+    "duplicateNote": "B07'de kontrol ile kayıt arasında başka işlem çifte tahsis yaratır. P02'de eski kayıt veya yanlış kontrol değil, ayrı işlere bağlanmış iki araç var. P01 aynı işin alt adımlarını ayırır. Genel işlem/kaynak ailesi ortak, somut çözüm aynı değil.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir."
+  },
+  {
+    "id": "P03",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Taburenin kapı dayanağı olarak kullanılması bütün ana ayrıntılara uyan geçerli açıklama. Müşteriye sandalye vermekle kullanılan tabureyi geri istemek çelişmez. Buna rağmen kapının kapanması, iki dolu el ve tepsi bırakma ayrıntıları cevabı neredeyse baştan gösteriyor.",
+    "objections": [
+      "Karşılıklı iki ihtiyaç var ama okurun gizli bir ilişkiyi araştırmasına fazla alan kalmıyor: kapı kapanıyor ve tabure tam dibinde. Ana açıklama gündelik nesne kullanımı düzeyinde.",
+      "Başka sandalyenin kapı tutucu olarak kullanılabilmesi mantıken açık. Bu referans açıklamayı geçersiz yapmaz; fakat neden özellikle eski taburenin seçildiğini zorunlu olarak açıklamaz. Metin zaten olası açıklama istiyor, tek nesnenin vazgeçilmez olduğu söylenmemeli.",
+      "Taburenin ara sehpa olması da servis aksamasını açıklayabilir. Kullanıcı çoklu çözüm kabul ettiği için bu tek başına eleme gerekçesi değil; eleme esasen düşünme payının düşük olmasından."
+    ],
+    "proposedFix": "Bu haliyle kolay gündelik gözlem kaydı olarak saklayın, en iyi seçkiye almayın. Kapı ve el bilgilerini gizleyip zorlaştırmak haksız bir niyet sorusu üretir. Güçlendirme için aynı taburenin ikinci işlevinin bir sonraki eylemde beklenmeyen sonucu olmalı; yalnız daha çok ayrıntı eklemek yetmez.",
+    "duplicateNote": "H05'in sosyal roller arasında görünmezlik veya A01'in açık faaliyetle gizli işi örtmesi kullanılmıyor. Q04'te de nesnenin ikinci işlevi var, ama orada geçici yüzey iki dolu kaynağın takasını başlatır; burada kapı tutma tek adımlı açıklama. Genel aile yakınlığı var, aynen yeniden adlandırma değil.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir."
+  },
+  {
+    "id": "P04",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Rekabet teşvikinde zorunlu çelişki görmedim. Eski dükkân kendi ücretli müşterisini kaptırmıyor; önceden ücretsiz üstlendiği işin zaman yükünü kampanyanın açık hizmetine yönlendiriyor. Kazancı, yeni dükkânın mutlaka zarar etmesine bağlı değil. Tam sözün kapsamı ile taşıma işinin kim adına yapıldığı kısa biçimde netleştirilirse doğal bir küçük karşı kullanım öyküsü olabilir.",
+    "objections": [
+      "'Ücretsiz onarmaya söz vermiş' ifadesi işi bizzat kendisinin yapacağı kişisel söz olarak okunabilir. O durumda başka tamirciye bırakmak sözün tutulduğunu kendiliğinden göstermez. Bir işletmenin hizmeti sağlamayı üstlenmesi okumasında plan mümkün.",
+      "Yeni dükkân her getirilen iç lastiğe, miktar sınırı olmadan ücretsiz hizmet verdiği için okulun işini kabul etmesi metinde destekleniyor. Buna ayrıca yalnız gerçek yeni müşteriler, kişi başı sınır veya ticari olmayan kullanım gibi gizli şartlar eklenmemeli.",
+      "Okulun lastiklerini yeni dükkâna götürme ve teslim alma işinin de zamanı vardır. İşler ücretsizken aktarmak mutlaka net kazanç üretir diye geniş garanti çıkmaz; karşı sokak ve birikmiş onarım emeği bu belirli olayda zaman kazanmayı makul kılıyor.",
+      "Rakip tanıtım ve okul ilişkisi kazanabilir; bu eski dükkânın kendi zaman kazancıyla bağdaşır. İki tarafın da yarar görebilmesi hileyi çürütmez; 'rakibi zekice batırdı' sonucuna geçilmemeli.",
+      "Ücretsiz okul yükü ile rakibin sınırsız kampanyası aynı soruda yan yana verilince çözüm kolay. Daha yüksek zorluk için gerekli koşulları gizlemek yerine önemsiz tekrarlar kısaltılabilir."
+    ],
+    "proposedFix": "İlk cümleyi 'Okulun birikmiş lastik onarımlarının her ay ücretsiz yapılmasını üstlenmiş' diye değiştirin. Referans açıklamada teslim edilenlerin kampanyanın kapsamındaki iç lastikler olduğu kalsın. Rekabeti sıfır toplamlı zafer gibi sunmayın. Bu düzeltmelerden sonra kolay/orta kendi kurgu olarak yeniden bakılabilir; şu haliyle geliştirme.",
+    "duplicateNote": "S16'da rakibin kitap satın alması yeni baskıya para sağlıyordu. P04'te para elde etme veya üretimi çoğaltma yok; mevcut ücretsiz emeğin yükü açık hizmete aktarılıyor. H03'teki kusurlu mesajla hedef eleme de yok. Genel teşvik/karşı kullanım akrabalığı somut adımların aynı olduğu anlamına gelmiyor.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir."
+  },
+  {
+    "id": "P05",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 1,
+    "summary": "Ortak bir sabit bakış yönü tanımlamak sağ/sol uyuşmazlığını çözer. Ana cevap verilen araç yasağına uyuyor ve ek meslek bilgisi istemiyor. Fakat karşılıklı duruş ve başlık, sorunun kendisinde açıklamayı veriyor; temel iletişim önerisi düzeyinde kalıyor.",
+    "objections": [
+      "İki kişinin ters yönde bakması ile ikisinin sağının farklı olması arasında ilave bir çıkarım katmanı yok. Kullanıcının istediği güçlü kurgu ve ikinci hamle mevcut değil.",
+      "Sabit bir nesne üzerinden yön verme alternatifinin çalışması için nesnenin gerçekten ilgili tarafta ve iki kişi için ayırt edilebilir olması gerekir. Kapı soru metninde verilmemiş; birincil ortak bakış çözümü buna ihtiyaç duymadığı için ana mantık sağlam.",
+      "Gündelik bağlamda 'benim sağıma' gibi kısa bir söz de çoğu kez yeterli olabilir. Bu çoklu çözüm kusuru değil, problemin çok temel olduğunu gösterir."
+    ],
+    "proposedFix": "Gündelik iletişim örneği olarak saklayın; bilmece seçkisine almayın. Aynı soruyu başka vitrin veya nesneyle yazmak geliştirme sayılmaz. Yeni bir aday için yanlış referansın ayrı bir eylem sırasıyla beklenmeyen sonuç üretmesi gerekir.",
+    "duplicateNote": "A08'de camın fiziksel yönü değişir; burada nesne sabit, kişilerin bakışları farklıdır. Ayna/fotoğraf sorularıyla genel bakış açısı ailesi ortak. Elemenin ana gerekçesi tam arşiv tekrarı değil düşünme gücünün düşüklüğü.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir."
+  },
+  {
+    "id": "P06",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 1,
+    "summary": "Siparişle alınan şeyin içecek kadar oturma ve yağmurdan korunma imkânı olması geçerli; çayı içmemek amacın boşa çıktığını göstermez. Ancak kafenin sipariş şartı ve bekleme ihtiyacı açıkça verildiği için neredeyse bütün okurlar bunu doğrudan gündelik davranış olarak okuyacaktır.",
+    "objections": [
+      "Yağmur, kapalı bekleme salonunun bakımda olması, cam kenarı ve otobüs görünce kalkma ayrıntıları aynı cevabı tekrar tekrar işaret ediyor.",
+      "Çayı beğenmemesi ve iade istememesi yalnız asıl amacın içmek olmadığını gösteriyor; yeni stratejik karşı hamle veya iki aşamalı plan yok.",
+      "Gizli haber, anlaşma veya hastalık eklenmesi gerekmiyor. Bu iyi bir mantık sınırı olsa da tek başına kaliteli bilmece ölçütünü karşılamıyor."
+    ],
+    "proposedFix": "Tamamlanmış ham deneme olarak arşivleyin, seçkiden çıkarın. Bilinen gündelik amacı gizlemek yerine görünür satın almanın ikinci işlevinin sonraki olayda yeni bir kısıtı çözmesi gerekir; mevcut sahnenin ayrıntılarını saklayarak zorlaştırmayın.",
+    "duplicateNote": "B03'te ödeme yaptırım algısını değiştirir; P06'da sipariş koşulu baştan açık ve davranışın gizli ikinci faydası oturma hakkıdır. P03'ün fiziksel nesneye ikinci işlev yüklemesiyle de aynı somut olay değil. Genel çift fayda ailesi ayrı bir yeni keşif olarak sunulmamalı.",
+    "needsVisual": false,
+    "reviewType": "Çözümü açık bağımsız mantık ve yayın niteliği incelemesi; kör veya insan çözüm testi değildir."
+  }
+]

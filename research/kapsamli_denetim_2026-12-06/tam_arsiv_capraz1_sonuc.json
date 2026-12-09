@@ -1,0 +1,544 @@
+[
+  {
+    "id": "D6-A01",
+    "sourceAuditId": "P-D6-A01",
+    "contentHash": "99683827ffc0484de34a1ea9eabd2c7f473159b45fc81c6776d25e39b66a2ede",
+    "decision": "kabul",
+    "reasoning": "Sabit sehpa tünel ağzını örtebilir;uzayan tünelin kazı/taşıma süresi dış gösterinin uzamasını açıklar. Girişin akşam kapatılması sehpanın barakaya dönmesiyle tutarlıdır. Bazı anlarda gövdenin boş görülmesi,kazıcının o sırada aşağıda veya o seansın kazısız olmasını dışlamaz. Açıklama üç ayrıntıyı aynı olağan mekanizmayla bağlıyor ve tek çözüm iddia etmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sehpanın kaldırıldığı akşam girişin açık kalması boşluğu cevapta kapatma/üstünü toprakla örtme adımıyla giderilmiş.",
+      "Nöbetçinin her gün/her an denetlediği ek kural verilmedi;birkaç boş gözlem evrensel boşluk kanıtı yapılmadı.",
+      "Mahkûmların gerçekten üstten atladığı olgusu korunuyor;herkesin gizlice kazdığı varsayılmıyor."
+    ]
+  },
+  {
+    "id": "D6-C04",
+    "sourceAuditId": "P-D6-C04",
+    "contentHash": "72b96f3b361a4b0e85902a71028911983055db054d6d9e889556b9d38ecd2c6c",
+    "decision": "kabul",
+    "reasoning": "Gerçek mühürlü başlangıç sayfası,bir çizilmiş sayfanın içeri,bir yeni boş sayfanın dışarı hareket ettiği döngüyü başlatır. Her adım sonrası ressamın elinde yeniden bir boş resmî sayfa kalır. Mühür kontrolü yaprak kimliğini/üretim yerini denetlemiyor;kişiye özel numara ve zaman eksikliği de soru tarafından giderilmiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İlk ziyaret:hazır resmî resim teslim edilir,çocuğa verilmiş boş resmî yaprak ressama döner.",
+      "İndüksiyon adımı:tek boş dış yaprak sonraki resme dönüşür ve aynı stok durumu yeniden kurulur.",
+      "Yeni mühür veya depodan gizli yeni kâğıt çalma gerekmiyor;çocuklara verilen sayfalar teslim edilen sayfayla değiştirilerek döngü sürüyor."
+    ]
+  },
+  {
+    "id": "O6-T05",
+    "sourceAuditId": "P-O6-T05",
+    "contentHash": "f2fa7ba98fa30d050037fabdff91bba3ba6d046ad9612a08917ece0be208ad50",
+    "decision": "kabul",
+    "reasoning": "Önce zemine değecek ayak altları temizleniyor;oturak henüz kirliyken kirli tezgâha değmesi yapılmış temizliği bozmuyor. Zeminin temizlenmesinden sonra temiz ayaklarla yere inilebiliyor. Oturak ve kalan yüzler bundan sonra,boşalan tezgâh en son temizleniyor. Temizlenen her temas yüzü daha sonra kirli yüzeye geri basmıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Temas sırası kirli oturak→henüz kirli tezgâh,sonra temiz ayak→temiz zemin.",
+      "Oturağın temizliği tabure tezgâhtan alındıktan sonra;tezgâhın temizliği bütün temaslardan sonra yapılıyor.",
+      "Çamuru sıradan silme işlemiyle toplayan bir plan mümkün;zorunlu kir saçma/damlatma gibi verilmemiş engeller eklenmedi."
+    ]
+  },
+  {
+    "id": "O6-T06",
+    "sourceAuditId": "P-O6-T06",
+    "contentHash": "e50712612e34d8d8d629a028e40f8054322cd733977ab33bfbb7f617ab3b15b6",
+    "decision": "kabul",
+    "reasoning": "Tekil K17 etiketi aynı sandalyeyi üç farklı anda bağlar. Sandalye fotoğraflar arasında taşınabilir;ayrı anlarda yeterli sandalyeli üç odanın fotoğrafı eşzamanlı yeterliliği kanıtlamaz. Cevap,başka sandalye bulunmadığını veya sahibin kesin dolandırıcı olduğunu iddia etmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Gerçek fotoğraf ve tekil etiket olguları aynen kabul edildi;görüntü sahteciliği karşımodeli eklenmedi.",
+      "Aynı sandalye5'er dakika arayla odalar arasında taşınabilir.",
+      "Yeterli ek stok bulunması da mümkün;bu yüzden sonuç iddianın kesin yanlışlığı değil,kanıtın yetersizliği."
+    ]
+  },
+  {
+    "id": "D6-A08",
+    "sourceAuditId": "P-D6-A08",
+    "contentHash": "ad4dd9fc61b1a9b10cc3e7093c144086809f0019f1281f0712cc560fccb35f98",
+    "decision": "kabul",
+    "reasoning": "Camı düşey eksen çevresinde ön/arka yüzleri değişecek şekilde çevirmek üst kenarı üstte tutup sağı-solu değiştirir. Üst ortadaki oyuk ve alt köşe çatlağı bu dönüşümle uyumludur;dünün dış parmak izi bugün içeride kalabilir. Bu olasılık mevcut konumu geçmiş içeri giriş kanıtı olmaktan çıkarır ama kuryeyi kesin aklamaz.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dönüşüm koordinatları(x,y,ön/arka)→(-x,y,arka/ön):üst işaret sabit,çatlak karşı yana geçer.",
+      "Düzlem içi180° dönüş üstü alta da götürürdü;verilen üst işaret bunu ayırıyor.",
+      "Fotoğrafların aynalanmadığı açık koşul korundu;resim hilesi varsayılmadı."
+    ]
+  },
+  {
+    "id": "D6-C01",
+    "sourceAuditId": "P-D6-C01",
+    "contentHash": "92fccf8d984865a5ce67b92689099c38816bb9170410b8a43f3b46a28b43a765",
+    "decision": "kabul",
+    "reasoning": "İki gerçek imza farklı içerik sürümlerine ait olabilir. Cevap,bütçesi uygun ilk sürümden sonra pahalı ama güvenli sürümü ve ikinci onaydan sonra güvenliği bozan üçüncü değişikliği açıkça ekliyor. Son üçüncü sürümün iki onayla yan yana bulunması,o sürümün iki kontrolden geçtiğini göstermez.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sürüm1:bütçe uygun,bütçe imzası gerçek.",
+      "Sürüm2:bütçe aşılmış,güvenlik uygun,güvenlik imzası gerçek.",
+      "Sürüm3:bütçe aşılmış ve güvenlik bozulmuş;eski iki ayrı onay yaprağı aynı fiziksel dosyada.",
+      "İkinci onay sonrasındaki gerekli son değişiklik atlanmamış."
+    ]
+  },
+  {
+    "id": "D6-B06",
+    "sourceAuditId": "P-D6-B06",
+    "contentHash": "0a607c917b03885cbaa551bb375a60952e81f578317441c2e419d85c716c558d",
+    "decision": "kabul",
+    "reasoning": "Mavi2–1 ile elenecekken2–2,uzatmada iki sayılan ilk golle gerekli iki farkı kazanma yolunu açar. Kırmızı normal sürede rakip kaleye atıp öne geçse de,kendi kalesine atıp yalnız bir farkla geriye düşse de tur atlar. Bu yüzden Mavi2–2'yi korumak için iki kaleyi de Kırmızı'nın atışlarından korumaya çalışır. Planın kesin en iyi veya garantili olduğu iddia edilmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Mavi uzatma golü:2–2→4–2,fark2;hedef sağlanır.",
+      "Normal sürede Kırmızı rakibe gol atarsa Mavi2–3;kendi kalesine atarsa Mavi3–2;iki durumda da Kırmızı geçer.",
+      "Mavi'nin iki kaleyi savunması gol atmayı değil,uzatmaya kalmayı hedefliyor."
+    ]
+  },
+  {
+    "id": "D6-B01",
+    "sourceAuditId": "P-D6-B01",
+    "contentHash": "c0c9af870e1d5337adbc2929d6a299307c4bdc7f1d646df1eeab5dc0638da31c",
+    "decision": "kabul",
+    "reasoning": "Oylama yöntemi baştan sabitlenmemiş. Özgünlüğü Aylin+Bora,tekniği Aylin+Cem çoğunlukla onaylar;kurul iki çoğunluk öncülünü AND kuralıyla birleştirebilir. Aynı bireysel kanaatlerin doğrudan ödül oylamasında yalnız bir evet vermesiyle çelişki yok;birleştirme sırası değişiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Profil:Aylin(1,1),Bora(1,0),Cem(0,1).",
+      "Öncül çoğunlukları(1,1)→ödül1;kişisel AND sonuçlarının çoğunluğu(1,0,0)→ödül0.",
+      "Hiçbir üyenin kanaati veya içten cevap kuralı değiştirilmedi;yalnız henüz seçilmemiş yöntem öneriliyor."
+    ]
+  },
+  {
+    "id": "D6-A07",
+    "sourceAuditId": "P-D6-A07",
+    "contentHash": "327bf3173f1285b13b4e241de0d3a8715edaeb53d97d4009fba24b1a52a11972",
+    "decision": "kabul",
+    "reasoning": "Altın işlenen zeminde kesme/eğeleme/parlatmadan kalan küçük parçacıklar ve toz birikebilir. Tahtanın sağlamlığına ilgisizlik ile temizleme ve pisliği atmaya itiraz,aynı maddi hedefe bağlanıyor. Ne kadar altın veya kesin kâr iddia edilmediğinden olağan birikinti mekanizması yeterli.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Satılan 'takılar' ile çatlaklara/toza karışmış işleme parçacıkları aynı nesne kategorisi değil.",
+      "Temizliğin reddi ve tahtanın sağlamlığına ilgisizlik cevabın farklı parçalarını destekliyor.",
+      "Özel gizli servet,bilinmeyen antika değeri veya kusursuz kimyasal geri kazanım eklenmiyor."
+    ]
+  },
+  {
+    "id": "D6-A03",
+    "sourceAuditId": "P-D6-A03",
+    "contentHash": "7f53d0088e37da7d60ace5deef34b08995c4cf11f91e6bdc6782c4db61a57d76",
+    "decision": "kabul",
+    "reasoning": "Gerçek olmayan su arızasının seçilen adadan çıkması,kontrollü haber ile düşmanın yer kodu arasında sınama imkânı yaratır. Özel emir,sağlam düzenek ve sonrasında K9 ifadesi aynı işaretleme mekanizmasıyla açıklanıyor. Cevap,bu bağın her durumda kesin eşleştirme kanıtı olmadığını da açıkça koruyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İlk su arızası teknik gerçek olamaz;düzeneğin sağlamlığı soru olgusu.",
+      "Bilinen adadan çıkarılan haber,bilinmeyen kodla tekrarlandığında olası ada↔K9 eşleştirmesi kurulabilir.",
+      "Tesadüf/yanlış eşleştirme/karşı aldatma sınırları sonuçtan çıkarılmamış;yalnız test amacı açıklanıyor."
+    ]
+  },
+  {
+    "id": "D6-C05",
+    "sourceAuditId": "P-D6-C05",
+    "contentHash": "746ac2eb20c17cdbfe1a361ccea18748dbf8aa0550c5d97094edf9cab33aa1f8",
+    "decision": "kabul",
+    "reasoning": "Bir bilinen kontrol ve bir bilinmeyen görev kullanmak,bütün cevapları bilmeksizin bazı rastgele yanıtları ayıklamayı sağlar. Kontrolü geçen kişilerin bilinmeyen yanıtları bağımsız tekrarla yalnız aday çözüm hâline gelir. Soru 'çözmeye çalışıyor' diyor;cevap da kontrolü geçmeyi kusursuz doğruluk saymıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kontrolde yanlış yanıt vermek,aynı turdaki yeni cevabı filtrelemek için gözlenebilir ölçüt.",
+      "Aynı bilinmeyenin değişik kontrol çiftlerinde yeniden sunulması karışık görevi sürdürür.",
+      "Bağımsız insanların ortak sistematik hata yapma ihtimali var;cevap onu dışlayan garanti ileri sürmüyor."
+    ]
+  },
+  {
+    "id": "D5-H17",
+    "sourceAuditId": "P-D5-H17",
+    "contentHash": "05dcc996dd82e870b1709eb6d475e289cfb375b679b0fda233bdf7bd57db212c",
+    "decision": "kabul",
+    "reasoning": "Anahtarın geri verilmesi,geçici erişimde biçiminin kopyalanmasını geri almaz. Evden toplama da anahtarı doğru adrese bağlayabilir;iki ortak özellik zorlanmadan girişe giden sıradan bir olası yol kuruyor. İstenen sonuç kesin fail değil,iadenin neden tek başına aklama olmadığı.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Orijinal anahtarların eksiksiz iadesi kabul edildi;çalınmış anahtar uydurulmadı.",
+      "Geçici kopya erişimi+adres eşleştirmesi,kalıcı orijinal kaybı gerektirmeden giriş açıklıyor.",
+      "Kuru temizlemeciyi kesin hırsız ilan eden veya üçüncü gizli faili gerekli kılan sonuç yok."
+    ]
+  },
+  {
+    "id": "D5-H21",
+    "sourceAuditId": "P-D5-H21",
+    "contentHash": "97f2508825be4eeb3d80c67f774f7e5ca3b7e54ab687433cfa8ade92b93abe05",
+    "decision": "kabul",
+    "reasoning": "Gerçek el yazısıyla yazılmış cümlenin önceki bağlamı kesilerek alıntı/kurgu repliği itiraf gibi gösterilebilir. Boş yaprakların da kesilmesi aynı dar eksikliği standart boyut görünümü içinde saklar;yalnız yazılı yaprağın şeridinin kayıp olması bu bağlam çıkarma mekanizmasına uyar. Cevap üstteki belirli sözleri gerçek geçmiş diye değil örnek olarak veriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yazarın kelimeleri gerçekten yazdığı kabul edildi;imza/elyazısı taklidi gerekmedi.",
+      "Üstte bağlam belirten satır,alttaki aynı gerçek cümlenin edim anlamını değiştirebilir.",
+      "Bütün yapraklarda aynı kesim,tek yazılı yaprağın alışılmadık kesimini gizler;eksik tek şerit bilgi saklama hedefiyle uyumludur."
+    ]
+  },
+  {
+    "id": "D5-S18",
+    "sourceAuditId": "P-D5-S18",
+    "contentHash": "d8761d0cc1675e4d42752abe7203022d229bb339954e18f80e76bc2c222bdcf2",
+    "decision": "kabul",
+    "reasoning": "Yetkisi yalnız hazır teklif olan yardımcı,o anda yeni taviz veremez;asıl karar verene de ulaşılamaz. Bu,dükkân sahibinin yüz yüze baskıyla daha yüksek bedeli kabul etme seçeneğini kapatan gerçek bir taahhüt düzenidir. Cevap mal sahibinin mutlaka kabul edeceğini değil,belirli baskı kanalının kapanacağını söylüyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İstememek ile yetkisi olmamak ayrımı verili yetki sınırına bağlı.",
+      "Ulaşılamama kuralı,toplantıda hemen yetki genişletme yolunu kapatıyor.",
+      "Mal sahibinin reddetme veya görüşmeyi erteleme imkânı yasaklanmadı;garanti iddia edilmedi."
+    ]
+  },
+  {
+    "id": "D6-D01",
+    "sourceAuditId": "P-D6-D01",
+    "contentHash": "f1e7cb11319d334016256acd6db732a46b9790ceb61449bbf61572a11d3839e7",
+    "decision": "kabul",
+    "reasoning": "Düşmanın doğru maket teşhisini güncellemeden sürdürmesi,gizli gerçek top değişimine dayanan olası aldatmayı açıklar. Örtüleri onarmamak eski teşhisi doğrulayan görünümün sürmesini,gece sevkiyatı nesnenin değiştirilmesini destekliyor. Daha yakından yeniden bakılırsa anlaşılabileceği için cevap başarı garantisi vermiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başta maketlerin gerçekten fark edildiği olgusu korunuyor;ilk teşhisin yanlış olduğu söylenmiyor.",
+      "Aynı mevzi bilgisi,içindeki nesnenin sonraki kimliğini sabitlemez.",
+      "Açıklama gerekli gözden kaçırmayı olası davranış olarak tutuyor;kusursuz gizlenme/yeni teknik araç zorunlu kılınmıyor."
+    ]
+  },
+  {
+    "id": "D5-S17",
+    "sourceAuditId": "P-D5-S17",
+    "contentHash": "2b9326096fd185c8190db03fc74efe9eeda5d4a1c5281f98bd16386c12db29ca",
+    "decision": "kabul",
+    "reasoning": "İşgalciye gerçek ulusal başyapıt teslim etme suçlaması ile sahte eser satma suçlaması farklıdır. Tacir,ikinci kusuru kabul ederek birincisinin daha ağır gördüğü dayanağından kurtulmaya çalışabilir;bu bağlam kayıp başyapıt ve işgalci alıcı ayrıntılarıyla destekleniyor. Yeni resim önerisi mevcut eserin sahteliğinin kesin kanıtı diye sunulmamış.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "orta",
+    "tests": [
+      "Kusuru ispat etmeye çalışma,kendisi açısından daha kötü bir suçlamayı bertaraf etme amacıyla tutarlı.",
+      "Açıklama kurgu içindeki daha ağır tehlikeyi anlatır;belirli ülkenin gerçek ceza yasası veya evrensel ceza sıralaması kanıtlanmıyor.",
+      "Gözetim altında benzer resim yapabilmek tek başına satılmış eserin kesin sahte olduğunu kanıtlamaz;cevap yalnız kanıtlama girişimini açıklıyor."
+    ]
+  },
+  {
+    "id": "D5-S19",
+    "sourceAuditId": "P-D5-S19",
+    "contentHash": "4d75a912185929787628445f0d9fe93cdfc798c909ba9ecff865e8b530fc7211",
+    "decision": "duzelt",
+    "reasoning": "Arşivi önceden yanıltıcı kaynakla beslemek,alıcıların sözde bağımsız doğrulamasını açıklayan tutarlı mekanizma. Ancak soru 'resimlerin eski fotoğraflarını buluyorlar' derken fotoğrafların yaşı ve ilgili özgün esere aidiyeti anlatıcıca doğrulanmış gibi okunabiliyor. Cevabın öngördüğü sahte geçmişte,alıcıların fotoğrafları böyle değerlendirmesi ile bu değerlendirmenin gerçek olması ayrılmalı.",
+    "counterexample": "Fotoğrafların gerçekten önceden var olan eski özgün tablolara ait olduğu sabit kabul edilirse,tüccar onlardan yeni kopyalar üretmiş de olabilir;arşive sahte geçmiş yerleştirdiği sonucu bu olgudan zorunlu çıkmaz. Tersine,yeni üretilmiş sahte fotoğrafı gerçekten eskiymiş gibi anlatmak da cevabın kendi veri modelini bozar.",
+    "requiredEdit": "Soru cümlesini 'kataloglarda tabloları gösteren ve eski olduklarını düşündükleri fotoğraflar buluyorlar' gibi algı/iddia düzeyinde yaz veya 'eski kataloglarda bu tabloları gösteren fotoğraflar buluyorlar' diyerek fotoğrafın doğrulanmış yaşı iddiasını çıkar. Arşive yerleştirmeyi olası mekanizma olarak koru.",
+    "confidence": "orta",
+    "tests": [
+      "Sahte belgenin güvenilir kuruma önceden yerleştirilmesi,doğrudan tüccara güvenmeden de yanıltabilir.",
+      "Bağış ve katalogla çalışma ilgisi erişim mekanizmasına yöneltiyor;kesin suç isnadı gerekmiyor.",
+      "Eski arşiv ile içindeki her yaprağın doğrulanmış eski kökeni aynı bilgi değildir;son metinde bu ayrım açık olmalı."
+    ]
+  },
+  {
+    "id": "D5-H07",
+    "sourceAuditId": "P-D5-H07",
+    "contentHash": "2814d7109e29233af0db657f945ca5ca2dd846c7d760c5da49da4b6610f0fe5f",
+    "decision": "kabul",
+    "reasoning": "Gerçek sınır v,rakiplerin en yüksek teklifi r olsun. Yüksek şişirilmiş teklif r>v iken de kazanıp r ödetebilir;gerçek sınırda teklif bu negatif alışverişi engeller. r<v iken sınırında teklif kazanır ve yine r öder;daha düşük teklif yalnız kazançlı alımı kaçırabilir. Eşitlikte sıfır kazanç durumu sonucu bozmaz.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Örnek:v100,r150,şişirilmiş teklif200→150 ödeyerek sınır aşılır.",
+      "r80 iken teklif100 ile kazanıp80 öder;teklifi200 yapmak fiyatı düşürmez.",
+      "r=v sınırında kazanma/kaybetme özel bağ kırma kuralına göre değişebilir ama kazanç farkı0'dır."
+    ]
+  },
+  {
+    "id": "G6-029",
+    "sourceAuditId": "P-U11",
+    "contentHash": "7aff39718744f8d60fb629d91fe399c5481ba5372ddd197d9c3e0f4a3f1714eb",
+    "decision": "kabul",
+    "reasoning": "Sarı5,Beyaz3 olmalı. Mavi hem beyaz hem sarıdan en az iki konum uzakta olduğundan1'e gelir. Siyah2,Kırmızı4 kalır. Beyaz çıkışı1 veya5'e sınırlar;Kırmızı4 çıkış5'i bitişiklik yüzünden eler. Çıkış Mavi1'dir. Sadeleştirilmiş cevap bütün zorunlu eleme adımlarını içeriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "120 kapı sırası×5 çıkış=600 durum kontrol edildi.",
+      "Tek çözüm sırası Mavi-Siyah-Beyaz-Kırmızı-Sarı ve çıkış Mavi çıktı.",
+      "'Arada en az bir kapı' uzaklık≥2;'yalnız bir kapı' uzaklık2 olarak tutarlı uygulandı."
+    ]
+  },
+  {
+    "id": "D5-H20",
+    "sourceAuditId": "P-D5-H20",
+    "contentHash": "dc5896ffcbc970342454aa2f7dd0ee9c328893f249a2842659126026efbd1f34",
+    "decision": "kabul",
+    "reasoning": "Ajansın gerçek bir bankayı bağımsız doğrulaması koşulu verilmemiş;abonelik bildiren gazetenin seçtiği kurum adına normal gönderi yapması belirtilmiş. Aynı grubun gazete ve emanet kurumunu sahte adlarla kontrol etmesi,cevaplara ajansın olağan kanalıyla ulaşmayı sağlar. Gerçek banka kasasına girmek veya çalışan satın almak gerekmez.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Aynı bulmaca çok gazeteye satıldığı için kontrollü bir abonelik üzerinden gelen cevaplar diğer şehirlerdeki aynı yarışmada kullanılabilir.",
+      "Adres/kurum seçimi gazetede;bağımsız kurum doğrulaması verilmeyen boşluk doğrudan kullanılıyor.",
+      "İki kurum adı iki bağımsız taraf sayılmadı;gizli yeni sızdıran kişi eklenmedi."
+    ]
+  },
+  {
+    "id": "D5-H04",
+    "sourceAuditId": "P-D5-H04",
+    "contentHash": "ab477ac363e6ad9d124b66e8c8405f5363bcb1e49849cd1d33c3d22f53a53447",
+    "decision": "kabul",
+    "reasoning": "İkili sonuçlara ayrılan alıcı havuzu her hafta yalnız doğru dal korunarak daraltılabilir. Derya gibi seçilmiş bir sağ kalan,önceden değiştirilmemiş beş doğru mesajı gerçekten görür;öteki dallardaki yanlışları görmez. Sonuçları maçtan sonra öğrenmek serbesttir,önceden bilmek gerekmez.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "32 başlangıç alıcısı her hafta eş iki dala ayrılırsa5 tur sonunda en az1 beş-doğru alıcı kalır:32→16→8→4→2→1.",
+      "Her mesaj maç öncesi gönderilebilir;hangi dala devam edileceği maçtan sonra belirlenir.",
+      "Belirli Derya'nın önceden mutlaka seçilmesi garanti değil;soru zaten 'Derya gibi bir alıcı' diyor."
+    ]
+  },
+  {
+    "id": "D5-H24",
+    "sourceAuditId": "P-D5-H24",
+    "contentHash": "979aefcd708e8f7786932762c750977035c4b3d9ba012d4935a85b95fb48e3fd",
+    "decision": "kabul",
+    "reasoning": "Taş,darbe deliği ve aynı geceki gökyüzü ışık çizgisi,bir göktaşı çarpmasını olağan biçimde düşündürüyor. Nadir olayın özgün izine koleksiyon değeri verilmesi,teknik hasarla piyasa ilgisinin ters yönde değişmesini açıklar. Cevap olayın kesin göktaşı olduğunu veya her hasarlı arabanın pahalanacağını söylemiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Araçta insan yokluğu başkasını kurtarma/ünlü kişi geçmişi gibi yeni olaylara gerek bırakmıyor.",
+      "Alıcıların deliğe ve taşa bakması,işlev dışı değer kaynağına uyar.",
+      "Onarımın reddi özgün olay izini koruma amacıyla tutarlı;belirli fiyat/kâr iddiası yok."
+    ]
+  },
+  {
+    "id": "D6-C07",
+    "sourceAuditId": "P-D6-C07",
+    "contentHash": "2b66671c8e3e3f3e18e5a445d82fb2684b49e42437ab082f17c9f00a135cea51",
+    "decision": "kabul",
+    "reasoning": "Önemsiz ama açık sözleşme şartındaki hata,bütün uzun talimatın uygulanmasını yeniden kontrol etme gerekçesi olabilir. Şekerin tehlikeli veya sahnenin kesin güvensiz olması gerekmiyor. Cevap yerinde biçimde bunu süreç uyarısı ve yeniden inceleme eşiği olarak tutuyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Şeker rengiyle mekanik güvenlik arasında doğrudan fiziksel neden kurulmadı.",
+      "Tek basit şartın atlanması,bütün işlerin kusurlu olduğunu kanıtlamaz;cevap bunu açıkça söylüyor.",
+      "Sözleşmedeki gerçek denetlenebilir koşul kullanılıyor;özel gizli geçmiş veya ün bilgisi eklenmiyor."
+    ]
+  },
+  {
+    "id": "D5-Y02",
+    "sourceAuditId": "P-D5-Y02",
+    "contentHash": "76db8cfdf89001280411d49bbe484a070543395197224e8c9936a0c9adfc95c9",
+    "decision": "kabul",
+    "reasoning": "Eşit hız ve anında yön değiştirme modelinde her karşılaşma iki yörüngenin kimliklerini değiştirmekle eşdeğerdir. Kimlikler önemsiz olunca sistem kesişen serbest yörüngelerle aynı boşalma zamanını verir. Her sanal yörüngenin bir uca kalan mesafesi en çok bir ray uzunluğu olduğundan1 dakika üst sınırdır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Tek çarpışmada gelen iki doğrusal hareketin çıkan iki hareketiyle etiket değiştirerek eşleşmesi kontrol edildi.",
+      "Bütün çarpışmalar bu yerel eşdeğerlikle kaldırılabilir;robotun kendi toplam yolunun uzaması sistemin boşalma üst sınırını bozmaz.",
+      "Eşit hız,duraksamama ve uçtan derhal çıkma soru koşulları korunmuş;bekleme süresi eklenmedi."
+    ]
+  },
+  {
+    "id": "D5-S14",
+    "sourceAuditId": "P-D5-S14",
+    "contentHash": "c2bbbb6f06096be4fd7e203f7628155f2fe642b6251d690e9717f3aa7b5841f1",
+    "decision": "kabul",
+    "reasoning": "Etap bırakmanın finalden elenme olmadığı ve Bora/Cem'in kazanınca Arda'yı seçeceği açıkça verilmiş. Normal tamamlanan etapta kazanan hangisi olursa olsun Arda finalist olur;etabı kazanmak için enerji harcamasına gerek kalmaz. Cevap tercih bilgisini değil,seçimin sonucunu kullanıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kazanan Bora dalı→Arda seçilir;kazanan Cem dalı→Arda seçilir.",
+      "Arda'nın bırakınca seçilebilir kalma koşulu sade soruda açık;yarışmadan tamamen çekilme varsayılmıyor.",
+      "Diğerlerinin tercihlerinin yalnız tahmin değil,kesin seçim kuralı olduğu korunmuş."
+    ]
+  },
+  {
+    "id": "D5-H22",
+    "sourceAuditId": "P-D5-H22",
+    "contentHash": "3130332bf962119b01115139aed16808cf9d8b64e151e9a15a36713f9c1154ae",
+    "decision": "kabul",
+    "reasoning": "Boş evde yaşanıyormuş izlenimi oluşturmak,üç hareketi ve ailenin teşekkürünü birlikte açıklıyor. Akşam çöp-sabah kaldırma,dönüşümlü park ve karda kapı izi kalıcı işgal/kirletme değil,gündelik hareket görünümü üretir. Belirli bir gizli kişisel geçmiş veya güvenlik garantisi gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Her hareket dışarıdan gözlenebilir doluluk işareti üretiyor.",
+      "Poşetin geri alınması ve eve girmeden dönme,asıl amacın çöp atmak/eşya almak olmadığını destekliyor.",
+      "Olası koruma amacı açıklanıyor;tüm hırsızları mutlaka kandırma iddiası yok."
+    ]
+  },
+  {
+    "id": "D5-H16",
+    "sourceAuditId": "P-D5-H16",
+    "contentHash": "d26db5b044222da6086997ae30b2c912e654f81122001e576ed83a13500339bd",
+    "decision": "kabul",
+    "reasoning": "Beklenen düzenli güvencenin yenilenmemesi,aileye koşulların değişmiş olabileceğini açık gizli olay anlatmadan bildirir. Yayımlama için yalnız doğru olma kuralı ve geçmiş düzen kaygı eşiğine yeterlidir. Cevap baskıyı kesin kanıtlamadığını doğru biçimde ayırıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sessizlik herhangi yeni uyarı cümlesi yayımlanmasını gerektirmiyor.",
+      "Yazmama başka nedenlerle de olabilir;cevap kesin baskı sonucu çıkarmıyor.",
+      "Gerçek bir hukuk düzeninde susmanın mutlaka yasal kalacağı iddia edilmiyor;verilen bilgi sinyali mekanizması değerlendirildi."
+    ]
+  },
+  {
+    "id": "D5-Y12",
+    "sourceAuditId": "P-D5-Y12",
+    "contentHash": "5db8884c447f2d84b3321d695c9769162ad0c6a9780dedc43e3c95ac499846a7",
+    "decision": "kabul",
+    "reasoning": "Uzaklıkların simetrisi ve bağların farklılığı,üç seçimin gerektirdiği katı döngüsel eşitsizlikleri imkânsız yapıyor. Başka öğrenciler bulunsa bile seçilen kişinin bu üçlüdeki daha yakın birini atlayamaması yeterli;iki ayrı açıklama aynı kanıtı doğru veriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "AB<AC,BC<AB,AC<BC birlikte AC<BC<AB<AC çelişkisi verir.",
+      "En uzun kenarı atan uç,üçlüdeki diğer kişiye daha yakındır;en yakın kuralını bozar.",
+      "Önceki atana geri atmanın yasak olmadığı,kime bakmadan en yakına atma şartıyla açık."
+    ]
+  },
+  {
+    "id": "A03",
+    "sourceAuditId": "P-A03",
+    "contentHash": "5fdfddcfbf5610c0a1fb7e2a11d2b69f6f8599961af1163c754b9a37d5885422",
+    "decision": "kabul",
+    "reasoning": "Karın çizgileri gizlemesi,sabit otomobil ile sabit boya koşullarını bozmadan iki ayrı park düzenini açıklıyor. Pazartesi araçlar birbirine göre hizalanmış,Salı çizgiler görünür olunca diğerleri onlara göre yerleşmiş olabilir. Hikmet'in arabasını döndürmek veya çizgileri yenilemek gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Pazartesi 'dümdüz' ifadesi öteki arabaların hizasına göre;zemindeki görünmeyen çizgilere göre olduğu söylenmiyor.",
+      "Ocak mevsimi ve karlı otopark başlığı olağan örtülme mekanizmasıyla uyumlu.",
+      "Arabaya dokunulması gerekmiyor;karın temizlenmesi/erimesi yalnız görüşü değiştiriyor."
+    ]
+  },
+  {
+    "id": "D5-S13",
+    "sourceAuditId": "P-D5-S13",
+    "contentHash": "1b88c9c3acd686946309cb62b491770d7f06b2bd6db798aae3c114f0456907ed",
+    "decision": "duzelt",
+    "reasoning": "Verilen parite kanıtı,her tüketimin tek aslan tarafından tamamlanıp dönüşümden sonra sıradaki kararın verildiği modele göre doğru. Son soruda yeme eylemlerinin tek tek gerçekleşmesi açık değil. Aynı koyunu birlikte/eşzamanlı yiyebilme okumasında 'yiyenlerin hepsi dönüşür' sonucu parite zincirini değiştirir. Yanıtı evrensel 'yenmez' diye vermeden bu temel hamle modeli netleşmeli.",
+    "counterexample": "Eşzamanlı ortak yeme yasak değilse dört aslan birlikte koyunu yiyip hep birlikte koyuna dönüşebilir;geriye aslan kalmaz. Bu okuma tek tek4→3→2→1 akışına uymaz ve mevcut cümleler onu açıkça dışlamaz.",
+    "requiredEdit": "Amaçlanan kurala 'Yeme hamleleri tek tek olur;bir aslanın yeme ve dönüşümü tamamlanmadan başkası başlayamaz' gibi bir açıklık gerekir. Bu varsayım özgün kaynakta yoksa yeni koşulu sessizce icat etmek yerine kayıt bekletilmeli. Açıklama1,2,3,4 tekil hamle modeline bağlanmalı.",
+    "confidence": "orta",
+    "tests": [
+      "Tek tek modelde1 aslan yer,2 aslan yemez,3 aslan yer,4 aslan yemez;geri çıkarım kontrol edildi.",
+      "Hayatta kalma>yemek önceliği mevcut;daha fazla yemek/başkasına zarar tercihi eklenmedi.",
+      "Eşzamanlılık karşımodeli yalnız mevcut dört aslan ve koyunu kullanıyor;haricî hayvan/yemek/açlıktan ölüm süresi eklenmedi."
+    ]
+  },
+  {
+    "id": "D4-09",
+    "sourceAuditId": "P-D4-09",
+    "contentHash": "bb5ee2ad9128755d6252c5ca2fc2e923b6e6e4fa53df10f906c18301b80cb8cd",
+    "decision": "kabul",
+    "reasoning": "Gezgin tür sayılarını bilmediği için2 diyen iki doğruculu gerçek dünya ile3 diyen üç doğruculu ters dünya aynı açık cevapları verir. Her dünyada diğer grup gerçekteki doğrucu sayısından farklı yanıt verdiği için yalancı kuralı sağlanır. İki türün de varlığı iki dünyada korunuyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Beş kişinin32 tür ataması kontrol edildi;[2,2,3,3,3] cevapları ve iki tür koşuluyla tam iki dünya kaldı.",
+      "Birinci dünya:T,T,L,L,L;ikincisi:L,L,T,T,T.",
+      "Soruyu çözenin gerçek2/3 sayısını bilmesi,gezginin bildiği veri olarak kullanılmadı."
+    ]
+  },
+  {
+    "id": "D4-14",
+    "sourceAuditId": "P-D4-14",
+    "contentHash": "c386c9791475856d83bb65050bf4baf43027c139dd0ab65faa6568d9fe909bce",
+    "decision": "kabul",
+    "reasoning": "Q sarmalı,rastgele olmayan kişide rol ve bilinmeyen da/ja anlamının iki kez terslenmesini iptal eder. İlk yanıt hangi kelime olursa olsun seçilen X rastgele değildir. X'in sonraki iki cevabı önce rastgele kişiyi,sonra kendi doğrucu/yalancı rolünü belirler;son rol tamamlanır. Üç soru sınırı ve uyarlama izni korunmuş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "6 rol permütasyonu×2 sözlük ve A rastgeleyken iki olası ilk söz dâhil16 durum kontrol edildi;rol hatası0.",
+      "A rastgele değilse B'nin rastgele olup olmamasına göre X=C/B güvenlidir;A rastgeleyse B,C zaten ikisi de güvenlidir.",
+      "Rastgele olmayan T/L için iki sözlükte Q(P)='da' iff P doğruluğu ayrı doğruluk tablosuyla kontrol edildi.",
+      "Aynı güvenilir X'e iki soru daha sorulması,sorunun yeniden soru sorma izniyle uyumlu."
+    ]
+  },
+  {
+    "id": "D4-05",
+    "sourceAuditId": "P-D4-05",
+    "contentHash": "8013019b95bbccdd131cc97d534667e0d2ecece788d1d1b5cc2b05cbceecc581",
+    "decision": "duzelt",
+    "reasoning": "Cevap,arkadakinin ve ortadakinin bilgisizliklerinin sırayla herkesçe duyurulmasını kullanıyor;son soru ise yalnız onların bilmediğini anlatıyor. Salt özel bilgisizlik bir sonraki kişinin bilgisine otomatik dönüşmez. Bu iletişim adımı açıklaştırılırsa mavi çıkarımı doğru.",
+    "counterexample": "Öndeki kırmızı,ortadaki mavi,arkadaki mavi olsun. İlk özel görme bilgileriyle arkadaki kendi rengini bilemez;ortadaki de yalnız kırmızıyı gördüğü için bilemez. Demek bu iki özel bilgisizlik tek başına öndekinin mavi olmasını gerektirmez. Duyurular yoksa öndeki de kendi rengini öğrenemez.",
+    "requiredEdit": "'Renkleri arkadan öne sırayla soruluyor ve herkes önceki cevapları duyuyor. Arkadaki bilmiyorum,sonra ortadaki bilmiyorum diyor' bilgisini kaynak düzeyinde açıklaştır. Cevaptaki 'bilmemesi duyurur' adımı ancak bu gözlenebilir bildirimle geçerli;eksik koşul sessizce varsayılmamalı.",
+    "confidence": "yuksek",
+    "tests": [
+      "Özel bilgi ile kamuya açık bilmiyorum cevabı ayrı modellendi.",
+      "Arkadakinin duyurusu iki kırmızıyı eler;ortadaki bunu duyup önde kırmızı görürse maviyi bilebilir.",
+      "Öndeki mavi sonucu ikinci duyurudan gelir;mevcut sade soruda bu duyuru kanalı yazılı değil."
+    ]
+  },
+  {
+    "id": "D5-Y08",
+    "sourceAuditId": "P-D5-Y08",
+    "contentHash": "13dcc6e9549c611fc97528964e74b3e28736aef9ee060bbe3b48f65848d917a2",
+    "decision": "kabul",
+    "reasoning": "İp tutulduktan sonraki bırakmama ve el değiştirmeme yasakları,kolların önce katlanmasını engellemiyor. Kollar çapraz katlıyken ayrı uçları kavrayıp kolları açmak,dolaşımı ipe aktarabilen standart fiziksel yöntemdir. İlave ip,kesme veya elden ele geçirme gerekmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç hazırlığı ipi kavramadan önce yapılıyor;yasakların başladığı zaman ihlal edilmiyor.",
+      "Her el baştan aldığı aynı ucu tutmayı sürdürüyor.",
+      "Buradaki çapraz bağlama kolları kavuşturma anlamında;ikinci bir bağlama malzemesi kullanma değil. Fiziksel uygulama demosu yapılmış gibi iddia edilmiyor."
+    ]
+  },
+  {
+    "id": "C37",
+    "sourceAuditId": "P-C37",
+    "contentHash": "2c3422c4730e87bbdecc0f7901d527fbc3f38020d024d4396ce9fec2f5efa0d4",
+    "decision": "duzelt",
+    "reasoning": "1928 Türk harf değişimi tarihsel olarak doğru;Türkiye'de Türkçe eski harflerle eğitim bağlamında sağdan-sola yazma açıklaması çalışabilir. Ancak son soru ülke veya ders/yazı dilini belirtmiyor;yalnız1920 yılı herkesin eski Türkçe harflerle yazdığını zorunlu yapmaz. Ayrıca her solakta hiç bulaşma olmayacağı evrenselleştirilmemeli;verilen aynı tutuşta yönün etkisi olası mekanizma olarak anlatılmalı.",
+    "counterexample": "1920'de Latin harfleriyle soldan sağa yazı öğretilen bir okul/ders,dönem bilgisiyle elenmiş değil. Dolayısıyla yıl tek başına dedenin yazı yönünü kanıtlamaz.",
+    "requiredEdit": "Özgün kaynakta varsa Türkiye'de Türkçe yazı eğitimi bağlamını soru metnine taşı;bu veri yoksa kesin geçmiş iddiasını 'Dede eski harflerle sağdan sola yazıyor olabilir' olasılığına çek. Cevabı 'bu tutuşta eli yeni yazılmış ıslak satır yerine boş kâğıda ilerleyebilir' diye sınırla;her solak için hiç bulaşmama kuralı yapma.",
+    "confidence": "orta",
+    "tests": [
+      "Tarihsel kaynak kontrolü:TBMM1353 sayılı kanun,1928'de Türkçe için Arap harfleri yerine Latin esaslı Türk harflerinin kabulünü doğrular: https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc007/kanuntbmmc007/kanuntbmmc00701353.pdf",
+      "Aynı tutuş ve aynı kuruma hızı,kâğıda göre elin ilerleme yönü değiştiğinde farklı bulaşmayı açıklayabilir.",
+      "Tarihsel bağlamın doğruluğu,karakterin hangi ülkede/hangi yazı dilinde okuduğunun soru tarafından verildiği anlamına gelmez."
+    ]
+  },
+  {
+    "id": "D4-06",
+    "sourceAuditId": "P-D4-06",
+    "contentHash": "01843e807f5172e6c74b67d87c624b639488b4fd43b001460a5751ed0504b751",
+    "decision": "kabul",
+    "reasoning": "Adam evetçiyse sorduğu sorunun doğru cevabı evet olmalı;farklı olduklarından eşi hayırcıdır. Adam hayırcıysa doğru cevap hayır olmalı;aynı olduklarından eşi yine hayırcıdır. Adamın türü tekleşmez. Cevap soru sorma türünü,cevap verirken doğru/yalan söyleme türüyle karıştırmıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dört adam/eş tür çifti kontrol edildi;uygun olanlar(hayırcı,hayırcı) ve(evetçi,hayırcı).",
+      "İki geçerli dünyada eşin türü aynı,adamınki farklı.",
+      "Eşin kendisinin soru sormasına veya cevap vermesine ilişkin yeni olay gerekmiyor."
+    ]
+  }
+]

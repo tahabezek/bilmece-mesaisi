@@ -1,0 +1,135 @@
+[
+  {
+    "id": "A01",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Sabit nokta, uzayan seans ve kimi boş taşıma birlikte tek doğal gizli işe bağlanıyor; bu turun güçlü kaynaklı öykülerinden. RAF Association metni kazıcının sehpayla taşınmasını, aynı noktayı, uzayan seansları ve arada boş gösterimi açıkça destekliyor. 'Büyük' oluşu ile içinin boş görülmesi taşıma açıklamasını mümkün kılıyor; yeni bir gizli koridor veya özel fizik uydurmak gerekmiyor. Bununla birlikte akşam sehpa götürülünce girişin gizlenmesi cevabın anlatımında eksik kalmış.",
+    "objections": [
+      "Sehpa Türkçede açık ayaklı sıradan bir mobilyayı da düşündürebilir; insan saklayabilen kapalı kutu gövde görüntüde/metinde netleşmeli. Bu, teknik bir yan bilgi değil çözümün gerekli nesne özelliği.",
+      "Avlunun kazılabilir toprak mı kaplı zemin mi olduğu söylenmiyor. Açık mümkün öyküde toprak olabilir, fakat kısa videoda beton gösterilirse çözüm çelişir.",
+      "Akşam sehpa barakaya döndüğünde tünel ağzı açıkta kalır. RAF metni günlük üst toprağın yerine konmasını anlatıyor; cevap bu sıradan fakat gerekli gizleme adımını içermeli.",
+      "Kondisyonun düzelmemesi kazı planını kanıtlamaz; yetersiz beslenme veya çalışmanın niteliği de etkileyebilir. Diğer iki ipucuyla birlikte destekleyici rolü doğru.",
+      "Tarihsel Wooden Horse planının uyarlaması; yeni icat veya dünya çapında az bilinen olduğu garantisi verilemez."
+    ],
+    "proposedFix": "Soruda 'toprak avluda' ve 'kutu biçimli, kapalı gövdeli büyük jimnastik sehpası' ifadesini kullan. Cevaba 'Akşam giriş yeniden kapatılıp üstteki toprak eski görünümüne getirilir; sehpa ertesi gün aynı ağzı yeniden örter' ekle. Bütün seansların ardışık olarak uzadığı veya bir kez boş görülmenin özellikle planlı olduğu iddiasına geçme.",
+    "duplicateNote": "H22 dışarıdan doluluk görüntüsü kuruyordu; H18 gösterinin haberleşme aracı olmasıydı. Burada sabit kazı girişi, insan/malzeme taşınması ve çalışmanın uzaması birleşiyor; önceki somut çözümün ad değişimi değil. Bilinen tarihsel planın kendisiyle aynı mekanizma.",
+    "needsVisual": true
+  },
+  {
+    "id": "A02",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 4,
+    "summary": "Doğruluk, önceden bilme ve işe yarama zamanını birbirinden ayıran güçlü kaynaklı öykü. Mektubun doğru ve önceden gönderilmiş olması güven oluşturabilir; kasıtlı gecikme ise o tamamlanmış harekâtı zamanında engellemeyi önler. MI5'in TORCH anlatısındaki erken damgalı fakat geç ulaşan doğru rapor ve Almanların memnuniyeti bağımsız olarak doğrulandı. D-Day telsiz olayıyla karıştırılmamış olması önemli.",
+    "objections": [
+      "Bir damga genel olarak rapordaki her ayrıntının doğruluğunu veya casusun gelecek niyetini kanıtlamaz. Burada raporun doğruluğu ayrıca soru koşulu; esas keşif, bundan gelecekteki sadakati çıkarmamaktır.",
+      "Tamamlanmış bir harekâta dair her ayrıntının daha sonraki askerî değeri mutlaka sıfır değildir. Cevap, o harekât için zamanında önlem alınamamasını anlatmalı; bütün doğru haberlerin sonradan zararsız olduğu genellemesine dönüşmemeli.",
+      "Dikkatli bir alıcı işe yaramayan doğruluğa sınırsız güvenmeyebilir. Soru alıcıların memnun kaldığını veriyor; bunun tutarlı amacını açıklamak yeterli."
+    ],
+    "proposedFix": "Esas metin kullanılabilir. Cevaptaki 'o harekâta zarar vermez' sözünü 'o harekâta karşı önceden tedbir alınmasını sağlamaz' diye daralt. Açıklamanın odağı, güven yaratmak için kullanılabilirliği geciktirilmiş doğrulukta kalsın.",
+    "duplicateNote": "H04 rastgele tahmin dallarının başarısız alıcılarını gizleme; H03 hedef kitlenin kendi kendini seçmesi idi. Burada tahmin veya alıcı eleme yok, aynı doğru raporun güven oluşturma zamanı ile eyleme dönüşme zamanı ayrılıyor.",
+    "needsVisual": false
+  },
+  {
+    "id": "A03",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Kontrollü olarak üretilen yanlış ayrıntının düşmanın bilinmeyen etiketiyle yeniden görünmesi, ad eşleştirmesi için tutarlı bir sınama sağlar. Kurgu yalnız komutanın neyi sınamış olabileceğini istediği için gizli bir kesinlik koşulu gerekmiyor. NSA kısa yazı ile Parker'ın A Priceless Advantage PDF'sinin basılı s.47'sindeki doğrudan kanıt bulunmadığı uyarısı gerçekten farklı düzeyde belgelilik sunuyor; kaynak notu bu farkı doğru korumuş.",
+    "objections": [
+      "Bütün bağlar soruda açık: seçilmiş ada, kasıtlı yanlış su haberi ve K9'da aynı su haberinin tekrarı. Dolayısıyla açıklama temiz ama düşünme yükü orta/düşük; 4/5 kaliteyi salt tarihsel kaynak taşımıyor.",
+      "İkinci haber düşmanın doğru ada eşleştirmesi yaptığını zorunlu kanıtlamaz; yanıltılmış, yanlış anlamış veya karşı aldatma yapmış olabilir. Gerekçede bu sınır zaten korunuyor.",
+      "H01 ve S20 ile aynı geniş ayırt edici yanlış bilgi ailesinde. Somut yöntem farklı olsa da aynı küçük seçkide bu üçü üst üste benzer bir tat verebilir."
+    ],
+    "proposedFix": "Kesin 'K9'un yeri ispatlandı' cümlesi ekleme. 'Tarihsel anlatımdan esinli kontrollü test' etiketiyle yedekte tut; bilinmeyen kod adını soruda açmamak uğruna son tepki haberini kaldırma, çünkü bağlantıyı destekleyen asıl veri o. Kolaylığı saklamaya çalışmak yerine doğru güçlük etiketi kullan.",
+    "duplicateNote": "H01'de önceden hazırlanmış nüshalardaki ayrı yanlışlar kaynak sürümünü belli eder; S20'de yanlış yer adı gerçeğe dönüşür. Burada bilerek üretilen olayın başka sistemde hangi adla raporlandığını öğrenme var. Tam tekrar değil, belirgin üst aile akrabalığı.",
+    "needsVisual": false
+  },
+  {
+    "id": "A04",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "tut",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Bulunamayan kişinin müşterinin kendisi olması, aramanın gereksiz olduğu sonucunu gerektirmiyor: kendi yerini değil, dışarıdan bulunabilirliğini ve açık kalan izlerini satın alıyor olabilir. Yaklaşmama talebi, temasların dökümü ve eski çevrenin güncel adres bilgisine özel ilgi birlikte referans açıklamayı destekliyor. Öykü bir niyet açıklaması olarak çalışıyor; suçlu/kaçak olma veya kusursuz dedektif varsayımı gerekmiyor.",
+    "objections": [
+      "Fotoğraftaki kişinin kendisi olduğu açık söylendiği için mahremiyet denetimi fikri çabuk gelebilir. Başlık da başarısız sonucun olumlu sayılacağını baştan açıyor; zor diye sunulmamalı.",
+      "Ayrıntılı rapor araştırmanın bütün dünyadaki olasılıkları tükettiğini kanıtlamaz; 'artık kimse beni bulamaz' sonucu çıkmaz.",
+      "Dedektifin yeteneğini veya dürüstlüğünü sınama da tutarlı amaçlardan biridir. Açık uçluluk bilinçli olduğu için bu kusur değil; referans amaç tek zorunlu çözüm olarak etiketlenmemeli."
+    ],
+    "proposedFix": "Metin kullanılabilir. Başlık daha az sonuç söyleyen 'Eski fotoğrafın müşterisi' olabilir. Cevapta 'o dedektifin kullandığı yollarla ne kadar bulunabildiğini' sınırı korunmalı; genel izlenemezlik iddiası eklenmemeli.",
+    "duplicateNote": "H03'te ilan hedefi filtreler, H04'te başarısız denemeler gizlenir. Burada müşteri başarısız denemeyi gizlemiyor; denemenin kendisini ve temas haritasını satın alıyor. Önceki havuzla aynı somut çözüm görülmedi; özgünlüğün dünya çapında kanıtlandığı anlamına gelmez.",
+    "needsVisual": false
+  },
+  {
+    "id": "A05",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Gerçek ayak izleri ile onları kapatan iri parçaların açık fiziksel yerleşimi kabul edilirse, parçaların bu son konumlarına izlerden sonra gelmesi temiz bir sahne okuması. İkinci adım daha değerli: bundan camın o anda kırıldığı veya dükkân sahibinin hırsız olduğu çıkmıyor. İlk kırılma ile son yerleştirmeyi ayırdığı için kaba 'cam üstte, demek sigorta dolandırıcısı' klasiğinden daha dürüst.",
+    "objections": [
+      "Metindeki fiziksel ilişki görüntüde son derece açık kurulmalı: camlar zemine oturmalı, gerçek ayak izi onların kapladığı zeminde kesintisiz bulunmalı. Yalnız 'boya camın altında' görünümü aynı açıklıkta değildir.",
+      "Camın altının temiz kalması, kendiliğinden boyanın tam kuruma zamanını bilimsel kesinlikle vermez. Referans cevap yalnız yerleşme sırasını savunduğu için uygun sınırda.",
+      "Soru son cümlede zaten 'mutlaka en son kırıldı mı?' diyerek aşırı çıkarımdan kuşkulanmayı doğrudan söylüyor. Asıl akıl yürütme iki adım, fakat kanca bir dedektif eleştirisine dönüşüyor.",
+      "A06 ile birlikte aynı bölümde kullanılmamalı; üst üste binme/işlem sırası ailesinin ikinci örneği olacaktır."
+    ],
+    "proposedFix": "Görsel yedek olarak tut. Cevap, 'parçalar en son bu konumlarına izlerden sonra gelmiş olmalı' düzeyinde kalsın; kırılma anı, yerleştiren kişi veya niyeti kesinlenmesin. Üretimde ayak izi ile camı üst üste gerçek bir örnek veya basit maketle doğrula.",
+    "duplicateNote": "H06 soruşturmanın yeni iz üretmesiydi; burada mevcut izin taşıyıcısının üstüne sonradan parça konması söz konusu. U02 tarih düzeltme çıkarımı değil. A06 ile aynı somut üst üste binme/önce-sonra akrabalığı güçlü.",
+    "needsVisual": true
+  },
+  {
+    "id": "A06",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Tek damga baskısı gerçekten hem kâğıt hem bandın üst yüzündeyse, bant baskı anında oradadır; onarımın bu baskıdan sonra ilk kez yapılması anlatısıyla uyuşmaz. Zarfın tamamının sahte veya satıcının kasıtlı yalancı olduğu sonucu da çıkmaz. Mantık ölçülü fakat çok basit; A05'e ek bir ana mekanizma sayılmamalı. Üreticinin eleme kararı yerinde.",
+    "objections": [
+      "Bir üst üste binme ipucundan tek adımlı işlem sırası çıkarılıyor; soru bulguyu da açıklayıcı biçimde veriyor. Özgün düşünme yükü düşük.",
+      "Satıcının bandın ilk kez damgadan sonra yapıştırıldığını açık söylemesi çıkarımı temizleştirir. Mevcut sözler daha önce bantlı bölgenin yeniden yırtılmasını bütünüyle dışlamaz; cevap bu olasılığı haklı olarak ayrı tutuyor.",
+      "Tek baskı ve elle tamamlama olmaması, kurguda verilmiş öncüller. Gerçek ekspertizde bunları yalnız fotoğrafa bakarak kesin saymak teknik bilgi gerektirebilir; bilmece bunu kanıtladığını iddia etmemeli."
+    ],
+    "proposedFix": "Ana seçkiden çıkar; elenen deneme olarak kalsın. Tutulursa yalnız satıcının belirli zaman anlatısının yanlışlığı sorulsun, sahtecilik teşhisi diye pazarlanmasın. A05 varsa buna ayrıca yer verme.",
+    "duplicateNote": "A05'le taşıyıcıların üst üste binmesinden önce-sonra çıkarma mekanizması yakın; nesneyi camdan banda çevirmek başlı başına yeni keşif sağlamıyor. H21 kesilmiş bağlamdan farklı olsa da kâğıt üzerindeki işlem izi teması yeniden geliyor.",
+    "needsVisual": true
+  },
+  {
+    "id": "A07",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 2,
+    "summary": "Eski altın atölyesi, tahtanın sağlamlığına ilgisizlik ve temizlik istememesi biriken metal kırıntılarını tutarlı biçimde işaretliyor. Jewelers of America yazısı zemin ve çatlaklara metal gitmesini ve eski döşemelerin geri kazanılmasını açıkça destekliyor. Teknik arıtma bilmek gerekmiyor. Ancak soru bütün yönlendirici ayrıntıları verdiği için oldukça kolay ve altınlı darphane/atık ailesinden uzaklaşmış yeni bir ana mekanizma değil.",
+    "objections": [
+      "Kaynakta meslek pratiğinin gerçek olması bilmecenin zorluk veya özgünlüğünü yükseltmez. Doğal bir olay, ama kullanıcının yaratıcı mantık çıtasında ana seçkiyi taşımıyor.",
+      "Temizliğin her biçimi değeri yok etmez; birikmiş toz ayrıca toplanıp alıcıya verilirse malzeme korunabilir. Soru pisliğin atılmasına da karşı çıkıldığını söylediği için referans gerekçe yine tutarlı.",
+      "Altın bulunması, çıkarılmasının kârlı olması demek değil. Miktar ve garanti iddiasını dışarıda bırakması doğru.",
+      "Dünya bilmecelerindeki altınlı darphane/yıkım öyküsüyle maddi artık değeri aynıdır; zemin alışverişi örneği bu akrabalığı saklamamalı."
+    ],
+    "proposedFix": "Kolay kaynaklı yedek veya merak öyküsü olarak tut. Daha zor göstermek için altın üretim bağlamını çıkarma; o zaman cevap rastgele bir gizli bilgiye dönüşür. Mevcut doğallığını koru ama puanını ve yenilik etiketini ölçülü ver.",
+    "duplicateNote": "H24'te tarihî olayın özgün taşıyıcısı olarak hatıra değeri vardı; burada taşıyıcıdaki fiziksel kıymetli malzeme birikimi var. Mevcut panelle tam tekrar değil, fakat bilinen darphane/altın tozu lateral ailesiyle somut akrabalık güçlü.",
+    "needsVisual": false
+  },
+  {
+    "id": "A08",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Üst-altı koruyup sağ-solu değiştiren çevirme, camın iki yüzünü yer değiştirebilir. Dolayısıyla gerçek parmak izinin bugün içeride olması dün de içeride oluştuğunu zorunlu kılmaz. Bu, kuryenin açıklamasına mümkün bir yol verir; onu kesin aklamaz. Gerçek fotoğrafın aynalanması ile gerçek nesnenin çevrilmesini ayırması çalışıyor. Görsel kurulursa orta güçlükte iyi bir yedek olabilir.",
+    "objections": [
+      "Fotoğraflarda kapının kapalı ve aynı yönden görüldüğü söylenmezse, kapı kanadının açılması gibi yön değiştirmeleri de tartışmaya girebilir. Bu alternatif referans çözümü bozmaz ama iki fotoğrafın neyi kesinleştirdiğini daraltır.",
+      "Camın yeniden ters takılabilir sıradan bir parça olduğu varsayımı soru metninde görünür olmalı. Çerçeve değişmeden camı sökmek mümkün olabilir; özel bir gizli düzenek gerekmiyor fakat üretimde yanlış kapı/cam seçilmemeli.",
+      "İşaretlerin konumu zaten çevirme çözümüne çok yaklaştırıyor. Uzun uzamsal metni yalnız sözle izlemek gereksiz yük oluşturabilir.",
+      "Kuryenin izi dışarıda bırakmış olabilmesi, geceki hırsızlığı yapmadığı sonucunu vermez; cevap bu sınırı doğru tutuyor."
+    ],
+    "proposedFix": "Soruya 'kapı kapalıyken, aynı yönden çekilmiş iki fotoğrafta' ve gerekiyorsa 'iki yüzü de kullanılabilen düz cam' açıklığını ekle. İki yüzü ve işaretleri bir kart/maket üzerinde çevirerek görselleştir. Başlık suçluluğu veya ters çevirmeyi söylemiyor; korunabilir.",
+    "duplicateNote": "U08 Vesikalık aynadaki tanıdıklık ve fotoğraf farkıydı; burada resim değişmiyor, iz taşıyıcısının gerçek yönü değişiyor. H06 yeni iz üretme, A05 ise katman sırası. Aynı somut çözüm değil; geniş kanıt bağlamı ailesi ortak.",
+    "needsVisual": true
+  }
+]

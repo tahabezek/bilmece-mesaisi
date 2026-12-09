@@ -1,0 +1,71 @@
+{
+  "not": "Grup1 çözücüsünün cevap dosyasını açmadan önerdiği farklı protokolün sonlu model kontrolü. İnsan testi, özgünlük veya kusursuz olasılıksal gizlilik iddiası değil.",
+  "ilkBolumlemeSayisi": 105,
+  "ayriListeDallarindakiTumIzinliYurutmeler": 40320,
+  "farkliAcikKonusmaSayisi": 20160,
+  "dinleyiciyeKalanSucluSayilari": {
+    "2": 20160
+  },
+  "hatalar": 0,
+  "ayniListeDali": "İkinci kişinin iki ismi aynı bloktaysa, gerçek suçlunun her iki listede bulunması öncülü ilk kişinin de o blok olması gerektiğini verir. İki kişi listelerinin aynı olduğunu anlar ve kişi belirlemeden durur. Blok kimliği ilan edilmez.",
+  "ornek": {
+    "konusma": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "uyumluDunyalar": [
+      {
+        "aList": [
+          0,
+          1
+        ],
+        "bList": [
+          0,
+          2
+        ],
+        "culprit": 0
+      },
+      {
+        "aList": [
+          4,
+          5
+        ],
+        "bList": [
+          4,
+          6
+        ],
+        "culprit": 4
+      }
+    ]
+  }
+}

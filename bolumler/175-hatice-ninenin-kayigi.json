@@ -1,0 +1,193 @@
+{
+ "id": "175-hatice-ninenin-kayigi",
+ "num": 175,
+ "sira": 107,
+ "bpm": 120,
+ "slug": "hatice-ninenin-kayigi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#düğün",
+  "#aile"
+ ],
+ "card": [
+  "Kayık da kayalık da iki kişilik.",
+  "Herkes karşıya nasıl geçer?"
+ ],
+ "caption": "Zeka sorusu: Balıkçı Hatice Nine, oğlu Kerem, iki gelini Defne ile Zehra, Zehra'nın küçük kızı Elif ve köpek Çakır karşı köydeki düğüne gidecek. Kimse yüzemez, Çakır da.\nKayığa en çok iki kişi biner, köpek de bir kişi sayılır; kürek çekmeyi yalnız Hatice Nine ile Kerem bilir.\nYolun ortasında küçük bir kayalık var; kayık oraya da yanaşabilir, ama kayalıkta, yanaşan kayığın içindekiler dahil, aynı anda en çok iki kişi bulunabilir.\nKerem yokken Hatice Nine gelinlerinden herhangi biriyle bir arada kalırsa kavga çıkar.\nKerem yokken eltiler de kavga eder; yalnız Elif yanlarındaysa susarlar.\nHatice Nine de Kerem de yanında değilse Çakır gelinlere havlar.\nElif büyüklerden hiçbiri olmadan kalamaz.\nBu kurallar iki kıyıda, kayalıkta ve kayığın içinde de geçerli.\n\nKimse kavga etmeden, köpek havlamadan herkes karşıya nasıl geçer?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "k1",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Bugün karşı köyde düğün var, hepimiz gidiyoruz."
+   },
+   {
+    "id": "k2",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Hatice Nine, oğlu Kerem, öbür gelini Zehra, Zehra'nın kızı Elif, Çakır ve ben.",
+    "tts": "Hatice Nine, oğlu Kerem, öbür gelini Zehra, Zehranın kızı Elif, Çakır ve ben."
+   },
+   {
+    "id": "r1",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kimse yüzemez, Çakır da."
+   },
+   {
+    "id": "r2",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kayık en çok iki kişi alır; Çakır da bir kişi sayılır."
+   },
+   {
+    "id": "r3",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kürek çekmeyi yalnız Hatice Nine ile Kerem bilir."
+   },
+   {
+    "id": "r4",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Kayık ortadaki kayalığa da yanaşabilir."
+   },
+   {
+    "id": "r5",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kayalıkta, yanaşan kayık dahil, toplam en çok iki kişi bulunur."
+   },
+   {
+    "id": "r6",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Kerem yokken Hatice Nine hangimizle kalsa kavga çıkar."
+   },
+   {
+    "id": "r7",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kerem yokken Zehra'yla ben de kavga ederiz; Elif yanımızdaysa susarız.",
+    "tts": "Kerem yokken Zehrayla ben de kavga ederiz; Elif yanımızdaysa susarız."
+   },
+   {
+    "id": "r8",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Hatice Nine de Kerem de yokken Çakır bize havlar."
+   },
+   {
+    "id": "r9",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Elif yanında büyük olmadan kalamaz."
+   },
+   {
+    "id": "r10",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "Kurallar kıyıda, kayalıkta ve kayıkta geçerli."
+   },
+   {
+    "id": "q1",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Kimse kavga etmeden, köpek havlamadan herkes karşıya nasıl geçer?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu düğüne gidecek birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "r2:3-0.06"
+  ],
+  [
+   "pop",
+   "r2:4-0.06"
+  ],
+  [
+   "pop",
+   "r5:7-0.06"
+  ],
+  [
+   "pop",
+   "r5:8-0.06"
+  ],
+  [
+   "swish",
+   "r6-0.5"
+  ],
+  [
+   "swish",
+   "q1-0.45"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "kayalıkta beklet",
+  "kayalıkta bekler",
+  "kayalıkta bekle",
+  "geri getir",
+  "Çakır'ı geri",
+  "Çakır'ı götür",
+  "Defne kayalıkta",
+  "Zehra kayalıkta",
+  "bir gelin",
+  "on altı sefer",
+  "16 sefer",
+  "önce Hatice",
+  "Elif'i karşıya",
+  "bekleme yeri"
+ ],
+ "kurallar": [
+  "Kimse yüzemez.",
+  "Kayık: en çok 2 kişi (Çakır dahil).",
+  "Kürek: yalnız Hatice Nine ve Kerem.",
+  "Kayalık ve yanaşan kayık: toplam en çok 2 kişi.",
+  "Kerem yoksa Hatice Nine her gelinle kavga eder.",
+  "Kerem yoksa eltiler kavga eder; Elif yanlarındaysa susarlar.",
+  "Hatice Nine de Kerem de yoksa Çakır gelinlere havlar.",
+  "Elif büyüksüz kalamaz.",
+  "Kurallar kıyıda, kayalıkta, kayıkta geçerli."
+ ],
+ "cevapsiz": {
+  "kesim": 49.65,
+  "kart": 52.82,
+  "tarih": "2026-11-20"
+ }
+}

@@ -66,3 +66,17 @@ Bakılan anlar: 0; 0,5; 3,5; 7,5; 11,5; 14,6; 16,5; 19,8; 22; 26; 31; 36,5; 38; 
 2. Elif büyüklerin başlarının çok altında kalıyordu (pano planına sığmıyordu) → sandalyenin üstünde ayakta; her gün yanında başka biri.
 3. Kural satırının Elif'in ağzından çıkması mantık açığı doğuruyordu → Necmi söyler, panoda "Necmi" etiketli kural satırı.
 Ek: ilk satırın T ile başlaması (whisper "Forunum" duydu) → "Benim torunum…"; d1 hızlı çıkıyordu → −2%.
+
+## 6 Ara revizyonu: Elif seslendirilmez (YAYIN_KURALLARI §4, 117 dersi)
+
+Yukarıdaki "Ses: Elif = Emel +40 Hz" ve e1–e3'ün Elif'in ağzından çıkması **geçersiz**. Elif her gün yanındaki büyüğün kulağına fısıldar (kesmeden 0,12 sn sonra eğilir, sol elini ağzının yanına siper eder, ağzı kapalı; büyük başını ona eğip dinler), sonra o büyük öne dönüp sözü aktarır. Elif aktarılırken yaramazca bakar, satırın sonunda bir kez başını sallar. Panoda söz yine Elif'in kendi cümlesidir; satır sözün kendisiyle ("Ben…/Bugün…") açılır. Kesmeler satırdan 1,2 sn önce (fısıltı payı); zaman atlaması 1,5 sn.
+
+| id | Konuşan | Replik | sn (ölçülen) |
+|---|---|---|---|
+| e1 | Necmi (1. gün) | Elif diyor ki: Ben perşembe ve cuma günleri yalan söylerim. | 11,30–15,35 |
+| e2 | Hikmet (2. gün) | Elif diyor ki: Bugün günlerden salı, çarşamba ya da pazar. | 18,35–22,31 |
+| e3 | Defne (3. gün, +2%) | Elif diyor ki: Ben pazartesi ve cumartesi günleri yalan söylerim. | 25,31–29,25 |
+| h2 | Hikmet | (aynı) | 30,25–34,18 |
+| d3 | Defne | (aynı, arşiv; gap 10,3) | 44,48–48,44 |
+
+**Süre:** "Buldum!" 44,48 sn; kesim ≈ 44,36; kesilmiş film ≈ 46,7 sn. "Buldum!" öncesi 66 kelime. Whisper üç satırı da doğru duydu.

@@ -1,0 +1,104 @@
+{
+  "H20": {
+    "sira": 1,
+    "tur": "hikaye",
+    "not": "İlk bakacağım kısa gizem. Güvenlik önlemi gerçekten uygulanıyor, fakat güvenilen kurumların kimlikleri doğrulanmamış. Son revizyonda hazır cevabı veren son cümle çıkarıldı. Kaynaklı tarihsel düzen; yeni icat iddiası yok.",
+    "secki": "onerilen"
+  },
+  "S15": {
+    "sira": 2,
+    "tur": "mantik",
+    "not": "İleri mantık için seçildi. Aritmetik yerine farklı özel bilgilerin açık konuşmada nasıl kullanıldığını düşündürüyor. Tam tablo, örnek konuşma ve aynı sözleri üreten iki dünya cevapta var. Uzun bölüm veya birkaç parça anlatım ister; kaynaklı problem.",
+    "secki": "onerilen"
+  },
+  "S19": {
+    "sira": 3,
+    "tur": "hikaye",
+    "not": "Bağımsız doğrulama sandığımız kaydın nasıl önceden kurulmuş bir sahne olabileceğini düşündürüyor. Kesin suç hükmü değil bütün ayrıntıları bağlayan karanlık açıklama isteniyor. Kaynaklı olay ilhamı.",
+    "secki": "onerilen"
+  },
+  "S20": {
+    "sira": 4,
+    "tur": "hikaye",
+    "not": "Bir yanlış kaydın gerçek dünyayı değiştirmesi, basit kopya tuzağına yeni bir neden-sonuç katmanı getiriyor. Öykü kurmaca; Agloe tarihinin tartışmalı ayrıntıları gerçek diye satılmıyor.",
+    "secki": "onerilen"
+  },
+  "H05": {
+    "sira": 5,
+    "tur": "hikaye",
+    "not": "İki grubun farklı beklentisi, aynı kişiye iki ayrı rol kazandırıyor. Önemli olan kıyafet değil karşılaşma biçimi. Chesterton kaynaklı anlatı; özgün icat diye sunulmuyor.",
+    "secki": "onerilen"
+  },
+  "S17": {
+    "sira": 6,
+    "tur": "hikaye",
+    "not": "İtirafın savunmaya dönüşmesini maddi tablonun kimliği açıklıyor; kral/mahkûm öz-gönderme hilesi değil. Yeni resim yapmak tek başına eski tablonun aidiyetini kanıtlamaz; davranışın amacı soruluyor.",
+    "secki": "onerilen"
+  },
+  "H21": {
+    "sira": 7,
+    "tur": "hikaye",
+    "not": "Gerçek el yazısıyla sahte anlam üretme ve tek belirleyici kesintiyi sıradan kesiklerin arasına gizleme birlikte çalışıyor. Cevapta somut kurgu repliği örneği var. Kaynaklı mekanizma.",
+    "secki": "onerilen"
+  },
+  "S02": {
+    "sira": 8,
+    "tur": "mantik",
+    "ad": "Oy hakkı olmayan sekreter",
+    "not": "Oy vermeyen kişinin gündem sırasından kazandığı güç öne çıkıyor. Kısa tercih kartı ile okunmalı; stratejik oy verilmediği şartı korunuyor. Bilinen tercih döngüsü, yeni dünya keşfi değil.",
+    "secki": "onerilen"
+  },
+  "S03": {
+    "sira": 9,
+    "tur": "sozel",
+    "not": "Eksik bilgi sandığımız Deniz’in tercihine gerek olmadan sonuç çıkıyor. Kısa tercih metniyle üç olası düzenin neden hep bozulduğu görülebiliyor. Kaynaklı eşleşme karşı örneği.",
+    "secki": "onerilen"
+  },
+  "H04": {
+    "sira": 10,
+    "tur": "hikaye",
+    "not": "Cevabı doğrudan gösteren başka alıcı ipucu çıkarıldı. Derya’nın gördüğü başarılı geçmişin nasıl seçilmiş olabileceğini düşündürüyor. Bilinen tahminci hilesi olduğu açık; yeni icat değil.",
+    "secki": "onerilen"
+  },
+  "H03": {
+    "sira": 11,
+    "tur": "durum",
+    "not": "Görünürdeki kusurun kendiliğinden müşteri süzgeci olabileceğini açıklayan araştırma ilhamlı kurgu. Her kötü mesajın kasıtlı olduğu ileri sürülmüyor. Zorluktan çok ters amaç güzel.",
+    "secki": "onerilen"
+  },
+  "S16": {
+    "sira": 12,
+    "tur": "hikaye",
+    "ad": "Matbaacının yeni müşterisi",
+    "not": "Stok ile yeniden üretme imkânını ayıran doğal çıkar tersliği. Zor diye değil temiz ve anlamlı bir insan hikâyesi diye seçildi. Tarihsel anlatı ilhamlı; kesin bir tarih belgesiymiş gibi sunulmuyor.",
+    "secki": "onerilen"
+  },
+  "H18": {
+    "sira": 13,
+    "tur": "hikaye",
+    "ad": "Ustanın gösterisi",
+    "not": "Başarı gösterisi sandığımız eylemin ulaşılmayan kişilere haber verme işlevi var. Daha sıcak, insan odaklı bir seçenek; zor matematik veya yeni icat diye sunulmuyor.",
+    "secki": "onerilen"
+  },
+  "H19": {
+    "sira": 14,
+    "tur": "hikaye",
+    "not": "İki yanlış kimlik eşleştirmesi, doğru iki failin yakalanmasını sağlayabiliyor. Daha kısa ve hafif kaynaklı seçenek; iki kişinin hangi olayı yaptığı hâlâ ters anlaşılmış olabilir.",
+    "secki": "onerilen"
+  },
+  "H02": {
+    "secki": "elenen",
+    "tur": "hikaye",
+    "not": "Geçerli bir açık uçlu açıklama; fakat kalem baskısı/alt sayfa numarası bu çalışma için aranan yaratıcı seçkinin altında kalıyor. Kaynak ve denetim notuyla saklandı."
+  },
+  "H01": {
+    "secki": "gelistir",
+    "tur": "mantik",
+    "not": "Mantık açığı revizyonda kapandı. İki belge kaynağının iki fail demek olmadığını ayırma fikri orta güçte; yeni ana seçkiye sırf özgün kurgu etiketi için alınmadı."
+  },
+  "H06": {
+    "secki": "gelistir",
+    "tur": "mantik",
+    "not": "Nedensel delil bulaşmasını fark etme sorusu geçerli. Mevcut anlatım ikinci yazma eylemini belirgin verdiği için daha kolay; ana zor seçkiye alınmadı."
+  }
+}

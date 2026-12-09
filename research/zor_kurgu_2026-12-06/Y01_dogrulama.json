@@ -1,0 +1,189 @@
+{
+  "not": "Genel gerekçe ayrıca cevapta; sonlu model denetimi insan zorluk testi değil.",
+  "incelenenTumSiralar": 20,
+  "farkliSonDizilimler": [
+    "0,1,2,3"
+  ],
+  "results": [
+    {
+      "path": "AAABBB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "AABABB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "AABBAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "AABBBA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABAABB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABABAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABABBA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABBAAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABBABA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "ABBBAA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BAAABB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BAABAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BAABBA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BABAAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BABABA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BABBAA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BBAAAB",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BBAABA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BBABAA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "path": "BBBAAA",
+      "result": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

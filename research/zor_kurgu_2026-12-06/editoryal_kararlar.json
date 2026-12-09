@@ -1,0 +1,45 @@
+{
+  "R01": {
+    "secki": "onerilen",
+    "sira": 1,
+    "tur": "mantik",
+    "ad": "Üç editörün nüshaları",
+    "not": "Bu turun zor kanıt kurgusu. Her bir işaretin olasılıklarını incelemekten, bütün olası nüsha düzenleri için ortak bir karşı örnek kurmaya geçiliyor. Önceki nüsha sorusunda başka kopyalara erişim açıktı; burada herkes yalnız kendi kopyasına erişiyor. Yine de kesin bir kişi adı garantisinin neden kurulamayacağı ispatlanıyor. Kendi kurgu; çoğunluk ve bilgi belirsizliği genel ilkeleri bilinen ilkeler."
+  },
+  "Y01": {
+    "secki": "onerilen",
+    "sira": 2,
+    "tur": "mantik",
+    "not": "İlk iki-hareketli taslak, iki üç-hareketli listenin keyfî biçimde iç içe geçmesine dönüştürüldü. Kritik adım her sırayı denemek değil, yer numarasıyla eşya kimliğine göre yapılan işlerin neden sıraya alınabildiğini görmek. Bütün20izinli sıra modelde ayrıca doğrulandı. Kendi olay modeli; yeni matematik teoremi iddiası yok."
+  },
+  "H01": {
+    "secki": "gelistir",
+    "sira": 20,
+    "tur": "mantik",
+    "not": "Doğru, tek çözümlü ve soru metninden çözülebildi. Fakat bu turun daha zor seçkisi için kısa bir bilgi durumu ayrımı düzeyinde kaldı; yayınlanmadı."
+  },
+  "S02": {
+    "secki": "gelistir",
+    "sira": 21,
+    "tur": "meydan",
+    "not": "Tek baskının bütün ön yüzlere ulaşması için mühür geometrisi ve esneklik koşulları eksik. Bu koşullar tamamlandığında da temel çözüm tek katmanlı kalabilir; yayınlanmadı."
+  },
+  "Y02": {
+    "secki": "gelistir",
+    "sira": 22,
+    "tur": "mantik",
+    "not": "İzinli hamleler kazanmayı sağlayabilir; fakat bu hamleler Derya’nın gözlemini Emre’ye açıklıyor. Kazanma garantisi ile mevcut mahremiyet hedefi birlikte sağlanmıyor. Koşul/cevap değiştirilmeden yayınlanmadı."
+  },
+  "H02": {
+    "secki": "elenen",
+    "sira": 90,
+    "tur": "hikaye",
+    "not": "Sayı ile kimlik farkı açıklamayı mümkün kılıyor; fakat avuca önceden ayırma işlemi sayının korunması için gerekli değil. Fazla ayrıntı anlamlı ikinci adım üretmedi."
+  },
+  "S01": {
+    "secki": "elenen",
+    "sira": 91,
+    "tur": "meydan",
+    "not": "Çalışan parçayı çıkarıp elinde tutma hakkı doğrudan çözümü veriyor. Bu turdaki daha zor ve güçlü dönüş beklentisine uymadı."
+  }
+}

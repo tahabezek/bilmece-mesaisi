@@ -1,0 +1,174 @@
+[
+  {
+    "id": "G6-008",
+    "sourceAuditId": "P-D5-S12",
+    "contentHash": "abc33068b3d924ef4f2413ed9355bff6ce8f04cc3b26b062f8bea246705c552d",
+    "decision": "kabul",
+    "reasoning": "Beş kart/dört tür güvercin yuvasıyla aynı türden çift verir.13lü halkada iki karşılıklı ileri uzaklık d ve13−ddir; başlangıcı uygun uç seçince1..6kodu elde edilir. Artan değer+tür toplam sırası kalan3farklı kartı bağsız sıralar ve6permütasyon tam6uzaklığı kodlar. Dekoder yalnız4açık karta bakar; gizli kart veya seçilen alternatif çift bilgisine ihtiyacı yoktur.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Bütün C(52,5)=2.598.960elde tek izinli asistan seçimiyle kodlama/dekodlama çalıştırıldı:0hata.",
+      "1..6uzaklıkların hepsi test edildi; çevrim K→A ve aynı değerli farklı türlerin bağ-kırma sırası taramaya dahil.",
+      "Yeniden çalıştırılabilir betik: research/kapsamli_denetim_2026-12-06/kart_kodlama_tam_dogrula.py. Betik dekoder tarafında orijinal eli okumaz."
+    ]
+  },
+  {
+    "id": "G6-016",
+    "sourceAuditId": "P-D5-Y04",
+    "contentHash": "07fab778604c032474a8be5a14e590c9dcf6f30c77c3fb4ec0ff2a78914c9d59",
+    "decision": "kabul",
+    "reasoning": "1121322331dizisinin dokuz bitişik penceresi tam11,12,21,13,32,22,23,33,31dir; bunlar3²=9olasılığın tamamıdır. Başlangıçta önceki bir hane olsa bile ilk tuştan sonraki dokuz pencere yine bu şifreleri içerir. Sıfırlama/deneme sınırı olmaması garantiyi sağlar.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Dizinin9penceresi programla çıkarıldı; benzersiz pencere kümesi bütün9şifreyle eşit.",
+      "İlk basış pencere üretmez varsayımıyla toplam10basış sınırı doğrulandı."
+    ]
+  },
+  {
+    "id": "G6-018",
+    "sourceAuditId": "P-D5-Y09",
+    "contentHash": "03e1b2a48779f9aba56ab478ab40f0e8038a59e0f5f2ea9b5a3edde566a1f4b4",
+    "decision": "kabul",
+    "reasoning": "Bir3halkalı parçanın tüm halkalarını açınca o parça3bağımsız bağlayıcı olur. Kalan3zincir dokuzhalkadır. Bağlayıcıları üç zincirin uçları arasına döngü biçiminde koyup kapatmak9+3=12halkalık tek kapalı kolye üretir. Korunması istenen şey dört eski parçanın bütünlüğü değil12halkanın kullanımıdır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Somut sıra B1-B2-B3-A1-C1-C2-C3-A2-D1-D2-D3-A3 ve tekrarB1; bütün12halka bir kez geçer.",
+      "YalnızA1,A2,A3açılıp kapanır; diğer9halkanın bağlantıları korunur."
+    ]
+  },
+  {
+    "id": "G6-019",
+    "sourceAuditId": "P-D5-S02",
+    "contentHash": "ec3ea4b65b3469e19e75e1dc3ab941c8750495eb8b1ffc04682e9c52ae9b0cc9",
+    "decision": "kabul",
+    "reasoning": "Ayla+Cem okulu hana, Ayla+Bora hanı istasyona, Bora+Cem istasyonu okula tercih eder. Bu2-1lik çevrimde hedef binayı ilk tur dışında bırakıp hedefin yendiği rakibi ilk turun galibi yapmak mümkündür. Verilen dürüst oy koşulu stratejik oyla karşımodel kurulmasını dışlar.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Hedefokul:han>istasyon;okul>han. Hedefhan:istasyon>okul;han>istasyon. Hedefistasyon:okul>han;istasyon>okul.",
+      "Üç ikili oylamanın her biri2-1; beraberlik veya tercih belirsizliği yok."
+    ]
+  },
+  {
+    "id": "G6-022",
+    "sourceAuditId": "P-D4-00",
+    "contentHash": "f27537d476d000666ace2bc390deb484dfa6b8f0b6e2413c90ffabcbe82f53f7",
+    "decision": "kabul",
+    "reasoning": "Soruya iki kapıdan birini göstererek cevap verme şeklindeki doğal kural altında doğrucu diğer yalancının zindan yanıtını, yalancı doğrucunun özgürlük yanıtının tersini verir. İkisinde de gösterilen zindandır; tersini seçmek doğru kapıdır. Kapı bilgisi ve diğerinin davranışını bilme koşulları açık verilmiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Muhafızdoğru/yalancı×özgürlüksol/sağ biçimindeki4doğruluk durumu kontrol edildi; gösterilenin tersi her durumda özgürlük.",
+      "İki kapı ve bir doğru/bir yalancı ayrımı dışında kimlik veya geçmiş eklenmedi."
+    ]
+  },
+  {
+    "id": "G6-029",
+    "sourceAuditId": "P-U11",
+    "contentHash": "236dd614c52e5a9ec7375552b0bee2994a033e3971af6b54b72628b5274801e5",
+    "decision": "kabul",
+    "reasoning": "Sarı5teyse beyaz3tedir. Mavi hem3ten hem5ten en az2uzakta olduğundan1dedir. Siyah beyazın solunda ve1dolu olduğundan2, kırmızı4kalır. Çıkış beyaz3ten2uzakta1veya5tir; kırmızı4ten en az2uzaklık5i eler. Çıkış1=mavidir. Hepsi doğru koşulu eski temel eksiği açıkça kapatıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "120kapı sırası×5çıkış=600model programla tarandı: tekmodel mavi-siyah-beyaz-kırmızı-sarı, çıkışmavi.",
+      "Sadece bir uyumlu örnek bulunmadı; diğer599model elendi."
+    ]
+  },
+  {
+    "id": "G6-030",
+    "sourceAuditId": "P-U12",
+    "contentHash": "4a206f9bd9fa84b9a3953885d373e5aea0e5b18d958611d28f0dc3b62f73f8c9",
+    "decision": "kabul",
+    "reasoning": "Doğru gün perşembe/cuma dışında olursa1.söz doğru, pazartesi/cumartesi dışında olursa3.söz doğrudur. Bu iki doğruyu ayrı günlere yaymama ve2.sözün gün kısıtı birlikte yalnız çarşamba-perşembe-cuma dizisini, doğru gün olarakcumayı bırakır. Kuralın anlatıcı tarafından sabitlenmesi önceki karakter iddiası belirsizliğini gideriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "7olası doğru gün×7başlangıçgünü=49model tarandı; tek çözüm doğruCuma ve ziyaretlerÇarşamba,Perşembe,Cuma.",
+      "Yalan gününde birleşik sözün bütününün yanlış olduğu kullanıldı; her alt parçanın ayrı ayrı yalan olması gibi ek kural eklenmedi."
+    ]
+  },
+  {
+    "id": "G6-035",
+    "sourceAuditId": "P-U07",
+    "contentHash": "43d48ac285cb6cf7d6016053f34acc07df6117ae337715c1ab36987e7c2d6807",
+    "decision": "kabul",
+    "reasoning": "Haftada5gün sabah-akşam yarımşar saat yakınlık düzenli işe gidiş-gelişi, arkadan tanıma sürekli ense görüşünü, göz aşinalığı ise dikiz aynasını birlikte destekler. Şoför/yolcu yerleşimi bu üç bağımsız ayrıntıyı aynı sıradan mekanizmada birleştirir. Yüzden hemen tanıma insanlarda zorunlu yasa değildir; metin zaten olası açıklama ve makul alternatif izni veriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başka bir düzenli araç yolcusu gibi alternatif geçmişler arandı; bunların varlığı açıkça tekillik iddia etmeyen cevabı çürütmüyor.",
+      "Düğünde arkasını dönme,20yıl,5gün,iki yarımsaat ve göz ayrıntıları çözümde karşılık buluyor."
+    ]
+  },
+  {
+    "id": "G6-036",
+    "sourceAuditId": "P-U06",
+    "contentHash": "3448c7392e8020fb9baa641d9d439d3fd2804aa1083ef0de5edaabb2e5d37f48",
+    "decision": "kabul",
+    "reasoning": "Altyazının cümle bitmeden esprinin sonunu görünür yapması salondaki erken gülmeyi; Keremin dili dinlemesi kısa gecikmeyi; yerli filmde altyazı/dinleme ayrımı olmaması eşzamanlılığı açıklar. Defnenin en iyi anlıyor sözü olguya yükseltilmemiş. Gösterimin altyazılı olması metinden zorunlu değil ama açıklanan olası mekanizmanın açık parçasıdır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Yerli/yabancı karşılaştırması ve oyuncu daha bitirmeden gülme gözlemi birlikte kontrol edildi.",
+      "Keremin daha yavaş altyazı okuması gibi alternatifler kesin üstünlük iddiasını engeller; cevap zaten bunu kanıtlamadığını açıkça söylüyor."
+    ]
+  },
+  {
+    "id": "G6-039",
+    "sourceAuditId": "P-D6-A06",
+    "contentHash": "2a12836f6302823ebe653ae766f2a6ceebb39129770dcf09cb19545da4266225",
+    "decision": "duzelt",
+    "reasoning": "Tek baskı, bandın o damga baskısı anında kâğıtla birlikte bulunduğunu gösterir. Ancak mevcut hâliyle son onarımın zamanını zorunlu belirlemez: aynı basılmış bant sökülüp sonraki yırtıkta aynı konuma geri takılabilir. Böylece yeniden yapıştırılmış mevcut bandın üstündeki özgün damga çizgileri kâğıttakilerle yine kesintisiz örtüşür. Satıcının yalnız bu bant o hasarı kapatıyor sözü de ilk yapıştırmanın yırtıktan sonra olduğu iddiasını açıkça kurmuyor.",
+    "counterexample": "Önce bant kâğıtta iken tek posta damgası basılır. Bant çıkarılır; taşıma sırasında kâğıt yırtılır. Önceden damgalanmış aynı bant eski konumuna yeniden yapıştırılarak bu yeni yırtığı ilk kez onarır. Bandın üst yüzünde ve kâğıtta aynı özgün baskı devam eder; elle tamamlama yoktur. Satıcının damga→taşımada yırtılma→mevcut bantla onarım sırası bu dünyada doğrudur.",
+    "requiredEdit": "Bandın yapıştırıldıktan sonra hiç sökülmediği, yerinin değiştirilmediği veya başka bir bandın yerine geçirilmediği koşulunu ekle. Satıcının sözünü ayrıca Bu bant bu yırtık oluştuktan sonra ilk kez yapıştırıldı diye netleştir. Böylece önceki bant veya yeniden kullanım karşımodeli kapanır.",
+    "confidence": "yuksek",
+    "tests": [
+      "Mevcut bant yeniden kullanımı karşımodeli tek baskı/üst yüz/elle tamamlama yok koşullarını tek tek sağlıyor.",
+      "Zarf sahte değildir sonucu gerekmiyor ayrımı doğru; sorun yalnız onarım zamanının mevcut koşullardan zorunlu çıkarılması.",
+      "Bant hiç sökülmedi ekkoşulu yeniden kullanım modelini kapatır; satıcının tam olarak ilk uygulama zamanını iddia ettiği de açıklaştırılmalıdır."
+    ]
+  },
+  {
+    "id": "G6-040",
+    "sourceAuditId": "P-D6-C03",
+    "contentHash": "16f102122cf95d4a09714e327054c5fe421bfe887e6974a5d5ab03ae0ff4e520",
+    "decision": "kabul",
+    "reasoning": "Diğerlerinin kararını sabit tut: başka en az bir kişi katılmıyorsa katılma iade+pozitif bonus, katılmama0sağlar. Diğerlerinin hepsi katılıyorsa katılma kendi değerlemesinde pozitif V−C, katılmama ise proje yok/bonus yok0sağlar. Dolayısıyla katılma iki durumda da üstündür. Başarısız sonucu arzulamak ile kendisinin katılmaması ayrılmış; davranış garantisi tüm insanlara yüklenmemiş.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İki eksiksiz karşıdurum için katılma−katılmama farkları: başkasıkatılmazsa bonus>0; herkeskatılırsa V−C>0.",
+      "İade güvenilirliği, bonusun yalnızkatılanlara verilmesi, tümimzaların zorunluluğu ve ekkatılımmaliyeti yokluğu açıkkoşullarda denetlendi."
+    ]
+  },
+  {
+    "id": "G6-041",
+    "sourceAuditId": "B-061",
+    "contentHash": "5f5ad8c82a43d8165336a28abf95379aabe9e875eb40ac217e3667a6baf3f275",
+    "decision": "kabul",
+    "reasoning": "Her tur önce-sonra renk düzeni karşılaştırılabildiğinden gerçek renk ayırma yeteneği gizli takas bitini okumaya yeter. Renk ve başka ipucundan hiç bilgi alamayan, geçmişe uyarlanan tahminci bile sıradaki bağımsız adil biti ancak1/2olasılıkla tutturur;10başarı olasılığı1/1024tür. Bu, belirli bilgisizmodel altında verinin olasılığıdır; renkler aynı hipotezinin posterior olasılığı değildir. Nihai metin sonlu kesinlik ile kanıt gücünü doğru ayırıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "10bağımsız adil kararın1024dizisinden belirli sabit tahmin dizisiyle tam eşleşen1dizi var;1/1024=0,0009765625≈%0,09765625.",
+      "Uyarlanan tahminler için her tur koşullu başarı1/2olduğundan çarpım yine2^-10; adaptif olmak bağımsız gizli bit hakkında bilgi üretmez.",
+      "Gövde/kapak/izleme yan kanalları açıkça dışlanmış; filtre/mürekkep alternatifleri evrensel garanti diye sunulmamış.",
+      "Sıfırhata,10turluk başarı ve renkleri ayırma hipotezinin doğru olması aynı olay diye özdeşleştirilmemiş."
+    ]
+  }
+]

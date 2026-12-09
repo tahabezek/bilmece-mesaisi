@@ -1,0 +1,337 @@
+[
+  {
+    "id": "O6-T04",
+    "sourceAuditId": "P-O6-T04",
+    "contentHash": "050502789d3dd6bdac684634949706ee671fb8003c88bbaf727d3bbeb8e939e8",
+    "decision": "kabul",
+    "reasoning": "İki sandık bilgisinin sahibinde olması,tek kapasiteli arabanın bilerek seçilmesi ve sahte aciliyet aynı davranış deneyi planına bağlanıyor. Koleksiyoncu değerli sandığı önce korumayı seçerse bilgi seçimde görünür;iki sandığı aynı anda taşıma bu seçimi gerektirmez. Cevap başarıyı garanti etmiyor ve özel geçmiş uydurmuyor. Soru vecevap kaynakla aynı koşulları koruyor.",
+    "counterexample": "Koleksiyoncu tehdide inanmaz veya önce farklı sandığı alırsa plan bilgi vermeyebilir;mevcut cevap bunu başarının garantisi saymıyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Tek veiki sandık kapasitesinin seçim zorunluluğu açısından farkı karşılaştırıldı.",
+      "Cevabın sonuç garantisi yerine amaçlanan bilgi kanalını açıkladığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "D6-B05",
+    "sourceAuditId": "P-D6-B05",
+    "contentHash": "f364650e387ce007972b7f273dbf34fdb6f1161e1ec012306c6686ace39f3df1",
+    "decision": "kabul",
+    "reasoning": "Her kişiye yalnız kendi sorununun giderildiğini bildiren doğru yazı verilirse her biri öteki iki engelin sürdüğünü sanıp hayır diyebilir. Üç yazı paylaşılınca üç olumlu bilgi birleşir veherkes evete döner. Yeni dış inceleme gerekmiyor;ayrı görevler veayrı yazılar soru tarafından zaten kurulmuş. Aynı kararın aynı bilgi anlamına gelmediği çıkarımı geçerli.",
+    "counterexample": "Bütün yazıların içeriği veya paylaşım öncesi herkesin bilgisi aynı olsaydı bu model çalışmazdı;mevcut soru bunları zorlamıyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Çatıgiderildi/elektrikgiderildi/izingeldi bilgileri üç ayrı kişiye dağıtılarak üç dürüst hayır modeli kuruldu.",
+      "Üç yazının birleşmesinden sonra hiçbir engelin kalmadığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "D6-C08",
+    "sourceAuditId": "P-D6-C08",
+    "contentHash": "a792db1ef764f02332a65c63520304086e3d458620819bea1e16b7044623491c",
+    "decision": "kabul",
+    "reasoning": "Anlatıcının canlı,kesintisiz,sahte olmayan görüntüde gerçekten aynı saatin ibrelerinin değiştirildiği olgusunu kabul edince o anda nesneyle etkileşim doğrulanır. Aynı kişi bu erişime tamirci veya ödünç alan olarak da sahip olabilir;bu doğrudan mevcut kişinin farklı yetki durumu,gereksiz yeni fail değil. Fiziksel denetim mülkiyet veya satma hakkı sonucunu gerektirmez.",
+    "counterexample": "Aynı gerçek saati tamir için elinde tutan satıcı istenen hareketi yapabilir ama saatin sahibi olmayabilir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Erişim ve mülkiyet iki ayrı önerme olarak ayrıldı.",
+      "Eski kaydın yalnız rastgele komutla değil sorudaki gerçek-canlı-eylem olgusuyla elendiği kontrol edildi.",
+      "Anlatıcı görüntü olguları sahte-video kuşkusuyla reddedilmedi."
+    ]
+  },
+  {
+    "id": "D5-S21",
+    "sourceAuditId": "P-D5-S21",
+    "contentHash": "3a3a023c934ffaedba4e0097172e049639143d4d242e8d5c32fc09d9f4f865be",
+    "decision": "kabul",
+    "reasoning": "Ayakkabı çıkarma adayın ayırt edici adım sesini azaltır;görevlinin eşzamanlı yürüyüşü sahneye geliş için standart bir ses sağlar. Perdenin yalnız görsel kanalı kapatması veçalmadan ayrılan görevlinin müziğe katkı vermemesi bu ses-anonimliği mekanizmasını birlikte destekler. Gizli geçmiş veya belirli jürinin önyargısının kesin varlığı gerekmiyor;amaç soruluyor.",
+    "counterexample": "Bu yöntem bütün akustik kimlik izlerini kesin silemez;cevap evrensel anonimlik garantisi değil ayak sesinden bilgi sızıntısını azaltma amacını açıklıyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Görselperde ileduyulabilir adım kanalı ayrı değerlendirildi.",
+      "Kadının ayakkabısız yürüyüşü vegörevlinin eşzamanlı ses üretimi aynı amaçta birleştirildi."
+    ]
+  },
+  {
+    "id": "D5-S16",
+    "sourceAuditId": "P-D5-S16",
+    "contentHash": "a2d13ae99fcbb3a435526b9fdbe4c56ec280167c48bb5ddce093120275d81de3",
+    "decision": "kabul",
+    "reasoning": "Kitapları satın alarak yok etme,matbaacıya mevcut stokun satış gelirini bırakır. Metindeki hataları düzeltmeye dönmesi,eldeki kâğıt nüshadan vazgeçip yeni baskıya hazırlanması modelini destekler. Matbaa veçoğaltma imkânı soru bağlamının parçasıdır;bilinmeyen bir gizli fon veya başka kurtarıcı kişi gerekmiyor. Gelirin gelecekteki baskıya çevrilebilmesi,kitaptan vazgeçmeme olgusuyla uyumludur.",
+    "counterexample": "Satış fiyatı çok düşük veya yeniden basım ayrıca yasak olsaydı aynı kazanç hesabı çıkmayabilirdi;cevap her ekonomik koşulda garanti iddia etmiyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Fiziksel stok,satış geliri veçoğaltılabilir metin ayrı kaynaklar olarak izlendi.",
+      "Hataları düzeltme davranışının sonraki baskıya hazırlanma açıklamasında işlevi kontrol edildi."
+    ]
+  },
+  {
+    "id": "D5-S05",
+    "sourceAuditId": "P-D5-S05",
+    "contentHash": "667f44bcead2475ae5951eec8ca53db719d75777b3126a0aae41e1fc75aed6fe",
+    "decision": "kabul",
+    "reasoning": "Bir tahtada ustanın beyaz hamlesini diğerinde kendi beyazı olarak,ötekinin siyah cevabını ilkinde kendi siyahı olarak aktarmak iki konumu aynı tutar. Her aktarım zaten ustanın yaptığı yasal hamleyi kopyalar;aracı oyun seçimi yapmaz. Sonuç ne olursa olsun bir odadaki galibiyet ötekinde yenilgi;beraberlik iki yarım puandır. Saatin olmaması veodalar arası dolaşma soruda açık,çözümle kaybolmamış.",
+    "counterexample": "Standart iki satranç oyununu aynı konumda sürdürme modelinde iki odada toplam sıfır puan çıkaran sonuç yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Beyaz/siyah ilk hamle sırası veiki tahta konumlarının korunması kontrol edildi.",
+      "Sonuçlar(1,0),(0,1),(1/2,1/2)olarak toplam1verir."
+    ]
+  },
+  {
+    "id": "D5-Y10",
+    "sourceAuditId": "P-D5-Y10",
+    "contentHash": "b85d3672187b90c4d71eb2dd2fad54f975a071f4166bef15dac8baee9f46f25a",
+    "decision": "duzelt",
+    "reasoning": "İp uzunlukları matematiksel olarak çalışıyor:yükseklikHiseüsttekısaipH/4,eğriilmekten sarkan uzunH/2parçanın herkoluH/4tür;son uçlarH/2deki sahanlığa ulaşır. Ancak cevap iki ucu tutup inmekten söz ederken üstten ilmeğe kadarH/4lük kısa ipten ilk inişi açık adım olarak atlıyor. Uzun çift kollar üst kenarda başlamaz;H/4aşağıdaki ilmekte başlar. Son açıklamadaki ilk inişin son kısmı çift kat ifadesi niyeti gösteriyor ama doğrudan plan adımına taşınmalı.",
+    "counterexample": "Dağcı enüstteyken uzun ipin çift kollarını tutarak ilk adıma başlayamaz;bu kolların üst noktası ondanH/4aşağıdadır. Önce kısa sabit bölümü kullanması gerekir.",
+    "requiredEdit": "Cevaba açıkça 'Önce üst halkaya bağlı kısa ip boyunca duvarın dörtte biri kadar iner;ilmekte uzun ipin iki koluna geçerek sahanlığa kadar kalan dörtte biri iner' adımını ekle. Bu,yeni nesne/koşul değil mevcut planın eksik ilk bölümüdür.",
+    "confidence": "yuksek",
+    "tests": [
+      "ÜstilmekH/4+uzunipkolu(H/2)/2=H/2sahanlık derinliği doğrulandı.",
+      "Uzunparça geri alındığındaH/2kalır veikinciH/2inişe yeter.",
+      "Üstten ilmeğe erişim adımının mevcut metinde açık eylem olarak eksik olduğu kontrol edildi."
+    ]
+  },
+  {
+    "id": "D5-H03",
+    "sourceAuditId": "P-D5-H03",
+    "contentHash": "5f0f7ce9e79ed8ac30976e30df2bb2965e16d0076451d519a72ad590003141b9",
+    "decision": "kabul",
+    "reasoning": "Bedava toplu mesaj ilegünlerce bireysel ikna maliyeti farklıdır. Açıkça inandırıcılığı düşük ilk mesajı geçmeyenleri elemek,sonradan vazgeçecek adaylarla pahalı görüşmeleri azaltabilir. Bu,maliyet yapısının doğrudan verdiği olası filtreleme planı;belirli dolandırıcının geçmişi veya tüm insanların psikolojisi hakkında yeni kesin olgu değil. Cevap daha iyi metnin her durumda daha iyi olmadığını sınırlı biçimde söylüyor.",
+    "counterexample": "Daha inandırıcı mesaj bazı koşullarda daha çok net gelir getirebilir;bu,mevcut kötü metnin bilinçli tercih olabileceğini çürütmez.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Toplu gönderi maliyeti≈0,bireysel görüşme maliyeti>0vebaşarısız görüşme geliri0olarak ayrıldı.",
+      "Hedefin cevap sayısı değil sonuç/maliyet dengesi olduğu mekanizma kontrol edildi."
+    ]
+  },
+  {
+    "id": "D5-H02",
+    "sourceAuditId": "P-D5-H02",
+    "contentHash": "e44221a39d39de26ff1d598c8f6f4d1682cb8519bb1136ba842a2a5f53a81c4e",
+    "decision": "kabul",
+    "reasoning": "Tükenmezle bloknot üstünde yazma alttaki yaprakta okunur çöküntü bırakabilir;rakibin özellikle boş yaprağı alması bu fiziksel yan kayda yönelir. Soru nasıl öğrenmiş olabileceğini sorduğundan her yazının mutlaka okunur iz bırakması gerekmiyor. Eğik ışık gibi sıradan görünürleştirme aracı yasak değil;metne gizli dinleme veya özel geçmiş eklenmiyor.",
+    "counterexample": "Basınç çok azsa iz okunamayabilir;bu yalnız planın her kâğıtta garantili olmadığını gösterir,olası mekanizmayı ortadan kaldırmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Asıl yazılı yaprak zarfta kalırken alt yaprağın bağımsız bilgi taşıması kontrol edildi.",
+      "Kalem basıncı→alttaki çöküntü→boş yaprağı götürme zinciri bütün ana eylemlerle eşlendi."
+    ]
+  },
+  {
+    "id": "Z02",
+    "sourceAuditId": "P-Z02",
+    "contentHash": "e6a0d7128f3d7ed1cda8b1e853a1f6999428991b136f2cacac27522e94666d8d",
+    "decision": "kabul",
+    "reasoning": "Yemin edilen önerme borcu kesin kapattım değil,parayı eline verdimdir. Parayı katlı gazetenin arasında geçici olarak uzatmak bu dar fiziksel teslimi doğru kılar;gazeteyle geri almak borcu ödemiş olmayı gerektirmez. Gazetenin tam yemin öncesi verilmesi vehemen sonra geri alınması modeli destekleyen somut sıra olduğundan sırf keyfî niyet tahmini değil. İlk ödedim sözü karakter iddiasıdır,yeminin doğruluğuyla aynı zorunlu olgu sayılmıyor.",
+    "counterexample": "Başka gazete tutturma nedenleri bulunabilir;bu soru bir olayın işleyen açıklamasını arar. Para gizleme modeli bütün önemli eylemleri bağlar.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Ödedim iddiası ileeline verdim yemini ayrı önermeler olarak incelendi.",
+      "Gazeteyi geçici verme/geri alma sırasında paranın konumu izlendi.",
+      "Yalan yere yemin etmeme koşulunun korunabildiği kontrol edildi."
+    ]
+  },
+  {
+    "id": "D5-Y13",
+    "sourceAuditId": "P-D5-Y13",
+    "contentHash": "638c3696dcfc16c7f74ddc19e556800419f0d66f85fe3942668f2ddb8c3baa15",
+    "decision": "kabul",
+    "reasoning": "Dikdörtgen sınırındakiA-B-C-Ddönel sırası çapraz uçlar verir. İçerideAileCyi bağlayan basit bir yol,dikdörtgeniBveDnin bulunduğu iki sınır yayı bakımından ayırır;B-Dyoluaynı düzlemde bu ayırıcıyı geçmeden tamamlanamaz. Koridor kıvrılsa da ondan basitA-Calt yolu seçilebilir. Üst/alt geçiş,sınır dışı dolanma vebağlanma açıkça yasak;kurucu koşullar kaybolmamış.",
+    "counterexample": "Verilen tek düzlem veçapraz sınır sırası içinde kesişmeyen iki bağlantı yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "A-Cyolu ilebir sınır yayından kapalı ayırıcı eğri oluşturma fikri kuruldu.",
+      "BveDninA-Cye göre karşı sınır yaylarında kaldığı kontrol edildi.",
+      "Düzlemdışı vebölgedışı kaçışların soru tarafından kapatıldığı doğrulandı."
+    ]
+  },
+  {
+    "id": "B-120",
+    "sourceAuditId": "B-120",
+    "contentHash": "74418180a58a073c978845fbc34b94867c3c61e007649a4dbd304fdb33b86dd0",
+    "decision": "kabul",
+    "reasoning": "Anne-kuzu ayrılığı,her koyunun kuzusu olması veilk karşılaşmadan sonra yarım saat beklenmesi,kalan arama sesine dayalı modeli destekler. Gerçekten179sayılması anlatıcı olgusudur;cevap bu olayda doğru uyarının nasıl verilmiş olabileceğini açıklıyor,her melemeyi kesin sayaca çevirmiyor. Kaynak cevaptaki evrensel susma iddiası kaldırılmış;yeni özel tanıma geçmişi eklenmemiş.",
+    "counterexample": "Annesi dönmüş bir kuzu da seslenebilir veya annesi dönmeyen sessiz kalabilir;mevcut cevap bu davranışları evrensel yasa yapmadığı için karşıörnek çözümü bozmuyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "180başlangıç,179sonuçvebakmadan uyarı olgularının kaynakta bulunduğu kontrol edildi.",
+      "Anne arama sesi olası mekanizması ilekesin yanılmaz sayım iddiası ayrıldı.",
+      "Yarım saat veannelerin gün boyu ayrı olması iki ipucunun çözümde işlevi kontrol edildi."
+    ]
+  },
+  {
+    "id": "D4-12",
+    "sourceAuditId": "P-D4-12",
+    "contentHash": "d1205063e5d671ff8dd9f2d6cddc81202e71e0d17912c9f634e379124419497f",
+    "decision": "kabul",
+    "reasoning": "Başlangıçta18ve19günleri tek tarihte bulunur. Ayı bilenin ötekinin bilmediğini bilmesi,bu günlerden birini içeren MayısveHaziranı eler. Temmuz/Ağustos kaldığında14iki kez,15/16/17birer kez görünür;günü bilenin şimdi bilmesi14ü eler. Ayı bilen ancakTemmuzdaysa tek16yaulaşır;Ağustosta15ve17kalır. Konuşmanın bilgi sırası veaday tarihlerin tümü korunmuş;ek bilgi gerekmiyor.",
+    "counterexample": "Aynı üç doğru bilgi açıklamasını sağlayan başka tarih kalmaz.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "10aday:ilk açıklamadan sonra5aday,ikinci açıklamadan sonra3aday kaldı.",
+      "Son ay-biliyorum yalnızTemmuz16yıseçer.",
+      "Tekgün18/19veçiftgün14ayırt edici sayımları kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-089",
+    "sourceAuditId": "B-089",
+    "contentHash": "fdd67ccea6cef1e6decc6a492c7d2c44dcdff1b6f4ca15fa8a06009fdc028713",
+    "decision": "kabul",
+    "reasoning": "Herkesin bildiği aynı tek önermeyi üçüne birlikte sormak,iki doğru cevabı aynı,yüzüklü yalancıyı ters yapar. Cevapların evetmi hayırmı olduğu önemli değil;farklı baş hareketi sahibini gösterir. Sorunun yalnız tek cevabı değil üç ayrı eşzamanlı yanıtı gözlemleme hakkı kaynakta açık;temizlemede korunmuş.",
+    "counterexample": "Üç yüzük sahibi olasılığının her birinde yalnız yüzüklünün cevabı diğerlerinden ayrılır.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "YüzükHikmette:hayır/evet/evet.",
+      "YüzükNecmide:hayır/evet/hayır.",
+      "YüzükKeremde:hayır/hayır/evet.",
+      "Her cevapüçlüsünün farklı kişiyi tek olarak işaretlediği kontrol edildi."
+    ]
+  },
+  {
+    "id": "D4-03",
+    "sourceAuditId": "P-D4-03",
+    "contentHash": "b1ba31914c052215b39c7f2e333b23f75b6b57cb54d40e988685fa2bc5c0d56a",
+    "decision": "kabul",
+    "reasoning": "İki günlük yürüyüşü aynı gün zıt uçlardan başlayan iki sürekli konum eğrisi olarak ele almak yeterlidir.08dekonum farkı bir yönde,17dediğer yöndedir;aradayken0olur. Bu nokta iki asıl günde deaynı saatle eşleşir. Aynı patika veortak başlangıç/bitiş saatleri korunmuş;molalar sürekliliği bozmaz.",
+    "counterexample": "Işınlanma gibi verilmemiş bir hareket modeli eklenmedikçe karşılaşmayı atlayan yürüyüş yok.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç konumları(etek,zirve)vebitiş konumları(zirve,etek)ayrı işaretler verir.",
+      "Ara değer argümanı hızın sabitliğine ihtiyaç duymadan kuruldu."
+    ]
+  },
+  {
+    "id": "B-074",
+    "sourceAuditId": "B-074",
+    "contentHash": "27b717de25514cb40d11b0682a47474cac958ac7f702fa4edfc4376e4c65a6a4",
+    "decision": "kabul",
+    "reasoning": "Hikmet'in yendiği kümeSkadar galibiyeti vardır. Bu kümedeki hiç kimseNecmi'yi yenmediyse,beraberlik yok veherkes karşılaştığı içinNecmiSdekiherkesi yenmiştir. Hikmet'i deyenmiş olduğundan enaz|S|+1galibiyet alır;Hikmet'in ençok kazanan olmasıyla çelişir. Kimin olduğu değil bir kişinin varlığı doğru hedeflenmiş;Necmi'nin galibiyeti kaynak konuşmadan aktarılmış.",
+    "counterexample": "Hikmet ençok kazanan değilse iddia bozulabilir;mevcut soru bu kritik koşulu açık verir.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "S=Hikmet'in yendikleri kümesiyle tersvarsayım kuruldu.",
+      "Necmi'nin galibiyet alt sınırının|S|+1olduğu veazami dereceyle çeliştiği kontrol edildi.",
+      "Azami galibiyette eşitlik ihtimali olsa bilebir fazla sonucu çelişkiyi korur."
+    ]
+  },
+  {
+    "id": "B-085",
+    "sourceAuditId": "B-085",
+    "contentHash": "51aa4c30ed63e65be1419ac0eb4c21cc652696035e365613e5768d2e547dd4aa",
+    "decision": "kabul",
+    "reasoning": "İlk dengedeki karşı yük korunupaynı kefedeki1kiloluk ağırlık şekerle değiştirilirse,aynı kol veaynı denge konumunda eşit etki için yeni yük de1kilogramolur. Eşit kol varsayımı gerekmiyor;ilk karşı şekeri1kilogram saymamak önemli. Kararlı aynı denge vebaşka araç yokluğu kaynakta mevcut;cevap doğru kefeyi vekorunacak yükü açıklıyor.",
+    "counterexample": "İlk karşı şekeri bir kilogram saymak yanlış olurdu;mevcut cevap onu yalnız sabit karşı yük olarak kullanır.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Aynı karşıtorquela1×solkol=X×solkol→X1kgçıkarıldı.",
+      "Karşı kefedeki ilk şekerin ikinci aşamada değiştirilmediği kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-007",
+    "sourceAuditId": "B-007",
+    "contentHash": "7315b0da1a4738b1bb5b87c9ef22e65f82dc7ed2490fbfa953e09bcae934fb99",
+    "decision": "kabul",
+    "reasoning": "Eski tip ısı biriktiren ampulde öncesoğutupsonra birşalteriısıtma amaçlı açmak,söndürmek veikinciyi açık bırakmak üç ayırt edilebilir son durumu yaratır. Tek oda girişi yeterlidir. Başlangıç sıcaklığını soru olgusu olarak eklemek yerine planın soğutma adımıyla kontrol etmesi geçerli;dışarıda beklemek yasak değil.",
+    "counterexample": "Isı bırakmayan bir ışık kaynağında bu yöntem işlemez;kaynak soru özellikleeski tipampul verdiğinden böyle yeni araç varsayılmadı.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Bağlışalter1→sönük/sıcak;2→yanık;3→sönük/soğuksonuçları ayrıldı.",
+      "Bütün şalterler kapalı yeterli beklemeylebaşlangıç etkisinin silinebildiği kontrol edildi.",
+      "Tek giriş veeskitipampul koşullarının korunması kaynakla karşılaştırıldı."
+    ]
+  },
+  {
+    "id": "B-022",
+    "sourceAuditId": "B-022",
+    "contentHash": "9c770365a60ef6eca15c5957ebec981a8e1bafc5281d5f7071aae197ce3e3948",
+    "decision": "duzelt",
+    "reasoning": "Buzun kirli,içeceğin buz öncesi sıvı kısmının temiz olması içme hızı farkını açıklayan olağan mekanizma. Ancak soru yalnız 'limonata temiz' diyor;bu söz bitmiş içeceğin bütün içim süresindeki temizliğini kapsarsa eriyen kirli buzcevabı o olguyla çelişir. Cevap 'temiz sıvı tabanı' okumayı kullanıyor fakat bu zaman/kapsam soru içinde açıklanmalı. Yeni tıbbi teşhis veya özel geçmiş gerekmeden küçük açıklık düzeltmesi yapılabilir.",
+    "counterexample": "Limonatanın buzlar dahil bütün içim süresince temiz olduğu okumasında,cevabın hastalık yapıcı buz maddesinin limonataya karışması aynı anda doğru olamaz.",
+    "requiredEdit": "Soru cümlesini 'Bardaklar ve buz eklenmeden önceki sıvı limonata temizdi' diye açıklaştır. Olası açıklama vesağlık garantisi olmadığı dilini koru;akvaryum veya başka özel geçmiş ekleme.",
+    "confidence": "yuksek",
+    "tests": [
+      "Temizlik bilgisinin başlangıç sıvısı veerime sonrası karışım içiniki kapsamı karşılaştırıldı.",
+      "Kısa içim/daha az erime ileuzun içim/daha çok erime mekanizması aynı sürahi veaynı buz koşullarıyla bağdaştırıldı.",
+      "Cevabın tek zorunlu tıbbi neden iddia etmediği kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-034",
+    "sourceAuditId": "B-034",
+    "contentHash": "0df86221c1ce67dce27c328872acc9ced01b57445cabb7731260c737df5d16be",
+    "decision": "kabul",
+    "reasoning": "Eşit miktarın geri aktarılması süt bardağını ilk toplam hacmine döndürür. Bu bardaktan net çıkan sütkadar yerini çay doldurur;çıkan süt yalnız çay bardağında bulunur. Dolayısıyla iki karşı madde miktarı eşittir. Aynı kaşık miktarı vekarıştırma kaynakta vardı;cevap yeni oran varsayımı eklemiyor veayrı bir yoğunluk hesabına ihtiyaç yok.",
+    "counterexample": "Geri aktarılan miktar farklı olsaydı sonuç gerekmezdi;mevcut soru aynı miktarı açık koruyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "BaşlangıçVvekaşıkqileiki karşı madde deVq/(V+q)olarak hesaplandı.",
+      "Son süt bardağında kayıp süt=yerine gelen çay korunumu bağımsız kuruldu."
+    ]
+  },
+  {
+    "id": "B-031",
+    "sourceAuditId": "B-031",
+    "contentHash": "3a356a38ca5e04c73f33adfc14fef27bfd19aebdd41e0c423ce1d26583b49b69",
+    "decision": "kabul",
+    "reasoning": "Sırtıokuyucuya bakan olağan ciltteön/ilksayfasağ kapak tarafındadır;birinci cilt soldaysa ilk sayfası komşuya bakar. İkinci cildin son sayfası sol kapağın içidir. Aradaki düz yol ikisayfab loğunu değiliki komşu0,5cmkapağı geçer ve1cmeder. Raf yönü,solcilt veüç kalınlık soru içinde korunmuş;görülmeyen fotoğrafa dayanılmıyor.",
+    "counterexample": "Kitapları ters yönde veyaüstüalta yerleştirmek başka sonuç verebilirdi;mevcut sıradaki normalrafcilt yönü bu değil.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Soldan sağa:B1sayfab loğu–B1önkapak–B2arkakapak–B2sayfab loğu kesiti kuruldu.",
+      "İlk/sonsayfa arasındaki engel kalınlığı0,5+0,5=1cmolarak doğrulandı.",
+      "4cmlikblokların yolun dışında kaldığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-028",
+    "sourceAuditId": "B-028",
+    "contentHash": "5fcea4d37fd27519d27c5bf892dfbe0cbb304d1d35acf823f9c9e96a04677b13",
+    "decision": "kabul",
+    "reasoning": "Her kenarı ençok1metre olan küpün uzay köşegeni√3metredir;1,5metrelik ince çıta bu doğrultuda sığar. İnce duvarlı uygun kutu seçmek çözüm eylemidir,soruya yeni kurtarıcı araç türü eklemek değil. Yüz köşegeni√2nin yetmemesi iki boyutlu ilk yaklaşımın neden yanlış olduğunu açıklar. Bütün kırma/kesme/bükme yasakları korunmuş.",
+    "counterexample": "Çok kalın duvarlı rastgele her kutuya sığma garantisi yok;cevap uygun ince duvarlı kutu seçerek varlık planı veriyor.",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "√3≈1,732>1,5ve√2≈1,414<1,5hesaplandı.",
+      "1mdış kenarlı sıradan ince duvarlı kutuda yeterli içköşegen payı kaldığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "B-003",
+    "sourceAuditId": "B-003",
+    "contentHash": "9338534d3637e5b9219214549b3fdd0d691e784ef20a3ba4a767f92a4d5558dd",
+    "decision": "ele",
+    "reasoning": "İki adı boşluksuz birleştirince İSTAN+BULharfleri gerçektenİstanbulüretir;cevabı coğrafi iddia saymıyorum. Fakat bu sürüm yalnız tek adımlı gizli-kelime şakasıdır veboşluksuz birleştirme bağlamı temiz soruda da verilmemiştir. Çerçeve eklenirse yapılan iş doğrudan birleşim yerini okumaya iner;nihai liste için bağımsız plan veya anlamlı çıkarım gücü düşük. Bu editöryelret,kelime dizisinin yanlış olduğu hükmü değildir.",
+    "counterexample": "Coğrafi sorunun tek zorunlu yanıtıİstanbuldeğildir;yanıt ancak seçilen boşluksuz ülke-adı birleştirme okumasında geçer.",
+    "requiredEdit": "Nihai listeye alma;daha açık bir çerçeve ekleyerek bu kaydı yeniden üretme.",
+    "confidence": "yuksek",
+    "tests": [
+      "Yunanistan+Bulgaristan içindeİSTAN+BULbirleşiminin gerçekten bulunduğu kontrol edildi.",
+      "Ret gerekçesinin matematiksel yanlışlık değil çok sığ tek-kelime dönüşümü veörtük çerçeve olduğu ayrıldı.",
+      "Kaynakta boşluk koymayan makine ipucunun temiz metinden çıkarıldığı karşılaştırıldı."
+    ]
+  }
+]

@@ -1,0 +1,323 @@
+[
+  {
+    "id": "Y01",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Tabloyu iki desteğe birden bağımlı kılma fikri güçlü ve birincil makaledeki problemle uyumlu. Fakat mevcut cevap gündelik bir çözüm tarifi değil; grup gösterimi ve kaynak şekline yönlendirme. Kaynaklı nesne bilmecesi olarak tutulabilir, yeni üretilmiş hikâye diye sunulmamalı.",
+    "objections": [
+      "A B A⁻¹ B⁻¹ yazımı izleyiciye ipi nereden, hangi kesişmenin altından veya üstünden geçireceğini göstermiyor.",
+      "İpin iki ucunun çerçeveye bağlanması ve çivilere göre görülen yönün sabitlenmesi görsel kurulumda açık olmalı.",
+      "Şu anki çerçeveci müşteri kurgusu kaynak probleminin yalnız sunumudur; özgünlük puanı getirmez.",
+      "Somut ipte sürtünme yüzünden takılma ile topolojik olarak bağlı kalma birbirinden ayrılmalı."
+    ],
+    "proposedFix": "İpin başlangıç noktasını, uç bağlantılarını ve dört dolaşımı numaralı bir çizimle göster. Sol çivi ve sağ çivi ayrı ayrı kaldırıldığında iki çözülme animasyonu ekle. 'Kaynaklı nesneli bilmece' etiketi kullan. Bu geliştirme, yeni bir mekanizma üretildiği anlamına gelmez.",
+    "score": 3,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "A. Spivak / Picture-Hanging iki çivi probleminin aynı mekanizması. Yerel bölüm arşivinde birebir karşılık bulunmadı.",
+    "verificationNote": "Demaine ve arkadaşlarının makalesinin girişinde iki çividen herhangi birini kaldırınca düşme problemi ve şekli doğrulandı. Fiziksel kurulum denenmedi."
+  },
+  {
+    "id": "Y02",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Kimlikleri değiştirerek çarpışmayı silme kanıtı doğru ve zarif. Ancak karıncaları robot yapmak kullanıcının eleştirdiği yüzey değişikliğini tekrar ediyor; soru da hız-zaman üst sınırı istiyor.",
+    "objections": [
+      "Harvey Mudd kaynağındaki Ants on a Stick ile çözüm mekanizması birebir aynı.",
+      "Robotların hızı, dönüş süresi ve raydan çıkış modeli kurgunun temel varsayımları; gerçek sergi davranışı diye genellenmemeli.",
+      "Soru hikâye silindiğinde değişmiyor; yalnız bir zaman sınırının kanıtı kalıyor."
+    ],
+    "proposedFix": "Bu oturumun öneri listesinden çıkar; araştırma referansı olarak sakla. Sadece süreyi veya robot sayısını değiştirerek yeniden adaylaştırma.",
+    "score": 2,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "Kaynaklı karınca/çubuk klasiği; robot anlatımı mekanik yenilik getirmiyor.",
+    "verificationNote": "Harvey Mudd metni ve kimlik değiştirme çözümü doğrudan okundu."
+  },
+  {
+    "id": "Y03",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Tek takasın bütün grubu kurtarması matematiksel olarak sağlam; sekizli bütün yerleşimlerde kontrol edildi. Ancak bu, bilinen mahkûm/çekmece döngüsünün bilinen tek-takas varyantı ve uzun algoritma problemi.",
+    "objections": [
+      "Kurguda dosya arşivi, kaynaklı çekmece oyununun kostümü olarak kalıyor.",
+      "Sekiz kişi, dört açma, ortak plan, tek yardımcı, iletişim yasağı ve geri koyma şartları kısa hikâyeyi kural listesine dönüştürüyor.",
+      "Döngü çizilmeden cevabın neden çalıştığını anlamak zor; cevap yalnız 'bir takas yap' seviyesinde anlatılamaz.",
+      "Yardımcıya hiç takas yapmama izni soru metninde 'en fazla bir takas' diye netleştirilmeli."
+    ],
+    "proposedFix": "Kısa sözel seçkiden çıkar. İleride etkileşimli çekmece oyunu yapılırsa kaynaklı bir oyun olarak değerlendir. Yeni üretim sayısına katma.",
+    "score": 2,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Names in Boxes / 100 Prisoners döngüsü ve mevcut one-swap varyantı.",
+    "verificationNote": "8! = 40.320 yerleşim bağımsız olarak tarandı. 25.584'ünde uzun döngüye dört adım aralıklı tek takas uygulandı; dört sınırını aşan döngü kalan yerleşim sayısı 0. Bu, kanal uygunluğunu kanıtlamaz."
+  },
+  {
+    "id": "Y04",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Dizi doğru; fakat 094-kilit.json ile aynı şifre, aynı tuş kümesi, aynı örtüşmeli deneme mantığı var. Açık arşiv tekrarı.",
+    "objections": [
+      "Bu aday yalnız bilinen bir aile değil, yerel bölümün doğrudan tekrarı.",
+      "En çok/en az basış optimizasyonu da kanalın matematik kapısına takılıyor."
+    ],
+    "proposedFix": "Tekrar kaydı olarak sakla; yeni aday veya öneri olarak gösterme.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "bolumler/094-kilit.json: üç tuş, iki haneli dokuz şifre, örtüşen ikililer."
+  },
+  {
+    "id": "Y05",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "İç/dış değişimini sayma yöntemi verilen basit kapalı sınırda doğru. Ancak Twine Island'ın arkeolog anlatımı; eski araştırmada Bağdaki Tel olarak da bulunuyor.",
+    "objections": [
+      "Kaynak probleminin çözümüne yeni bir kurgu kıvrımı eklenmemiş.",
+      "Çözüm tek-çift genellemesine dayanıyor; doğal sahneye rağmen matematik hissi yüksek.",
+      "İpin altından üstünden geçişi saymak yerine gerçekten sınırın öte yanına geçmek kastedilmeli; yalnız dokunmak sayılmaz."
+    ],
+    "proposedFix": "Araştırma referansı olarak bırak. Aynı çiti bahçe, arkeoloji veya ada diye yeniden adlandırarak yeni aday üretme.",
+    "score": 2,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "Futility Closet Twine Island ve yerel research/dunya_en_iyiler_1_ustalar.md içindeki Bağdaki Tel.",
+    "verificationNote": "Kaynak soru ve tek-çift çözümü doğrudan karşılaştırıldı."
+  },
+  {
+    "id": "Y06",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Toplam uzunluğu en aza indirerek kesişmeyi dışlama kanıtı kaynakla uyumlu ve doğru. Fakat soru, lamba ve priz biçiminde sunulmuş geometrik eşleştirme teoremi.",
+    "objections": [
+      "Soru 'her yerleşimde mümkün mü?' diye bitiyor ve çözüm bir optimumun varlığı üzerinden kanıt kuruyor.",
+      "Engel bulunmaması ve her lambanın her prizle uyumlu olması gerekir; gerçek sergi bağlamı bunları kendiliğinden garanti etmez.",
+      "En kısa eşleştirme elle bulunmasa bile varlığına başvurmak, izleyiciye uygulanabilir bir kısa yöntem vermiyor."
+    ],
+    "proposedFix": "Sözel hikâye seçkisinden çıkar. Geometrik düşünce içerikleri için ayrı kaynak havuzunda sakla. Verilecekse engelsiz zemin ve tam uyumluluk açık olmalı.",
+    "score": 2,
+    "mechanismDuplicate": false,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Yerel bölümde birebir mekanizma bulunmadı; bilinen uncrossing teoremi olduğu için yeni temel fikir sayılmaz.",
+    "verificationNote": "Gabriel Peyré'nin makalesindeki ordinary Euclidean length koşulu kontrol edildi. Kareli uzunluk maliyeti için aynı sav geçerli değildir; aday normal uzunluk kullandığı için doğru."
+  },
+  {
+    "id": "Y07",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Gerçek nesnede denenebilen ve uzmanlık bilgisi istemeyen güçlü bir çıkmaz. Verilen bükümü bileklik içinden geçirip elin çevresinden dolaştırma yöntemi kaynakla uyumlu. Ancak kurulum fotoğrafı olmadan hangi bağlantının çözüldüğü belirsiz.",
+    "objections": [
+      "'İpler birbirinin arkasından geçti' ifadesi standart tek bağlantılı başlangıç biçimini kesin tanımlamıyor.",
+      "Kendi ipin ile ötekinin ipi adım boyunca kolay karışıyor; yazılı çözüm bir gösterim gerektiriyor.",
+      "Bilinen kamp/nesne etkinliği; yeni hikâye üretimi diye sayılamaz.",
+      "Bileklik boşluğu, iki kat ipin geçmesine yeterli olmalı; fakat elin çıkmasına dayanılarak çözülmemeli."
+    ],
+    "proposedFix": "Başlangıç bağlantısını sabit bir üstten çizimle göster. İpler iki farklı renkte olsun; her geçişte aynı ipin bükümü izlensin. Üç veya dört somut çözüm karesiyle tamamla. Nesneli bilmece olarak sınıflandır.",
+    "score": 3,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Science World Rope Handcuffs etkinliğinin aynı mekanizması; yerel bölüm tekrarı bulunmadı.",
+    "verificationNote": "Science World'un çözüm adımları doğrudan okundu ve adayın yön tarifleriyle karşılaştırıldı. Fiziksel ipte denenmedi."
+  },
+  {
+    "id": "Y08",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Kaynak numara geçerli, ancak kolay ve bilinen bir başlangıç durumu hilesi. Sorunun 'başlamadan ne yaparsan' ifadesi düşüncenin yönünü de açık ediyor.",
+    "objections": [
+      "Kolları yalnız X biçiminde çaprazlamak ile bir eli karşı kolun altından geçirip kolları katlamak aynı şey değildir; mevcut tarif ikisini ayırmıyor.",
+      "Yeni kurgu ya da yeni mekanizma yok.",
+      "Kullanıcının özellikle basite kaçmama isteğinde üst sıralık aday olamaz."
+    ],
+    "proposedFix": "Elendi olarak sakla. Uygulama arşivinde tutulacaksa kolların biri alttan biri üstten katlandığı kaynak pozu ekle.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Science World All Tied Up in Knots klasiği.",
+    "verificationNote": "Kaynak, sıradan çaprazlamadan daha belirli bir katlanmış kol pozu gösteriyor; adaya eklenmesi gerekir."
+  },
+  {
+    "id": "Y09",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Bir parçayı korumak yerine bağlantı malzemesine dönüştürmek doğru ve anlatılabilir. Fakat zincir klasiğinin sayıları ve işlemleri aynen korunuyor.",
+    "objections": [
+      "Dört üçlü zincir ve üç açma-kapama, bilinen kuyumcu problemidir.",
+      "Soru bir işçilik sayısı optimizasyonu; hikâye çıkarılınca mekanik problem değişmiyor.",
+      "'Dörder değil' ifadesi gereksiz ve okuru sayılara hazırlayarak anlatımı yapaylaştırıyor."
+    ],
+    "proposedFix": "Yeni üretim listesine alma. Klasik referans havuzunda kaynağıyla tut.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "Yerleşik dört zincir / üç bağlantı numarası."
+  },
+  {
+    "id": "Y10",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "İpi geçici ilmekten geri kazanma fikri, ideal düşünce modelinde doğru. Fakat uzunluk oranları problemin çekirdeği ve kaynaklı Mountain Climber sorusu yeniden anlatılmış.",
+    "objections": [
+      "İlk iniş, kısa sabit parçanın tek kat ve uzun parçanın iki kat bölümlerini içeriyor; 'iki ucu birlikte tutup iner' cümlesi bu geçişi atlıyor.",
+      "Düğüm ve ilmek payları gerçek uygulamada yok sayılamaz; bu düşünce modeli gerçek tırmanış yönergesi olmamalı.",
+      "Dörtte üç, yarı ve dörtte bir oranlarını çözmek temel iş; kanalın matematik kapısına doğrudan takılıyor."
+    ],
+    "proposedFix": "Öneri listesinden çıkar. Arşivde kalacaksa ilk inişin iki farklı ip bölümünü bir çizimde açıkla; pratik dağcılık önerisi olarak etiketleme.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Philip S. Thomas derlemesindeki Mountain Climber ile aynı uzunluk ve ip geri alma mekanizması."
+  },
+  {
+    "id": "Y11",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Doğal bir nöbet düzenleme ihtiyacı var ve dönüşümlü döngü çözümü doğru. Bununla birlikte soru hâlâ genel bir eşleştirme yöntemi istiyor; şu biçimiyle matematik hissi yüksek.",
+    "objections": [
+      "Sekiz nöbet, her nöbete iki gönüllü ve her kişiye iki nöbet eşitlikleri, düzeni özellikle teorem çalışsın diye kuruyor.",
+      "Cevaptaki 'hemşireyi ilk çizelgeye yaz' ifadesi kişinin hangi nöbet için yazıldığını her adımda açık söylemeli.",
+      "Y03 ile birlikte üst listeye alınırsa kapalı döngü izleme ailesi tekrar eder.",
+      "Kaynakta satır/sütun işaretlerinin iki renge ayrılması varsa nöbet öyküsü mekanik yenilik değildir."
+    ],
+    "proposedFix": "Genel garanti yerine somut, kısa bir klinik açmazı ve görünür gönüllülük kartlarıyla yeniden yaz. Hesap veya soyut teorem anlatmadan nöbet takasının niçin bir halka oluşturduğu anlaşılamıyorsa ele.",
+    "score": 3,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Her satır/sütunda iki işaret bulunan tablonun iki eşleştirmeye ayrılması. Bu kümede Y03 ile döngü ailesi yakınlığı da var.",
+    "verificationNote": "Her nöbet ve her hemşirenin iki bağlantılı olduğu iki parçalı çizge, çift uzunluklu çevrimlere ayrılır. Kenarları dönüşümlü renklendirme her çizelgede iki tarafta da birer atama bırakır; akıl yürütme geçerli."
+  },
+  {
+    "id": "Y12",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Hikâye ile kural birbiriyle ilişkili; uzun bir üçlü pas turunun niçin olamayacağı gerçekten verilerden çıkarılıyor. Fakat mevcut en-yakın-kişiye-atma kuralı ve üçgen kanıtı, okul problemi hissini tamamen atamamış.",
+    "objections": [
+      "Sabit konumlar, her zaman en yakın kişiyi seçme ve bütün uzaklıkların farklı olması ayrı ayrı gerekli.",
+      "Üç kişilik örnekte cevap orta zorlukta; öğrenci sayısını büyütmek tek başına mekanizmayı derinleştirmez.",
+      "Sayı kullanmamak matematik olmadığını göstermiyor; çözüm üçgenin en uzun bağlantısını seçen bir geometrik ispat.",
+      "Alternatif cevaptaki 'en kısa bağlantıdaki iki kişi birbirini tercih eder' ifadesi, üçlü dışındaki öğrenciler daha yakınsa doğrudan söylenemez. Asıl uzun-kenar kanıtı daha temiz."
+    ],
+    "proposedFix": "Üç çocuğun sözünü sahnede gösterip öğretmenin yalnız hangi aktarımın olamayacağını söylemesini iste. Ana açıklamayı 'en uzun pası atan çocuğun daha yakın bir seçeneği vardı' cümlesinde tut. Hâlâ teorem gibi durursa yedekte bırak.",
+    "score": 3,
+    "mechanismDuplicate": false,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "Yerel bölümde aynı en-yakın-komşu çevrimi bulunmadı; bu çalışma için kurulan kısa anlatım."
+  },
+  {
+    "id": "Y13",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Dört kapının dönüşümlü sırası iki ayrık düzlemsel koridoru engeller; mantık doğru. Ancak kurgu, yol çizme teoremini çalıştırmak için çok sayıda doğal inşaat seçeneğini yasaklıyor.",
+    "objections": [
+      "Aynı kat, ortak hol yok, sınır dışına çıkmak yok, altından/üstünden geçmek yok şartları hikâyeyi yapaylaştırıyor.",
+      "Mimarın hükmü, görsel geometri bilgisine ve verilen kapı sırasına dayanıyor; karakterler işlevsiz kalıyor.",
+      "Y05 ile aynı kapalı sınır/düzlem ayırma ailesinden iki aday seçmek çeşitlilik getirmez."
+    ],
+    "proposedFix": "Geometrik referans olarak bırak; gündelik sözel bilmece diye önerme. Çizim yoksa soru anlatılırken de belirsizlik doğar.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Yerel bölümle birebir tekrar yok; Y05 ile düzlem ayırma teması ortak."
+  },
+  {
+    "id": "Y14",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Dairesel sıranın dönmeyle değişmemesi doğru, fakat yalnız üç nesnede okurdan istenen düşünce çok küçük. Üst düzey bir bilmece etkisi oluşmuyor.",
+    "objections": [
+      "A-B-C'yi döndürmenin A-C-B yapmayacağı doğrudan gözle görülüyor.",
+      "Saat yönünün bakış açısı ve tablanın çevrilemeyeceği belirtilmeli; 'soldan başlayıp çevre boyunca' ifadesi dilde net değil.",
+      "Daha çok şişe veya daha çok dönüş eklemek aynı basit değişmezi zorlaştırmış gibi gösterir; yeni fikir eklemez."
+    ],
+    "proposedFix": "Eleme kaydı olarak bırak. Yeni gizem katmanı eklenirse eski basit sıranın yalnız ön kontrol olarak iş görmesi sağlanabilir; bu metin tek başına yeterli değil.",
+    "score": 1,
+    "mechanismDuplicate": false,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "055'in dairesel sayma mekanizmasıyla birebir aynı değil; burada sorun tekrar değil, kolaylık."
+  },
+  {
+    "id": "Y15",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "6×6 döşemede boş bir iç hattın bulunması ve 18/20 sayımı doğru. Bu, doğrudan kombinatorik matematik problemi; kullanıcının istediği hikâye bilmecesi değil.",
+    "objections": [
+      "Doğru bakışı bulduktan sonra tek-çift kanıtı ve çizgi/taş sayımı yapılması gerekiyor.",
+      "'Bir taşın yalnız yarısı öte yana geçemez' ifadesi yanıltıcı: hattı kesen her taş zaten iki yanda birer kare kaplar. Söylenmesi gereken, bir hattı kesen taş sayısının tek olamayacağıdır.",
+      "039 Kolonlu Oda ile aynı nesne yüzeyi ve matematik algısı var.",
+      "Bu, yerleşik fault-line domino problemidir; belediye kurgusu yeni mekanizma değildir."
+    ],
+    "proposedFix": "Yayın seçkisinden çıkar. Araştırma notunda kanıtı 'hattın bir yanındaki toplam kare sayısı çift; içeride kalan taşlar ikişer kare kaplar; kesen taş sayısı bu yüzden çift' diye düzelt.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Kaynaklı 6×6 domino fault-line problemi; 039'a yakın döşeme yüzeyi."
+  },
+  {
+    "id": "Y16",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "En düşük yakıt noktasından başlama kanıtı doğru. Ancak aynı problem yerel araştırmada zaten birkaç kez var ve bu metin onu yeniden anlatıyor.",
+    "objections": [
+      "Soru açıkça her dağılım için bir algoritma/varlık garantisi istiyor.",
+      "Toplam yakıt, sabit tüketim ve depo kapasitesi matematiksel modelin omurgası; hikâye kaynak problemin kostümü.",
+      "Araştırma arşivindeki Çevre Yolunda Benzin ile aynı mekanizma."
+    ],
+    "proposedFix": "Yeni aday olarak gösterme. Kaynak mekanizma notunda sakla.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": false,
+    "duplicateNote": "research/dunya_en_iyiler_1_ustalar.md içindeki Çevre Yolunda Benzin / Gasoline Crisis."
+  },
+  {
+    "id": "Y17",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Kolun en iyi doğal nesne çıkmazlarından biri: derici gerçekten uçları koparmadan örgü yapabilir. Birincil Uehara metni bu olanağı doğruluyor. Ancak mevcut cevap bir işlem dizisi yerine genel yöntemi tarif ediyor; okur tek başına uygulayıp kontrol edemez.",
+    "objections": [
+      "Hangi aralıktan, hangi yönde ve kaç örgü geçişinden sonra bütün alt ucun geçirileceği yazmıyor.",
+      "'Ters dolaşımları açar' ifadesi, bilmeceyi çözdüğünü göstermeden sonuca isim veriyor.",
+      "Mystery Braid / Trick Braid bilinen el sanatı; yeni icat gibi etiketlenemez.",
+      "Y07 ile aynı bölümde seçilirse ikisi de görünürde bağlı uçların aralıktan geçirilmesi numarası gibi algılanabilir; ayrışan yapı açık gösterilmeli."
+    ],
+    "proposedFix": "Deri veya karton şerit için numaralı, eksiksiz geçiş şeması çıkar; başlangıç ve son hâli aynı kesintisiz parçada göster. Önce bütün yöntemi deneyip kayıt altına almadan 'hazır' işareti verme. Sözlü ana seçkiden ayrı nesneli bilmece olarak tut.",
+    "score": 3,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Bilinen üç şeritli Mystery Braid. Bölüm arşivinde birebir karşılık bulunmadı.",
+    "verificationNote": "Uehara'nın Braid in Three Strands bölümünde iki ucun da kesilmeden kalabildiği açıkça doğrulandı; LeatherCraftTools hazırlanış sayfası da aynı gerçek nesneyi tanımlıyor. Fiziksel geçişler bu denetimde uygulanmadı."
+  },
+  {
+    "id": "Y18",
+    "reviewer": "Strateji kolu bağımsız denetçisi",
+    "verdict": "ele",
+    "summary": "Kartpostalın zikzak bir halkaya açılması geçerli ve gösterilebilir; fakat yaygın çocuk etkinliği. Kullanıcının bu turdaki yaratıcı, zorlayıcı bilmece isteğine alt sınırın altında kalıyor.",
+    "objections": [
+      "Dönüşümlü kesikler ve kat yerinin uçlar dışında açılması bir kesim şeması gerektiriyor.",
+      "Kartpostalın alanı büyümese de düz biçimi değişiyor; soru 'büyütmeden' kelimesini gereksiz bir kelime oyunu gibi öne çıkarmamalı.",
+      "Bilinen bir çocuk numarasını dede-torun hikâyesine koymak yeni bir bilmece üretmiyor."
+    ],
+    "proposedFix": "Klasik nesne oyunları arşivinde sakla; bu yeni seçkide önerme.",
+    "score": 1,
+    "mechanismDuplicate": true,
+    "reasoningValid": true,
+    "needsVisual": true,
+    "duplicateNote": "Yerleşik through-an-index-card / kartpostal halkası etkinliği; 126 ile birebir aynı değil."
+  }
+]

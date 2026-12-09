@@ -1,0 +1,104 @@
+[
+  {
+    "id": "H01",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Önceki mantık açığı kapanmış: iki adın eldeki nüshalardan değiştirilmeden seçilip kopyalandığı artık açık. Bu şartla B ve C kaynaklarının ikisi de zorunlu; kaynak sayısı fail sayısını belirlemediği için cevap doğru. Düşünme katmanı var, fakat kaynakları adlardan saptama bölümü mekanik, tek kişinin iki nüshayı alabileceği karşı örnek de orta güçte.",
+    "objections": [
+      "Yeni şart kesin iki-kaynak sonucunu kurtarıyor; artık bu noktada mantık hatası görmüyorum.",
+      "Soru iki ayrı şey yaptırıyor: kaynağı belirlemek ve kişiyi suçlama sınırını görmek. İkinci katman, 'iki kaynağa iki kişi gerekir' varsayımına gerçekten kapılan izleyici için çalışır; herkes için zor değildir.",
+      "Kullanılan kaynaklar arasında A'nın bulunmadığı çıkarılamaz. Cevap yalnız B ve C'nin mutlaka kullanıldığını söylemeli; mevcut cevap bu sınırı koruyor."
+    ],
+    "proposedFix": "Mantık düzeltmesi gerekmiyor. Panelde 'kanıt sınırı / orta zorluk' olarak tut; yeni bir kanarya tuzağı icadı veya zor usta bilmecesi diye etiketleme. Güçlü beşli yerine geniş değerlendirme havuzuna daha uygun.",
+    "score": 3,
+    "reasoningValid": true
+  },
+  {
+    "id": "H04",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Yönlendirici 'başka kimlere yazdı' sorusunun kaldırılması bilmeceyi belirgin iyileştirmiş. 'Derya gibi bir alıcı' ifadesi de yöntemle önceden seçilmiş belirli Derya'yı mutlaka ikna etmek iddiasını ayırıyor. Dallanma yöntemi bütün şartlarla uyumlu ve kusursuz görünen geçmişi geleceği bilmeden üretiyor.",
+    "objections": [
+      "Beş tahminin şansla doğru olması da mümkün; soru 'olabilir' dediği için bu geçerli bir alternatif, mantık hatası değil.",
+      "Kaynaklı, bilinen bir seçilim hilesi; özgün icat etiketi almamalı. Bu durum yöntemin doğruluğunu bozmaz.",
+      "alternativeAnswers içinde önceki sürümden kalan 'gizli bilgi' ve 'başka alıcılar sorusu' açıklaması güncel soruyla uyumsuz: artık o soru yok ve gelecekteki sonucu bilmek açıkça dışlanmış."
+    ],
+    "proposedFix": "Soruyu ve ana cevabı koru. alternativeAnswers alanından eski 'başka alıcılar sorusu' cümlesini kaldır; gizli bilgi alternatifini yalnız sonucu önceden bilmeyi gerektirmeyen bir açıklama ise bırak. Kaynaklı seçilim bilmecesi olarak sun.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "H05",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Yeni ifade rol oyunu ile tutarlı: konukların davetsiz konuk, personelin yabancı personel görmemesi, aynı kişinin her gruba öbür gruptanmış gibi görünmesiyle bağdaşır. Kıyafet ve yürüyüş yönleri birlikte anlam kazanıyor. Bu, kaynaklı polisiye seçkisinde iyi bir aday; yeni icat olduğu iddia edilmemeli.",
+    "objections": [
+      "Aynı gıcırdayan ayakkabı tek kişiyi düşündürür fakat gerçek soruşturmada tek başına özdeşlik ve suçluluk kanıtı değildir. Sorunun 'nasıl dolaşmış olabilir' sınırı doğru.",
+      "Yürüme hızlarının iki role uygunluğu bir davranış kalıbıdır; olayın mümkün açıklamasını verir, herkesin mutlaka böyle yanılacağını kanıtlamaz.",
+      "misdirection alanında hâlâ 'iki ayrı kişi' yazıyor. Güncel soruda tanıklar iki ayrı yabancı kişiden söz etmiyor; artık ana tuzak iki grubun da yabancıyı fark edeceği varsayımı."
+    ],
+    "proposedFix": "Soru ve ana cevap korunabilir. misdirection alanını 'Her grubun kendi dışından gelen yabancıyı fark edeceğini, iki doğru tanıklığın da her tür yabancıyı dışladığını sanmak' olarak güncelle. Chesterton kaynaklı uyarlama etiketini görünür bırak.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "H06",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Sonuç doğru daraltılmış: iz ustanın masumiyetini veya ilk notun nerede yazıldığını kesinleştirmiyor; aynı izi sonradan oluşturabilecek bir yazma eylemi bulunduğunu gösteriyor. Aşırı 'bastıra bastıra' vurgusunun kalkması anlatımı da iyileştirmiş. Referans açıklama sorunun içinden çıkıyor.",
+    "objections": [
+      "Yazma eylemi ile baskı izi yakın aralıkla anlatıldığı için hâlâ orta-alt zorlukta; zor bilmece etiketi uygun değil.",
+      "Polisin iz bırakmış olması mümkün, zorunlu değil. Ana cevap 'olabilir' diyerek doğru sınırı koruyor.",
+      "'Tehdit bu masada yazılmış' cümlesi, ilk polisin tehdit cümlesini o masada yazdığı gerçeğiyle sözel olarak bulanıklaşabilir. Kastedilen asıl tehdit notunun üretildiği yerdir."
+    ],
+    "proposedFix": "Polisin iddiasını 'Asıl tehdit notu bu masada yazılmış' diye netleştir. Bunun dışında ana kurgu ve dar sonuç korunabilir. H02 yerine bu sürümü seçmek daha anlamlı.",
+    "score": 3,
+    "reasoningValid": true
+  },
+  {
+    "id": "S03",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "öner",
+    "summary": "Kısaltma hiçbir gerekli tercihi kaybetmemiş. İlk üç kişinin kendi aralarındaki ikili sıralamaları ve Deniz'i son sıraya koymaları, üç olası oda eşleşmesini çürütmeye yeterli. Deniz'in tercihleri hâlâ gereksiz; cevap ve üç durumlu kanıt doğru.",
+    "objections": [
+      "Kararlılık şartı iyi anlaşılmalı: herkesin mutlu olması değil, farklı odalardaki karşılıklı değişim isteyen bir çiftin bulunmaması aranıyor.",
+      "Üç kişi adını ve sıralamasını tek seferde dinlemek bazı izleyiciler için zor olabilir. Kısa bir tercih kartı yararlı olur.",
+      "Bilinen stable-roommates karşı örneği olduğu görünür kalmalı; sırf gündelik kişiler eklenmesi yeni mekanizma iddiası oluşturmaz."
+    ],
+    "proposedFix": "Soru/cevap korunabilir. Görselde üç kısa tercih satırı kullan; çözümde üç yerleşimi tek tek göstermenin yeterli olduğunu koru. Zorluk ve sadelik dengesi bu altılıdaki en iyi örneklerden.",
+    "score": 4,
+    "reasoningValid": true
+  },
+  {
+    "id": "S14",
+    "reviewer": "Yapı kolu bağımsız denetçisi",
+    "verdict": "geliştir",
+    "summary": "Önceki iki eksik yorum kapatılmış: etabı bırakan seçilebilir kalıyor ve Bora/Cem seçimlerini belirtilen tercihe göre yapacak. Bu koşullarda bırakmak Arda'yı yorulmadan finale taşır. Mantık sağlam, fakat çözüm artık verilen iki tercihi birleştirmekten ibaret; doğal kısa strateji örneği ama zor veya yaratıcı bir bilmece değil.",
+    "objections": [
+      "İki rakibin de kesin olarak Arda'yı seçeceği soruda açıkça söylendiğinden sonuç hızlı çıkıyor.",
+      "Haklı düzeltmeler adil bir kurgu yaratmış, fakat başlangıçtaki yanlış eleme sezgisini de zayıflatmış; bunu daha zor göstermek için gerekli şartları yeniden saklamamak gerekir.",
+      "mechanism alanındaki 'bilerek zayıf görünmenin koruması' ifadesi yanıltıcı. Arda zayıf görünerek rakiplerin tercihlerini değiştirmiyor; tercihler zaten verilmiş."
+    ],
+    "proposedFix": "Mantığı bozmadan yedek/kolay strateji hikâyesi olarak tut. Mekanizma açıklamasını 'Rakibin zaten verilmiş tercihinden yararlanarak seçme hakkını ve eforu bırakmak' diye düzelt. Zor adayların önüne koyma.",
+    "score": 3,
+    "reasoningValid": true
+  },
+  {
+    "id": "S15",
+    "reviewer": "Hikâye kolu bağımsız yeniden denetçisi",
+    "verdict": "öner",
+    "summary": "Önceki eksik çözüm artık tamamlanmış. Yedi satırlı açık tablo, sıralama kuralı, dört cümlelik konuşma ve aynı listelerde durma şartı tek cevapta yer alıyor. İki komiser özel listelerini kullanarak ortak kişiyi öğrenirken dinleyici iki farklı suçlu arasında kalıyor. Mantık sağlam; bilinen kaynaklı protokolün uzun bölüm yedeği olarak öneriyorum, kısa veya yeni icat edilmiş hikâye diye değil.",
+    "objections": [
+      "Tablo ve konuşmanın dört adımı anlatılmadan çözüm ikna edici olmaz; kısa video için fazla ağır. Bu yayın biçimi itirazıdır, mantık hatası değildir.",
+      "Anonimlik, dinleyicinin listeler veya suçlu hakkında ek özel bilgisi olmamasına bağlı. Güncel soru bunu açıkça belirtiyor.",
+      "Listeler aynıysa komiserler de iki kişiden hangisinin suçlu olduğunu belirleyemez. Güncel soru bu dalda durmayı kabul ettiği ve cevap bunu gösterdiği için çelişki kalmamış.",
+      "İki olasılığın kalması eşit olasılıklı olduklarını kanıtlamaz. Mevcut çözüm yalnız kesin kimlik öğrenilemediğini söylüyor; bu doğru sınırdır."
+    ],
+    "proposedFix": "Mantık düzeltmesi gerekmiyor. Panelde uzun bölüm/yedek ve kaynaklı problem etiketlerini koru. Açık tablonun konuşma başında kurulabileceğini, hiçbir gizli ön anlaşma gerektirmediğini; doğru grubun hangisi olduğunun açıklanmadığını koru. Cevabı yeniden belirsiz bir “devam ederek kimliği aktarırlar” cümlesine kısaltma.",
+    "score": 4,
+    "mechanismDuplicate": false,
+    "reasoningValid": true,
+    "validationNote": "Güncel revizyonlar.json içindeki gerçek yedi satırlı tabloyla bağımsız durum taraması yapıldı: 28 çiftin tamamı tam bir kez yer alıyor; her satır sekiz ayrı kişiyi kapsıyor. Farklı ve tek kişide kesişen sıralı özel listelerin 336 tamamında iki komiser doğru kişiyi çözdü; hata sayısı 0. Oluşan 84 açık konuşmanın her birinde tam iki farklı suçlu mümkün kaldı. Aynı liste dalında her satır dört ortak liste ve sekiz olası suçlu bırakıyor. AB/BC→B ile EF/FG→F örnekleri açık sıralama kuralı altında aynı dört cümleyi üretiyor. Bu, cevap açıkken yapılan bağımsız yapısal incelemedir; kör izleyici testi değildir.",
+    "verifiedAgainst": "research/derin_uretim_2026-12-05/revizyonlar.json"
+  }
+]

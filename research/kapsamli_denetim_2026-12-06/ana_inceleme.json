@@ -1,0 +1,171 @@
+{
+  "sourceOverrides": [
+    {
+      "id": "P-P05",
+      "reviewer": "Ana ajan ve farklı ajanla çapraz kontrol",
+      "decision": "duzelt",
+      "referenceStatus": "kismi",
+      "reasoning": "Dört koşullu söz Hayri, Cemile ve Rasim'in gelmesini dışlar. Nurten'in geldiği sonucu, dört davetliden en az birinin geldiği koşulunu da gerektirir. Sofranın boş kalmaması günlük bağlamda bunu düşündürse de anne ve anlatıcının zaten masada bulunması kelimesi kelimesine bu koşulu garanti etmez.",
+      "counterexample": "Dört davetlinin hiçbiri gelmez; anne ve anlatıcı yemek yer. Koşullu sözler tutulur ve sofra yine boş değildir.",
+      "hiddenAssumptions": [
+        "Sofranın boş kalmaması, davet edilen dört kişiden en az birinin geldiği anlamında kullanılıyor."
+      ],
+      "questionEdit": "Bu dört davetliden en az biri geldi koşulunu açıkça ekle.",
+      "answerEdit": "Açık en az bir davetli koşuluyla yalnız Nurten sonucu ve mevcut eleme açıklaması geçerlidir.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "notes": "Düzeltilmiş okuma sürümü farklı ajan tarafından16katılım modelinde yeniden doğrulandı."
+    },
+    {
+      "id": "P-D5-H12",
+      "reviewer": "Ana ajan ve farklı ajanla çapraz kontrol",
+      "decision": "duzelt",
+      "referenceStatus": "kismi",
+      "reasoning": "Tekrarlanan yanlış nota, öksürük ve korna sesleri aynı kaydın çalınmasıyla açıklanabilir. Ancak sorudaki dışarıdan gelen korna ifadesi şu anda gerçek dış kaynak olgusu olarak okunursa odadaki kayıt bu kaynağı üretmez. Sesin duyulması ile gerçek kaynağını ayırmak gerekir.",
+      "counterexample": "Korna sesinin her seferinde gerçekten dışarıdaki araçtan geldiği anlatıcı verisi olarak alınırsa, bu sesin odadaki kayıttan geldiğini söylemek verilen olguyla çelişir.",
+      "hiddenAssumptions": [
+        "Dışarıdan gelen korna ifadesi gerçek kaynak bilgisi değil, sesin türü gibi okunuyor."
+      ],
+      "questionEdit": "Dışarıdan gelen aynı korna yerine aynı korna sesini de.",
+      "answerEdit": "Kayıt açıklamasını mümkün kılan bu ses dizisinin, gencin o anda çaldığını güvenilir biçimde göstermediğini söyle; kesin hiç çalışmadığını iddia etme.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 4,
+      "needsIndependentCheck": false,
+      "notes": "Nihai okuma sürümünde kaynak ifadesi düzeltildi; ilk metin ve denetim geçmişi korunur."
+    },
+    {
+      "id": "P-D6-A06",
+      "reviewer": "Ana ajan ve farklı ajanla çapraz kontrol",
+      "decision": "duzelt",
+      "referenceStatus": "kesinligi-abartili",
+      "reasoning": "Aynı baskının bandın üstünde bulunması, bandın baskı sırasında o konumda bulunduğunu gösterir. Bandın ilk kez ne zaman yapıştırıldığını tek başına belirlemez. İlk kaynak metninde bant sökülüp sonraki yırtıktan sonra aynı yere yeniden yapıştırılmış olabilir. Ayrıca önceden damgalanmış, koruyucu altlığı daha sonra çıkarılan bir bant da ilk yapıştırma zamanı çıkarımını bozar.",
+      "counterexample": "Bant damga sırasında kâğıttadır; sonra sökülür, zarf taşıma sırasında yırtılır ve aynı bant aynı yere yeniden yapıştırılır. Mevcut baskı ve üst yüz devamı korunurken satıcının sonraki hasarı onarma hikâyesi de mümkün kalır.",
+      "hiddenAssumptions": [
+        "Bant baskıdan beri hiç kaldırılmadı.",
+        "Bant ilk kez yapıştırılmadan önce üzerine baskı yapılmadı."
+      ],
+      "questionEdit": "Baskı anında bulunmakla ilk kez yapıştırılma zamanını ayır. Yeni yasaklarla uzatmak yerine bu sürümü güvenilir seçkiye alma.",
+      "answerEdit": "Kesin olan yalnız bandın baskı anında o konumda bulunmasıdır. Onarımın ilk yapıldığı tarih veya bütün zarfın sahteciliği zorunlu çıkmaz.",
+      "correctnessConfidence": "yuksek",
+      "selectionPriority": 2,
+      "needsIndependentCheck": false,
+      "notes": "İlk aşama2kabul kararı çapraz kontroldeki somut karşıörnekle güncellendi. İki revizyon denemesi de geçmişte korunur. Nihai seçkiden çıkarıldı."
+    }
+  ],
+  "editorialExclusions": [
+    {
+      "id": "G6-039",
+      "sourceAuditId": "P-D6-A06",
+      "reason": "Zaman sırası çıkarımı açık karşımodellerle bozuluyor. Aynı katman fikrini kullanan vitrin sorusu daha iyi tanımlı; bu soru ek koşullarla büyütülerek seçkiye zorlanmadı."
+    },
+    {
+      "id": "G6-001",
+      "sourceAuditId": "P-Z6-H01",
+      "reason": "Altı olasılıklı kısa bilgi elemesi geçerli; bu daraltılmış seçki için yeterince derin bulunmadı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-002",
+      "sourceAuditId": "P-O6-T01",
+      "reason": "Temel ters çevirme ve döndürme takibi. Olayı uzatan işlemler, çözümde yeterince güçlü bir keşif oluşturmuyor.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-016",
+      "sourceAuditId": "P-D5-Y04",
+      "reason": "Daha önce bölümde de bulunan aynı şifre kapsamı problemi. Yeni bir bilmece gibi tekrar sunulmayacak.",
+      "round": "ikinci-ayiklama",
+      "category": "tekrar"
+    },
+    {
+      "id": "G6-017",
+      "sourceAuditId": "P-D5-Y05",
+      "reason": "İçeri-dışarı geçişlerini sayma açıklaması geçerli; bu seçki için çözüm yolu fazla doğrudan.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-028",
+      "sourceAuditId": "P-U09",
+      "reason": "Üç önermeli küçük doğruluk tablosu. Mantığı geçerli olsa da güçlü bir buluş gerektiren seçkiye alınmadı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-029",
+      "sourceAuditId": "P-U11",
+      "reason": "Kapıların ipuçlarını sırayla yerleştirme alıştırması. Bu seçkide daha güçlü çözüm fikirleri tercih edildi.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-031",
+      "sourceAuditId": "P-U13",
+      "reason": "Üç ikili seçimin kısa koşul elemesi. Önceki kabulü doğruluğa ilişkindi; yeterli bilmece gücü göstermiyor.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-032",
+      "sourceAuditId": "P-U14",
+      "reason": "Uzun eşleştirme tablosu çözülüyor; işlemlerin uzunluğu tek başına yaratıcı bir bilmece gücü sayılmadı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-033",
+      "sourceAuditId": "P-P05",
+      "reason": "Kısa koşullu söz zincirinin cevabı birkaç doğrudan eleme adımında çıkıyor; seçki için hafif bulundu.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-036",
+      "sourceAuditId": "P-U06",
+      "reason": "Altyazı açıklaması tutarlı; tek gündelik durum açıklamasıyla bitiyor ve bu seçki için hafif bulundu.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-037",
+      "sourceAuditId": "P-D5-H12",
+      "reason": "Tekrarlanan sesler kaydı neredeyse doğrudan söylüyor; sonuca götüren keşif payı yeterli bulunmadı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-038",
+      "sourceAuditId": "P-D6-A05",
+      "reason": "Katman sırası açıklaması geçerli, fakat ipucunun yorumlanması çok doğrudan; güçlü seçkiden çıkarıldı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    },
+    {
+      "id": "G6-041",
+      "sourceAuditId": "B-061",
+      "reason": "Kullanıcının daha önce okuduğu renk körü bilmecesinin tekrar sürümü. Üstelik soru deneyin temel yöntemini zaten tarif ediyor; yeniden sunulmayacak.",
+      "round": "ikinci-ayiklama",
+      "category": "tekrar"
+    },
+    {
+      "sourceAuditId": "P-O6-T03",
+      "reason": "Paltoları girişte ters giymiş olmaları şemsiye değişimini açıklayabilir. Fakat sıradan bir yer değiştirme açıklamasının ötesinde yeterli çıkarım veya çözüm buluşu yok. Kullanıcı bu örneği açıkça yetersiz buldu; aktif listeden çıkarıldı.",
+      "round": "ikinci-ayiklama",
+      "category": "bilmece-gucu"
+    }
+  ],
+  "selectionPrinciples": [
+    "Geçerli metin olmak tek başına en iyi seçkiye girmek için yeterli değil.",
+    "Kullanıcının açıkça sevdiği Sarayın iki kapısı korundu; açıkça beğenmediği Sözünü tutan kral, mantıken geçerli olsa da seçkiye alınmadı.",
+    "Aynı bilmeceyi bölüm ve panel varyantlarıyla birden fazla kez listelemekten kaçınıldı.",
+    "Dilekçe gibi kimliği belirlemeyen ipuçları, sadece 'olabilir' sözü eklenerek kurtarılmadı.",
+    "Nihai cevaplarda sonuç kadar ona götüren gerekçe de arandı.",
+    "Doğru veya mümkün bir açıklama olması, tek başına güçlü bilmece sayılması için yeterli değildir. Çözümde bulunabilir ve anlamlı bir keşif aranır.",
+    "Kullanıcının önceki listede okuduğunu belirttiği renk körü sorusu yeniden sunulmaz. Palto-şemsiye sorusu bilmece gücü yetersiz bulunduğu için çıkarıldı.",
+    "Aktif panelde yalnız son seçki bulunur; önceki serilerin kopyaları, elenenler ve doğrulanamayanlar aktif bilmece kartı olarak yüklenmez.",
+    "Kullanıcının özellikle kabul ettiği şoför açıklaması ve saklanmasını istediği iki kapı sorusu birer kez korunur."
+  ]
+}

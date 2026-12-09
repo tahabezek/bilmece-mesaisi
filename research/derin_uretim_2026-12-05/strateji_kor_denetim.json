@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S02",
+    "reviewer": "Yapı kolu kör çözücüsü",
+    "firstApproach": "Tercihleri ikili eşleşmelere indirip okul–han, han–istasyon ve istasyon–okul sonuçlarını ayrı ayrı çıkardım. Bu sırada üçlü bir çoğunluk döngüsü göründü.",
+    "proposedAnswer": "Evet. Okul hana karşı 2–1 kazanır; han istasyona karşı 2–1 kazanır; istasyon okula karşı 2–1 kazanır. Sekreter okulu istiyorsa ilk han–istasyon yarışını, hanı istiyorsa ilk okul–istasyon yarışını, istasyonu istiyorsa ilk okul–han yarışını seçer. Her durumda ilk turun kazananı sekreterin istediği üçüncü binaya yenilir.",
+    "solvableFromQuestion": true,
+    "missingConditions": [],
+    "objections": [
+      "Üç kişinin üç tam tercih sırasını akılda tutmak zor; soru sesle tek kez okunursa dinleyici tabloya ihtiyaç duyabilir.",
+      "Tercihler tamamen simetrik bir döngü oluşturduğundan bu mekanizmaya aşina izleyici soruyu çabuk tanır.",
+      "'Gerçek tercihe oy verme' açık yazılmış; bu şart kaldırılırsa stratejik oylar sonucu değiştirebilir."
+    ],
+    "perceivedQuality": 3,
+    "notes": "Yalnız soru dosyası okundu; kaynak veya referans cevap açılmadı. Tercih döngüsü/oylama gündemi ailesine önceden aşinalığım var. İnsan paneli veya ilk kez gören kişi simülasyonu değildir."
+  },
+  {
+    "id": "S03",
+    "reviewer": "Yapı kolu kör çözücüsü",
+    "firstApproach": "Önce Deniz'in tercihlerinin sonucu etkileyip etkilemeyeceğine baktım. Diğer üç kişinin Deniz'i en sona koyması nedeniyle Deniz'in eşinin, başka birini istemeye açık kalacağını gördüm. Üç olası eşleştirmeyi tek tek kontrol ettim.",
+    "proposedAnswer": "Başaramaz. Ali–Bora ve Cem–Deniz yerleşiminde Bora ile Cem birbirini mevcut eşine tercih eder. Ali–Cem ve Bora–Deniz yerleşiminde Ali ile Bora birbirini tercih eder. Ali–Deniz ve Bora–Cem yerleşiminde Ali ile Cem birbirini tercih eder. Üç olası yerleşimin her birinde bir kaçış çifti var; Deniz'in tercihi bu çifti değiştirmez.",
+    "solvableFromQuestion": true,
+    "missingConditions": [],
+    "objections": [
+      "Otelcinin şartı 'herkes memnun olsun' değil, karşılıklı kaçış çifti olmasın diye dikkatle okunmalı; bu ayrım iyi ama anlatımda korunmalı.",
+      "Tercih listeleri kısa videoda uzun gelebilir; üç satırlık bir tablo yardımcı olur.",
+      "Sonuç en iyi yerleşimin hiç olmadığı değil, tarif edilen tam kararlılık şartının sağlanamadığıdır."
+    ],
+    "perceivedQuality": 4,
+    "notes": "Yalnız soru dosyasından üç durum sayıldı; cevap dosyası veya web aranmadı. 'Kararlı oda arkadaşları' problem ailesini genel olarak tanıyorum; bunun gerçek ilk-keşif insan deneyi olduğu iddia edilmiyor."
+  },
+  {
+    "id": "S14",
+    "reviewer": "Yapı kolu kör çözücüsü",
+    "firstApproach": "Yarışı kazanmanın ve finalde bulunmanın aynı şey olup olmadığına baktım. Yarışı bıraktığında seçilme hakkı sürüyorsa, Arda'nın seçme sorumluluğunu rakiplerine bıraktığını çıkardım.",
+    "proposedAnswer": "Bora veya Cem'den hangisi kazanırsa kazansın final için Arda'yı seçecek. Bu nedenle Arda yarışı kazanmak için enerji harcamadan finalist olur. Bıraktığı şey final hakkı değil, finalde rakibini seçme hakkıdır.",
+    "solvableFromQuestion": true,
+    "missingConditions": [
+      "Yarışı bırakanın final için seçilme hakkını kaybetmediği tek cümleyle açıklaştırılabilir. 'Kazanan diğer ikisinden seçecek' bunu ima ediyor ama 'yarışmayı bırakmak' bazı izleyicide tüm yarışmadan çekilmek anlamına gelir.",
+      "Bora ve Cem'in kazandıklarında gerçekten tercih ettikleri kişiyi seçecekleri belirtilirse, sırf Arda'yı cezalandırmak için farklı seçim yapabilecekleri itirazı kapanır."
+    ],
+    "objections": [
+      "Kuralları kavrar kavramaz iki rakibin de Arda'yı seçeceği doğrudan verilenlerden görülüyor; soru kısa ve temiz fakat zorluk orta-alt.",
+      "Finale kalmak ile finali kazanmak ayrı amaçlar. Arda'nın amacı soruda özellikle finale kalmak olarak verildiği için çözüm bu hâliyle geçerli.",
+      "Olay, strateji örneği olarak kuvvetli; uzun mantık bilmecesi olarak sunulursa beklentiyi karşılamayabilir."
+    ],
+    "perceivedQuality": 3,
+    "notes": "Yalnız soru metniyle çözüldü. Bu tür dayanıklılık finali/teşvik hikâyesiyle daha önce karşılaşmıştım; refleks veya süre ölçümü yapılmadı."
+  },
+  {
+    "id": "S15",
+    "reviewer": "Yapı kolu kör çözücüsü",
+    "firstApproach": "Başta 'dinleyen bütün konuşmayı duyuyorsa imkânsız' yaklaşımını sınadım. Bunun, komiserlerin başlangıçtaki gizli ve birbiriyle ilişkili listelerini yok saydığını fark ettim. İki farklı eşleştirme düzeninin birleşiminde oluşan sekizli çevrimi kullanarak bir yöntem kurdum.",
+    "proposedAnswer": "Listeler farklıysa evet. Şüphelileri 1–8 diye numarala. Her çiftin yalnız bir kez göründüğü şu yedi açık eşleştirmeyi kullan: (81,27,36,45); (82,31,47,56); (83,42,51,67); (84,53,62,71); (85,64,73,12); (86,75,14,23); (87,16,25,34). Her komiser yalnız kendi ikilisinin hangi satırda olduğunu söyler. Satırlar aynıysa ortak şüpheli ikilisi aynıdır ve eldeki veriden tek suçlu belirlenemez. Satırlar farklıysa iki satırın bağlantıları tek bir sekizli halka oluşturur. Halkayı, ilk komiserin bağlantıları (0,1),(2,3),(4,5),(6,7), ikinci komiserinkiler (1,2),(3,4),(5,6),(7,0) olacak biçimde kamuya açık ve sabit bir yönde sırala. İlk komiser, kendi ikilisinin 0. ve 2. çift grubunda mı, 1. ve 3. çift grubunda mı olduğunu söyler. İkinci komiserin ikilisinin iki ucu bu iki gruba ayrı düşer; böylece suçluyu bulur. İkinci komiser yalnız suçlunun halka sırasındaki yerinin tek mi çift mi olduğunu söyler. İlk komiserin ikilisinde bir tek, bir çift yer olduğundan o da suçluyu bulur. Dinleyenler ise açıklanan çift-grubunda aynı tek/çift özelliğini taşıyan iki aday arasında kalır.",
+    "solvableFromQuestion": true,
+    "missingConditions": [
+      "Listelerin farklı olduğu kesin verilmeli veya sorunun talebi açıkça yalnız bu duruma bağlanmalı. Aynı ikiliyse iki komiserin toplam bilgisi bile tek suçluyu belirlemez.",
+      "Dinleyenlerin özel ikilileri bilmediği ve konuşma dışı ek kanıtı olmadığı anlamı açık kalmalı. Aksi hâlde hiçbir yöntem dışarıdaki ek bilgiyi geri alamaz."
+    ],
+    "objections": [
+      "Çözüm çok uzun ve kamuya açık eşleştirme tablosu gerektiriyor; kısa hikâye bilmecesi yerine ileri düzey bir mantık/iletişim bulmacası.",
+      "'Ortak şifre yok' ifadesi, konuşma sırasında herkesin duyduğu bir yöntem belirlemeyi yasaklamaz; yasaklarsa bu çözüm kullanılamaz.",
+      "Tam bir kör ilk karşılaşma sayılmaz: devraldığım önceki bağlamda 'Two Sheriffs' için her çifti içeren eşleştirme listesi kullanma ipucu görünmüştü. Referans cevap dosyasını açmadım ve sonraki halka/parite protokolünü burada kurup denetledim."
+    ],
+    "perceivedQuality": 4,
+    "notes": "Kaynak aranmadı ve strateji_adaylar.json açılmadı. Soru üstünden kurulan yöntemin 336 farklı-listeli tutarlı durumunun tamamı denetlendi; iki komiser her durumda doğru suçluyu buluyor, her kamuya açık konuşma sonucunda dinleyen için tam iki suçlu adayı kalıyor. Ayrıntı strateji_kor_mantik_kontrol.json içinde. Bu mantık denetimidir; insan kör paneli değildir."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "S01",
+    "title": "Gösteriden sonra kalan parça",
+    "question": "Bir okul, sahneye sabitlenmiş üç ışıklı dekoru teslim alacak. Her dekor, dışarıdan takılıp çıkarılan kendi güç kutusuyla çalışıyor; okul üçünün de güç kutusunun gerçekten çalıştığını görmek istiyor. Satıcı kutuları istediği sırayla dekorlara takıp gösteri yapabiliyor. Dekorlar ayrı odalarda olduğu için hepsini aynı anda izlemek mümkün değil; satıcının dekorlar arasında parça taşımasına da engel olunmuyor. Müdür gösteri sırasında kullanılan güç kutusunu kendisi çıkarıp incelemek ve küçük teslim çantasında tutmak hakkına sahip. Ek bir ölçüm aracı olmadan, satıcının tek sağlam kutuyu odalar arasında dolaştırıp üç ayrı kutu çalışmış gibi göstermesini nasıl engeller? Sonunda gerçekten kullanılan üç kutuyu da teslim almak istiyor."
+  },
+  {
+    "id": "S02",
+    "title": "Tek basışlık mühür",
+    "question": "Bir tasarımcı altı ayrı kâğıttaki çizimleri matbaaya gönderecek. Taşıyıcı yolda herhangi bir sayfayı, aynı boydaki onaysız bir sürümle değiştirebilir. Tasarımcının mavi mührünü taklit edemiyor; sayfalardan mühürlü bir parçayı kesip başka yere taşıması da mümkün değil. Tasarımcı mührü yalnız bir kez basabilecek, fakat kâğıtları basmadan önce masada istediği gibi düzenleyebilir. Zarf, ip, zımba veya başka bir bağlama malzemesi yok. Matbaa, her sayfanın ön yüzünü ve mühür izini kontrol edebiliyor. Tek basışla yapılacak nasıl bir düzen, sonradan değiştirilen herhangi bir sayfayı izsiz bırakmaz?"
+  }
+]

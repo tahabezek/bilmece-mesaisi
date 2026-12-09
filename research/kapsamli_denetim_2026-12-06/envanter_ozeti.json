@@ -1,0 +1,26 @@
+{
+  "tarih": "2026-12-06",
+  "panel": 156,
+  "sonTaslak": 5,
+  "bolumMetni": 123,
+  "toplamMetinSurumu": 284,
+  "gruplar": [
+    {
+      "grup": 1,
+      "adet": 95,
+      "soruKarakteri": 57156
+    },
+    {
+      "grup": 2,
+      "adet": 94,
+      "soruKarakteri": 57102
+    },
+    {
+      "grup": 3,
+      "adet": 95,
+      "soruKarakteri": 57149
+    }
+  ],
+  "kapsam": "Güncel panelin bütün kayıtları, son zor turda panele seçilmeyen5tam taslak ve bölüm klasöründeki123metin. Sürümler ayrı incelenir; nihai seçkide yinelenen mekanizmalar birleştirilir.",
+  "sinir": "Bölüm denetimi açıklama ve çözüm öncesi konuşma metinlerini kapsar; görsel veya ses dosyaları izlenmiş/ölçülmüş sayılmaz."
+}

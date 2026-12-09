@@ -1,0 +1,300 @@
+[
+  {
+    "id": "G6-001",
+    "sourceAuditId": "P-Z6-H01",
+    "contentHash": "9aa02da26589c5620ea84a37bde78920825075b1e3685ef52d0950a0c2837552",
+    "decision": "kabul",
+    "reasoning": "Ada'nın X'te olmadığını öğrenen Bora,Y'de Ada'yı görse X/Z'deki iki anahtarı ayıramaz. Y kendi anahtarı da değil;Cem kalır ve Ada Z,Bora X olur. Son metin bilgi koşullarını yeterli biçimde veriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Altı dağılımın mantıksal elemesi: X≠Ada,Y≠Bora ve Bora'nın dağılımı tekleştirmesi yalnız X=Bora,Y=Cem,Z=Ada'yı bırakır.",
+      "Ada'nın ikinci cümlesi ek eleme vermese de çelişki üretmiyor."
+    ]
+  },
+  {
+    "id": "G6-002",
+    "sourceAuditId": "P-O6-T01",
+    "contentHash": "eb3b5e594542ab37914eb1aee4878f3edd5346e3b6147a36015065902e653c68",
+    "decision": "kabul",
+    "reasoning": "İki tek tek aktarma ters çevirmedir;aradaki blok kesimi bir döndürmedir. Ters çevirme-döndürme-ters çevirme yine dairesel kayma verir. Son üst kimliği başlangıç noktasını belirler. Örnekte üst B iken aşağıya B,A,F,E,D,C sırası gerçekten doğrudur.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "0–6 kitaplık bütün blok kesimleri hesaplandı;son dipten-tepeye dizilerin tamamı ABCDEF'nin dairesel kayması çıktı.",
+      "B üstte olan kesimde üstten açılış B,A,F,E,D,C olarak doğrulandı."
+    ]
+  },
+  {
+    "id": "G6-003",
+    "sourceAuditId": "P-Z6-Y01",
+    "contentHash": "7cadd9fb8e34bbf1712631c3112faa48470dba670c4fb9c9858909698680abcc",
+    "decision": "kabul",
+    "reasoning": "Konumları değiştirme ile eşya kimliklerini değiştirme birbiriyle değişmelidir. Kendi iç sıraları bozulmadan A hareketleri başa taşınabilir. A'nın toplam döndürmesini B'nin toplam kimlik değişimi geri alır. Metindeki evrensel çıkarım geçerli.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İç sıraları koruyan C(6,3)=20 hareket iç içe geçişinin tamamı hesaplandı.",
+      "20'sinin de tek sonucu başlangıç0123 düzeni."
+    ]
+  },
+  {
+    "id": "G6-004",
+    "sourceAuditId": "P-Z6-R01",
+    "contentHash": "7837a8da83256912afa2e6fb7addb7c1657026a29fd57901021a7317d832565c",
+    "decision": "kabul",
+    "reasoning": "Her iki editörlü koalisyon her konumdaki üçlü çoğunluk seçeneğini üretebilir. Böylece tüm işaretlerin çoğunluk metni AB,AC,BC kaynak gruplarının her biriyle uyumludur;bu üç grubun ortak editörü yoktur. Editörün üçüncü metni bilmesi gerekmediği açıklaması da doğru:imkânsızlık,aynı kanıtın mümkün oluşuna dayanır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Tek işaretteki8 ikili değer üçlüsünün her birinde çoğunluk her iki kişilik altkümede en az bir kez vardır.",
+      "AB∩AC∩BC boş;hiçbir isim bütün uyumlu suçlu gruplarında bulunmuyor."
+    ]
+  },
+  {
+    "id": "G6-005",
+    "sourceAuditId": "P-D5-R01",
+    "contentHash": "4f2e1d00f131a8aaa2834922e04fb4ddc69d0f6b334faaf5dddc4d7e2b589e28",
+    "decision": "kabul",
+    "reasoning": "İlk çatı eşlemesi ve ikinci bodrum eşlemesi,başta tek kalan kablodan başlayıp eski/yeni bağlantıyı sırayla izleyen beşli zincir oluşturuyor. Üst bağlantılar kaldırılınca test alt çiftleri okur;ilk çift notları yönü sürdürür. Bir iniş-bir çıkış yeterli;son bodrum bağlantılarını sökmek sınavdan açıkça çıkarılmış.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Beş üst-alt uç permütasyonunun120'sinde tarif edilen etiketleme uygulandı;hata0.",
+      "Yeni eşleşme1–2 ve3–4,eski2–3 ve4–5 ilişkileriyle1→2→3→4→5 zinciri verdi."
+    ]
+  },
+  {
+    "id": "G6-007",
+    "sourceAuditId": "P-D5-S07",
+    "contentHash": "7a4d8dd18f7becc9366bf1346da9ed5973118cc45cb691e229e7271a15459a89",
+    "decision": "kabul",
+    "reasoning": "Verilen yedi üçlü bir Fano düzlemi oluşturur. Bora'nın üç kartından kaçınan tek listedeki üçlü Ada'nın elidir. Cem numarasını öğrendiğinde Ada,Bora'nın elini tamamlar;Cem zaten kendi kartını bildiği için ikinci konuşma ona yeni kart bilgisi vermez. Cem'in numarasını içermeyen dört Ada eli,kalan her kartı iki kez içerip iki kez dışlar. Uygun listenin rastgele seçilmesi şartı yan kanalı kapatıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "1–7 etiketli bütün30 farklı Fano üçlü sistemi üretildi.",
+      "30 sistemde7 Ada çizgisi×4 Cem kartı=840 geçerli konuşma sınandı;Bora için tek ayrık üçlü ve Ada için tamamlayıcı el her zaman bulundu.",
+      "30×7=210 Cem gözleminde4 olası Ada eli kaldı;bilmediği6 kartın her biri bunların tam2'sinde yer aldı.",
+      "Her üç kartlık el,en az bir uygun listenin çizgisi yapılabilir;etiket permütasyonu örnek listeyi o ele taşır."
+    ]
+  },
+  {
+    "id": "G6-009",
+    "sourceAuditId": "P-D5-S08",
+    "contentHash": "4cbf9e48d80a82180031268bc6f3a565b510c8d74be2d9e88e57152958649758",
+    "decision": "kabul",
+    "reasoning": "Oyun sonlu ve beraberliksizdir. Yalnız sağ üst kareyi almak ya kazanandır ya da rakibe kazandıran bir hamle bırakır. Rakibin böyle bir cevabı zehirli kareyi almaz;başlangıçta doğrudan uygulanınca sağ üstü de zaten kaldırdığı için aynı kaybeden konumu rakibe verir. Kanıt ilk hamleyi hesaplamaz ama kazandıran hamlenin varlığını sağlar.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "1–7 satır/sütunlu,tek kare dışındaki48 dikdörtgen oyun ağacında kontrol edildi;ilk oyuncuya kaybeden başlangıç çıkmadı.",
+      "Sağ üstü almaktan sonra rakibe kazandıran cevap olan her testte,cevabın doğrudan başlangıçta oynanması aynı son konumu verdi.",
+      "Sonlu oyun kanıtı boyut sınırı olmadan çalışıyor;48 örnek evrensel kanıtın yerine kullanılmadı."
+    ]
+  },
+  {
+    "id": "G6-010",
+    "sourceAuditId": "P-D5-S09",
+    "contentHash": "dad10f1d66c2ae0862ae4d1cdad2f9df8e9543c73344b3be0d463ea92eb49fb2",
+    "decision": "kabul",
+    "reasoning": "İlk çift uzunluklu dizinin uçları karşıt başlangıç pariteleridir. Hedef parite alınınca rakipte kalan uçların ikisi diğer paritedendir. Döngü her turda yeniden kurulur;ilk oyuncu büyük parite toplamını eksiksiz alır ve en az yarıya erişir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Hedef tek parite ve çift parite için ilk hamle seçenekleri ayrı izlendi.",
+      "Her rakip sol/sağ seçimi sonrasında hedef pariteden erişilebilir bir uç kaldığı tümevarımla doğrulandı.",
+      "Eşit parite toplamı ve sıfır değerler garantiyi bozmaz."
+    ]
+  },
+  {
+    "id": "G6-011",
+    "sourceAuditId": "P-D5-Y06",
+    "contentHash": "83d195c4f06be80b2d432cad84722c87bcda81390518306dea21ca3a3c9a855c",
+    "decision": "kabul",
+    "reasoning": "Revize metindeki düz,engelsiz zemin ve ayrı noktalar,minimum uzunluklu eşleşmenin bütün doğru parçalarını uygulanabilir yapıyor. Kesişen iki bağlantı prizleri değiştirince daha kısa olur;üç noktanın doğrusal olmaması sıkı üçgen eşitsizliğini sağlar. En kısa eşleme sonlu720 aday arasında var ve kesişmesizdir.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Kesişme noktasında L1–P1,L2–P2 yerine L1–P2,L2–P1 eşlemesinin hâlâ iki lamba-iki priz bijeksiyonu olduğu kontrol edildi.",
+      "Her yeni düz parça,eski kesişim noktasından geçen kırık yoldan kesin kısadır;toplam karşılaştırması yönü doğru.",
+      "Noktaların farklılığı ve üçlü doğrusal olmama,uçtan değme/üst üste binme sorunlarını dışlıyor."
+    ]
+  },
+  {
+    "id": "G6-012",
+    "sourceAuditId": "P-D5-Y15",
+    "contentHash": "0b223b58d8dd4ec1eb202be55ece970d11c4872a9d02b9d1384519ad5cb677a8",
+    "decision": "kabul",
+    "reasoning": "6×k taraf alanı her iç hatta çifttir. Tam domino taşları2,çizgiyi aşanlar1 kare katkısı verdiğinden aşan sayısı çifttir. Her engelli çizgi en az2 ayrı taş ister ve her1×2 taş yalnız bir iç çizgiyi aşar.10 çizgi için20 taş gerekirdi;18 yetmez. Revize parite açıklaması doğru.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "6×6 ızgaranın bütün6728 domino döşemesi bağımsız üretildi.",
+      "Her döşemede10 iç hattın en az biri0 taş tarafından aşıldı;hatsız/kesintisiz çizgisiz döşeme sayısı0.",
+      "Bir hat için6k=2·(içerideki taş)+aşan taş sayısı denklemi kuruldu;parite çıkarımı doğrulandı.",
+      "Her domino tek bir komşu-kare sınırını örter;aynı taşın iki ayrı iç çizgi için iki kez sayılmadığı kontrol edildi."
+    ]
+  },
+  {
+    "id": "G6-013",
+    "sourceAuditId": "P-D5-Y03",
+    "contentHash": "7c12f6b15ad26353000593febcf9f61d8fbfd1fcc845b378662ef71e6fbe6834",
+    "decision": "kabul",
+    "reasoning": "Dört çekmece sınırı döngü uzunluğu sınırıdır. Sekiz elemanda5 veya daha uzun en fazla bir döngü bulunur. O döngüde dört adım aralıklı iki çıkış kenarını,içerikleri takas ederek kesmek4 veL-4 uzunluklu iki döngü üretir;ikisi de en çok4'tür. Revizyondaki 'en fazla bir kez' gerekli sıfır-takas dalını kapsıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Uzun döngü olasılıkları5,6,7,8 için parçalar4+1,4+2,4+3,4+4 olarak kontrol edildi.",
+      "İçerik takası giriş değil çıkış kenarlarını değiştirir;döngüyü birleştirmek yerine aynı döngüyü ikiye böldüğü izlendi.",
+      "Bütün döngüler zaten≤4 olduğunda değişiklik yapmama dalı doğrulandı."
+    ]
+  },
+  {
+    "id": "G6-014",
+    "sourceAuditId": "P-D5-Y11",
+    "contentHash": "f84a5ec8d6de471e6ac7f80f8b3b2a0e403ed9bfdfa7554edb31339f219aa573",
+    "decision": "kabul",
+    "reasoning": "Gönüllülük ilişkisi iki parçalı,her düğümü derece2 olan sonlu bir grafiktir;bu nedenle bileşenlerin tamamı döngüdür. Nöbet-hemşire dönüşümü döngüleri çift uzunluklu yapar. Dönüşümlü iki renklendirme her düğümde bir kırmızı,bir mavi verir;iki çizelge her iki tarafta da tam birer görevlendirmedir. Açıklama kapalı halkaların ve çift uzunluğun nedenlerini artık içeriyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Toplam nöbet derecesi8×2=16;her hemşire derece2 olduğundan8 hemşire vardır.",
+      "Bileşende her adım nöbet/hemşire türünü değiştirir;başlangıca ancak çift adımda dönülür.",
+      "En kısa4 kenarlı döngü ve birden çok ayrık döngüde iki renk her düğümü birer kez kapsar."
+    ]
+  },
+  {
+    "id": "G6-015",
+    "sourceAuditId": "P-D5-Y16",
+    "contentHash": "4fc49dc4ac9d587d5abe9b7afa9a3ef633b58239799ac269dee51210d11f99ee",
+    "decision": "kabul",
+    "reasoning": "Minimum,istasyona yakıt almadan önce varılan seviyeler arasından seçiliyor;bu doğru kesme noktasıdır. Toplam net değişim0 olduğu için buradan başlayan bütün çevrimsel kısmi toplamlar negatif değildir. İstasyonlar arasında yakıt yalnız azalır;en düşük ara değerler varışta oluşur. Gerçek başlangıçta0 yakıtla,toplam toplanan yakıt hiçbir anda bir turluk toplamı aşmayacağından depo sınırı da bozulmaz.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç minimumunda eşitlik durumunda herhangi minimum istasyon seçilebilir.",
+      "Varış seviyesi ile istasyondan çıktıktan sonraki seviye ayrıldı;metin doğru olan varış seviyesini kullanıyor.",
+      "Gerçek depo≤o ana kadar toplanmış yakıt≤toplam bir tur yakıtı kapasite denetimi yapıldı.",
+      "Hayalî ek yakıt fiziksel yolculuk değil,kümülatif toplamın matematiksel yüksekliğidir."
+    ]
+  },
+  {
+    "id": "G6-023",
+    "sourceAuditId": "P-D4-02",
+    "contentHash": "d1b6c93b65e1f6945b07dd3905796032ddbf6d4fbbfaf0d20140b2515e49722b",
+    "decision": "kabul",
+    "reasoning": "Seçilen10 sikkede k yazı varsa diğer90'da10-k vardır. Seçilen10'un yüzlerini çevirmek orada10-k yazı oluşturur. Karanlık ve dokunarak ayıramama hiçbir adımda ihlal edilmiyor;boyutların eşitliği istenmediği açık.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "k=0 ve k=10 uçları dâhil0≤k≤10 için sonuç denklemi aynı10-k.",
+      "Seçim yazı kimliğini bilmeye bağlı değil;yalnız sayma ve çevirme kullanılıyor."
+    ]
+  },
+  {
+    "id": "G6-025",
+    "sourceAuditId": "P-D4-08",
+    "contentHash": "c61951528e342efb29ef030ddae0655429e05d63f45de8874239cffe98e5bc24",
+    "decision": "kabul",
+    "reasoning": "Dokuz farklı cevap tüm0–8 aralığını doldurur.8 ile0 zorunlu eş olur;bu ikisi çıkarılınca kalanların hepsi8 diyenle tokalaşmış,0 diyenle tokalaşmamıştır ve sayıları1 azalır. Aynı işlem1/7,2/6,3/5 çiftlerini çıkarır.4 diyen cevap sahibiyle ev sahibi son çift olarak kalır. Açıklama yalnız tamamlayıcı sayı kuralını ilan etmiyor,onun zorunluluğunu kuruyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "İlk uç çift için0 kişinin8 kişiyle tokalaşanın ancak eşi olabileceği kanıtlandı.",
+      "Her kaldırmada kalan cevapların yeniden0'dan azamiye tam aralık oluşturduğu kontrol edildi.",
+      "Son iki kişide ev sahibi dokuz cevap arasında değil;gerideki4 cevap sahibi onun eşidir."
+    ]
+  },
+  {
+    "id": "G6-026",
+    "sourceAuditId": "P-D4-11",
+    "contentHash": "022c21342ceac0794a1a503fbd9e58ab016b1196ecf3e976a53e20b6f6869cca",
+    "decision": "kabul",
+    "reasoning": "Başlangıç sönük olduğundan her söndürme farklı bir mahkûmun tek kullanımlık gerçek sinyaline karşılık gelir.99 sayısı diğer99 kişinin en az bir ziyaretini kanıtlar;sayaç da o anda içeridedir. Tekrar tekrar ziyaret koşulu sürecin ilerlemesini sağlar:ampul yanınca sayaç sonunda söndürür;sönükken sinyal vermemişlerden biri sonunda yakar. Sahte veya iki kez sayılan sinyal yok.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç sönük şartı sahte ilk sayımı dışlıyor.",
+      "Önceden sinyal veren tekrar yakmadığından99 sayımın99 farklı kişiden geldiği doğrulandı.",
+      "Ampul açıkken sıradan kişi bekler;sönükken sayaç değiştirmez;yalnız sayacı söndürürken artırma kuralı izlendi.",
+      "Ziyaretlerin tekrar etmesi son sinyali de sonunda erişilebilir yapıyor;belirli süre garantisi iddia edilmiyor."
+    ]
+  },
+  {
+    "id": "G6-028",
+    "sourceAuditId": "P-U09",
+    "contentHash": "fa97d6c0bf81db18ebdde1b225d3dba5f15990e5038fa03b6b9203bb8e0e9419",
+    "decision": "kabul",
+    "reasoning": "İki ilk önerme F ile M'nin ve K ile F'nin farklı olmasını ister. Ferhat'ın önermesi doğru olsaydı F=1,K=M=0 olur,öteki ikisi de doğru çıkar ve tek yalancı koşulu bozulur. Ferhat yanlış olduğunda ötekiler doğrudur. F=1 varsayımı yine K=M=0 yapıp Ferhat'ı doğruya çevirir;bu yüzdenF=0,K=M=1 kalır. Sonuç tek ve verilen cevap doğru.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Mecnun'un 'yalnız biri âşık değil' sözü iki kişi için tam bir âşık/tam bir âşık olmayan anlamında açıldı.",
+      "F doğru dalı üç doğruya giderek elendi.",
+      "F yanlış dalında F=1 çelişkisi ve F=0 çözümü ayrı kontrol edildi."
+    ]
+  },
+  {
+    "id": "G6-034",
+    "sourceAuditId": "P-P07",
+    "contentHash": "90535fef754b4a5698c9ec714fed1181e9dea46b9e81a99cb325b9dfc2757c0e",
+    "decision": "kabul",
+    "reasoning": "Defne'nin bilgisizliği tek başına tavuk menüsünü eler;köfte ve fasulye birden çok menüde bulunur. Başta her çorba iki kez vardır. Tavuk elendikten sonra yalnız ezogelin tek adaylı kalır;Necmi'nin yeni kesin bilgisi bu çorbayı zorunlu yapar. Son menü ezogelin+kurudur. Revize ortak bilgi ve doğruluk koşulları yeterli.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Başlangıç yemek tekrar sayıları:tavuk1,köfte2,kuru fasulye3.",
+      "Tavuk elenince çorba aday sayıları:mercimek2,ezogelin1,yayla2.",
+      "Necmi'nin tekleşen gözlem sınıfı yalnız ezogelin+kuru fasulye."
+    ]
+  },
+  {
+    "id": "G6-037",
+    "sourceAuditId": "P-D5-H12",
+    "contentHash": "6dd4a2decac4fbe9bfeee137298a3a8b83dd4427145a8b388fc95dacb5619255",
+    "decision": "duzelt",
+    "reasoning": "Aynı performans kaydının çevre sesleriyle tekrar çalınması,öksürük-yanlış nota-korna dizisini sıradan biçimde açıklar ve canlı çalışma için sesin tek başına yeterli olmadığını gösterir. Ancak soru 'dışarıdan gelen aynı korna' derken gerçek güncel fiziksel kaynağı doğrulanmış olgu gibi yazılabiliyor. Kayıttaki korna o anda odadan gelirse bu katı okumayı açıklamaz. Yalnız annenin duyduğu korna sesi kastediliyorsa mekanizma geçerli;tek bir ifade bunu açıklaştırmalı.",
+    "counterexample": "Korna her akşam gerçekten dışarıdaki aynı kaynaktan canlı geliyorsa,odada oynatılan tek performans kaydı bu gerçek dış kaynak olgusunu kendiliğinden üretmez. Bu,kaydın imkânsızlığını değil bütün seslerin aynı kayıttan gelmesi iddiasının açık bir duyum/olgu ayrımı gerektirdiğini gösterir.",
+    "requiredEdit": "'Dışarıdan gelen aynı kornayı' yerine 'aynı korna sesini' yaz veya 'kaydın ilk alındığı sırada dışarıdan gelmiş olabilecek korna sesini' diye çözümde netleştir. Kayıt açıklamasını olasılık ve kanıtın yetersizliği düzeyinde tut.",
+    "confidence": "orta",
+    "tests": [
+      "Yanlış notanın tek başına alışkanlıkla tekrarlanabileceği kabul edildi;ses üçlüsünün birlikte tekrarı daha iyi kayıt ipucudur.",
+      "Soru kesin 'oğlu hiç çalmadı' demiyor;referans da bunu kanıtlamıyor,bir güvenilirlik itirazı sunuyor.",
+      "Kornanın algılanan ses mi,anlatıcı tarafından doğrulanmış güncel dış kaynak mı olduğu ayrıldı;düzeltme yalnız bu ifadeye yönelik."
+    ]
+  },
+  {
+    "id": "G6-038",
+    "sourceAuditId": "P-D6-A05",
+    "contentHash": "c8c7b23a65cd079c2dc3261d43f90d4236d68beded48cb0131c2b9242b9f4b5d",
+    "decision": "kabul",
+    "reasoning": "Kesintisiz ayak izinin camın kapladığı zeminde de bulunması,olağan doğrudan ayak izi modelinde o parçaların son konumlarının izden sonra oluştuğunu gösterir. Kuru alt iz ve temiz cam altı,ıslak boyanın cam üstünden bulaşması açıklamasını desteklemiyor. Son yerleşme zamanı,kırılma zamanı değildir;önce kırılıp daha sonra bu konuma taşınan/düşen parçalar aynı bulguyu sağlar. Atölye sahibinin sırası doğrulanmış anlatıcı olgusu değil,denetlenen iddiasıdır.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Cam aynı yerde önceden kalırsa ayak tabanı örtülen zemine doğrudan kesintisiz iz basamaz.",
+      "Önce kırılma→sonra ayak izi→sonra camın bu noktaya gelmesi karşı sırası,izlerin cam altında olmasını ve vitrinin ilk kırılmış olmasını birlikte sağlar.",
+      "Cevap fail,sigorta amacı veya kesin son kırılma olayı eklemiyor;yalnız son yerleşimi tarihlendiriyor."
+    ]
+  }
+]

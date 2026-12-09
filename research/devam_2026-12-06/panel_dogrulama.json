@@ -1,0 +1,12 @@
+{
+  "newBatch": 25,
+  "defaultBatch": "6-aralik",
+  "answersHidden": true,
+  "recommended": 6,
+  "allSeries": 137,
+  "previousPreserved": 112,
+  "mobileOverflow": false,
+  "sourceAndReviews": true,
+  "pageErrors": [],
+  "newDecisionAndNotePersistAfterReload": true
+}

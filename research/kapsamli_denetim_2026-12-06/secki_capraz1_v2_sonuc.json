@@ -1,0 +1,19 @@
+[
+  {
+    "id": "G6-037",
+    "sourceAuditId": "P-D5-H12",
+    "contentHash": "1dc072186dbe3c4e9e673d915e34f5126ce5c372baebcfdbbef3b7c14369adf9",
+    "decision": "kabul",
+    "reasoning": "Revizyonda korna yalnız duyulan ses olarak veriliyor;güncel fiziksel kaynağının gerçekten dışarıda olduğu artık anlatıcı olgusu değil. Önceden alınmış bir performans kaydı,öksürük-yanlış nota-korna dizisinin aynı yerde tekrarlanmasını olağan biçimde açıklayabilir. Cevap 'benziyor' ve 'güçlendirir' diyerek kayıt açıklamasını olasılık düzeyinde tutuyor. Son cümle de kaydın kesin varlığını veya gencin hiç çalışmadığını değil,kapı arkasındaki müziğin tek başına o anda canlı icrayı kanıtlamadığını söylüyor. Yeni başlıkla soru ve cevap uyumlu;zorunlu başka düzeltme bulunmadı.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Önceki karşımodelin kaynağı olan 'dışarıdan gelen' ifadesinin soru metninden çıkarıldığı doğrulandı.",
+      "Kayıt ilk alındığında çevreden gelen bir korna sesi de kayda girebilir;cevaptaki 'dış korna' sözü artık o anda dışarıda canlı bir kaynak bulunmasını gerektirmiyor.",
+      "Yanlış notanın canlı provada alışkanlıkla tekrarlanabileceği kabul edildi;cevap tek başına yanlış notayı kesin kayıt kanıtı yapmıyor.",
+      "Aynı kayıt,oğul o anda piyano çalmasa da duyulan diziyi üretebilir;bu nedenle gözlemin canlı icrayı kanıtlamaması sonucu geçerli.",
+      "Oğlun bazı akşamlarda gerçekten çalışması veya kayda eşlik etmesi dışlanmıyor;cevap bunların imkânsızlığını ileri sürmediğinden karşıörnek oluşturmuyor."
+    ]
+  }
+]

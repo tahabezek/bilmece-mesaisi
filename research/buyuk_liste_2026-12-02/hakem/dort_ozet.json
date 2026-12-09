@@ -1,0 +1,326 @@
+[
+ {
+  "kod": "Z001",
+  "id": "M01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Zayıf: babanın da son sürüşte sileceği (cam suyu için) açık bırakmış olabileceği; ama haftanın tek yağmuru bunu kapatıyor. | ELE: Koltuk, ayna, radyo sayılıp silecek sayılmaması ve yağmur + kontak ikilisi elemeyle sileceği gösteriyor. | BİLİNİR: Polisiye mini bulmacalarda silecek/ışık anahtarı açık kalma ipucu görülür; bu kurgu yaygın değil.",
+   "[h2 GUCLU haa8] AÇIK: Otomatik yağmur sensörlü arabada işlemez, ama on beş yıllık araba bunu büyük ölçüde kapatıyor. Babanın sileceği en son kendisinin açık bırakmadığı 'haftanın tek yağmuru' ile sağlam bağlanmış. | ELE: 'Kontağı çevirdiği an' ile 'yağmur' yan yana gelince silecek akla hızlı geliyor; ama bu adil ipucu.",
+   "[h3 GUCLU haa8] AÇIK: Yağmurda sürülen arabada kuruyan su lekeleri ve çamur sıçrağı da kalır; ama soru anı 'kontağı çevirdiği an' diye kilitlediği için rakip zayıf. Otomatik (yağmur sensörlü) silecekte işlemez; 15 yıllık araba bunu kapatıyor. | BİLİNİR: Açık kalan silecek kolu dedektif bulmacalarında görülen bir ayrıntı, ama yaygın bilinen bir bilmece değil."
+  ]
+ },
+ {
+  "kod": "Z002",
+  "id": "M03",
+  "n": 3,
+  "ilk5": 2,
+  "cozdu": 2,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 2,
+  "DUZELT": 1,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Arabayı iki sokak öteye bırakacak kadar titiz on kişinin terliği unutması hafif gerilir, ama alışkanlık olarak inandırıcı. On kişiye yetecek terlik olmayabilir; boş sepet yine de yeterli ipucu. | ELE: Kapıda ayakkabısını çıkarıp terliğine uzandı cümlesi ipucunu doğrudan gösteriyor.",
+   "[h2 GUCLU haa7] AÇIK: Arabayı iki sokak öteye bırakacak kadar titiz bir grubun terliği unutması hafif kolaylık; Türk ev alışkanlığıyla yine de inandırıcı. Ayrıca evde on kişiye yetecek terlik olması gerekir; az terlik varsa 'hepsi yoktu' yine işler. Alternatif: kendi terliği sıcak ya da yerinde değildi. | ELE: 'Terliğine uzandı' cümlesi dikkati doğrudan terliğe çekiyor.",
+   "[h3 DUZELT haa7] AÇIK: Rakip cevap güçlü: Türk evinde terlik çoğu zaman ayakkabılıktadır; Selin terliğe uzanırken dolabı açar ve on çift ayakkabıyı görür. Soru 'ayakkabıları dolaba kaldırdılar' diyerek bu rakibi kendisi besliyor. Ayrıca evde on misafir terliği bulunması az rastlanır; sepet zaten küçük. | DÜZ: Ayakkabıları ayakkabılığa değil yatak odasındaki gardıroba kaldırdıklarını yazın; dolap rakibi kapanır ve boş terlik sepeti tek iz olarak kalır."
+  ]
+ },
+ {
+  "kod": "Z003",
+  "id": "L07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa7] AÇIK: Bir hafta boyunca pastaneden kurabiye, lokum, meyve alıp tabağa koyabilir; birçok kişi böyle iade eder. Elektrikli ocak, tüp, fırın da var. 'Başka türlü olamaz' iddiası buna dayanamıyor. | ELE: Evin doğalgazı da daha açılmadı cümlesi ayrı ve sırıtan bir ipucu. | BİLİNİR: Türk komşuluk geleneği olarak herkesçe bilinir; bilmece olarak yaygın değil. | DÜZ: Leyla Hanım'ın tabağı hazır alınmış bir şeyle iade etmeyi ayıp saydığını tek cümleyle kur (ör. 'kendi elimle yapmadan olmaz' der) ki market seçeneği kapansın.",
+   "[h2 DUZELT haa6] AÇIK: Bir hafta boyunca bakkaldan lokum, çikolata, meyve koyup tabakları geri vermek hem mümkün hem yaygın; ayrıca elektrikli ocak, fırın, tüp, komşu mutfağı var. 'Pişiremiyor, o yüzden veremiyor' tek açıklama değil. | ELE: 'Evin doğalgazı da daha açılmadı' cümlesi alakasız durduğu için sırıtıyor ve cevabı neredeyse söylüyor. | BİLİNİR: Tabağın boş verilmemesi Türkiye'de herkesin bildiği âdet; bilmece kolay çözülür. | DÜZ: Doğalgaz bilgisini dolaylı ver (örneğin 'bir haftadır yemekleri karşıdaki lokantadan geliyor') ve Leyla Hanım'ın hazır şeyi ayıp saydığını bir karakter ayrıntısıyla kur; ayrıca Z007 ile aynı âdete dayandığı için ikisinden biri listeye girmeli.",
+   "[h3 DUZELT haa7] AÇIK: Tabağı doldurmak için pişirmek şart değil: pastaneden kurabiye, lokum, meyve koyup bir hafta içinde rahatça iade edilebilir; tüp, elektrikli ocak ya da fırın da var. 'Başka türlü olamaz' iddiası buradan çatlıyor. | ELE: 'Evin doğalgazı da daha açılmadı' cümlesi kopuk bir ayrıntı olarak sırıtıyor ve cevabı işaret ediyor. | BİLİNİR: Gelenek herkesçe bilinir; aynı mekanizma bu sette Z007'de de var. | DÜZ: Leyla Hanım'ın 'tabağı kendi elimden çıkmış bir şeyle doldururum, hazır şey koymak ayıp' dediğini ekleyin ki satın alınmış ikram yolu kapansın."
+  ]
+ },
+ {
+  "kod": "Z004",
+  "id": "L05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 DUZELT haa6] ELE: Apartman dairesi ile tek katlı ev karşıtlığı cevabı neredeyse söylüyor. | BİLİNİR: Apartmanda oturan çoğu Türk hidroforu bilir; bilgi sorusuna yakın. | DÜZ: Annesini aynı apartmanın giriş katına koy (giriş kat şebekeden, üst katlar hidrofordan beslenir); karşıtlık daha şaşırtıcı olur, tek katlı ipucu kalkar.",
+   "[h2 GUCLU haa7] BİLİNİR: Hidrofor Türkiye'de apartman sakinlerinin çoğunun bildiği bir şey; şehirli izleyici hızlı çözer ama cevap kesin ve tartışmasız.",
+   "[h3 AT haa5] AÇIK: Bilgi sorusu: hidroforu bilen anında söyler, bilmeyen düşünerek bulamaz. Ortada çıkarım yok, çağrışım var. | ELE: Apartman ve tek katlı ev karşıtlığı cevabı doğrudan gösteriyor. | BİLİNİR: Apartmanda oturan çoğu Türk elektrik kesintisinde suyun gittiğini yaşamıştır; gündelik bilgi."
+  ]
+ },
+ {
+  "kod": "Z005",
+  "id": "L08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 1,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa5] NASIL: Her cuma saat onda bunun olacağını bilen Nurten Hanım neden çamaşırı her hafta saat ondan önce asıp telaşla topluyor, sonra asmıyor? | AÇIK: Başka adaylar da işler: çatıdaki güvercinler, üst kattaki saksı sulama, belediye ilaçlaması, karşı binanın cephe yıkaması. Cevaptaki 'başka türlü olamaz' tutmuyor. | BİLİNİR: Apartman hayatından herkesin tanıdığı bir sahne; aha değil tanıma hissi veriyor.",
+   "[h2 DUZELT haa5] AÇIK: Cevap tek değil: haftalık belediye ilaçlaması, komşunun mangal ya da soba dumanı, haftalık çatı/cephe işi gibi başka 'her cuma yarım saat' açıklamaları da işler. Cevaptaki 'başka türlü olamaz' iddiası abartılı. Ayrıca neden komşuyla konuşmadığı sorulabilir. | BİLİNİR: Üst katın halı silkelemesi Türk apartman mizahının çok bilinen bir klişesi; sürpriz yok. | DÜZ: Cevabı tek kılacak bir ayrıntı ekle (örneğin çamaşırları yalnız üst kattaki Sevim Hanım'ın evde olduğu cumaları topladığını ve Sevim Hanım tatildeyken toplamadığını söyle) ya da haa gücü düşük olduğu için listeden çıkarmayı düşün.",
+   "[h3 AT haa4] AÇIK: Rakipler bol: o saatte gelen kayınvalide, ev sahibi ya da yönetici çamaşırı (iç çamaşırını) görmesin diye toplamak; cuma sabahı bina dış cephe ya da cam temizliği; üst katta çiçek sulama. Cevap tek bir şeye kilitlenmiyor, 'haa' yerine 'olabilir' dedirtiyor."
+  ]
+ },
+ {
+  "kod": "Z006",
+  "id": "L03",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.3,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Hasan şehirden taksi ya da otostopla gelip minibüsle dönebilir; ama bilmece çerçevesinde kabul edilebilir. | BİLİNİR: Otobüs/feribot sefer saatine dayalı mantık bulmacalarının türü; bu Türk köyü kurgusu özgün duruyor.",
+   "[h2 GUCLU haa7] AÇIK: Hasan şehirden taksi kiralayabilir ya da otostop çekebilir; 'tek ulaşım yolu minibüs' açıkça söylenirse bu kapanır. | BİLİNİR: Tek araçlı feribot ya da otobüs bulmacalarının bilinen kalıbı; ama Türkçe köy minibüsü kılığı doğal.",
+   "[h3 GUCLU haa7] AÇIK: Şehirden köye taksi ya da otostop da var; 'ne kadar acelesi olsa da' bunu tam kapatmıyor, ama bilmecenin dünyasında kabul edilebilir. | BİLİNİR: Benzer zaman çizelgesi bulmacaları var, ama bu biçimiyle yaygın değil."
+  ]
+ },
+ {
+  "kod": "Z007",
+  "id": "M02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa5] NASIL: Alt kata giden çocuk beş dakikada bir tabak sarmayı kime yedirdi; merdivende arkadaşları mı bekliyordu, tabak nasıl izsiz temizlendi? | AÇIK: Komşuların bir kısmı çocuk kapıda beklerken sarmayı kendi kabına boşaltıp tabağı hemen (içine şeker/çikolata koyarak ya da boş) geri verir; boş ve hızlı dönüş kesin kanıt değil. | ELE: Annem bir an Ufuk'un elindeki şeye baktı cümlesi tabağı işaret ediyor. | BİLİNİR: Z003 ile aynı gelenek (boş tabak geri verilmez); aynı listede ikisi tekrar olur, Z003 daha temiz.",
+   "[h2 GUCLU haa7] AÇIK: Bazı komşular sarmayı kendi kabına alıp tabağı hemen 'sonra doldururum' demeden de iade edebilir; ama 'tabak boş gitmez' âdeti Türk izleyicide çok güçlü olduğu için itiraz zayıf. Ufuk'un yalan söylerken tabağı neden geri getirdiği (bırakabilirdi) çocuk dalgınlığıyla açıklanır. | ELE: 'Ufuk'un elindeki şeye baktı' tabağı işaret ediyor; adil. | BİLİNİR: Z003 ile aynı âdete dayanıyor; iki bilmece aynı listede tekrar olur.",
+   "[h3 DUZELT haa6] AÇIK: Pek çok komşu sarmayı kendi kabına boşaltıp tabağı hemen, yıkanmış olarak geri verir ve karşılığını sonra götürür; gelenek kesin değil. Mekanizma Z003 ile aynı; ikisi aynı listede tekrar eder. | ELE: 'Annem bir an Ufuk'un elindeki şeye baktı' tabağı doğrudan işaret ediyor. | BİLİNİR: Tabak boş verilmez geleneği; bu sette Z003 ile aynı çekirdek. | DÜZ: Tabak yağlı ve sarma kırıntılı, yıkanmamış dönsün: otuz yıllık komşu tabağı geri verse bile kirli vermez; kanıt geleneğe değil kesin bir görgü kuralına dayansın ve Z003'ten ayrışsın."
+  ]
+ },
+ {
+  "kod": "Z008",
+  "id": "M04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] AÇIK: Evde pasta yapan bazı kişiler de karton pasta altlığı kullanır; Türkiye'de nadir. | ELE: Yazı, plaket, kutu tek tek elenince geriye pastanın altı kalıyor; ama ilk dilim kesilirken anı iyi gizliyor.",
+   "[h2 GUCLU haa8] AÇIK: Pastane altlıkları çoğunlukla pastadan bir parmak geniş olur, kesmeden önce kenardan görünürdü; altlığın pastayla tam aynı çapta olduğu kabul edilmeli. Evde pasta yapan bazı kişiler de karton altlık kullanır, ama nadirdir. | ELE: 'İlk dilimi kesip tabağa alırken durdu' anı altı işaret ediyor; adil.",
+   "[h3 GUCLU haa8] AÇIK: Cam tabakta altlık yandan ya da alttan baştan görünürdü; Nermin Hanım'ın ancak dilim keserken fark etmesi biraz geç. Rakip: kenardaki asetat şerit ya da makine düzgünlüğünde katlar. | ELE: 'Kendi cam tabağındaydı' ve 'dilimi kesip tabağa alırken' dikkati doğrudan tabanına çekiyor."
+  ]
+ },
+ {
+  "kod": "Z009",
+  "id": "L02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 5.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 0,
+  "AT": 2,
+  "notlar": [
+   "[h1 AT haa5] ELE: Kimse sınıf atlamadı, kimse sınıfta kalmadı cümlesi elemeyle tek seçeneği bırakıyor. | BİLİNİR: Birleştirilmiş sınıf Türkiye'de çok bilinen bir uygulama; yetişkinlerin çoğu anında bulur.",
+   "[h2 GUCLU haa7] BİLİNİR: Birleştirilmiş sınıf Türkiye'de köy okullarından herkesin bildiği uygulama; köyde okumuş izleyici anında çözer, şehirli izleyicide iyi bir 'haa' verir.",
+   "[h3 AT haa5] AÇIK: Bilgi sorusu: Türkiye'de birleştirilmiş sınıfı bilen anında söyler; bilmeceden çok genel kültür. | BİLİNİR: Birleştirilmiş sınıf Türkiye'de çok bilinen bir uygulama; bu tür 'aynı sınıfta iki kardeş' soruları dolaşımda."
+  ]
+ },
+ {
+  "kod": "Z010",
+  "id": "L01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: Yazın güneş daha uzun, daha güçlü cümlesi mevsimsel açıya yöneltiyor. | BİLİNİR: Pasif güneş mimarisi bilgisi olarak bilinir; bilmece olarak yaygın değil.",
+   "[h2 GUCLU haa7] ELE: 'Yazın güneş daha uzun, daha güçlü' karşıtlığı açıya yönlendiriyor; kabul edilebilir. | BİLİNİR: Güney cepheli pencerede kış-yaz güneş açısı pasif güneş tasarımında bilinen fizik; bilmece olarak yaygın değil.",
+   "[h3 GUCLU haa7] AÇIK: Yazın öğleden sonra güneş batıdan da girer; pencerenin yalnız güneye bakması bunu kapatıyor. Fizik doğru, ama çözüm biraz okul bilgisine dayanıyor. | ELE: 'Ağaç, tente ya da perde yok' elemesi cevabı açı farkına daraltıyor. | BİLİNİR: Pasif güneş mimarisi; mekanizma bilinir, bilmece olarak yaygın değil."
+  ]
+ },
+ {
+  "kod": "Z011",
+  "id": "N01",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 1,
+  "haa": 6.7,
+  "zorlama": 1,
+  "nasil": 1,
+  "GUCLU": 0,
+  "DUZELT": 3,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] NASIL: Çömelmiş bir çocuğun nefes buharı birkaç santimde dağılırken duvarın üstünden, kapalı gri gökyüzüne karşı nasıl görünür bir bulut olarak yükseldi? | AÇIK: Soru betonun kuru olduğunu söylemiyor; cevap 'ayak izi yok (kuru)' diyor, oysa Kasım sabahı çiyli betondaki ayak izi aynı derecede işler. Cevaptaki 'termometre sıfırın altında' soruda yok; Kasımın ilk sabahı Türkiye'nin çoğunda donmaz. Necmi ağzını kapatıp burnundan yavaş soluyabilir. | ELE: Kasımın ilk sabahı ve yaz boyu hep kaybetti karşıtlığı soğuğa işaret ediyor. | DÜZ: Soruya 'avlu kupkuru, ayaz bir sabah, duvar Necmi'nin boyunu az geçiyor' bilgisini ekle; ayak izi seçeneği kapanır, buharın görünmesi inandırıcı olur.",
+   "[h2 DUZELT haa7] AÇIK: Cevap 'termometre sıfırın altında' ve 'beton kuru' diyor, ama soruda ikisi de yok. Kasımın ilk sabahı Türkiye'nin çoğu yerinde 5-12 derece; nefes genelde 7 derecenin altında ve neme bağlı görünür. Kasım sabahı kapalı havada beton çiğli ya da ıslak olabilir, ayak izi alternatifi açık kalıyor. Çömelmiş bir çocuğun nefesinin duvarın üstüne kadar görünür kalması da duvar yüksekliğine bağlı. | ELE: 'Kasımın ilk sabahı' ile 'yaz boyu hep kaybetti' karşıtlığı soğuğu hemen düşündürüyor. | BİLİNİR: Soğukta nefesten yer belli etme film ve çizgi filmlerde bilinen bir an. | DÜZ: Soğuğu ve kuruluğu soruya taşı: 'kasımın ilk ayazlı sabahı, avludaki su kovası buz tutmuş, beton kupkuru' de ve duvarın alçak (bel hizası) olduğunu belirt.",
+   "[h3 DUZELT haa7] AÇIK: Cevap 'termometre sıfırın altında' diyor; sıfırın altındaki bir kasım sabahı betonda kırağı tutar ve ayak izi rakip cevap olur. Cevabın 'beton kuru' elemesi soruda yazmıyor. Kapalı, gri gökte çömelmiş bir çocuğun nefes buharı duvar üstünden seçilecek kadar belirgin olmayabilir. | ELE: 'Kasımın ilk sabahı' ve 'yaz boyu kaybetti' soğuğu işaret ediyor; bu adil ipucu. | DÜZ: Soruya 'avlu kupkuru, toprak yok, kırağı tutmamış' ekleyin ve Necmi'nin koşarak saklandığını yazın; ayak izi rakibi kapanır, nefesin yoğunluğu da gerekçelenir."
+  ]
+ },
+ {
+  "kod": "Z012",
+  "id": "N02",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 8,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa8] BİLİNİR: Tarihî yarık çetele (İngiliz hazine çetelesi, Anadolu çetelesi) olarak bilinir; bilmece olarak çoğu kişi tanımaz.",
+   "[h2 GUCLU haa8] ELE: 'Bir değnek, bir çakı' ve 'ikisi ayrı ayrı çentik tutsa' çeteleyi hemen akla getiriyor; ama asıl buluş olan yarma kısmı yine düşünmeyi gerektiriyor. | BİLİNİR: Bölünmüş çetele tarihî bir yöntem (Ortaçağ İngiltere'sindeki tally stick; Anadolu'da fırın ve bakkal çetelesi). Bilenler hemen tanır, bilmeyenler için güçlü bir 'haa'.",
+   "[h3 GUCLU haa8] AÇIK: Yarısını 'kaybettim' diyen taraf sistemi bozar; ama ikisi de kavgadan bıkmış ve bilmece bunu kapsamıyor. Küçük açık. | ELE: 'Bir değnek, bir çakı' tek değnek vurgusuyla yarmayı çağrıştırıyor; adil ipucu. | BİLİNİR: Orta Çağ İngiliz bölünmüş tally stick'i ve çetele geleneği; tarih meraklıları tanır, genel izleyici tanımaz."
+  ]
+ },
+ {
+  "kod": "Z013",
+  "id": "M08",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Naylon telli klasik gitarda nasır daha hafif olur, ama altı ay her gün bir saatte yine sertleşir. | ELE: Elini avucuna alıp sevdi cümlesi cevabı neredeyse işaret ediyor. | BİLİNİR: Gitarcı nasırı yaygın bilgi.",
+   "[h2 GUCLU haa8] AÇIK: Naylon telli klasik gitarda nasır daha hafif oluşur ama altı ay her gün bir saat sonra yine belirgin sertlik olur. Ders öğretmeni ilerleme olmadığını fark ederdi; Nehir'in derslere de gitmediği ima edilebilir. Bir videodan gelen ses 'acemi' değil öğretmen sesi gibi olabilir; cevaptaki 'başlangıç dersi videosu' bunu kısmen kapatıyor. | ELE: 'Elini avucuna alıp sevdi' doğrudan parmakları işaret ediyor; adil ve zarif. | BİLİNİR: Gitarcı nasırı gitar çalanların bildiği bir gerçek; bu bilmece kurgusu tanıdık değil.",
+   "[h3 GUCLU haa8] AÇIK: Ders parası da veriliyor; hocanın derste fark etmemesi ya da Nehir'in dersleri de ektiği sorusu küçük bir boşluk. | ELE: 'Elini avucuna alıp sevdi' cevabı doğrudan ele gösteriyor. | BİLİNİR: Gitarcı nasırı dedektif hikâyelerinde görülen bir ipucu."
+  ]
+ },
+ {
+  "kod": "Z014",
+  "id": "M07",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 4.7,
+  "zorlama": 3,
+  "nasil": 3,
+  "GUCLU": 0,
+  "DUZELT": 0,
+  "AT": 3,
+  "notlar": [
+   "[h1 AT haa4] NASIL: Burak üç aydır rol yapıyorsa kart neden önceki iki ay da boş kalmadı; bu ay ilk kez mi çıkarıldı? | AÇIK: Kartın dolmaması işten çıkarılmanın kanıtı değil: şirket yemek kartı yardımını kesmiş, kart firmasını değiştirmiş ya da yükleme gecikmiş olabilir. Ortak hesapta gönderenin adı (şirket yerine Burak) çok daha güçlü ve doğal ipucu olurdu. | ELE: Soru cevabı kendisi söylüyor: 'işten çıkarıldığını nereden anladı'; geriye yalnız karttan çıkarım kalıyor. | BİLİNİR: Takım elbiseyle işe gidiyormuş gibi yapan işsiz baba film/dizi klişesi (Tokyo Sonata, The Full Monty).",
+   "[h2 AT haa5] NASIL: Burak'ın ortak hesaba kendi gönderdiği havalede gönderen adı şirket değil Burak görünür; dokuz yıldır o hesabı izleyen Gül bunu nasıl fark etmedi? Ayrıca 'üç aydır' takım elbiseyle çıkıyorsa kart iki ay önce de dolmamalıydı. | AÇIK: Yemek kartının dolmaması işten çıkarılmayı kanıtlamaz: şirket kart sağlayıcısını değiştirmiş, yükleme günü kaymış, muhasebe gecikmiş olabilir. Gül de kartın dolmadığını ayın birinde uygulamadan ya da SMS'ten görürdü, beşini beklemezdi. | ELE: Sorunun kendisi 'işten çıkarıldığını' söylüyor; 'kart dokuz yıldır maaşla aynı gün dolar' cümlesi mekanizmayı açıkça kuruyor. | BİLİNİR: İşten çıkarılıp her sabah evden çıkan adam film ve dizilerde (The Full Monty, Tokyo Sonata) bilinen motif.",
+   "[h3 AT haa5] NASIL: Burak parayı kendi hesabından yatırıyorsa ortak hesabın dökümünde gönderen şirket değil Burak olarak görünmez mi; Gül bunu dokuz yıl sonra ilk kez nasıl fark etmedi? | AÇIK: Kartın dolmaması için daha sıradan nedenler var: şirket kart firmasını değiştirdi, yükleme gecikti, kart yenilendi, yemek kartı mevzuatı değişti. 'İşten çıkarıldı' sıçrama. Ayrıca 'üç aydır' takım elbise ayrıntısı üç ay önce çıkarıldığını ima ediyor; öyleyse kart iki ay önce dolmamalıydı. | ELE: Soru cevabı başlıkta veriyor: 'işten çıkarıldığını nereden anladı'. | BİLİNİR: İşten atılıp her sabah evden çıkan adam klişesi (film ve dizilerde yaygın)."
+  ]
+ },
+ {
+  "kod": "Z015",
+  "id": "L04",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] ELE: Başka mevsimde hiç gidemedi cümlesi mevsime yöneltiyor. | BİLİNİR: Halıyı yazın kaldırma Türk ev geleneği; bilmece olarak yaygın değil.",
+   "[h2 GUCLU haa8] AÇIK: On beş yaz boyunca rulo yapılmış halıyı ya da halı yıkatmayı hiç görmemiş, hiç duymamış olması biraz zorlanıyor, ama mümkün. | ELE: 'Her yaz' ve 'başka mevsimde hiç' vurgusu mevsime yönlendiriyor; adil. | BİLİNİR: Yazın halı kaldırma Türk evlerinde çok bilinen âdet; bu yüzden çözüm tanıdık ama kurgu taze.",
+   "[h3 GUCLU haa8] ELE: 'Başka mevsimde hiç gidemedi' mevsimi açıkça işaret ediyor; adil ipucu ama hızlı çözdürür. | BİLİNİR: Türk evinde halıların yazın kaldırılması bilinen gelenek; bilmece olarak yaygın değil."
+  ]
+ },
+ {
+  "kod": "Z016",
+  "id": "M05",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 7.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 3,
+  "DUZELT": 0,
+  "AT": 0,
+  "notlar": [
+   "[h1 GUCLU haa7] AÇIK: Bazı televizyonlar açılışta hep yayın kaynağına döner (ayara bağlı); HDMI-CEC konsol kapanınca kaynağı geri çevirebilir. Çoğu evde yine de son kaynak hatırlanır. | ELE: Konsol, kol, kumanda tek tek elenip geriye televizyonu açmak kalıyor. | BİLİNİR: Z001 ile aynı kalıp (cihaz son durumunu hatırlıyor, kapatmayı unutan yakalanıyor); listede ikisi arka arkaya gelmemeli.",
+   "[h2 GUCLU haa8] AÇIK: Bazı akıllı televizyonlar açılışta her zaman ana ekranla ya da yayınla açılır (Sony'de Google hesabıyla varsayılan ana ekran; bazı Samsung modelleri yayına döner). Çoğu televizyonda son kaynak hatırlandığı için genel olarak tutar. | ELE: 'Konsol soğuktu' klasik 'televizyon sıcak' kontrolünü bilerek kapatıyor; iyi bir yanıltma. | BİLİNİR: Klasik 'televizyonun arkası sıcaktı' ebeveyn hilesinin modern çevirisi; mekanizma yeni.",
+   "[h3 GUCLU haa8] AÇIK: Bazı televizyonlar HDMI-CEC ile konsol kapanınca yayına ya da ana ekrana döner, bazıları her açılışta ana menüyle başlar; teknik olarak her evde tutmaz ama çoğu evde tutar."
+  ]
+ },
+ {
+  "kod": "Z017",
+  "id": "L06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 1,
+  "AT": 1,
+  "notlar": [
+   "[h1 AT haa5] ELE: İki binanın arasında küçük bir bahçe var cümlesi sona eklenmiş ve cevabı veriyor; tente/perde elemesiyle geriye yalnız ağaç kalıyor. | BİLİNİR: Mevsimsel yaprak bilmecesi çok kolay ve tanıdık; Z010 ve Z015 ile aynı mevsim kalıbı.",
+   "[h2 DUZELT haa6] AÇIK: Kışın çıplak dallar arasından el sallamak mümkün, tutar. Ağacın kaçıncı kata kadar uzandığı belirsiz; yüksek katta işlemez. | ELE: 'İki binanın arasında küçük bir bahçe var' son cümle olarak tek başına cevabı veriyor. | BİLİNİR: Yaz-kış yaprak örtüsü çok bilinen bir gözlem; bilmece kolay. | DÜZ: Bahçe cümlesini çıkar ve yerine dolaylı bir iz koy (örneğin 'ikisi de kasımda balkon süpürmekten şikâyet eder'), katı da açıkça ikinci kat yap.",
+   "[h3 GUCLU haa7] AÇIK: Küçük bahçede iki binanın aynı katına kadar boy atmış koca ağaç biraz zorluyor, ama alt katlarda doğal. | ELE: 'Tente, perde yok' ve 'iki binanın arasında küçük bir bahçe var' cümleleri cevabı tek seçeneğe indiriyor. | BİLİNİR: Mevsimle açılıp kapanan manzara bilinen bir mekanizma; bu sette Z010 ve Z015 ile aynı mevsim kalıbı."
+  ]
+ },
+ {
+  "kod": "Z018",
+  "id": "M06",
+  "n": 3,
+  "ilk5": 3,
+  "cozdu": 3,
+  "haa": 6.7,
+  "zorlama": 0,
+  "nasil": 0,
+  "GUCLU": 1,
+  "DUZELT": 2,
+  "AT": 0,
+  "notlar": [
+   "[h1 DUZELT haa6] AÇIK: Sıcak su yalnızca yakın zamanda sıcak su kullanıldığını kanıtlar, Emir'in geç geldiğini değil: Emir 23.30'da gelip sabah beşte kalkıp yüzünü yıkamış, tuvalete gidip elini sıcak suyla yıkamış olabilir. Termosifon/depolu ısıtıcılı evde ipucu hiç işlemez. | ELE: Su daha ilk saniyede sıcak aktı cümlesi cevabın kendisi. | DÜZ: Emir kahvaltıda 'Duştan sonra sabaha kadar hiç kalkmadım' desin ki sabah erken el-yüz yıkama seçeneği kapansın ve sıcak su doğrudan yalanı çürütsün.",
+   "[h2 GUCLU haa7] AÇIK: Emir altıdan hemen önce duş aldıysa banyoda buhar, ıslak havlu ve ıslak zemin daha göze batan kanıt olurdu; annesinin uyanmadan duş sesini duymaması da gerekiyor. Kanıt sağlam ama daha bariz kanıtların görmezden gelinmesi hafif kolaylık.",
+   "[h3 DUZELT haa7] AÇIK: Kanıt geç duşu gösterir, geç gelişi değil: Emir on bir buçukta gelip yatmış, sabah beş buçukta kalkıp duş almış olabilir. Annenin 'sabaha karşı geldin' hükmü sıçrama. Ayrıca soruda kombi geçmiyor; banyoda termosifon ya da şofben varsa mekanizma değişir. | DÜZ: Soruya 'evde kombi var' bilgisini ekleyin ve annenin hükmünü 'Duşu gece değil, sabaha karşı aldın; yani o saatte geldin' diye, Emir'in 'yatınca sabaha kadar uyudum' demesine bağlayın."
+  ]
+ }
+]

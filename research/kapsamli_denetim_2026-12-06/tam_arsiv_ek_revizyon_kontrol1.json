@@ -1,0 +1,66 @@
+[
+  {
+    "id": "D5-S19",
+    "sourceAuditId": "P-D5-S19",
+    "contentHash": "9dc6bac719ea98a941d303646c4067e91ebafd408b1bde7b878c3586f2467423",
+    "decision": "kabul",
+    "reasoning": "Eski olan katalog olarak belirtiliyor;fotoğrafların fiziksel yaşı ve kökeni artık anlatıcıca garanti edilmiyor. Kataloğa daha sonra yanıltıcı görsel/belge yerleştirme,hem gerçek eski arşivi hem alıcıların görünürde bağımsız kontrolünü koruyan olağan mekanizma. Cevap olasılık dilinde ve kesin fail ispatı iddia etmiyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Önceki eski-fotoğraf yaşı karşımodelinin dayandığı ifade kaldırılmış.",
+      "Eski bir cilt/katalog sonradan eklenen veya değiştirilen görsel barındırabilir;dokunulmaz/arşiv bütünlüğü koşulu yok.",
+      "Bağış ve katalogla çalışma ilgisi,sahte köken oluşturma açıklamasına birlikte yöneltiyor;özel kişisel geçmiş eklenmiyor."
+    ]
+  },
+  {
+    "id": "D4-05",
+    "sourceAuditId": "P-D4-05",
+    "contentHash": "c29f6d12d914e257ebadf9e4446a7c5ea5b06798b5f0d5179a6944ecb37d4a96",
+    "decision": "kabul",
+    "reasoning": "Sırayla verilen doğru bilmiyorum cevaplarının herkesçe duyulduğu artık açık. Arkadaki iki kırmızı görmediğini ortak bilgi yapar. Ortadaki önünde kırmızı görse kendi mavisini bilirdi;ikinci bilgisizlik öndekini maviye zorlar. Önceki özel-bilgi/duyuru boşluğu giderilmiş ve cevap bu yeni açık modelle çalışıyor.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Envanter3 mavi/2 kırmızı ve görme yönleri korunmuş.",
+      "Birinci kamuya açık cevap:ön+orta ikisi kırmızı olamaz.",
+      "İkinci kamuya açık cevap:ön kırmızı olamaz;dolayısıyla ön mavi.",
+      "Önceki karşımodel ön kırmızı/orta mavi,ortadakinin artık ilk cevabı duyması nedeniyle ikinci bilmiyorum şartını sağlayamaz."
+    ]
+  },
+  {
+    "id": "D5-S13",
+    "sourceAuditId": "P-D5-S13",
+    "contentHash": "4ff4c676c2085917ebcd43742f1d19a1cc2a9dc5b38426ac6e9e82ae7a59b47e",
+    "decision": "kabul",
+    "reasoning": "Tek yiyici ve birlikte yiyememe kuralı açıkça eklenmiş;her tüketim hemen bir sonraki daha küçük aslan-koyun durumuna geçiyor. Bir aslan güvenle yer;iki yemekten kaçınır;üçte yiyen güvenli;dörtte ilk yiyen üç kalan yüzünden güvensizdir. Hayatta kalma önceliğiyle dörtte kimse başlamaz. Önceki eşzamanlı ortak yeme okuması artık açıkça yasak.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Koyunu yeme sonrası aslan sayısı1 azalır,tek koyun rolü tüketen aslana geçer.",
+      "1/2/3/4 aslan alt problemleri ve güvenli/güvensiz dönüşümü yeniden izlendi.",
+      "Birlikte dört yiyici karşımodeli yeni soruda izinli değil.",
+      "Açlıktan ölüm süresi,başka yiyecek veya başka hayvan gibi kapalı model dışı unsur gerekmedi."
+    ]
+  },
+  {
+    "id": "C37",
+    "sourceAuditId": "P-C37",
+    "contentHash": "133c819366858ce57497775320d458c3c8653ac3e74ddfd027efb4beab5714d1",
+    "decision": "kabul",
+    "reasoning": "Yeni soru tek zorunlu geçmişi bulmayı değil,farkı açıklayan bir olasılık istiyor. Sağdan sola ve soldan sağa yazma,aynı kalem tutuşunda sol elin yeni ıslak izlere göre konumunu değiştirebilir;bu yüzden eşit mürekkep kuruma hızı ve aynı tutuş koşulları bozulmadan verilen fark mümkündür. Eski Türkçe yazı artık kesin ülke/ders kimliği çıkarımı değil,döneme uygun bir örnek olarak sunuluyor. 'Kaçınabilir/getirebilir' dili de bütün solaklarda zorunlu hiç bulaşmama genellemesini kaldırmış. Önceki iki açıklık sorunu giderilmiş;somut yeni bir yetersizlik bulunmadı.",
+    "counterexample": "",
+    "requiredEdit": "",
+    "confidence": "yuksek",
+    "tests": [
+      "Sorudaki kesin tarihsel kimliği bilme talebi,'nasıl bir açıklaması olabilir' kapsamına çekilmiş.",
+      "Aynı tutuş+aynı kuruma hızı korunurken yazı yönünün elin boş alan/yeni mürekkep üzerindeki yolunu değiştirebildiği kontrol edildi.",
+      "Eski Türkçe örneğinin Türkiye'de1928 öncesi kullanımı önceki TBMM1353 kaynak denetimiyle uyumlu;karakterin mutlaka o eğitimi aldığı ileri sürülmüyor.",
+      "Bazı solakların iki yönde de bulaştırmadan yazabilmesi veya başka tutuşların farklı sonuç vermesi,bu metindeki olası mekanizmayı çürütmez;evrensel kural istenmiyor.",
+      "Yeni ülke,özel öğretmen,gizli hastalık veya farklı mürekkep niteliği soru koşulu olarak eklenmemiş."
+    ]
+  }
+]

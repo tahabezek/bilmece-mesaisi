@@ -1,0 +1,141 @@
+{
+  "id": "P-D5-S15",
+  "questionHash": "6f963a106fa489e30b09327087c12ac900a2bba4f40f45d4dfaf59393e46def6",
+  "reviewer": "Grup3 bağımsız S15 kontrolcüsü",
+  "decision": "kabul",
+  "counterexample": null,
+  "scope": "Yalnız grup1 ilk çözümündeki4çiftli alternatif protokol; referansın uzun tablo protokolü okunmadı ve bu incelemeye dahil edilmedi.",
+  "inputsReviewed": [
+    "grup1_ilk_cozum.json/P-D5-S15",
+    "grup1_sorular.json/P-D5-S15",
+    "s15_dogrula.mjs",
+    "S15_alternatif_dogrulama.json"
+  ],
+  "assumptions": [
+    "Gerçek suçlu iki özel ikilinin de içindedir.",
+    "Dinleyicinin özel listeler veya kanıtlar hakkında ek bilgisi yoktur.",
+    "İlk bölme kendi liste çiftini içeren15uygun bölme arasından, sahte ikili4uygun seçim arasından, son sahte blok2seçenek arasından rastgele seçilir; her uygun seçimin pozitif olasılığı vardır.",
+    "Gerçek/sahte ikililer ve son iki blok sırasız açıklanır; hangi rolün önce üretildiği, rastgelelik sonuçları ve gizli sıralama bilgileri açıklanmaz.",
+    "Yöntem, dallanma ve bütün açık mesajlar dinleyiciye açıktır."
+  ],
+  "proof": {
+    "partitionChoice": "Açıklanan herhangi bir4çiftli bölme,4bloktan her birinin ilk komiserin özel listesi olduğu senaryoyla uyumludur. Kendi çiftini içeren15bölmeden rastgele seçim, diğer3bloğu olasılık dışı yapmaz. Suçlunun8kimliği de ilk mesajla mümkündür.",
+    "differentBranch": "İkinci özel ikili2ayrı bloğa dokunur; gerçek suçlu ortak olduğundan bu bloklardan biri ilk özel listedir. Sahte ikili kullanılmayan diğer2bloktan birer kişi içerir. Böylece2açıklanan ikili4bloğun her birine tek kişiyle dokunur.",
+    "firstOfficerKnowledge": "İlk komiserin kendi bloğuna dokunan tek açıklanmış ikili gerçektir; o bloktaki tek elemanı ortak suçludur.",
+    "secondOfficerKnowledge": "Son mesaj ilk özel bloğu ve sahte ikilinin dokunduğu2bloktan birini içerir. İkinci komiserin gerçek ikilisi son2bloktan yalnız birine dokunur. Bu ilk listedir; içindeki gerçek ikili elemanı suçludur.",
+    "listenerAlternative": "Aynı tam konuşmada gerçek/sahte ikililerin rolleri değiştirilebilir. İlk özel liste de son mesajdaki diğer blok yapılır. Bu blok ilk senaryonun sahte ikilisinden1kişi içerir ve yeni suçlu odur; ilk suçludan farklıdır. Diğer son blok, yeni sahte ikilinin dokunduğu bloklardan biridir. Bütün seçimler yeni özel listeyle de izinlidir; ortak açık kurala rağmen karşısenaryo elenmez.",
+    "sameBranch": "İkinci ikili tek bir açıklanmış bloğa düşerse ve gerçek suçlu ortaksa, ilk özel liste o blok olmak zorundadır; iki liste aynıdır. İkinci komiser yalnız aynı-liste dalını açıklar, blok kimliğini söylemez. Her komiser ortak2adayını bilip tek kişi seçemediğini fark eder. Dinleyici açısından4blok×2suçlu=8kimlik mümkündür."
+  },
+  "independentEnumeration": {
+    "implementation": "Python; özgünJavaScript betik çalıştırılmadan, önce bütün(Aözelikili,Bözelikili,suçlu)dünyaları oluşturulup bütün izinli rastgele seçimler genişletildi. Bilgi, aynı tam konuşma+kişinin kendi özel listesi anahtarları altında olası suçlu kümeleri toplanarak sınandı.",
+    "initialPartitions": 105,
+    "privateWorlds": 392,
+    "differentListWorlds": 336,
+    "sameListWorlds": 56,
+    "differentListExecutions": 40320,
+    "differentListTranscripts": 20160,
+    "executionsPerDifferentWorld": 120,
+    "sameListExecutions": 840,
+    "sameListTranscripts": 105,
+    "executionsPerSameWorld": 15,
+    "listenerCandidatesAfterFirstAnnouncement": 8,
+    "listenerCandidatesAfterSecondAnnouncementDifferentBranch": 4,
+    "listenerCandidatesAfterFullDifferentTranscript": 2,
+    "listenerCandidatesAfterSameBranchTranscript": 8,
+    "firstOfficerPrivateInformationClasses": 40320,
+    "secondOfficerPrivateInformationClasses": 40320,
+    "officerCandidateCountsDifferentBranch": {
+      "first": [
+        1
+      ],
+      "second": [
+        1
+      ]
+    },
+    "uncoveredPrivateWorlds": 0,
+    "officerKnowledgeFailures": 0,
+    "listenerUniqueCulpritFailures": 0
+  },
+  "originalVerifierAssessment": {
+    "correctWithinEnumeratedBranch": true,
+    "differentBranchCountsReproduced": true,
+    "limitations": [
+      "Aynı-listeler dalını mevcut betik sayısal olarak taramıyor; yalnız metinle açıklıyor. Bu bağımsız kontrolde56özel dünya,840yürütme ve105aynı-dal konuşması ayrıca tarandı.",
+      "Mevcut betik komiser bilgisini yerel inşa üzerinden kontrol ediyor. Bu bağımsız kontrolde bütün uyumlu dünyalar üzerinden epistemik bilgi sınıfları kuruldu.",
+      "Betik seçimlerin gerçekten rastgele/sırasız uygulanmasını fiziksel olarak garanti etmez; bunlar açık protokol uygulama koşullarıdır."
+    ]
+  },
+  "example": {
+    "publicTranscript": {
+      "partition": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "branch": "different",
+      "secondAnnouncement": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "thirdAnnouncement": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "compatiblePrivateWorlds": [
+      {
+        "firstList": [
+          1,
+          2
+        ],
+        "secondList": [
+          1,
+          3
+        ],
+        "culprit": 1
+      },
+      {
+        "firstList": [
+          5,
+          6
+        ],
+        "secondList": [
+          5,
+          7
+        ],
+        "culprit": 5
+      }
+    ]
+  },
+  "limitations": [
+    "Yalnız en az2suçlu adayı kalması kanıtlandı; keyfi öncül dağılımlar altında eşit posterior olasılık veya kusursuz bilgi kuramsal gizlilik iddiası yok.",
+    "Deterministik gizli seçim kuralı, etiketli sıra, ses tonu veya zamanlama gibi ek yan kanallar modele dahil değil; açık kural ve uygun seçeneklerden rastgele seçim talimatıyla uyumlu uygulama gerekir.",
+    "İnsan zorluk/süre testi veya özgünlük iddiası değildir."
+  ],
+  "outputFile": "research/kapsamli_denetim_2026-12-06/S15_bagimsiz_kontrol.json"
+}

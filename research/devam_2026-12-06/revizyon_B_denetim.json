@@ -1,0 +1,60 @@
+[
+  {
+    "id": "D01",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "summary": "Ana soru ve cevap önceki iki anlam pürüzünü gidermiş. Eğilmiş namlu çıkarılmış; cevap, keşfi baştan yaptırdığı iddiası yerine mevcut doğru keşfi kullanabileceğini söylüyor. Benzer görüntü ve aynı mevzi ayrımı uygun. Gizli sevkiyat gerçek toplara yönelten belirgin ipucu olarak kalıyor; 3/5 geliştirme grubunda tutulması yerinde.",
+    "objections": [
+      "Mekanizma alanında hâlâ 'Rakibe önce doğru teşhis yaptırıp' yazıyor. Bu, revize edilmiş sorunun açık bıraktığı önceden tasarlama niyetini metadata içinde geri getiriyor; ana çözüm bu iddiaya ihtiyaç duymuyor.",
+      "alternativeAnswers içindeki 'sonradan gelen birlikler' güncel soruda yok; artık yalnız gizli sevkiyat var. Alternatifleri tartışırken sonradan gelen birlikleri verilmiş bilgi saymamak gerekir.",
+      "Cevaptaki 'onarmamak ... kuşku duymamasını sağlar' ifadesi yerel olarak kesin. Sonraki açıklama garanti olmadığını belirttiğinden temel mantık bozulmuyor; 'kuşku duymamasına yardımcı olabilir' daha uyumlu olur.",
+      "Gizli sevkiyatın içeriğini düşünmek çok zor değil. Kaynaklı mekanizma ile iyi anlatım ayrımı dürüst; revizyonu sırf temizlendiği için en iyi/çok zor grubuna yükseltmek gerekmez."
+    ],
+    "proposedFix": "Yalnız yardımcı alanlarda küçük uyum düzeltmesi yeterli: mechanism='Rakibin doğru teşhisini, nesneyi sonradan değiştirerek yanlış güncel kararın dayanağına dönüştürmek.' Alternatif notunda 'sonradan gelen birlikler' yerine 'gece yapılan sevkiyat' kullanın; cevaptaki 'sağlar'ı 'yardımcı olabilir' yapın. Ana soruyu ayrıca zorlaştırmak için gerekli sevkiyat koşulunu çıkarmayın.",
+    "score": 3,
+    "duplicateNote": "H03'teki alıcı süzme mekanizması tekrarı yok. B07 ve H14'le doğru eski bilginin zaman içinde yetersizleşmesi ailesi ortak; burada somut hamle rakibin tanıdığı maketleri aynı mevzide gerçek silahlarla değiştirmek. Önceki bağımsız denetimin tekrar ayrımı değişmedi.",
+    "needsVisual": false,
+    "sourceCheck": "Kaynak sınırı önceki raporla tutarlı: tarihsel çekirdek indekslenen askerî tarih pasajlarında destekleniyor; kimliksiz sınır sahnesi birebir tarih diye sunulmuyor. Yeni revizyonda ek tarihsel iddia yok, bu nedenle aynı kaynakları yeniden taramak gerekmedi.",
+    "reviewType": "Çözümü açık bağımsız yeniden inceleme; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/devam_2026-12-06/revizyonlar.json"
+  },
+  {
+    "id": "C03",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "Revizyon bireysel seçenek karşılaştırmasının eksik sınırını tamamlıyor. Ek katılım masrafı/işi yok; diğerlerinin davranışı sabit tutulduğunda katılım hem başarısızlık hem başarı durumunda daha iyi. Gerçek insan veya koalisyon davranışı hakkında geniş garanti artık çıkarılmıyor.",
+    "objections": [
+      "Metin hâlâ uzun ve kurallı bir finansman düzeni anlatıyor. Mantık düzeltmesinin yapılması anlatımı kendiliğinden güçlü kısa gizeme dönüştürmüyor.",
+      "Bütün imzaların zorunlu olması ve primin yalnız katılanlara verilmesi vazgeçilmez. Kısaltırken bu iki şart düşerse iki durumlu çıkarım artık aynı biçimde geçmez.",
+      "Bir koalisyonun primleri paylaşarak başarısızlığı örgütlemesi karşı örneği, tek taraflı karar karşılaştırmasını bozmaz; fakat daha geniş sistemin kusursuzluğu iddia edilirse yeniden önem kazanır. Güncel itiraz alanı bunu doğru ayırıyor."
+    ],
+    "proposedFix": "Yeni mantık şartı eklemeye gerek yok. Geliştirme grubunda tutun. Doğal anlatım için son soruyu ödüllendirilen sonuç ile ödüllendirilen eylem farkına daraltmak mümkün; 'herkesi mutlaka katılıma geçirir' gibi sonuç eklemeyin.",
+    "duplicateNote": "İlk denetimdeki ayrım korunuyor: S18/S14/091/S04 ile aynı somut kural değil. C03'ün bu dar modelinin kaynaklı olduğu açık kalmalı.",
+    "needsVisual": false,
+    "sourceCheck": "Yeni revizyon araştırmaya yeni olgu eklemiyor; ilk denetimde okunan Tabarrok açıklamasıyla kaynak sınırı değişmedi.",
+    "reviewType": "Çözümü açık bağımsız yeniden inceleme; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/devam_2026-12-06/revizyonlar.json"
+  },
+  {
+    "id": "C05",
+    "reviewer": "Strateji kolu bağımsız yeniden denetçisi",
+    "verdict": "geliştir",
+    "reasoningValid": true,
+    "score": 3,
+    "summary": "İlk sürümdeki bilgi çelişkisi giderilmiş. Arşivcinin bir sözcüğü henüz okuyamaması, ötekinin kontrol cevabını bilmesine engel değil. Bazı gelişigüzel cevapları eleme ve bağımsız yeni okumalar biriktirme iddiası, kaynak mekanizmanın doğru ve sınırlı anlatımı.",
+    "objections": [
+      "Kontrol sözcüğünü şansla veya gerçekten doğru okuyup bilinmeyene yanlış yanıt verme ihtimali sürer. Güncel metin artık bunu kesin eleme veya kesin doğruluk diye sunmadığından mantık kusuru yok.",
+      "İki sözcük ve tekrar ipuçları hâlâ çözüm yolunu oldukça belirginleştiriyor. Kaynaklı işbölümü düşüncesi temiz olsa da çok zor veya ana en iyi aday etiketi hak etmiyor.",
+      "Bu bir belirli yıla ait kaynaklı mekanizma uyarlaması. Güncel CAPTCHA ürünlerinin tamamının aynı biçimde çalıştığı iddiasına çevrilmemeli; kaynak notu şu an doğru ayrımı koruyor."
+    ],
+    "proposedFix": "Mantık açısından zorunlu yeni düzeltme yok. 3/5 geliştirme kaydı olarak koruyun. İleride anlatım çalışılacaksa iki ayrı işi tek paket içinde gördürmenin insan amacı öne çıkarılabilir; gerekli bilinen kontrol imkânı gizlenerek hileli zorluk yaratılmamalı.",
+    "duplicateNote": "B04'ün sınayıcıyı körlemesiyle aynı çözüm değil; burada bilinen cevap bilinçli olarak denetim için kullanılıyor. H04 başarısız tahminleri gizlemeyle de eşdeğer değil. İlk tur tekrar ayrımı değişmedi.",
+    "needsVisual": false,
+    "sourceCheck": "Birincil reCAPTCHA makalesindeki bilinen kontrol, bilinmeyen sözcüğe plausible guess ve bağımsız tekrar ayrımıyla uyumlu. İlk denetimde doğrudan okundu; revizyon yeni kaynak iddiası eklemedi.",
+    "reviewType": "Çözümü açık bağımsız yeniden inceleme; kör veya insan çözüm testi değildir.",
+    "reviewedFile": "research/devam_2026-12-06/revizyonlar.json"
+  }
+]
