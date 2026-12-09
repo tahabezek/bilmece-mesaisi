@@ -30,8 +30,8 @@ Sayaç (10 sn): ikili plan, doğrusal itme 1,3 → 1,42 (Defne eli çenesinde d�
 | 4 Göz | 12,40–15,51 | Adamın yüzü (insert) | Gözlerini kısar; a1 | 1,0x | sert |
 | 5 Anlatıcı | 15,51–22,04 | Hikmet + adam | d1 (ses dışarıdan) | 1,2 → 1,28x | sert |
 | 6 Atlama | 22,04–24,14 | İki masa | Hap; adam kalkar, sağa çıkar | 1,2x | sert |
-| 7 Vestiyer | 24,14–25,39 | Vestiyer | Görevli paltoyu koyar; adam arkadan | 1,3x | sert (bakış) |
-| 8 Ense | 25,39–26,64 | Başın arkası (insert) | Tutam ve ben | 1,0 → 1,06x | sert |
+| 7 Vestiyer | (10 Ara: kaldırıldı) | | | | |
+| 8 Ense | (10 Ara: kaldırıldı) | | | | |
 | 9 Tabii ya | 26,64–30,42 | Hikmet + Defne | Alnına vurur; h4 | 1,45x | sert |
 | 10 Soru | 30,42–38,35 | Hikmet + Defne | d2; sayaç başlar, itme | 1,3 → 1,42x | sert |
 | 11 Sayaç insert | 38,35–43,0 | Vestiyer | Adam paltoyla, itme | 1,22 → 1,34x | sert |
@@ -44,9 +44,9 @@ Sayaç (10 sn): ikili plan, doğrusal itme 1,3 → 1,42 (Defne eli çenesinde d�
 | h2 | Hikmet | İşte onu çıkaramıyorum. Gidip bir bakayım. | 6 | 4,83–7,65 |
 | h3 | Hikmet | Kusura bakmayın, biz sizinle tanışıyor muyuz? | 6 | 9,15–12,10 |
 | a1 | Adam (Ahmet +2% / −22 Hz) | Bu gözleri bir yerden tanıyorum ama çıkaramadım. | 7 | 12,55–15,29 |
-| d1 | Anlatıcı (Defne'nin sesi) | İkisi yirmi yıldır, haftanın beş günü, sabah yarım saat, akşam yarım saat, birbirinden bir metre uzakta bulunuyor. | 17 | 15,89–21,94 |
-| h4 | Hikmet | Hay Allah, tabii ya! Nasıl da çıkaramadım? | 7 | 26,94–30,06 |
-| d2 | Defne | Hikmet Bey, bu adamı nereden tanıyorsunuz? | 6 | 30,56–32,75 |
+| d1 | Anlatıcı (Defne'nin sesi) | İkisi yirmi yıldır, haftanın beş günü, günde en az bir saat, birbirinden bir metre uzakta bulunuyor. | 16 | 15,89–21,16 |
+| h4 | Hikmet | Hay Allah, tabii ya! Nasıl da çıkaramadım? | 7 | 24,46–27,58 |
+| d2 | Defne | Hikmet Bey, bu adamı nereden tanıyorsunuz? | 6 | 28,08–30,27 |
 | d3 | Defne | Buldum! Adam, Hikmet Bey'in servis şoförü. (arşiv) | 6 | 43,05–45,67 |
 | d4 | Defne | Hikmet Bey yirmi yıldır onu arkadan görüyor; adam da onu yalnız dikiz aynasından. (arşiv) | 13 | 46,02–50,20 |
 | d6 | Defne | Bunu her sabah serviste uyuyan birine gönder. (arşiv) | 7 | 50,91–53,38 |
@@ -71,3 +71,19 @@ Bağımsız göz: gece, kesilmiş film üzerinde yapılacak.
 
 **Görsel-mantık düzeltmesi (4 Ara, kullanıcı notu):** Yüz yüze planda Hikmet Bey adamın solundaydı ve kameraya bakıyordu; tutamın olduğu taraftaydı. Artık adamın karşısında, tutamın öbür tarafında (ekranda adamın sağı) ayakta duruyor: yan görünüş, adama dönük, öne eğik, eli adamın masasında. Adamın başı ve gözleri ona dönüyor. Göz insertı Hikmet Bey'in bakış açısı: adam kameraya, hafif yukarı bakıyor; tutam bu açıdan görünmediği için insertte çizilmiyor. Düğün biterken adam kalkınca ve sayaç boyunca Hikmet Bey yan görünüşte başını sağa, vestiyere çeviriyor (önden görünüşte kalın gözlük yüzünden bakış seçilmiyordu).
 Koordinatör notu (4 Ara): anlatıcı satırı d1 kutusuz yazıdan kanal standardı kuyruksuz anlatıcı kutusuna döndü (altyazı kutusu, sol şerit; ağız oynamaz). Açılışta (grup/ikili) adamın başı Hikmet Bey'in masası tarafına, aşağı kaşığa dönük; tutam başın arkasına döndüğü için bu planlarda önden ucu çizilmiyor.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Kullanıcının notu: "sabah yarım saat akşam yarım saat" ayrıntısı ve adamın arkasına yaklaşan planlar cevabı fazla gösteriyor.
+
+- **Replik (d1) ve açıklama:** "sabah yarım saat, akşam yarım saat" → "günde en az bir saat". "Birbirinden bir metre uzakta bulunuyor" kaldı
+  (kullanıcının önerdiği "karşılaşıyorlar" yerine: ikisi hiç yüz yüze gelmiyor, bilmecenin özü bu). Açıklamada "adam vestiyere yürürken"
+  → "adam masadan kalkıp giderken".
+- **Çıkan planlar:** vestiyer (7), ense yakın çekimi (8) ve sayacın son 4,4 saniyesindeki vestiyer planı (11).
+- **Yeni 6. plan (21,26–24,16, kesmesiz):** "DÜĞÜN BİTERKEN" hapı; adam yan masadan kalkar, sırtı Hikmet Bey'in masasına dönük sağa yürür;
+  kamera onunla açılır (1,1 → 1,0x, 705 → 820). Hikmet Bey yandan, arkasından bakar. Adam kadrajdan çıkarken sert kesme: "Hay Allah, tabii ya!"
+  Tutam ve ben yalnız bu yürüyüşte, küçük ölçekte görünür.
+- **Sayaç:** ilk 5,6 sn ikili plan (aynı); son 4,4 sn geniş plan: iki masa, adamın sandalyesi boş; Hikmet Bey o yöne bakar (1,1 → 1,16x).
+- **Süre:** h4 aralığı 5 → 3,3 sn. "Buldum!" 40,57 sn; kesilmiş film 42,7 sn (önce 45,0).
+- **Kulakla kontrol:** d1'in yeni okunuşu ("günde en az bir saat" vurgusu; whisper 16 kelimenin hepsini doğru duydu).
+- Vestiyer, vestiyerci ve ense çizim işlevleri `engine/b106.js` içinde duruyor ama sahne listesinde yok.

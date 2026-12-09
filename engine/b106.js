@@ -1,8 +1,9 @@
 // Bölüm 106 · YİRMİ YILLIK YABANCI (v4 "hikâye" dili, hikâye bilmecesi, cevapsız tasarım; storyboard: hikayeler/bolum_106_v5.md).
 // Logline: Hikmet Bey bir düğünde yan masadaki adamı tanıdığını sanır; yanına gidip yüzüne uzun uzun bakar, çıkaramaz. Adam da
-// gözlerini kısar: "Bu gözleri bir yerden tanıyorum." O da çıkaramaz. Anlatıcı: ikisi yirmi yıldır, hafta içi sabah akşam
-// yarımşar saat, bir metre arayla duruyor. Düğün biterken adam vestiyere yürür; Hikmet Bey arkasından bakar, adamın ensesine
-// kesilir: "Hay Allah, tabii ya!" Defne: "Bu adamı nereden tanıyorsunuz?" (Cevap arşivde kalır, kesilir.)
+// gözlerini kısar: "Bu gözleri bir yerden tanıyorum." O da çıkaramaz. Anlatıcı: ikisi yirmi yıldır, haftanın beş günü,
+// günde en az bir saat, bir metre arayla duruyor. Düğün biterken adam masadan kalkıp sırtı onlara dönük yürür; Hikmet Bey
+// arkasından bakar: "Hay Allah, tabii ya!" (10 Ara, kullanıcı: vestiyer planı, ense yakın çekimi ve sayaçtaki arkadan plan
+// çıkarıldı; ipucunu göze sokuyordu. İlgili çizim işlevleri dosyada duruyor, sahne listesinde yok.) Defne: "Bu adamı nereden tanıyorsunuz?" (Cevap arşivde kalır, kesilir.)
 // Video notu: adamın ensesinde ben, sağ kulağının arkasında beyaz tutam; her arka/yan görünüşte aynı yerde (arkaBas, yanDetay).
 // Servis, otobüs, direksiyon, dikiz aynası hiçbir yerde yok.
 // Yan karakterler (adam, vestiyerci, dans eden çift) cast.js'e dokunulmadan bu dosyada mevcut kartlardan türetilir.
@@ -60,7 +61,8 @@ const KAM = {
   ikili: [1.3, 508, 1110],
   yuz: [1.3, 1150, 1060],   // (4 Ara) Hikmet adamın sağında
   anl: [1.2, 1140, 1075],
-  atla: [1.1, 705, 1150],   // (4 Ara) adam kalkıp yürürken kesmeye kadar kadrajda kalsın
+  atla: [1.1, 705, 1150],   // adam kalkıp yürürken kamera onunla sağa açılır (build'deki ikinci anahtar)
+  bos: [1.1, 720, 1150],   // sayacın sonu: iki masa, adamın yeri boş
   arka: [1.3, 2000, 1060],
   tabii: [1.45, 610, 1115],
   soru: [1.3, 508, 1110],
@@ -324,7 +326,8 @@ export function build(ep, tl) {
   tm.enseKes = tm.arkaKes + 1.95;   // (4 Ara) ense insertı eski anında ve süresinde kalır
   tm.tabiiKes = tm.h4 - 0.3;
   tm.soruKes = tm.d2 - 0.14;
-  tm.arka2Kes = cd - 4.4;                          // sayacın son 4,4 sn'si: vestiyerde palto
+  tm.paltoAl = Infinity;                           // (10 Ara) vestiyer planları kaldırıldı; askıdaki palto yerinde kalır
+  tm.arka2Kes = cd - 4.4;                          // sayacın son 4,4 sn'si: geniş plan, adamın yeri boş
   tm.cevap0 = T('d3>') + 0.15;
   const film = H.sahneler([
     { id: 'grup', t0: 0, cam: [[0, ...KAM.grup], [tm.ikiKes - 0.1, 1.22, 708, 1148]] },
@@ -332,12 +335,10 @@ export function build(ep, tl) {
     { id: 'yuz', t0: tm.yuzKes, cam: [[0, ...KAM.yuz], [tm.gozKes - 0.1, 1.34, 1146, 1058]] },
     { id: 'goz', t0: tm.gozKes, ins: true, cam: [[0, ...KAM.ins]] },
     { id: 'anl', t0: tm.anlKes, cam: [[0, ...KAM.anl], [tm.atla - 0.1, 1.28, 1142, 1072]] },
-    { id: 'atla', t0: tm.atla, cam: [[0, ...KAM.atla]] },
-    { id: 'arka', t0: tm.arkaKes, cam: [[0, ...KAM.arka], [tm.enseKes - 0.1, 1.33, 1995, 1058]] },
-    { id: 'ense', t0: tm.enseKes, ins: true, cam: [[0, ...KAM.ins]] },
+    { id: 'atla', t0: tm.atla, cam: [[0, ...KAM.atla], [tm.yuru0, 1.0, 820, 1130]] },   // (10 Ara) kesmesiz: adam sırtı onlara dönük yürür, Hikmet arkasından bakar
     { id: 'tabii', t0: tm.tabiiKes, cam: [[0, ...KAM.tabii]] },
     { id: 'soru', t0: tm.soruKes, cam: [[0, ...KAM.soru], [cd0, 1.3, 508, 1110]] },
-    { id: 'arka2', t0: tm.arka2Kes, cam: [[0, ...KAM.arka2]] },
+    { id: 'bos', t0: tm.arka2Kes, cam: [[0, ...KAM.bos]] },
     { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...KAM.buldum]] },
     { id: 'cevap', t0: tm.cevap0, cam: [[0, ...KAM.grup], [tm.end - 0.2, 1.22, 708, 1148]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
@@ -365,9 +366,9 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
       const u = clamp01((t - tm.cd0) / (tm.arka2Kes - tm.cd0));
       Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.3), Math.log(1.42), u)), cx: lerp(508, 530, u), cy: lerp(1110, 1105, u) });
     }
-    if (id === 'arka2') {
+    if (id === 'bos') {
       const u = clamp01((t - tm.arka2Kes) / (tm.buldum - tm.arka2Kes));
-      Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.22), Math.log(1.34), u)), cx: lerp(2000, 1975, u), cy: lerp(1070, 1050, u) });
+      Object.assign(cam, { zoom: Math.exp(lerp(Math.log(1.1), Math.log(1.16), u)), cx: lerp(720, 700, u), cy: lerp(1150, 1140, u) });
     }
     if (id === 'ense') {
       const u = clamp01((t - tm.enseKes) / (tm.tabiiKes - tm.enseKes));
@@ -382,9 +383,9 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const { tm } = S, id = B.sc.id;
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
-    if (id === 'atla') H.zamanHapi(K, t, tm.atla + 0.15, tm.arkaKes + 1, 'DÜĞÜN BİTERKEN', { y: 562, saat: 23.75 });   // (4 Ara) kesmede aynı karede gider
+    if (id === 'atla') H.zamanHapi(K, t, tm.atla + 0.15, tm.atla + 2.0, 'DÜĞÜN BİTERKEN', { y: 562, saat: 23.75 });   // (4 Ara) kesmede aynı karede gider
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
-    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: id === 'goz' ? 1345 : YA0, split: { h1: 2, h2: 3, h3: 2, a1: 5, d1: 9, h4: 4, d4: 6 }, kuyruksuz: INS(id) || id === 'anl' });   // (4 Ara, koordinatör) d1: kanal standardı kuyruksuz anlatıcı kutusu (eski kutusuz yazı masa örtüsünde okunmuyordu)
+    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: id === 'goz' ? 1345 : YA0, split: { h1: 2, h2: 3, h3: 2, a1: 5, d1: 6, h4: 4, d4: 6 }, kuyruksuz: INS(id) || id === 'anl' || (id === 'atla' && t < S.tm.kalkA) });   // (4 Ara, koordinatör) d1: kanal standardı kuyruksuz anlatıcı kutusu (eski kutusuz yazı masa örtüsünde okunmuyordu)
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -417,7 +418,7 @@ function sahne(K, t, S, B) {
   M.mekanCiz(K, SALON, 'arka', t, { durum: { tm } });
   const sayacta = t >= tm.cd0 && t < tm.buldum - 0.05;
   const vesSahne = id === 'arka' || id === 'arka2';
-  const ADAM_MASADA = !vesSahne && (t < tm.yuru0 || id !== 'atla') && !(id === 'tabii' || id === 'soru' || id === 'buldum' || id === 'cevap');
+  const ADAM_MASADA = !vesSahne && id !== 'bos' && (t < tm.yuru0 || id !== 'atla') && !(id === 'tabii' || id === 'soru' || id === 'buldum' || id === 'cevap');
   const ADAM_KAYIP = id === 'tabii' || id === 'soru' || id === 'buldum' || id === 'cevap';
 
   // ——— T1 sandalyeleri ve oturanlar (Defne, Hikmet) ———
@@ -515,7 +516,7 @@ function sahne(K, t, S, B) {
       if (aO.R) { const h = H.eklem(AD, ap, 'handR'); K.line(h[0] - 8, h[1] + 10, h[0] + 26, h[1] - 18, 6, '#9AA3A0'); }
     }
     if (id === 'atla' && t >= tm.yuru0) {
-      const ap = H.yuru(AD, t, { t0: tm.yuru0, x0: X.adam, x1: 1640, hiz: 150, s: BOYS[AD] });
+      const ap = H.yuru(AD, t, { t0: tm.yuru0, x0: X.adam, x1: 1640, hiz: 165, s: BOYS[AD] });   // sağa: sırtı Hikmet'in masasına dönük
       ap.expr = IF.tebessum;
       oyna(K, t, null, AD, ap, {});
       yanDetay(K, ap);

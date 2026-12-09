@@ -17,7 +17,7 @@
   "İki adam birbirini tanıyor.",
   "Nereden tanıdıkları bilinmiyor."
  ],
- "caption": "Zeka sorusu: Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, sabah akşam yarımşar saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam vestiyere yürürken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"\n\nHikmet Bey bu adamı nereden tanıyor?",
+ "caption": "Zeka sorusu: Hikmet Bey bir düğünde yan masadaki adama takıldı: \"Ben bu adamı tanıyorum.\" Yanına gidip yüzüne uzun uzun baktı ama çıkaramadı. Adam da gözlerini kıstı: \"Bu gözleri bir yerden tanıyorum.\" O da çıkaramadı. İkisi yirmi yıldır, haftanın beş günü, günde en az bir saat, birbirinden bir metre uzakta bulunuyor. Düğünün sonunda adam masadan kalkıp giderken Hikmet Bey arkasından baktı ve alnına vurdu: \"Tabii ya!\"\n\nHikmet Bey bu adamı nereden tanıyor?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -59,13 +59,13 @@
     "id": "d1",
     "who": "defne",
     "gap": 0.6,
-    "text": "İkisi yirmi yıldır, haftanın beş günü, sabah yarım saat, akşam yarım saat, birbirinden bir metre uzakta bulunuyor.",
+    "text": "İkisi yirmi yıldır, haftanın beş günü, günde en az bir saat, birbirinden bir metre uzakta bulunuyor.",
     "not": "Anlatıcı (Defne'nin sesi, kuyruksuz balon, ağız oynamaz)"
    },
    {
     "id": "h4",
     "who": "hikmet",
-    "gap": 5,
+    "gap": 3.3,
     "text": "Hay Allah, tabii ya! Nasıl da çıkaramadım?"
    },
    {
@@ -121,14 +121,14 @@
   "ENSE"
  ],
  "cevapsiz": {
-  "kesim": 42.926,
-  "kart": 53.475,
+  "kesim": 40.446,
+  "kart": 50.995,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "87793ba9",
-  "tarih": "2026-12-04",
-  "not": ""
+  "sha": "4b67c6ec",
+  "tarih": "2026-12-10",
+  "not": "10 Ara kullanıcı düzeltmesi: d1 'günde en az bir saat'; vestiyer, ense yakın çekimi ve sayaçtaki arkadan plan çıktı; adam kesmesiz, sırtı dönük ayrılıyor. Değişen saniyeler (15–41 sn) gözle denetlendi."
  }
 }
