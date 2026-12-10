@@ -284,10 +284,10 @@
   "dur": 2.92
  },
  "h6": {
-  "key": "90cc726e8e17",
-  "trimmed": "90cc726e8e17",
-  "wkey": "90cc726e8e17",
-  "heard": "Annesi kızının eline abucuna aldı, bir süre sevdi.",
+  "key": "e5acca2934af",
+  "trimmed": "e5acca2934af",
+  "wkey": "e5acca2934af",
+  "heard": "Annesi kızının elini tuttu, bir süre konuşmadı.",
   "words": [
    {
     "w": "Annesi",
@@ -302,35 +302,30 @@
    {
     "w": "elini",
     "t0": 0.88,
-    "t1": 1.3
+    "t1": 1.28
    },
    {
-    "w": "avucuna",
-    "t0": 1.3,
-    "t1": 1.78
-   },
-   {
-    "w": "aldı,",
-    "t0": 1.78,
-    "t1": 2.22
+    "w": "tuttu,",
+    "t0": 1.28,
+    "t1": 1.7
    },
    {
     "w": "bir",
-    "t0": 2.22,
-    "t1": 2.56
+    "t0": 1.7,
+    "t1": 2.1
    },
    {
     "w": "süre",
-    "t0": 2.56,
-    "t1": 2.96
+    "t0": 2.1,
+    "t1": 2.46
    },
    {
-    "w": "sevdi.",
-    "t0": 2.96,
-    "t1": 3.28
+    "w": "konuşmadı.",
+    "t0": 2.46,
+    "t1": 2.96
    }
   ],
-  "dur": 3.4
+  "dur": 3.15
  },
  "a1": {
   "key": "b0f2874322c8",

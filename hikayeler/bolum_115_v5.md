@@ -42,7 +42,7 @@ Sayaç: aynı plan, doğrusal itme 1,35 → 1,44x; Hikmet Bey eli çenede yukar�
 |---|---|---|---|---|
 | d1 | Defne | Bin dokuz yüz doksan dört. Babaannem okuma yazma bilmezdi. | 9 | 0,30–3,71 |
 | a2 | Defne (anlatıcı) | Askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu. | 9 | 4,41–7,68 |
-| a3 | Defne (anlatıcı) | Her mektubu önce öper, zarfını yastığının altında saklardı. | 8 | 8,18–11,48 |
+| a3 | Defne (anlatıcı) | Her mektubu önce öper, sonra yastığının altında saklardı. | 8 | 8,18–11,48 |
 | a4 | Defne (anlatıcı) | Mart ayında aynı kışladan yine bir zarf geldi. | 8 | 12,48–14,99 |
 | a5 | Defne (anlatıcı) | Babaannem zarfı eline alır almaz ağlamaya başladı. | 7 | 15,44–18,10 |
 | g1 | Defne (anlatıcı) | Gül okudu: "Anneciğim, merak etme, çok iyiyim." | 7 | 19,00–21,88 |
@@ -58,3 +58,7 @@ Sayaç: aynı plan, doğrusal itme 1,35 → 1,44x; Hikmet Bey eli çenede yukar�
 **6 Ara (YAYIN_KURALLARI §4, çocuk seslendirilmez):** Gül'ün sesi (Emel +30 Hz) kaldırıldı; mektubu anlatıcı Defne aktarır ("Gül okudu: …"), "ellerinden öperim" altyazı güvenli alanı için çıkarıldı (üç satıra taşıyordu). Zamanlar değişmedi.
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Anlatıcı bugünkü Defne (ofiste Hikmet Bey'e anlatır, kısa çerçeve); Yusuf Defne'nin amcası. Nine'nin repliği ("Benim Yusuf'um iyi değil kızım, ben bilirim.") belgedeki "Nine yine de haklıydı" şartını sahnede kurar; neyi nereden bildiğini söylemez. Soru sözle Hikmet Bey'e sordurulur.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Yastığın altındaki zarf destesine atılan tam ekran yakın çekim (`yastik`) kaldırıldı; a3 ikili planda biter (nine zarfı öper, kucağına indirir). Sayacın son 4,6 saniyesindeki 1994'e dönüş (`ins`, nine zarfı göğsüne bastırmış, itmeyle) kaldırıldı; sayaç ofiste biter, Defne desteyi aşağı indirir ve okşamaz. a3 repliği: "Her mektubu önce öper, sonra yastığının altında saklardı." (açıklama metni de aynı; üç replikte üç "zarf" ikiye indi). a5 ("zarfı eline alır almaz") öncül olduğu için durur. Kulakla kontrol: a3'ün yeni okunuşu.

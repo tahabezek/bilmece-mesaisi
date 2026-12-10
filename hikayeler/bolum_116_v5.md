@@ -8,7 +8,7 @@ Mahalle kahvesi (113'ün kahvesinin içi), öğleden sonra. Hardal duvar; solda 
 
 Kare 0: kart; Cemil Bey katlı gazetesi koltuğunun altında oturuyor; Necmi karşısında ayakta, Hikmet Bey çayının başında. 0,3 sn'de Necmi açık avucunu Cemil Bey'e uzatır: "Cemil Bey, geçen ay verdiğim beş yüz lirayı ne zaman ödeyeceksin?" Kesme, Cemil Bey yakın (Necmi kadrajda): ön kolunu umursamazca açar, başını sallar: "Ödedim ya Necmi, unuttun mu?" Kesme, Necmi (üçü kadrajda), eli göğsünde: "Hayır Cemil Bey, bir kuruş bile almadım!" Kesme, Hikmet Bey yakın: çay bardağını kaldırır, Necmi'ye anlatır: "Cemil Bey cimridir ama yalan yere yemin etmez. Bunu bütün mahalle bilir." Bardağı yerine koyar.
 
-Kesme, İsmet tepsiyle sağdan girer (yandan yürür), Cemil Bey'in arkasında durur; Cemil Bey başını ona çevirir. İsmet açık avuçla: "Yemin et Cemil Bey, iş bitsin!" İsmet sözünü söyler söylemez tepsiyle çay dağıtmaya devam eder, sağdan çıkar. Kesme, Cemil Bey ile Necmi: Cemil Bey gazeteyi koltuğundan çeker, Necmi'ye uzatır: "Necmi, şunu bir tut bakayım." Necmi iki eliyle alır, göğsünün önünde tutar; gözü hep Cemil Bey'de. Kesme, grup: Cemil Bey sağ elini kaldırır (avuç açık, kendi omzunun üstünde, baş hizasında, başının arka yanında; yüze ve gazeteye değmez): "Vallahi o parayı Necmi'nin eline verdim." Elini indirir, gazeteyi Necmi'nin elinden geri alır, koltuğunun altına yerleştirir, kalkmaya başlar. Hikmet Bey kısa bir gülüşle omuz sarsar. Kesme, Hikmet Bey, Necmi ve kalkmakta olan Cemil Bey (1,24x); Hikmet Bey açık avucunu kaldırır: "Dur Cemil Bey, o gazeteyi bir aç."
+Kesme, İsmet tepsiyle sağdan girer (yandan yürür), Cemil Bey'in arkasında durur; Cemil Bey başını ona çevirir. İsmet açık avuçla: "Yemin et Cemil Bey, iş bitsin!" İsmet sözünü söyler söylemez tepsiyle çay dağıtmaya devam eder, sağdan çıkar. Kesme, Cemil Bey ile Necmi: Cemil Bey gazeteyi koltuğundan çeker, Necmi'ye uzatır: "Necmi, şunu bir tut bakayım." Necmi iki eliyle alır, göğsünün önünde tutar; gözü hep Cemil Bey'de. Kesme, grup: Cemil Bey sağ elini kaldırır (avuç açık, kendi omzunun üstünde, baş hizasında, başının arka yanında; yüze ve gazeteye değmez): "Vallahi o parayı Necmi'nin eline verdim." Elini indirir, gazeteyi Necmi'nin elinden geri alır, koltuğunun altına yerleştirir, kalkmaya başlar. Hikmet Bey kısa bir gülüşle omuz sarsar. Kesme, Hikmet Bey, Necmi ve kalkmakta olan Cemil Bey (1,24x); Hikmet Bey açık avucunu kaldırır: "Dur Cemil Bey, daha bitmedi."
 
 Sayaç (üçlü grup, doğrusal itme 0,99 → 1,04x; halka ve "SEN DE DÜŞÜN!" altyazının yerinde, y 1350): Cemil Bey yarı kalkmış, donakalmış; gözleri Hikmet Bey ile Necmi arasında gidip gelir. Necmi bir Hikmet Bey'e bir Cemil Bey'e bakar. Hikmet Bey gülümser, bir yudum çay alır. Döngüler: semaver ve çay buharı, martı, duvar saati. (Kesim.)
 
@@ -31,7 +31,7 @@ Sayaç (üçlü grup, doğrusal itme 0,99 → 1,04x; halka ve "SEN DE DÜŞÜN!"
 | i1 | İsmet | Yemin et Cemil Bey, iş bitsin! | 6 |
 | c2 | Cemil Bey | Necmi, şunu bir tut bakayım. | 5 |
 | c3 | Cemil Bey | Vallahi o parayı Necmi'nin eline verdim. | 6 |
-| h2 | Hikmet | Dur Cemil Bey, o gazeteyi bir aç. | 7 |
+| h2 | Hikmet | Dur Cemil Bey, daha bitmedi. | 7 |
 | d3 | Hikmet | Buldum! Para gazetenin içindeydi. (arşiv) | 4 |
 | d4 | Hikmet | Yemin ettiği an para gerçekten Necmi'nin elindeydi; sonra gazeteyle geri aldı. (arşiv) | 11 |
 | d6 | Hikmet | Bunu borcunu unutan bir arkadaşına gönder. (arşiv) | 6 |
@@ -68,3 +68,7 @@ Sayaç (üçlü grup, doğrusal itme 0,99 → 1,04x; halka ve "SEN DE DÜŞÜN!"
 | d3 (arşiv) | 38,47 |
 
 **Süre:** "Buldum!" 38,47 sn (sınır 48). Kesim 38,35 sn; kesilmiş film 40,6 sn.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Hikmet Bey'in "Dur Cemil Bey, o gazeteyi bir aç." repliği cevabın durduğu nesneyi adıyla gösteriyordu; yeni replik: "Dur Cemil Bey, daha bitmedi." (açıklama metni de aynı). Bölümdeki iki efekt de (`swish`) yalnız gazetenin el değiştirdiği anlara bağlıydı; ikisi de kaldırıldı. Sızıntı listesine "GAZETEYİ AÇ" eklendi. Gazetenin verilişi, yemin ve geri alınışı görüntüde aynen duruyor. Kulakla kontrol: h2'nin yeni okunuşu.

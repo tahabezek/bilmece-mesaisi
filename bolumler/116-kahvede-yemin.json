@@ -17,7 +17,7 @@
   "Cemil Bey yalan yemin etmez.",
   "Hikmet Bey neyi fark etti?"
  ],
- "caption": "Zeka sorusu: Necmi, mahallenin cimrisi Cemil Bey'e beş yüz lira borç vermişti. Parasını isteyince Cemil Bey \"Ödedim\" dedi. Cemil Bey cimridir ama yalan yere yemin etmez; bunu bütün mahalle bilir. Çay ocağında İsmet \"Yemin et, iş bitsin\" dedi. Cemil Bey katlı gazetesini Necmi'ye uzattı: \"Şunu bir tut.\" Sonra elini kaldırdı: \"Vallahi o parayı Necmi'nin eline verdim.\" Gazetesini geri alıp kalkarken Hikmet Bey güldü: \"Dur Cemil Bey, o gazeteyi bir aç.\"\n\nHikmet Bey neyi fark etti?",
+ "caption": "Zeka sorusu: Necmi, mahallenin cimrisi Cemil Bey'e beş yüz lira borç vermişti. Parasını isteyince Cemil Bey \"Ödedim\" dedi. Cemil Bey cimridir ama yalan yere yemin etmez; bunu bütün mahalle bilir. Çay ocağında İsmet \"Yemin et, iş bitsin\" dedi. Cemil Bey katlı gazetesini Necmi'ye uzattı: \"Şunu bir tut.\" Sonra elini kaldırdı: \"Vallahi o parayı Necmi'nin eline verdim.\" Gazetesini geri alıp kalkarken Hikmet Bey güldü: \"Dur Cemil Bey, daha bitmedi.\"\n\nHikmet Bey neyi fark etti?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -83,7 +83,7 @@
     "id": "h2",
     "who": "hikmet",
     "gap": 1.6,
-    "text": "Dur Cemil Bey, o gazeteyi bir aç."
+    "text": "Dur Cemil Bey, daha bitmedi."
    },
    {
     "id": "d3",
@@ -121,18 +121,10 @@
   "end": "d6>",
   "style": "yumusak"
  },
- "sfx": [
-  [
-   "swish",
-   "c2+0.4"
-  ],
-  [
-   "swish",
-   "c3>+0.75"
-  ]
- ],
+ "sfx": [],
  "v4": true,
  "sizinti": [
+  "GAZETEYİ AÇ",
   "İÇİNDE",
   "PARA GAZETEDE",
   "GAZETENİN ARASI",
@@ -143,14 +135,14 @@
   "SAKLADI"
  ],
  "cevapsiz": {
-  "kesim": 38.348,
-  "kart": 49.506,
+  "kesim": 38.028,
+  "kart": 49.186,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "f6bd7e58",
-  "tarih": "2026-12-04",
-  "not": ""
+  "sha": "538cd312",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: h2 'o gazeteyi bir aç' yerine 'daha bitmedi'; gazeteye bağlı iki efekt kaldırıldı (ipucu göze sokulmasın)"
  }
 }

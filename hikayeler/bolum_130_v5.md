@@ -7,7 +7,7 @@ Kaynak: `hikayeler/bolum_127-133.md` § 130 (panel A03). Şartlar ve cevap belge
 Salı öğlen, iş yerinin otoparkı (arkadan bakış). Kum rengi bina cephesi; duvarda çizgi, numara ya da takoz yok (olsaydı karda da hizalanılırdı). Kuru asfalt, beyaz çizgiler. Hikmet Bey'in kırmızı arabası çizgiye yamuk basıyor; çizgi arka tamponun ortasından geçiyor. Hikmet arabasının solunda, Necmi ve Defne sağda, ağızları kapalı gülüyorlar.
 
 - Kare 0: kart + geniş plan. Necmi gülerek arabayı gösteriyor, Defne eli çenesinde gülüyor, Hikmet şaşkın; 0,3 sn'de Hikmet kameraya döner. Hikmet: "Arabamı dün sabah dümdüz bırakmıştım!" ("dümdüz"de sol eli düz bir çizgi çizer.)
-- Saat rozeti geri sarar, sert kesme, hap: PAZARTESİ SABAH. Araba camından plan: Hikmet direksiyonda, kırmızı araba sola ilerliyor; camların ardındaki teal araba kayıp geliyor ve direkleri hizalanınca araba duruyor. Hikmet komşu arabaya bakar, başını sallar, el frenini çeker (cızırtı sesi). Zemin hiç görünmüyor (kapı paneli örtüyor). Hikmet (anlatım, ağzı oynamaz): "Ocak ayıydı. Öbür arabaların hizasına park ettim."
+- Saat rozeti geri sarar, sert kesme, hap: PAZARTESİ SABAH. Araba camından plan: Hikmet direksiyonda, kırmızı araba sola ilerliyor; camların ardındaki teal araba kayıp geliyor ve direkleri hizalanınca araba duruyor. Hikmet komşu arabaya bakar, başını sallar, el frenini çeker (cızırtı sesi). Zemin hiç görünmüyor (kapı paneli örtüyor). Hikmet (anlatım, ağzı oynamaz): "Ocak ayıydı. Sabah geldim, arabamı park ettim."
 - Sert kesme, hap: PAZARTESİ AKŞAM. Komşunun gri mavi arabası, camdan plan: Hikmet yolcu koltuğunda, komşu direksiyonda. Araba sağa kalkıyor, kamera izliyor; sokak lambaları ve dükkânlar kayıp gidiyor. "Benimki"de Hikmet geriye bakıp başparmağıyla gösterir. "Akşam eve komşumun arabasıyla döndüm. Benimki otoparkta kaldı."
 - Saat rozeti ileri sarar, sert kesme, hap: SALI ÖĞLEN. Kuşbakışı otopark: 13 ve 16 numaralı yerlerde teal ve hardal arabalar tam oturuyor, kırmızı araba 14 ile 15 arasındaki çizginin üstünde yamuk. Karşı sırada dört araba düzgün. "Bugün öğlen geldim,"
 - Sert kesme ("herkes"te), geniş plan: Necmi ve Defne gülüyor, Hikmet sitemle beline el koyar. "…herkes gülüyor."
@@ -42,7 +42,7 @@ Salı öğlen, iş yerinin otoparkı (arkadan bakış). Kum rengi bina cephesi; 
 | id | Konuşan | Replik | Kelime |
 |---|---|---|---|
 | h1 | Hikmet | Arabamı dün sabah dümdüz bırakmıştım! | 5 |
-| h2 | Hikmet | Ocak ayıydı. Öbür arabaların hizasına park ettim. | 7 |
+| h2 | Hikmet | Ocak ayıydı. Sabah geldim, arabamı park ettim. | 7 |
 | h2b | Hikmet | Akşam eve komşumun arabasıyla döndüm. Benimki otoparkta kaldı. | 8 |
 | h3 | Hikmet | Bugün öğlen geldim, herkes gülüyor. | 5 |
 | n2 | Necmi | Biri itmiş herhalde! | 3 |
@@ -75,3 +75,7 @@ Puanlar: kanca 5 · telefon 7 · hareket 5 · çeşitlilik 6 · kompozisyon 5 ·
 - "Akşamda Hikmet sürücü koltuğunda." Araba sağa bakıyor; görünen yan sağ yandır, yani yolcu tarafı.
 - "#102 yanlış numara." Bu numara kanal sırasıdır.
 - Takip kartındaki Hikmet ortak `endCard`'dır.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+h2 'Ocak ayıydı. Sabah geldim, arabamı park ettim.' oldu; açıklamada park etme cümlesi sadeleşti. Görüntü ve çapalar aynı (kelime sayısı korunarak). Kulakla kontrol: h2.

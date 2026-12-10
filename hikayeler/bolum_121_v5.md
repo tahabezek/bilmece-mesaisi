@@ -16,13 +16,13 @@ Kaynak: `hikayeler/bolum_113-123.md` § 121 (panel L03). Sahne: `engine/b121.js`
 
 **Köy evi, gece.** Aynı oda; pencerede ay ve yıldız, rafta yanık gaz lambası, soba. Necmi sedirin solunda oturuyor, çantası yanında; Yusuf sağda çayını yudumluyor; anne ortada, katlı yorgan ve yastıkla: "Ama ben köye her gidişimde, acelem olsa da en az bir gece kalmak zorundayım." ("acelem"de Necmi kol saatine bakar, kaygılanır; "gece"de anne ona yürür.) İkili plan: anne yorganı uzatır, Necmi kucağına alır: "Kal oğlum, yarın gidersin." Necmi yakın, yorgan kucağında, bezgin: "Kalıyorum anne, zaten kalıyorum!" ("zaten"de yorganı hafifçe kaldırır.)
 
-**Bugün, ofis.** Hikmet Bey Necmi'ye döner, "neden"de avucunu açar: "Kardeşin aynı akşam dönüyor; sen neden hep bir gece kalıyorsun?"
+**Bugün, ofis.** Hikmet Bey Necmi'ye döner, "neden"de avucunu açar: "Kardeşin aynı gün dönüyor; sen neden hep bir gece kalıyorsun?"
 
 Sayaç (34,49'dan): ofis, üç yüze doğrusal itme 1,31 → 1,43x. Hikmet Bey eli çenede yukarı bakar; Defne eli çenede düşünür; Necmi kavanozu kaldırıp iç çeker, sonra pencereye bakar. Son 4,6 sn: köy evi, gece; Necmi tek başına sedirde, yorgan kucağında, saatine bakar, sonra pencereye bakar; doğrusal itme 1,2 → 1,32x. (Kesim.)
 
 - **Logline:** Köydeki kardeş şehre inip aynı akşam evine döner; şehirdeki Necmi köye her gidişinde, acelesi olsa da bir gece kalmak zorunda kalır.
 - **Akılda kalacak tek şey:** Tek bir yolun tek bir yönü vardır, saatine göre.
-- **Kart:** `Kardeşi şehre inip akşam döner.` (31) / `Necmi neden köyde kalmak zorunda?` (33). Cevabı söylemez.
+- **Kart:** `Kardeşi şehre inip aynı gün döner.` (34) / `Necmi neden köyde kalmak zorunda?` (33). Cevabı söylemez.
 - **Referans cevap (arşiv, kesilir):** Minibüs geceyi köyde geçirir: sabah köyden şehre iner, akşamüstü şehirden köye döner. Yusuf sabah iner, akşam döner. Necmi köye ancak akşam minibüsüyle varır; köyden çıkan ilk araç ertesi sabahki minibüs.
 - **İlk akla gelen (yanlış):** annesi bırakmıyor, misafirlik/töre ("Kal oğlum" sözü bunu besler; Necmi'nin "zaten kalıyorum" cevabı annenin ısrarını sebep olmaktan çıkarır ama gerçek sebebi söylemez); Yusuf'un köyde işi daha kolay; yürüyerek dönülür (kırk kilometre); başka araçla dönülür (sözle kapandı: "minibüsten başka araç işlemez").
 - **Tutarlılık kontrolü:** Yusuf ile Necmi aynı minibüs düzenini kullanır. Yusuf'un günü (sabah iner, akşam döner) ve Necmi'nin günü (akşam varır, sabah döner) aynı tek seferle açıklanır; hikâyede başka bir açık (yürüme, komşunun traktörü, taksi) sözle ya da sahneyle kapalıdır.
@@ -51,11 +51,11 @@ Sayaç (34,49'dan): ofis, üç yüze doğrusal itme 1,31 → 1,43x. Hikmet Bey e
 | k1 | Necmi | Kardeşim Yusuf köyde oturur, ben şehirde. İkimizin de arabası yok. | 10 | 0,30–4,95 |
 | k2 | Necmi (anlatıcı) | Köy kırk kilometre uzakta. Günde bir kez gidip gelen tek bir minibüs var. | 13 | 5,55–10,37 |
 | k3 | Necmi (anlatıcı) | Yol bozuk; taksi girmez, minibüsten başka araç işlemez. | 8 | 10,82–15,15 |
-| k4 | Necmi (anlatıcı) | Yusuf şehre iner, işini görür, aynı akşam evine döner. | 9 | 15,75–19,63 |
+| k4 | Necmi (anlatıcı) | Yusuf şehre iner, işini görür, aynı gün evine döner. | 9 | 15,75–19,63 |
 | k5 | Necmi (anlatıcı) | Ama ben köye her gidişimde, acelem olsa da en az bir gece kalmak zorundayım. | 14 | 20,23–24,59 |
 | a1 | Anne | Kal oğlum, yarın gidersin. | 4 | 25,04–26,98 |
 | n2 | Necmi | Kalıyorum anne, zaten kalıyorum! | 4 | 27,33–29,75 |
-| h1 | Hikmet | Kardeşin aynı akşam dönüyor; sen neden hep bir gece kalıyorsun? | 10 | 30,35–34,49 |
+| h1 | Hikmet | Kardeşin aynı gün dönüyor; sen neden hep bir gece kalıyorsun? | 10 | 30,35–34,49 |
 | d3 | Hikmet | Buldum! Minibüs geceyi köyde geçiriyor. (arşiv) | 5 | 44,79–47,63 |
 | d4 | Hikmet | Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır. (arşiv) | 10 | 47,98–52,55 |
 | d6 | Hikmet | Bunu köyü uzak bir arkadaşına gönder. (arşiv) | 6 | 53,25–55,53 |
@@ -63,3 +63,7 @@ Sayaç (34,49'dan): ofis, üç yüze doğrusal itme 1,31 → 1,43x. Hikmet Bey e
 **Süre:** "Buldum!" öncesi 71 kelime (sınır 80). "Buldum!" 44,79 sn (sınır 48).
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Köyün uzaklığı ("kırk kilometre") yürüyerek dönme açığını kapatmak için eklendi. "Başka araç işlemez" sözü whisper'da bozulduğu için "minibüsten başka araç işlemez" diye kuruldu. Belgedeki "Annem her seferinde 'Kal oğlum' der" önerisi sahnede anneye söyletildi; Necmi'nin cevabı "Kalıyorum anne, zaten kalıyorum!". Soru Hikmet Bey'e sordurulur ("Nasıl olabilir?" sorusunu açar).
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Kart 'Kardeşi şehre inip aynı gün döner.', k4 'Yusuf şehre iner, işini görür, aynı gün evine döner.', h1 'Kardeşin aynı gün dönüyor; sen neden hep bir gece kalıyorsun?' oldu; açıklamada da 'aynı gün'. Dönüş saatini veren ayrıntı kalktı. Görüntü aynı; sayaçtaki ikinci gece planı bilerek bırakıldı (cevabı değil, soruyu gösteriyor). Kulakla kontrol: k4, h1.

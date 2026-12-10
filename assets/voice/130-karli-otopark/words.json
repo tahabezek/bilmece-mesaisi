@@ -34,10 +34,10 @@
   "dur": 2.21
  },
  "h2": {
-  "key": "5eaf909e0024",
-  "trimmed": "5eaf909e0024",
-  "wkey": "5eaf909e0024",
-  "heard": "Ocak ayıydı. Öbür arabaların hizasına park ettim.",
+  "key": "99d65a1b9365",
+  "trimmed": "99d65a1b9365",
+  "wkey": "99d65a1b9365",
+  "heard": "Ocak ayıydı. Sabah geldim, arabamı park ettim.",
   "words": [
    {
     "w": "Ocak",
@@ -47,35 +47,35 @@
    {
     "w": "ayıydı.",
     "t0": 0.34,
-    "t1": 1.02
+    "t1": 0.92
    },
    {
-    "w": "Öbür",
-    "t0": 1.02,
-    "t1": 1.38
+    "w": "Sabah",
+    "t0": 1.14,
+    "t1": 1.62
    },
    {
-    "w": "arabaların",
-    "t0": 1.38,
-    "t1": 1.98
+    "w": "geldim,",
+    "t0": 1.62,
+    "t1": 2.08
    },
    {
-    "w": "hizasına",
-    "t0": 1.98,
-    "t1": 2.52
+    "w": "arabamı",
+    "t0": 2.3,
+    "t1": 2.7
    },
    {
     "w": "park",
-    "t0": 2.52,
-    "t1": 2.78
+    "t0": 2.7,
+    "t1": 2.92
    },
    {
     "w": "ettim.",
-    "t0": 2.78,
-    "t1": 3.2
+    "t0": 2.92,
+    "t1": 3.32
    }
   ],
-  "dur": 3.319
+  "dur": 3.468
  },
  "h2b": {
   "key": "9f9d93f67d86",

@@ -273,10 +273,10 @@ export function build(ep, tl) {
   const film = H.sahneler([
     { id: 'kanca', t0: 0, cam: [[0, ...K0.kanca], [tm.anneKes - 0.1, ...it(K0.kanca, 1.025, 6)]] },
     { id: 'anne', t0: tm.anneKes, cam: [[0, ...K0.anne], [tm.genisKes - 0.1, ...it(K0.anne, 1.02)]] },
-    { id: 'genis', t0: tm.genisKes, cam: [[0, ...K0.genis], [tm.tolgaKes - 0.1, ...it(K0.genis, 1.03, 10)]] },
-    { id: 'tolga', t0: tm.tolgaKes, cam: [[0, ...K0.tolga], [tm.hasanKes - 0.1, ...it(K0.tolga, 1.025)]] },
-    { id: 'hasan', t0: tm.hasanKes, cam: [[0, ...K0.hasan], [tm.perdeKes - 0.1, ...it(K0.hasan, 1.025)]] },
-    { id: 'perde', t0: tm.perdeKes, cam: [[0, ...K0.perde], [tm.hikKes - 0.1, ...it(K0.perde, 1.03, 10)]] },
+    // (10 Ara) ipucu göze sokulmasın: Hasan önce konuşur, Tolga sonra; 'perde' planı, perdeye işaret ve bakış kaldırıldı
+    { id: 'genis', t0: tm.genisKes, cam: [[0, ...K0.genis], [tm.hasanKes - 0.1, ...it(K0.genis, 1.03, 10)]] },
+    { id: 'hasan', t0: tm.hasanKes, cam: [[0, ...K0.hasan], [tm.tolgaKes - 0.1, ...it(K0.hasan, 1.04)]] },
+    { id: 'tolga', t0: tm.tolgaKes, cam: [[0, ...K0.tolga], [tm.hikKes - 0.1, ...it(K0.tolga, 1.025)]] },
     { id: 'hikmet', t0: tm.hikKes, cam: [[0, ...K0.hikmet], [tm.sayac, ...it(K0.hikmet, 1.01)], [tm.insKes - 0.1, ...it(K0.hikmet, 1.06, 20)]] },
     { id: 'ins', t0: tm.insKes, ins: true, cam: [[0, 1, 4000, 960]] },
     { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...K0.buldum]] },
@@ -471,14 +471,16 @@ function sahne(K, t, S, B) {
     if (id === 'genis') { sO.L = [[L0[0] + 6, L0[1] - 26], 1, 'A']; zarfHas = { el: true, rot: 1.35 }; }
   }
   if (id === 'hasan' || id === 'perde') {
-    sp.head.look = id === 'perde' && t > tm.perde - 0.1 && t < tm.s2s + 0.2 ? bak(HA, sp, [PEN.x + 140, 900]) : bak(HA, sp, HEAD('hikmet'));
+    sp.head.look = bak(HA, sp, HEAD('hikmet'));
+    {   // (10 Ara) "perdeler de kapalıydı": perdeyi göstermez; başını iki yana sallar (plan donuk kalmasın)
+      const hs = pIn(t, tm.perde - 0.05, tm.s2s + 0.2, 0.2);
+      if (hs > 0.01) { sp.head.look = [sp.head.look[0] + 0.24 * hs * Math.sin(TAU * (t - tm.perde) / 0.66), sp.head.look[1]]; sp.head.tilt = 3 * hs * Math.sin(TAU * (t - tm.perde) / 0.66); }
+    }
     if (!zarfHik) { sO.L = [[v.p[0] - 34, v.p[1] + 6], v.verW > 0.01 ? 1 : 0, 'A']; zarfHas = { p: v.p, rot: 0 }; }
     else {
-      const sw = pIn(t, tm.salon - 0.2, tm.perde - 0.05, 0.3);   // "salon": açık avuçla odayı gösterir (kol Hikmet'in yüzüne binmez)
+      const sw = pIn(t, tm.salon - 0.2, tm.perde + 0.3, 0.3);   // "salon": açık avuçla odayı gösterir (kol Hikmet'in yüzüne binmez)
       if (sw > 0.01) sO.L = [kar(H.elYeri(HA, sp, 'L', 'asagi'), [sp.x - 120, 1250], 0.9), sw, 'B'];
     }
-    const pr = pIn(t, tm.perde - 0.12, tm.s2s + 0.25, 0.3);
-    if (pr > 0.01) sO.R = [kar(H.elYeri(HA, sp, 'R', 'asagi'), [sp.x + 200, 980], pr), 1, 'B'];
   }
 
   // ——— Çizim (arkadan öne: komodin → anne → hikmet → tolga → hasan) ———

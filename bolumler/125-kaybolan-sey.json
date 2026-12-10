@@ -17,7 +17,7 @@
   "Adını söylediğin an kaybolur.",
   "Bu şey nedir?"
  ],
- "caption": "Zeka sorusu: Mesai bitmek üzere, ofiste kimse kalmamış. Necmi çay molasında Defne'ye bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
+ "caption": "Zeka sorusu: Mesai bitmek üzere. Necmi çay molasında Defne'ye bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -124,8 +124,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "7f1b56a4",
-  "tarih": "2026-12-04",
-  "not": ""
+  "sha": "3fd4bcd9",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: sayaçtaki insansız pencere planı kaldırıldı, açıklamadan 'ofiste kimse kalmamış' çıkarıldı (ipucu göze sokulmasın)"
  }
 }

@@ -17,7 +17,7 @@
   "Okuma yazma yok, şahit de yok.",
   "Veresiye kavgası nasıl bitti?"
  ],
- "caption": "Zeka sorusu: Hikmet dedenin köyünde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi. Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. Her ay sonu aynı kavga: Rıza \"Sen eksik sayarsın\" der, Musa \"Sen fazla sayarsın\" derdi. İkisi ayrı ayrı çentik tutsa ay sonunda yine iki ayrı sayı çıkardı; ortada güvendikleri kimse de yoktu. Sonunda bir değnek ve bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.\n\nBir değnek ve bir çakıyla nasıl?",
+ "caption": "Zeka sorusu: Hikmet dedenin köyünde fırıncı Rıza da çoban Musa da okuma yazma bilmezdi. Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. Her ay sonu aynı kavga: Rıza \"Sen eksik sayarsın\" der, Musa \"Sen fazla sayarsın\" derdi. İkisi ayrı ayrı hesap tutsa ay sonunda yine iki ayrı sayı çıkardı; ortada güvendikleri kimse de yoktu. Sonunda bir değnek ve bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler.\n\nBir değnek ve bir çakıyla nasıl?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -58,8 +58,8 @@
     "id": "h3",
     "who": "hikmet",
     "gap": 0.6,
-    "text": "Ayrı ayrı çentik tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu.",
-    "tts": "Ayrı ayrı çentik tutsalar iki sayı çıkacaktı, ikisinin de güvendiği kimse yoktu.",
+    "text": "Ayrı ayrı hesap tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu.",
+    "tts": "Ayrı ayrı hesap tutsalar iki sayı çıkacaktı, ikisinin de güvendiği kimse yoktu.",
     "not": "Anlatıcı (geri dönüş): Rıza ile Musa sırt sırta, ikisi de parmakla sayıyor"
    },
    {
@@ -132,14 +132,14 @@
   "EŞİ"
  ],
  "cevapsiz": {
-  "kesim": 42.156,
-  "kart": 53.794,
+  "kesim": 42.196,
+  "kart": 53.834,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "3bfa9480",
-  "tarih": "2026-12-06",
-  "not": "6 Ara: çocuk sesi kaldırıldı (Ada'nın sözü Hikmet'e geçti); koordinatör şeridi gözle kontrol etti"
+  "sha": "cd071a62",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. h3 ve açıklama gevşetildi (iki sayı çıkacaktı), görüntü aynı; şerit gözle denetlendi."
  }
 }

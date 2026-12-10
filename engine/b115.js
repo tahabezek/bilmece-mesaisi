@@ -343,7 +343,7 @@ export function build(ep, tl) {
     h1: T('h1'), nasil: T('h1:7'), h1s: T('h1>'),
   };
   tm.koyKes = tm.a2 - 0.3; tm.yasKes = tm.zarfini - 0.1; tm.martKes = tm.a4 - 0.45; tm.verKes = tm.a5 - 0.3;
-  tm.gulKes = tm.g1 - 0.12; tm.nineKes = tm.z1 - 0.3; tm.ofisKes = tm.d2 - 0.35; tm.insKes = cd - 4.6;
+  tm.gulKes = tm.g1 - 0.12; tm.nineKes = tm.z1 - 0.3; tm.ofisKes = tm.d2 - 0.35; tm.insKes = tm.buldum - 0.05;   // (10 Ara) sayaçta 1994'e dönüş kaldırıldı: ipucu göze sokulmasın
   tm.ver1 = tm.gul - 0.2;            // Gül zarfı nineye verir (rutin)
   tm.op = tm.oper - 0.32;            // öpücük
   tm.ver2 = tm.zarfi5 - 0.3;         // Mart: Gül zarfı uzatır
@@ -368,14 +368,13 @@ export function build(ep, tl) {
   const it = (k, f = 1.025, dx = 0, dy = 0) => [k[0] * f, k[1] + dx, k[2] + dy];
   const film = H.sahneler([
     { id: 'ofis', t0: 0, dunya: 'ofis', cam: [[0, ...K0.ofis], [tm.koyKes - 0.1, ...it(K0.ofis, 1.03, -40)]] },
-    { id: 'koy', t0: tm.koyKes, dunya: 'koy', cam: [[0, ...K0.koy], [tm.yasKes - 0.1, ...it(K0.koy, 1.08, 50, 10)]] },
-    { id: 'yastik', t0: tm.yasKes, dunya: 'ins', cam: [[0, 1, 4000, 960], [tm.martKes - 0.1, 1.06, 4000, 975]] },
+    // (10 Ara) yastık altındaki zarf destesi yakın çekimi kaldırıldı; a3 bu planda biter (nine zarfı öper, kucağına indirir)
+    { id: 'koy', t0: tm.koyKes, dunya: 'koy', cam: [[0, ...K0.koy], [tm.yasKes - 0.1, ...it(K0.koy, 1.08, 50, 10)], [tm.martKes - 0.1, ...it(K0.koy, 1.13, 78, 14)]] },
     { id: 'mart', t0: tm.martKes, dunya: 'koy', cam: [[0, ...K0.mart], [tm.verKes - 0.1, ...it(K0.mart, 1.04, 20)]] },
     { id: 'verme', t0: tm.verKes, dunya: 'koy', cam: [[0, ...K0.verme], [tm.gulKes - 0.1, ...it(K0.verme, 1.03, 10)]] },
     { id: 'gul', t0: tm.gulKes, dunya: 'koy', cam: [[0, ...K0.gul], [tm.nineKes - 0.1, ...it(K0.gul, 1.02, 6)]] },
     { id: 'nine', t0: tm.nineKes, dunya: 'koy', cam: [[0, ...K0.nine], [tm.ofisKes - 0.1, ...it(K0.nine, 1.02, -6)]] },
     { id: 'ofis2', t0: tm.ofisKes, dunya: 'ofis', cam: [[0, ...K0.ofis2], [tm.h1 - 0.2, ...it(K0.ofis2, 1.02, 10)], [tm.h1 + 0.4, ...K0.h1], [tm.sayac, ...it(K0.h1, 1.01, 4)]] },
-    { id: 'ins', t0: tm.insKes, dunya: 'koy', cam: [[0, ...K0.ins]] },
     { id: 'buldum', t0: tm.buldum - 0.05, dunya: 'ofis', kisa: true, cam: [[0, ...K0.buldum]] },
     { id: 'cevap', t0: tm.cevap, dunya: 'ofis', cam: [[0, ...K0.ofis], [tm.end - 0.2, ...it(K0.ofis, 1.03)]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
@@ -468,11 +467,14 @@ function ofisSahne(K, t, S, B) {
   if (id === 'ofis2' || id === 'cevap') {
     dp.expr = IF.uzgun; dp.head.look = bak('defne', dp, dst);
     if (t >= tm.h1 - 0.1) { dp.expr = IF.hasret; dp.head.look = bak('defne', dp, [X.hikmet, 830]); }
-    if (sayacta) { const c0 = tm.sayac; dp.head.look = t < c0 + 2.8 ? bak('defne', dp, dst) : [0.62, -0.08]; dp.expr = IF.hasret; }
+    if (sayacta) {   // (10 Ara) sayaçta deste aşağı iner (bandın altında kalır), okşama yok; Defne önce pencereye, sonra Hikmet Bey'e bakar
+      const c0 = tm.sayac; dst = [dst[0], dst[1] + 96 * W(t, c0 + 0.25, 0.8)];
+      dp.head.look = t < c0 + 1.2 ? bak('defne', dp, dst) : t < c0 + 6.2 ? [0.62, -0.08] : bak('defne', dp, [X.hikmet, 830]); dp.expr = IF.hasret;
+    }
   }
   if (id === 'buldum') dst = null;
   if (dst) {
-    const ov = sayacta ? 6 * Math.sin(TAU * (t - tm.sayac) / 1.3) * W(t, tm.sayac + 0.3, 0.4) : 0;
+    const ov = 0;
     dO.L = [[dst[0] - 62, dst[1] + 8], 1, 'A']; dO.R = [[dst[0] + 60 + ov, dst[1] - 2], 1, 'A'];
   }
 
@@ -528,7 +530,8 @@ function koySahne(K, t, S, B) {
     const nineEl = t >= v.tB;
     const opU = pIn(t, tm.op, tm.yasKes + 0.5, 0.32, 0.3);
     const nh = NH(), dudak = [nh[0] - 4, nh[1] + 0.3 * np.s + 34];
-    const zp = nineEl ? kar(Bn, dudak, opU) : v.p;
+    const inU = W(t, tm.yasKes + 0.55, 0.55);   // öpücükten sonra zarf kucağa iner
+    const zp = nineEl ? kar(kar(Bn, [Bn[0] + 8, Bn[1] + 64], inU), dudak, opU) : v.p;
     z = { p: zp, rot: nineEl ? -0.05 * opU : 0, k: 0.92 };
     gp.head.look = bak(GU, gp, t < tm.ver1 + 0.6 ? NH() : zp); gp.expr = IF.tebessum;
     np.head.look = t < tm.ver1 - 0.1 ? bak(NI, np, GH()) : bak(NI, np, zp); np.expr = t < tm.ver1 + 0.5 ? IF.tebessum : IF.sevgi;

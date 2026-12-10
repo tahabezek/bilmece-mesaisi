@@ -17,7 +17,7 @@
   "Kızı her akşam gitar çalışıyor.",
   "Annesi yalanı nereden anladı?"
  ],
- "caption": "Zeka sorusu: Ayşe, kızı Nehir'e altı ay önce bir gitar aldı; ders parasını da her ay o veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor, kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini avucuna alıp sevdi, sonra gülümseyerek sordu: \"Bu sesler telefondan mı geliyor?\"\n\nAyşe nereden anladı?",
+ "caption": "Zeka sorusu: Ayşe, kızı Nehir'e altı ay önce bir gitar aldı; ders parasını da her ay o veriyor. Nehir her akşam odasına kapanıp bir saat çalışıyor, kapının arkasından acemi bir gitar sesi geliyor. Bir akşam Ayşe kızının elini tuttu, sonra gülümseyerek sordu: \"Bu sesler telefondan mı geliyor?\"\n\nAyşe nereden anladı?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -70,7 +70,7 @@
     "id": "h6",
     "who": "hikmet",
     "gap": 0.4,
-    "text": "Annesi kızının elini avucuna aldı, bir süre sevdi.",
+    "text": "Annesi kızının elini tuttu, bir süre konuşmadı.",
     "not": "Anlatıcı"
    },
    {
@@ -138,14 +138,14 @@
   "TEL İZİ"
  ],
  "cevapsiz": {
-  "kesim": 42.202,
-  "kart": 52.8,
+  "kesim": 41.952,
+  "kart": 52.55,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "44e87600",
-  "tarih": "2026-12-06",
-  "not": "6 Ara: çocuk sesi kaldırıldı (söz yetişkine geçti); koordinatör şeridi gözle kontrol etti"
+  "sha": "2e2bf1e4",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. h6 ve açıklama gevşetildi, el tutma yalnız h6 boyunca; soru ve sayaçta eller dizlerde; şerit gözle denetlendi."
  }
 }

@@ -14,10 +14,10 @@
   "#kardeş"
  ],
  "card": [
-  "Kardeşi şehre inip akşam döner.",
+  "Kardeşi şehre inip aynı gün döner.",
   "Necmi neden köyde kalmak zorunda?"
  ],
- "caption": "Zeka sorusu: Necmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı akşam evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı akşam dönebiliyor; Necmi neden köyde en az bir gece kalmak zorunda?",
+ "caption": "Zeka sorusu: Necmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı gün evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı gün dönebiliyor; Necmi neden köyde en az bir gece kalmak zorunda?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -48,7 +48,7 @@
     "id": "k4",
     "who": "necmi",
     "gap": 0.6,
-    "text": "Yusuf şehre iner, işini görür, aynı akşam evine döner.",
+    "text": "Yusuf şehre iner, işini görür, aynı gün evine döner.",
     "not": "Anlatıcı: Yusuf şehirde, sonra köy evine girer"
    },
    {
@@ -78,8 +78,8 @@
     "id": "h1",
     "who": "hikmet",
     "gap": 0.6,
-    "text": "Kardeşin aynı akşam dönüyor; sen neden hep bir gece kalıyorsun?",
-    "tts": "Kardeşin aynı akşam dönüyor, sen neden hep bir gece kalıyorsun?"
+    "text": "Kardeşin aynı gün dönüyor; sen neden hep bir gece kalıyorsun?",
+    "tts": "Kardeşin aynı gün dönüyor, sen neden hep bir gece kalıyorsun?"
    },
    {
     "id": "d3",
@@ -131,14 +131,14 @@
   "KÖYDE YATAR"
  ],
  "cevapsiz": {
-  "kesim": 45.406,
-  "kart": 56.372,
+  "kesim": 44.956,
+  "kart": 55.922,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "5db751ca",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: bağımsız göz UYGUN; 'kalmak zorunda' şartı söze ve karta eklendi, kesme zamanlaması düzeltildi"
+  "sha": "00cd6d5e",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. Kart, açıklama, k4 ve h1 'aynı gün' olarak gevşetildi; görüntü aynı; şerit gözle denetlendi."
  }
 }

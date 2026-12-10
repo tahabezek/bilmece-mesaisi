@@ -108,10 +108,10 @@
   "dur": 3.27
  },
  "a3": {
-  "key": "f25199e0be67",
-  "trimmed": "f25199e0be67",
-  "wkey": "f25199e0be67",
-  "heard": "Her mektubu önce öper, zarfını yastığının altında saklardı.",
+  "key": "a37b3d2d2b59",
+  "trimmed": "a37b3d2d2b59",
+  "wkey": "a37b3d2d2b59",
+  "heard": "Her mektubu önce öper, sonra yastığının altında saklardı.",
   "words": [
    {
     "w": "Her",
@@ -131,30 +131,30 @@
    {
     "w": "öper,",
     "t0": 0.76,
-    "t1": 1.16
+    "t1": 1.18
    },
    {
-    "w": "zarfını",
-    "t0": 1.36,
-    "t1": 1.76
+    "w": "sonra",
+    "t0": 1.42,
+    "t1": 1.58
    },
    {
     "w": "yastığının",
-    "t0": 1.76,
-    "t1": 2.24
+    "t0": 1.58,
+    "t1": 2.14
    },
    {
     "w": "altında",
-    "t0": 2.24,
-    "t1": 2.6
+    "t0": 2.14,
+    "t1": 2.52
    },
    {
     "w": "saklardı.",
-    "t0": 2.6,
-    "t1": 3.14
+    "t0": 2.52,
+    "t1": 3.06
    }
   ],
-  "dur": 3.3
+  "dur": 3.21
  },
  "a4": {
   "key": "e1cd007242da",

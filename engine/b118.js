@@ -258,7 +258,7 @@ export function build(ep, tl) {
     h3: T('h3'), parasi: T('h3:3'), h3s: T('h3>'),
     h4: T('h4'), kapinin: T('h4:2'), acemi: T('h4:6'), h4s: T('h4>'),
     h5: T('h5'), dolunca: T('h5:1'), oturdu: T('h5:5'), h5s: T('h5>'),
-    h6: T('h6'), elini: T('h6:2'), sevdi: T('h6:7'), h6s: T('h6>'),
+    h6: T('h6'), elini: T('h6:2'), sevdi: T('h6:6'), h6s: T('h6>'),
     a1: T('a1'), telefon: T('a1:2'), a1s: T('a1>'),
     h7: T('h7'), h7s: T('h7>'),
   };
@@ -535,8 +535,10 @@ function salonSahne(K, t, S, B, isik) {
   const elOrta = () => { const k1 = H.eklem(NE, np, 'kneeR'), k2 = H.eklem(AY, ap, 'kneeR'); return [(k1[0] + k2[0]) / 2 - 6, Math.min(k1[1], k2[1]) - 34]; };
   const elVar = id !== 'kanepe';
   if (elVar) {
-    const P = elOrta(), tutW = id === 'el' ? W(t, tm.tut, 0.34) : 1;
-    const kalk = id === 'el' ? W(t, tm.tut + 0.3, 0.4) : 1;
+    // (10 Ara) ipucu göze sokulmasın: el tutma yalnız h6 boyunca; sorudan hemen önce bırakılır, sayaçta eller ayrı
+    const birak = id === 'el' ? W(t, tm.a1 - 0.5, 0.42) : 1;
+    const P = elOrta(), tutW = (id === 'el' ? W(t, tm.tut, 0.34) : 1) * (1 - birak);
+    const kalk = (id === 'el' ? W(t, tm.tut + 0.3, 0.4) : 1) * (1 - birak);
     const NP = [P[0], P[1] + 18 - 22 * kalk];
     const nkDiz = H.eklem(NE, np, 'kneeR');
     nO.R = [kar([nkDiz[0] - 10, nkDiz[1] - 18], NP, kalk), 1, 'A'];

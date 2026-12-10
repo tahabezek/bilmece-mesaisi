@@ -17,7 +17,7 @@
   "Okuma bilmeyen nine ağladı.",
   "Mektup okunmadan nasıl anladı?"
  ],
- "caption": "Zeka sorusu: Yıl 1994. Defne'nin babaannesi Zeliha Nine okuma yazma bilmezdi; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu. Nine her mektubu önce öper, zarfını da yastığının altında saklardı. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi.\n\nOkuma bilmeyen nine, mektup okunmadan neyi, nasıl anladı?",
+ "caption": "Zeka sorusu: Yıl 1994. Defne'nin babaannesi Zeliha Nine okuma yazma bilmezdi; askerdeki oğlu Yusuf'un mektuplarını ona komşu kızı Gül okurdu. Nine her mektubu önce öper, sonra yastığının altında saklardı. Mart ayında aynı kışladan yine bir zarf geldi. Nine zarfı eline alır almaz ağlamaya başladı. Gül mektubu okudu: \"Anneciğim, merak etme, çok iyiyim, ellerinden öperim.\" Nine yine de haklıydı: Yusuf'un başı dertteydi.\n\nOkuma bilmeyen nine, mektup okunmadan neyi, nasıl anladı?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -40,7 +40,7 @@
     "id": "a3",
     "who": "defne",
     "gap": 0.5,
-    "text": "Her mektubu önce öper, zarfını yastığının altında saklardı.",
+    "text": "Her mektubu önce öper, sonra yastığının altında saklardı.",
     "not": "Anlatıcı"
    },
    {
@@ -139,14 +139,14 @@
   "HASTANE"
  ],
  "cevapsiz": {
-  "kesim": 43.634,
-  "kart": 54.512,
+  "kesim": 43.544,
+  "kart": 54.422,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "fcb2e714",
-  "tarih": "2026-12-06",
-  "not": "6 Ara: çocuk sesi kaldırıldı (söz yetişkine geçti); koordinatör şeridi gözle kontrol etti"
+  "sha": "63341514",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: yastık altındaki zarf destesi yakın çekimi ve sayaçtaki 1994 dönüşü kaldırıldı; a3 'zarfını' yerine 'sonra' (ipucu göze sokulmasın)"
  }
 }

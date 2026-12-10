@@ -17,7 +17,7 @@
   "Dün düz park etti, bugün yamuk.",
   "Arabaya kimse dokunmadı. Nasıl?"
  ],
- "caption": "Zeka sorusu: Ocak ayı. Pazartesi sabah Hikmet Bey arabasını iş yerinin otoparkına, öbür arabaların hizasına dümdüz park etti. Akşam komşusunun arabasıyla eve döndü; kendi arabası otoparkta kaldı. Salı öğlen otoparka geldiğinde herkes gülüyordu: arabası iki park yerinin ortasında, çizgiye yamuk basıyordu. Arabaya kimse dokunmamıştı. Çizgiler yıllardır aynı yerde duruyor, kimse boya yapmadı.\n\nNe olmuştu?",
+ "caption": "Zeka sorusu: Ocak ayı. Pazartesi sabah Hikmet Bey arabasını iş yerinin otoparkına dümdüz park etti. Akşam komşusunun arabasıyla eve döndü; kendi arabası otoparkta kaldı. Salı öğlen otoparka geldiğinde herkes gülüyordu: arabası iki park yerinin ortasında, çizgiye yamuk basıyordu. Arabaya kimse dokunmamıştı. Çizgiler yıllardır aynı yerde duruyor, kimse boya yapmadı.\n\nNe olmuştu?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -34,7 +34,7 @@
     "who": "hikmet",
     "gap": 0.75,
     "rate": "+0%",
-    "text": "Ocak ayıydı. Öbür arabaların hizasına park ettim."
+    "text": "Ocak ayıydı. Sabah geldim, arabamı park ettim."
    },
    {
     "id": "h2b",
@@ -157,14 +157,14 @@
   "yan yana dizil"
  ],
  "cevapsiz": {
-  "kesim": 36.289,
-  "kart": 44.478,
+  "kesim": 36.438,
+  "kart": 44.627,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "db131a1a",
-  "tarih": "2026-12-06",
-  "not": "Koordinatör göz denetimi 6 Ara: kar hiçbir karede yok, pazartesi zemin görünmüyor, salı çizgiler net; ikinci göz 5–9, düzeltmeler temas kâğıdında kontrol edildi."
+  "sha": "5fdd1f86",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. h2 ve açıklama gevşetildi (Ocak ayıydı. Sabah geldim, arabamı park ettim.); şerit gözle denetlendi."
  }
 }

@@ -70,3 +70,7 @@ Düzeltilenler: fotoğraf Hikmet'in ve Defne'nin elinde yüz hizasındaydı, ağ
 Bağımsız göz: gece, kesilmiş film üzerinde yapılacak.
 
 **Görsel-mantık düzeltmesi (4 Ara, kullanıcı notu):** Kare 0'da fotoğraf zarftadır; Cevdet Usta zarfı uzatır, Hikmet Bey 1,0–2,5 sn arasında fotoğrafı zarftan çekip çıkarır. Vesikalık gerçek vesikalık oranında (78×100), beyaz kenarlı, çerçevesiz; baş büyük, kadraj omuz hizasında kesilir; `asim()` ve çevrilmeme kuralı aynı. Necmi planında Defne fotoğrafı göğüs hizasına kaldırır, Necmi'nin işaret parmağı fotoğrafa değer (kol Defne'nin önünde yeniden çizilir).
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Sayacın son 4,4 saniyesindeki ikinci vesikalık yakın çekimi (`fotoIns2`) kaldırıldı. Sayaç on saniye boyunca Hikmet + Defne + Necmi planında kalır (itme sayacın sonuna uzar); fotoğraf Defne'nin elinde arka yüzüyle durur. İlk kısa yakın çekim (h1 sonrası) yerinde. Söz değişmedi.

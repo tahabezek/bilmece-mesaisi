@@ -256,7 +256,7 @@ export function build(ep, tl) {
   tm.hik2Kes = tm.h3 - 0.15;
   tm.soruKes = tm.c3 - 0.15;
   tm.sayKes = cd0 + 0.1;
-  tm.foto2Kes = cd - 4.4;
+  tm.foto2Kes = tm.buldum - 0.05;   // (10 Ara) sayaçtaki ikinci fotoğraf yakın çekimi kaldırıldı: ipucu göze sokulmasın; itme sayacın sonuna uzar
   tm.cevap0 = T('d3>') + 0.15;
   const film = H.sahneler([
     { id: 'giris', t0: 0, cam: [[0, ...KAM.giris], [tm.c0s, 1.26, 600, 1110], [tm.fotoKes - 0.1, 1.3, 610, 1100]] },
@@ -268,7 +268,6 @@ export function build(ep, tl) {
     { id: 'hikmet2', t0: tm.hik2Kes, cam: [[0, ...KAM.hikmet2], [tm.soruKes - 0.1, 1.46, 636, 1012]] },
     { id: 'soru', t0: tm.soruKes, cam: [[0, ...KAM.soru], [tm.sayKes - 0.1, 1.32, 524, 1058]] },
     { id: 'sayac', t0: tm.sayKes, cam: [[0, ...KAM.sayac]] },
-    { id: 'fotoIns2', t0: tm.foto2Kes, ins: true, cam: [[0, ...KAM.ins]] },
     { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...KAM.buldum]] },
     { id: 'cevap', t0: tm.cevap0, cam: [[0, ...KAM.giris], [tm.end - 0.2, 1.24, 655, 1120]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },

@@ -59,3 +59,7 @@ Sayaç (ikili plan, %10 doğrusal itme): Defne bardağı iki eliyle tutar, yukar
 - Sızıntı: ekranda yazı yalnız kart, altyazı, rozet ve sayaç; "sessiz/sus/ses çıkar" hiçbir yerde yok (cevap satırları kesimden sonra).
 - Görsel-mantık: ofis boş (askıda tek palto, kapalı monitör, itilmiş sandalye), akşam ışığı ve saat 17.49 sürekli; gürültü kaynağı (telefon, radyo, kalabalık) hiçbir karede yok. Cevap öğrenildiğinde sahne "ofis gerçekten sessizdi" ile tutarlı. Bardaklar ve çaydanlık sahneden sahneye aynı yerde.
 - Düzeltilenler: yakın planlarda öbür karakterin yarım başı kenarda kalıyordu (yakın planlarda çizilmez); masa Necmi'nin jest yapan elini örtüyordu (masa arkaya alındı); bardaklar kalça hizasında ve okunmuyordu (göğüs hizası, 1,75x); "uçup gider" eli kulağa gidiyordu (ses ipucu gibi okunurdu, göğüs önünde açılan avuca çevrildi).
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Sayacın son 4,8 saniyesindeki insansız pencere + çaydanlık planı (`ins`) kaldırıldı; sayaç Necmi + Defne ikilisinde biter (itme sayacın sonuna uzar). Açıklama metninden "ofiste kimse kalmamış" çıkarıldı (ortamın sessizliğini yazıyla söylüyordu). Söz değişmedi.

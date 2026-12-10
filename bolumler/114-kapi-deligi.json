@@ -17,7 +17,7 @@
   "Bilezik kayıp, kapı zorlanmamış.",
   "Kim aldı? Hikmet nereden anladı?"
  ],
- "caption": "Zeka sorusu: Hikmet Bey'in yaşlı annesi bütün gün evde yoktu. Akşam döndüğünde komodinin üstündeki altın bileziği yerinde değildi; kapı zorlanmamıştı. Evin anahtarı yalnız iki kişide vardı: borçları herkesçe bilinen yeğen Tolga'da ve çiçekleri sulayan kapıcı Hasan'da. Tolga o gün hiç uğramadığını söyledi. Kapıcı Hasan: \"Üçte faturayı getirdim, zile bastım, açan olmadı. Sonra kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.\" Hikmet Bey bileziği kimin aldığını o an anladı.\n\nBileziği kim aldı, Hikmet Bey nereden anladı?",
+ "caption": "Zeka sorusu: Hikmet Bey'in yaşlı annesi bütün gün evde yoktu. Akşam döndüğünde komodinin üstündeki altın bileziği yerinde değildi; kapı zorlanmamıştı. Evin anahtarı yalnız iki kişide vardı: borçları herkesçe bilinen yeğen Tolga'da ve çiçekleri sulayan kapıcı Hasan'da. Kapıcı Hasan: \"Üçte faturayı getirdim, zile bastım, açan olmadı. Sonra kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.\" Tolga ise o gün hiç uğramadığını söyledi. Hikmet Bey bileziği kimin aldığını anladı.\n\nBileziği kim aldı, Hikmet Bey nereden anladı?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -45,15 +45,6 @@
     "tts": "Evin anahtarı yalnız iki kişide var: Tolgada ve kapıcı Hasanda."
    },
    {
-    "id": "t1",
-    "who": "hikmet",
-    "gap": 0.45,
-    "rate": "+4%",
-    "pitch": "+18Hz",
-    "text": "Ben bugün hiç uğramadım amca! Borcum var diye hırsız mı oldum?",
-    "not": "Tolga (yan karakter, yeğen): sahnede who = b114_tolga; ses Ahmet +18 Hz, +4%"
-   },
-   {
     "id": "s1",
     "who": "hikmet",
     "gap": 0.5,
@@ -71,6 +62,15 @@
     "text": "Sonra kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı.",
     "not": "Kapıcı Hasan",
     "tts": "Sonra, kapı deliğinden içeri baktım: salon bomboştu, perdeler de kapalıydı."
+   },
+   {
+    "id": "t1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "rate": "+4%",
+    "pitch": "+18Hz",
+    "text": "Ben bugün hiç uğramadım amca! Borcum var diye hırsız mı oldum?",
+    "not": "Tolga (yan karakter, yeğen): sahnede who = b114_tolga; ses Ahmet +18 Hz, +4%"
    },
    {
     "id": "h3",
@@ -133,8 +133,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "4269674a",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: bağımsız göz UYGUN; saat/ağız, ara duvar, sulama kabı, sayaçta fatura düzeltildi; i2 ve s2 sesi yeniden üretildi (whisper doğru)"
+  "sha": "3c7b606b",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. Sıra Hasan→Tolga oldu, perde planı ve Hikmet'in işaret eden kolu kalktı, açıklama gevşetildi; şerit gözle denetlendi."
  }
 }

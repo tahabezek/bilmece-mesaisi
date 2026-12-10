@@ -435,7 +435,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
 });
 
 // Altyazı sert çıkar: motorun son 0,12 sn'lik yarı saydam sönmesi (bölünen satırın ilk parçasında da) hiç çizilmez
-const SPLIT = { h3: 6, s1: 2, h4: 6 };
+const SPLIT = { h3: 6, s1: 2, h4: 7 };
 function sonmede(tl, t) {
   const cap = captionAt(tl, t); if (!cap) return false;
   if (cap.left < 0.12) return true;
@@ -632,7 +632,7 @@ function sahne(K, t, S, B) {
     const duz = 0; void om0;
     saCiz = () => {
       const c = oyna(K, t, tlS, SA, p, o); esarp(K, p);
-      const om = H.eklem(SA, p, 'shL'); bez(K, [om[0] + 6, om[1] + 18], 0.85, 1.2 + 0.15 * Math.sin(TAU * seg(t, tm.sayac + 1.7, 1.0)));
+      const om = H.eklem(SA, p, 'shL'); bez(K, [om[0] + 6, om[1] + 18], 0.85, 1.2);   // (10 Ara) sayaçta bez kıpırdamaz: ipucu göze sokulmasın
       if (duz > 0.5) c.tut('L');
     };
   }

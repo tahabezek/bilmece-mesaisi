@@ -348,7 +348,7 @@ export function build(ep, tl) {
     a1: T('a1'), a1eli: T('a1:3'), a1neden: T('a1:6'), a1s: T('a1>'),
   };
   tm.gecmisKes = tm.h2 - 0.3; tm.ins20 = tm.h2s - 0.3; tm.sinifKes = tm.h3 - 0.3; tm.ins70 = tm.lacivert - 0.15;
-  tm.bugunKes = tm.h4 - 0.25; tm.adaKes = tm.a1 - 0.25; tm.insKes = cd - 4.6;
+  tm.bugunKes = tm.h4 - 0.25; tm.adaKes = tm.a1 - 0.25; tm.insKes = tm.buldum - 0.05;   // (10 Ara) sayaçta mektebe dönüş kaldırıldı: ipucu göze sokulmasın; sayaç dede + Ada planında biter
   const K0 = {
     bugun: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.28, 540, 600),
     mektep: kadraj([[DC, X.cocuk]], 1.3, 540, 690),
@@ -368,7 +368,6 @@ export function build(ep, tl) {
     { id: 'ins70', t0: tm.ins70, dunya: 'ins', gecmis: true, kisa: true, cam: [[0, 1, 540, 960], [tm.bugunKes - 0.05, 1.05, 540, 960]] },
     { id: 'bugun2', t0: tm.bugunKes, dunya: 'oda', kay: [30, 0], cam: [[0, ...it(K0.bugun2, 1, -20)], [tm.adaKes - 0.1, ...it(K0.bugun2, 1.04, 0)]] },
     { id: 'ada', t0: tm.adaKes, dunya: 'oda', cam: [[0, ...K0.ada]] },
-    { id: 'mson', t0: tm.insKes, dunya: 'mektep', gecmis: true, cam: [[0, ...K0.mson]] },
     { id: 'buldum', t0: tm.buldum - 0.05, dunya: 'oda', kisa: true, cam: [[0, ...K0.buldum]] },
     { id: 'cevap', t0: tm.cevap, dunya: 'oda', cam: [[0, ...K0.bugun2], [tm.end - 0.2, ...it(K0.bugun2, 1.03)]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },

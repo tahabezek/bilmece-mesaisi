@@ -10,7 +10,7 @@ Kare 0: kart; Hikmet dede iki eliyle sıcak bir köy ekmeği (somun) tutuyor, ya
 
 **1964, köy fırını, sabah (geri dönüş, anlatıcı balonu kuyruksuz).** Sağda taş fırın: açık dükkân ağzı, içeride kemerli fırın ağzında ateş, rafta somunlar, tahta tezgâhta buharı tüten ekmekler. Solda tepeler ve otlayan koyunlar. Hap "1964". Fırıncı Rıza (beyaz takke, önlük, kalın bıyık) tezgâhın arkasında; çoban Musa (kasket, kepenek, elinde kıvrık uçlu çoban sopası) tezgâhın önünde. "Musa her sabah veresiye bir ekmek alır": "ekmek"te somun Rıza'nın elinden Musa'nın eline geçer. "ay sonunda öderdi": ikisi birbirine başını sallar.
 
-**Ay sonu.** Hap "AY SONU". Rıza yakın: "Otuz"da avucunu tezgâha vurur, "Sen eksik sayarsın"da ellerini beline koyup başını sallar. Musa yakın, avucunda bozuk paralar: "Yirmi yedi aldım Rıza! Sen fazla sayarsın." ("Sen"de başıyla Rıza'yı gösterir.) İkili plan, ikisi birbirine sırt dönmüş (yandan; Musa sola, Rıza sağa bakar), küs: "Ayrı ayrı çentik tutsalar iki sayı çıkacaktı;" (ikisi de parmaklarıyla sayar, "iki sayı"da baş dönmeden göz ucuyla birbirine bakar) "ikisinin de güvendiği kimse yoktu." (ikisi de düşünür, Rıza omuz silker).
+**Ay sonu.** Hap "AY SONU". Rıza yakın: "Otuz"da avucunu tezgâha vurur, "Sen eksik sayarsın"da ellerini beline koyup başını sallar. Musa yakın, avucunda bozuk paralar: "Yirmi yedi aldım Rıza! Sen fazla sayarsın." ("Sen"de başıyla Rıza'yı gösterir.) İkili plan, ikisi birbirine sırt dönmüş (yandan; Musa sola, Rıza sağa bakar), küs: "Ayrı ayrı hesap tutsalar iki sayı çıkacaktı;" (ikisi de parmaklarıyla sayar, "iki sayı"da baş dönmeden göz ucuyla birbirine bakar) "ikisinin de güvendiği kimse yoktu." (ikisi de düşünür, Rıza omuz silker).
 
 **Bugün.** Kamera soldan sağa. Dede, elinde tek, bütün, yontulmamış bir değnek: "Bir değnek" (değneği hafifçe kaldırıp bakar) "ve bir çakıyla" (yeleğinin cebinden kapalı bir çakı çıkarır) "öyle bir yol buldular ki bir daha hiç kavga etmediler." (Ada'ya gülümser.) Sert kesme, dede ile Ada daha yakın; dede torununa sorar: "Ada, sence bir değnek ve bir çakıyla kavgayı nasıl bitirdiler?" ("değnek"te değneği hafifçe kaldırıp ona bakar, Ada da değneğe bakar; Ada'nın ağzı kapalı, sonunda düşünür.)
 
@@ -45,7 +45,7 @@ Sayaç: aynı plan, doğrusal itme 1,42 → 1,52x; dede değneği elinde ağır 
 | h2 | Hikmet (anlatıcı) | Musa her sabah veresiye bir ekmek alır, ay sonunda öderdi. | 10 | 5,12–8,90 |
 | r1 | Rıza | Otuz ekmek aldın Musa! Sen eksik sayarsın. | 7 | 9,80–12,92 |
 | m1 | Musa | Yirmi yedi aldım Rıza! Sen fazla sayarsın. | 7 | 13,27–16,43 |
-| h3 | Hikmet (anlatıcı) | Ayrı ayrı çentik tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu. | 12 | 17,03–22,18 |
+| h3 | Hikmet (anlatıcı) | Ayrı ayrı hesap tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu. | 12 | 17,03–22,18 |
 | h4 | Hikmet | Bir değnek ve bir çakıyla öyle bir yol buldular ki bir daha hiç kavga etmediler. | 15 | 22,88–27,66 |
 | a1 | Hikmet | Ada, sence bir değnek ve bir çakıyla kavgayı nasıl bitirdiler? | 10 | 28,11–31,98 |
 | d3 | Hikmet | Buldum! Değneği boyuna ikiye yardılar. (arşiv) | 5 | 42,28–45,07 |
@@ -55,3 +55,7 @@ Sayaç: aynı plan, doğrusal itme 1,42 → 1,52x; dede değneği elinde ağır 
 **Süre:** "Buldum!" öncesi 72 kelime (sınır 80). "Buldum!" 42,28 sn (sınır 48). Kesilmiş film ≈ 44,5 sn (kesim 42,16 + takip kartı).
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Çerçeveyi Hikmet dede torunu Ada'ya anlatır (117'deki dede-torun ikilisi). Kavga sayılarla somutlaştı (Rıza "otuz", Musa "yirmi yedi"). h4 belgede "Bir değnek, bir çakıyla" idi; whisper "değnek"i "denek" duyduğu için "Bir değnek ve bir çakıyla" diye kuruldu ve doğrulandı. h3'te "güvendikleri" "güvenlikleri" duyulduğu için "ikisinin de güvendiği kimse yoktu" yazıldı. **6 Ara 2026 (çocuk sesi kuralı):** Ada artık konuşmaz; a1, d3, d4, d6 Hikmet'in sesidir (Ahmet, voices.json ayarı). Soru dedenin torununa sorusudur. "Bil bakalım Ada, …" denendi: whisper "Bil"i "Bir", "bakalım Ada"yı "bakalıma da", "değnek"i "DNA'k" duydu; "Ada, sence bir değnek ve bir çakıyla kavgayı nasıl bitirdiler?" bütünüyle doğru duyuldu. İki satırlık balon Ada'nın yüzüne binmesin diye soru planında yüzler 70 px yukarı alındı (1,40x), balon y 1262.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+h3 'Ayrı ayrı hesap tutsalar iki sayı çıkacaktı; ikisinin de güvendiği kimse yoktu.' oldu; açıklamadaki karşılığı da aynı yönde gevşetildi. Görüntüde değişiklik yok. Kulakla kontrol: h3.

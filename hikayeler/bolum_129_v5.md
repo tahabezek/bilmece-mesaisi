@@ -14,7 +14,7 @@ Kaynak: `hikayeler/bolum_127-133.md` § 129 (panel X01). Sahne: `engine/b129.js`
 
 **Babaanne yakın.** Çaydanlık bel hizasında, bezli elinde; babaanne torunlara (kadraj dışı, solda) bakar: "Bakın çocuklar: parayı alan dokunursa bu çaydanlık öter." "Çaydanlık"ta çaydanlığı hafifçe kaldırır. Sonra bir adım sağa kayar, çaydanlığı kapı aralığından kilerin rafına bırakır (aralığa giren kısmı kararır), eli bezle geri gelir.
 
-**Montaj (sabit kadraj, kiler kapısı).** Dört torun tek fonksiyonla, aynı sürede: kollar yanda, bel üstü görünür; soldan girer, kapıya yürür (0,95 sn), karanlığa girer (0,25), içeride kalır (0,35), çıkar (0,25), sağa sofraya doğru yürür (0,9). Sıra Kaan, Emre, Elif, Zeynep; aralar eşit. Kadraj bel üstü (1,6x, dördü için birebir aynı): beller ve eller sedir arkalığının arkasında kalır; gövdeler görünür. "Dört torun tek tek kilere girip çaydanlığı avuçladı, sonra sofraya oturdu." / "Çaydanlık bir kez bile ötmedi."
+**Montaj (sabit kadraj, kiler kapısı).** Dört torun tek fonksiyonla, aynı sürede: kollar yanda, bel üstü görünür; soldan girer, kapıya yürür (0,95 sn), karanlığa girer (0,25), içeride kalır (0,35), çıkar (0,25), sağa sofraya doğru yürür (0,9). Sıra Kaan, Emre, Elif, Zeynep; aralar eşit. Kadraj bel üstü (1,6x, dördü için birebir aynı): beller ve eller sedir arkalığının arkasında kalır; gövdeler görünür. "Dört torun tek tek kilere girip çıktı, sonra sofraya oturdu." / "Çaydanlık bir kez bile ötmedi."
 
 **Sofra (geniş).** Dört torun yan yana oturuyor, yüzler ayrık; masa göğüs hizasından keser, eller masanın altında. Masa üstten görünür, tabak tabak dolu (baklava, sarma, ekmek, meyve, çay). Babaanne ortada, çocukların arkasında ayakta, bez omzunda. "Babaanne sofraya şöyle bir baktı": başı sofranın bir ucundan öbürüne gezer. Babaanne: "Bayram parasını Emre aldı." Dört çocuk aynı anda, aynı ifadeyle şaşırır; kamera kaymaz. Anlatıcı: "Çaydanlık hiç ötmedi. Babaanne nasıl anladı?"
 
@@ -47,7 +47,7 @@ Sayaç: aynı plan, masanın ortasına doğrusal itme (1,28 → 1,34x; Emre'ye d
 | h2 | Anlatıcı | Evde dört torun vardı: Emre, Zeynep, Kaan ve Elif. | 9 | 4,19–7,73 |
 | h3 | Anlatıcı | Babaanne, odun ocağında kullandığı eski düdüklü çaydanlığı karanlık kilerin rafından indirdi. | 12 | 8,23–13,66 |
 | s1 | Saniye Babaanne | Bakın çocuklar: parayı alan dokunursa bu çaydanlık öter. | 8 | 14,11–17,79 |
-| h4 | Anlatıcı | Dört torun tek tek kilere girip çaydanlığı avuçladı, sonra sofraya oturdu. | 11 | 18,79–23,35 |
+| h4 | Anlatıcı | Dört torun tek tek kilere girip çıktı, sonra sofraya oturdu. | 11 | 18,79–23,35 |
 | h5 | Anlatıcı | Çaydanlık bir kez bile ötmedi. | 5 | 23,75–25,73 |
 | h6 | Anlatıcı | Babaanne sofraya şöyle bir baktı. | 5 | 26,63–28,87 |
 | s2 | Saniye Babaanne | Bayram parasını Emre aldı. | 4 | 29,32–31,20 |
@@ -59,3 +59,7 @@ Sayaç: aynı plan, masanın ortasına doğrusal itme (1,28 → 1,34x; Emre'ye d
 **Süre:** "Buldum!" öncesi 66 kelime (sınır 80). "Buldum!" 45,38 sn (sınır 48). Kesilmiş film ≈ 47,6 sn.
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Babaannenin şart cümlesi TTS için "Bakın çocuklar:" ile başlar (satır P ile başlamasın). "Parayı Emre aldı" → "Bayram parasını Emre aldı" (P ile başlamasın, üç kelimelik satır yutulmasın). Anlatıcı Hikmet Bey'in sesi; Hikmet ekranda yok.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+h4 'Dört torun tek tek kilere girip çıktı, sonra sofraya oturdu.' oldu; açıklamada da aynı cümle. Babaannenin elindeki bezin dikkat çeken sallanması kaldırıldı (bez sabit duruyor). Kulakla kontrol: h4.

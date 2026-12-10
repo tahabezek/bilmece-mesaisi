@@ -185,7 +185,7 @@ export function build(ep, tl) {
   };
   tm.K0 = K0;
   tm.necK = tm.n2 - 0.15; tm.defK = tm.d1 - 0.2; tm.ikiK = tm.n4 - 0.35; tm.def2K = tm.d2 - 0.2; tm.nec2K = tm.n3 - 0.2;
-  tm.iki2K = tm.n5 - 0.2; tm.def3K = tm.dq - 0.25; tm.insK = cd - 4.8;
+  tm.iki2K = tm.n5 - 0.2; tm.def3K = tm.dq - 0.25; tm.insK = tm.buldum - 0.05;   // (10 Ara) sayaçtaki insansız pencere planı kaldırıldı; sayaç ikili planda biter
   const film = H.sahneler([
     { id: 'grup', t0: 0, cam: [[0, ...K0.grup]], itme: [1.045, -6, 8] },
     { id: 'nec', t0: tm.necK, cam: [[0, ...K0.nec]], itme: [1.03, 4, 0] },
@@ -196,7 +196,6 @@ export function build(ep, tl) {
     { id: 'iki2', t0: tm.iki2K, cam: [[0, ...K0.ikili]], itme: [1.03, 0, 4] },
     { id: 'def3', t0: tm.def3K, cam: [[0, ...K0.def]], itme: [1.03, -4, 0] },
     { id: 'sayac', t0: tm.sayac, cam: [[0, ...K0.ikili]] },
-    { id: 'ins', t0: tm.insK, ins: true, cam: [[0, ...K0.ins]] },
     { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...K0.def]] },
     { id: 'cevap', t0: tm.cevap, cam: [[0, ...K0.grup]], itme: [1.03, 0, 0] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },

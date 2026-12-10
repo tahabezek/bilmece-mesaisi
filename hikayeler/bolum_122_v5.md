@@ -58,3 +58,7 @@ Sayaç: aynı plan, doğrusal itme; dede kalemi parmaklarında ağır ağır çe
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Çerçeveyi Hikmet dede torunu Ada'ya anlatır. h3'te whisper "her gün lacivert"i "nacivert" duyduğu için cümle "her gün elimin kenarı lacivert olurdu" diye kuruldu ve doğrulandı. Soru Ada'nın dedeye sorusudur; "Dedenin eli neden hiç mürekkebe bulanmıyordu?" sırasıyla söylenince whisper "eli neden"i "eline neden" duydu; "Dede, peki dedenin eli hiç mürekkebe neden bulanmıyordu?" diye kuruldu ve doğru duyuldu.
 
 **6 Ara 2026 (çocuk sesi kuralı):** Ada artık konuşmaz; a1, d3, d4, d6 Hikmet'in sesidir. Soru dedenin torununa sorusudur ve h1'in sözünü yineler. Denemeler: "Bil bakalım Ada, dedemin eli hiç mürekkebe neden bulanmıyordu?" → whisper "Bir bakalımada … bulamıyordu"; "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı?" doğru duyuldu. d4'te Ahmet'in "ıslak satıra hiç değmiyordu"su "diyemiyordu" duyuldu; "ıslak satırın üstünden hiç geçmiyordu" doğru duyuldu (anlam aynı). Soru balonu iki parçadır (a1: 4) ve y 1262'de; iki satırlı parça güvenli alanda kalır.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Sayacın son 4,6 saniyesindeki 1920 mektebine dönüş planı (`mson`, yazan fesli çocuğa yakın kadraj) kaldırıldı: dönem ipucu sözle, "1920" hapıyla ve mektep sahnesiyle zaten bir kez veriliyor. Sayaç on saniye boyunca dede + Ada planında kalır (itme sayacın sonuna uzar). Söz değişmedi.

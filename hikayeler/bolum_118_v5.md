@@ -8,7 +8,7 @@ Kaynak: `hikayeler/bolum_113-123.md` § 118 (panel M08). Sahne: `engine/b118.js`
 
 **Altı ay önce, gündüz (geri dönüş, anlatıcı balonu kuyruksuz).** Hap "ALTI AY ÖNCE". Ayşe kırmızı kurdeleli gitarı iki eliyle uzatır, Nehir şaşkın ve sevinçli alır, göğsüne bastırır: "Gitarı ona annesi Ayşe altı ay önce almıştı." Yakın ikili: Nehir'in sırtında gitar çantası; Ayşe katlı ders parasını uzatır, Nehir alıp başını sallar: "Her ay ders parasını da o veriyordu."
 
-**Bir akşam (bugün).** Ayşe çayıyla kapalı kapının önünde; kapıya eğilip dinler, vızıltılı akorda yüzünü buruşturup gülümser: "Bir akşam, kapının arkasından yine o acemi gitar sesi geliyordu." Insert: duvar saati 20.55'ten ilerler, "dolunca"da tek tıkla 21.00; gitar o an susar. Geniş plan: kapı açılır, Nehir soldan sağa yürüyüp annesinin yanına oturur: "Saat dolunca Nehir, annesinin yanına oturdu." Yakın ikili (kanepe): Ayşe kızının elini avucuna alır, öbür eliyle elinin üstünü sever (avuç ve bilek düzeyinde; parmak uçlarına yakın plan yok): "Annesi kızının elini avucuna aldı, bir süre sevdi." Ayşe başını kaldırır, gülümser: "Bu sesler telefondan mı geliyor, kızım?" Nehir donakalır (ağzı kapalı), kapısına bakar, sonra mahcup annesine döner. Anlatıcı: "Ayşe, kızının çalmadığını nereden anladı?"
+**Bir akşam (bugün).** Ayşe çayıyla kapalı kapının önünde; kapıya eğilip dinler, vızıltılı akorda yüzünü buruşturup gülümser: "Bir akşam, kapının arkasından yine o acemi gitar sesi geliyordu." Insert: duvar saati 20.55'ten ilerler, "dolunca"da tek tıkla 21.00; gitar o an susar. Geniş plan: kapı açılır, Nehir soldan sağa yürüyüp annesinin yanına oturur: "Saat dolunca Nehir, annesinin yanına oturdu." Yakın ikili (kanepe): Ayşe kızının elini avucuna alır, öbür eliyle elinin üstünü sever (avuç ve bilek düzeyinde; parmak uçlarına yakın plan yok): "Annesi kızının elini tuttu, bir süre konuşmadı." Ayşe başını kaldırır, gülümser: "Bu sesler telefondan mı geliyor, kızım?" Nehir donakalır (ağzı kapalı), kapısına bakar, sonra mahcup annesine döner. Anlatıcı: "Ayşe, kızının çalmadığını nereden anladı?"
 
 Sayaç (31,89'dan): aynı plan, iki yüze doğrusal itme 1,38 → 1,45x; eller sayaç bandının altında kalır. Nehir annesine, kapıya bakar, başını yana eğip dudak büker; Ayşe bilmiş tebessümle başını sallar; Nehir mahcup gülümseyip başını annesinin omzuna yaslar, Ayşe güler. (Kesim.)
 
@@ -44,7 +44,7 @@ Sayaç (31,89'dan): aynı plan, iki yüze doğrusal itme 1,38 → 1,45x; eller s
 | h3 | Anlatıcı | Her ay ders parasını da o veriyordu. | 7 | 10,72–12,87 |
 | h4 | Anlatıcı | Bir akşam, kapının arkasından yine o acemi gitar sesi geliyordu. | 10 | 13,97–18,15 |
 | h5 | Anlatıcı | Saat dolunca Nehir, annesinin yanına oturdu. | 6 | 18,90–21,82 |
-| h6 | Anlatıcı | Annesi kızının elini avucuna aldı, bir süre sevdi. | 8 | 22,22–25,62 |
+| h6 | Anlatıcı | Annesi kızının elini tuttu, bir süre konuşmadı. | 8 | 22,22–25,62 |
 | a1 | Ayşe | Bu sesler telefondan mı geliyor, kızım? | 6 | 26,22–28,67 |
 | h7 | Anlatıcı | Ayşe, kızının çalmadığını nereden anladı? | 5 | 29,37–31,89 |
 | d3 | Anlatıcı | Buldum! Nehir'in parmak uçları yumuşacıktı. (arşiv) | 5 | 42,19–45,22 |
@@ -56,3 +56,7 @@ Sayaç (31,89'dan): aynı plan, iki yüze doğrusal itme 1,38 → 1,45x; eller s
 **6 Ara (YAYIN_KURALLARI §4, çocuk seslendirilmez):** Açılış repliği Nehir'den Ayşe'ye geçti ("Hadi kızım, saat sekiz oldu!"); Nehir gitarıyla karşılık verir, konuşmaz. Sonraki zamanlar 0,13 sn kaydı; "Buldum!" 42,32.
 
 **Belgeye göre değişenler (şartlar ve cevap aynı):** Anlatıcı Hikmet Bey'in sesi (kısa çerçeve yerine yalnız ses). Soru anlatıcıya sordurulur ("Ayşe, kızının çalmadığını nereden anladı?"); belgedeki "Ayşe nereden anladı?" sorusunu açar, cevabı söylemez.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+h6 'Annesi kızının elini tuttu, bir süre konuşmadı.' oldu (parmak uçlarına dair söz kalktı). Açıklamada da aynı gevşetme. Anne kızının elini yalnız h6 boyunca tutuyor; soru sorulurken ve sayaç boyunca eller dizlerde, el ele plan yeniden gösterilmiyor. Kulakla kontrol: h6.

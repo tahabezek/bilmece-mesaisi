@@ -51,3 +51,7 @@ Sayaç (aynı plan, doğrusal itme 1,38 → 1,44x): Hikmet Bey eli çenede taba�
 **Taslağa göre değişenler (şartlar ve cevap aynı):** Tolga'nın borcu kendi savunmasıyla bir sözde kurulur ("Borcum var diye hırsız mı oldum?"). Annenin yokluğu "teyzendeydim" ile verilir. TTS için: "kız kardeşimdeydim" ("kardeşimde edim" duyuldu) ve "yeğenim" ("yenim" duyuldu) çıkarıldı; "Amca," satır başından sona alındı ("Anca" duyuluyordu). Hasan'ın repliği belgedeki sözle birebir, iki satıra bölündü.
 
 **Düzeltme (4 Ara, bağımsız göz + whisper):** s2'de whisper satır başındaki "Kapı deliğinden"i her denemede "Kadeliğinden" duyuyordu; satır "Sonra kapı deliğinden…" oldu (TTS metni "Sonra, kapı deliğinden…"; whisper: "Sonra kapı deliğinden içeri baktım…"), açıklama metnindeki Hasan sözü de aynı. Sulama kabı sahneden çıktı (izleyici "o gün çiçekleri sulamak için zaten girmiştir" demesin; çiçek sulayan kapıcı yalnız sözde). Hikmet Bey son planda ve sayaçta faturayı tutmaz (Hasan'a işaret gibi okunmasın). Zaman: h3 26,19; "Buldum!" 38,78 sn.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Kapıcı Hasan'ın sözü artık Tolga'dan önce geliyor; ipucu son söz olarak kulakta kalmıyor. Hasan konuşurken kapalı perdeye kesen ayrı plan ve Hikmet'in perdeyi gösteren kolu kaldırıldı; perde geniş planın dekorunda bir kez görünüyor. Durgun saniyeyi doldurmak için Hasan 'açan olmadı' derken başını iki yana sallıyor. Açıklama metni de aynı sırayla yeniden yazıldı. Yeni seslendirme yok; yalnız replik sırası değişti.
