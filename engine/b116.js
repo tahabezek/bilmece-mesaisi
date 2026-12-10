@@ -290,8 +290,10 @@ function kolUstu(K, t, key, p, cizKarakter) {
   const { ctx } = K; ctx.save(); ctx.beginPath();
   for (const [a, b] of [[sh, el], [el, hd]]) {
     const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L * r, ny = dx / L * r;
-    ctx.moveTo(a[0] + nx, a[1] + ny); ctx.lineTo(b[0] + nx, b[1] + ny); ctx.lineTo(b[0] - nx, b[1] - ny); ctx.lineTo(a[0] - nx, a[1] - ny); ctx.closePath();
+    // (10 Ara, görüntü düzeltmesi) dörtgenler yaylarla aynı yönde dolanır; ters yönde 'nonzero' kırpma dirsekte delik açıyordu
+    ctx.moveTo(a[0] + nx, a[1] + ny); ctx.lineTo(a[0] - nx, a[1] - ny); ctx.lineTo(b[0] - nx, b[1] - ny); ctx.lineTo(b[0] + nx, b[1] + ny); ctx.closePath();
   }
+  ctx.moveTo(sh[0] + r, sh[1]); ctx.arc(sh[0], sh[1], r, 0, TAU);   // omuz başı: kırpma kenarı kolun kendi çizgisinde kalsın
   ctx.moveTo(el[0] + r, el[1]); ctx.arc(el[0], el[1], r, 0, TAU);
   ctx.moveTo(hd[0] + r * 1.3, hd[1]); ctx.arc(hd[0], hd[1], r * 1.3, 0, TAU);
   ctx.clip('nonzero');

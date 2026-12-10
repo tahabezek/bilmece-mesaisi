@@ -79,3 +79,7 @@ Puanlar: kanca 5 · telefon 7 · hareket 5 · çeşitlilik 6 · kompozisyon 5 ·
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 h2 'Ocak ayıydı. Sabah geldim, arabamı park ettim.' oldu; açıklamada park etme cümlesi sadeleşti. Görüntü ve çapalar aynı (kelime sayısı korunarak). Kulakla kontrol: h2.
+
+## Görüntü düzeltmesi (10 Ara 2026)
+
+Bağımsız göz bulgusu: Hikmet Bey'in tek planında Necmi'nin omzu sağ kenarda yarım duruyordu. Planın kadrajı sola alındı (merkez 300 → 240, 318 → 254); Hikmet Bey ortada, kenarda başka kimse yok. Ses ve metin değişmedi.

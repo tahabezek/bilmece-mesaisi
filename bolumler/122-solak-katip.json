@@ -57,7 +57,7 @@
     "id": "a1",
     "who": "hikmet",
     "gap": 0.45,
-    "text": "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı?",
+    "text": "Ada, sence dedemin eli neden hiç mürekkebe bulanmazdı?",
     "not": "Hikmet dede torununa (ve izleyiciye) sorar; Ada görünür, ağzı kapalı, düşünür (6 Ara: çocuk seslendirilmez)"
    },
    {
@@ -121,8 +121,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "0f2ef925",
+  "sha": "b16a6592",
   "tarih": "2026-12-10",
-  "not": "10 Ara: sayaçta 1920 mektebine dönüş kaldırıldı (ipucu göze sokulmasın); sayaç dede + Ada planında biter"
+  "not": "10 Ara görüntü düzeltmesi: şişeye uzanan el ve şişe kadrajda; soru cümlesi 'neden hiç mürekkebe bulanmazdı' oldu (a1 sesi yeniden üretildi). Kareler gözle kontrol edildi; ses dinlenmedi."
  }
 }

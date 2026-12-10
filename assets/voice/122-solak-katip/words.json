@@ -256,50 +256,50 @@
   "dur": 5.05
  },
  "a1": {
-  "key": "9c66edab83e8",
-  "trimmed": "9c66edab83e8",
-  "wkey": "9c66edab83e8",
-  "heard": "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı.",
+  "key": "0b37dc059c9e",
+  "trimmed": "0b37dc059c9e",
+  "wkey": "0b37dc059c9e",
+  "heard": "Ada, sence dedemin eli neden hiç mürekkebe bulanmazdı.",
   "words": [
    {
     "w": "Ada,",
     "t0": 0.0,
-    "t1": 0.52
+    "t1": 0.54
    },
    {
     "w": "sence",
-    "t0": 0.52,
-    "t1": 0.82
+    "t0": 0.54,
+    "t1": 0.84
    },
    {
     "w": "dedemin",
-    "t0": 0.82,
+    "t0": 0.84,
     "t1": 1.22
    },
    {
     "w": "eli",
     "t0": 1.22,
-    "t1": 1.527
-   },
-   {
-    "w": "hiç",
-    "t0": 1.527,
-    "t1": 1.68
-   },
-   {
-    "w": "mürekkebe",
-    "t0": 1.68,
-    "t1": 2.24
+    "t1": 1.44
    },
    {
     "w": "neden",
-    "t0": 2.24,
-    "t1": 2.44
+    "t0": 1.44,
+    "t1": 1.74
+   },
+   {
+    "w": "hiç",
+    "t0": 1.74,
+    "t1": 2.04
+   },
+   {
+    "w": "mürekkebe",
+    "t0": 2.04,
+    "t1": 2.64
    },
    {
     "w": "bulanmazdı?",
-    "t0": 2.44,
-    "t1": 3.28
+    "t0": 2.64,
+    "t1": 3.3
    }
   ],
   "dur": 3.42

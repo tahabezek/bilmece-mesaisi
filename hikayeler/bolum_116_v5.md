@@ -72,3 +72,7 @@ Sayaç (üçlü grup, doğrusal itme 0,99 → 1,04x; halka ve "SEN DE DÜŞÜN!"
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Hikmet Bey'in "Dur Cemil Bey, o gazeteyi bir aç." repliği cevabın durduğu nesneyi adıyla gösteriyordu; yeni replik: "Dur Cemil Bey, daha bitmedi." (açıklama metni de aynı). Bölümdeki iki efekt de (`swish`) yalnız gazetenin el değiştirdiği anlara bağlıydı; ikisi de kaldırıldı. Sızıntı listesine "GAZETEYİ AÇ" eklendi. Gazetenin verilişi, yemin ve geri alınışı görüntüde aynen duruyor. Kulakla kontrol: h2'nin yeni okunuşu.
+
+## Görüntü düzeltmesi (10 Ara 2026)
+
+Bağımsız göz bulgusu: Cemil Bey gazeteyi koltuğunun altında tutarken dirsekte mercek biçiminde bir delikten gazete görünüyordu (kol kırpmasında dörtgenlerle yayların dolanma yönü tersti). Kırpma yolu düzeltildi, omuz başı eklendi; kol gazetenin üstünde kesintisiz duruyor. Ses ve metin değişmedi.

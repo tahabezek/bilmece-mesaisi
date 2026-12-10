@@ -316,7 +316,8 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
-    if (t < tm.end) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { h1: 3, a1: 4, h2: 6, t1: 5, s2: 5, d4: 6 }, kuyruksuz: id === 'ins' });
+    // (10 Ara, görüntü düzeltmesi) sayaç başlayınca altyazı sert çıkar: sönerken "SEN DE DÜŞÜN!" etiketiyle üst üste biniyordu
+    if (t < tm.end && !(t >= tm.sayac + 0.02 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { h1: 3, a1: 4, h2: 6, t1: 5, s2: 5, d4: 6 }, kuyruksuz: id === 'ins' });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });

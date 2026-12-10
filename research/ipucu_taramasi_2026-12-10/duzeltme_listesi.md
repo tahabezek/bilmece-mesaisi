@@ -11,19 +11,19 @@ otomatik kapılardan geçti, şeritleri gözle denetlendi ve yeniden mühürlend
 
 | Bölüm | Yeni mühür | Yeniden seslendirilen (kulakla kontrol) |
 |---|---|---|
-| 107 | d77150d2 | yok |
-| 114 | 3c7b606b | yok (yalnız replik sırası değişti) |
+| 107 | c9b6025a | yok |
+| 114 | d33a6d25 | yok (yalnız replik sırası değişti) |
 | 115 | 63341514 | a3 |
-| 116 | 538cd312 | h2 |
+| 116 | 459eef95 | h2 |
 | 118 | 2e2bf1e4 | h6 |
 | 119 | cd071a62 | h3 |
-| 121 | 00cd6d5e | k4, h1 |
-| 122 | 0f2ef925 | yok |
+| 121 | 0e8b2b15 | k4, h1 |
+| 122 | b16a6592 | a1 |
 | 125 | 3fd4bcd9 | yok |
-| 129 | 03f6f190 | h4 |
-| 130 | 5fdd1f86 | h2 |
+| 129 | 3015489a | h4 |
+| 130 | a3416f6d | h2 |
 | 132 | 075fd964 | dla, dlb, dsb |
-| 133 | 0d2cb9c6 | h2 |
+| 133 | be2b717a | h2 |
 
 Listeden sapmalar: 114'te perde planı kalkınca bir saniye durgun kaldı; Hasan'a baş sallama eklendi. 132'de dsb de gevşetildi
 ("ortalık aydınlanmadan" kalktı). 133'te h2 boyunca dede ikili planda tuşlamayı sürdürüyor. Ses dinlenmedi; bağımsız göz denetimi yapılmadı.
@@ -85,3 +85,21 @@ Doğrulayıp dokunmadıklarım (ipucuyla ilgisiz, eskiden beri; karar kullanıc�
 - 107: Cevdet'in elindeki zarf 4,8→6,4 kesmesinde kayboluyor. 130: Hikmet'in tek planında Necmi'nin omzu kenarda yarım.
 - Şablon: iki ve üç satırlı altyazıların son satırı y=1420 güvenli alan çizgisinin altına düşebiliyor (ortak motor).
 - Çözülebilirlik notları: 115'te zarfın yazılı yüzü hiç görünmüyor (ipucu yalnız sözde); 130'da kara götüren tek söz "Ocak ayıydı", karelerde kar yok.
+
+## Görüntü düzeltmeleri (10 Ara gece)
+
+Kullanıcı "Evet, düzelt" dedi: yukarıdaki "doğrulayıp dokunmadıklarım" listesindeki eskiden kalma görüntü kusurları giderildi.
+Her biri önce bitmiş videonun karesinde doğrulandı, düzeltmeden sonra yine bitmiş videodan bakıldı.
+
+| Bölüm | Kusur | Düzeltme | Yeni mühür |
+|---|---|---|---|
+| 107 | Zarf, fotoğraf yakın planından sonraki kesmede kayboluyordu. | Usta zarfı karın hizasına indirir; zarf sonraki planlarda sağ elinde kalır, makineye sol el gider. | c9b6025a |
+| 116 | Koltuk altındaki gazete dirsekte mercek biçiminde bir delikten görünüyordu. | Kol kırpma yolunun dolanma yönü düzeltildi, omuz başı eklendi. | 459eef95 |
+| 122 | Şişeye uzanan el ve şişe sağ kenarda kesiliyordu; soru cümlesi aksaktı. | Kadraj genişletilip sağa alındı; "neden hiç mürekkebe bulanmazdı" (a1 yeniden seslendirildi). | b16a6592 |
+| 129 | Torun planında kaydırma çalışmıyor, dördüncü torun kenarda kalıyordu; çaydanlık iki karede kayboluyordu. | Kaydırma kamera kancasına alındı (dört torun görünür); rafa koyma yavaşladı ve derinleşti. | 3015489a |
+| 130 | Hikmet'in tek planında Necmi'nin omzu kenarda yarımdı. | Kadraj sola alındı. | a3416f6d |
+| 114 | Sayaç başlarken sönmekte olan altyazı "SEN DE DÜŞÜN!" etiketiyle üst üste biniyordu. | Sayaç başlayınca altyazı sert çıkar. | d33a6d25 |
+
+Kulakla kontrol: 122 a1 ("Ada, sence dedemin eli neden hiç mürekkebe bulanmazdı?") yeniden üretildi, dinlenmedi.
+Dokunulmayanlar: altyazı son satırının y=1420 altına düşmesi (ortak motor); 114 sayacındaki komodin yakın planı (ipucu değil);
+115 ve 130 çözülebilirlik notları (karar kullanıcının).

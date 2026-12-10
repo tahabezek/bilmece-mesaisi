@@ -375,7 +375,7 @@ export function build(ep, tl) {
   tm.cik1 = tm.gir1 + 0.25 + 0.6;                                // içeride 0,6 sn, çaydanlıkla çıkar
   tm.don1 = tm.cik1 + 0.25; tm.onden = tm.don1 + 0.62;           // geri yürür, önden döner
   // s1: kaldırır; sonra kilerin rafına geri koyar
-  tm.koy = tm.oter + 0.42; tm.birak = tm.koy + 0.34; tm.cek = tm.birak + 0.08;
+  tm.koy = tm.oter + 0.25; tm.birak = tm.koy + 0.48; tm.cek = tm.birak + 0.1;   // (10 Ara, görüntü düzeltmesi) rafa koyma yavaşladı: çaydanlık karanlığa girerken görülür
   // Montaj: dört torun, tek fonksiyon, eşit süre
   tm.mBas = tm.montajKes + 0.22;
   const D = { yIn: 1.0, gir: 0.25, ic: 0.35, cik: 0.25, yOut: 1.0 };
@@ -395,7 +395,7 @@ export function build(ep, tl) {
   const it = (k, f = 1.025, dx = 0, dy = 0) => [k[0] * f, k[1] + dx, k[2] + dy];
   const film = H.sahneler([
     { id: 'giris', t0: 0, cam: [[0, ...K0.giris], [tm.torunKes - 0.1, ...it(K0.giris, 1.04, 10)]] },
-    { id: 'torun', t0: tm.torunKes, cam: [[0, ...K0.torun], [tm.kilerKes - 0.1, ...it(K0.torun, 1.0, 280)]] },
+    { id: 'torun', t0: tm.torunKes, cam: [[0, ...K0.torun]] },   // (10 Ara, görüntü düzeltmesi) kaydırma kamera kancasında: anahtar yay hedefidir, plan bitmeden başlamıyordu
     { id: 'kiler', t0: tm.kilerKes, cam: [[0, ...K0.kiler], [tm.s1Kes - 0.1, ...it(K0.kiler, 1.03, -12)]] },
     { id: 's1', t0: tm.s1Kes, cam: [[0, ...K0.s1], [tm.montajKes - 0.1, ...it(K0.s1, 1.025, 6)]] },
     { id: 'montaj', t0: tm.montajKes, cam: [[0, ...K0.montaj]] },
@@ -416,6 +416,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   drift: 0.008,
   kamera(cam, t, B) {
     const { tm } = S, id = B.sc.id;
+    if (id === 'torun') cam.cx = tm.K0.torun[1] + 300 * ease.state(seg(t, tm.torunKes + 0.35, Math.min(2.9, tm.kilerKes - tm.torunKes - 0.9)));   // dört torunun üstünden kaydırma: dördü de görünür
     if (id === 'montaj') { const k = tm.K0.montaj; Object.assign(cam, { zoom: k[0], cx: k[1], cy: k[2] }); }   // dört torun için birebir aynı kadraj
     if (id === 'sofra' && t >= tm.sayac) {   // sayaç: masanın ortasına doğrusal itme (Emre'ye değil)
       const k = tm.K0.sofra, u = clamp01((t - tm.sayac) / (tm.buldum - tm.sayac));
@@ -597,8 +598,8 @@ function sahne(K, t, S, B) {
     p.expr = t < tm.parayi ? IF.bilge : IF.sert;
     const kalk = 22 * H.nabiz(t, tm.cay1 - 0.05, 0.55);
     const elO = [SAX.kiler + 0.5 * SC[SA], 1150 - kalk];
-    const raf = [KAPI.x + 70, 1150];                       // kilerin kapıya yakın rafı (aralıkta, masa çizgisinin üstünde)
-    const koyU = W(t, tm.koy, 0.34), cekU = W(t, tm.cek, 0.3);
+    const raf = [KAPI.x + 105, 1150];                       // kilerin kapıya yakın rafı (aralıkta, masa çizgisinin üstünde)
+    const koyU = W(t, tm.koy, 0.46), cekU = W(t, tm.cek, 0.3);
     let el = kar(elO, raf, koyU); if (t >= tm.cek) el = kar(raf, elO, cekU);
     const birakti = t >= tm.birak;
     if (t >= tm.koy - 0.1) p.head.look = bak(SA, p, raf);

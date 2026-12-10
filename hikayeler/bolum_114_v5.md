@@ -59,3 +59,7 @@ Kapıcı Hasan'ın sözü artık Tolga'dan önce geliyor; ipucu son söz olarak 
 ## Bağımsız göz düzeltmesi (10 Ara 2026)
 
 Hasan planından Tolga planına kesmede kadraj neredeyse aynıydı: Hasan'ın yerinde bir anda Tolga beliriyor, Hikmet'in elindeki fatura da kayboluyordu. Tolga planı daha sıkı ve Tolga'ya kaymış bir kadraja alındı (1,62×); fatura bu planda da Hikmet'in elinde. Bilinen, dokunulmayan: sayaç başlarken "şimdi anladım" balonu sönerken 0,2 sn sayaç etiketiyle üst üste biniyor (ortak motor).
+
+## Görüntü düzeltmesi (10 Ara 2026)
+
+Bağımsız göz bulgusu: sayaç başlarken sönmekte olan "şimdi anladım" altyazısı yaklaşık 0,2 sn "SEN DE DÜŞÜN!" etiketiyle üst üste biniyordu. Sayaç başladığı anda altyazı sert çıkıyor (replik o anda bitmiş oluyor). Sayaçtaki komodin yakın planı ipucu olmadığı için duruyor. Ses ve metin değişmedi.

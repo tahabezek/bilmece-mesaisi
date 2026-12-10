@@ -353,7 +353,7 @@ export function build(ep, tl) {
     bugun: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.28, 540, 600),
     mektep: kadraj([[DC, X.cocuk]], 1.3, 540, 690),
     sinif: kadraj([[HC, X.cocuk]], 1.3, 540, 690),
-    bugun2: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.3, 540, 600),
+    bugun2: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.22, 596, 600),   // (10 Ara, görüntü düzeltmesi) şişeye uzanan el ve şişe kadrajda kalsın
     ada: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.4, 545, 640),
     mson: kadraj([[DC, X.cocuk]], 1.36, 540, 740),
     buldum: kadraj([[ADA, X.ada], ['hikmet', X.dede]], 1.48, 545, 660),   // 6 Ara: Buldum'u dede söyler, ikisi kadrajda

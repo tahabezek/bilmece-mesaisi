@@ -63,3 +63,7 @@ Sayaç: aynı plan, masanın ortasına doğrusal itme (1,28 → 1,34x; Emre'ye d
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 h4 'Dört torun tek tek kilere girip çıktı, sonra sofraya oturdu.' oldu; açıklamada da aynı cümle. Babaannenin elindeki bezin dikkat çeken sallanması kaldırıldı (bez sabit duruyor). Kulakla kontrol: h4.
+
+## Görüntü düzeltmesi (10 Ara 2026)
+
+Bağımsız göz bulguları: (1) "Evde dört torun vardı" planında kaydırma hiç çalışmıyordu (kamera anahtarı yay hedefidir; hareket plan bitmeden 0,1 sn önce başlıyordu), dördüncü torun kenarda kalıyordu. Kaydırma kamera kancasına alındı: 0,35 sn sonra başlar, 2,9 sn sürer, dört torun da görünür ve plan kiler kapısında biter. (2) Çaydanlık rafa konurken iki karede kayboluyordu; koyma hareketi öne alınıp yavaşlatıldı (0,34 → 0,46 sn) ve raf kapı aralığının daha içine alındı; çaydanlık karanlığa girerken görülüyor. Ses ve metin değişmedi.

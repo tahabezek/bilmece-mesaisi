@@ -278,7 +278,7 @@ export function build(ep, tl) {
   // Kameralar [zoom, cx, cy]
   const KAM = {
     genis: [1.05, 590, 1000], grup: [1.08, 596, 1030],
-    ikili: [1.42, 868, 1285], hikmet: [1.36, 300, 1222], hikmet2: [1.43, 318, 1236],
+    ikili: [1.42, 868, 1285], hikmet: [1.36, 240, 1222], hikmet2: [1.43, 254, 1236],   // (10 Ara, görüntü düzeltmesi) kadraj sola alındı: Necmi'nin omzu kenarda yarım kalmasın
     pzt: [1.6, OXP - 140, 1500 - 722], aksam: [1.6, OXA + 150, 1500 - 722],
     ust: [1.0, OXU + 540, 1020], ust2: [1.08, OXU + 540, 1000],
   };
