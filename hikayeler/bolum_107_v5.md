@@ -74,3 +74,7 @@ Bağımsız göz: gece, kesilmiş film üzerinde yapılacak.
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Sayacın son 4,4 saniyesindeki ikinci vesikalık yakın çekimi (`fotoIns2`) kaldırıldı. Sayaç on saniye boyunca Hikmet + Defne + Necmi planında kalır (itme sayacın sonuna uzar); fotoğraf Defne'nin elinde arka yüzüyle durur. İlk kısa yakın çekim (h1 sonrası) yerinde. Söz değişmedi.
+
+## Görüntü düzeltmesi (10 Ara 2026)
+
+Bağımsız göz bulgusu: Cevdet Usta'nın elindeki zarf, fotoğraf yakın planından sonraki kesmede kayboluyordu. Artık fotoğraf çıkınca usta zarfı karın hizasına indiriyor ve zarf sonraki bütün planlarda sağ elinde kalıyor; "makinem" derken makineye sol eli gidiyor, "siz" derken zarflı eliyle gösteriyor. Ses ve metin değişmedi.

@@ -348,7 +348,8 @@ const KAY = {
 const xOf = (id, k) => X[k] + ((KAY[id] || {})[k] || 0);
 // Fotoğrafın durumu: kimin elinde, nerede. Kadrajda daima arka yüzü kameraya döner (yüz yalnız insertte).
 // (4 Ara) Zarfın yeri (Cevdet Usta uzatır); fotoğraf 1,0–2,5 sn arasında zarftan çıkar
-const ZARF = t => [X.cevdet + 70 + 55 * W(t, 0.3, 0.5), 1500 - 1.55 * C_BOY];
+// (10 Ara, görüntü düzeltmesi) Fotoğraf çıkınca usta zarfı indirir; zarf sonraki planlarda da elinde kalır (süreklilik)
+const ZARF = t => { const g = W(t, 2.6, 0.5); return [X.cevdet + 70 + 55 * W(t, 0.3, 0.5) - 50 * g, 1500 - (1.55 - 0.15 * g) * C_BOY]; };
 const CIK = [1.0, 1.65, 2.5];   // çekmeye başlar · zarftan tamamen çıkar · karın hizasında
 function fotoAt(t, tm, hp, dp) {
   const hEl = [hp.x + 12, hp.y - 1.5 * hp.s];                   // Hikmet: karın hizası (yüzü örtmez)
@@ -426,7 +427,7 @@ function sahne(K, t, S, B) {
     const cp = H.kisi(CV, { x: xOf(id, 'cevdet'), s: C_BOY, expr: IF.tebessum, ...POZ.dur, head: { tilt: 0, look: [0.5, 0] } });
     const cO = { heads };
     const mk = [cp.x + 4, cp.y - 1.75 * cp.s];
-    let zf = null;
+    let zf = [cp.x + 75, cp.y - 1.4 * cp.s];   // zarf: sağ elde, karın hizasında
     if (id === 'giris') {
       cp.head.look = bak(CV, cp, [X.hikmet, 880]);
       cp.expr = t < tm.h1 ? IF.tebessum : IF.sasir;
@@ -439,9 +440,10 @@ function sahne(K, t, S, B) {
       const el = pIn(t, tm.elimi - 0.1, tm.c1s, 0.3);                 // "Elimi": avucunu açar
       if (el > 0.01) cO.L = [H.elYeri(CV, cp, 'L', 'yan'), el, 'B'];
       const mkEl = pIn(t, tm.makinem - 0.3, tm.c2s + 0.2, 0.3);       // "makinem": makineye dokunur
-      if (mkEl > 0.01) cO.R = [[mk[0] + 30, mk[1] - 6], mkEl, 'A'];
+      if (mkEl > 0.01) cO.L = [[mk[0] - 30, mk[1] - 6], mkEl, 'A'];                // sağ elde zarf var: makineye sol el gider
     }
-    if (id === 'soru') { cp.expr = IF.merak; cp.head.look = bak(CV, cp, [hp.x, 880]); const g = pIn(t, tm.siz - 0.2, tm.c3s + 0.2, 0.3); if (g > 0.01) cO.R = [[cp.x + 140, cp.y - 1.6 * cp.s], g, 'A']; }
+    if (id === 'soru') { cp.expr = IF.merak; cp.head.look = bak(CV, cp, [hp.x, 880]); const g = pIn(t, tm.siz - 0.2, tm.c3s + 0.2, 0.3); if (g > 0.01) zf = kar(zf, [cp.x + 112, cp.y - 1.56 * cp.s], g); }   // "siz": zarflı eliyle gösterir
+    if (id !== 'giris') cO.R = [[zf[0] + 30, zf[1] + 10], 1, 'A'];
     if (id === 'cevap' || id === 'ikili') cp.head.look = bak(CV, cp, [X.defne, 900]);
     const cc = oyna(K, t, tlD, CV, cp, cO);
     bere(K, cp);
@@ -452,7 +454,7 @@ function sahne(K, t, S, B) {
       if (F.kim === 'Z' && t >= CIK[0]) vesikalik(K, F.p, 1, { arka: true, rot: -0.08 });   // zarftan çıkan fotoğraf (arkası kameraya)
       zarf(K, zf, -0.08); cc.tut('R');
     }
-    if (cO.R && id === 'cevdet' && cO.R[1] > 0.5) cc.tut('R');
+    if (cO.L && id === 'cevdet' && t > tm.c2 - 0.2 && cO.L[1] > 0.5) cc.tut('L');
   }
 
   // ——— Hikmet Bey (yalnız önden) ———
