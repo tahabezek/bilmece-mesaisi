@@ -1318,16 +1318,19 @@
     "2026-12-10T17:00Z": {
       "episode": "106-yirmi-yillik-yabanci",
       "media": "v/106-yirmi-yillik-yabanci-4b67c6ec.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-09T22:17:04.511Z",
       "postId": "6b19d385317e5b32caf537e7",
       "dueAt": "2026-12-10T17:00:00.000Z",
       "note": "elle (--simdi); 10 Ara: eski video (87793ba9) kullanıcı onayıyla silinip yeni kurguyla yeniden kuruldu",
       "yt": {
         "postId": "6b19d3927e596080c98bbf07",
-        "status": "scheduled",
-        "dueAt": "2026-12-10T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-10T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/a2M3Iau9vug"
+      },
+      "sentAt": "2026-12-10T17:06:17.157Z",
+      "link": "https://www.instagram.com/reel/DgxpglphB0x/"
     },
     "2026-12-11T17:00Z": {
       "episode": "110-bes-kapi",
@@ -1340,6 +1343,19 @@
         "postId": "6b19bee40fc1e806a478c005",
         "status": "scheduled",
         "dueAt": "2026-12-11T17:00:00.000Z"
+      }
+    },
+    "2026-12-12T17:00Z": {
+      "episode": "107-vesikalik",
+      "media": "v/107-vesikalik-c9b6025a.mp4",
+      "status": "scheduled",
+      "at": "2026-12-10T22:34:12.036Z",
+      "postId": "6b1b2936ffb008d72585eed6",
+      "dueAt": "2026-12-12T17:00:00.000Z",
+      "yt": {
+        "postId": "6b1b29365731822981803eed",
+        "status": "scheduled",
+        "dueAt": "2026-12-12T17:00:00.000Z"
       }
     }
   }
