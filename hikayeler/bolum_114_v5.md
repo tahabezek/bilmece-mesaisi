@@ -55,3 +55,7 @@ Sayaç (aynı plan, doğrusal itme 1,38 → 1,44x): Hikmet Bey eli çenede taba�
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Kapıcı Hasan'ın sözü artık Tolga'dan önce geliyor; ipucu son söz olarak kulakta kalmıyor. Hasan konuşurken kapalı perdeye kesen ayrı plan ve Hikmet'in perdeyi gösteren kolu kaldırıldı; perde geniş planın dekorunda bir kez görünüyor. Durgun saniyeyi doldurmak için Hasan 'açan olmadı' derken başını iki yana sallıyor. Açıklama metni de aynı sırayla yeniden yazıldı. Yeni seslendirme yok; yalnız replik sırası değişti.
+
+## Bağımsız göz düzeltmesi (10 Ara 2026)
+
+Hasan planından Tolga planına kesmede kadraj neredeyse aynıydı: Hasan'ın yerinde bir anda Tolga beliriyor, Hikmet'in elindeki fatura da kayboluyordu. Tolga planı daha sıkı ve Tolga'ya kaymış bir kadraja alındı (1,62×); fatura bu planda da Hikmet'in elinde. Bilinen, dokunulmayan: sayaç başlarken "şimdi anladım" balonu sönerken 0,2 sn sayaç etiketiyle üst üste biniyor (ortak motor).

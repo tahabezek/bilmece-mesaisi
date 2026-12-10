@@ -64,3 +64,24 @@ Listeden sapmalar: 114'te perde planı kalkınca bir saniye durgun kaldı; Hasan
 
 Bot 48 saat ilerisini kurar. 12 Aralık 20:00 yuvasına sıradaki mühürlü bölüm (107) 10 Aralık akşamı (≈20:13 TR koşusu) kurulur.
 107 o saate kadar düzeltilmezse eski hâliyle kurulur; kurulduktan sonra değiştirmek Buffer'da silip yeniden kurmayı gerektirir.
+
+## Bağımsız göz denetimi (10 Ara akşamı)
+
+Yapıma katılmamış üç salt-okur denetçi 13 bölümün bitmiş videolarına baktı (şerit + yakın kareler; ses yok). Hiçbir bölümde cevabı
+veren söz, kart ya da plan bulunmadı; sızıntı kelimesi yok. Bulguları karede doğrulayıp düzelttiklerim:
+
+| Bölüm | Bulgu | Düzeltme | Yeni mühür |
+|---|---|---|---|
+| 132 | Açıklamada "Lamba yanınca yine her şeyi duyuyor" ve "ortalık daha aydınlanmadan" kalmıştı (videodan açık). | Açıklama videoyla hizalandı. | aynı (075fd964) |
+| 133 | Sayacın ikinci yarısı ev planına dönüyor, telefon cepte görünüyordu. | Plan kalktı; sayaç parkta. | be2b717a |
+| 121 | 27,55 sn: anne aynı kadrajda tek karede kayboluyordu (eskiden beri). | Necmi tek planı kalktı; cevap ikili planda. | 0e8b2b15 |
+| 114 | 21,5 sn: Hasan'ın yerinde Tolga beliriyor, fatura kayboluyordu. | Tolga planı sıkılaştı, fatura elde kalıyor. | 801a1897 |
+
+Doğrulayıp dokunmadıklarım (ipucuyla ilgisiz, eskiden beri; karar kullanıcının):
+- 116: gazeteyi koltuk altında tutan kolda, bileğe yakın küçük bir parçada gazete kolun içinden görünüyor (katman hatası, film boyunca).
+- 114: sayaç başlarken "şimdi anladım" balonu 0,2 sn sayaç etiketiyle üst üste biniyor; sayaçta komodin yakın planı (ipucu değil) duruyor.
+- 122: dedenin mürekkebe uzanan eli 19,3–21,8'de sağ kenarda kesiliyor; soru altyazısının söz dizimi aksak ("hiç mürekkebe neden bulanmazdı").
+- 129: "dört torun" sayılırken kaydırmalı planda dördüncü torun kenarda kalıyor; çaydanlık 17,9'da elden 0,2 sn'de kayboluyor.
+- 107: Cevdet'in elindeki zarf 4,8→6,4 kesmesinde kayboluyor. 130: Hikmet'in tek planında Necmi'nin omzu kenarda yarım.
+- Şablon: iki ve üç satırlı altyazıların son satırı y=1420 güvenli alan çizgisinin altına düşebiliyor (ortak motor).
+- Çözülebilirlik notları: 115'te zarfın yazılı yüzü hiç görünmüyor (ipucu yalnız sözde); 130'da kara götüren tek söz "Ocak ayıydı", karelerde kar yok.

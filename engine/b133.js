@@ -410,7 +410,7 @@ export function build(ep, tl) {
     { id: 'foto', t0: tm.kes.foto, park: true, cam: [[0, ...KAM.foto], [tm.kes.soru - 0.1, 1.46, KAM.foto[1], KAM.foto[2] + 8]] },
     { id: 'soru', t0: tm.kes.soru, park: true, cam: [[0, ...KAM.soru]] },
     { id: 'sayac', t0: tm.kes.sayac, park: true, cam: [[0, ...KAM.sayac]] },
-    { id: 'sayac2', t0: tm.kes.sayac2, salon: true, cam: [[0, ...KAM.sayac2]] },
+    // (10 Ara, bağımsız göz) sayaç eve dönmez: cepteki telefon ve ev planı sayaçta yeniden gösterilmez; parkta kalır
     { id: 'buldum', t0: tm.buldum - 0.05, park: true, kisa: true, cam: [[0, ...KAM.soru]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
@@ -454,7 +454,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   drift: 0.006,
   kamera(cam, t, B) {
     const { tm } = S, id = B.sc.id;
-    if (id === 'sayac') itme(cam, clamp01((t - tm.kes.sayac) / 5), 0.04, 540, 1000);
+    if (id === 'sayac') itme(cam, clamp01((t - tm.kes.sayac) / 10), 0.07, 540, 1000);
     if (id === 'sayac2') itme(cam, clamp01((t - tm.kes.sayac2) / 5), 0.04, 540, 1000);
     if (id === 'soru') itme(cam, clamp01((t - tm.kes.soru) / 4), 0.03, 540, 900);
     if (id === 'buldum') itme(cam, clamp01((t - tm.buldum) / 10), 0.1, 540, 900);

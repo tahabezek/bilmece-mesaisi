@@ -512,7 +512,7 @@ export function build(ep, tl) {
     { id: 'aksam', t0: tm.aksamKes, dunya: 'koy', cam: [[0, ...K0.aksam]], itme: [1.04, -20, 0] },
     { id: 'gece', t0: tm.geceKes, dunya: 'koy', cam: [[0, ...K0.gece]], itme: [1.05, -20, 10] },
     { id: 'anne', t0: tm.anneKes, dunya: 'koy', cam: [[0, ...K0.anne]], itme: [1.03, -10, 0] },
-    { id: 'nec', t0: tm.necKes, dunya: 'koy', cam: [[0, ...K0.nec]], itme: [1.02, 6, 0] },
+    // (10 Ara, bağımsız göz) Necmi tek planı kaldırıldı: aynı kadrajda kesilince anne tek karede kayboluyordu; cevap ikili planda verilir
     { id: 'ofis2', t0: tm.ofisKes, dunya: 'ofis', cam: [[0, ...K0.ofis2], [tm.sayac, ...it(K0.ofis2, 1.02)]] },
     { id: 'gece2', t0: tm.gece2Kes, dunya: 'koy', cam: [[0, ...K0.gece2]] },
     { id: 'buldum', t0: tm.buldum - 0.05, dunya: 'ofis', kisa: true, cam: [[0, ...K0.buldum]] },
@@ -775,6 +775,7 @@ function koySahne(K, t, S, B) {
     const elde = [pel[0] + f * 0.42 * ap.s, pel[1] + 0.02 * ap.s];
     const v = id === 'anne' ? H.elVer(t, tm.birak, elde, KUCAK, { uzat: 0.36, ortak: 0.2, cek: 0.4 }) : null;
     yrg = v ? v.p : elde;
+    if (id === 'anne') yrg = [yrg[0], yrg[1] - 30 * pIn(t, tm.zaten - 0.3, tm.ofisKes + 0.3, 0.3)];   // "zaten": Necmi yorganı hafif kaldırır
     aTut = v ? v.verW : 1; nTut = v ? v.alW : 0;
     const tutus = [yrg[0] + (f ? -f * 62 : 60), yrg[1] - 50];
     aO.R = [tutus, aTut, 'A'];

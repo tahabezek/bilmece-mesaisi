@@ -67,3 +67,7 @@ Sayaç (34,49'dan): ofis, üç yüze doğrusal itme 1,31 → 1,43x. Hikmet Bey e
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Kart 'Kardeşi şehre inip aynı gün döner.', k4 'Yusuf şehre iner, işini görür, aynı gün evine döner.', h1 'Kardeşin aynı gün dönüyor; sen neden hep bir gece kalıyorsun?' oldu; açıklamada da 'aynı gün'. Dönüş saatini veren ayrıntı kalktı. Görüntü aynı; sayaçtaki ikinci gece planı bilerek bırakıldı (cevabı değil, soruyu gösteriyor). Kulakla kontrol: k4, h1.
+
+## Bağımsız göz düzeltmesi (10 Ara 2026)
+
+"Kal oğlum, yarın gidersin." repliğinden sonra Necmi'nin tek planına kesiliyordu; kadraj neredeyse aynı olduğu için anne tek karede kayboluyor, Necmi cevabını boş odaya veriyordu. Tek plan kaldırıldı: Necmi "Kalıyorum anne, zaten kalıyorum!" repliğini ikili planda, annesine söylüyor.

@@ -85,3 +85,7 @@ Bilerek bırakılanlar:
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Dedenin tuşlayan parmağına atılan ayrı yakın plan kaldırıldı; h2 açılış ikili planının üstünde oynuyor, dede aynı planda tuşlamayı sürdürüyor. h2 'Aradığı her numarayı ezberden çevirir.' oldu; açıklamada 'tuşlayarak arıyor' yerine 'ezberden çeviriyor'. Kulakla kontrol: h2.
+
+## Bağımsız göz düzeltmesi (10 Ara 2026)
+
+Sayacın ikinci yarısı ev planına (dede kafesin yanında, telefon göğüs cebinde) dönüyordu; ipucunun dekoru sayaçta yeniden gösterilmiş oluyordu. Plan kaldırıldı; sayaç baştan sona parktaki ikili planda, doğrusal itmeyle geçiyor.

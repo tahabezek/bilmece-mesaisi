@@ -262,7 +262,7 @@ export function build(ep, tl) {
     kanca: kadraj(['anne', 'hikmet'], KAY.kanca, 1.3, 415),
     anne: kadraj(['anne'], KAY.anne, 1.45, 300),
     genis: kadraj(['anne', 'hikmet', 'tolga', 'hasan'], KAY.genis, 1.0, 690),
-    tolga: kadraj(['hikmet', 'tolga'], KAY.tolga, 1.38, 712),
+    tolga: kadraj(['hikmet', 'tolga'], KAY.tolga, 1.62, 770),   // (10 Ara, bağımsız göz) Hasan planından ayrışsın: daha sıkı, Tolga'ya kaymış kadraj
     hasan: kadraj(['hikmet', 'hasan'], KAY.hasan, 1.36, 716),
     perde: kadraj(['hikmet', 'hasan'], KAY.perde, 1.16, 800),
     hikmet: kadraj(['anne', 'hikmet'], KAY.hikmet, 1.38, 438),
@@ -405,6 +405,7 @@ function sahne(K, t, S, B) {
   if (id === 'tolga') { hp.expr = t < tm.borc ? IF.ciddi : IF.dusun; hp.head.look = bak('hikmet', hp, HEAD('tolga')); }
   // fatura: Hasan uzatır, Hikmet alır (iki el en az 5 kare zarfta)
   const A = [yer('hasan') - 120, 1180], Bz = [yer('hikmet') + 92, 1168];
+  if (id === 'tolga') hO.R = [[Bz[0] - 60, Bz[1] + 30], 1, 'A'];   // fatura Hikmet'in elinde kalır (Hasan planından süreklilik)
   const v = H.elVer(t, tm.ver, A, Bz, { uzat: 0.4, ortak: 0.2, cek: 0.4 });
   const zarfHik = t >= v.tB;   // Hikmet'te mi
   if (id === 'hasan' || id === 'perde') {
@@ -493,7 +494,7 @@ function sahne(K, t, S, B) {
   const hc = oyna(K, t, tlD, 'hikmet', hp, hO);
   if (tab.el) { tabak(K, tab.p, 1, tab.ac, -0.1 * tab.ac); if (hO.L && hO.L[1] > 0.5) hc.tut('L'); }
   if (id === 'genis' && hO.R && hO.R[1] > 0.6) hc.parmak('R', 2, { toplam: 2, ac: 0.42 });
-  if (zarfHik && (id === 'hasan' || id === 'perde' || id === 'buldum')) { zarf(K, [hc.handR[0] + 8, hc.handR[1] - 18], -0.12); hc.tut('R'); }
+  if (zarfHik && (id === 'hasan' || id === 'tolga' || id === 'perde' || id === 'buldum')) { zarf(K, [hc.handR[0] + 8, hc.handR[1] - 18], -0.12); hc.tut('R'); }
   if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, H.eklem('hikmet', hp, 'head'), { son: tm.proof, k: hp.s / 245 });
   const tc = oyna(K, t, tlD, TO, tp, tO);
   telefon(K, [tc.handR[0] - 6, tc.handR[1] - 20], telR); tc.tut('R');

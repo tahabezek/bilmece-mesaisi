@@ -82,3 +82,7 @@ Haksız ya da bilerek bırakılanlar: kart (`Ninem bazen duymuyor.`) belgenin ö
 ## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
 
 Kart 'Ninem bazen duymuyor.' oldu. dla 'Bir süre hep böyle sorar.', dlb 'Az sonra yine her şeyi duyar.', dsb 'Ama sabah namazından sonra da aynısı oluyor.' oldu: anlatım artık lambayı ve aydınlığı adıyla söylemiyor. Defne'nin lambayı yaktığı ayrı yakın plan kaldırıldı; lamba geniş sofra planında, eylemin içinde yakılıyor. Sayacın ikinci yarısı lambalı bahçeye dönmüyor, mutfakta kalıyor. Açıklamada lamba bir kez geçiyor. Kulakla kontrol: dla, dlb, dsb.
+
+## Bağımsız göz düzeltmesi (10 Ara 2026)
+
+Açıklama metni videodan daha açıktı: "Lamba yanınca yine her şeyi duyuyor" ve "ortalık daha aydınlanmadan" cümleleri videodan çıkarıldığı hâlde açıklamada kalmıştı. Açıklama videoyla aynı hizaya getirildi ("Az sonra yine her şeyi duyuyor.", "Ama sabah namazından sonra da aynı şey oluyor."). Video değişmedi, mühür aynı.
