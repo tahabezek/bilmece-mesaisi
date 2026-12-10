@@ -411,13 +411,14 @@ export function build(ep, tl) {
     { id: 'ogle', t0: 0, mutfak: 'ogle', cam: [[0, ...KAM.ogle], [tm.d1 - 0.1, ...KAM.ogle], [tm.kes.aksam - 0.1, ...KAM.ogle2]] },
     { id: 'aksam', t0: tm.kes.aksam, bahce: true, cam: [[0, ...KAM.aksam], [tm.kes.ikili - 0.1, KAM.aksam[0] * 1.03, KAM.aksam[1], KAM.aksam[2]]] },
     { id: 'ikili', t0: tm.kes.ikili, bahce: true, cam: [[0, ...KAM.ikili], [tm.kes.lamba - 0.1, KAM.ikili[0] * 1.03, KAM.ikili[1], KAM.ikili[2]]] },
-    { id: 'lamba', t0: tm.kes.lamba, bahce: true, cam: [[0, ...KAM.lamba], [tm.kes.isik - 0.1, KAM.lamba[0] * 1.03, KAM.lamba[1], KAM.lamba[2]]] },
+    // (10 Ara) ipucu göze sokulmasın: lamba yakın planı kaldırıldı; Defne lambayı geniş planda, sofradaki eylemin içinde yakar ('isik' ile aynı kadraj, kesme yok)
+    { id: 'lamba', t0: tm.kes.lamba, bahce: true, cam: [[0, ...KAM.isik]] },
     { id: 'isik', t0: tm.kes.isik, bahce: true, cam: [[0, ...KAM.isik], [tm.kes.sabah - 0.1, KAM.isik[0] * 1.06, KAM.isik[1], KAM.isik[2] - 10]] },
     { id: 'sabah', t0: tm.kes.sabah, mutfak: 'sabah', cam: [[0, ...KAM.sabah], [tm.kes.iki - 0.1, KAM.sabah[0] * 1.03, KAM.sabah[1] - 20, KAM.sabah[2]]] },
     { id: 'iki', t0: tm.kes.iki, mutfak: 'sabah', cam: [[0, ...KAM.iki], [tm.kes.defne - 0.1, KAM.iki[0] * 1.03, KAM.iki[1], KAM.iki[2]]] },
     { id: 'defne', t0: tm.kes.defne, mutfak: 'sabah', cam: [[0, ...KAM.defne]] },
     { id: 'sayac', t0: tm.kes.sayac, mutfak: 'sabah', cam: [[0, ...KAM.sayac]] },
-    { id: 'sayac2', t0: tm.kes.sayac2, bahce: true, cam: [[0, ...KAM.sayac2]] },
+    { id: 'sayac2', t0: tm.kes.sayac2, mutfak: 'sabah', cam: [[0, ...KAM.iki]] },   // (10 Ara) sayaç lambalı bahçeye dönmez; mutfakta kalır
     { id: 'buldum', t0: tm.buldum - 0.05, mutfak: 'sabah', kisa: true, cam: [[0, ...KAM.defne]] },
     { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
   ]);
@@ -437,7 +438,7 @@ function itme(cam, u, z, ax, ay) {
   const z0 = cam.zoom, z1 = z0 * (1 + z * u), wx = cam.cx + (ax - 540) / z0, wy = cam.cy + (ay - 960) / z0;
   cam.zoom = z1; cam.cx = wx - (ax - 540) / z1; cam.cy = wy - (ay - 960) / z1;
 }
-const YA = { ogle: 1330, aksam: 1330, ikili: 1330, lamba: 1395, isik: 1330, sabah: 1330, iki: 1330, defne: 1330, buldum: 1330 };
+const YA = { ogle: 1330, aksam: 1330, ikili: 1330, lamba: 1330, isik: 1330, sabah: 1330, iki: 1330, defne: 1330, buldum: 1330 };
 export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
   kartSon: -1,
   drift: 0.006,
@@ -612,7 +613,7 @@ function bahceSahne(K, t, S, B) {
   if (id === 'isik') { dp.head.look = t < tm.d5 ? bak(DHd, NHd) : bak(DHd, KHd); dp.expr = t < tm.d5 ? IF.sevimli : IF.sirit; }
   if (id === 'sayac2') { dp.expr = IF.dusun; Object.assign(dp, POZ.dusun); delete dO.R; dp.head.look = [-0.25 + 0.2 * Math.sin(TAU * (t - tm.kes.sayac2) / 3.7), 0.15]; }
   // çizim
-  const k = id === 'lamba' ? null : oyna(K, t, tl, KZ, kp, kO);   // insertte kuzen kadraj dışında (kenarda yarım beden kalmasın)
+  const k = oyna(K, t, tl, KZ, kp, kO);   // insertte kuzen kadraj dışında (kenarda yarım beden kalmasın)
   const d = oyna(K, t, tl, 'defne', dp, dO);
   const n = oyna(K, t, tl, NI, np, nO); yemeni(K, np); nineYuz(K, np);
   masaOn(K, BM, '#E8F0E6', muşambaDesen);
@@ -673,7 +674,7 @@ function sabahSahne(K, t, S, B) {
   nO.L = [[SAB.nine - 110, TZ.ust - 6], 1, 'A'];
   nO.R = [[SAB.nine + 60, TZ.ust - 6], 1, 'A'];
   let dolu = 0;
-  if (id === 'sayac') {
+  if (id === 'sayac' || id === 'sayac2') {
     // bardaklara çay koyar: çaydanlığı kaldırır, iki bardağa döker (sakin döngü)
     np.head.look = [-0.25, 0.32]; np.expr = IF.sevimli;
     dolu = W(t, tm.kes.sayac + 1.0, 1.4);
@@ -682,7 +683,7 @@ function sabahSahne(K, t, S, B) {
   if (id === 'iki' && t >= tm.d7 - 0.1 && t < tm.d7s + 0.3) { dp.expr = IF.sevimli; }
   if (id === 'iki' && t > tm.hn4) { dp.expr = IF.sirit; }
   if (id === 'defne') { dp.head.look = kar(bak(DHd, NHd), [0, 0.04], W(t, tm.d8 - 0.2, 0.35)); dp.expr = IF.merak; const g = pIn(t, tm.d8 + 0.1, tm.d8s + 0.4, 0.3); if (g > 0.01) { const y = dp.y - 1.3 * dp.s; dO.L = [[dp.x - 0.62 * dp.s, y], g, 'B']; dO.R = [[dp.x + 0.62 * dp.s, y], g, 'B']; } }
-  if (id === 'sayac') { dp.expr = IF.dusun; Object.assign(dp, POZ.dusun); dp.head.look = [0.2 + 0.18 * Math.sin(TAU * (t - tm.cd0) / 3.9), 0.12]; }
+  if (id === 'sayac' || id === 'sayac2') { dp.expr = IF.dusun; Object.assign(dp, POZ.dusun); dp.head.look = [0.2 + 0.18 * Math.sin(TAU * (t - tm.cd0) / 3.9), 0.12]; }
   if (id === 'buldum') { dp.expr = { ...IF.gulus }; Object.assign(dp, POZ.yukari); dp.y -= H.buldumHop(t, tm.buldum); }
   // çizim: nine → tezgâh → tezgâhtakiler → eller; Defne en önde
   const n = oyna(K, t, tl, NI, np, nO); yemeni(K, np); nineYuz(K, np);

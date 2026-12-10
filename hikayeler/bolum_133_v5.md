@@ -8,7 +8,7 @@ Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balon
 
 - **Kare 0 · park, çay bahçesi masası (gündüz).** Kart + ikili: Hikmet (sol, hayran bakış), Rıfat Dede (sağ) tuşlu cep telefonunu sol elinde tutar, sağ işaret parmağıyla tuşlara basar (0,3 sn'de başlar). Tuşlarda rakam yok, ekran boş ışık. Hikmet (anlatım): "Rıfat Dede on iki torununun numarasını ezbere bilir."
 - Dede: "Bana rehber mi lazım? Hepsi burada!" ("burada"da işaret parmağı şakağına.) Kamera hafifçe yaklaşır.
-- **Sert kesme, dede yakın:** tuşlamayı sürdürür, gülümseyerek telefona bakar. "Her numarayı parmağıyla tek tek tuşlar."
+- **Kesme yok (10 Ara düzeltmesi):** dede açılış ikili planında tuşlamayı sürdürür, gülümseyerek telefona bakar. "Aradığı her numarayı ezberden çevirir."
 - **Sert kesme, dedenin salonu:** sağ eli kanaryanın yemliğinde, bakışı kanaryada. Ceket cebindeki telefon titreyerek çalar (iki "buzz"). "Çalan telefonu da ekrana bakmadan açar." Gözünü kanaryadan ayırmadan sol eliyle telefonu cebinden alır, kulağına götürür; telefonun sırtı kameraya döner, ekran hiç görünmez. Dede: "Alo, buyur, dinliyorum!" Kimin aradığı söylenmez.
 - **Sert kesme, park (ikili, başka gün).** "Ama bir tek Emre'nin numarasını bilmez." Hikmet (sahnede, sırıtarak): "Rıfat Dede, Emre'nin numarası kaç?" Dede başını kaldırır, parmağı şakağının yanında iki kez kalkar: "Sıfır beş... Sıfır beş... Ötesi gelmiyor!" Omuz silker, güler.
 - **Sert kesme, dede tek:** ceketinin cebinden Emre'yle birlikte çektirdikleri fotoğrafı çıkarır, iki eliyle göğsünün önünde tutar. "Oysa Emre en sevdiği torunu, her gün konuşurlar." / "Üstelik Emre numarasını yıllardır değiştirmedi." (Dede fotoğrafa bakar, sonra Hikmet'e döner, başını sallar.)
@@ -42,7 +42,7 @@ Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balon
 |---|---|---|---|
 | h1 | Hikmet (anlatım) | Rıfat Dede on iki torununun numarasını ezbere bilir. | 8 |
 | r1 | Rıfat Dede | Bana rehber mi lazım? Hepsi burada! | 6 |
-| h2 | Hikmet (anlatım) | Her numarayı parmağıyla tek tek tuşlar. | 6 |
+| h2 | Hikmet (anlatım) | Aradığı her numarayı ezberden çevirir. | 6 |
 | h3 | Hikmet (anlatım) | Çalan telefonu da ekrana bakmadan açar. | 6 |
 | r2 | Rıfat Dede | Alo, buyur, dinliyorum! | 3 |
 | h4 | Hikmet (anlatım) | Ama bir tek Emre'nin numarasını bilmez. | 6 |
@@ -81,3 +81,7 @@ Bilerek bırakılanlar:
 - Kanca durgun bir ikili planla açılıyor (tuşlama 0,3 sn'de başlıyor).
 - Park ikilisi iki kez aynı kadrajla geliyor.
 - Kare 0'da şakağa giden el kadraj kenarına yakın (yalnız el, yazı değil).
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Dedenin tuşlayan parmağına atılan ayrı yakın plan kaldırıldı; h2 açılış ikili planının üstünde oynuyor, dede aynı planda tuşlamayı sürdürüyor. h2 'Aradığı her numarayı ezberden çevirir.' oldu; açıklamada 'tuşlayarak arıyor' yerine 'ezberden çeviriyor'. Kulakla kontrol: h2.

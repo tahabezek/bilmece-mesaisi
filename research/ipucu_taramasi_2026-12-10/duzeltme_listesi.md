@@ -1,0 +1,66 @@
+# Mühürlü stokta "göze sokulan ipucu" taraması (10 Aralık 2026)
+
+Ölçüt (kullanıcı, bölüm 106 üzerinden): cevabı işaret eden fazla özel söz gevşetilir; ipucuna yakın çekim, yalnız onu göstermek
+için atılmış plan ve sayaçta yeniden gösterme yapılmaz. İpucu doğal eylemin içinde, bir kez görünür.
+
+Tarama: 20 mühürlü bölüm, dört bağımsız salt-okur inceleme (storyboard + bölüm dosyası + sahne kodu + 1 fps şerit). Bulgular
+incelemecilerin; "karar" sütunu benim. Görüntü bulgularını düzeltirken karelerde kendim doğrulayacağım. Ses dinlenmedi.
+
+**Durum (10 Ara, 03:10): hepsi yapıldı.** Kullanıcının "evet hepsini yap" onayıyla 13 bölüm düzeltildi, yeniden render edildi,
+otomatik kapılardan geçti, şeritleri gözle denetlendi ve yeniden mühürlendi. 113 yalnız açıklama (mührü aynı).
+
+| Bölüm | Yeni mühür | Yeniden seslendirilen (kulakla kontrol) |
+|---|---|---|
+| 107 | d77150d2 | yok |
+| 114 | 3c7b606b | yok (yalnız replik sırası değişti) |
+| 115 | 63341514 | a3 |
+| 116 | 538cd312 | h2 |
+| 118 | 2e2bf1e4 | h6 |
+| 119 | cd071a62 | h3 |
+| 121 | 00cd6d5e | k4, h1 |
+| 122 | 0f2ef925 | yok |
+| 125 | 3fd4bcd9 | yok |
+| 129 | 03f6f190 | h4 |
+| 130 | 5fdd1f86 | h2 |
+| 132 | 075fd964 | dla, dlb, dsb |
+| 133 | 0d2cb9c6 | h2 |
+
+Listeden sapmalar: 114'te perde planı kalkınca bir saniye durgun kaldı; Hasan'a baş sallama eklendi. 132'de dsb de gevşetildi
+("ortalık aydınlanmadan" kalktı). 133'te h2 boyunca dede ikili planda tuşlamayı sürdürüyor. Ses dinlenmedi; bağımsız göz denetimi yapılmadı.
+
+## Düzeltilecekler (yayın sırasına göre)
+
+| Sıra | Bölüm | Bulgu | Düzeltme | İş |
+|---|---|---|---|---|
+| #83 | 107 Vesikalık | Sayacın son 4,4 sn'sinde vesikalığa ikinci tam ekran yakın çekim (itmeyle). | `fotoIns2` çıkar; sayaç üçlü planda biter. İlk kısa yakın çekim kalır. | render |
+| #86 | 113 Küs ustalar | Açıklama: "Bahçede ilk hamleyi Hüsnü Usta'ya bırakıyor, içeride kendisi başlıyor." (düzeneğin anahtarı tek cümlede). | "…Hüsnü Usta'ya bırakıyor." | **yapıldı** (yalnız açıklama) |
+| #87 | 114 Kapı deliği | Hikmet'in "Bileziği kimin aldığını şimdi anladım" repliği Hasan'ın ipucu cümlesinin hemen ardında; aynı cümlede kadraj perdeye açılıyor, Hasan perdeyi gösteriyor, Hikmet oraya bakıyor. | Sıra: Hasan → Tolga → "anladım" (yeni ses gerekmez). Perde planı, işaret ve bakış çıkar. Açıklamada "o an" kalkar, sıra aynı olur. | zamanlama + render |
+| #88 | 115 Okuyamayan nine | Yastığın altındaki zarf destesine tam ekran yakın çekim; sayaçta zarf 10 sn kadrajın ortasında; üç replikte üç "zarf". | Yakın çekim çıkar, eylem ikili planda; sayaçta zarf kadraj dışı; a3 "…sonra yastığının altında saklardı." | ses + render |
+| #89 | 116 Kahvede yemin | Hikmet: "Dur Cemil Bey, o gazeteyi bir aç." (cevabın durduğu nesneyi adıyla gösteriyor). Açıklamada gazete üç kez. Tek iki efekt gazetenin el değiştirmesinde. | h2 → "Dur Cemil Bey, daha bitmedi." Açıklama aynı; efektler çıkar ya da başka eyleme taşınır; sızıntı listesine "GAZETEYİ AÇ". | ses + render |
+| #91 | 118 Akşam pratiği | El tutma 20 sn (sayacın tamamı dahil) kadrajın ortasında; h6 "elini avucuna aldı, bir süre sevdi". | El tutma bir kez, sorudan önce; sayaçta eller ayrı. h6 → "Annesi kızının elini tuttu, bir süre konuşmadı." Açıklama aynı. | ses + render |
+| #92 | 119 Yarık değnek | h3 ve açıklama: "Ayrı ayrı çentik tutsalar…" (mekanizmanın yarısı). | "Ayrı ayrı hesap tutsalar iki sayı çıkacaktı…" | ses + render |
+| #94 | 121 Kardeş ziyareti | "Aynı akşam" beş yerde (k4, h1, kart, açıklama ×2): minibüsün dönüş saatini söylüyor. | Hepsi "aynı gün". Akşam yalnız görüntüde kalır. | ses + render |
+| #95 | 122 Solak kâtip | Sayacın son 4,6 sn'sinde 1920 mektebine, yazan çocuğa yakın dönüş (dönemin dördüncü gösterimi). | `mson` çıkar; sayaç dede + Ada planında biter. | render |
+| #98 | 125 Kaybolan şey | Açıklama: "ofiste kimse kalmamış" (ortamın sessizliğini yazıyor). Sayacın sonunda insansız, durgun pencere + çaydanlık planı. | Açıklama **yapıldı**. `ins` çıkar; sayaç ikili planda biter. | render |
+| #101 | 129 Ötmeyen çaydanlık | h4 "çaydanlığı avuçladı" (avucu işaret ediyor; ayrıca cevapla çelişiyor: Emre dokunmadı). Sayaçta omuzdaki bez sallanıyor. | "Dört torun tek tek kilere girip çıktı, sonra sofraya oturdu." Açıklama aynı. Bezin sallanması kalkar. | ses + render |
+| #102 | 130 Karlı otopark | h2 "Öbür arabaların hizasına park ettim" (mekanizmayı söylüyor). | "Ocak ayıydı. Sabah geldim, arabamı park ettim." Hizalanma yalnız görüntüde. Açıklama aynı. | ses + çapalar + render |
+| #104 | 132 Turp gibi kulaklar | Kart "Ninem karanlıkta duymuyor." 43 sn ekranda; lamba iki replikte adıyla; lambayı yakmaya ayrı plan; sayaçta lambalı bahçeye dönüş. | Kart "Ninem bazen duymuyor."; dla "Bir süre hep böyle sorar.", dlb "Az sonra yine her şeyi duyar."; lamba planı çıkar (geniş planda arka eylem); sayaç mutfakta kalır; açıklamada lamba bir kez. | ses + render |
+| #105 | 133 Ezbersiz numara | Dedenin tuşlamasına 1,75× ayrı yakın plan (kancadaki aynı eylemin tekrarı); h2 "parmağıyla tek tek tuşlar". | `tus` planı çıkar; h2 "Aradığı her numarayı ezberden çevirir." | ses + render |
+
+## Temiz bulunanlar (dokunulmayacak)
+
+110 Beş kapı (#82, 11 Ara'ya kurulu), 112 Sade mi sütlü mü (#85), 120 Bir koyun eksik (#93), 123 Bacanaklar (#96),
+127 Esnaf lokantası (#100), 131 Bayram sofrası (#103). 206 Sihirbazın gösterisi taranmadı: gizlenecek görsel ipucu yok.
+
+## Kullanıcının kararına bıraktıklarım
+
+- **114:** "kapı deliği" anahtar deliği diye de anlaşılabilir (oradan içerisi kısmen görülür). Cevap tutarlılığı sorusu; bu taramanın konusu değil.
+- **121:** sayacın sonunda köy evine dönüş (Necmi yorganla, saatine bakıyor). Cevabı göstermiyor; bıraktım.
+- **122:** el yakın çekimleri (temiz el / lacivert el) öncülü gösteriyor, yazı yönünü değil; bıraktım.
+- **127:** Defne'nin ters açısında ocakta köfte tavaları var; cevap köfte değil (yanıltıcı ayrıntı).
+- **119:** bölüm kimliği "yarik-degnek" cevabı içeriyor; medya adresinde görünür. Değiştirmek dosya adlarını değiştirir.
+
+## Takvim notu
+
+Bot 48 saat ilerisini kurar. 12 Aralık 20:00 yuvasına sıradaki mühürlü bölüm (107) 10 Aralık akşamı (≈20:13 TR koşusu) kurulur.
+107 o saate kadar düzeltilmezse eski hâliyle kurulur; kurulduktan sonra değiştirmek Buffer'da silip yeniden kurmayı gerektirir.

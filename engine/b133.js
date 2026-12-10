@@ -403,8 +403,8 @@ export function build(ep, tl) {
     sayac2: kam([SX + 690, DS[1]], [540, 820], 1.28),
   };
   const film = H.sahneler([
-    { id: 'park', t0: 0, park: true, cam: [[0, ...KAM.park], [tm.r1, ...KAM.park], [tm.kes.tus - 0.1, 1.35, KAM.park[1] + 30, KAM.park[2]]] },
-    { id: 'tus', t0: tm.kes.tus, park: true, cam: [[0, ...KAM.tus], [tm.kes.salon - 0.1, 1.46, KAM.tus[1], KAM.tus[2] + 6]] },
+    // (10 Ara) ipucu göze sokulmasın: tuşlayan parmağın yakın planı ('tus') kaldırıldı; h2 açılış ikili planının üstünde oynar
+    { id: 'park', t0: 0, park: true, cam: [[0, ...KAM.park], [tm.r1, ...KAM.park], [tm.kes.salon - 0.1, 1.36, KAM.park[1] + 30, KAM.park[2]]] },
     { id: 'salon', t0: tm.kes.salon, salon: true, cam: [[0, ...KAM.salon], [tm.kes.park2 - 0.1, 1.34, KAM.salon[1] - 20, KAM.salon[2]]] },
     { id: 'park2', t0: tm.kes.park2, park: true, cam: [[0, ...KAM.park2], [tm.k1 - 0.1, ...KAM.park2], [tm.k1 + 0.6, ...KAM.k1], [tm.kes.foto - 0.1, 1.37, KAM.k1[1] + 20, KAM.k1[2]]] },
     { id: 'foto', t0: tm.kes.foto, park: true, cam: [[0, ...KAM.foto], [tm.kes.soru - 0.1, 1.46, KAM.foto[1], KAM.foto[2] + 8]] },
@@ -519,6 +519,14 @@ function parkSahne(K, t, S, B) {
       dp.head.look = kar(dp.head.look, [-0.35, 0.05], W(t, tm.burada - 0.3, 0.3)); dp.expr = IF.emin;
     }
     if (id === 'park' && t > tm.r1s + 0.6) { dp.head.look = [-0.1, 0.32]; dp.expr = IF.sevimli; }
+    if (id === 'park' && t > tm.h2 - 0.35) {
+      // h2: ikili planda kaldığı yerden tuşlamayı sürdürür (yakın plan yok)
+      const d2 = [], a = tm.h2 - 0.05, b = tm.kes.salon - 0.2, N2 = Math.max(2, Math.floor((b - a) / 0.36));
+      for (let i = 0; i < N2; i++) d2.push([a + i * ((b - a) / N2), tuslar[sira[(i + 5) % 12]]]);
+      const h2p = H.dokunYolu(t, d2, { yuksel: 26, sure: 0.16 }), g = W(t, tm.h2 - 0.35, 0.3);
+      dO.R = [kar(dO.R[0], [h2p[0] + 0.26 * dp.s, h2p[1] - 0.01 * dp.s], g), 1, 'A'];
+      isaretHedef = g > 0.9 ? h2p : null;
+    }
   }
   if (id === 'park2') {
     dp.head.look = t < tm.k1 + 0.4 ? bakF(DHd, HHd) : t < tm.otesi ? [0.12, -0.28] : bakF(DHd, HHd);

@@ -17,7 +17,7 @@
   "12 torununun numarasını biliyor.",
   "En sevdiğininkini neden bilmiyor?"
  ],
- "caption": "Zeka sorusu: Rıfat Dede on iki torununun telefon numarasını ezbere biliyor. Rehber kullanmıyor, her numarayı tuşlayarak arıyor. Telefon çalınca da ekrana bakmadan açıyor. Bir tek Emre'nin numarasını bilmiyor; sorsan ilk iki rakamdan öteye gidemiyor. Oysa Emre onun en sevdiği torunu ve her gün konuşuyorlar. Emre de numarasını yıllardır değiştirmedi.\n\nRıfat Dede en çok konuştuğu torununun numarasını neden bilmiyor?",
+ "caption": "Zeka sorusu: Rıfat Dede on iki torununun telefon numarasını ezbere biliyor. Rehber kullanmıyor, aradığı her numarayı ezberden çeviriyor. Telefon çalınca da ekrana bakmadan açıyor. Bir tek Emre'nin numarasını bilmiyor; sorsan ilk iki rakamdan öteye gidemiyor. Oysa Emre onun en sevdiği torunu ve her gün konuşuyorlar. Emre de numarasını yıllardır değiştirmedi.\n\nRıfat Dede en çok konuştuğu torununun numarasını neden bilmiyor?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -42,7 +42,7 @@
     "id": "h2",
     "who": "hikmet",
     "gap": 0.35,
-    "text": "Her numarayı parmağıyla tek tek tuşlar."
+    "text": "Aradığı her numarayı ezberden çevirir."
    },
    {
     "id": "h3",
@@ -171,14 +171,14 @@
   "hiç görmedi"
  ],
  "cevapsiz": {
-  "kesim": 44.494,
-  "kart": 54.892,
+  "kesim": 44.454,
+  "kart": 54.852,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "a5ef1e31",
-  "tarih": "2026-12-06",
-  "not": ""
+  "sha": "0d2cb9c6",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. Tuşlayan parmağın yakın planı kalktı, h2 ve açıklama gevşetildi (ezberden çevirir); şerit gözle denetlendi."
  }
 }

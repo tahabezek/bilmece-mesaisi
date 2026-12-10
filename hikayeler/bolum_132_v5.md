@@ -10,16 +10,16 @@ Anlatıcı Defne ("Ninem…"). Torunlar yetişkin: Defne ve kuzeni (konuşur, Ah
 - Defne (anlatım, balon kuyruksuz, ağız oynamaz): "Gerçekten de sofrada onu hiç söz kaçırırken görmedik." Kuzen ekmek sepetini uzatır, nine alır, güler, başını sallar. Kamera hafifçe yaklaşır.
 - **Sert kesme, hap: YAZ AKŞAMI.** Bahçe, asmanın altında; kuzen (sol), nine (orta), Defne (sağ). "Ama yaz akşamı bahçede güneş batınca iş değişiyor." Zaman atlaması (1,8 sn, kadraj sabit): güneş tepelerin ardına iner, ışık loşlaşır (karartma ≤ 0,26; yüzler okunur).
 - **Sert kesme, ikili (kuzen + nine).** Kuzen sofraya: "Yarın pazara kim gelecek?" Nine önce tespihine bakar, sonra başı dik, kuzene döner: "Ne dediniz, evladım?" (Eğilmez; bakışı sofrada gezinir.)
-- **Sert kesme, insert: Defne gaz lambasını yakar.** Kibriti çakar, sol eliyle şişeyi kaldırır, fitili tutuşturur, şişeyi indirir, kibriti söndürür (duman). "Lamba yakılana kadar hep böyle sorar." Fitil tutuşunca ışık açıkça artar.
-- **Sert kesme, lambalı geniş plan.** Kuzen demliği kaldırır: "Nine, çay koyayım mı?" Nine "çay" sözünde hemen bardağını uzatır; kuzen doldurur, nine bir yudum alır. Defne: "Lamba yanınca yine her şeyi duyar." / "Biz önce akşam yorgunluğu sandık." (kuzen omuz silker).
-- **Sert kesme, hap: SABAH NAMAZINDAN SONRA.** Mutfak loş, pencerede şafaktan önceki koyu gök, ampul yanmıyor, saat 05.40, sandalyenin sırtında katlı seccade. Nine tezgâhın ardında, tüp ocakta çaydanlık. "Ama sabah namazından sonra, ortalık aydınlanmadan da aynısı oluyor." Defne soldan yürüyerek girer.
+- **Sert kesme, insert: Defne gaz lambasını yakar.** Kibriti çakar, sol eliyle şişeyi kaldırır, fitili tutuşturur, şişeyi indirir, kibriti söndürür (duman). "Bir süre hep böyle sorar." Fitil tutuşunca ışık açıkça artar.
+- **Sert kesme, lambalı geniş plan.** Kuzen demliği kaldırır: "Nine, çay koyayım mı?" Nine "çay" sözünde hemen bardağını uzatır; kuzen doldurur, nine bir yudum alır. Defne: "Az sonra yine her şeyi duyar." / "Biz önce akşam yorgunluğu sandık." (kuzen omuz silker).
+- **Sert kesme, hap: SABAH NAMAZINDAN SONRA.** Mutfak loş, pencerede şafaktan önceki koyu gök, ampul yanmıyor, saat 05.40, sandalyenin sırtında katlı seccade. Nine tezgâhın ardında, tüp ocakta çaydanlık. "Ama sabah namazından sonra da aynısı oluyor." Defne soldan yürüyerek girer.
 - **Sert kesme, ikili.** Defne: "Nine, simit alayım mı?" Nine başını ona çevirir: "Ne dediniz, kızım?"
 - **Sert kesme, Defne yakın plan, kameraya:** "Sizce ninemin kulakları gerçekten turp gibi mi?"
 - **Sayaç (10 sn,** kartın altında tek satır "SEN DE DÜŞÜN!" ve rozet; karartma yok). Plan 1 (5 sn): loş mutfak, doğrusal ×1,04 itme; nine bardaklara çay koyar, Defne eli çenesinde düşünür. Plan 2 (sert kesme, 5 sn): lambalı bahçe, gece; kuzen karpuz keser, nine tespih çeker, Defne düşünür, lambanın çevresinde iki pervane. (Kesim.)
 
 - **Logline:** Kulaklarının turp gibi olduğunu söyleyen Hatice Nine gün ışığında hiçbir sözü kaçırmaz, ama akşam lamba yanana kadar ve sabah ortalık aydınlanmadan "Ne dediniz?" diye sorar.
 - **Akılda kalacak tek şey:** Bazen duymak, görmekle olur.
-- **Kart:** `Ninem karanlıkta duymuyor.` (26) / `Kulakları gerçekten turp gibi mi?` (33).
+- **Kart:** `Ninem bazen duymuyor.` (26) / `Kulakları gerçekten turp gibi mi?` (33).
 - **Referans cevap (arşiv, kesilir):** Hayır. Hatice Nine çoktan ağır işitiyor ve yıllardır konuşulanı dudaklardan okuyor. Işık gidince dudakları göremiyor; "duyması" da o an bitiyor. Sorun yorgunluk olsaydı sabah, dinç kalktığında olmazdı.
 - **İlk akla gelen (yanlış) tahmin:** Akşam yorgunluğu (sahnede söylenir, sabah sahnesi kapatır).
 - **Gösterme (uygulandı):** Nine hiçbir karede konuşanın ağzına eğilerek bakmaz (başı dik, gövde eğilmez; bakış tespihe, bardağa, sofraya gezinir). İşitme cihazı, kulağa götürülen el, "anlamadım" el işareti yok; yemeni kulakları örter. Akşam ve sabah yüzler okunur kalır, ışık yalnız loşlaşır; lamba yanınca masanın çevresi düz renkli ışık çokgeniyle aydınlanır.
@@ -49,11 +49,11 @@ Anlatıcı Defne ("Ninem…"). Torunlar yetişkin: Defne ve kuzeni (konuşur, Ah
 | d2 | Defne (anlatım) | Ama yaz akşamı bahçede güneş batınca iş değişiyor. | 8 |
 | s1 | Kuzen | Yarın pazara kim gelecek? | 4 |
 | hn2 | Hatice Nine | Ne dediniz, evladım? | 3 |
-| dla | Defne (anlatım) | Lamba yakılana kadar hep böyle sorar. | 6 |
+| dla | Defne (anlatım) | Bir süre hep böyle sorar. | 6 |
 | s2 | Kuzen | Nine, çay koyayım mı? | 4 |
-| dlb | Defne (anlatım) | Lamba yanınca yine her şeyi duyar. | 6 |
+| dlb | Defne (anlatım) | Az sonra yine her şeyi duyar. | 6 |
 | d5 | Defne (anlatım) | Biz önce akşam yorgunluğu sandık. | 5 |
-| dsb | Defne (anlatım) | Ama sabah namazından sonra, ortalık aydınlanmadan da aynısı oluyor. | 9 |
+| dsb | Defne (anlatım) | Ama sabah namazından sonra da aynısı oluyor. | 9 |
 | d7 | Defne | Nine, simit alayım mı? | 4 |
 | hn4 | Hatice Nine | Ne dediniz, kızım? | 3 |
 | d8 | Defne | Sizce ninemin kulakları gerçekten turp gibi mi? | 7 |
@@ -77,4 +77,8 @@ Düzeltilen üç sorun:
 
 Ayrıca: boş zemine ön plan (mutfakta kilim, bahçede sardunya saksıları); ikili ve insert kadrajında kenarda kalan yarım yüzler çıkarıldı (insertte kuzen çizilmez); kibrit ucu fitile değiyor; Defne'nin soru planının ardındaki sandalye kaldırıldı.
 
-Haksız ya da bilerek bırakılanlar: kart (`Ninem karanlıkta duymuyor.`) belgenin önerisi; sayaçtaki ortada sert kesme koordinatör dersi; "#104" kanal sırası; yan yana oturma kanalın önden çizim dili; balonun yaylı girişi ortak motor.
+Haksız ya da bilerek bırakılanlar: kart (`Ninem bazen duymuyor.`) belgenin önerisi; sayaçtaki ortada sert kesme koordinatör dersi; "#104" kanal sırası; yan yana oturma kanalın önden çizim dili; balonun yaylı girişi ortak motor.
+
+## Kullanıcı düzeltmesi (10 Ara 2026): ipucu göze sokulmasın
+
+Kart 'Ninem bazen duymuyor.' oldu. dla 'Bir süre hep böyle sorar.', dlb 'Az sonra yine her şeyi duyar.', dsb 'Ama sabah namazından sonra da aynısı oluyor.' oldu: anlatım artık lambayı ve aydınlığı adıyla söylemiyor. Defne'nin lambayı yaktığı ayrı yakın plan kaldırıldı; lamba geniş sofra planında, eylemin içinde yakılıyor. Sayacın ikinci yarısı lambalı bahçeye dönmüyor, mutfakta kalıyor. Açıklamada lamba bir kez geçiyor. Kulakla kontrol: dla, dlb, dsb.

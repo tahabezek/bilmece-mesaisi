@@ -14,10 +14,10 @@
   "#bulmaca"
  ],
  "card": [
-  "Ninem karanlıkta duymuyor.",
+  "Ninem bazen duymuyor.",
   "Kulakları gerçekten turp gibi mi?"
  ],
- "caption": "Zeka sorusu: Hatice Nine \"Kulaklarım turp gibi\" diyor ve doktora gitmeyi reddediyor. Gerçekten de sofrada kimse onu bir sözü kaçırırken görmedi. Ama yaz akşamları bahçede, güneş batıp lamba yakılana kadar sohbeti kaçırıyor, durmadan \"Ne dediniz?\" diye soruyor. Lamba yanınca yine her şeyi duyuyor. Torunları önce akşam yorgunluğuna verdi. Ama sabah namazından sonra, ortalık daha aydınlanmadan da aynı şey oluyor.\n\nHatice Nine'nin kulakları gerçekten turp gibi mi?",
+ "caption": "Zeka sorusu: Hatice Nine \"Kulaklarım turp gibi\" diyor ve doktora gitmeyi reddediyor. Gerçekten de sofrada kimse onu bir sözü kaçırırken görmedi. Ama yaz akşamları bahçede, güneş batınca sohbeti kaçırıyor, durmadan \"Ne dediniz?\" diye soruyor. Lamba yanınca yine her şeyi duyuyor. Torunları önce akşam yorgunluğuna verdi. Ama sabah namazından sonra, ortalık daha aydınlanmadan da aynı şey oluyor.\n\nHatice Nine'nin kulakları gerçekten turp gibi mi?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -65,7 +65,7 @@
     "id": "dla",
     "who": "defne",
     "gap": 0.4,
-    "text": "Lamba yakılana kadar hep böyle sorar."
+    "text": "Bir süre hep böyle sorar."
    },
    {
     "id": "s2",
@@ -80,7 +80,7 @@
     "id": "dlb",
     "who": "defne",
     "gap": 0.4,
-    "text": "Lamba yanınca yine her şeyi duyar."
+    "text": "Az sonra yine her şeyi duyar."
    },
    {
     "id": "d5",
@@ -92,7 +92,7 @@
     "id": "dsb",
     "who": "defne",
     "gap": 0.45,
-    "text": "Ama sabah namazından sonra, ortalık aydınlanmadan da aynısı oluyor."
+    "text": "Ama sabah namazından sonra da aynısı oluyor."
    },
    {
     "id": "d7",
@@ -179,14 +179,14 @@
   "yüzleri göremiyor"
  ],
  "cevapsiz": {
-  "kesim": 43.489,
-  "kart": 52.927,
+  "kesim": 41.489,
+  "kart": 50.927,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "0d79017c",
-  "tarih": "2026-12-06",
-  "not": "Koordinatör göz denetimi 6 Ara: nine eğilmiyor, ışık loşlaşıyor, lamba net; ikinci göz 5–8, düzeltmeler temas kâğıdında kontrol edildi."
+  "sha": "075fd964",
+  "tarih": "2026-12-10",
+  "not": "10 Ara: ipucu göze sokulmasın. Kart ve dla/dlb/dsb gevşetildi, lamba yakın planı kalktı (geniş planda yakılıyor), sayaç mutfakta kalıyor; şerit gözle denetlendi."
  }
 }
