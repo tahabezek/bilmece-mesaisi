@@ -1,0 +1,152 @@
+{
+ "id": "216-kaybetmeyi-reddeden-adam",
+ "num": 216,
+ "sira": 123,
+ "bpm": 120,
+ "slug": "kaybetmeyi-reddeden-adam",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#strateji",
+  "#oyun"
+ ],
+ "card": [
+  "Zarfları rakibi yazıp dizer.",
+  "Nasıl hiç geride kalmaz?"
+ ],
+ "caption": "Zeka sorusu: İki arkadaş bir masaya yan yana 20 zarf diziyor. Her zarfın üzerinde içindeki para veya borç miktarı yazıyor. Örneğin bir zarfın üzerinde +500 TL, diğerinde −200 TL yazabiliyor. İki oyuncu da bütün zarfların üzerindeki miktarları görebiliyor.\nOyuncular sırayla birer zarf alıyor. Ancak her hamlede yalnızca kalan zarfların en sağındaki veya en solundaki zarfı seçebiliyorlar. Aradaki zarfları alamıyorlar.\nBütün zarflar bittiğinde herkes aldığı zarflardaki para ve borçların toplamı kadar kazanıyor veya borçlanıyor.\nİlk oyuncu arkadaşına şöyle diyor: “Zarflara istediğin miktarları yaz ve istediğin sırayla diz. Hatta kullanacağım stratejiyi oyun başlamadan önce sana açıklayayım. Yine de toplam kazancımın seninkinden düşük olmayacağını garanti edebilirim.”\n\n1) İlk oyuncu bunu nasıl başarabilir?\n2) Zarf sayısı 20 yerine 21 olsaydı yine aynı garantiyi verebilir miydi?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Necmi Bey, yirmi zarfa istediğiniz parayı ya da borcu yazın, istediğiniz sırayla yan yana dizin. Tutarları ikimiz de göreceğiz."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Sırayla birer zarf alacağız. Yalnız en sağdaki ya da en soldaki alınabilir. Ortadakilere dokunmak yok.",
+    "tts": "Sırayla birer zarf alacağız; yalnız en sağdaki ya da en soldaki alınabilir. Ortadakilere dokunmak yok."
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.6,
+    "text": "Zarflar bitince herkesin aldıkları toplanır."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "İlk ben başlarım. Kullanacağım stratejiyi de size baştan söylerim. Yine de toplamım sizinkinden az olmaz."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Bütün zarfları ben dizeceğim, yine mi kaybetmeyeceksiniz?"
+   },
+   {
+    "id": "q1",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Hikmet Bey bunu nasıl garanti ediyor?"
+   },
+   {
+    "id": "q2",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Zarf sayısı yirmi bir olsaydı aynı sözü verebilir miydi?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kaybetmeyi sevmeyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "h1:2+0.3"
+  ],
+  [
+   "drop",
+   "c1:3+0.2"
+  ],
+  [
+   "pop",
+   "c1:6"
+  ],
+  [
+   "pop",
+   "c1:10"
+  ],
+  [
+   "buzz",
+   "c1:13+0.05"
+  ],
+  [
+   "pop",
+   "q2:2-0.1"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "tek numaralı",
+  "çift numaralı",
+  "tek sıradaki",
+  "birer atla",
+  "bir atlayarak",
+  "iki takım",
+  "iki grup",
+  "siyah beyaz",
+  "veremez",
+  "garanti yok",
+  "rakip uygular"
+ ],
+ "sorular": [
+  "Hikmet Bey geride kalmamayı nasıl garanti ediyor?",
+  "Zarf 20 yerine 21 olsaydı aynı sözü verebilir miydi?"
+ ],
+ "cevapsiz": {
+  "kesim": 46.392,
+  "kart": 49.922,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ea86ce23",
+  "tarih": "2026-12-12",
+  "not": "12 Ara: h2 'Kullanacağım stratejiyi' oldu (kullanıcı: 'strateki' duyuluyordu); yalnız 19–26 sn etkilendi, kareler yeniden gözle denetlendi. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
+ }
+}

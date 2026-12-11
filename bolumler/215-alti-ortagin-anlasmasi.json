@@ -1,0 +1,146 @@
+{
+ "id": "215-alti-ortagin-anlasmasi",
+ "num": 215,
+ "sira": 122,
+ "bpm": 120,
+ "slug": "alti-ortagin-anlasmasi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#pazarlık",
+  "#oyunteorisi"
+ ],
+ "card": [
+  "Teklifi reddedilen eli boş gider.",
+  "A kendine en çok kaç puan ayırır?"
+ ],
+ "caption": "Zeka sorusu: Altı ortak, kazandıkları 100 puanı kendi aralarında paylaşacak. Ortakların kıdem sırası A, B, C, D, E ve F şeklinde.\nEn kıdemli ortak, puanların nasıl dağıtılacağına dair bir teklif sunuyor. Ardından kendisi dâhil bütün kalan ortaklar oy kullanıyor.\nTeklifin kabul edilmesi için oyların yarısından fazlasının evet olması gerekiyor. Örneğin altı kişi varsa en az dört evet gerekiyor.\nTeklif reddedilirse teklifi sunan ortak hiçbir şey alamadan ayrılıyor ve sıradaki ortak yeni bir teklif sunuyor. Son kişi tek başına kalırsa 100 puanın tamamını alıyor.\nHerkes kendi kazanacağı puanı en yüksek seviyeye çıkarmaya çalışıyor ve diğerlerinin de aynı şekilde düşündüğünü biliyor.\nBir ortak, teklif kabul edildiğinde kazanacağı puan, teklif reddedildiğinde kazanacağı puandan daha fazlaysa evet oyu veriyor. Daha az veya eşitse hayır diyor. Teklif sahibi kendi teklifine evet diyor.\nPuanlar negatif olamıyor, bölünemiyor ve 100 puanın tamamının dağıtılması gerekiyor.\n\nİlk teklifi sunacak olan A, teklifinin kabul edilmesini garanti ederek kendisine en fazla kaç puan ayırabilir? Diğer ortaklara kaçar puan vermelidir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.2,
+    "text": "Altı ortak, yüz puanlık ödülü paylaşacak. En kıdemlimiz Hikmet Bey, en yenisi benim."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "En kıdemli bir paylaşım teklif eder; kendisi dahil herkes oylar. Evetler yarıdan fazlaysa, yani altı kişide en az dört evetle, teklif geçer."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Geçmezse teklif eden puan almadan ayrılır; teklif sırası bir sonrakine geçer. Tek kalan, yüz puanın hepsini alır."
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Herkes yalnız kendi puanını düşünür; ötekilerin de öyle düşündüğünü bilir. Önerilen puan, retten sonra alacağından fazlaysa evet der; az ya da eşitse hayır der."
+   },
+   {
+    "id": "h0",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Puanlar bölünmez, eksiye düşmez; yüz puanın hepsi dağıtılır."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "İlk teklif benim. Reddedilmeden kendime en çok kaç puan ayırabilirim?"
+   },
+   {
+    "id": "q2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Ötekilere kaçar puan vermeli?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu pazarlığına güvenen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "a2+0.2"
+  ],
+  [
+   "swish",
+   "a2:6-0.05"
+  ],
+  [
+   "knock",
+   "c1:4+0.12"
+  ],
+  [
+   "swish",
+   "c1:8-0.05"
+  ],
+  [
+   "swish",
+   "h1+0.2"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "doksan altı",
+  "96",
+  "97",
+  "99",
+  "sondan başla",
+  "geriye doğru",
+  "en ucuz",
+  "bir puan ver",
+  "iki puan ver",
+  "sıfır puan"
+ ],
+ "sorular": [
+  "A, reddedilmeden kendine en çok kaç puan ayırabilir?",
+  "Ötekilere kaçar puan vermeli?"
+ ],
+ "cevapsiz": {
+  "kesim": 53.17,
+  "kart": 56.63,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "49e57f69",
+  "tarih": "2026-12-12",
+  "not": ""
+ }
+}

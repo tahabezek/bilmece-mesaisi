@@ -1,0 +1,543 @@
+{
+ "a1": {
+  "key": "de903f46a4ed",
+  "trimmed": "de903f46a4ed",
+  "wkey": "de903f46a4ed",
+  "heard": "Anımıza birer pozitif tam sayı yapıştırdık. Herkes ötekilerin sayısını görüyor, kendisiniinkini göremiyor.",
+  "words": [
+   {
+    "w": "Alnımıza",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "birer",
+    "t0": 0.48,
+    "t1": 0.76
+   },
+   {
+    "w": "pozitif",
+    "t0": 0.76,
+    "t1": 1.24
+   },
+   {
+    "w": "tam",
+    "t0": 1.24,
+    "t1": 1.4
+   },
+   {
+    "w": "sayı",
+    "t0": 1.4,
+    "t1": 1.72
+   },
+   {
+    "w": "yapıştırdık.",
+    "t0": 1.72,
+    "t1": 2.44
+   },
+   {
+    "w": "Herkes",
+    "t0": 2.52,
+    "t1": 2.86
+   },
+   {
+    "w": "ötekilerin",
+    "t0": 2.86,
+    "t1": 3.4
+   },
+   {
+    "w": "sayısını",
+    "t0": 3.4,
+    "t1": 3.78
+   },
+   {
+    "w": "görüyor,",
+    "t0": 3.78,
+    "t1": 4.18
+   },
+   {
+    "w": "kendisininkini",
+    "t0": 4.42,
+    "t1": 5.08
+   },
+   {
+    "w": "göremiyor.",
+    "t0": 5.08,
+    "t1": 5.46
+   }
+  ],
+  "dur": 5.618
+ },
+ "a2": {
+  "key": "decc04c528e2",
+  "trimmed": "decc04c528e2",
+  "wkey": "decc04c528e2",
+  "heard": "Bildiğimiz tek şey şu, sayılardan biri, öteki ikisinin toplamı.",
+  "words": [
+   {
+    "w": "Bildiğimiz",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "tek",
+    "t0": 0.46,
+    "t1": 0.747
+   },
+   {
+    "w": "şey",
+    "t0": 0.747,
+    "t1": 1.033
+   },
+   {
+    "w": "şu:",
+    "t0": 1.033,
+    "t1": 1.32
+   },
+   {
+    "w": "sayılardan",
+    "t0": 1.32,
+    "t1": 1.86
+   },
+   {
+    "w": "biri,",
+    "t0": 1.86,
+    "t1": 2.06
+   },
+   {
+    "w": "öteki",
+    "t0": 2.4,
+    "t1": 2.66
+   },
+   {
+    "w": "ikisinin",
+    "t0": 2.66,
+    "t1": 3.04
+   },
+   {
+    "w": "toplamı.",
+    "t0": 3.04,
+    "t1": 3.44
+   }
+  ],
+  "dur": 3.6
+ },
+ "a2b": {
+  "key": "49f77b23b0aa",
+  "trimmed": "49f77b23b0aa",
+  "wkey": "49f77b23b0aa",
+  "heard": "Sayılar aynı da olabilir. Üçümüz de kusursuz düşünür, hep doğruyu söyleriz.",
+  "words": [
+   {
+    "w": "Sayılar",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "aynı",
+    "t0": 0.42,
+    "t1": 0.7
+   },
+   {
+    "w": "da",
+    "t0": 0.7,
+    "t1": 0.86
+   },
+   {
+    "w": "olabilir.",
+    "t0": 0.86,
+    "t1": 1.22
+   },
+   {
+    "w": "Üçümüz",
+    "t0": 1.6,
+    "t1": 1.94
+   },
+   {
+    "w": "de",
+    "t0": 1.94,
+    "t1": 2.1
+   },
+   {
+    "w": "kusursuz",
+    "t0": 2.1,
+    "t1": 2.56
+   },
+   {
+    "w": "düşünür,",
+    "t0": 2.56,
+    "t1": 3.02
+   },
+   {
+    "w": "hep",
+    "t0": 3.02,
+    "t1": 3.32
+   },
+   {
+    "w": "doğruyu",
+    "t0": 3.32,
+    "t1": 3.72
+   },
+   {
+    "w": "söyleriz.",
+    "t0": 3.72,
+    "t1": 4.22
+   }
+  ],
+  "dur": 4.318
+ },
+ "h1": {
+  "key": "b5aa1cc8ad6e",
+  "trimmed": "b5aa1cc8ad6e",
+  "wkey": "b5aa1cc8ad6e",
+  "heard": "Kendi sayımı bilmiyorum.",
+  "words": [
+   {
+    "w": "Kendi",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "sayımı",
+    "t0": 0.36,
+    "t1": 0.74
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.74,
+    "t1": 1.04
+   }
+  ],
+  "dur": 1.47
+ },
+ "a3": {
+  "key": "45360673aa76",
+  "trimmed": "45360673aa76",
+  "wkey": "45360673aa76",
+  "heard": "Ben de bilmiyorum.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "de",
+    "t0": 0.18,
+    "t1": 0.36
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.36,
+    "t1": 0.62
+   }
+  ],
+  "dur": 1.0
+ },
+ "c1": {
+  "key": "663b42b444bf",
+  "trimmed": "663b42b444bf",
+  "wkey": "663b42b444bf",
+  "heard": "Ben de bilmiyorum.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.21
+   },
+   {
+    "w": "de",
+    "t0": 0.21,
+    "t1": 0.42
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.42,
+    "t1": 0.72
+   }
+  ],
+  "dur": 1.18
+ },
+ "h2": {
+  "key": "381a38f7b751",
+  "trimmed": "381a38f7b751",
+  "wkey": "381a38f7b751",
+  "heard": "Hala bilmiyorum.",
+  "words": [
+   {
+    "w": "Hâlâ",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.42,
+    "t1": 0.98
+   }
+  ],
+  "dur": 1.21
+ },
+ "a4": {
+  "key": "9617f9b5ff80",
+  "trimmed": "9617f9b5ff80",
+  "wkey": "9617f9b5ff80",
+  "heard": "Ben de hala bilmiyorum.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.19
+   },
+   {
+    "w": "de",
+    "t0": 0.19,
+    "t1": 0.38
+   },
+   {
+    "w": "hâlâ",
+    "t0": 0.38,
+    "t1": 0.76
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.76,
+    "t1": 1.06
+   }
+  ],
+  "dur": 1.4
+ },
+ "c2": {
+  "key": "314e4b0900e6",
+  "trimmed": "314e4b0900e6",
+  "wkey": "314e4b0900e6",
+  "heard": "Ben de hala bilmiyorum.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.205
+   },
+   {
+    "w": "de",
+    "t0": 0.205,
+    "t1": 0.41
+   },
+   {
+    "w": "hâlâ",
+    "t0": 0.41,
+    "t1": 0.82
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.82,
+    "t1": 1.16
+   }
+  ],
+  "dur": 1.69
+ },
+ "h3": {
+  "key": "fa5abfabe3df",
+  "trimmed": "fa5abfabe3df",
+  "wkey": "fa5abfabe3df",
+  "heard": "Şimdi kendi sayımı biliyorum.",
+  "words": [
+   {
+    "w": "Şimdi",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "kendi",
+    "t0": 0.34,
+    "t1": 0.68
+   },
+   {
+    "w": "sayımı",
+    "t0": 0.68,
+    "t1": 1.14
+   },
+   {
+    "w": "biliyorum.",
+    "t0": 1.14,
+    "t1": 1.56
+   }
+  ],
+  "dur": 1.76
+ },
+ "c3": {
+  "key": "b16193450685",
+  "trimmed": "b16193450685",
+  "wkey": "b16193450685",
+  "heard": "Kimse yeni bir sayı söylemedi ki.",
+  "words": [
+   {
+    "w": "Kimse",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "yeni",
+    "t0": 0.5,
+    "t1": 0.76
+   },
+   {
+    "w": "bir",
+    "t0": 0.76,
+    "t1": 0.96
+   },
+   {
+    "w": "sayı",
+    "t0": 0.96,
+    "t1": 1.38
+   },
+   {
+    "w": "söylemedi",
+    "t0": 1.38,
+    "t1": 1.92
+   },
+   {
+    "w": "ki!",
+    "t0": 1.92,
+    "t1": 2.14
+   }
+  ],
+  "dur": 2.31
+ },
+ "q1": {
+  "key": "a56ea2cfae33",
+  "trimmed": "a56ea2cfae33",
+  "wkey": "a56ea2cfae33",
+  "heard": "Defnenin alnında 3, Necmi beyin alnında 4 yazıyor. Benim alnında hangi sayı var, bunu nasıl öğrendim?",
+  "words": [
+   {
+    "w": "Defnenin",
+    "t0": 0.0,
+    "t1": 0.6
+   },
+   {
+    "w": "alnında",
+    "t0": 0.6,
+    "t1": 1.12
+   },
+   {
+    "w": "üç,",
+    "t0": 1.12,
+    "t1": 1.66
+   },
+   {
+    "w": "Necmi",
+    "t0": 1.66,
+    "t1": 1.98
+   },
+   {
+    "w": "Beyin",
+    "t0": 1.98,
+    "t1": 2.26
+   },
+   {
+    "w": "alnında",
+    "t0": 2.26,
+    "t1": 2.64
+   },
+   {
+    "w": "dört",
+    "t0": 2.64,
+    "t1": 2.88
+   },
+   {
+    "w": "yazıyor.",
+    "t0": 2.88,
+    "t1": 3.36
+   },
+   {
+    "w": "Benim",
+    "t0": 3.72,
+    "t1": 4.0
+   },
+   {
+    "w": "alnımda",
+    "t0": 4.0,
+    "t1": 4.54
+   },
+   {
+    "w": "hangi",
+    "t0": 4.54,
+    "t1": 5.0
+   },
+   {
+    "w": "sayı",
+    "t0": 5.0,
+    "t1": 5.28
+   },
+   {
+    "w": "var,",
+    "t0": 5.28,
+    "t1": 5.76
+   },
+   {
+    "w": "bunu",
+    "t0": 5.76,
+    "t1": 5.92
+   },
+   {
+    "w": "nasıl",
+    "t0": 5.92,
+    "t1": 6.24
+   },
+   {
+    "w": "öğrendim?",
+    "t0": 6.24,
+    "t1": 6.8
+   }
+  ],
+  "dur": 6.888
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "0ee88c751f28",
+  "trimmed": "0ee88c751f28",
+  "wkey": "0ee88c751f28",
+  "heard": "Bunu kendine güvenen birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "kendine",
+    "t0": 0.2,
+    "t1": 0.64
+   },
+   {
+    "w": "güvenen",
+    "t0": 0.64,
+    "t1": 1.04
+   },
+   {
+    "w": "birine",
+    "t0": 1.04,
+    "t1": 1.32
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.32,
+    "t1": 1.68
+   }
+  ],
+  "dur": 1.83
+ }
+}

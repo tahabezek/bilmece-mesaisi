@@ -1,0 +1,540 @@
+{
+ "a1": {
+  "key": "d66c5258a154",
+  "trimmed": "d66c5258a154",
+  "wkey": "d66c5258a154",
+  "heard": "16 sunum unesinden yalnız birinde aradığımız madde var.",
+  "words": [
+   {
+    "w": "On",
+    "t0": 0,
+    "t1": 0.185
+   },
+   {
+    "w": "altı",
+    "t0": 0.185,
+    "t1": 0.555
+   },
+   {
+    "w": "su",
+    "t0": 0.555,
+    "t1": 0.74
+   },
+   {
+    "w": "numunesinden",
+    "t0": 0.74,
+    "t1": 1.2
+   },
+   {
+    "w": "yalnız",
+    "t0": 1.2,
+    "t1": 1.6
+   },
+   {
+    "w": "birinde",
+    "t0": 1.6,
+    "t1": 1.98
+   },
+   {
+    "w": "aradığımız",
+    "t0": 1.98,
+    "t1": 2.44
+   },
+   {
+    "w": "madde",
+    "t0": 2.44,
+    "t1": 2.84
+   },
+   {
+    "w": "var.",
+    "t0": 2.84,
+    "t1": 2.94
+   }
+  ],
+  "dur": 3.1
+ },
+ "a2": {
+  "key": "7de2f7580c26",
+  "trimmed": "7de2f7580c26",
+  "wkey": "7de2f7580c26",
+  "heard": "Cihaza istediğim numuneleri birlikte veriyorum.",
+  "words": [
+   {
+    "w": "Cihaza",
+    "t0": 0,
+    "t1": 0.38
+   },
+   {
+    "w": "istediğim",
+    "t0": 0.38,
+    "t1": 0.88
+   },
+   {
+    "w": "numuneleri",
+    "t0": 0.88,
+    "t1": 1.32
+   },
+   {
+    "w": "birlikte",
+    "t0": 1.32,
+    "t1": 1.66
+   },
+   {
+    "w": "veriyorum.",
+    "t0": 1.66,
+    "t1": 2.12
+   }
+  ],
+  "dur": 2.26
+ },
+ "a2p": {
+  "key": "a7b9e2bde756",
+  "trimmed": "a7b9e2bde756",
+  "wkey": "a7b9e2bde756",
+  "heard": "İçlerinden biri maddeli ise pozitif diyor.",
+  "words": [
+   {
+    "w": "İçlerinden",
+    "t0": 0,
+    "t1": 0.56
+   },
+   {
+    "w": "biri",
+    "t0": 0.56,
+    "t1": 0.76
+   },
+   {
+    "w": "maddeliyse",
+    "t0": 0.76,
+    "t1": 1.2
+   },
+   {
+    "w": "pozitif",
+    "t0": 1.38,
+    "t1": 1.84
+   },
+   {
+    "w": "diyor.",
+    "t0": 1.84,
+    "t1": 2
+   }
+  ],
+  "dur": 2.2
+ },
+ "a2n": {
+  "key": "5bf4be10d0d2",
+  "trimmed": "5bf4be10d0d2",
+  "wkey": "5bf4be10d0d2",
+  "heard": "Hiç biri değil, sen negatif diyor.",
+  "words": [
+   {
+    "w": "Hiçbiri",
+    "t0": 0.18,
+    "t1": 0.36
+   },
+   {
+    "w": "değilse",
+    "t0": 0.36,
+    "t1": 0.6
+   },
+   {
+    "w": "negatif",
+    "t0": 0.82,
+    "t1": 1.26
+   },
+   {
+    "w": "diyor.",
+    "t0": 1.26,
+    "t1": 1.46
+   }
+  ],
+  "dur": 1.76
+ },
+ "a2b": {
+  "key": "e50df3664f12",
+  "trimmed": "e50df3664f12",
+  "wkey": "e50df3664f12",
+  "heard": "Aynı numuneyi birden çok testede katabiliyorum.",
+  "words": [
+   {
+    "w": "Aynı",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "numuneyi",
+    "t0": 0.28,
+    "t1": 0.72
+   },
+   {
+    "w": "birden",
+    "t0": 0.72,
+    "t1": 1.02
+   },
+   {
+    "w": "çok",
+    "t0": 1.02,
+    "t1": 1.18
+   },
+   {
+    "w": "teste",
+    "t0": 1.18,
+    "t1": 1.56
+   },
+   {
+    "w": "de",
+    "t0": 1.56,
+    "t1": 1.56
+   },
+   {
+    "w": "katabiliyorum.",
+    "t0": 1.56,
+    "t1": 2.18
+   }
+  ],
+  "dur": 2.32
+ },
+ "c1": {
+  "key": "5043d657227d",
+  "trimmed": "5043d657227d",
+  "wkey": "5043d657227d",
+  "heard": "Ama cihaz arızalı, testlerin en fazla biri yanlış çıkabilir, hiç yanılmayabilirdi.",
+  "words": [
+   {
+    "w": "Ama",
+    "t0": 0,
+    "t1": 0.2
+   },
+   {
+    "w": "cihaz",
+    "t0": 0.2,
+    "t1": 0.68
+   },
+   {
+    "w": "arızalı.",
+    "t0": 0.68,
+    "t1": 1.22
+   },
+   {
+    "w": "Testlerin",
+    "t0": 1.52,
+    "t1": 2.14
+   },
+   {
+    "w": "en",
+    "t0": 2.14,
+    "t1": 2.4
+   },
+   {
+    "w": "fazla",
+    "t0": 2.4,
+    "t1": 2.8
+   },
+   {
+    "w": "biri",
+    "t0": 2.8,
+    "t1": 3.08
+   },
+   {
+    "w": "yanlış",
+    "t0": 3.08,
+    "t1": 3.42
+   },
+   {
+    "w": "çıkabilir;",
+    "t0": 3.42,
+    "t1": 4.1
+   },
+   {
+    "w": "hiç",
+    "t0": 4.1,
+    "t1": 4.52
+   },
+   {
+    "w": "yanılmayabilir",
+    "t0": 4.52,
+    "t1": 5.44
+   },
+   {
+    "w": "de.",
+    "t0": 5.44,
+    "t1": 5.44
+   }
+  ],
+  "dur": 5.628
+ },
+ "h1": {
+  "key": "9d09dc9085cd",
+  "trimmed": "9d09dc9085cd",
+  "wkey": "9d09dc9085cd",
+  "heard": "7 test hakkın var. Hangi teste hangi numuneler girecek? Hepsini baştan yazacaksın. Sonuçlara bakıp değiştirmek yok.",
+  "words": [
+   {
+    "w": "Yedi",
+    "t0": 0,
+    "t1": 0.26
+   },
+   {
+    "w": "test",
+    "t0": 0.26,
+    "t1": 0.54
+   },
+   {
+    "w": "hakkın",
+    "t0": 0.54,
+    "t1": 0.98
+   },
+   {
+    "w": "var.",
+    "t0": 0.98,
+    "t1": 1.52
+   },
+   {
+    "w": "Hangi",
+    "t0": 1.52,
+    "t1": 1.92
+   },
+   {
+    "w": "teste",
+    "t0": 1.92,
+    "t1": 2.16
+   },
+   {
+    "w": "hangi",
+    "t0": 2.16,
+    "t1": 2.66
+   },
+   {
+    "w": "numuneler",
+    "t0": 2.66,
+    "t1": 3.16
+   },
+   {
+    "w": "girecek,",
+    "t0": 3.16,
+    "t1": 3.72
+   },
+   {
+    "w": "hepsini",
+    "t0": 3.9,
+    "t1": 4.36
+   },
+   {
+    "w": "baştan",
+    "t0": 4.36,
+    "t1": 4.8
+   },
+   {
+    "w": "yazacaksın;",
+    "t0": 4.8,
+    "t1": 5.46
+   },
+   {
+    "w": "sonuçlara",
+    "t0": 5.72,
+    "t1": 6.32
+   },
+   {
+    "w": "bakıp",
+    "t0": 6.32,
+    "t1": 6.64
+   },
+   {
+    "w": "değiştirmek",
+    "t0": 6.64,
+    "t1": 7.38
+   },
+   {
+    "w": "yok.",
+    "t0": 7.38,
+    "t1": 7.5
+   }
+  ],
+  "dur": 7.668
+ },
+ "a3": {
+  "key": "1d31c192010a",
+  "trimmed": "1d31c192010a",
+  "wkey": "1d31c192010a",
+  "heard": "Olsun ,cihaz yanlış söylese de maddeli numuneyi kesin bulurum.",
+  "words": [
+   {
+    "w": "Olsun.",
+    "t0": 0,
+    "t1": 0.38
+   },
+   {
+    "w": "Cihaz",
+    "t0": 0.38,
+    "t1": 1.08
+   },
+   {
+    "w": "yanlış",
+    "t0": 1.08,
+    "t1": 1.34
+   },
+   {
+    "w": "söylese",
+    "t0": 1.34,
+    "t1": 1.86
+   },
+   {
+    "w": "de",
+    "t0": 1.86,
+    "t1": 1.94
+   },
+   {
+    "w": "maddeli",
+    "t0": 1.94,
+    "t1": 2.36
+   },
+   {
+    "w": "numuneyi",
+    "t0": 2.36,
+    "t1": 2.8
+   },
+   {
+    "w": "kesin",
+    "t0": 2.8,
+    "t1": 3.06
+   },
+   {
+    "w": "bulurum.",
+    "t0": 3.06,
+    "t1": 3.42
+   }
+  ],
+  "dur": 3.478
+ },
+ "q1": {
+  "key": "02d123c1b7c3",
+  "trimmed": "02d123c1b7c3",
+  "wkey": "02d123c1b7c3",
+  "heard": "Sizce defne bunu nasıl başarır?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0,
+    "t1": 0.46
+   },
+   {
+    "w": "Defne",
+    "t0": 0.46,
+    "t1": 0.84
+   },
+   {
+    "w": "bunu",
+    "t0": 0.84,
+    "t1": 1.02
+   },
+   {
+    "w": "nasıl",
+    "t0": 1.02,
+    "t1": 1.34
+   },
+   {
+    "w": "başarır?",
+    "t0": 1.34,
+    "t1": 1.92
+   }
+  ],
+  "dur": 2.04
+ },
+ "q2": {
+  "key": "75ee37efe87b",
+  "trimmed": "75ee37efe87b",
+  "wkey": "75ee37efe87b",
+  "heard": "Numune 17 tane olsaydı yine başarabilir miydi?",
+  "words": [
+   {
+    "w": "Numune",
+    "t0": 0,
+    "t1": 0.48
+   },
+   {
+    "w": "on",
+    "t0": 0.48,
+    "t1": 0.613
+   },
+   {
+    "w": "yedi",
+    "t0": 0.613,
+    "t1": 0.88
+   },
+   {
+    "w": "tane",
+    "t0": 0.88,
+    "t1": 1.24
+   },
+   {
+    "w": "olsaydı",
+    "t0": 1.24,
+    "t1": 1.98
+   },
+   {
+    "w": "yine",
+    "t0": 1.98,
+    "t1": 2.16
+   },
+   {
+    "w": "başarabilir",
+    "t0": 2.16,
+    "t1": 2.82
+   },
+   {
+    "w": "miydi?",
+    "t0": 2.82,
+    "t1": 3.22
+   }
+  ],
+  "dur": 3.39
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "8d764947a02c",
+  "trimmed": "8d764947a02c",
+  "wkey": "8d764947a02c",
+  "heard": "Bunu laboratuvarda çalışan birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0,
+    "t1": 0.2
+   },
+   {
+    "w": "laboratuvarda",
+    "t0": 0.2,
+    "t1": 0.96
+   },
+   {
+    "w": "çalışan",
+    "t0": 0.96,
+    "t1": 1.38
+   },
+   {
+    "w": "birine",
+    "t0": 1.38,
+    "t1": 1.66
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.66,
+    "t1": 2.02
+   }
+  ],
+  "dur": 2.16
+ }
+}

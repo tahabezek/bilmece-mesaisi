@@ -1,0 +1,208 @@
+{
+ "id": "213-yalan-soyleyen-laboratuvar",
+ "num": 213,
+ "sira": 120,
+ "bpm": 120,
+ "slug": "yalan-soyleyen-laboratuvar",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#laboratuvar",
+  "#deney"
+ ],
+ "card": [
+  "Cihaz bir kez yalan söyleyebilir.",
+  "16 şişe, 7 test: nasıl bulur?"
+ ],
+ "caption": "Zeka sorusu: Bir laboratuvarda 16 farklı su numunesi bulunuyor. Bunlardan yalnızca biri özel bir kimyasal madde içeriyor.\nLaboratuvardaki cihaz, birden fazla numuneden alınan örnekleri aynı anda test edebiliyor. Örneğin beş farklı numuneden alınan örnekler birlikte test edildiğinde, bunlardan herhangi biri aranan maddeyi içeriyorsa sonuç pozitif, hiçbiri içermiyorsa negatif çıkıyor.\nAncak cihaz arızalı. Yapılacak testlerden en fazla birinin sonucu yanlış çıkabilir: pozitif olması gereken sonuç negatif, negatif olması gereken sonuç pozitif çıkabilir. Hiç hata olmaması da mümkün.\nLaboratuvar görevlisinin yalnızca yedi test yapma hakkı var. Aynı numuneden birden fazla test için örnek alabiliyor; fakat hangi numunelerin hangi testlere katılacağını, hiçbir test sonucunu görmeden belirlemek zorunda.\nGörevli, cihaz yanlış sonuç verse bile aranan numuneyi kesinlikle bulabileceğini söylüyor.\n\n1) Bunu nasıl başarabilir?\n2) Numune sayısı 16 yerine 17 olsaydı aynı şartlar altında bunu başarmak mümkün olur muydu?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.26,
+    "text": "On altı su numunesinden yalnız birinde aradığımız madde var."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Cihaza istediğim numuneleri birlikte veriyorum."
+   },
+   {
+    "id": "a2p",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "İçlerinden biri maddeliyse pozitif diyor."
+   },
+   {
+    "id": "a2n",
+    "who": "defne",
+    "gap": 1.1,
+    "text": "Hiçbiri değilse negatif diyor."
+   },
+   {
+    "id": "a2b",
+    "who": "defne",
+    "gap": 0.5,
+    "text": "Aynı numuneyi birden çok teste de katabiliyorum."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.55,
+    "text": "Ama cihaz arızalı. Testlerin en fazla biri yanlış çıkabilir; hiç yanılmayabilir de."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Yedi test hakkın var. Hangi teste hangi numuneler girecek, hepsini baştan yazacaksın; sonuçlara bakıp değiştirmek yok."
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Olsun. Cihaz yanlış söylese de maddeli numuneyi kesin bulurum."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.45,
+    "text": "Sizce Defne bunu nasıl başarır?"
+   },
+   {
+    "id": "q2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Numune on yedi tane olsaydı yine başarabilir miydi?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu laboratuvarda çalışan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "drop",
+   "a2-0.45"
+  ],
+  [
+   "drop",
+   "a2+0.3"
+  ],
+  [
+   "drop",
+   "a2+1.05"
+  ],
+  [
+   "drop",
+   "a2+1.8"
+  ],
+  [
+   "ding",
+   "a2p:3"
+  ],
+  [
+   "drop",
+   "a2p:3+0.75"
+  ],
+  [
+   "drop",
+   "a2p:3+1.45"
+  ],
+  [
+   "drop",
+   "a2p:3+2.15"
+  ],
+  [
+   "ding",
+   "a2n:2"
+  ],
+  [
+   "drop",
+   "a2b+0.55"
+  ],
+  [
+   "drop",
+   "a2b+1.3"
+  ],
+  [
+   "knock",
+   "c1:3+0.3"
+  ],
+  [
+   "buzz",
+   "c1:7"
+  ],
+  [
+   "swish",
+   "h1:10-0.2"
+  ],
+  [
+   "pop",
+   "q2:1-0.1"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "ikili",
+  "ikilik",
+  "kod",
+  "üç hanede",
+  "üç testte farklı",
+  "en az üç",
+  "128",
+  "136",
+  "sekiz dizi",
+  "sekiz sonuç",
+  "Hamming",
+  "sığmaz",
+  "mümkün değil",
+  "başaramaz"
+ ],
+ "sorular": [
+  "Defne maddeli numuneyi nasıl kesin bulur?",
+  "Numune 16 yerine 17 olsaydı yine başarabilir miydi?"
+ ],
+ "cevapsiz": {
+  "kesim": 48.834,
+  "kart": 52.444,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ecd7dadb",
+  "tarih": "2026-12-12",
+  "not": ""
+ }
+}

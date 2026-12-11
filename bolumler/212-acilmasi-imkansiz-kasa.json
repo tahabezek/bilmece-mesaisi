@@ -1,0 +1,171 @@
+{
+ "id": "212-acilmasi-imkansiz-kasa",
+ "num": 212,
+ "sira": 119,
+ "bpm": 120,
+ "slug": "acilmasi-imkansiz-kasa",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#kasa",
+  "#anahtar"
+ ],
+ "card": [
+  "Müdür tek açamaz, üç çalışan açar.",
+  "En az kaç kilit gerekir?"
+ ],
+ "caption": "Zeka sorusu: Bir şirketin kasasından beş kişi sorumludur: bir müdür ve dört çalışan. Şirket sahibi kasanın güvenliği için dört şart belirliyor:\n• Müdür tek başına kasayı açamamalı.\n• Müdür, dört çalışandan herhangi biriyle birlikte kasayı açabilmeli.\n• Herhangi iki çalışan, müdür olmadan kasayı açamamalı.\n• Herhangi üç çalışan, müdür olmadan da kasayı açabilmeli.\nBir çilingir kasaya istediği kadar farklı kilit takabiliyor ve her kilidin anahtarından istediği kadar kopya üretebiliyor. Her anahtar yalnızca ait olduğu kilidi açıyor. Kasanın açılabilmesi için bütün kilitlerin açılması gerekiyor. Kişiler birlikte hareket ederken yalnızca kendilerine verilen anahtarları kullanabiliyor.\n\nÇilingir bu dört şartın tamamını en az kaç kilitle sağlayabilir ve anahtarları nasıl dağıtmalıdır?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Necmi Usta, bu kasaya öyle kilitler tak ki dört şartım da tutsun."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Müdürüm Defne Hanım kasayı tek başına açamasın."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Ama dört çalışandan herhangi biri yanındaysa açabilsin."
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 1.2,
+    "text": "Herhangi iki çalışan, müdür olmadan açamasın."
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.85,
+    "text": "Üç çalışan bir araya gelirse müdür olmadan da açsın."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 1.05,
+    "text": "Kilit de anahtar kopyası da istediğiniz kadar. Her anahtar yalnız kendi kilidini açar; kasa, bütün kilitler açılınca açılır."
+   },
+   {
+    "id": "c1b",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Herkes yalnız kendisine verilen anahtarları kullanır."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Sizce bu iş en az kaç kilitle olur?"
+   },
+   {
+    "id": "q2",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Anahtarları kime, nasıl dağıtmalı?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kasasına güvenen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "@0.32"
+  ],
+  [
+   "knock",
+   "h2:6+0.02"
+  ],
+  [
+   "knock",
+   "h2:6+0.2"
+  ],
+  [
+   "ding",
+   "h3:6+0.5"
+  ],
+  [
+   "knock",
+   "h4:5+0.02"
+  ],
+  [
+   "knock",
+   "h4:5+0.2"
+  ],
+  [
+   "ding",
+   "h5:8+0.35"
+  ],
+  [
+   "pop",
+   "c1:12"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "yedi kilit",
+  "7 kilit",
+  "altı kilit",
+  "6 kilit",
+  "altı anahtar",
+  "6 anahtar",
+  "dört anahtar",
+  "dörder anahtar",
+  "her ikili",
+  "ikili için",
+  "ikiliye bir"
+ ],
+ "sorular": [
+  "Çilingir bu dört şartı en az kaç kilitle sağlar?",
+  "Anahtarları kime, nasıl dağıtmalı?"
+ ],
+ "cevapsiz": {
+  "kesim": 49.828,
+  "kart": 53.378,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "7f830a9d",
+  "tarih": "2026-12-12",
+  "not": ""
+ }
+}

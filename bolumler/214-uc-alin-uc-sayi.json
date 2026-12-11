@@ -1,0 +1,160 @@
+{
+ "id": "214-uc-alin-uc-sayi",
+ "num": 214,
+ "sira": 121,
+ "bpm": 120,
+ "slug": "uc-alin-uc-sayi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#mantıksorusu",
+  "#beyinjimnastiği"
+ ],
+ "card": [
+  "Altı kez “bilmiyorum” dendi.",
+  "Hikmet Bey'in alnında ne yazıyor?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey, Defne ve Necmi Bey'in alınlarına birer pozitif tam sayı yazılıyor. Herkes diğer iki kişinin sayısını görebiliyor ancak kendi sayısını göremiyor. Sayıların aynı olması yasak değil.\nÜçüne de bu sayılardan birinin diğer ikisinin toplamına eşit olduğu söyleniyor. Üçü de kuralları biliyor, kusursuz mantık yürütüyor ve birbirlerinin de aynı şekilde düşündüğünü biliyor. Herkes kendisinden önce söylenen bütün ifadeleri duyuyor ve herkes doğruyu söylüyor.\nAralarında sırayla şu konuşma geçiyor:\nHikmet Bey: Kendi sayımı bilmiyorum.\nDefne: Ben de bilmiyorum.\nNecmi Bey: Ben de bilmiyorum.\nArdından aynı sırayla tekrar konuşuyorlar.\nHikmet Bey: Hâlâ bilmiyorum.\nDefne: Ben de hâlâ bilmiyorum.\nNecmi Bey: Ben de hâlâ bilmiyorum.\nBunun üzerine Hikmet Bey gülümseyerek şöyle diyor:\nHikmet Bey: Şimdi kendi sayımı biliyorum.\nSen ise dışarıdan Defne'nin alnında 3, Necmi Bey'in alnında 4 yazdığını görebiliyorsun.\n\nHikmet Bey'in alnında hangi sayı yazıyor ve hiç kimse yeni bir sayı söylemediği hâlde Hikmet Bey bunu nasıl öğreniyor?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Alnımıza birer pozitif tam sayı yapıştırdık. Herkes ötekilerin sayısını görüyor, kendisininkini göremiyor."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 0.45,
+    "text": "Bildiğimiz tek şey şu: sayılardan biri, öteki ikisinin toplamı."
+   },
+   {
+    "id": "a2b",
+    "who": "defne",
+    "gap": 0.4,
+    "text": "Sayılar aynı da olabilir. Üçümüz de kusursuz düşünür, hep doğruyu söyleriz."
+   },
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Kendi sayımı bilmiyorum."
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Ben de bilmiyorum."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Ben de bilmiyorum."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.9,
+    "text": "Hâlâ bilmiyorum."
+   },
+   {
+    "id": "a4",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Ben de hâlâ bilmiyorum."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Ben de hâlâ bilmiyorum."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 1.1,
+    "text": "Şimdi kendi sayımı biliyorum."
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 0.45,
+    "text": "Kimse yeni bir sayı söylemedi ki!"
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Defne'nin alnında üç, Necmi Bey'in alnında dört yazıyor. Benim alnımda hangi sayı var, bunu nasıl öğrendim?",
+    "tts": "Defnenin alnında üç, Necmi Beyin alnında dört yazıyor. Benim alnımda hangi sayı var, bunu nasıl öğrendim?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kendine güvenen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "ding",
+   "h3-0.7"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "yedi",
+  " 7",
+  "alnında bir ",
+  "ya bir ya",
+  "üç artı dört",
+  "dört eksi üç",
+  "bilirdi",
+  "söylerdi",
+  "demek ki"
+ ],
+ "sorular": [
+  "Hikmet Bey'in alnında hangi sayı yazıyor?",
+  "Kimse sayı söylemeden bunu nasıl öğrendi?"
+ ],
+ "cevapsiz": {
+  "kesim": 49.224,
+  "kart": 52.504,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ef2843a3",
+  "tarih": "2026-12-12",
+  "not": ""
+ }
+}

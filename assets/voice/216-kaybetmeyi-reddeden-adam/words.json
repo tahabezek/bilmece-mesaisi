@@ -1,0 +1,493 @@
+{
+ "h1": {
+  "key": "84a252720ca6",
+  "trimmed": "84a252720ca6",
+  "wkey": "84a252720ca6",
+  "heard": "Necmi Bey, yirmi zarfa istediğiniz parayı ya da borcu yazın, istediğiniz sırayla yan yana dizin. Tutarları ikimiz de göreceğiz.",
+  "words": [
+   {
+    "w": "Necmi",
+    "t0": 0.0,
+    "t1": 0.44
+   },
+   {
+    "w": "Bey,",
+    "t0": 0.44,
+    "t1": 0.88
+   },
+   {
+    "w": "yirmi",
+    "t0": 0.88,
+    "t1": 1.16
+   },
+   {
+    "w": "zarfa",
+    "t0": 1.16,
+    "t1": 1.58
+   },
+   {
+    "w": "istediğiniz",
+    "t0": 1.58,
+    "t1": 2.12
+   },
+   {
+    "w": "parayı",
+    "t0": 2.12,
+    "t1": 2.54
+   },
+   {
+    "w": "ya",
+    "t0": 2.54,
+    "t1": 2.67
+   },
+   {
+    "w": "da",
+    "t0": 2.67,
+    "t1": 2.8
+   },
+   {
+    "w": "borcu",
+    "t0": 2.8,
+    "t1": 3.18
+   },
+   {
+    "w": "yazın,",
+    "t0": 3.18,
+    "t1": 3.58
+   },
+   {
+    "w": "istediğiniz",
+    "t0": 3.78,
+    "t1": 4.34
+   },
+   {
+    "w": "sırayla",
+    "t0": 4.34,
+    "t1": 4.82
+   },
+   {
+    "w": "yan",
+    "t0": 4.82,
+    "t1": 4.96
+   },
+   {
+    "w": "yana",
+    "t0": 4.96,
+    "t1": 5.28
+   },
+   {
+    "w": "dizin.",
+    "t0": 5.28,
+    "t1": 5.66
+   },
+   {
+    "w": "Tutarları",
+    "t0": 5.82,
+    "t1": 6.5
+   },
+   {
+    "w": "ikimiz",
+    "t0": 6.5,
+    "t1": 6.92
+   },
+   {
+    "w": "de",
+    "t0": 6.92,
+    "t1": 7.1
+   },
+   {
+    "w": "göreceğiz.",
+    "t0": 7.1,
+    "t1": 7.58
+   }
+  ],
+  "dur": 7.838
+ },
+ "c1": {
+  "key": "516f3214b1b5",
+  "trimmed": "516f3214b1b5",
+  "wkey": "516f3214b1b5",
+  "heard": "Sırayla birer zarf alacağız. Yalnız en sağdaki ya da en soldaki alınabilir. Ortadakilere dokunmak yok.",
+  "words": [
+   {
+    "w": "Sırayla",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "w": "birer",
+    "t0": 0.62,
+    "t1": 0.92
+   },
+   {
+    "w": "zarf",
+    "t0": 0.92,
+    "t1": 1.34
+   },
+   {
+    "w": "alacağız;",
+    "t0": 1.34,
+    "t1": 1.78
+   },
+   {
+    "w": "yalnız",
+    "t0": 2.18,
+    "t1": 2.58
+   },
+   {
+    "w": "en",
+    "t0": 2.58,
+    "t1": 2.86
+   },
+   {
+    "w": "sağdaki",
+    "t0": 2.86,
+    "t1": 3.44
+   },
+   {
+    "w": "ya",
+    "t0": 3.44,
+    "t1": 3.607
+   },
+   {
+    "w": "da",
+    "t0": 3.607,
+    "t1": 3.773
+   },
+   {
+    "w": "en",
+    "t0": 3.773,
+    "t1": 3.94
+   },
+   {
+    "w": "soldaki",
+    "t0": 3.94,
+    "t1": 4.46
+   },
+   {
+    "w": "alınabilir.",
+    "t0": 4.46,
+    "t1": 5.02
+   },
+   {
+    "w": "Ortadakilere",
+    "t0": 5.42,
+    "t1": 6.22
+   },
+   {
+    "w": "dokunmak",
+    "t0": 6.22,
+    "t1": 6.8
+   },
+   {
+    "w": "yok.",
+    "t0": 6.8,
+    "t1": 7.04
+   }
+  ],
+  "dur": 7.238
+ },
+ "a1": {
+  "key": "7d7e738621f4",
+  "trimmed": "7d7e738621f4",
+  "wkey": "7d7e738621f4",
+  "heard": "Zarflar bitince herkesin aldıkları toplanır.",
+  "words": [
+   {
+    "w": "Zarflar",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "bitince",
+    "t0": 0.46,
+    "t1": 0.82
+   },
+   {
+    "w": "herkesin",
+    "t0": 0.82,
+    "t1": 1.34
+   },
+   {
+    "w": "aldıkları",
+    "t0": 1.34,
+    "t1": 1.78
+   },
+   {
+    "w": "toplanır.",
+    "t0": 1.78,
+    "t1": 2.24
+   }
+  ],
+  "dur": 2.33
+ },
+ "h2": {
+  "key": "9779c490953a",
+  "trimmed": "9779c490953a",
+  "wkey": "9779c490953a",
+  "heard": "İlk ben başlarım kullanacağım stratejiyi de size baştan söylerim yine de toplamın sizinkinden az olmaz.",
+  "words": [
+   {
+    "w": "İlk",
+    "t0": 0.0,
+    "t1": 0.24
+   },
+   {
+    "w": "ben",
+    "t0": 0.24,
+    "t1": 0.48
+   },
+   {
+    "w": "başlarım.",
+    "t0": 0.48,
+    "t1": 1.04
+   },
+   {
+    "w": "Kullanacağım",
+    "t0": 1.04,
+    "t1": 1.96
+   },
+   {
+    "w": "stratejiyi",
+    "t0": 1.96,
+    "t1": 2.8
+   },
+   {
+    "w": "de",
+    "t0": 2.8,
+    "t1": 2.86
+   },
+   {
+    "w": "size",
+    "t0": 2.86,
+    "t1": 3.06
+   },
+   {
+    "w": "baştan",
+    "t0": 3.06,
+    "t1": 3.6
+   },
+   {
+    "w": "söylerim.",
+    "t0": 3.6,
+    "t1": 4.2
+   },
+   {
+    "w": "Yine",
+    "t0": 4.2,
+    "t1": 4.68
+   },
+   {
+    "w": "de",
+    "t0": 4.68,
+    "t1": 4.9
+   },
+   {
+    "w": "toplamım",
+    "t0": 4.9,
+    "t1": 5.4
+   },
+   {
+    "w": "sizinkinden",
+    "t0": 5.4,
+    "t1": 6.08
+   },
+   {
+    "w": "az",
+    "t0": 6.08,
+    "t1": 6.34
+   },
+   {
+    "w": "olmaz.",
+    "t0": 6.34,
+    "t1": 6.58
+   }
+  ],
+  "dur": 6.876
+ },
+ "c2": {
+  "key": "cf479bd7f558",
+  "trimmed": "cf479bd7f558",
+  "wkey": "cf479bd7f558",
+  "heard": "Bütün zarfları ben dizeceğim, yine mi kaybetmeyeceksiniz.",
+  "words": [
+   {
+    "w": "Bütün",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "zarfları",
+    "t0": 0.38,
+    "t1": 0.98
+   },
+   {
+    "w": "ben",
+    "t0": 0.98,
+    "t1": 1.18
+   },
+   {
+    "w": "dizeceğim,",
+    "t0": 1.18,
+    "t1": 1.8
+   },
+   {
+    "w": "yine",
+    "t0": 2.16,
+    "t1": 2.34
+   },
+   {
+    "w": "mi",
+    "t0": 2.34,
+    "t1": 2.5
+   },
+   {
+    "w": "kaybetmeyeceksiniz?",
+    "t0": 2.5,
+    "t1": 3.72
+   }
+  ],
+  "dur": 3.92
+ },
+ "q1": {
+  "key": "52e1b2cfd69b",
+  "trimmed": "52e1b2cfd69b",
+  "wkey": "52e1b2cfd69b",
+  "heard": "Hikmet Bey bunu nasıl garanti ediyor?",
+  "words": [
+   {
+    "w": "Hikmet",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "Bey",
+    "t0": 0.32,
+    "t1": 0.48
+   },
+   {
+    "w": "bunu",
+    "t0": 0.48,
+    "t1": 0.68
+   },
+   {
+    "w": "nasıl",
+    "t0": 0.68,
+    "t1": 0.9
+   },
+   {
+    "w": "garanti",
+    "t0": 0.9,
+    "t1": 1.36
+   },
+   {
+    "w": "ediyor?",
+    "t0": 1.36,
+    "t1": 1.62
+   }
+  ],
+  "dur": 1.81
+ },
+ "q2": {
+  "key": "67116979c526",
+  "trimmed": "67116979c526",
+  "wkey": "67116979c526",
+  "heard": "Zarf sayısı 21 olsaydı aynı sözü verebilir miydi?",
+  "words": [
+   {
+    "w": "Zarf",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "sayısı",
+    "t0": 0.28,
+    "t1": 0.7
+   },
+   {
+    "w": "yirmi",
+    "t0": 0.7,
+    "t1": 0.9
+   },
+   {
+    "w": "bir",
+    "t0": 0.9,
+    "t1": 1.0
+   },
+   {
+    "w": "olsaydı",
+    "t0": 1.0,
+    "t1": 1.68
+   },
+   {
+    "w": "aynı",
+    "t0": 1.68,
+    "t1": 1.94
+   },
+   {
+    "w": "sözü",
+    "t0": 1.94,
+    "t1": 2.28
+   },
+   {
+    "w": "verebilir",
+    "t0": 2.28,
+    "t1": 2.62
+   },
+   {
+    "w": "miydi?",
+    "t0": 2.62,
+    "t1": 2.9
+   }
+  ],
+  "dur": 3.04
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "fbd2c39ecaae",
+  "trimmed": "fbd2c39ecaae",
+  "wkey": "fbd2c39ecaae",
+  "heard": "Bunu kaybetmeyi sevmeyen birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "kaybetmeyi",
+    "t0": 0.2,
+    "t1": 0.82
+   },
+   {
+    "w": "sevmeyen",
+    "t0": 0.82,
+    "t1": 1.3
+   },
+   {
+    "w": "birine",
+    "t0": 1.3,
+    "t1": 1.6
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.6,
+    "t1": 1.94
+   }
+  ],
+  "dur": 2.08
+ }
+}
