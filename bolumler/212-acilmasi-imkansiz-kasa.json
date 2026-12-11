@@ -1,7 +1,7 @@
 {
  "id": "212-acilmasi-imkansiz-kasa",
  "num": 212,
- "sira": 119,
+ "sira": 95.5,
  "bpm": 120,
  "slug": "acilmasi-imkansiz-kasa",
  "coverAt": 0,
@@ -164,8 +164,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "7f830a9d",
+  "sha": "8222f2d0",
   "tarih": "2026-12-12",
-  "not": ""
+  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
  }
 }

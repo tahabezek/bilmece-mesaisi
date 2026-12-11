@@ -1,7 +1,7 @@
 {
  "id": "215-alti-ortagin-anlasmasi",
  "num": 215,
- "sira": 122,
+ "sira": 102.5,
  "bpm": 120,
  "slug": "alti-ortagin-anlasmasi",
  "coverAt": 0,
@@ -139,8 +139,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "49e57f69",
+  "sha": "1e8b7225",
   "tarih": "2026-12-12",
-  "not": ""
+  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
  }
 }

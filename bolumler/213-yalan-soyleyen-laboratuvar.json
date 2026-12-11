@@ -1,7 +1,7 @@
 {
  "id": "213-yalan-soyleyen-laboratuvar",
  "num": 213,
- "sira": 120,
+ "sira": 98.5,
  "bpm": 120,
  "slug": "yalan-soyleyen-laboratuvar",
  "coverAt": 0,
@@ -201,8 +201,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "ecd7dadb",
+  "sha": "0f31f5bd",
   "tarih": "2026-12-12",
-  "not": ""
+  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
  }
 }

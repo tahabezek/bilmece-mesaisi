@@ -1,7 +1,7 @@
 {
  "id": "214-uc-alin-uc-sayi",
  "num": 214,
- "sira": 121,
+ "sira": 88.5,
  "bpm": 120,
  "slug": "uc-alin-uc-sayi",
  "coverAt": 0,
@@ -153,8 +153,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "ef2843a3",
+  "sha": "1782ea79",
   "tarih": "2026-12-12",
-  "not": ""
+  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
  }
 }

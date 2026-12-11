@@ -1,7 +1,7 @@
 {
  "id": "216-kaybetmeyi-reddeden-adam",
  "num": 216,
- "sira": 123,
+ "sira": 92.5,
  "bpm": 120,
  "slug": "kaybetmeyi-reddeden-adam",
  "coverAt": 0,
@@ -145,8 +145,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "ea86ce23",
+  "sha": "b0ea85df",
   "tarih": "2026-12-12",
-  "not": "12 Ara: h2 'Kullanacağım stratejiyi' oldu (kullanıcı: 'strateki' duyuluyordu); yalnız 19–26 sn etkilendi, kareler yeniden gözle denetlendi. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
+  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
  }
 }
