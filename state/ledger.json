@@ -1335,15 +1335,18 @@
     "2026-12-11T17:00Z": {
       "episode": "110-bes-kapi",
       "media": "v/110-bes-kapi-1d446a1d.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-09T20:47:58.554Z",
       "postId": "6b19bee3a7edc30928c427d1",
       "dueAt": "2026-12-11T17:00:00.000Z",
       "yt": {
         "postId": "6b19bee40fc1e806a478c005",
-        "status": "scheduled",
-        "dueAt": "2026-12-11T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-11T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/2P13lqFX5gQ"
+      },
+      "sentAt": "2026-12-11T17:10:44.178Z",
+      "link": "https://www.instagram.com/reel/Dg0OuuUK3Eb/"
     },
     "2026-12-12T17:00Z": {
       "episode": "107-vesikalik",
@@ -1356,6 +1359,19 @@
         "postId": "6b1b29365731822981803eed",
         "status": "scheduled",
         "dueAt": "2026-12-12T17:00:00.000Z"
+      }
+    },
+    "2026-12-13T17:00Z": {
+      "episode": "112-sade-mi-sutlu-mu",
+      "media": "v/112-sade-mi-sutlu-mu-9aba0ad0.mp4",
+      "status": "scheduled",
+      "at": "2026-12-11T23:23:51.287Z",
+      "postId": "6b1c863be4127730e12cc306",
+      "dueAt": "2026-12-13T17:00:00.000Z",
+      "yt": {
+        "postId": "6b1c863c6424bceeb2e6e93e",
+        "status": "scheduled",
+        "dueAt": "2026-12-13T17:00:00.000Z"
       }
     }
   }
