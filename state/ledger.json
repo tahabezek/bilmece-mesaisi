@@ -1351,15 +1351,18 @@
     "2026-12-12T17:00Z": {
       "episode": "107-vesikalik",
       "media": "v/107-vesikalik-c9b6025a.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-10T22:34:12.036Z",
       "postId": "6b1b2936ffb008d72585eed6",
       "dueAt": "2026-12-12T17:00:00.000Z",
       "yt": {
         "postId": "6b1b29365731822981803eed",
-        "status": "scheduled",
-        "dueAt": "2026-12-12T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-12T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/vTi1slmvsYc"
+      },
+      "sentAt": "2026-12-12T17:06:07.549Z",
+      "link": "https://www.instagram.com/reel/Dg2zB3XpmQs/"
     },
     "2026-12-13T17:00Z": {
       "episode": "112-sade-mi-sutlu-mu",
@@ -1372,6 +1375,19 @@
         "postId": "6b1c863c6424bceeb2e6e93e",
         "status": "scheduled",
         "dueAt": "2026-12-13T17:00:00.000Z"
+      }
+    },
+    "2026-12-14T17:00Z": {
+      "episode": "113-kus-ustalar",
+      "media": "v/113-kus-ustalar-9fecfe09.mp4",
+      "status": "scheduled",
+      "at": "2026-12-12T22:02:19.928Z",
+      "postId": "6b1dc490bc9ba00e328e11cd",
+      "dueAt": "2026-12-14T17:00:00.000Z",
+      "yt": {
+        "postId": "6b1dc490669944ad5ffacfe2",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T17:00:00.000Z"
       }
     }
   }
