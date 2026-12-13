@@ -1367,15 +1367,18 @@
     "2026-12-13T17:00Z": {
       "episode": "112-sade-mi-sutlu-mu",
       "media": "v/112-sade-mi-sutlu-mu-9aba0ad0.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-11T23:23:51.287Z",
       "postId": "6b1c863be4127730e12cc306",
       "dueAt": "2026-12-13T17:00:00.000Z",
       "yt": {
         "postId": "6b1c863c6424bceeb2e6e93e",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-13T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/43b3W4XGPeg"
+      },
+      "sentAt": "2026-12-13T17:05:29.603Z",
+      "link": "https://www.instagram.com/reel/Dg5Xx-zv6CM/"
     },
     "2026-12-14T17:00Z": {
       "episode": "113-kus-ustalar",
@@ -1389,6 +1392,14 @@
         "status": "scheduled",
         "dueAt": "2026-12-14T17:00:00.000Z"
       }
+    },
+    "2026-12-15T17:00Z": {
+      "episode": "114-kapi-deligi",
+      "status": "scheduled",
+      "postId": "6b1ed955cc218f1d97bc7a78",
+      "dueAt": "2026-12-15T17:00:00.000Z",
+      "at": "2026-12-13T21:26:50.934Z",
+      "note": "Buffer'da bulundu, defterde yoktu (onarıldı)"
     }
   }
 }
