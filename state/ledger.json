@@ -1367,15 +1367,18 @@
     "2026-12-13T17:00Z": {
       "episode": "112-sade-mi-sutlu-mu",
       "media": "v/112-sade-mi-sutlu-mu-9aba0ad0.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-11T23:23:51.287Z",
       "postId": "6b1c863be4127730e12cc306",
       "dueAt": "2026-12-13T17:00:00.000Z",
       "yt": {
         "postId": "6b1c863c6424bceeb2e6e93e",
-        "status": "scheduled",
-        "dueAt": "2026-12-13T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-13T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/43b3W4XGPeg"
+      },
+      "sentAt": "2026-12-13T17:05:29.603Z",
+      "link": "https://www.instagram.com/reel/Dg5Xx-zv6CM/"
     },
     "2026-12-14T17:00Z": {
       "episode": "113-kus-ustalar",
@@ -1388,6 +1391,34 @@
         "postId": "6b1dc490669944ad5ffacfe2",
         "status": "scheduled",
         "dueAt": "2026-12-14T17:00:00.000Z"
+      }
+    },
+    "2026-12-15T17:00Z#silindi": {
+      "episode": "114-kapi-deligi",
+      "media": "v/114-kapi-deligi-d33a6d25.mp4",
+      "status": "skipped",
+      "at": "2026-12-13T17:43:02.666Z",
+      "postId": "6b1ed955cc218f1d97bc7a78",
+      "dueAt": "2026-12-15T17:00:00.000Z",
+      "yt": {
+        "postId": "6b1ed956a50980c69c649b30",
+        "status": "skipped",
+        "dueAt": "2026-12-15T17:00:00.000Z"
+      },
+      "note": "15 Ara: kullanıcı isteğiyle Buffer gönderileri (IG+YT) silindi, bölüm yayından çekildi"
+    },
+    "2026-12-15T17:00Z": {
+      "episode": "123-bacanaklar",
+      "media": "v/123-bacanaklar-89a66cb4.mp4",
+      "status": "scheduled",
+      "at": "2026-12-14T21:08:12.391Z",
+      "postId": "6b205af0f889dc38eb82660b",
+      "dueAt": "2026-12-15T17:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b205afd8e94aac05a3bc932",
+        "status": "scheduled",
+        "dueAt": "2026-12-15T17:00:00.000Z"
       }
     }
   }

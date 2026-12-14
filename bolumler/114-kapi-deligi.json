@@ -136,5 +136,7 @@
   "sha": "d33a6d25",
   "tarih": "2026-12-10",
   "not": "10 Ara görüntü düzeltmesi: sayaç başlayınca altyazı sert çıkıyor, 'SEN DE DÜŞÜN!' etiketiyle üst üste binmiyor. Kareler gözle kontrol edildi."
- }
+ },
+ "disabled": true,
+ "disabledNote": "2026-12-15: kullanıcı kurulu gönderiyi sildirdi, yayından çekildi"
 }
