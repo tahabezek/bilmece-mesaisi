@@ -1383,15 +1383,18 @@
     "2026-12-14T17:00Z": {
       "episode": "113-kus-ustalar",
       "media": "v/113-kus-ustalar-9fecfe09.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-12T22:02:19.928Z",
       "postId": "6b1dc490bc9ba00e328e11cd",
       "dueAt": "2026-12-14T17:00:00.000Z",
       "yt": {
         "postId": "6b1dc490669944ad5ffacfe2",
-        "status": "scheduled",
-        "dueAt": "2026-12-14T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-14T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/uqWKvIdUb24"
+      },
+      "sentAt": "2026-12-14T17:11:11.175Z",
+      "link": "https://www.instagram.com/reel/Dg79CqsIi-y/"
     },
     "2026-12-15T17:00Z#silindi": {
       "episode": "114-kapi-deligi",
