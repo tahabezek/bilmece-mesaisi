@@ -1437,8 +1437,9 @@
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b205dbaf889dc38eb83909d",
-        "status": "scheduled",
-        "dueAt": "2026-12-16T17:00:00.000Z"
+        "status": "sent",
+        "dueAt": "2026-12-16T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/gZl5oiGBEos"
       }
     },
     "2026-12-17T17:00Z": {
@@ -1453,6 +1454,19 @@
         "postId": "6b205dbaf889dc38eb83921f",
         "status": "scheduled",
         "dueAt": "2026-12-17T17:00:00.000Z"
+      }
+    },
+    "2026-12-18T17:00Z": {
+      "episode": "116-kahvede-yemin",
+      "media": "v/116-kahvede-yemin-459eef95.mp4",
+      "status": "scheduled",
+      "at": "2026-12-16T17:11:16.486Z",
+      "postId": "6b22c669fc129efdca535410",
+      "dueAt": "2026-12-18T17:00:00.000Z",
+      "yt": {
+        "postId": "6b22c66afc129efdca535411",
+        "status": "scheduled",
+        "dueAt": "2026-12-18T17:00:00.000Z"
       }
     }
   }
