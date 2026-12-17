@@ -1447,16 +1447,19 @@
     "2026-12-17T17:00Z": {
       "episode": "214-uc-alin-uc-sayi",
       "media": "v/214-uc-alin-uc-sayi-1782ea79.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-14T21:20:08.335Z",
       "postId": "6b205dad57d19cfb16592f8e",
       "dueAt": "2026-12-17T17:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b205dbaf889dc38eb83921f",
-        "status": "scheduled",
-        "dueAt": "2026-12-17T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-17T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/0rIDSi_xLvo"
+      },
+      "sentAt": "2026-12-17T17:13:34.485Z",
+      "link": "https://www.instagram.com/reel/DhDr0LNhXVY/"
     },
     "2026-12-18T17:00Z": {
       "episode": "116-kahvede-yemin",
@@ -1469,6 +1472,19 @@
         "postId": "6b22c66afc129efdca535411",
         "status": "scheduled",
         "dueAt": "2026-12-18T17:00:00.000Z"
+      }
+    },
+    "2026-12-19T17:00Z": {
+      "episode": "118-aksam-pratigi",
+      "media": "v/118-aksam-pratigi-2e2bf1e4.mp4",
+      "status": "scheduled",
+      "at": "2026-12-17T17:23:53.254Z",
+      "postId": "6b241adc253b16deab909428",
+      "dueAt": "2026-12-19T17:00:00.000Z",
+      "yt": {
+        "postId": "6b241adc21fcde8f6c7c2413",
+        "status": "scheduled",
+        "dueAt": "2026-12-19T17:00:00.000Z"
       }
     }
   }
