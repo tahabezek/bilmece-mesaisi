@@ -1464,15 +1464,18 @@
     "2026-12-18T17:00Z": {
       "episode": "116-kahvede-yemin",
       "media": "v/116-kahvede-yemin-459eef95.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-16T17:11:16.486Z",
       "postId": "6b22c669fc129efdca535410",
       "dueAt": "2026-12-18T17:00:00.000Z",
       "yt": {
         "postId": "6b22c66afc129efdca535411",
-        "status": "scheduled",
-        "dueAt": "2026-12-18T17:00:00.000Z"
-      }
+        "status": "failed",
+        "dueAt": "2026-12-18T17:00:00.000Z",
+        "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      },
+      "sentAt": "2026-12-18T17:10:05.776Z",
+      "link": "https://www.instagram.com/reel/DhGQX3CibTH/"
     },
     "2026-12-19T17:00Z": {
       "episode": "118-aksam-pratigi",
@@ -1485,6 +1488,19 @@
         "postId": "6b241adc21fcde8f6c7c2413",
         "status": "scheduled",
         "dueAt": "2026-12-19T17:00:00.000Z"
+      }
+    },
+    "2026-12-20T17:00Z": {
+      "episode": "119-yarik-degnek",
+      "media": "v/119-yarik-degnek-cd071a62.mp4",
+      "status": "scheduled",
+      "at": "2026-12-18T21:09:17.732Z",
+      "postId": "6b25a133bbeddcdd504c01e7",
+      "dueAt": "2026-12-20T17:00:00.000Z",
+      "yt": {
+        "postId": "6b25a13356327681b0c2ca07",
+        "status": "scheduled",
+        "dueAt": "2026-12-20T17:00:00.000Z"
       }
     }
   }
