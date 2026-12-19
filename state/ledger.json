@@ -1507,16 +1507,19 @@
     "2026-12-19T17:00Z": {
       "episode": "216-kaybetmeyi-reddeden-adam",
       "media": "v/216-kaybetmeyi-reddeden-adam-b0ea85df.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-19T15:34:45.159Z",
       "postId": "6b26a45bb93d5bf2fbb0541b",
       "dueAt": "2026-12-19T17:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b26a468b93d5bf2fbb05c2f",
-        "status": "scheduled",
-        "dueAt": "2026-12-19T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-19T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/synW0Ipymj4"
+      },
+      "sentAt": "2026-12-19T17:02:36.234Z",
+      "link": "https://www.instagram.com/reel/DhI0RU_yZeq/"
     },
     "2026-12-21T17:00Z": {
       "episode": "223-adil-para-adaletsiz-oyun",
