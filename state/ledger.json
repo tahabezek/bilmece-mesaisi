@@ -1477,18 +1477,19 @@
       "sentAt": "2026-12-18T17:10:05.776Z",
       "link": "https://www.instagram.com/reel/DhGQX3CibTH/"
     },
-    "2026-12-19T17:00Z": {
+    "2026-12-19T17:00Z#silindi": {
       "episode": "118-aksam-pratigi",
       "media": "v/118-aksam-pratigi-2e2bf1e4.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-17T17:23:53.254Z",
       "postId": "6b241adc253b16deab909428",
       "dueAt": "2026-12-19T17:00:00.000Z",
       "yt": {
         "postId": "6b241adc21fcde8f6c7c2413",
-        "status": "scheduled",
+        "status": "skipped",
         "dueAt": "2026-12-19T17:00:00.000Z"
-      }
+      },
+      "note": "2026-12-19: panelden silindi (Buffer gönderileri kaldırıldı, bölüm sıradan çıkarıldı)"
     },
     "2026-12-20T17:00Z": {
       "episode": "119-yarik-degnek",

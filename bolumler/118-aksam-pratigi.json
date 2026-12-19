@@ -147,5 +147,7 @@
   "sha": "2e2bf1e4",
   "tarih": "2026-12-10",
   "not": "10 Ara: ipucu göze sokulmasın. h6 ve açıklama gevşetildi, el tutma yalnız h6 boyunca; soru ve sayaçta eller dizlerde; şerit gözle denetlendi."
- }
+ },
+ "disabled": true,
+ "disabledNote": "2026-12-19: panelden sıradan çıkarıldı"
 }
