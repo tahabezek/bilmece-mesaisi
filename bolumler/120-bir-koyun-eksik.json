@@ -154,5 +154,7 @@
   "sha": "25982a58",
   "tarih": "2026-12-04",
   "not": ""
- }
+ },
+ "disabled": true,
+ "disabledNote": "2026-12-19: panelden sıradan çıkarıldı"
 }
