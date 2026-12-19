@@ -1,0 +1,131 @@
+{
+ "id": "229-toplam-defnede-carpim-necmide",
+ "num": 229,
+ "sira": 109,
+ "bpm": 120,
+ "slug": "toplam-defnede-carpim-necmide",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#sayılar",
+  "#akıloyunu"
+ ],
+ "card": [
+  "Toplam Defne'de, çarpım Necmi'de.",
+  "Hangi iki sayı seçildi?"
+ ],
+ "caption": "Zeka sorusu: Hikmet Bey birbirinden farklı, 1'den büyük iki tam sayı belirliyor. Bu iki sayının toplamı 18'den büyük değil.\nSayıların toplamını Defne'ye, çarpımını ise Necmi'ye söylüyor.\nDefne çarpımı, Necmi ise toplamı bilmiyor.\nİkisi de baştaki kuralları biliyor, kusursuz mantık yürütüyor, birbirlerinin de aynı şekilde düşündüğünü biliyor ve doğruyu söylüyor.\nAralarında sırayla şu konuşma geçiyor:\nDefne: Sayıları bilmiyorum.\nNecmi: Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.\nDefne: O zaman artık sayıları biliyorum.\nNecmi: Şimdi ben de biliyorum.\nKonuşma boyunca ikisi de ellerindeki toplamı ya da çarpımı birbirine söylemiyor.\n\nHikmet Bey'in belirlediği iki sayı nedir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Birbirinden farklı, birden büyük iki tam sayı seçtim. Bu iki sayının toplamı on sekizi geçmiyor."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "Defne'ye toplamı, Necmi'ye çarpımı söyledim. Defne çarpımı, Necmi de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz.",
+    "tts": "Defneye toplamı, Necmiye çarpımı söyledim. Defne çarpımı, Necmi de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.4,
+    "text": "İkiniz de kusursuz düşünürsünüz, birbirinizin de öyle düşündüğünü bilirsiniz. Yalan yok, elinizdeki sayıyı söylemek yok."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.55,
+    "text": "Ben sayıları bilmiyorum."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "O zaman artık sayıları biliyorum."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Şimdi ben de biliyorum."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.5,
+    "text": "Sizce ben hangi iki sayıyı seçtim?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu “bilmiyorum” deyip duran birine gönder.",
+    "tts": "Bunu bilmiyorum deyip duran birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "dört ve altı",
+  "4 ve 6",
+  "altı ve dört",
+  "toplam on",
+  "toplam 10",
+  "yirmi dört",
+  "24",
+  "çarpım 24",
+  "on iki"
+ ],
+ "sorular": [
+  "Hikmet Bey hangi iki sayıyı seçti?"
+ ],
+ "cevapsiz": {
+  "kesim": 49.47,
+  "kart": 52.97,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "703ff6a4",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "id": "206-sihirbazin-gosterisi",
+ "num": 206,
+ "sira": 100,
+ "bpm": 120,
+ "slug": "sihirbazin-gosterisi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#sihirbaz",
+  "#kartnumarası"
+ ],
+ "card": [
+  "Üç karta bakıp kutudakini bilir.",
+  "Bunu nasıl başarıyorlar?"
+ ],
+ "caption": "Zeka sorusu: Bir sihirbaz, asistanıyla birlikte bir gösteri düzenler. Masada 1'den 15'e kadar numaralandırılmış 15 kart vardır.\nSihirbaz odadan çıkar ve seyircilerden biri istediği dört kartı seçer. Asistan seçilen dört karttan birini kapalı bir kutuya koyar, kalan üçünü ise istediği sırayla masaya açık olarak dizer. Ardından o da odadan çıkar.\nSeyircinin gösteriyi bozmak için bir hakkı vardır: Masadaki üç açık karttan en sağdakiyle en soldakinin yerini isterse değiştirebilir.\nSihirbaz içeri girer, masadaki üç karta bakar ve kutunun içindeki kartın numarasını doğru söyler. Gösteri farklı kartlarla defalarca tekrarlanır; seyirci bazen kartların yerini değiştirir, bazen değiştirmez. Sihirbaz hiçbir seferinde yanılmaz.\nSihirbaz ve asistanı önceden bir yöntem üzerinde anlaşmıştır. Gösteri sırasında aralarında hiçbir iletişim yoktur, kartlarda gizli işaret bulunmaz. Sihirbaz yalnızca üç açık kartın numaralarını ve dizilişini görebilir; seyircinin kartların yerini değiştirip değiştirmediğini de bilmez.\n\n1) Sihirbaz ve asistanı bunu nasıl başarıyor?\n2) Masada 15 yerine 16 kart olsaydı aynı koşullar altında bu gösteriyi gerçekleştirebilirler miydi? Nedenini de bulabilir misiniz?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Kutudaki kartı görmeden bileceğim."
+   },
+   {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Necmi Bey, bu on beş karttan dördünü seçin."
+   },
+   {
+    "id": "a2",
+    "who": "defne",
+    "gap": 0.8,
+    "text": "Birini kutuya koyuyorum; üçünü dilediğim sırayla açık diziyorum."
+   },
+   {
+    "id": "a3",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Ben de çıkıyorum. İsterseniz iki uçtaki kartın yerini değiştirin."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1.6,
+    "text": "Yerleri değişti mi, bilmiyorum; ama kutudaki kart on dört."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.75,
+    "text": "Nasıl yaptınız? Bir daha yapın!"
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 2.5,
+    "text": "Bu sefer dokunmuyorum."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 1.15,
+    "text": "Kutudaki kart beş."
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 1,
+    "text": "Helal olsun, hiç yanılmıyorsunuz! Bir şey yapıyorsunuz ama ne, bulamıyorum. Nasıl başarıyorsunuz?"
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "O da bizim yeteneğimiz, Necmi Bey. Peki sizce bunu nasıl başarıyoruz?"
+   },
+   {
+    "id": "q2",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Masada on beş yerine on altı kart olsaydı yine başarabilir miydik? Neden?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kart numarası seven birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "h1>+0.7"
+  ],
+  [
+   "pop",
+   "a1:6"
+  ],
+  [
+   "pop",
+   "a1:6+0.3"
+  ],
+  [
+   "pop",
+   "a1:6+0.6"
+  ],
+  [
+   "pop",
+   "a1:6+0.9"
+  ],
+  [
+   "swish",
+   "a1:6+1.3"
+  ],
+  [
+   "stamp",
+   "a2+1.45"
+  ],
+  [
+   "drop",
+   "a2:3+0.72"
+  ],
+  [
+   "drop",
+   "a2:3+1.32"
+  ],
+  [
+   "drop",
+   "a2:3+1.92"
+  ],
+  [
+   "swish",
+   "a3>+0.78"
+  ],
+  [
+   "ding",
+   "h2>+0.35"
+  ],
+  [
+   "knock",
+   "c1:2+1.0"
+  ],
+  [
+   "stamp",
+   "c1>+1.05"
+  ],
+  [
+   "drop",
+   "c1>+1.62"
+  ],
+  [
+   "drop",
+   "c1>+2.04"
+  ],
+  [
+   "drop",
+   "c1>+2.46"
+  ],
+  [
+   "ding",
+   "h3>+0.35"
+  ],
+  [
+   "pop",
+   "q2:4-0.1"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "4'e böl",
+  "dörde böl",
+  "bölümünden kalan",
+  "toplamı",
+  "toplamın",
+  "ortadaki kart",
+  "ortanca",
+  "ortaya koy",
+  "sıra numarası",
+  "1365",
+  "1.365",
+  "1680",
+  "1.680",
+  "1820",
+  "1.820",
+  "işaret sayısı",
+  "yapamazlar",
+  "yetmez"
+ ],
+ "sorular": [
+  "Sihirbaz ve asistanı bunu nasıl başarıyor?",
+  "Masada 15 yerine 16 kart olsaydı aynı koşullarda yine başarabilirler miydi? Neden?"
+ ],
+ "cevapsiz": {
+  "kesim": 55.939,
+  "kart": 59.409,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "9214bf69",
+  "tarih": "2026-12-09",
+  "not": "9 Ara kullanıcı düzeltmesi: q1 'O da bizim yeteneğimiz' oldu, şartlar sesli sayılmıyor; c3 soruyla bitiyor. Değişen saniyelerin kareleri gözle denetlendi (29–46 sn); önceki iki bağımsız inceleme geçerli, mantık planları değişmedi. Buldum 56,1 sn (iç tempo kapısı 50 aşıldı, film 58,2 sn)."
+ }
+}

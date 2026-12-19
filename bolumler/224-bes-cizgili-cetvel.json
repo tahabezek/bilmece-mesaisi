@@ -1,0 +1,129 @@
+{
+ "id": "224-bes-cizgili-cetvel",
+ "num": 224,
+ "sira": 98,
+ "bpm": 120,
+ "slug": "bes-cizgili-cetvel",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#cetvel",
+  "#marangoz"
+ ],
+ "card": [
+  "Beş çizgi, her santim ölçülecek",
+  "Cetvel en fazla kaç santim?"
+ ],
+ "caption": "Zeka sorusu: Bir marangoz özel bir cetvel yapacak.\nCetvelin üzerinde, iki ucundakiler dâhil, yalnızca beş ölçüm çizgisi bulunabilecek.\nÇizgilerin arasındaki mesafelerin eşit olması gerekmiyor, fakat çizgilerin hepsi tam santimetrelere yerleştirilecek.\nCetvelle, herhangi iki çizgi arasındaki mesafe kullanılarak ölçüm yapılabiliyor. Ancak cetvel art arda kullanılamıyor ve farklı ölçüler birbirine eklenemiyor.\nÖrneğin cetvelde 3. ve 6. santimetrelerde çizgi varsa bu iki çizgiyle 3 santimetrelik bir uzunluk ölçülebilir.\nCetvelle 1 santimetreden başlayarak cetvelin toplam uzunluğuna kadar bütün tam santimetreler ölçülebilmeli.\n\nYalnızca beş çizgiyle bu şartı sağlayan en uzun cetvel kaç santimetre olabilir?\nÇizgiler nerelere yerleştirilmelidir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Usta, bana bir cetvel yap. Üstünde, iki uçtakiler dâhil, yalnız beş çizgi olsun."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Aralar eşit olmak zorunda değil ama her çizgi tam santimetreye gelecek."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.8,
+    "text": "Ölçerken herhangi iki çizgiyi kullanırım. Üç santimetredeki ve altı santimetredeki çizgiler bana üç santimetre verir."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Cetveli art arda kaydırmak, ölçüleri toplamak yok."
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Bir santimetreden cetvelin boyuna kadar her tam santimetreyi ölçebileyim."
+   },
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Bu iş pahalıya patlar, Hikmet Bey."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.75,
+    "text": "Olsun usta, bu cetvel en fazla kaç santimetre olabilir?"
+   },
+   {
+    "id": "q2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Beş çizgiyi nerelere koymalıyım?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu her şeyi ölçen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "dokuz santim",
+  "9 santim",
+  "on santim olmaz",
+  "0, 1, 4",
+  "1, 4, 7",
+  "0, 1, 2, 6",
+  "tek ve çift",
+  "on çift"
+ ],
+ "sorular": [
+  "Bu cetvel en fazla kaç santimetre olabilir?",
+  "Beş çizgi nerelere konmalı?"
+ ],
+ "cevapsiz": {
+  "kesim": 48.986,
+  "kart": 52.406,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "d6b88ba8",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

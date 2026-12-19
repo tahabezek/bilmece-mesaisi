@@ -1,0 +1,147 @@
+{
+ "id": "226-on-iki-cekmece",
+ "num": 226,
+ "sira": 104,
+ "bpm": 120,
+ "slug": "on-iki-cekmece",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#takımoyunu",
+  "#strateji"
+ ],
+ "card": [
+  "12 çekmece, 6 hak, tek takas",
+  "Herkes kartını nasıl bulur?"
+ ],
+ "caption": "Zeka sorusu: Bir yarışmada 12 yarışmacı ve onlara yardım edecek bir takım kaptanı var.\nBir odada 1'den 12'ye kadar numaralandırılmış 12 çekmece bulunuyor.\nHer çekmeceye, üzerinde yarışmacılardan birinin numarası yazan bir kart rastgele yerleştiriliyor. Her numaradan yalnızca bir tane var.\nYarışmacılar odaya tek tek girerek en fazla altı çekmece açabiliyor ve kendi numaralarının yazılı olduğu kartı bulmaya çalışıyor.\nBir yarışmacı bile başarısız olursa bütün takım kaybediyor.\nTakım kaptanı yarışma başlamadan önce bütün çekmecelerin içine bakabiliyor. İsterse seçtiği iki çekmecedeki kartların yerini bir kez değiştirebiliyor.\nYarışmacılar kaptanın hangi kartları değiştirdiğini bilmiyor; kaptan çekmecelere baktıktan sonra kimseyle iletişim kuramıyor. Yarışmacılar da birbirleriyle iletişim kuramıyor, çekmecelere işaret bırakamıyor ve kartların yerini değiştiremiyor.\nHer yarışmacının ardından bütün çekmeceler yeniden kapatılıyor.\nTakım, kartlar yerleştirilmeden önce ortak bir strateji belirleyebiliyor.\nKaptan, kartlar nasıl dağıtılırsa dağıtılsın bütün yarışmacıların kendi kartını bulmasını garanti edebileceğini söylüyor.\n\n1) Takım nasıl bir strateji uygulamalıdır?\n2) Çekmece açma hakkı dörde düşse ve kaptana en fazla iki takas hakkı verilse kesin başarı yine mümkün olur muydu?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Çekmeceler de numaralarınız da birden on ikiye kadar.",
+    "rate": "+0%"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Her çekmeceye rastgele bir kart konuyor. Her numara yalnız bir kartta yazılı.",
+    "rate": "+0%"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Odaya tek tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder.",
+    "rate": "+0%"
+   },
+   {
+    "id": "h4",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Her yarışmacıdan sonra çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak.",
+    "rate": "+0%"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Ben kaptanım. Önce bütün çekmecelere bakarım. İstersem iki çekmecenin kartlarını bir kez takas ederim."
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Yaptığın takası kimse bilmeyecek. Baktıktan sonra kimseyle konuşamazsın.",
+    "rate": "+0%"
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Kartlar konmadan önce stratejiyi belirliyoruz."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Kartlar nasıl dağılırsa dağılsın, hepiniz kartınızı bulacaksınız."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Nasıl bir strateji uygulamalıyız?"
+   },
+   {
+    "id": "q2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Peki dört hak ve iki takasla da kesin olur muydu?",
+    "rate": "+4%"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu takım oyununda hep kaybeden birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "kendi numaralı çekmece",
+  "kendi numarasından başla",
+  "kartın gösterdiği",
+  "döngü",
+  "zincir",
+  "ikiye böl",
+  "yarıya böl",
+  "çember"
+ ],
+ "sorular": [
+  "Takım nasıl bir strateji uygulamalı?",
+  "Dört çekmece hakkı ve iki takas hakkıyla da kesin olur muydu?"
+ ],
+ "cevapsiz": {
+  "kesim": 55.399,
+  "kart": 59.259,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "e6173409",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

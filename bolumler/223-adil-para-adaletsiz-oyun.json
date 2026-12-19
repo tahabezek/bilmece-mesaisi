@@ -1,0 +1,162 @@
+{
+ "id": "223-adil-para-adaletsiz-oyun",
+ "num": 223,
+ "sira": 93,
+ "bpm": 120,
+ "slug": "adil-para-adaletsiz-oyun",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#yazıtura",
+  "#olasılık"
+ ],
+ "card": [
+  "Para adil, oyun değil.",
+  "Sonra seçen nasıl önde olur?"
+ ],
+ "caption": "Zeka sorusu: İki arkadaş normal bir madeni parayla oyun oynuyor.\nBirinci oyuncu üç atışlık bir yazı-tura dizisi seçiyor; örneğin yazı-tura-yazı.\nİkinci oyuncu, arkadaşının seçimini gördükten sonra farklı bir üçlü dizi seçiyor.\nArdından para aralıksız atılmaya başlanıyor. Her yeni atıştan sonra son üç atışa bakılıyor. Kimin seçtiği dizi önce oluşursa o kazanıyor.\nÖrneğin atışlar yazı, tura, yazı, tura diye gelirse önce yazı-tura-yazı, ardından tura-yazı-tura dizisi oluşur.\nPara tamamen adil ve bütün atışlar birbirinden bağımsız.\nİkinci oyuncu arkadaşına şöyle diyor: \"Hangi diziyi seçersen seç, kazanma ihtimali seninkinden yüksek bir dizi seçebilirim.\"\n\n1) İkinci oyuncu bunu nasıl başarabilir?\n2) Birinci oyuncu yazı-yazı-yazı dizisini seçerse ikinci oyuncu kazanma ihtimalini en fazla yüzde kaça çıkarabilir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Ben üç atışlık bir yazı-tura dizisi seçiyorum.",
+    "tts": "Ben üç atışlık bir yazı tura dizisi seçiyorum."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Ben de sizinkini gördükten sonra farklı bir üçlü dizi seçeceğim."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Ben parayı durmadan atarım ve her atıştan sonra sondaki üç atışa bakarım. Kimin dizisi önce çıkarsa o kazanır."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Mesela yazı, tura, yazı, tura gelirse önce yazı-tura-yazı, sonra tura-yazı-tura oluşur.",
+    "tts": "Mesela yazı, tura, yazı, tura gelirse, önce yazı tura yazı, sonra tura yazı tura oluşur."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Hangi diziyi seçerseniz seçin, kazanma ihtimali sizinkinden yüksek bir dizi bulurum."
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Bu parada hile var!"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.32,
+    "text": "Para tamamen adil; hiçbir atış öncekilerden etkilenmez."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Defne bunu nasıl başaracak?"
+   },
+   {
+    "id": "q2",
+    "who": "hikmet",
+    "gap": 0.32,
+    "text": "Peki ben yazı-yazı-yazı seçersem, Defne'nin kazanma ihtimali en fazla yüzde kaça çıkar?",
+    "tts": "Peki ben yazı yazı yazı seçersem, Defnenin kazanma ihtimali en fazla yüzde kaça çıkar?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu yazı-turada hep kaybeden birine gönder.",
+    "tts": "Bunu yazı turada hep kaybeden birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "pop",
+   "c2:1"
+  ],
+  [
+   "pop",
+   "c2:2"
+  ],
+  [
+   "pop",
+   "c2:3"
+  ],
+  [
+   "pop",
+   "c2:4"
+  ],
+  [
+   "swish",
+   "h2:3"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "tura-yazı-yazı seç",
+  "ikinci harf",
+  "ortadaki",
+  "tersini",
+  "ilk iki",
+  "başına ekle",
+  "yüzde 87",
+  "87,5",
+  "sekizde yedi",
+  "tura ile başla"
+ ],
+ "sorular": [
+  "Defne hep daha şanslı üçlüyü nasıl seçer?",
+  "Hikmet Bey yazı-yazı-yazı seçerse Defne'nin ihtimali en fazla yüzde kaç?"
+ ],
+ "cevapsiz": {
+  "kesim": 49.858,
+  "kart": 53.638,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "0ea5b689",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #93 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi; cevap betikle yeniden doğrulandı."
+ }
+}

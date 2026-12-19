@@ -1,0 +1,123 @@
+{
+ "id": "222-tek-gidiste-dokuz-kablo",
+ "num": 222,
+ "sira": 111,
+ "bpm": 120,
+ "slug": "tek-gidiste-dokuz-kablo",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#kablo",
+  "#teknisyen"
+ ],
+ "card": [
+  "Dokuz kablo, bir gidiş bir dönüş.",
+  "Uçları nasıl eşleştirir?"
+ ],
+ "caption": "Zeka sorusu: Bir teknisyen, birbirinden uzak iki bina arasında yerin altından geçen dokuz kabloyu eşleştirmek zorunda.\nKabloların hepsi birbirinin aynısı. Her kablonun bir ucu A binasında, öbür ucu B binasında. Ancak hangi ucun öbür binadaki hangi uca karşılık geldiği bilinmiyor.\nKablolarda elektrik yok. Teknisyen yalnız bulunduğu binadaki kablo uçlarını istediği gibi birbirine bağlayabiliyor ya da ayırabiliyor; bu uçlara etiket de takabiliyor.\nElindeki ölçüm cihazı, aynı binadaki iki kablo ucu arasında bağlantı olup olmadığını gösteriyor. Kabloları başka hiçbir yöntemle ayırt edemiyor.\nTeknisyenin yardımcısı yok ve uzaktaki bağlantıları değiştiremiyor.\nA binasından başlayan teknisyen, yalnızca bir kez B binasına gidip yeniden A binasına dönerek dokuz kablonun karşılıklı uçlarının hepsini eşleştirebileceğini söylüyor.\n\nTeknisyen bunu nasıl başarabilir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Necmi, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.42,
+    "text": "Kablolar tıpatıp aynı, içlerinde elektrik de yok."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.42,
+    "text": "Bu alet, aynı binadaki iki kablo ucu arasında bağlantı var mı, onu gösteriyor. Kabloları başka hiçbir yolla ayırt edemem."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Kablo uçlarını birbirine bağlayıp ayırabilir, etiketleyebilirim. Ama bunları yalnız bulunduğum binada yapabilirim."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.42,
+    "text": "Yardımcın yok. Buradan bir kez karşıya gideceksin, bir kez geri döneceksin."
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "O kadarı yeter. Dokuzunu da eşleştiririm."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.6,
+    "text": "Defne, sence Necmi nasıl başaracak?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu kablo karmaşasından bıkmış birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "ikişer",
+  "ikişerli",
+  "çift",
+  "dört çift",
+  "tek bırak",
+  "boşta bırak",
+  "zincir",
+  "sırayla takip",
+  "birini ayır"
+ ],
+ "sorular": [
+  "Necmi dokuz kabloyu tek gidiş-dönüşle nasıl eşleştirir?"
+ ],
+ "cevapsiz": {
+  "kesim": 49.77,
+  "kart": 53.65,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "68e13e3d",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

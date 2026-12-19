@@ -1,0 +1,128 @@
+{
+ "id": "186-ters-kampanya",
+ "num": 186,
+ "sira": 106,
+ "bpm": 120,
+ "slug": "ters-kampanya",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#fotoğrafçı",
+  "#bulmaca"
+ ],
+ "card": [
+  "Kampanya yazısı sokaktan ters.",
+  "Müşteriler nasıl düz okudu?"
+ ],
+ "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi; dördü de yeni tıraş olmuştu. Hiçbiri yazıyı okumak için içeri girmemişti, yine de hepsi yazıyı düz görmüştü.\n\nTers yazıyı nasıl düz okudular?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "n1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Derya, fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı."
+   },
+   {
+    "id": "n2",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "İçeriden düz okunuyor, sokaktan bakınca ters."
+   },
+   {
+    "id": "n3",
+    "who": "necmi",
+    "gap": 0.5,
+    "text": "Derya, bu yazı ters olmuş!"
+   },
+   {
+    "id": "dr1",
+    "who": "defne",
+    "gap": 0.35,
+    "rate": "+4%",
+    "pitch": "+9Hz",
+    "text": "Öyle kalsın Necmi.",
+    "not": "Derya (yan karakter, genç fotoğrafçı): sahnede who = b186_derya; ses Emel +9 Hz, +4% (son işlem yok; Defne +2 Hz, +12%)"
+   },
+   {
+    "id": "n4",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "İlk gün kampanyaya dört müşteri geldi. Dördü de yeni tıraş olmuştu."
+   },
+   {
+    "id": "n5",
+    "who": "necmi",
+    "gap": 0.4,
+    "text": "Hiçbiri içeri girip okumamıştı. Yine de hepsi yazıyı düz görmüştü."
+   },
+   {
+    "id": "n6",
+    "who": "necmi",
+    "gap": 0.5,
+    "text": "Sizce ters yazıyı nasıl düz okudular?"
+   },
+   {
+    "id": "d3",
+    "who": "necmi",
+    "gap": 10.3,
+    "text": "Buldum! Karşıdaki berberin aynasından okudular."
+   },
+   {
+    "id": "d4",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Stüdyonun tam karşısı berber. Aynada ters yazı düz görünür."
+   },
+   {
+    "id": "d6",
+    "who": "necmi",
+    "gap": 0.7,
+    "text": "Bunu yeni tıraş olmuş bir arkadaşına gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "n6>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "swish",
+   "n4-0.45"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "berber",
+  "ayna",
+  "aynada",
+  "aynadan",
+  "kuaför",
+  "yansı",
+  "karşıdaki",
+  "karşı dükkân",
+  "koltuk"
+ ],
+ "cevapsiz": {
+  "kesim": 36.186,
+  "kart": 48.092,
+  "tarih": "2026-11-20"
+ }
+}

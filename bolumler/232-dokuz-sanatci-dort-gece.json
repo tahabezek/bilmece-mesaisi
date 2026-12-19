@@ -1,0 +1,122 @@
+{
+ "id": "232-dokuz-sanatci-dort-gece",
+ "num": 232,
+ "sira": 116,
+ "bpm": 120,
+ "slug": "dokuz-sanatci-dort-gece",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#organizasyon",
+  "#masa"
+ ],
+ "card": [
+  "Dokuz kişi, dört gece, tek masa",
+  "Herkes herkesle bir kez yan yana"
+ ],
+ "caption": "Zeka sorusu: Dokuz sanatçı dört gece sürecek bir etkinliğe katılıyor.\nHer gece aynı yuvarlak masada birlikte yemek yiyorlar.\nOrganizatör, etkinliğin sonunda her sanatçının diğer sekiz sanatçının her biriyle tam bir kez yan yana oturmuş olmasını istiyor.\nHiçbir ikili farklı gecelerde yeniden yan yana oturmamalı.\nYuvarlak masada herkesin sağında ve solunda birer kişi bulunuyor.\n\nDokuz sanatçıyı dört gece boyunca nasıl oturtmalıdır?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Festivale dokuz sanatçı geliyor. Dört gece boyunca dokuzu birlikte, hep aynı yuvarlak masada yemek yiyecekler."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Festival bittiğinde her biri öbür sekizinin her biriyle tam bir kez yan yana oturmuş olsun."
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.35,
+    "text": "Hiçbir ikili iki ayrı gece yan yana gelmesin."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Bu masa yuvarlak; herkesin bir sağında, bir solunda biri var."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.35,
+    "text": "Oturma planı benden."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Ben de yemekleri tadarım."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Defne, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksın?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu düğünde masa planı yapan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "sabit",
+  "birer kaydır",
+  "bir artır",
+  "döndür",
+  "zikzak",
+  "dönüşümlü",
+  "yerinde kalır",
+  "otuz altı"
+ ],
+ "sorular": [
+  "Dokuz sanatçı dört gece nasıl oturtulmalı?"
+ ],
+ "cevapsiz": {
+  "kesim": 38.758,
+  "kart": 42.458,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "8c6fc27a",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

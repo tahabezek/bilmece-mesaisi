@@ -1,0 +1,116 @@
+{
+ "id": "228-her-gece-oda-degistiren-necmi",
+ "num": 228,
+ "sira": 97,
+ "bpm": 120,
+ "slug": "her-gece-oda-degistiren-necmi",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#saklambaç",
+  "#strateji"
+ ],
+ "card": [
+  "Yedi oda, her gece bir adım",
+  "Hangi sırayla aranmalı?"
+ ],
+ "caption": "Zeka sorusu: Defne, yan yana dizilmiş ve 1'den 7'ye kadar numaralandırılmış yedi odadan birinde saklanan Necmi'yi bulmak zorunda.\nDefne her sabah yalnızca bir odayı kontrol edebiliyor.\nNecmi ise her gece bulunduğu odanın hemen sağındaki ya da hemen solundaki odaya geçmek zorunda.\nAynı odada kalamıyor, oda atlayamıyor ve koridorun dışına çıkamıyor.\nÖrneğin 3 numaralı odadaysa ertesi sabah yalnızca 2 ya da 4 numaralı odada olabilir.\nNecmi, Defne'nin planını önceden biliyor ve kurallar içinde yakalanmamak için istediği gibi hareket edebiliyor.\nDefne, Necmi'nin başta hangi odada olduğunu bilmemesine rağmen onu en geç onuncu sabah kesinlikle bulabileceğini söylüyor.\n\nDefne odaları hangi sırayla kontrol etmelidir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Bu pansiyonda birden yediye kadar numaralı, yan yana yedi oda var. Necmi bunlardan birinde saklanıyor; hangi odada başladığını Defne bilmiyor."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Defne her sabah yalnızca bir odanın kapısını açabilir."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Ben de her gece hemen sağımdaki ya da solumdaki odaya geçmek zorundayım. Aynı odada kalamam, oda atlayamam, koridordan çıkamam."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Örneğin üç numaralı odadaysam, ertesi sabah ya iki ya da dört numarada olurum. Üstelik Defne'nin planını önceden bilip ona göre kaçacağım.",
+    "tts": "Örneğin üç numaralı odadaysam, ertesi sabah ya iki ya da dört numarada olurum. Üstelik Defnenin planını önceden bilip ona göre kaçacağım."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Yine de seni en geç onuncu sabah kesinlikle bulacağım."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Defne odaları hangi sırayla açmalı?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu saklambaçta hiç ebe olmayan birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [],
+ "v4": true,
+ "sizinti": [
+  "ikiden başla",
+  "2, 3, 4",
+  "altıyı iki kez",
+  "iki kez aynı",
+  "tek-çift",
+  "çift numaralı",
+  "geri dön"
+ ],
+ "sorular": [
+  "Defne odaları hangi sırayla açmalı?"
+ ],
+ "cevapsiz": {
+  "kesim": 46.824,
+  "kart": 50.844,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "68501e2c",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

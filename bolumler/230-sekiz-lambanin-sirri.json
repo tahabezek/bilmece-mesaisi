@@ -1,0 +1,168 @@
+{
+ "id": "230-sekiz-lambanin-sirri",
+ "num": 230,
+ "sira": 114,
+ "bpm": 120,
+ "slug": "sekiz-lambanin-sirri",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#sihirbaz",
+  "#lamba"
+ ],
+ "card": [
+  "Tek dokunuş, sekiz lamba",
+  "Sihirbaz sayıyı nasıl okur?"
+ ],
+ "caption": "Zeka sorusu: Bir odada 0'dan 7'ye kadar numaralandırılmış sekiz lamba var.\nOrganizatör lambalardan istediğini yakıyor, istediğini söndürüyor.\nArdından birinci yarışmacıyı odaya çağırıyor ve ona 0 ile 7 arasında gizli bir tam sayı söylüyor.\nBirinci yarışmacı yalnızca bir lambanın durumunu değiştirmek zorunda: yanan bir lambayı söndürebilir ya da sönük bir lambayı yakabilir.\nSonra odadan çıkıyor.\nAncak organizatörün özel bir hakkı var: İsterse sekiz lambanın hepsinin durumunu tersine çevirebiliyor; yananların hepsini söndürüp sönüklerin hepsini yakabiliyor.\nİkinci yarışmacı odaya giriyor.\nLambaların başlangıçtaki durumunu, arkadaşının hangi lambaya dokunduğunu ve organizatörün lambaları tersine çevirip çevirmediğini bilmiyor.\nBuna rağmen yalnızca lambaların son durumuna bakarak gizli sayıyı her seferinde doğru söylüyor.\nYarışmacılar önceden ortak bir yöntem belirleyebiliyor, ancak oyun sırasında hiçbir şekilde iletişim kuramıyorlar.\n\n1) İki yarışmacı bunu nasıl başarıyor?\n2) Dokuz lamba ve 0'dan 8'e kadar dokuz farklı gizli sayı olsaydı aynı oyun mümkün olur muydu?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Masada sekiz lamba var, sıfırdan yediye numaralı. Ben dışarı çıkıyorum."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.6,
+    "text": "Lambaları istediğim gibi yaktım, söndürdüm. Defne, gizli sayımı kulağına söylüyorum: sıfırla yedi arasında bir tam sayı.",
+    "rate": "-4%"
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 1,
+    "text": "Yalnızca bir lambanın durumunu değiştirmek zorundayım: ya yakarım ya söndürürüm. Sonra çıkarım."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Bozmak için bir hakkım var: istersem sekizini birden tersine çeviririm.",
+    "rate": "-4%"
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 1,
+    "text": "Başta lambalar nasıldı, Defne hangisine dokundu, Necmi çevirdi mi, bilmiyorum. Yalnızca son hâllerine bakarak sayıyı söylerim.",
+    "tts": "Başta lambalar nasıldı, Defne hangisine dokundu, Necmi çevirdi mi, bilmiyorum. Yalnızca son hallerine bakarak sayıyı söylerim."
+   },
+   {
+    "id": "d2",
+    "who": "defne",
+    "gap": 1,
+    "text": "Önceden anlaştık, ama oyun boyunca tek kelime konuşmadık."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Size inanmıyorum, sayıyı her seferinde nasıl buluyorsunuz?",
+    "rate": "-4%"
+   },
+   {
+    "id": "q2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Peki dokuz lamba ve sıfırdan sekize dokuz sayı olsaydı?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu sihirbazların sırrını çözmek isteyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q2>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "h1:8+0.3"
+  ],
+  [
+   "knock",
+   "c1:3"
+  ],
+  [
+   "knock",
+   "c1:4"
+  ],
+  [
+   "knock",
+   "c1:4+0.5"
+  ],
+  [
+   "knock",
+   "d1:9+0.06"
+  ],
+  [
+   "pop",
+   "c2:9+0.3"
+  ],
+  [
+   "swish",
+   "c2:9+0.32"
+  ],
+  [
+   "knock",
+   "c2:9+0.7"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "grup",
+  "gruplara",
+  "tek mi çift mi",
+  "ikili",
+  "iki tabanında",
+  "1, 2, 4",
+  "XOR",
+  "toplamı",
+  "512",
+  "dokuza bölünmez"
+ ],
+ "sorular": [
+  "Hikmet Bey gizli sayıyı lambalardan nasıl okuyor?",
+  "Dokuz lamba ve 0–8 arası sayı olsaydı yine olur muydu?"
+ ],
+ "cevapsiz": {
+  "kesim": 55.772,
+  "kart": 60.152,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ea826128",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}

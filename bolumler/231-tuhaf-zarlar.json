@@ -1,0 +1,177 @@
+{
+ "id": "231-tuhaf-zarlar",
+ "num": 231,
+ "sira": 105,
+ "bpm": 120,
+ "slug": "tuhaf-zarlar",
+ "coverAt": 0,
+ "cevapsizTasarim": true,
+ "hashtags": [
+  "#bilmece",
+  "#zekasorusu",
+  "#mantık",
+  "#zar",
+  "#kutuoyunu"
+ ],
+ "card": [
+  "Zarlar farklı, toplamlar aynı",
+  "Yüzlerde hangi sayılar var?"
+ ],
+ "caption": "Zeka sorusu: Bir kutu oyununda, yüzlerinde 1'den 6'ya kadar sayılar bulunan iki normal zar kullanılıyor.\nOyunda olan her şey, bağımsız olarak atılan iki zarın üzerindeki sayıların toplamına göre belirleniyor.\nBir gün oyunu üreten şirket, farklı sayılara sahip iki yeni zar yaptırıyor.\nYeni zarların her biri yine altı yüzlü. Her yüzün gelme ihtimali eşit ve iki zar birbirinden bağımsız.\nYüzlerinde yalnızca pozitif tam sayılar bulunuyor, ancak aynı sayı birden fazla yüzde yazabiliyor.\nİşin ilginç tarafı, yeni zarların ikisi de normal zarlardan farklı olmasına rağmen toplamın bütün ihtimallerinin eskisiyle tamamen aynı olması.\nÖrneğin normal zarlarla toplam 7 gelme ihtimali neyse yeni zarlarla da tamamen aynı.\nBu durum 2'den 12'ye kadar bütün toplamlar için geçerli. Bu aralığın dışında başka bir toplam da oluşmuyor.\nŞirket oyunun hiçbir kuralını değiştirmek zorunda kalmıyor.\n\nYeni zarların üzerinde hangi sayılar yazıyor olabilir?",
+ "voice": {
+  "tight": 0.28,
+  "tail": 2.4,
+  "lines": [
+   {
+    "id": "h1",
+    "who": "hikmet",
+    "gap": 0.26,
+    "text": "Oyunumuzda yüzlerinde birden altıya sayılar olan iki normal zar atılıyor. Ne olacağı yalnız iki zarın toplamına bağlı."
+   },
+   {
+    "id": "c1",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Ben iki yeni zar yaptırdım, ikisi de altı yüzlü, ikisi de normal zardan farklı."
+   },
+   {
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Yüzlerde yalnız pozitif tam sayılar var; aynı sayı birden çok yüzde olabilir."
+   },
+   {
+    "id": "d1",
+    "who": "defne",
+    "gap": 0.3,
+    "text": "Yeni zarların her yüzü eşit ihtimalle geliyor ve zarlar birbirinden bağımsız, değil mi?"
+   },
+   {
+    "id": "c5",
+    "who": "necmi",
+    "gap": 0.2,
+    "text": "Evet, hem de hilesiz!"
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 0.3,
+    "text": "Ama ikiden on ikiye her toplamın gelme ihtimali eskisiyle tıpatıp aynı. Başka bir toplam da çıkmıyor."
+   },
+   {
+    "id": "h2",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Yani oyunun hiçbir kuralını değiştirmemiz gerekmiyor."
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Peki Defne, bu zarlarda hangi sayılar yazıyor olabilir?"
+   },
+   {
+    "id": "d3",
+    "who": "defne",
+    "gap": 10.3,
+    "text": "Buldum!"
+   },
+   {
+    "id": "d6",
+    "who": "defne",
+    "gap": 0.7,
+    "text": "Bunu tavlada hep zar beğenmeyen birine gönder."
+   }
+  ]
+ },
+ "countdown": "d3-0.3",
+ "cdSure": 10,
+ "music": {
+  "think": [
+   "q1>",
+   "d3"
+  ],
+  "riser": [
+   "d3-3.5",
+   "d3"
+  ],
+  "hit": "d3",
+  "end": "d6>",
+  "style": "yumusak"
+ },
+ "sfx": [
+  [
+   "knock",
+   "@0.85"
+  ],
+  [
+   "pop",
+   "@5.16"
+  ],
+  [
+   "pop",
+   "@5.52"
+  ],
+  [
+   "pop",
+   "@5.88"
+  ],
+  [
+   "pop",
+   "@6.24"
+  ],
+  [
+   "pop",
+   "@6.60"
+  ],
+  [
+   "knock",
+   "@9.00"
+  ],
+  [
+   "knock",
+   "@27.73"
+  ],
+  [
+   "knock",
+   "@30.13"
+  ],
+  [
+   "knock",
+   "@38.48"
+  ],
+  [
+   "knock",
+   "@42.74"
+  ],
+  [
+   "knock",
+   "@46.14"
+  ]
+ ],
+ "v4": true,
+ "sizinti": [
+  "sekiz",
+  "8",
+  "iki tane iki",
+  "iki tane üç",
+  "1, 3, 4",
+  "1, 2, 2",
+  "çarpan",
+  "Sicherman"
+ ],
+ "sorular": [
+  "Yeni zarların yüzlerinde hangi sayılar yazıyor?"
+ ],
+ "cevapsiz": {
+  "kesim": 50.716,
+  "kart": 54.556,
+  "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "3369dc48",
+  "tarih": "2026-12-14",
+  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+ }
+}
