@@ -188,5 +188,7 @@
   "sha": "075fd964",
   "tarih": "2026-12-10",
   "not": "10 Ara: ipucu göze sokulmasın. Kart ve dla/dlb/dsb gevşetildi, lamba yakın planı kalktı (geniş planda yakılıyor), sayaç mutfakta kalıyor; şerit gözle denetlendi."
- }
+ },
+ "disabled": true,
+ "disabledNote": "2026-12-19: panelden sıradan çıkarıldı"
 }
