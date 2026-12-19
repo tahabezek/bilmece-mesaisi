@@ -17,7 +17,7 @@
   "İki solak kalemi aynı tutuyor.",
   "Neden yalnız birinin eli temiz?"
  ],
- "caption": "Zeka sorusu: Hikmet Bey solak. 1970'lerde okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: 1920'de on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.\n\nDedenin eli neden hiç mürekkebe bulanmıyordu?",
+ "caption": "Zeka sorusu: Hikmet Bey solak. Okulda dolma kalemle yazarken elinin kenarı her gün lacivert olurdu. Dedesi de solaktı: çocukken okulda kamış kalem ve mürekkeple yazardı, ama eli hiç mürekkebe bulanmazdı. İkisi kalemi aynı biçimde tutar; mürekkepleri de aynı çabuklukta kurur.\n\nDedenin eli neden hiç mürekkebe bulanmıyordu?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -33,17 +33,16 @@
     "id": "h2",
     "who": "hikmet",
     "gap": 0.7,
-    "text": "Bin dokuz yüz yirmide on yaşındaydı; okulda kamış kalem ve mürekkeple yazardı.",
-    "tts": "Bin dokuz yüz yirmide on yaşındaydı, okulda kamış kalem ve mürekkeple yazardı.",
-    "not": "Anlatıcı (geri dönüş, 1920 mektep): balon kuyruksuz, kimsenin ağzı oynamaz"
+    "text": "Çocukken okulda kamış kalem ve mürekkeple yazardı.",
+    "not": "Anlatıcı (geri dönüş, dedenin çocukluğu, mektep): balon kuyruksuz, kimsenin ağzı oynamaz"
    },
    {
     "id": "h3",
     "who": "hikmet",
     "gap": 1.1,
-    "text": "Ben yetmişlerde dolma kalemle yazardım; her gün elimin kenarı lacivert olurdu.",
-    "tts": "Ben yetmişlerde dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
-    "not": "Anlatıcı (geri dönüş, 1970'ler sınıf): küçük Hikmet sırada yazar; ağzı oynamaz"
+    "text": "Ben okulda dolma kalemle yazardım; her gün elimin kenarı lacivert olurdu.",
+    "tts": "Ben okulda dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
+    "not": "Anlatıcı (geri dönüş, Hikmet'in çocukluğu, sınıf): küçük Hikmet sırada yazar; ağzı oynamaz"
    },
    {
     "id": "h4",
@@ -115,14 +114,14 @@
   "KURUTMA"
  ],
  "cevapsiz": {
-  "kesim": 35.74,
-  "kart": 46.548,
+  "kesim": 33.79,
+  "kart": 44.598,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "b16a6592",
-  "tarih": "2026-12-10",
-  "not": "10 Ara görüntü düzeltmesi: şişeye uzanan el ve şişe kadrajda; soru cümlesi 'neden hiç mürekkebe bulanmazdı' oldu (a1 sesi yeniden üretildi). Kareler gözle kontrol edildi; ses dinlenmedi."
+  "sha": "994ca966",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: yıllar sözden, açıklamadan ve zaman haplarından çıkarıldı (kullanıcı: 'dede' yeterli); h2/h3 yeniden seslendirildi, yeniden render. Değişen dört kare gözle kontrol edildi; ses dinlenmedi."
  }
 }

@@ -59,137 +59,112 @@
   "dur": 3.98
  },
  "h2": {
-  "key": "642db0d06244",
-  "trimmed": "642db0d06244",
-  "wkey": "642db0d06244",
-  "heard": "1920'de 10 yaşındaydı, okulda Kamış Kalem ve Mürekkepli yazardı.",
+  "key": "fa5e12d928b2",
+  "trimmed": "fa5e12d928b2",
+  "wkey": "fa5e12d928b2",
+  "heard": "Çocukken okulda Kamış Kalem ve Mürekkepli yazardı.",
   "words": [
    {
-    "w": "Bin",
+    "w": "Çocukken",
     "t0": 0.0,
-    "t1": 0.17
-   },
-   {
-    "w": "dokuz",
-    "t0": 0.17,
-    "t1": 0.51
-   },
-   {
-    "w": "yüz",
-    "t0": 0.51,
-    "t1": 0.68
-   },
-   {
-    "w": "yirmide",
-    "t0": 0.68,
-    "t1": 1.19
-   },
-   {
-    "w": "on",
-    "t0": 1.19,
-    "t1": 1.36
-   },
-   {
-    "w": "yaşındaydı,",
-    "t0": 1.36,
-    "t1": 2.16
+    "t1": 0.56
    },
    {
     "w": "okulda",
-    "t0": 2.36,
-    "t1": 2.76
+    "t0": 0.56,
+    "t1": 1.08
    },
    {
     "w": "kamış",
-    "t0": 2.76,
-    "t1": 3.06
+    "t0": 1.08,
+    "t1": 1.4
    },
    {
     "w": "kalem",
-    "t0": 3.06,
-    "t1": 3.44
+    "t0": 1.4,
+    "t1": 1.8
    },
    {
     "w": "ve",
-    "t0": 3.44,
-    "t1": 3.56
+    "t0": 1.8,
+    "t1": 1.94
    },
    {
     "w": "mürekkeple",
-    "t0": 3.56,
-    "t1": 4.2
+    "t0": 1.94,
+    "t1": 2.62
    },
    {
     "w": "yazardı.",
-    "t0": 4.2,
-    "t1": 4.6
+    "t0": 2.62,
+    "t1": 3.04
    }
   ],
-  "dur": 4.78
+  "dur": 3.23
  },
  "h3": {
-  "key": "d1ce1905bb94",
-  "trimmed": "d1ce1905bb94",
-  "wkey": "d1ce1905bb94",
-  "heard": "Ben 70 'lerde dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
+  "key": "0094b5569867",
+  "trimmed": "0094b5569867",
+  "wkey": "0094b5569867",
+  "heard": "Ben okulda dolma kalemle yazardım, her gün elimin kenarı lacivert olurdu.",
   "words": [
    {
     "w": "Ben",
     "t0": 0.0,
-    "t1": 0.204
+    "t1": 0.22
    },
    {
-    "w": "yetmişlerde",
-    "t0": 0.204,
-    "t1": 1.02
+    "w": "okulda",
+    "t0": 0.22,
+    "t1": 0.72
    },
    {
     "w": "dolma",
-    "t0": 1.02,
-    "t1": 1.4
+    "t0": 0.72,
+    "t1": 1.04
    },
    {
     "w": "kalemle",
-    "t0": 1.4,
-    "t1": 1.84
+    "t0": 1.04,
+    "t1": 1.48
    },
    {
     "w": "yazardım,",
-    "t0": 1.84,
-    "t1": 2.44
+    "t0": 1.48,
+    "t1": 2.08
    },
    {
     "w": "her",
-    "t0": 2.44,
-    "t1": 2.77
+    "t0": 2.08,
+    "t1": 2.39
    },
    {
     "w": "gün",
-    "t0": 2.77,
-    "t1": 3.1
+    "t0": 2.39,
+    "t1": 2.7
    },
    {
     "w": "elimin",
-    "t0": 3.1,
-    "t1": 3.38
+    "t0": 2.7,
+    "t1": 2.96
    },
    {
     "w": "kenarı",
-    "t0": 3.38,
-    "t1": 3.84
+    "t0": 2.96,
+    "t1": 3.4
    },
    {
     "w": "lacivert",
-    "t0": 3.84,
-    "t1": 4.46
+    "t0": 3.4,
+    "t1": 4.04
    },
    {
     "w": "olurdu.",
-    "t0": 4.46,
-    "t1": 4.8
+    "t0": 4.04,
+    "t1": 4.36
    }
   ],
-  "dur": 4.93
+  "dur": 4.53
  },
  "h4": {
   "key": "bb0b7f4cd3ef",

@@ -66,3 +66,8 @@ Sayacın son 4,6 saniyesindeki 1920 mektebine dönüş planı (`mson`, yazan fes
 ## Görüntü düzeltmesi (10 Ara 2026)
 
 Bağımsız göz bulguları: (1) "mürekkeplerimiz" derken şişeye uzanan el ve şişe sağ kenarda kesiliyordu; o planın kadrajı genişletilip sağa alındı (zoom 1,30 → 1,22, merkez 540 → 596). (2) Soru cümlesinin söz dizimi aksaktı: "Ada, sence dedemin eli hiç mürekkebe neden bulanmazdı?" → "Ada, sence dedemin eli neden hiç mürekkebe bulanmazdı?". a1 sesi yeniden üretildi (kulakla kontrol edilmedi).
+
+
+## 19 Ara 2026: yıl sözden ve ekrandan çıktı (kullanıcı)
+
+Kullanıcı: "yıl söylemeyelim; dede denmesi, yaşlı bir adamdan yola çıkılarak zaten anlaşılabilir." h2 "Çocukken okulda kamış kalem ve mürekkeple yazardı." oldu; h3'te "yetmişlerde" yerine "okulda". Haplar "1920" ve "1970'LER" yerine "DEDEMİN ÇOCUKLUĞU" ve "BENİM ÇOCUKLUĞUM". Açıklamadan da yıllar çıktı. Dönem ipucu artık yalnız "dedem", kamış kalem ve mektep sahnesi (fes) ile verilir.

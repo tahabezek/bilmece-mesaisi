@@ -342,7 +342,7 @@ export function build(ep, tl) {
   const tm = {
     cd, cd0, sayac: cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05, cevap: T('d3>') + 0.15,
     h1: T('h1'), solakti: T('h1:4'), eli1: T('h1:6'), h1s: T('h1>'),
-    h2: T('h2'), on2: T('h2:4'), kamis: T('h2:7'), ve2: T('h2:9'), yazardi: T('h2:11'), h2s: T('h2>'),
+    h2: T('h2'), on2: T('h2'), kamis: T('h2:2'), ve2: T('h2:4'), yazardi: T('h2:6'), h2s: T('h2>'),   // 19 Ara: yıl sözden çıktı ("Çocukken okulda kamış kalem ve mürekkeple yazardı.")
     h3: T('h3'), dolma: T('h3:2'), hergun: T('h3:5'), kenari: T('h3:8'), lacivert: T('h3:9'), h3s: T('h3>'),
     h4: T('h4'), kalemi: T('h4:2'), bicimde: T('h4:4'), murek: T('h4:6'), kururdu: T('h4:10'), h4s: T('h4>'),
     a1: T('a1'), a1eli: T('a1:3'), a1neden: T('a1:6'), a1s: T('a1>'),
@@ -401,11 +401,11 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
     H.saatRozet(K, t, tm.gecmisKes, { x: 380, y: 700, r: 64, saat: 15.5, tur: 6.5, yon: -1 });
-    if (id === 'mektep') H.zamanHapi(K, t, tm.gecmisKes + 0.2, tm.gecmisKes + 1.8, '1920', { x: 260, y: 610, saat: 9.5 });
-    if (id === 'sinif') H.zamanHapi(K, t, tm.sinifKes + 0.2, tm.sinifKes + 1.8, "1970'LER", { x: 300, y: 610, saat: 9.5 });
+    if (id === 'mektep') H.zamanHapi(K, t, tm.gecmisKes + 0.2, tm.gecmisKes + 1.8, 'DEDEMİN ÇOCUKLUĞU', { x: 400, y: 610, size: 40, saat: 9.5 });
+    if (id === 'sinif') H.zamanHapi(K, t, tm.sinifKes + 0.2, tm.sinifKes + 1.8, 'BENİM ÇOCUKLUĞUM', { x: 400, y: 610, size: 40, saat: 9.5 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
     const anlat = !!B.sc.gecmis;
-    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? {} : kb, { y: anlat ? YA0 : 1262, split: { h2: 6, h3: 5, h4: 6, a1: 4 }, kuyruksuz: anlat });
+    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, anlat ? {} : kb, { y: anlat ? YA0 : 1262, split: { h3: 5, h4: 6, a1: 4 }, kuyruksuz: anlat });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });
@@ -528,7 +528,7 @@ function gecmisSahne(K, t, S, B, key) {
   if (kalk > 0) ka = lerp(ka, 0.2, kalk);
   const pO = { heads, R: [el, 1, 'B'], L: [[x - 0.36 * s, ust - 0.05 * s], 1, 'A'], sessiz: true };
   p.head.look = kalk > 0.3 ? bak(key, p, el) : [0.15, 0.42];
-  if (id === 'mektep') {   // "on yaşındaydı"da başını kaldırıp karşıya (hocaya) bakar, "kamış"ta yeniden yazısına eğilir
+  if (id === 'mektep') {   // "Çocukken"de başını kaldırıp karşıya (hocaya) bakar, "kamış"ta yeniden yazısına eğilir
     const kal = pIn(t, tm.on2 - 0.1, tm.kamis - 0.1, 0.3, 0.3);
     p.head.look = kar([0.15, 0.42], [-0.25, -0.12], kal); if (kal > 0.5) p.expr = IF.tebessum;
   }
