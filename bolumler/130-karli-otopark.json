@@ -163,8 +163,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "a3416f6d",
-  "tarih": "2026-12-10",
-  "not": "10 Ara görüntü düzeltmesi: Hikmet'in tek planında kadraj sola alındı, Necmi'nin omzu kenarda yarım kalmıyor. Kareler gözle kontrol edildi."
+  "sha": "f8b1dfa4",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #96 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

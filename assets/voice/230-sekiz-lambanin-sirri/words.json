@@ -1,0 +1,572 @@
+{
+ "h1": {
+  "key": "737ede21fc4d",
+  "trimmed": "737ede21fc4d",
+  "wkey": "737ede21fc4d",
+  "heard": "Masada sekiz lamba var, sıfırdan yediye numaralı. Ben dışarı çıkıyorum.",
+  "words": [
+   {
+    "w": "Masada",
+    "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "sekiz",
+    "t0": 0.46,
+    "t1": 0.88
+   },
+   {
+    "w": "lamba",
+    "t0": 0.88,
+    "t1": 1.28
+   },
+   {
+    "w": "var,",
+    "t0": 1.28,
+    "t1": 1.68
+   },
+   {
+    "w": "sıfırdan",
+    "t0": 1.68,
+    "t1": 2.26
+   },
+   {
+    "w": "yediye",
+    "t0": 2.26,
+    "t1": 2.66
+   },
+   {
+    "w": "numaralı.",
+    "t0": 2.66,
+    "t1": 3.12
+   },
+   {
+    "w": "Ben",
+    "t0": 3.12,
+    "t1": 3.74
+   },
+   {
+    "w": "dışarı",
+    "t0": 3.74,
+    "t1": 4.12
+   },
+   {
+    "w": "çıkıyorum.",
+    "t0": 4.12,
+    "t1": 4.64
+   }
+  ],
+  "dur": 4.848
+ },
+ "c1": {
+  "key": "3da06fe82f10",
+  "trimmed": "3da06fe82f10",
+  "wkey": "3da06fe82f10",
+  "heard": "Lambaları istediğim gibi yaktım, söndürdüm. Defne, gizli sayımı kulağına söylüyorum. 0 ile 7 arasında bir tam sayı.",
+  "words": [
+   {
+    "w": "Lambaları",
+    "t0": 0.0,
+    "t1": 0.64
+   },
+   {
+    "w": "istediğim",
+    "t0": 0.64,
+    "t1": 1.16
+   },
+   {
+    "w": "gibi",
+    "t0": 1.16,
+    "t1": 1.32
+   },
+   {
+    "w": "yaktım,",
+    "t0": 1.32,
+    "t1": 1.84
+   },
+   {
+    "w": "söndürdüm.",
+    "t0": 2.06,
+    "t1": 2.72
+   },
+   {
+    "w": "Defne,",
+    "t0": 3.02,
+    "t1": 3.44
+   },
+   {
+    "w": "gizli",
+    "t0": 3.6,
+    "t1": 3.98
+   },
+   {
+    "w": "sayımı",
+    "t0": 3.98,
+    "t1": 4.3
+   },
+   {
+    "w": "kulağına",
+    "t0": 4.3,
+    "t1": 4.72
+   },
+   {
+    "w": "söylüyorum:",
+    "t0": 4.72,
+    "t1": 5.32
+   },
+   {
+    "w": "sıfırla",
+    "t0": 5.32,
+    "t1": 5.896
+   },
+   {
+    "w": "yedi",
+    "t0": 5.896,
+    "t1": 6.28
+   },
+   {
+    "w": "arasında",
+    "t0": 6.28,
+    "t1": 6.74
+   },
+   {
+    "w": "bir",
+    "t0": 6.74,
+    "t1": 7.0
+   },
+   {
+    "w": "tam",
+    "t0": 7.0,
+    "t1": 7.26
+   },
+   {
+    "w": "sayı.",
+    "t0": 7.26,
+    "t1": 7.66
+   }
+  ],
+  "dur": 7.708
+ },
+ "d1": {
+  "key": "d182a144ca9a",
+  "trimmed": "d182a144ca9a",
+  "wkey": "d182a144ca9a",
+  "heard": "Yalnızca bir lambanın durumunu değiştirmek zorundayım, ya yakarım ya söndürürüm, sonra çıkarım.",
+  "words": [
+   {
+    "w": "Yalnızca",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "bir",
+    "t0": 0.48,
+    "t1": 0.6
+   },
+   {
+    "w": "lambanın",
+    "t0": 0.6,
+    "t1": 1.02
+   },
+   {
+    "w": "durumunu",
+    "t0": 1.02,
+    "t1": 1.42
+   },
+   {
+    "w": "değiştirmek",
+    "t0": 1.42,
+    "t1": 1.94
+   },
+   {
+    "w": "zorundayım:",
+    "t0": 1.94,
+    "t1": 2.4
+   },
+   {
+    "w": "ya",
+    "t0": 2.4,
+    "t1": 2.8
+   },
+   {
+    "w": "yakarım",
+    "t0": 2.8,
+    "t1": 3.16
+   },
+   {
+    "w": "ya",
+    "t0": 3.16,
+    "t1": 3.26
+   },
+   {
+    "w": "söndürürüm.",
+    "t0": 3.26,
+    "t1": 3.86
+   },
+   {
+    "w": "Sonra",
+    "t0": 4.04,
+    "t1": 4.32
+   },
+   {
+    "w": "çıkarım.",
+    "t0": 4.32,
+    "t1": 4.76
+   }
+  ],
+  "dur": 4.928
+ },
+ "c2": {
+  "key": "3c66129a28a3",
+  "trimmed": "3c66129a28a3",
+  "wkey": "3c66129a28a3",
+  "heard": "Bozmak için bir hakkım var, istersem sekizini birden tersine çeviririm.",
+  "words": [
+   {
+    "w": "Bozmak",
+    "t0": 0.0,
+    "t1": 0.56
+   },
+   {
+    "w": "için",
+    "t0": 0.56,
+    "t1": 0.8
+   },
+   {
+    "w": "bir",
+    "t0": 0.8,
+    "t1": 1.0
+   },
+   {
+    "w": "hakkım",
+    "t0": 1.0,
+    "t1": 1.46
+   },
+   {
+    "w": "var:",
+    "t0": 1.46,
+    "t1": 1.94
+   },
+   {
+    "w": "istersem",
+    "t0": 1.94,
+    "t1": 2.56
+   },
+   {
+    "w": "sekizini",
+    "t0": 2.56,
+    "t1": 3.06
+   },
+   {
+    "w": "birden",
+    "t0": 3.06,
+    "t1": 3.46
+   },
+   {
+    "w": "tersine",
+    "t0": 3.46,
+    "t1": 3.94
+   },
+   {
+    "w": "çeviririm.",
+    "t0": 3.94,
+    "t1": 4.44
+   }
+  ],
+  "dur": 4.61
+ },
+ "h2": {
+  "key": "cf8199dce963",
+  "trimmed": "cf8199dce963",
+  "wkey": "cf8199dce963",
+  "heard": "Başta lambalar nasıldı? Defne hangisine dokundu? Necmi çevirdi mi? Bilmiyorum. Yalnızca son hâllerine bakarak sayıyı söylerim.",
+  "words": [
+   {
+    "w": "Başta",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "lambalar",
+    "t0": 0.48,
+    "t1": 0.94
+   },
+   {
+    "w": "nasıldı,",
+    "t0": 0.94,
+    "t1": 1.5
+   },
+   {
+    "w": "Defne",
+    "t0": 1.84,
+    "t1": 2.2
+   },
+   {
+    "w": "hangisine",
+    "t0": 2.2,
+    "t1": 2.72
+   },
+   {
+    "w": "dokundu,",
+    "t0": 2.72,
+    "t1": 3.28
+   },
+   {
+    "w": "Necmi",
+    "t0": 3.54,
+    "t1": 3.94
+   },
+   {
+    "w": "çevirdi",
+    "t0": 3.94,
+    "t1": 4.36
+   },
+   {
+    "w": "mi,",
+    "t0": 4.36,
+    "t1": 4.7
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 4.7,
+    "t1": 5.22
+   },
+   {
+    "w": "Yalnızca",
+    "t0": 5.56,
+    "t1": 6.26
+   },
+   {
+    "w": "son",
+    "t0": 6.26,
+    "t1": 6.48
+   },
+   {
+    "w": "hallerine",
+    "t0": 6.48,
+    "t1": 7.02
+   },
+   {
+    "w": "bakarak",
+    "t0": 7.02,
+    "t1": 7.44
+   },
+   {
+    "w": "sayıyı",
+    "t0": 7.44,
+    "t1": 7.84
+   },
+   {
+    "w": "söylerim.",
+    "t0": 7.84,
+    "t1": 8.38
+   }
+  ],
+  "dur": 8.478
+ },
+ "d2": {
+  "key": "c9ea67d35b31",
+  "trimmed": "c9ea67d35b31",
+  "wkey": "c9ea67d35b31",
+  "heard": "Önceden anlaştık ama oyun boyunca tek kelime konuşmadık.",
+  "words": [
+   {
+    "w": "Önceden",
+    "t0": 0.0,
+    "t1": 0.4
+   },
+   {
+    "w": "anlaştık,",
+    "t0": 0.4,
+    "t1": 0.9
+   },
+   {
+    "w": "ama",
+    "t0": 0.9,
+    "t1": 1.2
+   },
+   {
+    "w": "oyun",
+    "t0": 1.2,
+    "t1": 1.38
+   },
+   {
+    "w": "boyunca",
+    "t0": 1.38,
+    "t1": 1.78
+   },
+   {
+    "w": "tek",
+    "t0": 1.78,
+    "t1": 1.94
+   },
+   {
+    "w": "kelime",
+    "t0": 1.94,
+    "t1": 2.26
+   },
+   {
+    "w": "konuşmadık.",
+    "t0": 2.26,
+    "t1": 2.78
+   }
+  ],
+  "dur": 2.84
+ },
+ "q1": {
+  "key": "2103eb1b9103",
+  "trimmed": "2103eb1b9103",
+  "wkey": "2103eb1b9103",
+  "heard": "Size inanmıyorum, sayıyı her seferinde nasıl buluyorsunuz?",
+  "words": [
+   {
+    "w": "Size",
+    "t0": 0.0,
+    "t1": 0.3
+   },
+   {
+    "w": "inanmıyorum,",
+    "t0": 0.3,
+    "t1": 1.08
+   },
+   {
+    "w": "sayıyı",
+    "t0": 1.38,
+    "t1": 1.82
+   },
+   {
+    "w": "her",
+    "t0": 1.82,
+    "t1": 2.0
+   },
+   {
+    "w": "seferinde",
+    "t0": 2.0,
+    "t1": 2.6
+   },
+   {
+    "w": "nasıl",
+    "t0": 2.6,
+    "t1": 2.88
+   },
+   {
+    "w": "buluyorsunuz?",
+    "t0": 2.88,
+    "t1": 3.78
+   }
+  ],
+  "dur": 3.86
+ },
+ "q2": {
+  "key": "9c027fb75742",
+  "trimmed": "9c027fb75742",
+  "wkey": "9c027fb75742",
+  "heard": "Peki 9 lamba ve 0'dan 8 'e 9 sayı olsaydı.",
+  "words": [
+   {
+    "w": "Peki",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "dokuz",
+    "t0": 0.22,
+    "t1": 0.5
+   },
+   {
+    "w": "lamba",
+    "t0": 0.5,
+    "t1": 1.04
+   },
+   {
+    "w": "ve",
+    "t0": 1.04,
+    "t1": 1.196
+   },
+   {
+    "w": "sıfırdan",
+    "t0": 1.196,
+    "t1": 1.662
+   },
+   {
+    "w": "sekize",
+    "t0": 1.662,
+    "t1": 2.129
+   },
+   {
+    "w": "dokuz",
+    "t0": 2.129,
+    "t1": 2.44
+   },
+   {
+    "w": "sayı",
+    "t0": 2.44,
+    "t1": 2.86
+   },
+   {
+    "w": "olsaydı?",
+    "t0": 2.86,
+    "t1": 3.38
+   }
+  ],
+  "dur": 3.51
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "ecd0742682ad",
+  "trimmed": "ecd0742682ad",
+  "wkey": "ecd0742682ad",
+  "heard": "Bunu sihirbazların sırrını çözmek isteyen birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "sihirbazların",
+    "t0": 0.2,
+    "t1": 0.92
+   },
+   {
+    "w": "sırrını",
+    "t0": 0.92,
+    "t1": 1.34
+   },
+   {
+    "w": "çözmek",
+    "t0": 1.34,
+    "t1": 1.72
+   },
+   {
+    "w": "isteyen",
+    "t0": 1.72,
+    "t1": 2.16
+   },
+   {
+    "w": "birine",
+    "t0": 2.16,
+    "t1": 2.42
+   },
+   {
+    "w": "gönder.",
+    "t0": 2.42,
+    "t1": 2.78
+   }
+  ],
+  "dur": 2.93
+ }
+}

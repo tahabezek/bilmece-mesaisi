@@ -227,8 +227,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "9214bf69",
-  "tarih": "2026-12-09",
-  "not": "9 Ara kullanıcı düzeltmesi: q1 'O da bizim yeteneğimiz' oldu, şartlar sesli sayılmıyor; c3 soruyla bitiyor. Değişen saniyelerin kareleri gözle denetlendi (29–46 sn); önceki iki bağımsız inceleme geçerli, mantık planları değişmedi. Buldum 56,1 sn (iç tempo kapısı 50 aşıldı, film 58,2 sn)."
+  "sha": "c94bcc3a",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #100 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

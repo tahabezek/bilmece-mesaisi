@@ -124,8 +124,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "3fd4bcd9",
-  "tarih": "2026-12-10",
-  "not": "10 Ara: sayaçtaki insansız pencere planı kaldırıldı, açıklamadan 'ofiste kimse kalmamış' çıkarıldı (ipucu göze sokulmasın)"
+  "sha": "81c2fe24",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #117 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

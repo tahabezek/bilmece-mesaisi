@@ -160,8 +160,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "3015489a",
-  "tarih": "2026-12-10",
-  "not": "10 Ara görüntü düzeltmesi: torun planında kaydırma gerçekten çalışıyor, dört torun da görünüyor; çaydanlık rafa daha yavaş ve derine konuyor. Kareler gözle kontrol edildi."
+  "sha": "8db3e062",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #99 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

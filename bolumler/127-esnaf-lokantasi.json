@@ -140,8 +140,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "2209938c",
-  "tarih": "2026-12-06",
-  "not": "Koordinatör göz denetimi 6 Ara: tahta tam, satır vurgusu yok, garson sözü duyulmuyor; kadraj düzeltildi (yüz ≥120 px). İkinci göz puanları 3–6, en kötü iki bulgu düzeltildi; açılış hareketi zayıf."
+  "sha": "ddbb2c90",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #101 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

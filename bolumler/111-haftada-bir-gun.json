@@ -113,8 +113,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "d1230d71",
-  "tarih": "2026-12-04",
-  "not": "4 Ara: hareket kapısı düzeltildi; bağımsız göz UYGUN (ifadeler caption ile birebir, tek çözüm); kalan hafif kusurlar raporda"
+  "sha": "0e6f90a6",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #108; yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi, cevap yeniden doğrulandı. İlk kez/yeniden mühürlendi; ses dinlenmedi."
  }
 }

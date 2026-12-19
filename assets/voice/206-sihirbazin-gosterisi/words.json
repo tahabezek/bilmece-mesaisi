@@ -1,0 +1,574 @@
+{
+ "h1": {
+  "key": "4ca4e29ee6cd",
+  "trimmed": "4ca4e29ee6cd",
+  "wkey": "4ca4e29ee6cd",
+  "heard": "Hutudaki kartı görmeden bileceğim.",
+  "words": [
+   {
+    "w": "Kutudaki",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "kartı",
+    "t0": 0.5,
+    "t1": 0.9
+   },
+   {
+    "w": "görmeden",
+    "t0": 0.9,
+    "t1": 1.32
+   },
+   {
+    "w": "bileceğim.",
+    "t0": 1.32,
+    "t1": 1.86
+   }
+  ],
+  "dur": 2.091
+ },
+ "a1": {
+  "key": "b250f1ff72a0",
+  "trimmed": "b250f1ff72a0",
+  "wkey": "b250f1ff72a0",
+  "heard": "Necmi Bey, bu 15 karttan 4 'ünü seçin.",
+  "words": [
+   {
+    "w": "Necmi",
+    "t0": 0.0,
+    "t1": 0.36
+   },
+   {
+    "w": "Bey,",
+    "t0": 0.36,
+    "t1": 0.58
+   },
+   {
+    "w": "bu",
+    "t0": 0.58,
+    "t1": 0.8
+   },
+   {
+    "w": "on",
+    "t0": 0.8,
+    "t1": 1.02
+   },
+   {
+    "w": "beş",
+    "t0": 1.02,
+    "t1": 1.24
+   },
+   {
+    "w": "karttan",
+    "t0": 1.24,
+    "t1": 1.7
+   },
+   {
+    "w": "dördünü",
+    "t0": 1.7,
+    "t1": 2.1
+   },
+   {
+    "w": "seçin.",
+    "t0": 2.1,
+    "t1": 2.44
+   }
+  ],
+  "dur": 2.56
+ },
+ "a2": {
+  "key": "3c9c2a2392f0",
+  "trimmed": "3c9c2a2392f0",
+  "wkey": "3c9c2a2392f0",
+  "heard": "Birini kutuya koyuyorum. Üçünü dilediğim sırayla açık diziyorum.",
+  "words": [
+   {
+    "w": "Birini",
+    "t0": 0.0,
+    "t1": 0.28
+   },
+   {
+    "w": "kutuya",
+    "t0": 0.28,
+    "t1": 0.62
+   },
+   {
+    "w": "koyuyorum;",
+    "t0": 0.62,
+    "t1": 1.06
+   },
+   {
+    "w": "üçünü",
+    "t0": 1.4,
+    "t1": 1.64
+   },
+   {
+    "w": "dilediğim",
+    "t0": 1.64,
+    "t1": 2.02
+   },
+   {
+    "w": "sırayla",
+    "t0": 2.02,
+    "t1": 2.42
+   },
+   {
+    "w": "açık",
+    "t0": 2.42,
+    "t1": 2.58
+   },
+   {
+    "w": "diziyorum.",
+    "t0": 2.58,
+    "t1": 3.0
+   }
+  ],
+  "dur": 3.2
+ },
+ "a3": {
+  "key": "e182ce989997",
+  "trimmed": "e182ce989997",
+  "wkey": "e182ce989997",
+  "heard": "Ben de çıkıyorum. İsterseniz iki uçtaki kartın yerini değiştirin.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.17
+   },
+   {
+    "w": "de",
+    "t0": 0.17,
+    "t1": 0.34
+   },
+   {
+    "w": "çıkıyorum.",
+    "t0": 0.34,
+    "t1": 0.78
+   },
+   {
+    "w": "İsterseniz",
+    "t0": 1.12,
+    "t1": 1.76
+   },
+   {
+    "w": "iki",
+    "t0": 1.76,
+    "t1": 1.96
+   },
+   {
+    "w": "uçtaki",
+    "t0": 1.96,
+    "t1": 2.38
+   },
+   {
+    "w": "kartın",
+    "t0": 2.38,
+    "t1": 2.8
+   },
+   {
+    "w": "yerini",
+    "t0": 2.8,
+    "t1": 3.08
+   },
+   {
+    "w": "değiştirin.",
+    "t0": 3.08,
+    "t1": 3.56
+   }
+  ],
+  "dur": 3.648
+ },
+ "h2": {
+  "key": "cd96c45d721b",
+  "trimmed": "cd96c45d721b",
+  "wkey": "cd96c45d721b",
+  "heard": "Yerleri değişti mi bilmiyorum ama kutudaki kart 14.",
+  "words": [
+   {
+    "w": "Yerleri",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "değişti",
+    "t0": 0.54,
+    "t1": 1.0
+   },
+   {
+    "w": "mi,",
+    "t0": 1.0,
+    "t1": 1.14
+   },
+   {
+    "w": "bilmiyorum;",
+    "t0": 1.14,
+    "t1": 1.76
+   },
+   {
+    "w": "ama",
+    "t0": 1.76,
+    "t1": 2.32
+   },
+   {
+    "w": "kutudaki",
+    "t0": 2.32,
+    "t1": 2.88
+   },
+   {
+    "w": "kart",
+    "t0": 2.88,
+    "t1": 3.14
+   },
+   {
+    "w": "on",
+    "t0": 3.14,
+    "t1": 3.29
+   },
+   {
+    "w": "dört.",
+    "t0": 3.29,
+    "t1": 3.44
+   }
+  ],
+  "dur": 3.77
+ },
+ "c1": {
+  "key": "cfc77ad25ec8",
+  "trimmed": "cfc77ad25ec8",
+  "wkey": "cfc77ad25ec8",
+  "heard": "Nasıl yaptınız? Bir daha yapın.",
+  "words": [
+   {
+    "w": "Nasıl",
+    "t0": 0.0,
+    "t1": 0.34
+   },
+   {
+    "w": "yaptınız?",
+    "t0": 0.34,
+    "t1": 1.04
+   },
+   {
+    "w": "Bir",
+    "t0": 1.04,
+    "t1": 1.64
+   },
+   {
+    "w": "daha",
+    "t0": 1.64,
+    "t1": 1.94
+   },
+   {
+    "w": "yapın!",
+    "t0": 1.94,
+    "t1": 2.34
+   }
+  ],
+  "dur": 2.498
+ },
+ "c2": {
+  "key": "c33ef95426c6",
+  "trimmed": "c33ef95426c6",
+  "wkey": "c33ef95426c6",
+  "heard": "Bu sefer dokunmuyorum.",
+  "words": [
+   {
+    "w": "Bu",
+    "t0": 0.0,
+    "t1": 0.18
+   },
+   {
+    "w": "sefer",
+    "t0": 0.18,
+    "t1": 0.6
+   },
+   {
+    "w": "dokunmuyorum.",
+    "t0": 0.6,
+    "t1": 1.28
+   }
+  ],
+  "dur": 1.49
+ },
+ "h3": {
+  "key": "cf56e6b18cb9",
+  "trimmed": "cf56e6b18cb9",
+  "wkey": "cf56e6b18cb9",
+  "heard": "Kutudaki Kart 5",
+  "words": [
+   {
+    "w": "Kutudaki",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "kart",
+    "t0": 0.48,
+    "t1": 0.74
+   },
+   {
+    "w": "beş.",
+    "t0": 0.74,
+    "t1": 0.94
+   }
+  ],
+  "dur": 1.19
+ },
+ "c3": {
+  "key": "8888394f76b7",
+  "trimmed": "8888394f76b7",
+  "wkey": "8888394f76b7",
+  "heard": "Helal olsun hiç yanılmıyorsunuz. Bir şey yapıyorsunuz ama ne bulamıyorum. Nasıl başarıyorsunuz?",
+  "words": [
+   {
+    "w": "Helal",
+    "t0": 0.0,
+    "t1": 0.42
+   },
+   {
+    "w": "olsun,",
+    "t0": 0.42,
+    "t1": 0.76
+   },
+   {
+    "w": "hiç",
+    "t0": 0.76,
+    "t1": 1.18
+   },
+   {
+    "w": "yanılmıyorsunuz!",
+    "t0": 1.18,
+    "t1": 2.36
+   },
+   {
+    "w": "Bir",
+    "t0": 2.36,
+    "t1": 2.73
+   },
+   {
+    "w": "şey",
+    "t0": 2.73,
+    "t1": 3.1
+   },
+   {
+    "w": "yapıyorsunuz",
+    "t0": 3.1,
+    "t1": 4.06
+   },
+   {
+    "w": "ama",
+    "t0": 4.06,
+    "t1": 4.34
+   },
+   {
+    "w": "ne,",
+    "t0": 4.34,
+    "t1": 4.48
+   },
+   {
+    "w": "bulamıyorum.",
+    "t0": 4.48,
+    "t1": 5.26
+   },
+   {
+    "w": "Nasıl",
+    "t0": 5.62,
+    "t1": 5.98
+   },
+   {
+    "w": "başarıyorsunuz?",
+    "t0": 5.98,
+    "t1": 7.14
+   }
+  ],
+  "dur": 7.246
+ },
+ "q1": {
+  "key": "9f93ffbec81c",
+  "trimmed": "9f93ffbec81c",
+  "wkey": "9f93ffbec81c",
+  "heard": "O da bizim yeteneğimiz, Necmi Bey. Peki sizce bunu nasıl başarıyoruz?",
+  "words": [
+   {
+    "w": "O",
+    "t0": 0.0,
+    "t1": 0.13
+   },
+   {
+    "w": "da",
+    "t0": 0.13,
+    "t1": 0.26
+   },
+   {
+    "w": "bizim",
+    "t0": 0.26,
+    "t1": 0.5
+   },
+   {
+    "w": "yeteneğimiz,",
+    "t0": 0.5,
+    "t1": 1.28
+   },
+   {
+    "w": "Necmi",
+    "t0": 1.52,
+    "t1": 2.0
+   },
+   {
+    "w": "Bey.",
+    "t0": 2.0,
+    "t1": 2.52
+   },
+   {
+    "w": "Peki",
+    "t0": 2.52,
+    "t1": 2.72
+   },
+   {
+    "w": "sizce",
+    "t0": 2.72,
+    "t1": 3.16
+   },
+   {
+    "w": "bunu",
+    "t0": 3.16,
+    "t1": 3.38
+   },
+   {
+    "w": "nasıl",
+    "t0": 3.38,
+    "t1": 3.68
+   },
+   {
+    "w": "başarıyoruz?",
+    "t0": 3.68,
+    "t1": 4.36
+   }
+  ],
+  "dur": 4.618
+ },
+ "q2": {
+  "key": "a938f00dcc7a",
+  "trimmed": "a938f00dcc7a",
+  "wkey": "a938f00dcc7a",
+  "heard": "Masada 15 yerine 16 kart olsaydı yine başarabilir miydik? Neden?",
+  "words": [
+   {
+    "w": "Masada",
+    "t0": 0.0,
+    "t1": 0.38
+   },
+   {
+    "w": "on",
+    "t0": 0.38,
+    "t1": 0.58
+   },
+   {
+    "w": "beş",
+    "t0": 0.58,
+    "t1": 0.78
+   },
+   {
+    "w": "yerine",
+    "t0": 0.78,
+    "t1": 1.18
+   },
+   {
+    "w": "on",
+    "t0": 1.18,
+    "t1": 1.293
+   },
+   {
+    "w": "altı",
+    "t0": 1.293,
+    "t1": 1.52
+   },
+   {
+    "w": "kart",
+    "t0": 1.52,
+    "t1": 1.86
+   },
+   {
+    "w": "olsaydı",
+    "t0": 1.86,
+    "t1": 2.36
+   },
+   {
+    "w": "yine",
+    "t0": 2.36,
+    "t1": 2.5
+   },
+   {
+    "w": "başarabilir",
+    "t0": 2.5,
+    "t1": 3.0
+   },
+   {
+    "w": "miydik?",
+    "t0": 3.0,
+    "t1": 3.46
+   },
+   {
+    "w": "Neden?",
+    "t0": 3.64,
+    "t1": 3.84
+   }
+  ],
+  "dur": 4.138
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "073bca36c542",
+  "trimmed": "073bca36c542",
+  "wkey": "073bca36c542",
+  "heard": "Bunu kart numarası seven birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "kart",
+    "t0": 0.2,
+    "t1": 0.44
+   },
+   {
+    "w": "numarası",
+    "t0": 0.44,
+    "t1": 0.9
+   },
+   {
+    "w": "seven",
+    "t0": 0.9,
+    "t1": 1.12
+   },
+   {
+    "w": "birine",
+    "t0": 1.12,
+    "t1": 1.52
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.52,
+    "t1": 1.86
+   }
+  ],
+  "dur": 2.02
+ }
+}

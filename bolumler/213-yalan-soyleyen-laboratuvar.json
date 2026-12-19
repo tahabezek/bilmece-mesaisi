@@ -201,8 +201,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "0f31f5bd",
-  "tarih": "2026-12-12",
-  "not": "12 Ara: kuyrukta aralıklı dağıtım için sıra değişti (rozet numarası yeniden render edildi); içerik aynı, önceki göz denetimi geçerli. Cevap iki betikle doğrulandı; bağımsız göz çalıştırılmadı."
+  "sha": "83d006ec",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #107 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

@@ -177,8 +177,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "be2b717a",
-  "tarih": "2026-12-10",
-  "not": "10 Ara: ipucu gevşetmesi + bağımsız göz düzeltmesi: sayaç eve dönmüyor (cepteki telefon ve ev planı yeniden gösterilmiyor), parkta kalıyor; şerit gözle denetlendi."
+  "sha": "5d8cae91",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #110 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

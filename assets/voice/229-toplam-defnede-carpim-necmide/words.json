@@ -1,0 +1,502 @@
+{
+ "h1": {
+  "key": "3f91de010cf0",
+  "trimmed": "3f91de010cf0",
+  "wkey": "3f91de010cf0",
+  "heard": "Birbirinden farklı, birden büyük iki tam sayı seçtim. Bu iki sayının toplamı 18 'i geçmiyor.",
+  "words": [
+   {
+    "w": "Birbirinden",
+    "t0": 0.0,
+    "t1": 0.76
+   },
+   {
+    "w": "farklı,",
+    "t0": 0.76,
+    "t1": 1.2
+   },
+   {
+    "w": "birden",
+    "t0": 1.62,
+    "t1": 2.08
+   },
+   {
+    "w": "büyük",
+    "t0": 2.08,
+    "t1": 2.3
+   },
+   {
+    "w": "iki",
+    "t0": 2.3,
+    "t1": 2.633
+   },
+   {
+    "w": "tam",
+    "t0": 2.633,
+    "t1": 2.8
+   },
+   {
+    "w": "sayı",
+    "t0": 2.8,
+    "t1": 3.14
+   },
+   {
+    "w": "seçtim.",
+    "t0": 3.14,
+    "t1": 3.56
+   },
+   {
+    "w": "Bu",
+    "t0": 3.56,
+    "t1": 3.807
+   },
+   {
+    "w": "iki",
+    "t0": 3.807,
+    "t1": 4.3
+   },
+   {
+    "w": "sayının",
+    "t0": 4.3,
+    "t1": 4.74
+   },
+   {
+    "w": "toplamı",
+    "t0": 4.74,
+    "t1": 5.28
+   },
+   {
+    "w": "on",
+    "t0": 5.28,
+    "t1": 5.44
+   },
+   {
+    "w": "sekizi",
+    "t0": 5.44,
+    "t1": 5.92
+   },
+   {
+    "w": "geçmiyor.",
+    "t0": 5.92,
+    "t1": 6.34
+   }
+  ],
+  "dur": 6.578
+ },
+ "h2": {
+  "key": "44fbfa97cee7",
+  "trimmed": "44fbfa97cee7",
+  "wkey": "44fbfa97cee7",
+  "heard": "Defneye toplamı, necmiye çarpımı söyledim. Defne çarpımı, necmi de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz.",
+  "words": [
+   {
+    "w": "Defneye",
+    "t0": 0.0,
+    "t1": 0.54
+   },
+   {
+    "w": "toplamı,",
+    "t0": 0.54,
+    "t1": 1.08
+   },
+   {
+    "w": "Necmiye",
+    "t0": 1.36,
+    "t1": 1.82
+   },
+   {
+    "w": "çarpımı",
+    "t0": 1.82,
+    "t1": 2.26
+   },
+   {
+    "w": "söyledim.",
+    "t0": 2.26,
+    "t1": 2.84
+   },
+   {
+    "w": "Defne",
+    "t0": 3.12,
+    "t1": 3.5
+   },
+   {
+    "w": "çarpımı,",
+    "t0": 3.5,
+    "t1": 4.06
+   },
+   {
+    "w": "Necmi",
+    "t0": 4.3,
+    "t1": 4.76
+   },
+   {
+    "w": "de",
+    "t0": 4.76,
+    "t1": 4.86
+   },
+   {
+    "w": "toplamı",
+    "t0": 4.86,
+    "t1": 5.36
+   },
+   {
+    "w": "bilmiyor.",
+    "t0": 5.36,
+    "t1": 5.8
+   },
+   {
+    "w": "Bu",
+    "t0": 5.8,
+    "t1": 6.34
+   },
+   {
+    "w": "kuralları",
+    "t0": 6.34,
+    "t1": 6.92
+   },
+   {
+    "w": "ikiniz",
+    "t0": 6.92,
+    "t1": 7.32
+   },
+   {
+    "w": "de",
+    "t0": 7.32,
+    "t1": 7.48
+   },
+   {
+    "w": "biliyorsunuz.",
+    "t0": 7.48,
+    "t1": 8.24
+   }
+  ],
+  "dur": 8.326
+ },
+ "h3": {
+  "key": "cc71c4667909",
+  "trimmed": "cc71c4667909",
+  "wkey": "cc71c4667909",
+  "heard": "İkinizde kusursuz düşünürsünüz, birbirinizin de öyle düşündüğünü bilirsiniz. Yalan yok, elinizdeki sayıyı söylemek yok.",
+  "words": [
+   {
+    "w": "İkiniz",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "de",
+    "t0": 0.58,
+    "t1": 0.58
+   },
+   {
+    "w": "kusursuz",
+    "t0": 0.58,
+    "t1": 1.14
+   },
+   {
+    "w": "düşünürsünüz,",
+    "t0": 1.14,
+    "t1": 1.88
+   },
+   {
+    "w": "birbirinizin",
+    "t0": 2.16,
+    "t1": 2.88
+   },
+   {
+    "w": "de",
+    "t0": 2.88,
+    "t1": 2.96
+   },
+   {
+    "w": "öyle",
+    "t0": 2.96,
+    "t1": 3.18
+   },
+   {
+    "w": "düşündüğünü",
+    "t0": 3.18,
+    "t1": 3.82
+   },
+   {
+    "w": "bilirsiniz.",
+    "t0": 3.82,
+    "t1": 4.28
+   },
+   {
+    "w": "Yalan",
+    "t0": 4.74,
+    "t1": 5.16
+   },
+   {
+    "w": "yok,",
+    "t0": 5.16,
+    "t1": 5.68
+   },
+   {
+    "w": "elinizdeki",
+    "t0": 5.68,
+    "t1": 6.28
+   },
+   {
+    "w": "sayıyı",
+    "t0": 6.28,
+    "t1": 6.64
+   },
+   {
+    "w": "söylemek",
+    "t0": 6.64,
+    "t1": 7.16
+   },
+   {
+    "w": "yok.",
+    "t0": 7.16,
+    "t1": 7.38
+   }
+  ],
+  "dur": 7.538
+ },
+ "d1": {
+  "key": "24e771179f17",
+  "trimmed": "24e771179f17",
+  "wkey": "24e771179f17",
+  "heard": "Ben sayıları bilmiyorum.",
+  "words": [
+   {
+    "w": "Ben",
+    "t0": 0.0,
+    "t1": 0.22
+   },
+   {
+    "w": "sayıları",
+    "t0": 0.22,
+    "t1": 0.64
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 0.64,
+    "t1": 0.92
+   }
+  ],
+  "dur": 1.28
+ },
+ "c1": {
+  "key": "d5c01940c697",
+  "trimmed": "d5c01940c697",
+  "wkey": "d5c01940c697",
+  "heard": "Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.",
+  "words": [
+   {
+    "w": "Sayıları",
+    "t0": 0.0,
+    "t1": 0.58
+   },
+   {
+    "w": "bilmediğini,",
+    "t0": 0.58,
+    "t1": 1.34
+   },
+   {
+    "w": "konuşmaya",
+    "t0": 1.6,
+    "t1": 2.12
+   },
+   {
+    "w": "başlamadan",
+    "t0": 2.12,
+    "t1": 2.8
+   },
+   {
+    "w": "önce",
+    "t0": 2.8,
+    "t1": 3.12
+   },
+   {
+    "w": "de",
+    "t0": 3.12,
+    "t1": 3.28
+   },
+   {
+    "w": "biliyordum.",
+    "t0": 3.28,
+    "t1": 3.82
+   },
+   {
+    "w": "Ben",
+    "t0": 3.82,
+    "t1": 4.24
+   },
+   {
+    "w": "de",
+    "t0": 4.24,
+    "t1": 4.66
+   },
+   {
+    "w": "sayıları",
+    "t0": 4.66,
+    "t1": 5.12
+   },
+   {
+    "w": "bilmiyorum.",
+    "t0": 5.12,
+    "t1": 5.5
+   }
+  ],
+  "dur": 5.918
+ },
+ "d2": {
+  "key": "074afb5da961",
+  "trimmed": "074afb5da961",
+  "wkey": "074afb5da961",
+  "heard": "O zaman artık sayıları biliyorum.",
+  "words": [
+   {
+    "w": "O",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "w": "zaman",
+    "t0": 0.12,
+    "t1": 0.32
+   },
+   {
+    "w": "artık",
+    "t0": 0.32,
+    "t1": 0.68
+   },
+   {
+    "w": "sayıları",
+    "t0": 0.68,
+    "t1": 1.14
+   },
+   {
+    "w": "biliyorum.",
+    "t0": 1.14,
+    "t1": 1.52
+   }
+  ],
+  "dur": 1.68
+ },
+ "c2": {
+  "key": "0447cbd2d043",
+  "trimmed": "0447cbd2d043",
+  "wkey": "0447cbd2d043",
+  "heard": "Şimdi ben de biliyorum.",
+  "words": [
+   {
+    "w": "Şimdi",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "ben",
+    "t0": 0.32,
+    "t1": 0.58
+   },
+   {
+    "w": "de",
+    "t0": 0.58,
+    "t1": 0.84
+   },
+   {
+    "w": "biliyorum.",
+    "t0": 0.84,
+    "t1": 1.26
+   }
+  ],
+  "dur": 1.47
+ },
+ "q1": {
+  "key": "de477cd21130",
+  "trimmed": "de477cd21130",
+  "wkey": "de477cd21130",
+  "heard": "Sizce ben hangi iki sayıyı seçtim?",
+  "words": [
+   {
+    "w": "Sizce",
+    "t0": 0.0,
+    "t1": 0.48
+   },
+   {
+    "w": "ben",
+    "t0": 0.48,
+    "t1": 0.68
+   },
+   {
+    "w": "hangi",
+    "t0": 0.68,
+    "t1": 1.14
+   },
+   {
+    "w": "iki",
+    "t0": 1.14,
+    "t1": 1.28
+   },
+   {
+    "w": "sayıyı",
+    "t0": 1.28,
+    "t1": 1.68
+   },
+   {
+    "w": "seçtim?",
+    "t0": 1.68,
+    "t1": 2.1
+   }
+  ],
+  "dur": 2.29
+ },
+ "d3": {
+  "key": "a4290d83712c",
+  "trimmed": "a4290d83712c",
+  "wkey": "a4290d83712c",
+  "heard": "Buldum.",
+  "words": [
+   {
+    "w": "Buldum!",
+    "t0": 0.0,
+    "t1": 0.4
+   }
+  ],
+  "dur": 0.53
+ },
+ "d6": {
+  "key": "9ff26b8460e3",
+  "trimmed": "9ff26b8460e3",
+  "wkey": "9ff26b8460e3",
+  "heard": "Bunu bilmiyorum deyip duran birine gönder.",
+  "words": [
+   {
+    "w": "Bunu",
+    "t0": 0.0,
+    "t1": 0.2
+   },
+   {
+    "w": "bilmiyorum",
+    "t0": 0.2,
+    "t1": 0.52
+   },
+   {
+    "w": "deyip",
+    "t0": 0.52,
+    "t1": 0.98
+   },
+   {
+    "w": "duran",
+    "t0": 0.98,
+    "t1": 1.26
+   },
+   {
+    "w": "birine",
+    "t0": 1.26,
+    "t1": 1.54
+   },
+   {
+    "w": "gönder.",
+    "t0": 1.54,
+    "t1": 1.88
+   }
+  ],
+  "dur": 2.05
+ }
+}

@@ -170,8 +170,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "3369dc48",
-  "tarih": "2026-12-14",
-  "not": "14 Ara revizyon: soru Hikmet/Necmi'de, tat/seyirci sesi eklendi; koordinatör + bağımsız göz denetimi, medium dinleme"
+  "sha": "8ae2c8df",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #105 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
  }
 }

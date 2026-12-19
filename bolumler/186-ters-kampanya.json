@@ -124,5 +124,11 @@
   "kesim": 36.186,
   "kart": 48.092,
   "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "b70b20eb",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: sıra yenilendi, rozet #106; yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi, cevap yeniden doğrulandı. İlk kez/yeniden mühürlendi; ses dinlenmedi."
  }
 }

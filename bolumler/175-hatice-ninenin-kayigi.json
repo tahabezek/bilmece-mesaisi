@@ -189,5 +189,11 @@
   "kesim": 49.65,
   "kart": 52.82,
   "tarih": "2026-11-20"
+ },
+ "denetim": {
+  "surum": 2,
+  "sha": "ab246c57",
+  "tarih": "2026-12-19",
+  "not": "19 Ara: kullanıcı isteğiyle incelenip mühürlendi (rozet #118). Cevap betikle doğrulandı (en kısa 16 sefer), kural panosu açıklamayla aynı dokuz madde, 12 kare gözle kontrol edildi. Bilinen sapma: anlatıcı ve soruyu soran Defne (14 Ara kuralından önce üretildi). Ses dinlenmedi."
  }
 }
