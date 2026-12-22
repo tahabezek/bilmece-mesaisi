@@ -1,6 +1,6 @@
 {
   "_not": "Cevapsız videoların yorumda cevap durumu. Kontrol saatleri görevi (yorum-kontrol) günceller. durum: bekliyor | taslak | yazildi",
-  "son_kontrol": "2026-12-20T21:13Z",
+  "son_kontrol": "2026-12-22T19:20Z",
   "videolar": {
     "050-bayramlasma": {
       "durum": "taslak",
@@ -680,7 +680,7 @@
       "durum": "taslak",
       "yayin": "2026-12-20T17:00:00Z",
       "link": "https://www.instagram.com/reel/DhLZgjyxURK/",
-      "not": "20 Ara 21:13Z (~4 saatlik, ilk kontrol): 2 yorum (ikisi ana, hesapça yanıtsız), 11 beğeni, 1 repost, 1 paylaşım, 1.773 izlenme (iyi açılış). Referans (d3/d4, bolum_119_v5.md): değnek boyuna ikiye yarılır, her sabah iki yarı yan yana tutulup tek çentik atılır, birer yarı ikisinde kalır; eklenen çentiğin eşi çıkmaz, başka değnek getirilse yüzler oturmaz. İki yorumcu da mekanizmaya yakın: aykut.topall 'değneği ortadan ikiye bölüp her aldığında iki değneğe de eşit işaret attılar' (3 beğeni; iki parça + iki parçaya işaret doğru, 'boyuna' ve 'tek darbede yan yana' eksik, 'ortadan ikiye' enine de okunabilir), cnlcns 'tally stick' (2 beğeni; tarihteki yarık çetele çubuğunun İngilizce adı, mekanizma yazılmamış). Yanlış tahmin yok. Taslaklar cevabı onaylamıyor, çetele/boyuna/yan yana kelimeleri yok. Hiçbir şey gönderilmedi.",
+      "not": "22 Ara 19:20Z (~50 saatlik): değişiklik yok; 2 yorum (ikisi ana, hesapça yanıtsız), 12 beğeni (11'den), 1 repost, 1 paylaşım, 2.019 izlenme (1.773'ten). İki taslak aynı. Hiçbir şey gönderilmedi. Önceki: 20 Ara 21:13Z (~4 saatlik, ilk kontrol): 2 yorum (ikisi ana, hesapça yanıtsız), 11 beğeni, 1 repost, 1 paylaşım, 1.773 izlenme (iyi açılış). Referans (d3/d4, bolum_119_v5.md): değnek boyuna ikiye yarılır, her sabah iki yarı yan yana tutulup tek çentik atılır, birer yarı ikisinde kalır; eklenen çentiğin eşi çıkmaz, başka değnek getirilse yüzler oturmaz. İki yorumcu da mekanizmaya yakın: aykut.topall 'değneği ortadan ikiye bölüp her aldığında iki değneğe de eşit işaret attılar' (3 beğeni; iki parça + iki parçaya işaret doğru, 'boyuna' ve 'tek darbede yan yana' eksik, 'ortadan ikiye' enine de okunabilir), cnlcns 'tally stick' (2 beğeni; tarihteki yarık çetele çubuğunun İngilizce adı, mekanizma yazılmamış). Yanlış tahmin yok. Taslaklar cevabı onaylamıyor, çetele/boyuna/yan yana kelimeleri yok. Hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "aykut.topall: \"Değneği ortadan ikiye bölüp her aldığında çakıyla iki değneğe de eşit işaret attılar\" (3 beğeni, yanıtsız)",
@@ -696,15 +696,51 @@
       "durum": "taslak",
       "yayin": "2026-12-19T17:00:00Z",
       "link": "https://www.instagram.com/reel/DhI0RU_yZeq/",
-      "not": "20 Ara 21:13Z (~28 saatlik, ilk kontrol): 1 yorum (hesapça yanıtsız), 2 beğeni, 4 paylaşım, 180 izlenme: takipçi dışı teste girmemiş görünüyor (116 gibi). Referans (bolum_212-216.md § 216): zarflar soldan numaralanır, Hikmet Bey tek ve çift sıradakilerin toplamını karşılaştırıp büyük olan takımı seçer; seçtiği takımın ucunu alınca iki uçta da öteki takım kalır, rakip ne alırsa alsın yeni açılan uç yine onun takımından olur; 21 zarfta garanti yok (ilk hamleden sonra aynı yöntemi rakip uygular). Tek yorum cnlcns 'Tek-çift stratejisi, seçerken bir sonrakinde hangisini alacağını hedefleyerek hamle yapacak' (1 beğeni): ana fikir doğru, hangi takımın neye göre seçildiği ve 21 zarf sorusu yok. Yeniden türetildi: Necmi stratejiyi bilse de yapabileceği en iyi şey iki takımın toplamını eşitlemek (beraberlik); iddianın 'az olmaz' olması bu yüzden. Taslak cevabı onaylamıyor. Hiçbir şey gönderilmedi.",
+      "not": "22 Ara 19:20Z (~74 saatlik, pencere sonu): değişiklik yok; 1 yorum (cnlcns, hesapça yanıtsız), 2 beğeni, 4 paylaşım, 245 izlenme (180'den); takipçi dışı teste girmemiş görünüyor. Taslak aynı. Hiçbir şey gönderilmedi. Önceki: 20 Ara 21:13Z (~28 saatlik, ilk kontrol): 1 yorum (hesapça yanıtsız), 2 beğeni, 4 paylaşım, 180 izlenme: takipçi dışı teste girmemiş görünüyor (116 gibi). Referans (bolum_212-216.md § 216): zarflar soldan numaralanır, Hikmet Bey tek ve çift sıradakilerin toplamını karşılaştırıp büyük olan takımı seçer; seçtiği takımın ucunu alınca iki uçta da öteki takım kalır, rakip ne alırsa alsın yeni açılan uç yine onun takımından olur; 21 zarfta garanti yok (ilk hamleden sonra aynı yöntemi rakip uygular). Tek yorum cnlcns 'Tek-çift stratejisi, seçerken bir sonrakinde hangisini alacağını hedefleyerek hamle yapacak' (1 beğeni): ana fikir doğru, hangi takımın neye göre seçildiği ve 21 zarf sorusu yok. Yeniden türetildi: Necmi stratejiyi bilse de yapabileceği en iyi şey iki takımın toplamını eşitlemek (beraberlik); iddianın 'az olmaz' olması bu yüzden. Taslak cevabı onaylamıyor. Hiçbir şey gönderilmedi.",
       "yanitlar": [
         {
           "hedef": "cnlcns: \"Tek-çift stratejisi, seçerken bir sonrakinde hangisini alacağını hedefleyerek hamle yapıcak\" (1 beğeni, yanıtsız)",
           "metin": "Necmi bu planı baştan duyuyor ama. Zarfları ona göre yazsa en iyi ihtimalle neyi kurtarır sence?"
         }
       ]
+    },
+    "223-adil-para-adaletsiz-oyun": {
+      "durum": "taslak",
+      "yayin": "2026-12-21T17:14:07Z",
+      "link": "https://www.instagram.com/reel/DhN-0d8JhkA/",
+      "not": "22 Ara 19:20Z (~26 saatlik, ilk kontrol): 1 yorum (ana, hesapça yanıtsız, beğenilmemiş), 7 beğeni, 1.490 izlenme. Referans (bolum_222-232.md § 223): ikinci oyuncu rakibin ikinci atışının tersini başa koyup arkasına rakibin ilk iki atışını ekler; YYY'ye karşı TYY, %87,5 (7/8; YYY yalnız ilk üç atış yazı gelirse kazanır). janus_vespera 'YYY seçerse bende TYY seçerim kazanma şansım %87.5 olur' (2 beğeni): ikinci soruya referansla aynı cevap; birinci soru (her seçime karşı genel yol) yazılmamış. Yanlış tahmin yok. Taslak cevabı onaylamıyor; YTY'ye karşı genel yolu soruyor. Hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "janus_vespera: \"YYY seçerse bende TYY seçerim kazanma şansım %87.5 olur.\" (2 beğeni, yanıtsız)",
+          "metin": "TYY'ye nasıl vardın? Hikmet Bey yazı-tura-yazı seçse aynı mantık sana neyi seçtirirdi?"
+        }
+      ]
+    },
+    "122-solak-katip": {
+      "durum": "taslak",
+      "yayin": "2026-12-22T17:12:45Z",
+      "link": "https://www.instagram.com/reel/DhQjeyTh_Xu/",
+      "not": "22 Ara 19:20Z (~2 saatlik, ilk kontrol): 4 yorum (hepsi ana, hesapça yanıtsız; hesap kadir_muslu46 ile feride_sce'yi beğenmiş), 10 beğeni, 1 paylaşım, 1.735 izlenme (2 saatte; iyi açılış). Referans (d3/d4, bolum_122_v5.md): dede sağdan sola (eski harflerle) yazıyordu; solak eli boş kâğıda doğru gider, ıslak satırın üstünden geçmez. Doğru: feride_sce 'Dedesi Osmanlı Türkçesi yazıyor olabilir… sağdan sola… yeni yazdığı yazının üzerine eli sürüldüğü için' (2 beğeni): referansla aynı, tam. Yarı doğru: kadir_muslu46 'Osmanlıda Arap alfabesi … soldan sağa yazılıyordu, türk alfabesinde sağdan sola' (4 beğeni, en çok beğenilen): alfabe farkı doğru ama yönleri ters yazmış (Arap harfleri sağdan sola, bugünkü Latin harfleri soldan sağa); onun yönleriyle lacivert el dedede olurdu. Hesabın bu yorumu beğenmesi onay gibi okunabilir. Yanlış: osman1905tr 'Bence eldiven takıyordu': yakın çekim eklemede çocuk dedenin sol eli çıplak ve tertemiz (b122.js buyukEl, ten #E2AC84), mektep sahnesinde de çıplak el. Soru: almiracfirat 'cevabı ne'. Taslaklar cevabı onaylamıyor; 'sağdan sola/alfabe' kelimesi yok. feride taslağındaki sağ elli kâtip sorusu yalnız soru: fiziğe göre sağ elle sağdan sola yazan el ıslak satırın üstünden geçer; dönemin pratiği (kâğıdı dizde tutmak vb.) doğrulanmadı, hüküm yazılmadı. Hiçbir şey gönderilmedi.",
+      "yanitlar": [
+        {
+          "hedef": "kadir_muslu46: \"Çünkü Osmanlıda Arap alfabesi kullanılıyordu ve soldan sağa yazılıyordu türk alfabesinde sağdan sola yazılıyor\" (4 beğeni, hesap beğendi, yanıtsız; yönler ters)",
+          "metin": "Bu yönlerle olsaydı lacivert el dedede olmaz mıydı? 🙂"
+        },
+        {
+          "hedef": "feride_sce: \"Dedesi Osmanlı Türkçesi yazıyor olabilir… sağdan sola yazıldığı için eline mürekkep bulaşmıyordur…\" (2 beğeni, hesap beğendi, yanıtsız; tam doğru)",
+          "metin": "Bu yolu düşünen az olur 👀 Peki aynı okulda sağ elle yazan bir çocuğun eli ne hâldeydi sence?"
+        },
+        {
+          "hedef": "osman1905tr: \"Bence eldiven takíyordu\" (yanıtsız)",
+          "metin": "Yakın çekimdeki çocuk eline bir daha bak, eldiven yok ama el tertemiz 🙂 O zaman ikisinin arasındaki fark ne?"
+        },
+        {
+          "hedef": "almiracfirat: \"cevabı ne\" (yanıtsız)",
+          "metin": "Hemen söylersek tadı kaçar 🙂 Senin ilk tahminin ne?"
+        }
+      ]
     }
   },
-  "son_kontrol_not": "15 Ara 19:20Z: yerleşik tarayıcıda oturum açık. 113, 112, 107, 106 okundu; hiçbirinde 14 Ara 21:07Z kontrolünden beri yeni yorum yok. 123 (15 Ara 20:00) Buffer'da sent ama Instagram'da açılmıyor ve profilde yok. Son 72 saatte çift yayın yok (defterde tek tekrar eski 088). Taslaklar onay bekliyor. Hiçbir şey gönderilmedi.",
+  "son_kontrol_not": "22 Ara 19:20Z: yerleşik tarayıcıda oturum açık. 122, 223, 119, 216 okundu. 122'de 4 yeni yorum (1 tam doğru, 1 yönleri ters), 223'te 1 (ikinci soruya doğru cevap); 119 ve 216 değişmedi. Defterde son 72 saatte çift yayın yok (tek tekrar eski 088). 123 profil Reels sekmesinde hâlâ yok. Taslaklar onay bekliyor. Hiçbir şey gönderilmedi.",
   "_kural_28kas": "28 Kas kuralı: taslaklarda cevap yok. Eski 'taslak' alanlarındaki cevap metinleri kural öncesinden kalma; kullanıcı bir video için açıkça 'cevabı yaz' demedikçe kullanılmaz. 'yanitlar' yalnız tartışma yanıtı taslaklarıdır."
 }
