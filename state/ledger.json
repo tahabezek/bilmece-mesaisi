@@ -1544,15 +1544,18 @@
     "2026-12-22T17:00Z": {
       "episode": "122-solak-katip",
       "media": "v/122-solak-katip-5362a158.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-20T20:37:21.513Z",
       "postId": "6b283ca7544619e160380999",
       "dueAt": "2026-12-22T17:00:00.000Z",
       "yt": {
         "postId": "6b283ca7e5e3a1422b260da2",
-        "status": "scheduled",
-        "dueAt": "2026-12-22T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-22T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/t-YjzxtmSHg"
+      },
+      "sentAt": "2026-12-22T17:12:45.060Z",
+      "link": "https://www.instagram.com/reel/DhQjeyTh_Xu/"
     },
     "2026-12-23T17:00Z": {
       "episode": "212-acilmasi-imkansiz-kasa",
@@ -1565,6 +1568,19 @@
         "postId": "6b297f7398a1fe2d5a75bc56",
         "status": "scheduled",
         "dueAt": "2026-12-23T17:00:00.000Z"
+      }
+    },
+    "2026-12-24T17:00Z": {
+      "episode": "130-karli-otopark",
+      "media": "v/130-karli-otopark-f8b1dfa4.mp4",
+      "status": "scheduled",
+      "at": "2026-12-22T17:19:47.296Z",
+      "postId": "6b2ab1676fe4b730c8e5280c",
+      "dueAt": "2026-12-24T17:00:00.000Z",
+      "yt": {
+        "postId": "6b2ab1688172c626b19d27d7",
+        "status": "scheduled",
+        "dueAt": "2026-12-24T17:00:00.000Z"
       }
     }
   }
