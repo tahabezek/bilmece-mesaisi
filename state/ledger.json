@@ -1560,15 +1560,18 @@
     "2026-12-23T17:00Z": {
       "episode": "212-acilmasi-imkansiz-kasa",
       "media": "v/212-acilmasi-imkansiz-kasa-463abd06.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-21T19:34:20.440Z",
       "postId": "6b297f7209c616b361b36f1f",
       "dueAt": "2026-12-23T17:00:00.000Z",
       "yt": {
         "postId": "6b297f7398a1fe2d5a75bc56",
-        "status": "scheduled",
-        "dueAt": "2026-12-23T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-23T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/vOOkk_dfaac"
+      },
+      "sentAt": "2026-12-23T17:18:52.150Z",
+      "link": "https://www.instagram.com/reel/DhTIiYOpZV5/"
     },
     "2026-12-24T17:00Z": {
       "episode": "130-karli-otopark",
@@ -1581,6 +1584,19 @@
         "postId": "6b2ab1688172c626b19d27d7",
         "status": "scheduled",
         "dueAt": "2026-12-24T17:00:00.000Z"
+      }
+    },
+    "2026-12-25T17:00Z": {
+      "episode": "228-her-gece-oda-degistiren-necmi",
+      "media": "v/228-her-gece-oda-degistiren-necmi-2ba06d8d.mp4",
+      "status": "scheduled",
+      "at": "2026-12-23T18:16:48.952Z",
+      "postId": "6b2c1056ff53bdb879a9979e",
+      "dueAt": "2026-12-25T17:00:00.000Z",
+      "yt": {
+        "postId": "6b2c1057bec2c2a854313096",
+        "status": "scheduled",
+        "dueAt": "2026-12-25T17:00:00.000Z"
       }
     }
   }
