@@ -1,9 +1,9 @@
 {
  "h1": {
-  "key": "98674badbc8d",
-  "trimmed": "98674badbc8d",
-  "wkey": "98674badbc8d",
-  "heard": "Bu pansiyon da birden 7 'ye kadar numaralı, yan yana 7 oda var. Necmi bunlardan birinde saklanıyor, hangi odada başladığını Defne Hanım bilmiyor.",
+  "key": "43d8c2782808",
+  "trimmed": "43d8c2782808",
+  "wkey": "43d8c2782808",
+  "heard": "Bu pansiyon da birden 7 'ye kadar numaralı, yan yana 7 oda var. Necmi Bey bunlardan birinde saklanıyor, hangi odada başladığını Defne Hanım bilmiyor.",
   "words": [
    {
     "w": "Bu",
@@ -48,70 +48,75 @@
    {
     "w": "yedi",
     "t0": 3.24,
-    "t1": 3.648
+    "t1": 3.64
    },
    {
     "w": "oda",
-    "t0": 3.648,
-    "t1": 4.056
+    "t0": 3.64,
+    "t1": 4.04
    },
    {
     "w": "var.",
-    "t0": 4.056,
-    "t1": 4.26
+    "t0": 4.04,
+    "t1": 4.24
    },
    {
     "w": "Necmi",
-    "t0": 4.26,
-    "t1": 4.62
+    "t0": 4.24,
+    "t1": 4.6
+   },
+   {
+    "w": "Bey",
+    "t0": 4.6,
+    "t1": 4.78
    },
    {
     "w": "bunlardan",
-    "t0": 4.62,
-    "t1": 5.14
+    "t0": 4.78,
+    "t1": 5.32
    },
    {
     "w": "birinde",
-    "t0": 5.14,
-    "t1": 5.6
+    "t0": 5.32,
+    "t1": 5.78
    },
    {
     "w": "saklanıyor;",
-    "t0": 5.6,
-    "t1": 6.3
+    "t0": 5.78,
+    "t1": 6.46
    },
    {
     "w": "hangi",
-    "t0": 6.52,
-    "t1": 6.9
+    "t0": 6.74,
+    "t1": 7.1
    },
    {
     "w": "odada",
-    "t0": 6.9,
-    "t1": 7.12
+    "t0": 7.1,
+    "t1": 7.34
    },
    {
     "w": "başladığını",
-    "t0": 7.12,
-    "t1": 7.78
+    "t0": 7.34,
+    "t1": 7.98
    },
    {
     "w": "Defne",
-    "t0": 7.78,
-    "t1": 8.16
+    "t0": 7.98,
+    "t1": 8.36
    },
    {
     "w": "Hanım",
-    "t0": 8.16,
-    "t1": 8.34
+    "t0": 8.36,
+    "t1": 8.54
    },
    {
     "w": "bilmiyor.",
-    "t0": 8.34,
-    "t1": 8.84
+    "t0": 8.54,
+    "t1": 9.04
    }
   ],
-  "dur": 9.048
+  "dur": 9.248
  },
  "h2": {
   "key": "fb214440681f",

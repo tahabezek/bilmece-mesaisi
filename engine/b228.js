@@ -238,7 +238,7 @@ export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
   const tm = {
     cd, cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05,
-    h1: T('h1'), yan: T('h1:6'), yedi: T('h1:8'), var: T('h1:10'), necmi: T('h1:11'), hangi: T('h1:15'), defne: T('h1:18'), bilmiyor: T('h1:20'), h1s: T('h1>'),
+    h1: T('h1'), yan: T('h1:6'), yedi: T('h1:8'), var: T('h1:10'), necmi: T('h1:11'), hangi: T('h1:16'), defne: T('h1:19'), bilmiyor: T('h1:21'), h1s: T('h1>'),
     h2: T('h2'), sabah: T('h2:3'), bir: T('h2:5'), kapisini: T('h2:7'), acabilir: T('h2:8'), h2s: T('h2>'),
     c1: T('c1'), sag: T('c1:5'), sol: T('c1:8'), zorunda: T('c1:11'), ayni: T('c1:12'), kalamam: T('c1:14'), atla: T('c1:16'), kor: T('c1:17'), cik: T('c1:18'), c1s: T('c1>'),
     c2: T('c2'), uc: T('c2:1'), ertesi: T('c2:4'), iki: T('c2:7'), dort: T('c2:10'), olurum: T('c2:12'), ustelik: T('c2:13'), onceden: T('c2:17'), kac: T('c2:21'), c2s: T('c2>'),

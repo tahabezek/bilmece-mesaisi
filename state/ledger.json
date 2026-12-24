@@ -1616,17 +1616,17 @@
         "dueAt": "2026-12-26T17:00:00.000Z"
       }
     },
-    "2026-12-25T17:00Z": {
+    "2026-12-25T17:00Z#yenilendi2": {
       "episode": "228-her-gece-oda-degistiren-necmi",
       "media": "v/228-her-gece-oda-degistiren-necmi-54094e60.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-24T20:50:25.245Z",
       "postId": "6b2d85d27d6a8c0c2293bded",
       "dueAt": "2026-12-25T17:00:00.000Z",
-      "note": "elle (--simdi)",
+      "note": "24 Ara: video 'Necmi Bey' hitabıyla yenilendi; eski kurulu gönderi silindi, aynı saate yeniden kuruldu",
       "yt": {
         "postId": "6b2d85d37d6a8c0c2293bdee",
-        "status": "scheduled",
+        "status": "skipped",
         "dueAt": "2026-12-25T17:00:00.000Z"
       }
     }

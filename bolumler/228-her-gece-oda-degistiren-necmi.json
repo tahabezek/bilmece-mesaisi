@@ -17,7 +17,7 @@
   "Yedi oda, her gece bir adım",
   "Hangi sırayla aranmalı?"
  ],
- "caption": "Zeka sorusu: Defne Hanım, yan yana dizilmiş ve 1'den 7'ye kadar numaralandırılmış yedi odadan birinde saklanan Necmi'yi bulmak zorunda.\nDefne Hanım her sabah yalnızca bir odayı kontrol edebiliyor.\nNecmi ise her gece bulunduğu odanın hemen sağındaki ya da hemen solundaki odaya geçmek zorunda.\nAynı odada kalamıyor, oda atlayamıyor ve koridorun dışına çıkamıyor.\nÖrneğin 3 numaralı odadaysa ertesi sabah yalnızca 2 ya da 4 numaralı odada olabilir.\nNecmi, Defne Hanım'ın planını önceden biliyor ve kurallar içinde yakalanmamak için istediği gibi hareket edebiliyor.\nDefne Hanım, Necmi'nin başta hangi odada olduğunu bilmemesine rağmen onu en geç onuncu sabah kesinlikle bulabileceğini söylüyor.\n\nDefne Hanım odaları hangi sırayla kontrol etmelidir?",
+ "caption": "Zeka sorusu: Defne Hanım, yan yana dizilmiş ve 1'den 7'ye kadar numaralandırılmış yedi odadan birinde saklanan Necmi Bey'i bulmak zorunda.\nDefne Hanım her sabah yalnızca bir odayı kontrol edebiliyor.\nNecmi Bey ise her gece bulunduğu odanın hemen sağındaki ya da hemen solundaki odaya geçmek zorunda.\nAynı odada kalamıyor, oda atlayamıyor ve koridorun dışına çıkamıyor.\nÖrneğin 3 numaralı odadaysa ertesi sabah yalnızca 2 ya da 4 numaralı odada olabilir.\nNecmi Bey, Defne Hanım'ın planını önceden biliyor ve kurallar içinde yakalanmamak için istediği gibi hareket edebiliyor.\nDefne Hanım, Necmi Bey'in başta hangi odada olduğunu bilmemesine rağmen onu en geç onuncu sabah kesinlikle bulabileceğini söylüyor.\n\nDefne Hanım odaları hangi sırayla kontrol etmelidir?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -26,7 +26,7 @@
     "id": "h1",
     "who": "hikmet",
     "gap": 0.26,
-    "text": "Bu pansiyonda birden yediye kadar numaralı, yan yana yedi oda var. Necmi bunlardan birinde saklanıyor; hangi odada başladığını Defne Hanım bilmiyor."
+    "text": "Bu pansiyonda birden yediye kadar numaralı, yan yana yedi oda var. Necmi Bey bunlardan birinde saklanıyor; hangi odada başladığını Defne Hanım bilmiyor."
    },
    {
     "id": "h2",
@@ -103,14 +103,14 @@
   "Defne Hanım odaları hangi sırayla açmalı?"
  ],
  "cevapsiz": {
-  "kesim": 47.964,
-  "kart": 51.984,
+  "kesim": 48.164,
+  "kart": 52.184,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "54094e60",
-  "tarih": "2026-12-24",
-  "not": "24 Ara: 'Defne Hanım' hitabı (h1, h2, c2, q1, pano, açıklama); dört replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "52d3b883",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Necmi Bey' hitabı da işlendi (h1, açıklama); h1 yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, değişen bölüm gözle kontrol edildi. Ses dinlenmedi."
  }
 }
