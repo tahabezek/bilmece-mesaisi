@@ -17,7 +17,7 @@
   "Adını söylediğin an kaybolur.",
   "Bu şey nedir?"
  ],
- "caption": "Zeka sorusu: Mesai bitmek üzere. Necmi çay molasında Defne'ye bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
+ "caption": "Zeka sorusu: Mesai bitmek üzere. Necmi çay molasında Defne Hanım'a bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne Hanım önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -26,7 +26,7 @@
     "id": "n1",
     "who": "necmi",
     "gap": 0.3,
-    "text": "Defneciğim, öyle bir şey var ki adını söylediğin anda kaybolur."
+    "text": "Defne Hanım, öyle bir şey var ki adını söylediğin anda kaybolur."
    },
    {
     "id": "n2",
@@ -118,14 +118,14 @@
   "KÜTÜPHANE"
  ],
  "cevapsiz": {
-  "kesim": 35.926,
-  "kart": 43.804,
+  "kesim": 35.906,
+  "kart": 43.784,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "81c2fe24",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #117 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "ec36ba43",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

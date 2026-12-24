@@ -1,18 +1,23 @@
 {
  "n1": {
-  "key": "3b8e35f59cfe",
-  "trimmed": "3b8e35f59cfe",
-  "wkey": "3b8e35f59cfe",
-  "heard": "Defneciğim, öyle bir şey varki adını söylediğin anda kaybolur.",
+  "key": "d454910fdf75",
+  "trimmed": "d454910fdf75",
+  "wkey": "d454910fdf75",
+  "heard": "Defne Hanım öyle bir şey varki adını söylediğin anda kaybolur.",
   "words": [
    {
-    "w": "Defneciğim,",
+    "w": "Defne",
     "t0": 0.0,
+    "t1": 0.46
+   },
+   {
+    "w": "Hanım,",
+    "t0": 0.46,
     "t1": 0.7
    },
    {
     "w": "öyle",
-    "t0": 1.0,
+    "t0": 0.7,
     "t1": 1.16
    },
    {
@@ -48,15 +53,15 @@
    {
     "w": "anda",
     "t0": 3.18,
-    "t1": 3.4
+    "t1": 3.36
    },
    {
     "w": "kaybolur.",
-    "t0": 3.4,
-    "t1": 4.04
+    "t0": 3.36,
+    "t1": 4.02
    }
   ],
-  "dur": 4.14
+  "dur": 4.12
  },
  "n2": {
   "key": "cc67eb89e1a3",

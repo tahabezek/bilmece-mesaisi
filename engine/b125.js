@@ -167,7 +167,7 @@ export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
   const tm = {
     cd, cd0, sayac: cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05, cevap: T('d3>') + 0.15,
-    n1: T('n1'), kaybolur: T('n1:9'), n1s: T('n1>'),
+    n1: T('n1'), kaybolur: T('n1:10'), n1s: T('n1>'),
     n2: T('n2'), nedir: T('n2:3'), n2s: T('n2>'),
     d1: T('d1'), soyle: T('d1:2'), d1s: T('d1>'),
     n4: T('n4'), n4s: T('n4>'),
@@ -232,7 +232,7 @@ export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
     const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (YA0 - 185 - 960) / B.cam.zoom]; }
     if (t < tm.proof) H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 58 });
     sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
-    if (t < tm.end && !(t >= tm.sayac - 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { n1: 5, n5: 3, dq: 4, d4: 4 }, kuyruksuz: !!B.sc.ins });
+    if (t < tm.end && !(t >= tm.sayac - 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, kb, { y: YA0, split: { n1: 6, n5: 3, dq: 4, d4: 4 }, kuyruksuz: !!B.sc.ins });
     if (globalThis.__dbg) H.guvenliAlan(K);
   },
 });

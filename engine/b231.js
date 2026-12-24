@@ -264,7 +264,7 @@ export function build(ep, tl) {
     c5: T('c5'), c5s: T('c5>'),
     c3: T('c3'), toplamin: T('c3:5'), tipatip: T('c3:9'), baska: T('c3:11'), c3s: T('c3>'),
     h2: T('h2'), hicbir: T('h2:2'), kurali: T('h2:3'), gerek: T('h2:5'), h2s: T('h2>'),
-    q1: T('q1'), zarlar: T('q1:3'), hangi: T('q1:4'), q1s: T('q1>'),
+    q1: T('q1'), zarlar: T('q1:4'), hangi: T('q1:5'), q1s: T('q1>'),
   };
   tm.atis = 0.32; tm.ucus = 0.55;
   tm.tahta = tm.ne - 0.1; tm.nec = tm.c1 - 0.15; tm.dn = tm.c2 - 0.15; tm.def = tm.d1 - 0.12;

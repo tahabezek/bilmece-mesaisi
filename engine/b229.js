@@ -184,7 +184,7 @@ export function build(ep, tl) {
   const tm = {
     cd, cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05,
     h1: T('h1'), secdim: T('h1:7'), bu: T('h1:8'), toplami: T('h1:11'), h1s: T('h1>'),
-    h2: T('h2'), necmiye: T('h2:2'), soyledim: T('h2:4'), bilmiyor: T('h2:5'), bu2: T('h2:11'), ikiniz: T('h2:13'), h2s: T('h2>'),
+    h2: T('h2'), necmiye: T('h2:3'), soyledim: T('h2:5'), bilmiyor: T('h2:6'), bu2: T('h2:13'), ikiniz: T('h2:15'), h2s: T('h2>'),
     h3: T('h3'), kusursuz: T('h3:2'), birbiriniz: T('h3:4'), yalan: T('h3:9'), elinizdeki: T('h3:11'), soylemek: T('h3:13'), h3s: T('h3>'),
     d1: T('d1'), d1s: T('d1>'), c1: T('c1'), ben: T('c1:7'), c1s: T('c1>'), d2: T('d2'), d2s: T('d2>'), c2: T('c2'), c2s: T('c2>'),
     q1: T('q1'), q1s: T('q1>'),

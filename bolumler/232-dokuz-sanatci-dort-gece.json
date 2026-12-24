@@ -62,7 +62,7 @@
     "id": "q1",
     "who": "necmi",
     "gap": 0.35,
-    "text": "Defne, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksın?"
+    "text": "Defne Hanım, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksınız?"
    },
    {
     "id": "d3",
@@ -109,14 +109,14 @@
   "Dokuz sanatçı dört gece nasıl oturtulmalı?"
  ],
  "cevapsiz": {
-  "kesim": 38.758,
-  "kart": 42.458,
+  "kesim": 39.288,
+  "kart": 42.988,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "966369b7",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #116 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "12e03382",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

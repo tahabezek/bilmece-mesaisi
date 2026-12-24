@@ -473,53 +473,58 @@
   "dur": 3.27
  },
  "q1": {
-  "key": "d31ed4f144fe",
-  "trimmed": "d31ed4f144fe",
-  "wkey": "d31ed4f144fe",
-  "heard": "Peki defne, bu zarlarda hangi sayılar yazıyor olabilir?",
+  "key": "0a2264b17214",
+  "trimmed": "0a2264b17214",
+  "wkey": "0a2264b17214",
+  "heard": "Peki Defne Hanım, bu zarlarda hangi sayılar yazıyor olabilir?",
   "words": [
    {
     "w": "Peki",
     "t0": 0.0,
-    "t1": 0.22
+    "t1": 0.2
    },
    {
-    "w": "Defne,",
-    "t0": 0.22,
-    "t1": 0.72
+    "w": "Defne",
+    "t0": 0.2,
+    "t1": 0.64
+   },
+   {
+    "w": "Hanım,",
+    "t0": 0.64,
+    "t1": 0.9
    },
    {
     "w": "bu",
-    "t0": 0.72,
-    "t1": 1.08
+    "t0": 0.9,
+    "t1": 1.36
    },
    {
     "w": "zarlarda",
-    "t0": 1.08,
-    "t1": 1.66
+    "t0": 1.36,
+    "t1": 1.92
    },
    {
     "w": "hangi",
-    "t0": 1.66,
-    "t1": 2.14
+    "t0": 1.92,
+    "t1": 2.4
    },
    {
     "w": "sayılar",
-    "t0": 2.14,
-    "t1": 2.5
+    "t0": 2.4,
+    "t1": 2.76
    },
    {
     "w": "yazıyor",
-    "t0": 2.5,
-    "t1": 2.88
+    "t0": 2.76,
+    "t1": 3.16
    },
    {
     "w": "olabilir?",
-    "t0": 2.88,
-    "t1": 3.16
+    "t0": 3.16,
+    "t1": 3.46
    }
   ],
-  "dur": 3.49
+  "dur": 3.77
  },
  "d3": {
   "key": "a4290d83712c",

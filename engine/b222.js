@@ -285,7 +285,7 @@ export function build(ep, tl) {
     c2: T('c2'), bagla: T('c2:3'), etiket: T('c2:5'), ama: T('c2:6'), yalniz: T('c2:8'), binada: T('c2:10'), c2s: T('c2>'),
     h3: T('h3'), buradan: T('h3:2'), karsiya: T('h3:5'), geri: T('h3:9'), h3s: T('h3>'),
     c3: T('c3'), dokuzunu: T('c3:3'), c3s: T('c3>'),
-    q1: T('q1'), q1sence: T('q1:1'), q1nasil: T('q1:3'), q1s: T('q1>'),
+    q1: T('q1'), q1sence: T('q1:2'), q1nasil: T('q1:4'), q1s: T('q1>'),
   };
   tm.k = { kesit: tm.yerin - 0.12, depo: tm.hangi - 0.1, h2: tm.h2 - 0.3, c1: tm.c1 - 0.3, kesit2: tm.h3 - 0.3, c3: tm.c3 - 0.3 };
   const KAM = {

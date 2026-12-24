@@ -68,7 +68,7 @@
     "id": "q1",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Peki Defne, bu zarlarda hangi sayılar yazıyor olabilir?"
+    "text": "Peki Defne Hanım, bu zarlarda hangi sayılar yazıyor olabilir?"
    },
    {
     "id": "d3",
@@ -164,14 +164,14 @@
   "Yeni zarların yüzlerinde hangi sayılar yazıyor?"
  ],
  "cevapsiz": {
-  "kesim": 50.716,
-  "kart": 54.556,
+  "kesim": 50.996,
+  "kart": 54.836,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "8ae2c8df",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #105 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "abcd3f2f",
+  "tarih": "2026-12-24",
+  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

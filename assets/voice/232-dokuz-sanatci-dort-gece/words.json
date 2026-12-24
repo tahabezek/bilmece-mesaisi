@@ -329,58 +329,63 @@
   "dur": 1.57
  },
  "q1": {
-  "key": "1c896f1c0407",
-  "trimmed": "1c896f1c0407",
-  "wkey": "1c896f1c0407",
-  "heard": "Derne, bu 9 sanatçıyı 4 gece boyunca nasıl oturtacaksın?",
+  "key": "d9b02759996c",
+  "trimmed": "d9b02759996c",
+  "wkey": "d9b02759996c",
+  "heard": "Devne Hanım, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksınız?",
   "words": [
    {
-    "w": "Defne,",
+    "w": "Defne",
     "t0": 0.0,
     "t1": 0.4
    },
    {
-    "w": "bu",
+    "w": "Hanım,",
     "t0": 0.4,
-    "t1": 0.593
+    "t1": 0.68
+   },
+   {
+    "w": "bu",
+    "t0": 0.68,
+    "t1": 1.16
    },
    {
     "w": "dokuz",
-    "t0": 0.593,
-    "t1": 0.98
+    "t0": 1.16,
+    "t1": 1.54
    },
    {
     "w": "sanatçıyı",
-    "t0": 0.98,
-    "t1": 1.72
+    "t0": 1.54,
+    "t1": 2.16
    },
    {
     "w": "dört",
-    "t0": 1.72,
-    "t1": 1.94
+    "t0": 2.16,
+    "t1": 2.44
    },
    {
     "w": "gece",
-    "t0": 1.94,
-    "t1": 2.2
+    "t0": 2.44,
+    "t1": 2.66
    },
    {
     "w": "boyunca",
-    "t0": 2.2,
-    "t1": 2.76
+    "t0": 2.66,
+    "t1": 3.2
    },
    {
     "w": "nasıl",
-    "t0": 2.76,
-    "t1": 3.04
+    "t0": 3.2,
+    "t1": 3.46
    },
    {
-    "w": "oturtacaksın?",
-    "t0": 3.04,
-    "t1": 3.72
+    "w": "oturtacaksınız?",
+    "t0": 3.46,
+    "t1": 4.46
    }
   ],
-  "dur": 4.13
+  "dur": 4.66
  },
  "d3": {
   "key": "a4290d83712c",

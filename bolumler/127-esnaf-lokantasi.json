@@ -17,7 +17,7 @@
   "Biri çorbayı, biri yemeği duydu.",
   "Hikmet Bey ne ısmarladı?"
  ],
- "caption": "Zeka sorusu: Öğle arası, esnaf lokantası. Duvardaki tahtada altı menü var: mercimek + köfte, mercimek + kuru fasulye, ezogelin + tavuk, ezogelin + kuru fasulye, yayla + köfte, yayla + kuru fasulye. Hikmet Bey bunlardan birini ısmarladı. Gürültüde Necmi yalnız çorbayı, Defne yalnız yemeği duydu. İkisi de menü listesini ve öbürünün hangi yarıyı duyduğunu biliyor. Defne: \"Hangi menü olduğunu bilmiyorum.\" Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\" İkisi de doğru söylüyor ve doğru mantık yürütüyor.\n\nHikmet Bey hangi menüyü ısmarladı?",
+ "caption": "Zeka sorusu: Öğle arası, esnaf lokantası. Duvardaki tahtada altı menü var: mercimek + köfte, mercimek + kuru fasulye, ezogelin + tavuk, ezogelin + kuru fasulye, yayla + köfte, yayla + kuru fasulye. Hikmet Bey bunlardan birini ısmarladı. Gürültüde Necmi yalnız çorbayı, Defne Hanım yalnız yemeği duydu. İkisi de menü listesini ve öbürünün hangi yarıyı duyduğunu biliyor. Defne Hanım: \"Hangi menü olduğunu bilmiyorum.\" Necmi: \"Ben de bilmiyordum; şimdi biliyorum.\" İkisi de doğru söylüyor ve doğru mantık yürütüyor.\n\nHikmet Bey hangi menüyü ısmarladı?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -48,7 +48,7 @@
     "who": "hikmet",
     "gap": 0.45,
     "rate": "+0%",
-    "text": "Defne de yalnız yemeği duydu."
+    "text": "Defne Hanım da yalnız yemeği duydu."
    },
    {
     "id": "h3a",
@@ -134,14 +134,14 @@
   "tavuk bir kez"
  ],
  "cevapsiz": {
-  "kesim": 35.28,
-  "kart": 42.208,
+  "kesim": 35.52,
+  "kart": 42.448,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "ddbb2c90",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #101 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "4b36cc14",
+  "tarih": "2026-12-24",
+  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

@@ -414,38 +414,43 @@
   "dur": 3.038
  },
  "q1": {
-  "key": "105341fd5d8c",
-  "trimmed": "105341fd5d8c",
-  "wkey": "105341fd5d8c",
-  "heard": "Devne, sence Necmi nasıl başaracak?",
+  "key": "908e0fdcb5b5",
+  "trimmed": "908e0fdcb5b5",
+  "wkey": "908e0fdcb5b5",
+  "heard": "Devne Hanım, sizce Necmi nasıl başaracak?",
   "words": [
    {
-    "w": "Defne,",
+    "w": "Defne",
     "t0": 0.0,
-    "t1": 0.52
+    "t1": 0.48
    },
    {
-    "w": "sence",
-    "t0": 0.7,
-    "t1": 1.06
+    "w": "Hanım,",
+    "t0": 0.48,
+    "t1": 0.76
    },
    {
-    "w": "Necmi",
-    "t0": 1.06,
+    "w": "sizce",
+    "t0": 0.96,
     "t1": 1.46
    },
    {
-    "w": "nasıl",
+    "w": "Necmi",
     "t0": 1.46,
-    "t1": 1.7
+    "t1": 1.82
+   },
+   {
+    "w": "nasıl",
+    "t0": 1.82,
+    "t1": 2.08
    },
    {
     "w": "başaracak?",
-    "t0": 1.7,
-    "t1": 2.4
+    "t0": 2.08,
+    "t1": 2.8
    }
   ],
-  "dur": 2.59
+  "dur": 2.97
  },
  "d3": {
   "key": "a4290d83712c",

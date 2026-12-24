@@ -293,7 +293,7 @@ export function build(ep, tl) {
     c1: T('c1'), masa: T('c1:1'), herkes: T('c1:3'), sag: T('c1:5'), sol: T('c1:7'), var: T('c1:9'), c1s: T('c1>'),
     d1: T('d1'), plan: T('d1:1'), benden: T('d1:2'), d1s: T('d1>'),
     c2: T('c2'), yemek2: T('c2:2'), tadar: T('c2:3'), c2s: T('c2>'),
-    q1: T('q1'), q1d: T('q1:1'), q1dort: T('q1:4'), nasil: T('q1:7'), q1s: T('q1>'),
+    q1: T('q1'), q1d: T('q1:2'), q1dort: T('q1:5'), nasil: T('q1:8'), q1s: T('q1>'),
   };
   const KAM = {
     genis: kam([620, 805], [540, 640], 0.58),
