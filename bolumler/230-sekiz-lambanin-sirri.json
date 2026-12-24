@@ -17,7 +17,7 @@
   "Tek dokunuş, sekiz lamba",
   "Sihirbaz sayıyı nasıl okur?"
  ],
- "caption": "Zeka sorusu: Bir odada 0'dan 7'ye kadar numaralandırılmış sekiz lamba var.\nOrganizatör lambalardan istediğini yakıyor, istediğini söndürüyor.\nArdından birinci yarışmacıyı odaya çağırıyor ve ona 0 ile 7 arasında gizli bir tam sayı söylüyor.\nBirinci yarışmacı yalnızca bir lambanın durumunu değiştirmek zorunda: yanan bir lambayı söndürebilir ya da sönük bir lambayı yakabilir.\nSonra odadan çıkıyor.\nAncak organizatörün özel bir hakkı var: İsterse sekiz lambanın hepsinin durumunu tersine çevirebiliyor; yananların hepsini söndürüp sönüklerin hepsini yakabiliyor.\nİkinci yarışmacı odaya giriyor.\nLambaların başlangıçtaki durumunu, arkadaşının hangi lambaya dokunduğunu ve organizatörün lambaları tersine çevirip çevirmediğini bilmiyor.\nBuna rağmen yalnızca lambaların son durumuna bakarak gizli sayıyı her seferinde doğru söylüyor.\nYarışmacılar önceden ortak bir yöntem belirleyebiliyor, ancak oyun sırasında hiçbir şekilde iletişim kuramıyorlar.\n\n1) İki yarışmacı bunu nasıl başarıyor?\n2) Dokuz lamba ve 0'dan 8'e kadar dokuz farklı gizli sayı olsaydı aynı oyun mümkün olur muydu?",
+ "caption": "Zeka sorusu: Bir odada 0'dan 7'ye kadar numaralandırılmış sekiz lamba var.\nOrganizatör lambalardan istediğini yakıyor, istediğini söndürüyor.\nArdından birinci yarışmacıyı odaya çağırıyor ve ona 0 ile 7 arasında gizli bir tam sayı söylüyor.\nBirinci yarışmacı yalnızca bir lambanın durumunu değiştirmek zorunda: yanan bir lambayı söndürebilir ya da sönük bir lambayı yakabilir.\nSonra odadan çıkıyor.\nAncak organizatörün özel bir hakkı var: İsterse sekiz lambanın hepsinin durumunu tersine çevirebiliyor; yananların hepsini söndürüp sönüklerin hepsini yakabiliyor.\nİkinci yarışmacı odaya giriyor.\nLambaların başlangıçtaki durumunu, arkadaşının hangi lambaya dokunduğunu ve organizatörün lambaları tersine çevirip çevirmediğini bilmiyor.\nBuna rağmen yalnızca lambaların son durumuna bakarak gizli sayıyı her seferinde doğru söylüyor.\nÖrneğin 0, 2, 3 ve 5 numaralı lambalar yanarken gizli sayı 6 ise birinci yarışmacı 2 numaralı lambayı söndürüyor; organizatör hepsini tersine çevirse de ikinci yarışmacı 6 diyor.\nYarışmacılar önceden ortak bir yöntem belirleyebiliyor, ancak oyun sırasında hiçbir şekilde iletişim kuramıyorlar.\n\n1) İki yarışmacı bunu nasıl başarıyor?\n2) Dokuz lamba ve 0'dan 8'e kadar dokuz farklı gizli sayı olsaydı aynı oyun mümkün olur muydu?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -25,54 +25,58 @@
    {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.26,
-    "text": "Masada sekiz lamba var, sıfırdan yediye numaralı. Ben dışarı çıkıyorum."
+    "gap": 0.2,
+    "text": "Masada sıfırdan yediye numaralı sekiz lamba var. Ben dışarı çıkıyorum.",
+    "rate": "+0%"
    },
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.6,
-    "text": "Lambaları istediğim gibi yaktım, söndürdüm. Defne, gizli sayımı kulağına söylüyorum: sıfırla yedi arasında bir tam sayı.",
-    "rate": "-4%"
+    "gap": 0.4,
+    "text": "Lambaları istediğim gibi yaktım, söndürdüm. Defne Hanım'a gizli bir sayı söylüyorum, sıfırla yedi arasında: altı.",
+    "tts": "Lambaları istediğim gibi yaktım, söndürdüm. Defne Hanıma gizli bir sayı söylüyorum, sıfırla yedi arasında: altı.",
+    "rate": "+0%"
    },
    {
     "id": "d1",
     "who": "defne",
-    "gap": 1,
-    "text": "Yalnızca bir lambanın durumunu değiştirmek zorundayım: ya yakarım ya söndürürüm. Sonra çıkarım."
+    "gap": 0.3,
+    "text": "Ben yalnızca bir lambaya dokunabilirim. İki numarayı söndürüyorum."
    },
    {
     "id": "c2",
     "who": "necmi",
-    "gap": 0.35,
-    "text": "Bozmak için bir hakkım var: istersem sekizini birden tersine çeviririm.",
-    "rate": "-4%"
+    "gap": 0.3,
+    "text": "Benim de bozma hakkım var: istersem sekizini birden tersine çeviririm. Çeviriyorum.",
+    "rate": "+0%"
    },
    {
     "id": "h2",
     "who": "hikmet",
-    "gap": 1,
-    "text": "Başta lambalar nasıldı, Defne hangisine dokundu, Necmi çevirdi mi, bilmiyorum. Yalnızca son hâllerine bakarak sayıyı söylerim.",
-    "tts": "Başta lambalar nasıldı, Defne hangisine dokundu, Necmi çevirdi mi, bilmiyorum. Yalnızca son hallerine bakarak sayıyı söylerim."
+    "gap": 0.65,
+    "text": "Başta lambalar nasıldı, Defne Hanım hangisine dokundu, Necmi Bey çevirdi mi, bilmiyorum.",
+    "rate": "+0%"
    },
    {
-    "id": "d2",
-    "who": "defne",
-    "gap": 1,
-    "text": "Önceden anlaştık, ama oyun boyunca tek kelime konuşmadık."
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.2,
+    "text": "Yalnızca lambalara bakıyorum. Gizli sayı altı.",
+    "rate": "+0%"
+   },
+   {
+    "id": "c3",
+    "who": "necmi",
+    "gap": 0.25,
+    "text": "Doğru! Oyun boyunca tek kelime konuşmadılar, yine de her seferinde biliyor.",
+    "rate": "+0%"
    },
    {
     "id": "q1",
     "who": "necmi",
-    "gap": 0.3,
-    "text": "Size inanmıyorum, sayıyı her seferinde nasıl buluyorsunuz?",
-    "rate": "-4%"
-   },
-   {
-    "id": "q2",
-    "who": "hikmet",
-    "gap": 0.3,
-    "text": "Peki dokuz lamba ve sıfırdan sekize dokuz sayı olsaydı?"
+    "gap": 0.25,
+    "text": "Sizce Defne Hanım ve Hikmet Bey bunu nasıl yapıyor?",
+    "rate": "+0%"
    },
    {
     "id": "d3",
@@ -92,7 +96,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "q2>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -118,23 +122,19 @@
   ],
   [
    "knock",
-   "c1:4+0.5"
-  ],
-  [
-   "knock",
-   "d1:9+0.06"
+   "d1:7+0.06"
   ],
   [
    "pop",
-   "c2:9+0.3"
+   "c2:10+0.3"
   ],
   [
    "swish",
-   "c2:9+0.32"
+   "c2:10+0.32"
   ],
   [
    "knock",
-   "c2:9+0.7"
+   "c2:10+0.75"
   ]
  ],
  "v4": true,
@@ -151,18 +151,18 @@
   "dokuza bölünmez"
  ],
  "sorular": [
-  "Hikmet Bey gizli sayıyı lambalardan nasıl okuyor?",
+  "Defne Hanım ve Hikmet Bey bunu nasıl yapıyor?",
   "Dokuz lamba ve 0–8 arası sayı olsaydı yine olur muydu?"
  ],
  "cevapsiz": {
-  "kesim": 55.772,
-  "kart": 60.152,
+  "kesim": 49.658,
+  "kart": 54.038,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "c5648aa7",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #114 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "caaacf55",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: kullanıcı eleştirisiyle yeniden yazıldı: gerçek örnek tur (0,2,3,5 yanık, gizli sayı 6, 2 söner, hepsi ters, Hikmet Bey 'altı' der), 'önceden anlaştık' çıktı, soru 'Defne Hanım ve Hikmet Bey bunu nasıl yapıyor?'. Lamba durumları on iki karede sayıldı, yöntemle tutarlı (1^2^4^6^7=6). Ses dinlenmedi."
  }
 }

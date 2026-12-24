@@ -1,4 +1,4 @@
-# 230 · Sekiz lambanın sırrı (v5 storyboard, cevapsız tasarım, sihirbaz kurgusu, 2026-12-13)
+# 230 · Sekiz lambanın sırrı (v5 storyboard, cevapsız tasarım, sihirbaz kurgusu, 2026-12-13; güncel kurgu en altta: 24 Ara 2026)
 
 **Kaynak:** kullanıcının getirdiği on bir bilmeceden biri (`hikayeler/bolum_222-232.md` § 230). Kurgu 206 gibi: Hikmet Bey sihirbaz
 (ikinci yarışmacı), Defne asistan (birinci yarışmacı), Necmi organizatör. "Matematik problemi yasak" kuralının kullanıcı kararıyla istisnası.
@@ -126,3 +126,71 @@ Tek dokunuş, sekiz lamba / Sihirbaz sayıyı nasıl okur?
   - Geniş planda h1/h2 ile q2 balonlarının kuyruğu kısa ya da görünmüyor. Balon konuşanın üstünde, renk şeridi Hikmet'in rengi; bu, motorun davranışı.
   - Defne'nin soldan çıkması: kapıdan değil kadraj dışına çıkıyor, ilk turda kabul edildi.
   - "Hikmet'in ağzı hep açık" iddiası: bıyık çizimi; dudak oynaması yalnız konuşurken.
+
+## 24 Ara 2026: kullanıcı eleştirisiyle yeniden yazıldı
+
+**Güncel kurgu budur; yukarıdaki 13–14 Ara bölümleri arşivdir.**
+
+Kullanıcı: "video metinleri eksik; Hikmet sayıyı bulduğunu söylüyor ama örneği yok, sadece hayali; bilmece tam net anlatılmıyor;
+Defne 'önceden anlaştık' diyor, bunu belirtmesine gerek yok; 'Defne Hanım ve Hikmet Bey bunu nasıl yapıyor' desek yeterli."
+Kalıcı kural: her yerde "Defne Hanım". Soruyu Defne Hanım sormaz.
+
+**Logline:** Defne Hanım tek lambaya dokunur, Necmi Bey hepsini tersine çevirir; Hikmet Bey yalnız lambalara bakıp gizli sayıyı söyler.
+**Akılda kalacak tek şey:** gözümüzün önünde oynanan tur: 2 söner, hepsi ters döner, cevap yine 6.
+
+### Ne değişti
+- Gerçek bir tur ekranda oynanır; gizli sayı (6) izleyiciye söylenir ve kartta gösterilir; Hikmet Bey sayıyı yüksek sesle söyler.
+- Lambalar artık saklanmaz: üçü masanın arkasında durur, sekiz lamba her geniş planda görünür. Numara abajurun üstünde.
+- "Önceden anlaştık" (eski d2) ve eski q1/q2 kalktı. Soru tek: "Sizce Defne Hanım ve Hikmet Bey bunu nasıl yapıyor?" (Necmi Bey).
+  İkinci soru yalnız sayaç panosunda.
+- Insert sahnesi kalktı (lambalar güvenli alana en çok 1,12× sığıyor; geniş plan zaten en büyük hâli).
+
+### Lamba durumları (engine/b230.js `lambalar()`; yöntemle tutarlı, ekranda gösterilmez: 1^2^4^6^7 = 6)
+| Aşama | Yanık |
+|---|---|
+| Gösteri öncesi (Hikmet Bey odada; kare 0) | 0, 2, 4, 5 |
+| Necmi Bey düzeni kurar: 3'ü yakar, 4'ü söndürür → **başlangıç** | 0, 2, 3, 5 |
+| Defne Hanım 2'yi söndürür | 0, 3, 5 |
+| Necmi Bey hepsini tersine çevirir (sayaçta böyle durur) | 1, 2, 4, 6, 7 |
+
+Gösteri öncesi düzen bilerek başlangıçtan farklı: Hikmet Bey başlangıcı görmemeli ("Başta lambalar nasıldı… bilmiyorum").
+
+### Vuruş tablosu (24 Ara sesi; "Buldum!" 49,78 sn, kesim 49,66 sn, kesilmiş film 52,0 sn)
+| # | Zaman | Plan | Replik | Ana eylem | Lambalar (yanık) |
+|---|---|---|---|---|---|
+| 1 | 0,0–4,8 | Geniş 1,12× | h1 Hikmet: "Masada sıfırdan yediye numaralı sekiz lamba var. Ben dışarı çıkıyorum." | değnek kalkar; "dışarı"da kapıdan çıkar | 0, 2, 4, 5 |
+| 2 | 4,8–7,8 | Orta 1,25× (Defne Hanım + Necmi Bey) | c1a Necmi: "Lambaları istediğim gibi yaktım, söndürdüm." | "yaktım"da 3'e, "söndürdüm"de 4'e dokunur | → 0, 2, 3, 5 (6,24 ve 7,00 sn) |
+| 3 | 7,8–14,3 | İkili 1,3 → 1,42× | c1b Necmi: "Defne Hanım'a gizli bir sayı söylüyorum, sıfırla yedi arasında: altı." · d1a Defne: "Ben yalnızca bir lambaya dokunabilirim." | Defne Hanım yaklaşır; "gizli"de kart arkası dönük kalkar, "altı"da döner: **6**; kart kesmeden önce iner | 0, 2, 3, 5 |
+| 4 | 14,3–17,9 | Geniş | d1b Defne: "İki numarayı söndürüyorum." · c2a Necmi: "Benim de bozma hakkım var:" | Defne Hanım 2'nin tepesine dokunur (15,18 sn), soldan çıkar; Necmi Bey kumandayı çıkarır | → 0, 3, 5 |
+| 5 | 17,9–20,6 | Necmi yakın 1,45× | c2b: "istersem sekizini birden tersine çeviririm." | kumandayı gösterir | 0, 3, 5 |
+| 6 | 20,6–23,7 | Geniş | c2c: "Çeviriyorum." · h2a Hikmet: "Başta lambalar nasıldı," | düğmeye basar (21,01 sn), sekizi birden döner; kumanda iner; Hikmet Bey girer | → 1, 2, 4, 6, 7 |
+| 7 | 23,7–27,8 | Necmi + Hikmet 1,42× | h2b: "Defne Hanım hangisine dokundu, Necmi Bey çevirdi mi, bilmiyorum." | Necmi Bey'e bakar, omuz silker | 1, 2, 4, 6, 7 (2–7 kadrajda) |
+| 8 | 27,8–31,3 | Geniş | h3: "Yalnızca lambalara bakıyorum. Gizli sayı altı." | bakışı sırayı baştan sona tarar; "altı"da kameraya döner, Necmi Bey şaşırır | 1, 2, 4, 6, 7 |
+| 9 | 31,3–34,5 | Necmi + Hikmet 1,3× | c3a Necmi: "Doğru! Oyun boyunca tek kelime konuşmadılar," | baş sallar, tek parmak kaldırır | 1, 2, 4, 6, 7 (1–7 kadrajda) |
+| 10 | 34,5–39,5 | Geniş | c3b: "yine de her seferinde biliyor." · q1 Necmi: "Sizce Defne Hanım ve Hikmet Bey bunu nasıl yapıyor?" | Defne Hanım soldan döner; Necmi Bey kameraya sorar, omuz silker | 1, 2, 4, 6, 7 |
+| 11 | 39,5–49,7 | Sayaç 0,81 → 0,85× | (pano: iki soru) | üçü düşünür, değnek sallanır, doğrusal itme | 1, 2, 4, 6, 7 |
+
+Döngüler: bayrak ipi, duvar saati, kamera itmesi. Kart aynı: "Tek dokunuş, sekiz lamba / Sihirbaz sayıyı nasıl okur?"
+Efektler: kapı (h1), tık ×2 (Necmi Bey'in dokunuşları), tık (Defne Hanım), pop + hışırtı (çevirme), kapı (giriş).
+
+### Replikler (son hâli)
+| id | kim | metin |
+|---|---|---|
+| h1 | Hikmet | Masada sıfırdan yediye numaralı sekiz lamba var. Ben dışarı çıkıyorum. |
+| c1 | Necmi | Lambaları istediğim gibi yaktım, söndürdüm. Defne Hanım'a gizli bir sayı söylüyorum, sıfırla yedi arasında: altı. (tts: "Defne Hanıma") |
+| d1 | Defne | Ben yalnızca bir lambaya dokunabilirim. İki numarayı söndürüyorum. |
+| c2 | Necmi | Benim de bozma hakkım var: istersem sekizini birden tersine çeviririm. Çeviriyorum. |
+| h2 | Hikmet | Başta lambalar nasıldı, Defne Hanım hangisine dokundu, Necmi Bey çevirdi mi, bilmiyorum. |
+| h3 | Hikmet | Yalnızca lambalara bakıyorum. Gizli sayı altı. |
+| c3 | Necmi | Doğru! Oyun boyunca tek kelime konuşmadılar, yine de her seferinde biliyor. |
+| q1 | Necmi | Sizce Defne Hanım ve Hikmet Bey bunu nasıl yapıyor? |
+| d3, d6 | Defne | aynen (cevapsız kesimde atılır) |
+
+Süre için: Hikmet ve Necmi satırları `rate +0%` (tavan +4%), aralar 0,2–0,65 sn. Replik metni kısaltılmadı.
+
+### Kulakla kontrol
+- h1 "sekiz lamba" (whisper yine "damba" duydu).
+- c1 "Defne Hanıma", sondaki "altı" (iki noktadan sonraki durak).
+- h2 "Defne Hanım hangisine" (ilk üretimde whisper "Han'ın" duydu), "çevirdi mi".
+- c3 "Doğru!" vurgusu; q1 "Defne Hanım ve Hikmet Bey".
+- Hikmet/Necmi'nin +0% hızı doğal mı; tık ve pop efektlerinin dengesi.
