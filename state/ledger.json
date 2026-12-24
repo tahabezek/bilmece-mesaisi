@@ -1589,18 +1589,19 @@
       "sentAt": "2026-12-24T17:10:39.457Z",
       "link": "https://www.instagram.com/reel/DhVs8ZVMg1b/"
     },
-    "2026-12-25T17:00Z": {
+    "2026-12-25T17:00Z#yenilendi": {
       "episode": "228-her-gece-oda-degistiren-necmi",
       "media": "v/228-her-gece-oda-degistiren-necmi-2ba06d8d.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-23T18:16:48.952Z",
       "postId": "6b2c1056ff53bdb879a9979e",
       "dueAt": "2026-12-25T17:00:00.000Z",
       "yt": {
         "postId": "6b2c1057bec2c2a854313096",
-        "status": "scheduled",
+        "status": "skipped",
         "dueAt": "2026-12-25T17:00:00.000Z"
-      }
+      },
+      "note": "24 Ara: video 'Defne Hanım' hitabıyla yenilendi; eski kurulu gönderi silindi, aynı saate yeniden kuruldu"
     },
     "2026-12-26T17:00Z": {
       "episode": "224-bes-cizgili-cetvel",
@@ -1613,6 +1614,20 @@
         "postId": "6b2d5d9e9b795f9a8db5fd43",
         "status": "scheduled",
         "dueAt": "2026-12-26T17:00:00.000Z"
+      }
+    },
+    "2026-12-25T17:00Z": {
+      "episode": "228-her-gece-oda-degistiren-necmi",
+      "media": "v/228-her-gece-oda-degistiren-necmi-54094e60.mp4",
+      "status": "scheduled",
+      "at": "2026-12-24T20:50:25.245Z",
+      "postId": "6b2d85d27d6a8c0c2293bded",
+      "dueAt": "2026-12-25T17:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b2d85d37d6a8c0c2293bdee",
+        "status": "scheduled",
+        "dueAt": "2026-12-25T17:00:00.000Z"
       }
     }
   }
