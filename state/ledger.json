@@ -1603,18 +1603,19 @@
       },
       "note": "24 Ara: video 'Defne Hanım' hitabıyla yenilendi; eski kurulu gönderi silindi, aynı saate yeniden kuruldu"
     },
-    "2026-12-26T17:00Z": {
+    "2026-12-26T17:00Z#yenilendi1": {
       "episode": "224-bes-cizgili-cetvel",
       "media": "v/224-bes-cizgili-cetvel-623318ff.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-24T17:59:18.752Z",
       "postId": "6b2d5d9d9b795f9a8db5fd42",
       "dueAt": "2026-12-26T17:00:00.000Z",
       "yt": {
         "postId": "6b2d5d9e9b795f9a8db5fd43",
-        "status": "scheduled",
+        "status": "skipped",
         "dueAt": "2026-12-26T17:00:00.000Z"
-      }
+      },
+      "note": "25 Ara: bölüm yeniden yazıldı (ayrı usta, net anlatım); eski kurulu gönderi silindi, aynı saate yeniden kuruldu"
     },
     "2026-12-25T17:00Z#yenilendi2": {
       "episode": "228-her-gece-oda-degistiren-necmi",
@@ -1630,18 +1631,46 @@
         "dueAt": "2026-12-25T17:00:00.000Z"
       }
     },
-    "2026-12-25T17:00Z": {
+    "2026-12-25T17:00Z#yenilendi3": {
       "episode": "228-her-gece-oda-degistiren-necmi",
       "media": "v/228-her-gece-oda-degistiren-necmi-52d3b883.mp4",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-24T21:11:26.557Z",
       "postId": "6b2d8ab761e424a9f8bb5e52",
       "dueAt": "2026-12-25T17:00:00.000Z",
-      "note": "elle (--simdi)",
+      "note": "25 Ara: 'onuncu sabah' ipucu çıkarıldı; eski kurulu gönderi silindi, aynı saate yeniden kuruldu",
       "yt": {
         "postId": "6b2d8ae261e424a9f8bb6c45",
+        "status": "skipped",
+        "dueAt": "2026-12-25T17:00:00.000Z"
+      }
+    },
+    "2026-12-25T17:00Z": {
+      "episode": "228-her-gece-oda-degistiren-necmi",
+      "media": "v/228-her-gece-oda-degistiren-necmi-357f2ff1.mp4",
+      "status": "scheduled",
+      "at": "2026-12-24T21:40:47.284Z",
+      "postId": "6b2d919c61e424a9f8bd9f6b",
+      "dueAt": "2026-12-25T17:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b2d91a59b795f9a8dc95915",
         "status": "scheduled",
         "dueAt": "2026-12-25T17:00:00.000Z"
+      }
+    },
+    "2026-12-26T17:00Z": {
+      "episode": "224-bes-cizgili-cetvel",
+      "media": "v/224-bes-cizgili-cetvel-30aea2af.mp4",
+      "status": "scheduled",
+      "at": "2026-12-24T21:42:08.359Z",
+      "postId": "6b2d91ec17c09749fe21b241",
+      "dueAt": "2026-12-26T17:00:00.000Z",
+      "note": "elle (--simdi)",
+      "yt": {
+        "postId": "6b2d91ed9b795f9a8dc96a4c",
+        "status": "scheduled",
+        "dueAt": "2026-12-26T17:00:00.000Z"
       }
     }
   }

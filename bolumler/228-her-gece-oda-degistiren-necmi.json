@@ -17,7 +17,7 @@
   "Yedi oda, her gece bir adım",
   "Hangi sırayla aranmalı?"
  ],
- "caption": "Zeka sorusu: Defne Hanım, yan yana dizilmiş ve 1'den 7'ye kadar numaralandırılmış yedi odadan birinde saklanan Necmi Bey'i bulmak zorunda.\nDefne Hanım her sabah yalnızca bir odayı kontrol edebiliyor.\nNecmi Bey ise her gece bulunduğu odanın hemen sağındaki ya da hemen solundaki odaya geçmek zorunda.\nAynı odada kalamıyor, oda atlayamıyor ve koridorun dışına çıkamıyor.\nÖrneğin 3 numaralı odadaysa ertesi sabah yalnızca 2 ya da 4 numaralı odada olabilir.\nNecmi Bey, Defne Hanım'ın planını önceden biliyor ve kurallar içinde yakalanmamak için istediği gibi hareket edebiliyor.\nDefne Hanım, Necmi Bey'in başta hangi odada olduğunu bilmemesine rağmen onu en geç onuncu sabah kesinlikle bulabileceğini söylüyor.\n\nDefne Hanım odaları hangi sırayla kontrol etmelidir?",
+ "caption": "Zeka sorusu: Defne Hanım, yan yana dizilmiş ve 1'den 7'ye kadar numaralandırılmış yedi odadan birinde saklanan Necmi Bey'i bulmak zorunda.\nDefne Hanım her sabah yalnızca bir odayı kontrol edebiliyor.\nNecmi Bey ise her gece bulunduğu odanın hemen sağındaki ya da hemen solundaki odaya geçmek zorunda.\nAynı odada kalamıyor, oda atlayamıyor ve koridorun dışına çıkamıyor.\nÖrneğin 3 numaralı odadaysa ertesi sabah yalnızca 2 ya da 4 numaralı odada olabilir.\nNecmi Bey, Defne Hanım'ın planını önceden biliyor ve kurallar içinde yakalanmamak için istediği gibi hareket edebiliyor.\nDefne Hanım, Necmi Bey'in başta hangi odada olduğunu bilmemesine rağmen onu kesinlikle bulabileceğini söylüyor.\n\nDefne Hanım odaları hangi sırayla kontrol ederse Necmi Bey'i kesin bulur?\nBunun için en az kaç sabah yeter?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -51,13 +51,13 @@
     "id": "d1",
     "who": "defne",
     "gap": 0.3,
-    "text": "Yine de seni en geç onuncu sabah kesinlikle bulacağım."
+    "text": "Yine de sizi kesinlikle bulacağım, Necmi Bey."
    },
    {
     "id": "q1",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Defne Hanım odaları hangi sırayla açmalı?"
+    "text": "Defne Hanım odaları hangi sırayla açarsa Necmi Bey'i kesin bulur?"
    },
    {
     "id": "d3",
@@ -97,20 +97,24 @@
   "iki kez aynı",
   "tek-çift",
   "çift numaralı",
-  "geri dön"
+  "geri dön",
+  "onuncu sabah",
+  "on sabah",
+  "10 sabah"
  ],
  "sorular": [
-  "Defne Hanım odaları hangi sırayla açmalı?"
+  "Kesin bulduran sıra hangisi?",
+  "En az kaç sabah yeter?"
  ],
  "cevapsiz": {
-  "kesim": 48.164,
-  "kart": 52.184,
+  "kesim": 49.214,
+  "kart": 53.234,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "52d3b883",
+  "sha": "357f2ff1",
   "tarih": "2026-12-25",
-  "not": "24 Ara: 'Necmi Bey' hitabı da işlendi (h1, açıklama); h1 yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, değişen bölüm gözle kontrol edildi. Ses dinlenmedi."
+  "not": "25 Ara: kullanıcı notuyla 'en geç onuncu sabah' çıkarıldı (adım sayısı cevabı ele veriyordu); d1 ve q1 yeniden seslendirildi, panoya 'En az kaç sabah yeter?' eklendi. Kapılar geçti, sayaçta kapı numaraları görünüyor. Ses dinlenmedi."
  }
 }

@@ -1,5 +1,5 @@
 // Bölüm 228 · HER GECE ODA DEĞİŞTİREN NECMİ (v4 "hikâye" dili, şartlı strateji bilmecesi, cevapsız tasarım; storyboard: hikayeler/bolum_228_v5.md).
-// Logline: Necmi her gece yan odaya geçmek zorundadır; Defne her sabah tek kapı açar ve onu en geç onuncu sabah bulacağını söyler.
+// Logline: Necmi her gece yan odaya geçmek zorundadır; Defne her sabah tek kapı açar ve onu kesinlikle bulacağını söyler (sayı verilmez: adım sayısı cevabın parçası).
 // Kurgu: Hikmet Bey'in yazlık pansiyonu. Tek koridor, arka duvarda yan yana yedi kapı; her kapının üstünde 1–7 numara levhası.
 // Kapılar ve levhalar aynı renk. Hikmet Bey ve Defne ön planda (koridorun bu yanında); Necmi yalnız gece sahnesinde görünür.
 // GÖSTERME (görev):
@@ -242,7 +242,7 @@ export function build(ep, tl) {
     h2: T('h2'), sabah: T('h2:3'), bir: T('h2:5'), kapisini: T('h2:7'), acabilir: T('h2:8'), h2s: T('h2>'),
     c1: T('c1'), sag: T('c1:5'), sol: T('c1:8'), zorunda: T('c1:11'), ayni: T('c1:12'), kalamam: T('c1:14'), atla: T('c1:16'), kor: T('c1:17'), cik: T('c1:18'), c1s: T('c1>'),
     c2: T('c2'), uc: T('c2:1'), ertesi: T('c2:4'), iki: T('c2:7'), dort: T('c2:10'), olurum: T('c2:12'), ustelik: T('c2:13'), onceden: T('c2:17'), kac: T('c2:21'), c2s: T('c2>'),
-    d1: T('d1'), onuncu: T('d1:5'), kesin: T('d1:7'), d1s: T('d1>'),
+    d1: T('d1'), onuncu: T('d1:2'), kesin: T('d1:3'), d1s: T('d1>'),
     q1: T('q1'), odalari: T('q1:2'), sira: T('q1:4'), q1s: T('q1>'),
   };
   // Necmi'nin tek geçişi (3 → 4): "olurum"da yürür, 4'ün kapısını açar
@@ -356,7 +356,7 @@ function sahne(K, t, S, B) {
     hO.R = [kar(H.elYeri(HK, hp, 'R', 'asagi'), [BAS[HK][0] + 20, BAS[HK][1] + 250], g), g, 'A'];
   }
   if (id === 'sabah' || id === 'buldum') {
-    // "Yine de seni en geç onuncu sabah kesinlikle bulacağım.": Defne koridora bakar, sonra kameraya; "kesinlikle"de baş sallar
+    // "Yine de sizi kesinlikle bulacağım, Necmi Bey.": Defne koridora bakar, sonra kameraya; "kesinlikle"de baş sallar
     dp.expr = IF.kararli;
     dp.head.look = H.iz([[tm.d1, [-0.6, -0.35]], [tm.onuncu, KAMERA, 0.35]], t);
     H.onayla(dp, t, tm.kesin + 0.05, 1, 0.4);

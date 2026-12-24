@@ -25,50 +25,56 @@
    {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.26,
-    "text": "Usta, bana bir cetvel yap. Üstünde, iki uçtakiler dâhil, yalnız beş çizgi olsun."
+    "gap": 0.15,
+    "text": "Usta, bana özel bir cetvel yap. Üstünde yalnız beş çizgi olsun; ikisi cetvelin iki ucunda."
    },
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.7,
-    "text": "Aralar eşit olmak zorunda değil ama her çizgi tam santimetreye gelecek."
+    "gap": 0.25,
+    "text": "Aralar eşit mi olacak, Hikmet Bey?"
    },
    {
     "id": "h2",
     "who": "hikmet",
-    "gap": 0.8,
-    "text": "Ölçerken herhangi iki çizgiyi kullanırım. Üç santimetredeki ve altı santimetredeki çizgiler bana üç santimetre verir."
+    "gap": 0.2,
+    "text": "Şart değil. Ama her çizgi tam santimetreye gelecek."
    },
    {
     "id": "h3",
     "who": "hikmet",
-    "gap": 0.7,
-    "text": "Cetveli art arda kaydırmak, ölçüleri toplamak yok."
+    "gap": 0.25,
+    "text": "Ölçerken iki çizgi seçerim; aradaki mesafe ölçümdür. Mesela üçüncü ve altıncı santimetrede çizgi varsa, üç santimetreyi ölçerim."
    },
    {
     "id": "h4",
     "who": "hikmet",
-    "gap": 0.7,
-    "text": "Bir santimetreden cetvelin boyuna kadar her tam santimetreyi ölçebileyim."
+    "gap": 0.2,
+    "text": "Cetveli kaydırmak, iki ölçüyü toplamak yok."
+   },
+   {
+    "id": "h5",
+    "who": "hikmet",
+    "gap": 0.25,
+    "text": "Bir santimetreden cetvelin tam boyuna kadar, her tam santimetreyi böyle ölçebilmeliyim."
    },
    {
     "id": "n1",
     "who": "necmi",
-    "gap": 0.7,
+    "gap": 0.25,
     "text": "Bu iş pahalıya patlar, Hikmet Bey."
    },
    {
     "id": "q1",
     "who": "hikmet",
-    "gap": 0.75,
-    "text": "Olsun usta, bu cetvel en fazla kaç santimetre olabilir?"
+    "gap": 0.25,
+    "text": "Olsun. Sizce bu cetvel en fazla kaç santimetre olabilir?"
    },
    {
     "id": "q2",
     "who": "necmi",
-    "gap": 0.35,
-    "text": "Beş çizgiyi nerelere koymalıyım?"
+    "gap": 0.2,
+    "text": "Beş çizgi nerelere konmalı?"
    },
    {
     "id": "d3",
@@ -116,14 +122,14 @@
   "Beş çizgi nerelere konmalı?"
  ],
  "cevapsiz": {
-  "kesim": 48.986,
-  "kart": 52.406,
+  "kesim": 49.802,
+  "kart": 53.222,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "623318ff",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #98 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "30aea2af",
+  "tarih": "2026-12-25",
+  "not": "25 Ara: kullanıcı eleştirisiyle yeniden yazıldı: usta ayrı, konuşmayan yan karakter (Necmi Bey değil); şartları Hikmet Bey söylüyor, her şart oynanıyor (3–6 örneği, kaydırma yok). Kapılar geçti, on iki kare gözle kontrol edildi: şeritte yalnız iki uç çizgisi, cevap yok. Ses dinlenmedi."
  }
 }
