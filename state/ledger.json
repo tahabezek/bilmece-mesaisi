@@ -1576,15 +1576,18 @@
     "2026-12-24T17:00Z": {
       "episode": "130-karli-otopark",
       "media": "v/130-karli-otopark-f8b1dfa4.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-22T17:19:47.296Z",
       "postId": "6b2ab1676fe4b730c8e5280c",
       "dueAt": "2026-12-24T17:00:00.000Z",
       "yt": {
         "postId": "6b2ab1688172c626b19d27d7",
-        "status": "scheduled",
-        "dueAt": "2026-12-24T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-24T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/7HmAtBF8Bxs"
+      },
+      "sentAt": "2026-12-24T17:10:39.457Z",
+      "link": "https://www.instagram.com/reel/DhVs8ZVMg1b/"
     },
     "2026-12-25T17:00Z": {
       "episode": "228-her-gece-oda-degistiren-necmi",
@@ -1597,6 +1600,19 @@
         "postId": "6b2c1057bec2c2a854313096",
         "status": "scheduled",
         "dueAt": "2026-12-25T17:00:00.000Z"
+      }
+    },
+    "2026-12-26T17:00Z": {
+      "episode": "224-bes-cizgili-cetvel",
+      "media": "v/224-bes-cizgili-cetvel-623318ff.mp4",
+      "status": "scheduled",
+      "at": "2026-12-24T17:59:18.752Z",
+      "postId": "6b2d5d9d9b795f9a8db5fd42",
+      "dueAt": "2026-12-26T17:00:00.000Z",
+      "yt": {
+        "postId": "6b2d5d9e9b795f9a8db5fd43",
+        "status": "scheduled",
+        "dueAt": "2026-12-26T17:00:00.000Z"
       }
     }
   }
