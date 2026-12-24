@@ -26,7 +26,7 @@
     "id": "h1",
     "who": "hikmet",
     "gap": 0.26,
-    "text": "Necmi, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok."
+    "text": "Necmi Bey, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok."
    },
    {
     "id": "h2",
@@ -62,7 +62,7 @@
     "id": "q1",
     "who": "hikmet",
     "gap": 0.6,
-    "text": "Defne Hanım, sizce Necmi nasıl başaracak?"
+    "text": "Defne Hanım, sizce Necmi Bey nasıl başaracak?"
    },
    {
     "id": "d3",
@@ -107,17 +107,17 @@
   "birini ayır"
  ],
  "sorular": [
-  "Necmi dokuz kabloyu tek gidiş-dönüşle nasıl eşleştirir?"
+  "Necmi Bey dokuz kabloyu tek gidiş-dönüşle nasıl eşleştirir?"
  ],
  "cevapsiz": {
-  "kesim": 50.15,
-  "kart": 54.03,
+  "kesim": 50.51,
+  "kart": 54.39,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "65811974",
+  "sha": "cf9198d3",
   "tarih": "2026-12-25",
-  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
+  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

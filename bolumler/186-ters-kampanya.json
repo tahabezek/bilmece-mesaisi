@@ -17,7 +17,7 @@
   "Kampanya yazısı sokaktan ters.",
   "Müşteriler nasıl düz okudu?"
  ],
- "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi; dördü de yeni tıraş olmuştu. Hiçbiri yazıyı okumak için içeri girmemişti, yine de hepsi yazıyı düz görmüştü.\n\nTers yazıyı nasıl düz okudular?",
+ "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi Bey düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi; dördü de yeni tıraş olmuştu. Hiçbiri yazıyı okumak için içeri girmemişti, yine de hepsi yazıyı düz görmüştü.\n\nTers yazıyı nasıl düz okudular?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -46,7 +46,7 @@
     "gap": 0.35,
     "rate": "+4%",
     "pitch": "+9Hz",
-    "text": "Öyle kalsın Necmi.",
+    "text": "Öyle kalsın Necmi Bey.",
     "not": "Derya (yan karakter, genç fotoğrafçı): sahnede who = b186_derya; ses Emel +9 Hz, +4% (son işlem yok; Defne +2 Hz, +12%)"
    },
    {
@@ -121,14 +121,14 @@
   "koltuk"
  ],
  "cevapsiz": {
-  "kesim": 36.186,
-  "kart": 48.092,
+  "kesim": 36.406,
+  "kart": 48.312,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "b70b20eb",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #106; yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi, cevap yeniden doğrulandı. İlk kez/yeniden mühürlendi; ses dinlenmedi."
+  "sha": "8e8c149b",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

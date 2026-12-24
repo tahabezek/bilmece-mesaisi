@@ -14,10 +14,10 @@
   "#akıloyunu"
  ],
  "card": [
-  "Toplam Defne Hanım'da, çarpım Necmi'de.",
+  "Biri toplamı biliyor, biri çarpımı.",
   "Hangi iki sayı seçildi?"
  ],
- "caption": "Zeka sorusu: Hikmet Bey birbirinden farklı, 1'den büyük iki tam sayı belirliyor. Bu iki sayının toplamı 18'den büyük değil.\nSayıların toplamını Defne Hanım'a, çarpımını ise Necmi'ye söylüyor.\nDefne Hanım çarpımı, Necmi ise toplamı bilmiyor.\nİkisi de baştaki kuralları biliyor, kusursuz mantık yürütüyor, birbirlerinin de aynı şekilde düşündüğünü biliyor ve doğruyu söylüyor.\nAralarında sırayla şu konuşma geçiyor:\nDefne Hanım: Sayıları bilmiyorum.\nNecmi: Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.\nDefne Hanım: O zaman artık sayıları biliyorum.\nNecmi: Şimdi ben de biliyorum.\nKonuşma boyunca ikisi de ellerindeki toplamı ya da çarpımı birbirine söylemiyor.\n\nHikmet Bey'in belirlediği iki sayı nedir?",
+ "caption": "Zeka sorusu: Hikmet Bey birbirinden farklı, 1'den büyük iki tam sayı belirliyor. Bu iki sayının toplamı 18'den büyük değil.\nSayıların toplamını Defne Hanım'a, çarpımını ise Necmi Bey'e söylüyor.\nDefne Hanım çarpımı, Necmi Bey ise toplamı bilmiyor.\nİkisi de baştaki kuralları biliyor, kusursuz mantık yürütüyor, birbirlerinin de aynı şekilde düşündüğünü biliyor ve doğruyu söylüyor.\nAralarında sırayla şu konuşma geçiyor:\nDefne Hanım: Sayıları bilmiyorum.\nNecmi Bey: Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.\nDefne Hanım: O zaman artık sayıları biliyorum.\nNecmi Bey: Şimdi ben de biliyorum.\nKonuşma boyunca ikisi de ellerindeki toplamı ya da çarpımı birbirine söylemiyor.\n\nHikmet Bey'in belirlediği iki sayı nedir?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -32,8 +32,8 @@
     "id": "h2",
     "who": "hikmet",
     "gap": 0.4,
-    "text": "Defne Hanım'a toplamı, Necmi'ye çarpımı söyledim. Defne Hanım çarpımı, Necmi de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz.",
-    "tts": "Defne Hanıma toplamı, Necmiye çarpımı söyledim. Defne Hanım çarpımı, Necmi de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz."
+    "text": "Defne Hanım'a toplamı, Necmi Bey'e çarpımı söyledim. Defne Hanım çarpımı, Necmi Bey de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz.",
+    "tts": "Defne Hanıma toplamı, Necmi Beye çarpımı söyledim. Defne Hanım çarpımı, Necmi Bey de toplamı bilmiyor. Bu kuralları ikiniz de biliyorsunuz."
    },
    {
     "id": "h3",
@@ -118,14 +118,14 @@
   "Hikmet Bey hangi iki sayıyı seçti?"
  ],
  "cevapsiz": {
-  "kesim": 50.001,
-  "kart": 53.501,
+  "kesim": 50.4,
+  "kart": 53.9,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "bc913280",
-  "tarih": "2026-12-24",
-  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "9c4ba1bf",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

@@ -466,19 +466,19 @@
   "dur": 2.848
  },
  "d4": {
-  "key": "e52a940dd6a7",
-  "trimmed": "e52a940dd6a7",
-  "wkey": "e52a940dd6a7",
-  "heard": "Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır.",
+  "key": "df71192a1ce7",
+  "trimmed": "df71192a1ce7",
+  "wkey": "df71192a1ce7",
+  "heard": "Sabah köyden iner, akşam döner. Necmibey köye ancak akşam varır.",
   "words": [
    {
     "w": "Sabah",
     "t0": 0.0,
-    "t1": 0.5
+    "t1": 0.52
    },
    {
     "w": "köyden",
-    "t0": 0.5,
+    "t0": 0.52,
     "t1": 0.92
    },
    {
@@ -499,30 +499,35 @@
    {
     "w": "Necmi",
     "t0": 2.52,
-    "t1": 2.96
+    "t1": 3.14
+   },
+   {
+    "w": "Bey",
+    "t0": 3.14,
+    "t1": 3.14
    },
    {
     "w": "köye",
-    "t0": 2.96,
-    "t1": 3.26
+    "t0": 3.14,
+    "t1": 3.46
    },
    {
     "w": "ancak",
-    "t0": 3.26,
-    "t1": 3.66
+    "t0": 3.46,
+    "t1": 3.84
    },
    {
     "w": "akşam",
-    "t0": 3.66,
-    "t1": 4.12
+    "t0": 3.84,
+    "t1": 4.32
    },
    {
     "w": "varır.",
-    "t0": 4.12,
-    "t1": 4.44
+    "t0": 4.32,
+    "t1": 4.62
    }
   ],
-  "dur": 4.568
+  "dur": 4.748
  },
  "d6": {
   "key": "a0d7a8f18395",

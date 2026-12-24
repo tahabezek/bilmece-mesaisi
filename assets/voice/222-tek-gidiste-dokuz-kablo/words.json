@@ -1,97 +1,102 @@
 {
  "h1": {
-  "key": "e7eb648d3830",
-  "trimmed": "e7eb648d3830",
-  "wkey": "e7eb648d3830",
-  "heard": "Necmi, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok.",
+  "key": "64b6e81325e3",
+  "trimmed": "64b6e81325e3",
+  "wkey": "64b6e81325e3",
+  "heard": "Necmi Bey, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok.",
   "words": [
    {
-    "w": "Necmi,",
+    "w": "Necmi",
     "t0": 0.0,
-    "t1": 0.5
+    "t1": 0.42
+   },
+   {
+    "w": "Bey,",
+    "t0": 0.42,
+    "t1": 0.62
    },
    {
     "w": "iki",
-    "t0": 0.5,
-    "t1": 0.86
+    "t0": 0.62,
+    "t1": 1.02
    },
    {
     "w": "binanın",
-    "t0": 0.86,
-    "t1": 1.26
+    "t0": 1.02,
+    "t1": 1.44
    },
    {
     "w": "arasında",
-    "t0": 1.26,
-    "t1": 1.76
+    "t0": 1.44,
+    "t1": 1.94
    },
    {
     "w": "yerin",
-    "t0": 1.76,
-    "t1": 2.18
+    "t0": 1.94,
+    "t1": 2.36
    },
    {
     "w": "altından",
-    "t0": 2.18,
-    "t1": 2.64
+    "t0": 2.36,
+    "t1": 2.84
    },
    {
     "w": "dokuz",
-    "t0": 2.64,
-    "t1": 3.0
+    "t0": 2.84,
+    "t1": 3.18
    },
    {
     "w": "kablo",
-    "t0": 3.0,
-    "t1": 3.34
+    "t0": 3.18,
+    "t1": 3.5
    },
    {
     "w": "geçiyor.",
-    "t0": 3.34,
-    "t1": 3.76
+    "t0": 3.5,
+    "t1": 3.96
    },
    {
     "w": "Hangi",
-    "t0": 4.12,
-    "t1": 4.5
+    "t0": 4.32,
+    "t1": 4.7
    },
    {
     "w": "ucun",
-    "t0": 4.5,
-    "t1": 4.78
+    "t0": 4.7,
+    "t1": 4.96
    },
    {
     "w": "karşıda",
-    "t0": 4.78,
-    "t1": 5.32
+    "t0": 4.96,
+    "t1": 5.52
    },
    {
     "w": "hangisine",
-    "t0": 5.32,
-    "t1": 5.88
+    "t0": 5.52,
+    "t1": 6.08
    },
    {
     "w": "denk",
-    "t0": 5.88,
-    "t1": 6.12
+    "t0": 6.08,
+    "t1": 6.32
    },
    {
     "w": "geldiğini",
-    "t0": 6.12,
-    "t1": 6.66
+    "t0": 6.32,
+    "t1": 6.86
    },
    {
     "w": "bilen",
-    "t0": 6.66,
-    "t1": 7.0
+    "t0": 6.86,
+    "t1": 7.2
    },
    {
     "w": "yok.",
-    "t0": 7.0,
-    "t1": 7.16
+    "t0": 7.2,
+    "t1": 7.34
    }
   ],
-  "dur": 7.328
+  "dur": 7.518
  },
  "h2": {
   "key": "575518e70485",
@@ -414,43 +419,48 @@
   "dur": 3.038
  },
  "q1": {
-  "key": "908e0fdcb5b5",
-  "trimmed": "908e0fdcb5b5",
-  "wkey": "908e0fdcb5b5",
-  "heard": "Devne Hanım, sizce Necmi nasıl başaracak?",
+  "key": "870102b29d82",
+  "trimmed": "870102b29d82",
+  "wkey": "870102b29d82",
+  "heard": "Devne Hanım, sizce Necmi Bey nasıl başaracak?",
   "words": [
    {
     "w": "Defne",
     "t0": 0.0,
-    "t1": 0.48
+    "t1": 0.5
    },
    {
     "w": "Hanım,",
-    "t0": 0.48,
-    "t1": 0.76
+    "t0": 0.5,
+    "t1": 0.78
    },
    {
     "w": "sizce",
-    "t0": 0.96,
-    "t1": 1.46
+    "t0": 0.98,
+    "t1": 1.48
    },
    {
     "w": "Necmi",
-    "t0": 1.46,
-    "t1": 1.82
+    "t0": 1.48,
+    "t1": 1.86
+   },
+   {
+    "w": "Bey",
+    "t0": 1.86,
+    "t1": 2.02
    },
    {
     "w": "nasıl",
-    "t0": 1.82,
-    "t1": 2.08
+    "t0": 2.02,
+    "t1": 2.26
    },
    {
     "w": "başaracak?",
-    "t0": 2.08,
-    "t1": 2.8
+    "t0": 2.26,
+    "t1": 2.98
    }
   ],
-  "dur": 2.97
+  "dur": 3.14
  },
  "d3": {
   "key": "a4290d83712c",

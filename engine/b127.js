@@ -315,7 +315,7 @@ export function build(ep, tl) {
   const tm = {
     cd, cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05, cevap: T('d3>') + 0.15,
     h1: T('h1'), alti: T('h1:2'), h1s: T('h1>'), h1b: T('h1b'), corba: T('h1b:1'), kazana: T('h1b:2'), yemek: T('h1b:3'), ocaga: T('h1b:4'), h1bs: T('h1b>'),
-    h2a: T('h2a'), corbayi: T('h2a:3'), h2as: T('h2a>'), h2b: T('h2b'), yemegi: T('h2b:4'), h2bs: T('h2b>'),
+    h2a: T('h2a'), corbayi: T('h2a:4'), h2as: T('h2a>'), h2b: T('h2b'), yemegi: T('h2b:4'), h2bs: T('h2b>'),
     h3a: T('h3a'), h3as: T('h3a>'), h3b: T('h3b'), h3bs: T('h3b>'),
     d1: T('d1'), bilmem: T('d1:3'), d1s: T('d1>'), n2: T('n2'), simdi: T('n2:3'), n2s: T('n2>'), h4: T('h4'), h4s: T('h4>'),
   };
@@ -324,7 +324,7 @@ export function build(ep, tl) {
   const satir = (id, ad, dolgu, yazi, metin, o = {}) => ({ id, ad, dolgu, yazi, metin, t0: L(id).t0, t1: L(id).t1, ...o });
   const R = {
     d1: satir('d1', 'Defne Hanım', PAL.coral, '#FBF6EA', 'Hangi menü olduğunu bilmiyorum.'),
-    n2: satir('n2', 'Necmi', PAL.teal, '#FBF6EA', 'Ben de bilmiyordum; şimdi biliyorum.'),
+    n2: satir('n2', 'Necmi Bey', PAL.teal, '#FBF6EA', 'Ben de bilmiyordum; şimdi biliyorum.'),
   };
   const ctx = document.createElement('canvas').getContext('2d');
   const P = { d1: panoDuzen(ctx, [R.d1]), iki: panoDuzen(ctx, [R.d1, R.n2]) };

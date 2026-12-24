@@ -4,16 +4,16 @@ Kaynak: `hikayeler/bolum_127-133.md` § 133 (panel E14; panelde nine, burada ded
 
 ## Senaryo
 
-Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balonları kuyruksuz, anlatımda kimsenin ağzı oynamaz. Hikmet sahnede yalnız iki kez konuşur (k1, k2). Rıfat Dede'nin sesi Ahmet −18 Hz, −8%.
+Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balonları kuyruksuz, anlatımda kimsenin ağzı oynamaz. Hikmet Bey sahnede yalnız iki kez konuşur (k1, k2). Rıfat Dede'nin sesi Ahmet −18 Hz, −8%.
 
-- **Kare 0 · park, çay bahçesi masası (gündüz).** Kart + ikili: Hikmet (sol, hayran bakış), Rıfat Dede (sağ) tuşlu cep telefonunu sol elinde tutar, sağ işaret parmağıyla tuşlara basar (0,3 sn'de başlar). Tuşlarda rakam yok, ekran boş ışık. Hikmet (anlatım): "Rıfat Dede on iki torununun numarasını ezbere bilir."
+- **Kare 0 · park, çay bahçesi masası (gündüz).** Kart + ikili: Hikmet Bey (sol, hayran bakış), Rıfat Dede (sağ) tuşlu cep telefonunu sol elinde tutar, sağ işaret parmağıyla tuşlara basar (0,3 sn'de başlar). Tuşlarda rakam yok, ekran boş ışık. Hikmet Bey (anlatım): "Rıfat Dede on iki torununun numarasını ezbere bilir."
 - Dede: "Bana rehber mi lazım? Hepsi burada!" ("burada"da işaret parmağı şakağına.) Kamera hafifçe yaklaşır.
 - **Kesme yok (10 Ara düzeltmesi):** dede açılış ikili planında tuşlamayı sürdürür, gülümseyerek telefona bakar. "Aradığı her numarayı ezberden çevirir."
 - **Sert kesme, dedenin salonu:** sağ eli kanaryanın yemliğinde, bakışı kanaryada. Ceket cebindeki telefon titreyerek çalar (iki "buzz"). "Çalan telefonu da ekrana bakmadan açar." Gözünü kanaryadan ayırmadan sol eliyle telefonu cebinden alır, kulağına götürür; telefonun sırtı kameraya döner, ekran hiç görünmez. Dede: "Alo, buyur, dinliyorum!" Kimin aradığı söylenmez.
-- **Sert kesme, park (ikili, başka gün).** "Ama bir tek Emre'nin numarasını bilmez." Hikmet (sahnede, sırıtarak): "Rıfat Dede, Emre'nin numarası kaç?" Dede başını kaldırır, parmağı şakağının yanında iki kez kalkar: "Sıfır beş... Sıfır beş... Ötesi gelmiyor!" Omuz silker, güler.
-- **Sert kesme, dede tek:** ceketinin cebinden Emre'yle birlikte çektirdikleri fotoğrafı çıkarır, iki eliyle göğsünün önünde tutar. "Oysa Emre en sevdiği torunu, her gün konuşurlar." / "Üstelik Emre numarasını yıllardır değiştirmedi." (Dede fotoğrafa bakar, sonra Hikmet'e döner, başını sallar.)
-- **Sert kesme, Hikmet yakın, kameraya:** "Sizce dede, en sevdiği torununun numarasını neden bilmiyor?"
-- **Sayaç (10 sn,** kartın altında tek satır "SEN DE DÜŞÜN!" ve rozet; karartma yok). Plan 1 (5 sn): park, doğrusal ×1,04 itme; dede tavla zarını avucunda sallar, atar; Hikmet eli çenesinde düşünür. Plan 2 (sert kesme, 5 sn): salon; dede kanaryaya yem verir, sarkaç sallanır, telefon cepte sessiz. (Kesim.)
+- **Sert kesme, park (ikili, başka gün).** "Ama bir tek Emre'nin numarasını bilmez." Hikmet Bey (sahnede, sırıtarak): "Rıfat Dede, Emre'nin numarası kaç?" Dede başını kaldırır, parmağı şakağının yanında iki kez kalkar: "Sıfır beş... Sıfır beş... Ötesi gelmiyor!" Omuz silker, güler.
+- **Sert kesme, dede tek:** ceketinin cebinden Emre'yle birlikte çektirdikleri fotoğrafı çıkarır, iki eliyle göğsünün önünde tutar. "Oysa Emre en sevdiği torunu, her gün konuşurlar." / "Üstelik Emre numarasını yıllardır değiştirmedi." (Dede fotoğrafa bakar, sonra Hikmet Bey'e döner, başını sallar.)
+- **Sert kesme, Hikmet Bey yakın, kameraya:** "Sizce dede, en sevdiği torununun numarasını neden bilmiyor?"
+- **Sayaç (10 sn,** kartın altında tek satır "SEN DE DÜŞÜN!" ve rozet; karartma yok). Plan 1 (5 sn): park, doğrusal ×1,04 itme; dede tavla zarını avucunda sallar, atar; Hikmet Bey eli çenesinde düşünür. Plan 2 (sert kesme, 5 sn): salon; dede kanaryaya yem verir, sarkaç sallanır, telefon cepte sessiz. (Kesim.)
 
 - **Logline:** Rıfat Dede on iki torununun numarasını ezbere tuşlar, çalan telefonu bakmadan açar; ama her gün konuştuğu en sevdiği torunu Emre'nin numarasında "Sıfır beş"ten öteye gidemez.
 - **Akılda kalacak tek şey:** İnsan ancak kendi tuşladığı numarayı ezberler.
@@ -22,8 +22,8 @@ Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balon
 - **İlk akla gelen (yanlış) tahmin:** Yaşlılık ya da unutkanlık (öteki on iki numara bunu kapatır); numara değişti (h6 kapatır); rehberde kayıtlı (r1 kapatır).
 - **Gösterme (uygulandı):** Emre'nin elinde telefon, "Emre arıyor" ekranı, çalan telefonla Emre'nin yan yana kesmesi yok: salon (zil) ile fotoğraf planı arasında park ikilisi var, fotoğraf parkta ve başka bir günde çıkar. Salonda aile fotoğrafı yok. Çalan telefonun ekranı hiçbir karede görünmez (cepte üst ucu, elde sırtı). Rehber defteri ve hızlı arama tuşu yok; konsolda yalnız radyo ve vazo var. Tuşlarda rakam yok, ekranda yalnız çekim çubukları.
 - **Görsel-mantık:** Dede tuşlarken telefona bakar (ezbere tuşlar); çalınca bakışı kanaryadan ayrılmaz. Arayan bilinmez. Fotoğraf yalnız "en sevdiği torun"u gösterir. Hiçbir kare cevabı imkânsız kılmaz ya da başka bir cevabı desteklemez.
-- **Kadro (yalnız bu bölümde, kart türetildi, cast.js'e dokunulmadı):** `b133_dede` Rıfat Dede: kar beyazı gür dalgalı saç, kalın beyaz pala bıyık, gür ak kaşlar, gözlüksüz, uzun ince yapı; kahve tüvit ceket, kiremit örgü yelek, krem gömlek, göğüs cebinde hardal mendil. Hikmet (koyu geriye taranmış saç, kara burgulu bıyık, kalın gözlük, hardal yelek), Necmi (yanları kır kel, okuma gözlüğü, zeytin hırka), 053 Kaptan Rıza (kaptan şapkası, kır sakal) ve kasketli dedelerden (086, 119) ayrı.
-- **Ses (son işlem yok):** Rıfat Dede Ahmet −18 Hz, −8%; Hikmet `voices.json`. Efektler: iki geçiş "swish"i, zil için iki "buzz".
+- **Kadro (yalnız bu bölümde, kart türetildi, cast.js'e dokunulmadı):** `b133_dede` Rıfat Dede: kar beyazı gür dalgalı saç, kalın beyaz pala bıyık, gür ak kaşlar, gözlüksüz, uzun ince yapı; kahve tüvit ceket, kiremit örgü yelek, krem gömlek, göğüs cebinde hardal mendil. Hikmet Bey (koyu geriye taranmış saç, kara burgulu bıyık, kalın gözlük, hardal yelek), Necmi Bey (yanları kır kel, okuma gözlüğü, zeytin hırka), 053 Kaptan Rıza (kaptan şapkası, kır sakal) ve kasketli dedelerden (086, 119) ayrı.
+- **Ses (son işlem yok):** Rıfat Dede Ahmet −18 Hz, −8%; Hikmet Bey `voices.json`. Efektler: iki geçiş "swish"i, zil için iki "buzz".
 - **Döngüler:** güvercinler, çınar yaprakları (park); kanarya, sarkaç, saniye ibresi (salon).
 
 | # | ≈ sn | Yer | Ana eylem | Kamera | Kesme |
@@ -33,27 +33,27 @@ Anlatıcı Hikmet Bey (Rıfat Dede'nin parktaki çay arkadaşı). Anlatım balon
 | 3 Zil | 9,29–14,25 | salon | çalar, bakmadan açar (h3, r2) | 1,3 → 1,34 | sert + swish |
 | 4 Soru | 14,25–23,47 | park ikili | h4, k1, r3 | 1,3 → 1,35 | sert + swish |
 | 5 Fotoğraf | 23,47–30,16 | dede tek | fotoğraf (h5, h6) | 1,42 → 1,46 | sert |
-| 6 Soru | 30,16–34,21 | Hikmet yakın | k2 | 1,45 | sert |
+| 6 Soru | 30,16–34,21 | Hikmet Bey yakın | k2 | 1,45 | sert |
 | 7 Sayaç 1 | 34,21–39,21 | park | zar | ×1,04 itme | sert |
 | 8 Sayaç 2 | 39,21–44,21 | salon | kanarya | ×1,04 itme | sert |
 | — Kesim | ≈ 44,2 | | `cevapsiz.mjs` | | |
 
 | id | Konuşan | Replik | Kelime |
 |---|---|---|---|
-| h1 | Hikmet (anlatım) | Rıfat Dede on iki torununun numarasını ezbere bilir. | 8 |
+| h1 | Hikmet Bey (anlatım) | Rıfat Dede on iki torununun numarasını ezbere bilir. | 8 |
 | r1 | Rıfat Dede | Bana rehber mi lazım? Hepsi burada! | 6 |
-| h2 | Hikmet (anlatım) | Aradığı her numarayı ezberden çevirir. | 6 |
-| h3 | Hikmet (anlatım) | Çalan telefonu da ekrana bakmadan açar. | 6 |
+| h2 | Hikmet Bey (anlatım) | Aradığı her numarayı ezberden çevirir. | 6 |
+| h3 | Hikmet Bey (anlatım) | Çalan telefonu da ekrana bakmadan açar. | 6 |
 | r2 | Rıfat Dede | Alo, buyur, dinliyorum! | 3 |
-| h4 | Hikmet (anlatım) | Ama bir tek Emre'nin numarasını bilmez. | 6 |
-| k1 | Hikmet | Rıfat Dede, Emre'nin numarası kaç? | 5 |
+| h4 | Hikmet Bey (anlatım) | Ama bir tek Emre'nin numarasını bilmez. | 6 |
+| k1 | Hikmet Bey | Rıfat Dede, Emre'nin numarası kaç? | 5 |
 | r3 | Rıfat Dede | Sıfır beş... Sıfır beş... Ötesi gelmiyor! | 6 |
-| h5 | Hikmet (anlatım) | Oysa Emre en sevdiği torunu, her gün konuşurlar. | 8 |
-| h6 | Hikmet (anlatım) | Üstelik Emre numarasını yıllardır değiştirmedi. | 5 |
-| k2 | Hikmet | Sizce dede, en sevdiği torununun numarasını neden bilmiyor? | 8 |
-| d3 | Hikmet | Buldum! Emre her gün dedesini kendisi arıyor. (arşiv) | 7 |
-| d4 | Hikmet | Dede onun numarasını hiç tuşlamadı, ekranda da görmedi. (arşiv) | 8 |
-| d6 | Hikmet | Bunu dedesini seven bir arkadaşına gönder. (arşiv) | 6 |
+| h5 | Hikmet Bey (anlatım) | Oysa Emre en sevdiği torunu, her gün konuşurlar. | 8 |
+| h6 | Hikmet Bey (anlatım) | Üstelik Emre numarasını yıllardır değiştirmedi. | 5 |
+| k2 | Hikmet Bey | Sizce dede, en sevdiği torununun numarasını neden bilmiyor? | 8 |
+| d3 | Hikmet Bey | Buldum! Emre her gün dedesini kendisi arıyor. (arşiv) | 7 |
+| d4 | Hikmet Bey | Dede onun numarasını hiç tuşlamadı, ekranda da görmedi. (arşiv) | 8 |
+| d6 | Hikmet Bey | Bunu dedesini seven bir arkadaşına gönder. (arşiv) | 6 |
 
 **Süre:** "Buldum!" öncesi 67 kelime (sınır 80). "Buldum!" 44,51 sn (sınır 48).
 

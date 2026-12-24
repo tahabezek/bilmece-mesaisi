@@ -232,7 +232,7 @@ export function build(ep, tl) {
   tm.a2 = tm.e2s + 0.3; tm.g3Kes = tm.e3 - 1.2;    // zaman atlaması, 3. gün: yanında Defne
   tm.soruKes = tm.h2 - 0.3; tm.sayac = cd0;
   const rows = [
-    { id: 'n1', ad: 'Necmi', dolgu: '#7E8460', yazi: '#FBF6EA', metin: 'Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu.', kural: true },
+    { id: 'n1', ad: 'Necmi Bey', dolgu: '#7E8460', yazi: '#FBF6EA', metin: 'Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu.', kural: true },
     { id: 'e1', ad: '1. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Ben perşembe ve cuma günleri yalan söylerim.' },
     { id: 'e2', ad: '2. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Bugün günlerden salı, çarşamba ya da pazar.' },
     { id: 'e3', ad: '3. gün', dolgu: '#F2B8A2', yazi: INK, metin: 'Ben pazartesi ve cumartesi günleri yalan söylerim.', kir: [3, 6], sayac: true },

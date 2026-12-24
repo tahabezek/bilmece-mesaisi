@@ -279,13 +279,13 @@ export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
   const tm = {
     cd, cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05,
-    h1: T('h1'), yerin: T('h1:4'), dokuz: T('h1:6'), hangi: T('h1:9'), karsida: T('h1:11'), h1s: T('h1>'),
+    h1: T('h1'), yerin: T('h1:5'), dokuz: T('h1:7'), hangi: T('h1:10'), karsida: T('h1:12'), h1s: T('h1>'),
     h2: T('h2'), tipatip: T('h2:1'), elektrik: T('h2:4'), h2yok: T('h2:6'), h2s: T('h2>'),
     c1: T('c1'), alet: T('c1:1'), iki: T('c1:4'), baglanti: T('c1:8'), onu: T('c1:11'), baska: T('c1:13'), c1s: T('c1>'),
     c2: T('c2'), bagla: T('c2:3'), etiket: T('c2:5'), ama: T('c2:6'), yalniz: T('c2:8'), binada: T('c2:10'), c2s: T('c2>'),
     h3: T('h3'), buradan: T('h3:2'), karsiya: T('h3:5'), geri: T('h3:9'), h3s: T('h3>'),
     c3: T('c3'), dokuzunu: T('c3:3'), c3s: T('c3>'),
-    q1: T('q1'), q1sence: T('q1:2'), q1nasil: T('q1:4'), q1s: T('q1>'),
+    q1: T('q1'), q1sence: T('q1:2'), q1nasil: T('q1:5'), q1s: T('q1>'),
   };
   tm.k = { kesit: tm.yerin - 0.12, depo: tm.hangi - 0.1, h2: tm.h2 - 0.3, c1: tm.c1 - 0.3, kesit2: tm.h3 - 0.3, c3: tm.c3 - 0.3 };
   const KAM = {

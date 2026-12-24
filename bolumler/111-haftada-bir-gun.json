@@ -17,7 +17,7 @@
   "Altı gün yalan, bir gün doğru.",
   "Elif hangi gün doğru söylüyor?"
  ],
- "caption": "Zeka sorusu: Necmi'nin torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"\n\nElif haftanın hangi günü doğruyu söylüyor?",
+ "caption": "Zeka sorusu: Necmi Bey'in torunu Elif bir oyun oynuyor: haftanın altı günü yalan söylüyor, yalnız bir günü doğruyu. Elif üç gün art arda ofise uğradı ve her gün bir şey söyledi. Birinci gün: \"Ben perşembe ve cuma günleri yalan söylerim.\" İkinci gün: \"Bugün günlerden salı, çarşamba ya da pazar.\" Üçüncü gün: \"Ben pazartesi ve cumartesi günleri yalan söylerim.\"\n\nElif haftanın hangi günü doğruyu söylüyor?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -113,8 +113,8 @@
  },
  "denetim": {
   "surum": 2,
-  "sha": "0e6f90a6",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #108; yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi, cevap yeniden doğrulandı. İlk kez/yeniden mühürlendi; ses dinlenmedi."
+  "sha": "d979b19f",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }

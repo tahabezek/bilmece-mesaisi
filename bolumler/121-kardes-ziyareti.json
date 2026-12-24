@@ -15,9 +15,9 @@
  ],
  "card": [
   "Kardeşi şehre inip aynı gün döner.",
-  "Necmi neden köyde kalmak zorunda?"
+  "Necmi Bey neden köyde kalmak zorunda?"
  ],
- "caption": "Zeka sorusu: Necmi şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı gün evine dönüyor. Necmi ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı gün dönebiliyor; Necmi neden köyde en az bir gece kalmak zorunda?",
+ "caption": "Zeka sorusu: Necmi Bey şehirde, kardeşi Yusuf köyde yaşıyor; ikisinin de arabası yok. Köy şehre kırk kilometre. Köyle şehir arasında günde bir kez gidip gelen tek bir minibüs var; köyün bozuk yoluna taksi girmez, başka araç da işlemez. Yusuf şehre inince işini görüp aynı gün evine dönüyor. Necmi Bey ise köye her gittiğinde, ne kadar acelesi olsa da, en az bir gece kalmak zorunda kalıyor.\n\nYusuf aynı gün dönebiliyor; Necmi Bey neden köyde en az bir gece kalmak zorunda?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -91,7 +91,7 @@
     "id": "d4",
     "who": "hikmet",
     "gap": 0.35,
-    "text": "Sabah köyden iner, akşam döner. Necmi köye ancak akşam varır."
+    "text": "Sabah köyden iner, akşam döner. Necmi Bey köye ancak akşam varır."
    },
    {
     "id": "d6",
@@ -132,13 +132,13 @@
  ],
  "cevapsiz": {
   "kesim": 44.956,
-  "kart": 55.922,
+  "kart": 56.102,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "c7fe4766",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #103 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "c67e03b6",
+  "tarih": "2026-12-25",
+  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
  }
 }
