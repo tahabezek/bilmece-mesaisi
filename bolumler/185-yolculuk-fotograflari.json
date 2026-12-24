@@ -128,5 +128,7 @@
   "sha": "9a320ae6",
   "tarih": "2026-12-19",
   "not": "19 Ara: ilk üretim (rozet #113). Otomatik kapılar geçti; kareler gözle kontrol edildi (telefon ekranı ve çekilen şey hiç görünmüyor, cevap sızmıyor). Ses dinlenmedi; bağımsız göz yapılmadı."
- }
+ },
+ "disabled": true,
+ "disabledNote": "2026-12-24: panelden sıradan çıkarıldı"
 }
