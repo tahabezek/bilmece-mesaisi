@@ -1648,16 +1648,19 @@
     "2026-12-25T17:00Z": {
       "episode": "228-her-gece-oda-degistiren-necmi",
       "media": "v/228-her-gece-oda-degistiren-necmi-357f2ff1.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-24T21:40:47.284Z",
       "postId": "6b2d919c61e424a9f8bd9f6b",
       "dueAt": "2026-12-25T17:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b2d91a59b795f9a8dc95915",
-        "status": "scheduled",
-        "dueAt": "2026-12-25T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-25T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/KIiagg_kIbM"
+      },
+      "sentAt": "2026-12-25T17:06:02.599Z",
+      "link": "https://www.instagram.com/reel/DhYRVDSgLXf/"
     },
     "2026-12-26T17:00Z": {
       "episode": "224-bes-cizgili-cetvel",
@@ -1671,6 +1674,19 @@
         "postId": "6b2d91ed9b795f9a8dc96a4c",
         "status": "scheduled",
         "dueAt": "2026-12-26T17:00:00.000Z"
+      }
+    },
+    "2026-12-27T17:00Z": {
+      "episode": "206-sihirbazin-gosterisi",
+      "media": "v/206-sihirbazin-gosterisi-c94bcc3a.mp4",
+      "status": "scheduled",
+      "at": "2026-12-25T17:59:19.734Z",
+      "postId": "6b2eaf4b20526577bb706f83",
+      "dueAt": "2026-12-27T17:00:00.000Z",
+      "yt": {
+        "postId": "6b2eaf50b153ef714d434e00",
+        "status": "scheduled",
+        "dueAt": "2026-12-27T17:00:00.000Z"
       }
     }
   }
