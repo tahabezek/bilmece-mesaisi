@@ -1665,16 +1665,19 @@
     "2026-12-26T17:00Z": {
       "episode": "224-bes-cizgili-cetvel",
       "media": "v/224-bes-cizgili-cetvel-30aea2af.mp4",
-      "status": "scheduled",
+      "status": "sent",
       "at": "2026-12-24T21:42:08.359Z",
       "postId": "6b2d91ec17c09749fe21b241",
       "dueAt": "2026-12-26T17:00:00.000Z",
       "note": "elle (--simdi)",
       "yt": {
         "postId": "6b2d91ed9b795f9a8dc96a4c",
-        "status": "scheduled",
-        "dueAt": "2026-12-26T17:00:00.000Z"
-      }
+        "status": "sent",
+        "dueAt": "2026-12-26T17:00:00.000Z",
+        "link": "https://www.youtube.com/shorts/clmpI8PS3zU"
+      },
+      "sentAt": "2026-12-26T17:10:25.415Z",
+      "link": "https://www.instagram.com/reel/Dha2WcqpZfJ/"
     },
     "2026-12-27T17:00Z": {
       "episode": "206-sihirbazin-gosterisi",
