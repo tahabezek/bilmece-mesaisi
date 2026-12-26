@@ -1688,8 +1688,9 @@
       "dueAt": "2026-12-27T17:00:00.000Z",
       "yt": {
         "postId": "6b2eaf50b153ef714d434e00",
-        "status": "scheduled",
-        "dueAt": "2026-12-27T17:00:00.000Z"
+        "status": "skipped",
+        "dueAt": "2026-12-27T17:00:00.000Z",
+        "note": "27 Ara: kullanıcı kararıyla YouTube durduruldu, kanal Buffer'dan kaldırıldı"
       }
     },
     "2026-12-28T17:00Z": {
@@ -1701,8 +1702,9 @@
       "dueAt": "2026-12-28T17:00:00.000Z",
       "yt": {
         "postId": "6b2ff3279150bd720ac5d082",
-        "status": "scheduled",
-        "dueAt": "2026-12-28T17:00:00.000Z"
+        "status": "skipped",
+        "dueAt": "2026-12-28T17:00:00.000Z",
+        "note": "27 Ara: kullanıcı kararıyla YouTube durduruldu, kanal Buffer'dan kaldırıldı"
       }
     }
   }

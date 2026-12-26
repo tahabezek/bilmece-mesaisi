@@ -16,7 +16,7 @@
   "mediaKeepDays": 4,
   "shareToFeed": true,
   "lowBacklogWarnDays": 3,
-  "youtube": {
+  "youtube_kapali": {
     "channelId": "6aec6401e29c69a1716dce3e",
     "categoryId": "24",
     "privacy": "public",
