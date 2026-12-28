@@ -43,11 +43,18 @@ export async function channelHealth(channelId) {
 
 // Kanalın belirli zaman aralığındaki gönderileri (zamanlanmış, gönderiliyor, gönderildi, hata)
 export async function postsBetween(organizationId, channelId, startISO, endISO) {
-  const d = await gql(`query($in: PostsInput!) { posts(input: $in) { edges { node {
-      id status dueAt sentAt text externalLink error { message } } } } }`,
-    { in: { organizationId, filter: { channelIds: [channelId], dueAt: { start: startISO, end: endISO },
-      status: ['scheduled', 'sending', 'sent', 'error', 'needs_approval', 'draft'] } } });
-  return (d.posts.edges || []).map(e => e.node);
+  // Sayfalı tek sorgu (sayfa başı 50). 28 Ara 2026: aralığı 2 günlük parçalara bölmek çalışma başına 12+ istek
+  // harcıyor, Buffer'ın 30 günde 3000 istek sınırını bitiriyordu.
+  const out = []; let after = null;
+  do {
+    const d = await gql(`query($in: PostsInput!, $after: String) { posts(input: $in, first: 50, after: $after) { pageInfo { hasNextPage endCursor } edges { node {
+        id status dueAt sentAt text externalLink error { message } } } } }`,
+      { after, in: { organizationId, filter: { channelIds: [channelId], dueAt: { start: startISO, end: endISO },
+        status: ['scheduled', 'sending', 'sent', 'error', 'needs_approval', 'draft'] } } });
+    out.push(...(d.posts.edges || []).map(e => e.node));
+    after = d.posts.pageInfo?.hasNextPage ? d.posts.pageInfo.endCursor : null;
+  } while (after);
+  return out;
 }
 
 export async function createReel({ channelId, text, videoUrl, dueAtISO, thumbnailOffsetMs, shareToFeed = true }) {

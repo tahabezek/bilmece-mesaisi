@@ -88,13 +88,9 @@ function bolumOf(text) {
   const n = norm(text);
   return allEpisodes().find(e => { const c = norm(e.caption).slice(0, 140); return c.length > 20 && n.startsWith(c); }) || null;
 }
-// Kanalın -2 gün … +21 gün aralığındaki canlı gönderileri (hata ve taslak hariç). Sayfa sınırına takılmamak için 2 günlük parçalar.
+// Kanalın -2 gün … +21 gün aralığındaki canlı gönderileri (hata ve taslak hariç). postsBetween sayfalı olduğu için tek çağrı yeter.
 async function bufferPosts(now) {
-  const out = [], start = now.getTime() - 2 * 86400e3, end = now.getTime() + 21 * 86400e3;
-  for (let a = start; a < end; a += 2 * 86400e3) {
-    const part = await postsBetween(cfg.organizationId, cfg.channelId, new Date(a).toISOString(), new Date(Math.min(a + 2 * 86400e3, end)).toISOString());
-    out.push(...part);
-  }
+  const out = await postsBetween(cfg.organizationId, cfg.channelId, new Date(now.getTime() - 2 * 86400e3).toISOString(), new Date(now.getTime() + 21 * 86400e3).toISOString());
   const seen = new Set();
   return out.filter(p => !seen.has(p.id) && seen.add(p.id) && ['scheduled', 'sending', 'sent', 'needs_approval'].includes(p.status));
 }
