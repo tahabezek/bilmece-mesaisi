@@ -1706,6 +1706,22 @@
         "dueAt": "2026-12-28T17:00:00.000Z",
         "note": "27 Ara: kullanıcı kararıyla YouTube durduruldu, kanal Buffer'dan kaldırıldı"
       }
+    },
+    "2026-12-29T17:00Z": {
+      "episode": "215-alti-ortagin-anlasmasi",
+      "status": "scheduled",
+      "at": "2026-12-28T20:22:36.827Z",
+      "dueAt": "2026-12-29T17:00:00.000Z",
+      "elle": true,
+      "note": "28 Ara: Buffer API kotası bittiği için Buffer sitesinden elle kuruldu (10 MB altına yeniden sıkıştırılmış kopya yüklendi); postId yok"
+    },
+    "2026-12-30T17:00Z": {
+      "episode": "121-kardes-ziyareti",
+      "status": "scheduled",
+      "at": "2026-12-28T20:22:36.827Z",
+      "dueAt": "2026-12-30T17:00:00.000Z",
+      "elle": true,
+      "note": "28 Ara: Buffer API kotası bittiği için Buffer sitesinden elle kuruldu (10 MB altına yeniden sıkıştırılmış kopya yüklendi); postId yok"
     }
   }
 }
