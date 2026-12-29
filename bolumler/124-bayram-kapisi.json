@@ -36,11 +36,18 @@
     "not": "Elif sözsüz merdiveni gösterir, iki çocuk başını sallar; çocuklar seslendirilmez (YAYIN_KURALLARI [G])"
    },
    {
+    "id": "hb",
+    "who": "hikmet",
+    "gap": 0.9,
+    "text": "Bilmeceyle mi söylüyorsunuz? Peki.",
+    "not": "Emir kâğıdı uzatır; Hikmet Bey alır, bakar, gülümser"
+   },
+   {
     "id": "he",
     "who": "hikmet",
-    "gap": 1.5,
+    "gap": 0.7,
     "text": "Elif yazmış: Benim kaç kız kardeşim varsa, o kadar erkek kardeşim var.",
-    "not": "Emir kâğıdı uzatır, Hikmet Bey alıp okur"
+    "not": "Hikmet Bey kâğıttan okur"
    },
    {
     "id": "hr",
@@ -90,7 +97,7 @@
   ],
   [
    "swish",
-   "he-1.4"
+   "hb-0.35"
   ],
   [
    "swish",
@@ -122,14 +129,14 @@
   "Kaç kız, kaç erkek kardeşler?"
  ],
  "cevapsiz": {
-  "kesim": 30.998,
-  "kart": 34.928,
+  "kesim": 33.726,
+  "kart": 37.656,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "8efde4fc",
-  "tarih": "2026-12-29",
-  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
+  "sha": "36830162",
+  "tarih": "2026-12-30",
+  "not": "30 Ara: gerekçe repliği eklendi (kısıtın/kâğıdın nedeni)"
  }
 }

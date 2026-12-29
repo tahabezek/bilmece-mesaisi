@@ -296,7 +296,7 @@ const KAM = {
 };
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const tm = { cd, cd0, buldum: T('d3'), c0: T('c0'), a1: T('a1'), a2: T('a2'), a2b: T('a2b'), c1: T('c1'), c1s: T('c1>'), h1: T('h1'), h1s: T('h1>'), a3: T('a3'), a3kesin: T('a3:7'), q1: T('q1'), hic: T('c1:6'), degis: T('h1:14') };
+  const tm = { cd, cd0, buldum: T('d3'), c0: T('c0'), a1: T('a1'), a2: T('a2'), a2b: T('a2b'), c1: T('c1'), c1s: T('c1>'), h1: T('h1'), h1s: T('h1>'), a3: T('a3'), a3kesin: T('a3:7'), q1: T('q1'), hic: T('c1:6'), degis: T('h1:18'), gece: T('h1:1'), yedi: T('h1:3') + 0.38 };   // "yedi": whisper bu kelimeyi geç bağladı; ölçülen durağa göre "yalnız"dan 0,38 sn sonra
   tm.vur1 = T('c0') + 0.02; tm.vur2 = T('c0:3') - 0.05;           // açılış: iki vuruş ("Bu cihaz…" ve "…yalan")
   tm.gen = tm.a1 - 0.15;
   tm.ins1 = T('a1:6') - 0.09;                                     // "…aradığımız madde var": tezgâh planı
@@ -314,10 +314,10 @@ export function build(ep, tl) {
   tm.titre = T('c1:4') - 0.04;                                    // "yanlış": ekran bir kez ters döner
   tm.necK = tm.hic - 0.1;                                         // "hiç yanılmayabilir de."
   tm.hikK = tm.h1 - 0.16; tm.sifir = tm.hikK;
-  tm.liste = T('h1:4') - 0.08;                                    // "Hangi teste…": yedi boş satır
-  tm.tik = [0, 1, 2, 3, 4, 5, 6].map(i => T('h1:4') + 0.32 + i * (T('h1:8') + 0.35 - T('h1:4') - 0.32) / 6);
-  tm.kalemGir = T('h1:10') - 0.3;                                 // "baştan": Defne Hanım'ın kalemi gelir
-  tm.iki = T('h1:12') - 0.08;                                     // "sonuçlara bakıp değiştirmek yok"
+  tm.liste = T('h1:8') - 0.08;                                    // "Hangi teste…": yedi boş satır
+  tm.tik = [0, 1, 2, 3, 4, 5, 6].map(i => T('h1:8') + 0.32 + i * (T('h1:12') + 0.35 - T('h1:8') - 0.32) / 6);
+  tm.kalemGir = T('h1:14') - 0.3;                                 // "akşamdan": Defne Hanım'ın kalemi gelir
+  tm.iki = T('h1:16') - 0.08;                                     // "sonuçlara bakıp değiştirmek yok"
   tm.soru = tm.q1 - 0.15;
   tm.dok = [cd0 + 2.3, cd0 + 2.75, cd0 + 6.9];                    // sayaçta Necmi Bey cihazı tornavidayla yoklar (ekran değişmez)
   const S = { T, tl, ep, tm, cd, cd0, son: T('d6>') + 0.095, buldum: tm.buldum };
@@ -378,11 +378,13 @@ function sahne(K, t, S, id) {
     H.onayla(dp, t, tm.c1s - 0.5, 1, 0.45);
   }
   if (id === 'hik') {
-    // "Yedi test hakkın var.": Hikmet Bey panoyu kaldırır (arkası kameraya); Defne Hanım ona bakar
-    const k = W(t, tm.h1 - 0.05, 0.34);
+    // "Cihaz gece çalışıyor,": Hikmet Bey sol eliyle cihazı gösterir; "yalnız yedi testlik yeri var.": yedi satırlık panoyu kaldırır (arkası kameraya)
+    const g = pIn(t, tm.gece - 0.25, tm.yedi - 0.45, 0.3), k = W(t, tm.yedi - 0.2, 0.34);
+    if (g > 0.01) { hO.L = [kar(asagi(HK, hp, 'L'), [X[HK] - 150, 1120], g), 1, 'B']; if (g > 0.6) hIsaret = CIHAZ; }
     hO.R = [kar([X[HK] + 44, 1165], [X[HK] + 150, 1085], k), 1, 'B']; hPano = lerp(0.08, -0.05, k);
-    hp.expr = IF.dikkat; hp.head.look = bakF(BAS[HK], BAS[DF]); H.onayla(hp, t, tm.h1 + 0.55, 1, 0.4);
-    dp.expr = IF.dikkat; dp.head.look = bakF(BAS[DF], BAS[HK]); dp.head.tilt = 3;
+    hp.expr = IF.dikkat; H.onayla(hp, t, tm.yedi + 0.5, 1, 0.4);
+    hp.head.look = iz([[0, bakF(BAS[HK], BAS[DF])], [tm.gece - 0.2, bakF(BAS[HK], CIHAZ, 700, 500), 0.3], [tm.yedi - 0.4, bakF(BAS[HK], BAS[DF]), 0.3]], t);
+    dp.expr = IF.dikkat; dp.head.look = iz([[0, bakF(BAS[DF], BAS[HK])], [tm.gece, bakF(BAS[DF], CIHAZ), 0.3], [tm.yedi - 0.3, bakF(BAS[DF], BAS[HK]), 0.3]], t); dp.head.tilt = 3;
   }
   if (id === 'iki' || son) {
     // "sonuçlara bakıp değiştirmek yok.": Hikmet Bey parmak sallar; pano ve kalem Defne Hanım'da
@@ -447,7 +449,7 @@ function kart(K, s, t, a) {
   c.save(); c.translate(505, 335); c.scale(u, u); c.font = `800 ${b}px Rubik`; const w = c.measureText(s).width + 56;
   c.beginPath(); c.roundRect(-w / 2, -48, w, 96, 48); c.fillStyle = C.koyu; c.fill(); K.text(s, 0, b * 0.35, b, C.krem, 800); c.restore();
 }
-const BOLUK = { a1: [0, 4], c1: [0, 6], h1: [0, 4, 9, 12], a3: [0, 5], q1: [0, 3] };   // altyazı parçaları: kelimenin anında değişir
+const BOLUK = { a1: [0, 4], c1: [0, 6], h1: [0, 3, 8, 13, 16], a3: [0, 5], q1: [0, 3] };   // altyazı parçaları: kelimenin anında değişir
 function parca(q, t) {
   const BOL = BOLUK[q.line.id]; if (!BOL) return q; const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < BOL.length && t >= w[BOL[k + 1]].t0 - 0.04) k++;
   const a = k ? w[BOL[k]].t0 - 0.04 : q.line.t0 - 0.04, b = BOL[k + 1] ? w[BOL[k + 1]].t0 - 0.04 : q.line.t1 + 0.3; return { ...q, text: kel.slice(BOL[k], BOL[k + 1]).join(' '), age: t - a, left: b - t };

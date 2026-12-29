@@ -283,93 +283,113 @@
   "dur": 4.06
  },
  "h1": {
-  "key": "43f70b6c1769",
-  "trimmed": "43f70b6c1769",
-  "wkey": "43f70b6c1769",
-  "heard": "7 test hakkınız var. Hangi teste hangi numuneler girecek? Hepsini baştan yazacaksınız. Sonuçlara bakıp değiştirmek yok.",
+  "key": "43c22552ffe7",
+  "trimmed": "43c22552ffe7",
+  "wkey": "43c22552ffe7",
+  "heard": "Cihaz gece çalışıyor. Yalnız 7 testik yeri var. Hangi teste hangi numuneler girecek? Hepsini akşamdan yazacaksınız, sonuçlara bakıp değiştirmek yok.",
   "words": [
    {
-    "w": "Yedi",
+    "w": "Cihaz",
     "t0": 0.0,
-    "t1": 0.26
+    "t1": 0.48
    },
    {
-    "w": "test",
-    "t0": 0.26,
-    "t1": 0.52
+    "w": "gece",
+    "t0": 0.48,
+    "t1": 0.62
    },
    {
-    "w": "hakkınız",
-    "t0": 0.52,
-    "t1": 1.0
+    "w": "çalışıyor,",
+    "t0": 0.62,
+    "t1": 1.36
+   },
+   {
+    "w": "yalnız",
+    "t0": 1.62,
+    "t1": 2.0
+   },
+   {
+    "w": "yedi",
+    "t0": 2.76,
+    "t1": 3.0
+   },
+   {
+    "w": "testlik",
+    "t0": 3.0,
+    "t1": 3.208
+   },
+   {
+    "w": "yeri",
+    "t0": 3.208,
+    "t1": 3.416
    },
    {
     "w": "var.",
-    "t0": 1.0,
-    "t1": 1.64
+    "t0": 3.416,
+    "t1": 3.52
    },
    {
     "w": "Hangi",
-    "t0": 1.64,
-    "t1": 2.06
+    "t0": 3.52,
+    "t1": 3.9
    },
    {
     "w": "teste",
-    "t0": 2.06,
-    "t1": 2.3
+    "t0": 3.9,
+    "t1": 4.12
    },
    {
     "w": "hangi",
-    "t0": 2.3,
-    "t1": 2.78
+    "t0": 4.12,
+    "t1": 4.62
    },
    {
     "w": "numuneler",
-    "t0": 2.78,
-    "t1": 3.28
+    "t0": 4.62,
+    "t1": 5.12
    },
    {
     "w": "girecek,",
-    "t0": 3.28,
-    "t1": 3.86
+    "t0": 5.12,
+    "t1": 5.7
    },
    {
     "w": "hepsini",
-    "t0": 4.02,
-    "t1": 4.48
+    "t0": 5.88,
+    "t1": 6.36
    },
    {
-    "w": "baştan",
-    "t0": 4.48,
-    "t1": 4.92
+    "w": "akşamdan",
+    "t0": 6.36,
+    "t1": 6.92
    },
    {
     "w": "yazacaksınız;",
-    "t0": 4.92,
-    "t1": 5.84
+    "t0": 6.92,
+    "t1": 7.78
    },
    {
     "w": "sonuçlara",
-    "t0": 5.96,
-    "t1": 6.56
+    "t0": 7.98,
+    "t1": 8.56
    },
    {
     "w": "bakıp",
-    "t0": 6.56,
-    "t1": 6.88
+    "t0": 8.56,
+    "t1": 8.88
    },
    {
     "w": "değiştirmek",
-    "t0": 6.88,
-    "t1": 7.6
+    "t0": 8.88,
+    "t1": 9.6
    },
    {
     "w": "yok.",
-    "t0": 7.6,
-    "t1": 7.72
+    "t0": 9.6,
+    "t1": 9.72
    }
   ],
-  "dur": 7.888
+  "dur": 9.888
  },
  "a3": {
   "key": "1d31c192010a",

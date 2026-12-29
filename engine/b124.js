@@ -114,9 +114,9 @@ const DUR = [12, 158];
 const EX2 = 532, UZ = [644, 1200], HM = [700, 1192], OKU = [866, 1172], KON = [898, 1186];
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const S = { T, tl, tlS: tl, ep, cd, cd0, son: T('d6>') + 0.095, h1: T('h1'), hm: T('hm'), bek: T('hm:3'), hms: T('hm>'), he: T('he'), hes: T('he>'), hr: T('hr'), hrs: T('hr>'), q1: T('q1'), kac: T('q1:4'), q1s: T('q1>') };
+  const S = { T, tl, tlS: tl, ep, cd, cd0, son: T('d6>') + 0.095, h1: T('h1'), hm: T('hm'), bek: T('hm:3'), hms: T('hm>'), hb: T('hb'), peki: T('hb:3'), hbs: T('hb>'), he: T('he'), hes: T('he>'), hr: T('hr'), hrs: T('hr>'), q1: T('q1'), kac: T('q1:4'), q1s: T('q1>') };
   S.p1 = S.hm - 0.14; S.p3 = S.hms + 0.05; S.p4 = S.hr - 0.2; S.p5 = S.q1 + 0.2; S.p6 = cd0;
-  S.tV = S.p3 + 0.85; S.tB = S.tV + 0.2; S.tK = S.q1 + 0.1;   // iki el kâğıtta · Emir bırakır · konsola bırakma başlar
+  S.tV = S.p3 + 0.6; S.tB = S.tV + 0.18; S.tK = S.q1 + 0.1;   // iki el kâğıtta · Emir bırakır · konsola bırakma başlar
   // Hikmet Bey'in sağ eli sayaçta: kapalı formüllü iz (her hedef değişimi bir anahtar)
   const yv = i => [TABAK[0] + YUVA[i][0], TABAK[1] + YUVA[i][1] - 14], el = [[0, BEK]];
   for (const [a, yon, i] of OLAY) { const t = cd0 + a; if (yon > 0) el.push([t - 0.5, AL, 0.42], [t, yv(i), 0.5, ease.state, 34], [t + 0.68, BEK, 0.4]); else el.push([t - 0.5, yv(i), 0.42], [t, AL, 0.5, ease.state, 34], [t + 0.68, BEK, 0.4]); }
@@ -138,7 +138,7 @@ function oyun(K, t, S, { hik = true, cocuk = true, elif = true } = {}) {
 
   // ——— Emir: kâğıdı vermek için iki yan adımla yaklaşır, soruya kadar orada kalır ———
   const m = kisi(EM, { expr: IF.tebessum }), yakin = t >= S.p3 && t < S.p5;
-  if (yakin) H.yanAdim(m, t, { t0: S.p3, x0: X[EM], x1: EX2, adim: 2 }); else if (t >= S.p5) H.yanAdim(m, t, { t0: S.p5 + 0.1, x0: EX2, x1: X[EM], adim: 2 });
+  if (yakin) H.yanAdim(m, t, { t0: S.p3, x0: X[EM], x1: EX2, adim: 1 }); else if (t >= S.p5) H.yanAdim(m, t, { t0: S.p5 + 0.1, x0: EX2, x1: X[EM], adim: 2 });
   const EMH = [m.x, BAS[EM][1]], uzan = 1 - W(t, 0.3, 0.45);   // kare 0: eli tabağa uzanmış; "Durun" ile geri çeker
   m.head.look = bak(EMH, HH); if (uzan > 0.4) m.head.look = bak(EMH, TABAK);
   // ——— Elif ———
@@ -148,6 +148,9 @@ function oyun(K, t, S, { hik = true, cocuk = true, elif = true } = {}) {
   if (t >= S.p3 && t < S.p4) {   // "Elif yazmış": Elif kıkırdar, sonunda başını sallar
     e.head.look = t < S.he ? bak(ELH, [EX2 + 100, 1200]) : bak(ELH, HH); e.expr = mixE(IF.tebessum, IF.sinsi, pIn(t, S.he, S.hes - 0.9, 0.3)); e.y -= hop(S.he + 0.15); H.onayla(e, t, S.hes - 0.75, 2, 0.34);
     m.head.look = t < S.tB + 0.3 ? bak(EMH, UZ) : bak(EMH, HH);
+    // "Bilmeceyle mi söylüyorsunuz? Peki.": iki çocuk sırıtır, "Peki"de başını sallar
+    const sir = pIn(t, S.hb + 0.35, S.he - 0.1, 0.25, 0.25); if (sir > 0) { e.expr = mixE(e.expr, IF.gulus, sir); m.expr = mixE(IF.tebessum, IF.gulus, sir); if (t < S.he) e.head.look = [lerp(e.head.look[0], bak(ELH, HH)[0], sir), lerp(e.head.look[1], bak(ELH, HH)[1], sir)]; }
+    e.y -= hop(S.hb + 0.5, 0.8); H.onayla(e, t, S.peki - 0.05, 2, 0.3); H.onayla(m, t, S.peki + 0.05, 2, 0.3);
   }
   // "Emir yazmış": Emir utanır, yere bakar; sonra kâğıdı parmağıyla gösterir, sonunda başını sallar. Ablası ona bakıp güler
   const utan = pIn(t, S.hr + 0.05, S.hr + 1.25, 0.25, 0.3), goster = pIn(t, S.hr + 1.45, S.hrs - 0.55, 0.3, 0.3);
@@ -167,9 +170,9 @@ function oyun(K, t, S, { hik = true, cocuk = true, elif = true } = {}) {
   const okur = t >= S.tB + 0.3 && t < S.tK;
   if (t >= S.p3 && t < S.tB + 0.3) { h.head.look = bak(BAS[HK], UZ, 300, 330); h.expr = IF.merak; }
   if (okur) {   // okur; ilk cümleden sonra Elif'e bakar; ikinci cümlede kaşı kalkar; soru öncesi kâğıttan çocuklara bakıp düşünür
-    const b = pIn(t, S.hes - 0.45, S.hr - 0.25, 0.25), d1 = W(t, S.hrs + 0.02, 0.25), d2 = W(t, S.hrs + 0.4, 0.25), lk = bak(BAS[HK], [OKU[0] - 20, OKU[1] - 50], 300, 330), ce = bak(BAS[HK], ELH), cm = bak(BAS[HK], EMH), w = Math.max(b, d1);
-    h.head.look = [lerp(lerp(lk[0], ce[0], w), cm[0], d2), lerp(lerp(lk[1], ce[1], w), cm[1], d2)];
-    h.expr = t < S.hr - 0.25 ? mixE(IF.tebessum, IF.sinsi, b) : mixE(mixE(IF.tebessum, IF.kas, pIn(t, S.hr + 1.2, S.hrs + 0.3, 0.3, 0.2)), IF.dusun2, d1); h.head.tilt = lerp(4, -6, d1); }
+    const b = pIn(t, S.hes - 0.45, S.hr - 0.25, 0.25), d1 = W(t, S.hrs + 0.02, 0.25), d2 = W(t, S.hrs + 0.4, 0.25), lk = bak(BAS[HK], [OKU[0] - 20, OKU[1] - 50], 300, 330), ce = bak(BAS[HK], ELH), cm = bak(BAS[HK], EMH), w = Math.max(b, d1), g = pIn(t, S.peki - 0.3, S.he - 0.3, 0.22, 0.22), d3 = Math.max(d2, g);   // g: "Peki"de kâğıttan çocuklara bakar
+    h.head.look = [lerp(lerp(lk[0], ce[0], w), cm[0], d3), lerp(lerp(lk[1], ce[1], w), cm[1], d3)];
+    h.expr = t < S.he - 0.2 ? mixE(IF.tebessum, IF.gulus, g) : t < S.hr - 0.25 ? mixE(IF.tebessum, IF.sinsi, b) : mixE(mixE(IF.tebessum, IF.kas, pIn(t, S.hr + 1.2, S.hrs + 0.3, 0.3, 0.2)), IF.dusun2, d1); h.head.tilt = lerp(4, -6, d1); }
   if (t >= S.tK && !say) { const k = W(t, S.kac - 0.25, 0.35); h.head.look = [lerp(lerp(0.5, -0.42, don), -0.78, k), lerp(0.5, 0.3, k)]; h.expr = mixE(IF.dusun, IF.merak, k); h.head.tilt = lerp(3, -5, k); }
   if (say) {
     elR = H.iz(S.el, t); elW = 1;
@@ -192,7 +195,7 @@ function oyun(K, t, S, { hik = true, cocuk = true, elif = true } = {}) {
     if (gos > 0.5) e.elYok = 'L';
     if (elif) { const a = H.oyna(K, t, null, EL, e); yaka(K, e); kese(K, [a.handR[0], a.handR[1] - 4], 0.9); a.tut('R'); if (gos > 0.5) a.isaret('L', [X[EL] - 520, 1420]); }
     if (uzan > 0) H.reach(EM, m, 'R', [TABAK[0] - 40, TABAK[1] - 20], uzan, 'A');
-    if (yakin) H.reach(EM, m, 'R', UZ, W(t, S.p3 + 0.3, 0.4) * (1 - W(t, S.tB, 0.3)), 'A');
+    if (yakin) H.reach(EM, m, 'R', UZ, W(t, S.p3 + 0.12, 0.36) * (1 - W(t, S.tB, 0.3)), 'A');
     if (goster > 0 && t >= S.p4) { H.reach(EM, m, 'R', [m.x + 96, 1268], goster, 'A'); if (goster > 0.5) m.elYok = 'R'; }
     mc = H.oyna(K, t, null, EM, m); if (goster > 0.5 && t >= S.p4) mc.isaret('R', [OKU[0], OKU[1] - 30]);
   }

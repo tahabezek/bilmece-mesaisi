@@ -69,7 +69,7 @@
     "id": "h1",
     "who": "hikmet",
     "gap": 0.45,
-    "text": "Yedi test hakkınız var. Hangi teste hangi numuneler girecek, hepsini baştan yazacaksınız; sonuçlara bakıp değiştirmek yok."
+    "text": "Cihaz gece çalışıyor, yalnız yedi testlik yeri var. Hangi teste hangi numuneler girecek, hepsini akşamdan yazacaksınız; sonuçlara bakıp değiştirmek yok."
    },
    {
     "id": "a3",
@@ -179,7 +179,7 @@
   ],
   [
    "swish",
-   "h1:10-0.2"
+   "h1:14-0.2"
   ]
  ],
  "v4": true,
@@ -203,14 +203,15 @@
   "Maddeli şişeyi nasıl kesin bulur?"
  ],
  "cevapsiz": {
-  "kesim": 49.256,
-  "kart": 52.866,
+  "kesim": 51.256,
+  "kart": 54.866,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "72208b04",
-  "tarih": "2026-12-29",
-  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
- }
+  "sha": "871bc7c6",
+  "tarih": "2026-12-30",
+  "not": "30 Ara: gerekçe repliği eklendi (kısıtın/kâğıdın nedeni)"
+ },
+ "buldumSinir": 56
 }

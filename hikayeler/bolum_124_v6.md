@@ -14,7 +14,8 @@ Metin: koordinatörün 29 Ara düzeltme turu (kelimesi kelimesine). Çocuk karak
 |---|---|---|---|
 | 1 | Grup planı (1,26x) | Kare 0'da kapı kanadı açılıyor; Hikmet Bey sol elinde boş tabak, sağ eliyle "durun" der. Emir'in eli tabağa uzanmış, geri çeker | Durun, kaç kardeşsiniz siz? |
 | 2 | İki çocuk + merdiven tarafı (1,45x) | Elif sözsüz, sol koluyla merdiven boşluğunu gösterir; boşluk yarım duvarla kapalı, boş. "Bekliyor"da iki çocuk başını sallar | Ötekiler aşağıda mı bekliyor? |
-| 3 | Grup planı (1,24x, yavaş itme; 3–5 tek plan) | Emir iki yan adımla yaklaşır, katlı kâğıdı uzatır; Hikmet Bey sağ eliyle alır, açar, okur. Elif kıkırdar, cümlenin sonunda başını sallar; Hikmet Bey ona bakar | Elif yazmış: Benim kaç kız kardeşim varsa, o kadar erkek kardeşim var. |
+| 3a | Grup planı (1,24x, yavaş itme; 3a–5 tek plan) | Emir tek adımla yaklaşır, katlı kâğıdı uzatır; Hikmet Bey sağ eliyle alır, açıp bakar, gülümser; "Peki"de çocuklara bakar. İki çocuk sırıtır, başını sallar | Bilmeceyle mi söylüyorsunuz? Peki. |
+| 3b | Aynı plan | Hikmet Bey kâğıttan okur. Elif kıkırdar, cümlenin sonunda başını sallar; Hikmet Bey ona bakar | Elif yazmış: Benim kaç kız kardeşim varsa, o kadar erkek kardeşim var. |
 | 4 | Aynı grup planı (kesme yok) | Hikmet Bey okumayı sürdürür; Emir kıkırdar, sonunda başını sallar; Hikmet Bey ona bakar | Emir yazmış: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar. |
 | 5 | Aynı grup planı (kesme yok) | Emir yerine döner; Hikmet Bey kâğıdı konsola bırakır, boş tabağa bakar, sonra çocuklara döner | Şekeri ona göre koyacağım. Kaç kız, kaç erkeksiniz siz? |
 | 6 | Grup planı (1,27x); kamera yayla aşağı iner, doğrusal itme | 10 sn sayaç: Hikmet Bey kâseden tabağa bir şeker koyar, bir daha koyar, çocuklara bakar, ikisini de geri alır, yine kâseye uzanıp bekler. Çocuklar eli izler, birbirine bakıp kıkırdar | (üst satır, 50 px) Kaç kız, kaç erkek kardeşler? |
@@ -38,20 +39,21 @@ Oyun notu (bağımsız göz turu): "Durun" eli omuz yanında kalkık avuç, kadr
 
 ## Ses
 - Yalnız Hikmet Bey: `voices.json` (Ahmet −4%, −6 Hz), satır geçersiz kılması yok. Son işlem yok.
-- Aralar: hm 0,5 · he 1,5 (kâğıdın elden ele geçmesi) · hr 0,5 · q1 0,8; d3 10,3.
+- Aralar: hm 0,5 · hb 0,9 (kâğıt elden ele) · he 0,7 · hr 0,5 · q1 0,8; d3 10,3.
 - Efekt: plan değişimlerinde ve kâğıt verilirken `swish`, tabağa konan iki şekerde `pop`.
 
 | id | Replik | sn (ölçülen) |
 |---|---|---|
 | h1 | Durun, kaç kardeşsiniz siz? | 0,12–2,13 |
 | hm | Ötekiler aşağıda mı bekliyor? | 2,63–4,50 |
-| he | Elif yazmış: Benim kaç kız kardeşim varsa, o kadar erkek kardeşim var. | 6,00–10,93 |
-| hr | Emir yazmış: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar. | 11,43–16,02 |
-| q1 | Şekeri ona göre koyacağım. Kaç kız, kaç erkeksiniz siz? | 16,82–20,82 |
-| d3 | Buldum! (arşiv, kesilir) | 31,12 |
-| d6 | Bunu kardeşi çok olan birine gönder. (arşiv, kesilir) | 32,53–34,83 |
+| hb | Bilmeceyle mi söylüyorsunuz? Peki. | 5,40–8,03 |
+| he | Elif yazmış: Benim kaç kız kardeşim varsa, o kadar erkek kardeşim var. | 8,73–13,66 |
+| hr | Emir yazmış: Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar. | 14,16–18,75 |
+| q1 | Şekeri ona göre koyacağım. Kaç kız, kaç erkeksiniz siz? | 19,55–23,55 |
+| d3 | Buldum! (arşiv, kesilir) | 33,85 |
+| d6 | Bunu kardeşi çok olan birine gönder. (arşiv, kesilir) | 35,26–37,56 |
 
-Sayaç 20,82–30,82. Kesim 31,00; kesilmiş film ≈ 33,3 sn.
+Sayaç 23,55–33,55. Kesim ≈ 33,7; kesilmiş film ≈ 36 sn.
 
 ## Döngüler
 Pencerede kayan bulut ve geçen kuş; sayaçta doğrusal kamera itmesi.
