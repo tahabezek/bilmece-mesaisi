@@ -1722,6 +1722,14 @@
       "dueAt": "2026-12-30T17:00:00.000Z",
       "elle": true,
       "note": "28 Ara: Buffer API kotası bittiği için Buffer sitesinden elle kuruldu (10 MB altına yeniden sıkıştırılmış kopya yüklendi); postId yok"
+    },
+    "2026-12-31T17:00Z": {
+      "episode": "226-on-iki-cekmece",
+      "status": "scheduled",
+      "at": "2026-12-29T21:52:35.704Z",
+      "dueAt": "2026-12-31T17:00:00.000Z",
+      "elle": true,
+      "note": "30 Ara: Buffer API kotası dolu olduğu için Buffer sitesinden elle kuruldu (10 MB altına yeniden sıkıştırılmış kopya yüklendi); postId yok"
     }
   }
 }
