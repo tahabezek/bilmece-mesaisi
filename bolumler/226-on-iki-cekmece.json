@@ -17,7 +17,7 @@
   "12 çekmece, 6 hak, tek takas",
   "Herkes kartını nasıl bulur?"
  ],
- "caption": "Zeka sorusu: Bir yarışmada 12 yarışmacı ve onlara yardım edecek bir takım kaptanı var.\nBir odada 1'den 12'ye kadar numaralandırılmış 12 çekmece bulunuyor.\nHer çekmeceye, üzerinde yarışmacılardan birinin numarası yazan bir kart rastgele yerleştiriliyor. Her numaradan yalnızca bir tane var.\nYarışmacılar odaya tek tek girerek en fazla altı çekmece açabiliyor ve kendi numaralarının yazılı olduğu kartı bulmaya çalışıyor.\nBir yarışmacı bile başarısız olursa bütün takım kaybediyor.\nTakım kaptanı yarışma başlamadan önce bütün çekmecelerin içine bakabiliyor. İsterse seçtiği iki çekmecedeki kartların yerini bir kez değiştirebiliyor.\nYarışmacılar kaptanın hangi kartları değiştirdiğini bilmiyor; kaptan çekmecelere baktıktan sonra kimseyle iletişim kuramıyor. Yarışmacılar da birbirleriyle iletişim kuramıyor, çekmecelere işaret bırakamıyor ve kartların yerini değiştiremiyor.\nHer yarışmacının ardından bütün çekmeceler yeniden kapatılıyor.\nTakım, kartlar yerleştirilmeden önce ortak bir strateji belirleyebiliyor.\nKaptan, kartlar nasıl dağıtılırsa dağıtılsın bütün yarışmacıların kendi kartını bulmasını garanti edebileceğini söylüyor.\n\n1) Takım nasıl bir strateji uygulamalıdır?\n2) Çekmece açma hakkı dörde düşse ve kaptana en fazla iki takas hakkı verilse kesin başarı yine mümkün olur muydu?",
+ "caption": "Zeka sorusu: Bir yarışmada 12 yarışmacı ve onlara yardım edecek bir takım kaptanı var.\nBir odada 1'den 12'ye kadar numaralandırılmış 12 çekmece bulunuyor.\nHer çekmeceye, üzerinde yarışmacılardan birinin numarası yazan bir kart rastgele yerleştiriliyor. Her numaradan yalnızca bir tane var.\nYarışmacılar odaya tek tek giriyor. Her biri en fazla altı çekmece açabiliyor ve kendi numaralarının yazılı olduğu kartı bulmaya çalışıyor.\nBir yarışmacı bile başarısız olursa bütün takım kaybediyor.\nTakım kaptanı yarışma başlamadan önce bütün çekmecelerin içine bakabiliyor. İsterse seçtiği iki çekmecedeki kartların yerini bir kez değiştirebiliyor.\nYarışmacılar kaptanın hangi kartları değiştirdiğini bilmiyor; kaptan çekmecelere baktıktan sonra kimseyle iletişim kuramıyor. Yarışmacılar da birbirleriyle iletişim kuramıyor, çekmecelere işaret bırakamıyor ve kartların yerini değiştiremiyor.\nKartını bulan yarışmacı kartı yerinde bırakıyor. Her yarışmacının ardından bütün çekmeceler yeniden kapatılıyor.\nTakım, kartlar yerleştirilmeden önce ortak bir strateji belirleyebiliyor.\nKaptan, kartlar nasıl dağıtılırsa dağıtılsın bütün yarışmacıların kendi kartını bulmasını garanti edebileceğini söylüyor.\n\n1) Takım nasıl bir strateji uygulamalıdır?\n2) Çekmece açma hakkı dörde düşse ve kaptana en fazla iki takas hakkı verilse kesin başarı yine mümkün olur muydu?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -37,50 +37,50 @@
    {
     "id": "h2",
     "who": "hikmet",
-    "gap": 0.4,
+    "gap": 0.28,
     "text": "Her çekmeceye rastgele bir kart konuyor. Her numara yalnız bir kartta yazılı."
    },
    {
     "id": "h3",
     "who": "hikmet",
-    "gap": 0.4,
-    "text": "Odaya tek tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder."
+    "gap": 0.28,
+    "text": "Her biriniz odaya tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder."
    },
    {
     "id": "h4",
     "who": "hikmet",
-    "gap": 0.4,
-    "text": "Her yarışmacıdan sonra çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak."
+    "gap": 0.28,
+    "text": "Kartını bulan yerine bırakır, çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak."
    },
    {
     "id": "d1",
     "who": "defne",
-    "gap": 0.4,
+    "gap": 0.28,
     "text": "Ben kaptanım. Önce bütün çekmecelere bakarım. İstersem iki çekmecenin kartlarını bir kez takas ederim."
    },
    {
     "id": "h5",
     "who": "hikmet",
-    "gap": 0.4,
+    "gap": 0.28,
     "text": "Yaptığınız takası kimse bilmeyecek. Baktıktan sonra kimseyle konuşamazsınız."
    },
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.4,
+    "gap": 0.28,
     "text": "Kartlar konmadan önce stratejiyi belirliyoruz.",
     "rate": "-8%"
    },
    {
     "id": "d2",
     "who": "defne",
-    "gap": 0.4,
+    "gap": 0.28,
     "text": "Kartlar nasıl dağılırsa dağılsın, hepiniz kartınızı bulacaksınız."
    },
    {
     "id": "q1",
     "who": "necmi",
-    "gap": 0.6,
+    "gap": 0.5,
     "text": "Altışar hakla hepimiz kartımızı nasıl buluruz?",
     "rate": "-8%"
    },
@@ -132,15 +132,15 @@
   ],
   [
    "knock",
-   "h4:3+0.05"
+   "h4:4+0.05"
   ],
   [
    "knock",
-   "h4:3+0.4"
+   "h4:4+0.4"
   ],
   [
    "knock",
-   "h4:3+0.75"
+   "h4:4+0.75"
   ],
   [
    "swish",
@@ -170,15 +170,15 @@
   "Altı hakla herkes kartını nasıl bulur?"
  ],
  "cevapsiz": {
-  "kesim": 57.668,
-  "kart": 61.528,
+  "kesim": 57.498,
+  "kart": 61.358,
   "tarih": "2026-11-20"
  },
  "buldumSinir": 62,
  "denetim": {
   "surum": 2,
-  "sha": "51646678",
-  "tarih": "2026-12-29",
-  "not": "30 Ara metin turu: replik/ara/kart düzeltmesi sonrası yeniden mühür"
+  "sha": "873c523d",
+  "tarih": "2026-12-30",
+  "not": "30 Ara: h3 'Her biriniz', h4 'Kartını bulan yerine bırakır' netleştirmesi (kullanıcı onayı); kareler gözle incelendi"
  }
 }

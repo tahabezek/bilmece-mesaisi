@@ -147,147 +147,157 @@
   "dur": 4.778
  },
  "h3": {
-  "key": "ac75abfb4b2e",
-  "trimmed": "ac75abfb4b2e",
-  "wkey": "ac75abfb4b2e",
-  "heard": "Odaya tek tek girip en fazla altı çekmece açacaksınız. Birimiz numarasını bulamazsa takım kaybeder.",
-  "words": [
-   {
-    "w": "Odaya",
-    "t0": 0.0,
-    "t1": 0.44
-   },
-   {
-    "w": "tek",
-    "t0": 0.44,
-    "t1": 0.65
-   },
-   {
-    "w": "tek",
-    "t0": 0.65,
-    "t1": 0.86
-   },
-   {
-    "w": "girip",
-    "t0": 0.86,
-    "t1": 1.26
-   },
-   {
-    "w": "en",
-    "t0": 1.26,
-    "t1": 1.44
-   },
-   {
-    "w": "fazla",
-    "t0": 1.44,
-    "t1": 1.78
-   },
-   {
-    "w": "altı",
-    "t0": 1.78,
-    "t1": 2.2
-   },
-   {
-    "w": "çekmece",
-    "t0": 2.2,
-    "t1": 2.66
-   },
-   {
-    "w": "açacaksınız.",
-    "t0": 2.66,
-    "t1": 3.44
-   },
-   {
-    "w": "Biriniz",
-    "t0": 3.78,
-    "t1": 4.24
-   },
-   {
-    "w": "numarasını",
-    "t0": 4.24,
-    "t1": 4.9
-   },
-   {
-    "w": "bulamazsa",
-    "t0": 4.9,
-    "t1": 5.58
-   },
-   {
-    "w": "takım",
-    "t0": 5.58,
-    "t1": 5.86
-   },
-   {
-    "w": "kaybeder.",
-    "t0": 5.86,
-    "t1": 6.44
-   }
-  ],
-  "dur": 6.558
- },
- "h4": {
-  "key": "fdf924eabf1b",
-  "trimmed": "fdf924eabf1b",
-  "wkey": "fdf924eabf1b",
-  "heard": "Her yarışmacıdan sonra çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak.",
+  "key": "937129106a02",
+  "trimmed": "937129106a02",
+  "wkey": "937129106a02",
+  "heard": "Her biriniz odaya tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder.",
   "words": [
    {
     "w": "Her",
     "t0": 0.0,
-    "t1": 0.22
+    "t1": 0.24
    },
    {
-    "w": "yarışmacıdan",
-    "t0": 0.22,
-    "t1": 1.04
+    "w": "biriniz",
+    "t0": 0.24,
+    "t1": 0.64
    },
    {
-    "w": "sonra",
-    "t0": 1.04,
-    "t1": 1.32
+    "w": "odaya",
+    "t0": 0.64,
+    "t1": 1.1
    },
    {
-    "w": "çekmeceler",
-    "t0": 1.32,
-    "t1": 2.18
+    "w": "tek",
+    "t0": 1.1,
+    "t1": 1.24
    },
    {
-    "w": "kapanır.",
-    "t0": 2.18,
-    "t1": 2.68
+    "w": "girip",
+    "t0": 1.24,
+    "t1": 1.66
    },
    {
-    "w": "Konuşmak,",
-    "t0": 2.94,
-    "t1": 3.54
+    "w": "en",
+    "t0": 1.66,
+    "t1": 1.86
    },
    {
-    "w": "işaret",
-    "t0": 3.78,
-    "t1": 4.24
+    "w": "fazla",
+    "t0": 1.86,
+    "t1": 2.2
    },
    {
-    "w": "bırakmak,",
-    "t0": 4.24,
-    "t1": 4.86
+    "w": "altı",
+    "t0": 2.2,
+    "t1": 2.62
    },
    {
-    "w": "kart",
-    "t0": 5.08,
+    "w": "çekmece",
+    "t0": 2.62,
+    "t1": 3.1
+   },
+   {
+    "w": "açacaksınız.",
+    "t0": 3.1,
+    "t1": 3.88
+   },
+   {
+    "w": "Biriniz",
+    "t0": 4.18,
+    "t1": 4.68
+   },
+   {
+    "w": "numarasını",
+    "t0": 4.68,
     "t1": 5.32
    },
    {
-    "w": "değiştirmek",
+    "w": "bulamazsa",
     "t0": 5.32,
-    "t1": 6.04
+    "t1": 5.98
+   },
+   {
+    "w": "takım",
+    "t0": 5.98,
+    "t1": 6.26
+   },
+   {
+    "w": "kaybeder.",
+    "t0": 6.26,
+    "t1": 6.86
+   }
+  ],
+  "dur": 6.958
+ },
+ "h4": {
+  "key": "4c4bc0f4c8a6",
+  "trimmed": "4c4bc0f4c8a6",
+  "wkey": "4c4bc0f4c8a6",
+  "heard": "Kartını bulan yerine bırakır, çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak.",
+  "words": [
+   {
+    "w": "Kartını",
+    "t0": 0.0,
+    "t1": 0.5
+   },
+   {
+    "w": "bulan",
+    "t0": 0.5,
+    "t1": 0.86
+   },
+   {
+    "w": "yerine",
+    "t0": 0.86,
+    "t1": 1.22
+   },
+   {
+    "w": "bırakır,",
+    "t0": 1.22,
+    "t1": 1.7
+   },
+   {
+    "w": "çekmeceler",
+    "t0": 1.82,
+    "t1": 2.54
+   },
+   {
+    "w": "kapanır.",
+    "t0": 2.54,
+    "t1": 3.06
+   },
+   {
+    "w": "Konuşmak,",
+    "t0": 3.3,
+    "t1": 3.92
+   },
+   {
+    "w": "işaret",
+    "t0": 4.16,
+    "t1": 4.6
+   },
+   {
+    "w": "bırakmak,",
+    "t0": 4.6,
+    "t1": 5.2
+   },
+   {
+    "w": "kart",
+    "t0": 5.44,
+    "t1": 5.68
+   },
+   {
+    "w": "değiştirmek",
+    "t0": 5.68,
+    "t1": 6.4
    },
    {
     "w": "yasak.",
-    "t0": 6.04,
-    "t1": 6.44
+    "t0": 6.4,
+    "t1": 6.78
    }
   ],
-  "dur": 6.528
+  "dur": 6.898
  },
  "d1": {
   "key": "8ad65fbcb618",

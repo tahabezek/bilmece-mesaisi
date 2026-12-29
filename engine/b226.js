@@ -193,8 +193,8 @@ export function build(ep, tl) {
     h0: T('h0'), dokunmak: T('h0:2'), h0s: T('h0>'),
     h1: T('h1'), numara: T('h1:2'), birden: T('h1:4'), h1s: T('h1>'),
     h2: T('h2'), kart: T('h2:4'), yalniz: T('h2:8'), h2s: T('h2>'),
-    h3: T('h3'), alti: T('h3:6'), cekmece3: T('h3:7'), acacak: T('h3:8'), biriniz: T('h3:9'), bulamaz: T('h3:11'), kaybeder: T('h3:13'), h3s: T('h3>'),
-    h4: T('h4'), sonra4: T('h4:2'), cekmeceler: T('h4:3'), kapanir: T('h4:4'), konusmak: T('h4:5'), isaret: T('h4:6'), kart4: T('h4:8'), h4s: T('h4>'),
+    h3: T('h3'), alti: T('h3:7'), cekmece3: T('h3:8'), acacak: T('h3:9'), biriniz: T('h3:10'), bulamaz: T('h3:12'), kaybeder: T('h3:14'), h3s: T('h3>'),
+    h4: T('h4'), sonra4: T('h4:2'), cekmeceler: T('h4:4'), kapanir: T('h4:5'), konusmak: T('h4:6'), isaret: T('h4:7'), kart4: T('h4:9'), h4s: T('h4>'),
     d1: T('d1'), once: T('d1:2'), butun: T('d1:3'), bakarim: T('d1:5'), istersem: T('d1:6'), iki: T('d1:7'), takas: T('d1:12'), d1s: T('d1>'),
     h5: T('h5'), baktiktan: T('h5:4'), konusamaz: T('h5:7'), h5s: T('h5>'),
     c1: T('c1'), konmadan: T('c1:1'), c1s: T('c1>'),
@@ -454,7 +454,7 @@ function kart(K, s, t, a) {
   c.save(); c.translate(505, 335); c.scale(u, u); c.font = `800 ${b}px Rubik`; const w = c.measureText(s).width + 60;
   c.beginPath(); c.roundRect(-w / 2, -48, w, 96, 48); c.fillStyle = C.koyu; c.fill(); K.text(s, 0, b * 0.35, b, C.krem, 800); c.restore();
 }
-const BOLUK = { h2: [0, 6], h3: [0, 9], h4: [0, 5, 8], d1: [0, 6, 10], h5: [0, 4], d2: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
+const BOLUK = { h2: [0, 6], h3: [0, 5, 10], h4: [0, 4, 6, 9], d1: [0, 6, 10], h5: [0, 4], d2: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
 function parca(q, t) {
   const BOL = BOLUK[q.line.id]; if (!BOL) return { ...q, text: q.line.text, age: t - (q.line.t0 - 0.04), left: 9 };
   const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < BOL.length && t >= w[BOL[k + 1]].t0 - 0.04) k++;
