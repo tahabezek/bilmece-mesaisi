@@ -189,11 +189,11 @@ function musteri(K, t, S, i, G) {
   const d = clamp01((1085 - p.x) / 170), s = p.s = SC[k] * (1 - 0.06 * d), f = -1; p.y = YK - 24 * d;   // eşikten içeri: biraz küçülür, yükselir
   let dok = 0, a = te - 2.6;
   if (i === 1) { const w = pIn(t, a, a + 1.75, 0.25), b = H.eklem(k, p, 'neck'); H.reach(k, p, 'R', [b[0] + f * (-0.03 + 0.07 * Math.sin(TAU * (t - a) / 0.4)) * s, b[1] + 0.04 * Math.cos(TAU * (t - a) / 0.4) * s], w, 'B'); p.head = { ...p.head, tilt: 7 * w }; dok = clamp01((t - a - 0.3) / 1.3); }
-  if (i === 0) { const a0 = te - 2.0, w = pIn(t, a0, a0 + 1.0, 0.22), u = ease.state(seg(t, a0 + 0.25, 0.5)), b = H.eklem(k, p, 'neck'); H.reach(k, p, 'R', [b[0] - f * lerp(-0.04, 0.2, u) * s, b[1] + lerp(0.03, 0.12, u) * s], w, 'B'); p.head = { ...p.head, tilt: 6 * w }; dok = 0.6 * u; }
-  if (i === 3) { const w = pIn(t, a, a + 1.4, 0.25), b = H.eklem(k, p, 'head'); H.reach(k, p, 'R', [b[0] - f * 0.4 * s, b[1] + (0.22 + 0.06 * Math.sin(TAU * (t - a) / 0.55)) * s], w, 'B'); }
+  if (false) { const a0 = te - 2.0, w = pIn(t, a0, a0 + 1.0, 0.22), u = ease.state(seg(t, a0 + 0.25, 0.5)), b = H.eklem(k, p, 'neck'); H.reach(k, p, 'R', [b[0] - f * lerp(-0.04, 0.2, u) * s, b[1] + lerp(0.03, 0.12, u) * s], w, 'B'); p.head = { ...p.head, tilt: 6 * w }; dok = 0.6 * u; }
+  if (false) { const w = pIn(t, a, a + 1.4, 0.25), b = H.eklem(k, p, 'head'); H.reach(k, p, 'R', [b[0] - f * 0.4 * s, b[1] + (0.22 + 0.06 * Math.sin(TAU * (t - a) / 0.55)) * s], w, 'B'); }
   c.save(); c.beginPath(); c.rect(G.xf, -3000, 6000, 9000); c.clip();
-  H.oyna(K, t, null, k, p); tiras(K, k, p); if (i === 2) enseBandi(K, k, p); kirpik(K, k, p, Math.round(9 - 5 * dok));
-  const dusen = DOKUL.map((q, j) => [te - q + 0.13 * i, j]); if (i === 1) for (let j = 0; j < 7; j++) dusen.push([a + 0.3 + j * 0.2, j + 4]); if (i === 0) for (let j = 0; j < 3; j++) dusen.push([te - 1.7 + j * 0.14, j + 4]);
+  H.oyna(K, t, null, k, p); tiras(K, k, p); if (i === 1) kirpik(K, k, p, Math.round(3 - 2 * dok));   // (30 Ara) ipucu kısıldı: dördünde yeni saç çizgisi, yalnız birinde yakada üç kırpık; ense bandı, dökülen kırpık ve öbür iki el oyunu yok
+  const dusen = [];
   for (const [tj, j] of dusen) { const v = t - tj; if (v < 0 || v > 0.95) continue; const b = H.eklem(k, H.yuru(k, tj, Y), 'neck'), g = 1.3 + j + 3 * v; cizik(K, b[0] + (0.08 + 0.05 * (j % 3)) * SC[k] + 45 * v, b[1] + 0.12 * SC[k] + 620 * v * v, g, H.CARDS[k].hair); }
   c.restore();
 }
@@ -230,6 +230,6 @@ function kapanis(K, t, u) {   // takip kartı: aynı cephe, Derya kapıda el sal
 export function draw(K, t, ep, tl, S) {
   if (t >= S.son) return kapanis(K, t, t - S.son);
   if (t < S.p2) p1(K, t, S); else if (t < S.p3) p2(K, t, S); else if (t < S.P0) p3(K, t, S); else if (t < S.p5) p4(K, t, S); else p5(K, t, S);
-  if (t >= S.cd0 && t < S.cd) kart(K, 'Dördü de yazıyı nasıl düz okudu?', t, S.cd0, 48);
+  if (t >= S.cd0 && t < S.cd) kart(K, 'Dört müşteri yazıyı nasıl okudu?', t, S.cd0, 48);
   altyazi(K, S, t); sayac(K, t, S);
 }

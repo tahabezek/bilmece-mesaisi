@@ -15,9 +15,9 @@
  ],
  "card": [
   "Camdaki yazı sokaktan ters.",
-  "Dördü de nasıl düz okudu?"
+  "Dört müşteri nasıl okudu?"
  ],
- "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi Bey düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi; dördü de yeni tıraş olmuştu. Hiçbiri yazıyı okumak için içeri girmemişti, yine de hepsi yazıyı düz görmüştü.\n\nTers yazıyı nasıl düz okudular?",
+ "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi Bey düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi. Hiçbiri yazıyı okumak için içeri girmemişti; dördü de kampanyayı dışarıdan görüp gelmişti.\n\nTers yazıyı nasıl okudular?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -49,14 +49,14 @@
     "gap": 2.9,
     "rate": "+4%",
     "pitch": "+9Hz",
-    "text": "Dört kişi geldi. Hepsi içeri girmeden yazıyı düz okumuş.",
+    "text": "Dört kişi geldi. Dördü de kampanyayı dışarıdan görüp gelmiş.",
     "not": "Derya"
    },
    {
     "id": "q1",
     "who": "necmi",
     "gap": 2.5,
-    "text": "Ben okuyamadım! Onlar ters yazıyı nasıl düz okudu?"
+    "text": "Ben okuyamadım! Onlar ters yazıyı nasıl okudu?"
    },
    {
     "id": "d3",
@@ -142,17 +142,17 @@
   "koltuk"
  ],
  "sorular": [
-  "Dördü de yazıyı nasıl düz okudu?"
+  "Dört müşteri yazıyı nasıl okudu?"
  ],
  "cevapsiz": {
-  "kesim": 29.726,
-  "kart": 33.726,
+  "kesim": 29.696,
+  "kart": 33.696,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "1482816c",
-  "tarih": "2026-12-29",
-  "not": "30 Ara metin turu: replik/ara/kart düzeltmesi sonrası yeniden mühür"
+  "sha": "f13bf56c",
+  "tarih": "2026-12-30",
+  "not": "30 Ara: 'görüp gelmiş' repliği, soru 'nasıl okudu', tıraş ipucu kısıldı"
  }
 }

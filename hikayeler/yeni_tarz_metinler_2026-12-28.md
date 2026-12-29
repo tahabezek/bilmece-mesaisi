@@ -25,8 +25,8 @@ Kaynak kurallar: `YENI_TARZ.md` (ilk replik ≤ 6 kelime ve eylem; kural yaptır
 | 1 | Necmi Bey sokakta, cama parmağıyla vurur; camda ters yazı | Necmi Bey: Derya, bu yazı ters olmuş! |
 | 2 | Derya içeride, omuz silker | Derya: Öyle kalsın Necmi Bey. |
 | 3 | Necmi Bey başını yana eğip okumaya çalışır | Necmi Bey: Sokaktan kimse okuyamaz bunu! |
-| 4 | Akşam. Dört müşteri tek tek kapıdan girer (ipucu burada, tam ekran) | Derya: Dört kişi geldi. Hepsi içeri girmeden yazıyı düz okumuş. |
-| 5 | Necmi Bey cama yapışır, tersinden okumayı dener | Necmi Bey: Ben okuyamadım! Onlar ters yazıyı nasıl düz okudu? |
+| 4 | Akşam. Dört müşteri tek tek kapıdan girer (ipucu burada, tam ekran) | Derya: Dört kişi geldi. Dördü de kampanyayı dışarıdan görüp gelmiş. |
+| 5 | Necmi Bey cama yapışır, tersinden okumayı dener | Necmi Bey: Ben okuyamadım! Onlar ters yazıyı nasıl okudu? |
 | 6 | 10 sn sayaç: Necmi Bey camın önünde başını sağa sola eğer | (üst satır) Dördü de yazıyı nasıl düz okudu? |
 
 Tahmini süre: 33 sn. **Açık nokta:** "yeni tıraş" artık söylenmiyor; izleyici yalnız görüntüden çıkaracak. Zor bulursanız 4. replikte Derya "Dördü de pek şıktı" gibi dolaylı bir söz ekleyebilir.

@@ -92,10 +92,10 @@
   "dur": 2.3
  },
  "dr2": {
-  "key": "17b94694b392",
-  "trimmed": "17b94694b392",
-  "wkey": "17b94694b392",
-  "heard": "4 kişi geldi. Hepsi içeri girmeden yazıyı düz okumuş.",
+  "key": "b28a68b2bdc9",
+  "trimmed": "b28a68b2bdc9",
+  "wkey": "b28a68b2bdc9",
+  "heard": "4 kişi geldi, 4 de kampanyayı dışarıdan görüp gelmiş.",
   "words": [
    {
     "w": "Dört",
@@ -113,43 +113,43 @@
     "t1": 0.9
    },
    {
-    "w": "Hepsi",
-    "t0": 1.32,
-    "t1": 1.6
+    "w": "Dördü",
+    "t0": 0.9,
+    "t1": 1.46
    },
    {
-    "w": "içeri",
-    "t0": 1.6,
-    "t1": 1.9
+    "w": "de",
+    "t0": 1.46,
+    "t1": 1.74
    },
    {
-    "w": "girmeden",
-    "t0": 1.9,
-    "t1": 2.3
+    "w": "kampanyayı",
+    "t0": 1.74,
+    "t1": 2.44
    },
    {
-    "w": "yazıyı",
-    "t0": 2.3,
-    "t1": 2.78
+    "w": "dışarıdan",
+    "t0": 2.44,
+    "t1": 2.94
    },
    {
-    "w": "düz",
-    "t0": 2.78,
-    "t1": 3.02
+    "w": "görüp",
+    "t0": 2.94,
+    "t1": 3.2
    },
    {
-    "w": "okumuş.",
-    "t0": 3.02,
+    "w": "gelmiş.",
+    "t0": 3.2,
     "t1": 3.42
    }
   ],
-  "dur": 3.518
+  "dur": 3.738
  },
  "q1": {
-  "key": "794782f23039",
-  "trimmed": "794782f23039",
-  "wkey": "794782f23039",
-  "heard": "Ben okuyamadım. Onlar ters yazıyı nasıl düz okudu?",
+  "key": "bd9175d60358",
+  "trimmed": "bd9175d60358",
+  "wkey": "bd9175d60358",
+  "heard": "Ben okuyamadım. Onlar ters yazıyı nasıl okudu?",
   "words": [
    {
     "w": "Ben",
@@ -174,25 +174,20 @@
    {
     "w": "yazıyı",
     "t0": 2.14,
-    "t1": 2.56
+    "t1": 2.54
    },
    {
     "w": "nasıl",
-    "t0": 2.56,
-    "t1": 2.84
-   },
-   {
-    "w": "düz",
-    "t0": 2.84,
-    "t1": 3.22
+    "t0": 2.54,
+    "t1": 2.8
    },
    {
     "w": "okudu?",
-    "t0": 3.22,
-    "t1": 3.64
+    "t0": 2.8,
+    "t1": 3.38
    }
   ],
-  "dur": 3.738
+  "dur": 3.488
  },
  "d3": {
   "key": "b550837a2eb5",
