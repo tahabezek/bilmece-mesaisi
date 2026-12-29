@@ -1,93 +1,5 @@
 {
- "n1": {
-  "key": "52792f664e68",
-  "trimmed": "52792f664e68",
-  "wkey": "52792f664e68",
-  "heard": "Derya, fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı.",
-  "words": [
-   {
-    "w": "Derya,",
-    "t0": 0.0,
-    "t1": 0.56
-   },
-   {
-    "w": "fotoğraf",
-    "t0": 0.7,
-    "t1": 1.24
-   },
-   {
-    "w": "stüdyosunun",
-    "t0": 1.24,
-    "t1": 1.94
-   },
-   {
-    "w": "camına",
-    "t0": 1.94,
-    "t1": 2.4
-   },
-   {
-    "w": "kampanya",
-    "t0": 2.4,
-    "t1": 3.02
-   },
-   {
-    "w": "yazısını",
-    "t0": 3.02,
-    "t1": 3.54
-   },
-   {
-    "w": "ters",
-    "t0": 3.54,
-    "t1": 3.88
-   },
-   {
-    "w": "yazdırdı.",
-    "t0": 3.88,
-    "t1": 4.42
-   }
-  ],
-  "dur": 4.54
- },
- "n2": {
-  "key": "d01079d57ece",
-  "trimmed": "d01079d57ece",
-  "wkey": "d01079d57ece",
-  "heard": "İçeriden düz okunuyor, sokaktan bakınca ters.",
-  "words": [
-   {
-    "w": "İçeriden",
-    "t0": 0.0,
-    "t1": 0.58
-   },
-   {
-    "w": "düz",
-    "t0": 0.58,
-    "t1": 0.86
-   },
-   {
-    "w": "okunuyor,",
-    "t0": 0.86,
-    "t1": 1.42
-   },
-   {
-    "w": "sokaktan",
-    "t0": 1.52,
-    "t1": 2.22
-   },
-   {
-    "w": "bakınca",
-    "t0": 2.22,
-    "t1": 2.68
-   },
-   {
-    "w": "ters.",
-    "t0": 2.68,
-    "t1": 3.06
-   }
-  ],
-  "dur": 3.22
- },
- "n3": {
+ "c1": {
   "key": "f2df2544f51c",
   "trimmed": "f2df2544f51c",
   "wkey": "f2df2544f51c",
@@ -150,298 +62,184 @@
   ],
   "dur": 1.46
  },
- "n4": {
-  "key": "a0548f65843a",
-  "trimmed": "a0548f65843a",
-  "wkey": "a0548f65843a",
-  "heard": "İlk gün kampanyaya dört müşteri geldi, dördü de yeni tıraş olmuştu.",
+ "c2": {
+  "key": "60ff47bea0c5",
+  "trimmed": "60ff47bea0c5",
+  "wkey": "60ff47bea0c5",
+  "heard": "Sokaktan kimse okuyamaz bunu.",
   "words": [
    {
-    "w": "İlk",
+    "w": "Sokaktan",
+    "t0": 0.0,
+    "t1": 0.76
+   },
+   {
+    "w": "kimse",
+    "t0": 0.76,
+    "t1": 1.06
+   },
+   {
+    "w": "okuyamaz",
+    "t0": 1.06,
+    "t1": 1.78
+   },
+   {
+    "w": "bunu!",
+    "t0": 1.78,
+    "t1": 2.08
+   }
+  ],
+  "dur": 2.3
+ },
+ "dr2": {
+  "key": "ab2dadf8bda7",
+  "trimmed": "ab2dadf8bda7",
+  "wkey": "ab2dadf8bda7",
+  "heard": "4 kişi geldi, hiçbiri içeri girmeden yazıyı düz okumuş.",
+  "words": [
+   {
+    "w": "Dört",
     "t0": 0.0,
     "t1": 0.22
    },
    {
-    "w": "gün",
+    "w": "kişi",
     "t0": 0.22,
-    "t1": 0.44
-   },
-   {
-    "w": "kampanyaya",
-    "t0": 0.44,
-    "t1": 1.26
-   },
-   {
-    "w": "dört",
-    "t0": 1.26,
-    "t1": 1.54
-   },
-   {
-    "w": "müşteri",
-    "t0": 1.54,
-    "t1": 1.9
+    "t1": 0.5
    },
    {
     "w": "geldi.",
-    "t0": 1.9,
-    "t1": 2.3
+    "t0": 0.5,
+    "t1": 0.9
    },
-   {
-    "w": "Dördü",
-    "t0": 2.74,
-    "t1": 3.2
-   },
-   {
-    "w": "de",
-    "t0": 3.2,
-    "t1": 3.34
-   },
-   {
-    "w": "yeni",
-    "t0": 3.34,
-    "t1": 3.56
-   },
-   {
-    "w": "tıraş",
-    "t0": 3.56,
-    "t1": 4.0
-   },
-   {
-    "w": "olmuştu.",
-    "t0": 4.0,
-    "t1": 4.5
-   }
-  ],
-  "dur": 4.648
- },
- "n5": {
-  "key": "fb5b4b2c590b",
-  "trimmed": "fb5b4b2c590b",
-  "wkey": "fb5b4b2c590b",
-  "heard": "Hiç biri içeri girip okumamıştı. Yine de hepsi yazıyı düz görmüştü.",
-  "words": [
    {
     "w": "Hiçbiri",
-    "t0": 0.22,
-    "t1": 0.46
+    "t0": 1.28,
+    "t1": 1.68
    },
    {
     "w": "içeri",
-    "t0": 0.46,
-    "t1": 0.86
+    "t0": 1.68,
+    "t1": 1.96
    },
    {
-    "w": "girip",
-    "t0": 0.86,
-    "t1": 1.22
-   },
-   {
-    "w": "okumamıştı.",
-    "t0": 1.22,
-    "t1": 1.92
-   },
-   {
-    "w": "Yine",
-    "t0": 2.26,
-    "t1": 2.64
-   },
-   {
-    "w": "de",
-    "t0": 2.64,
-    "t1": 2.78
-   },
-   {
-    "w": "hepsi",
-    "t0": 2.78,
-    "t1": 3.26
+    "w": "girmeden",
+    "t0": 1.96,
+    "t1": 2.34
    },
    {
     "w": "yazıyı",
-    "t0": 3.26,
-    "t1": 3.62
+    "t0": 2.34,
+    "t1": 2.82
    },
    {
     "w": "düz",
-    "t0": 3.62,
-    "t1": 3.9
+    "t0": 2.82,
+    "t1": 3.06
    },
    {
-    "w": "görmüştü.",
-    "t0": 3.9,
-    "t1": 4.48
+    "w": "okumuş.",
+    "t0": 3.06,
+    "t1": 3.46
    }
   ],
-  "dur": 4.628
+  "dur": 3.568
  },
- "n6": {
-  "key": "ba33ed9da2a6",
-  "trimmed": "ba33ed9da2a6",
-  "wkey": "ba33ed9da2a6",
-  "heard": "Sizce ters yazıyı nasıl düz okudular?",
+ "q1": {
+  "key": "794782f23039",
+  "trimmed": "794782f23039",
+  "wkey": "794782f23039",
+  "heard": "Ben okuyamadım. Onlar ters yazıyı nasıl düz okudu?",
   "words": [
    {
-    "w": "Sizce",
+    "w": "Ben",
     "t0": 0.0,
-    "t1": 0.48
+    "t1": 0.2
+   },
+   {
+    "w": "okuyamadım!",
+    "t0": 0.2,
+    "t1": 0.92
+   },
+   {
+    "w": "Onlar",
+    "t0": 1.36,
+    "t1": 1.76
    },
    {
     "w": "ters",
-    "t0": 0.48,
-    "t1": 0.84
+    "t0": 1.76,
+    "t1": 2.14
    },
    {
     "w": "yazıyı",
-    "t0": 0.84,
-    "t1": 1.3
+    "t0": 2.14,
+    "t1": 2.56
    },
    {
     "w": "nasıl",
-    "t0": 1.3,
-    "t1": 1.6
+    "t0": 2.56,
+    "t1": 2.84
    },
    {
     "w": "düz",
-    "t0": 1.6,
-    "t1": 1.94
+    "t0": 2.84,
+    "t1": 3.22
    },
    {
-    "w": "okudular?",
-    "t0": 1.94,
-    "t1": 2.42
+    "w": "okudu?",
+    "t0": 3.22,
+    "t1": 3.64
    }
   ],
-  "dur": 2.6
+  "dur": 3.738
  },
  "d3": {
-  "key": "56968550a538",
-  "trimmed": "56968550a538",
-  "wkey": "56968550a538",
-  "heard": "buldum karşıdaki Berber 'in aynasından okudular.",
+  "key": "b550837a2eb5",
+  "trimmed": "b550837a2eb5",
+  "wkey": "b550837a2eb5",
+  "heard": "Buldum.",
   "words": [
    {
     "w": "Buldum!",
     "t0": 0.0,
-    "t1": 0.66
-   },
-   {
-    "w": "Karşıdaki",
-    "t0": 0.66,
-    "t1": 1.6
-   },
-   {
-    "w": "berberin",
-    "t0": 1.6,
-    "t1": 2.02
-   },
-   {
-    "w": "aynasından",
-    "t0": 2.16,
-    "t1": 2.76
-   },
-   {
-    "w": "okudular.",
-    "t0": 2.76,
-    "t1": 3.3
+    "t1": 0.56
    }
   ],
-  "dur": 3.468
- },
- "d4": {
-  "key": "ad256942f6a2",
-  "trimmed": "ad256942f6a2",
-  "wkey": "ad256942f6a2",
-  "heard": "Sütüdyonun tam karşısı berber, aynada ters yazı düz görünür.",
-  "words": [
-   {
-    "w": "Stüdyonun",
-    "t0": 0.0,
-    "t1": 0.74
-   },
-   {
-    "w": "tam",
-    "t0": 0.74,
-    "t1": 0.96
-   },
-   {
-    "w": "karşısı",
-    "t0": 0.96,
-    "t1": 1.54
-   },
-   {
-    "w": "berber.",
-    "t0": 1.54,
-    "t1": 2.08
-   },
-   {
-    "w": "Aynada",
-    "t0": 2.32,
-    "t1": 2.92
-   },
-   {
-    "w": "ters",
-    "t0": 2.92,
-    "t1": 3.28
-   },
-   {
-    "w": "yazı",
-    "t0": 3.28,
-    "t1": 3.64
-   },
-   {
-    "w": "düz",
-    "t0": 3.64,
-    "t1": 3.84
-   },
-   {
-    "w": "görünür.",
-    "t0": 3.84,
-    "t1": 4.28
-   }
-  ],
-  "dur": 4.378
+  "dur": 0.74
  },
  "d6": {
-  "key": "4b7990117eb0",
-  "trimmed": "4b7990117eb0",
-  "wkey": "4b7990117eb0",
-  "heard": "bunu yeni tıraş olmuş bir arkadaşına gönder.",
+  "key": "548487bfda94",
+  "trimmed": "548487bfda94",
+  "wkey": "548487bfda94",
+  "heard": "bunu dikkatli bir arkadaşına gönder.",
   "words": [
    {
     "w": "Bunu",
     "t0": 0.0,
-    "t1": 0.28
+    "t1": 0.26
    },
    {
-    "w": "yeni",
-    "t0": 0.28,
-    "t1": 0.54
-   },
-   {
-    "w": "tıraş",
-    "t0": 0.54,
-    "t1": 1.02
-   },
-   {
-    "w": "olmuş",
-    "t0": 1.02,
-    "t1": 1.28
+    "w": "dikkatli",
+    "t0": 0.26,
+    "t1": 0.9
    },
    {
     "w": "bir",
-    "t0": 1.28,
-    "t1": 1.52
+    "t0": 0.9,
+    "t1": 1.02
    },
    {
     "w": "arkadaşına",
-    "t0": 1.52,
-    "t1": 2.2
+    "t0": 1.02,
+    "t1": 1.76
    },
    {
     "w": "gönder.",
-    "t0": 2.2,
-    "t1": 2.62
+    "t0": 1.76,
+    "t1": 2.18
    }
   ],
-  "dur": 2.79
+  "dur": 2.34
  }
 }

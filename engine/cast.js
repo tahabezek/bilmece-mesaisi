@@ -5,6 +5,8 @@
 // Açılar derece; 0 = dümdüz aşağı. Yan görünüşte + = ileri (bakış yönü). Önden görünüşte kollar/bacaklar için
 // + = gövdeden dışarı.
 import { mulberry32 } from './core.js';
+import * as Y2 from './kadro2.js';
+let Y = false;   // yeni görünüm: kartta `yeni: true` ise açılır; kapalıyken çizim eskisiyle birebir aynıdır
 
 export const INK = '#1F2421';
 const D = Math.PI / 180;
@@ -185,6 +187,7 @@ export function skeleton(card, pose) {
 
 // ——— yardımcı çizim ———
 function limb(ctx, pts, w, color, lw) {
+  if (Y) return Y2.uzuv(ctx, pts, w, color, lw);
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   ctx.beginPath(); ctx.moveTo(...pts[0]); for (const p of pts.slice(1)) ctx.lineTo(...p);
   ctx.strokeStyle = INK; ctx.lineWidth = w + lw * 2; ctx.stroke();
@@ -200,7 +203,7 @@ function fillStroke(ctx, fill, lw) { ctx.fillStyle = fill; ctx.fill(); if (lw) {
 export function drawCharacter(ctx, card, pose, t = 0) {
   const c = card, side = pose.view === 'side';
   const sk = skeleton(c, pose);
-  const lw = c.line;
+  const lw = c.line; Y = !!card.yeni;
   ctx.save();
   ctx.translate(pose.x, pose.y);
   ctx.scale(pose.s * (side ? pose.facing : 1), pose.s);
@@ -210,7 +213,7 @@ export function drawCharacter(ctx, card, pose, t = 0) {
   ctx.fillStyle = 'rgba(31,36,33,0.16)'; ctx.fill();
 
   if (side) drawSide(ctx, c, pose, sk, lw, t); else drawFront(ctx, c, pose, sk, lw, t);
-  ctx.restore();
+  Y = false; ctx.restore();
   return sk;
 }
 
@@ -235,7 +238,8 @@ const shadeOf = hex => {
   return `rgb(${Math.round((n >> 16) * f)},${Math.round(((n >> 8) & 255) * f)},${Math.round((n & 255) * f)})`;
 };
 
-function hand(ctx, c, p, lw, shade, skinShade) {
+function hand(ctx, c, p, lw, shade, dirsek, ic = 1) {
+  if (Y && dirsek) return Y2.el(ctx, c, p, dirsek, lw, shade, ic);
   blob(ctx, p[0], p[1], c.arm.hand, c.arm.hand, shade ? c.skinShade : c.skin, lw);
 }
 
@@ -289,11 +293,13 @@ function drawFront(ctx, c, pose, sk, lw, t) {
   limb(ctx, [[sk.neck[0], sk.neck[1] + 0.06], [sk.head[0], sk.head[1] + c.head.h * 0.3]], 0.2, c.skin, lw);
   const tb = torsoFront(ctx, c, sk, lw);
   clothesFront(ctx, c, sk, tb, lw);
+  if (Y) Y2.kumas(ctx, c, sk, tb, lw);
   // kollar (gövdenin önünde)
   limb(ctx, [sk.shL, sk.elL, sk.handL], c.arm.w, c.arm.color, lw);
   limb(ctx, [sk.shR, sk.elR, sk.handR], c.arm.w, c.arm.color, lw);
   if (f.includes('vest') || f.includes('jacket') && false) {}
-  hand(ctx, c, sk.handL, lw); hand(ctx, c, sk.handR, lw);
+  const yok = pose.elYok || '';   // işaret eden el ayrıca çizilir; alttaki el gizlenir
+  if (!yok.includes('L')) hand(ctx, c, sk.handL, lw, false, sk.elL, -1); if (!yok.includes('R')) hand(ctx, c, sk.handR, lw, false, sk.elR, 1);
   propsAt(ctx, c, pose, sk, lw, t);
   headFront(ctx, c, pose, sk.head, lw, t);
 }
@@ -302,7 +308,7 @@ function drawSide(ctx, c, pose, sk, lw, t) {
   const f = c.features;
   // uzak kol ve bacak (gölge tonda)
   limb(ctx, [sk.shL, sk.elL, sk.handL], c.arm.w, c.arm.shade, lw);
-  hand(ctx, c, sk.handL, lw, true);
+  hand(ctx, c, sk.handL, lw, true, sk.elL, -1);
   limb(ctx, [sk.hipL, sk.kneeL, sk.ankleL], c.leg.w, c.leg.shade, lw);
   shoe(ctx, c, sk.ankleL, lw, true, 1, true);
   limb(ctx, [sk.hipR, sk.kneeR, sk.ankleR], c.leg.w, c.leg.color, lw);
@@ -322,7 +328,7 @@ function drawSide(ctx, c, pose, sk, lw, t) {
   headSide(ctx, c, pose, sk.head, lw, t);
   // yakın kol (en önde)
   limb(ctx, [sk.shR, sk.elR, sk.handR], c.arm.w, c.arm.color, lw);
-  hand(ctx, c, sk.handR, lw);
+  if (!(pose.elYok || '').includes('R')) hand(ctx, c, sk.handR, lw, false, sk.elR, -1);
   propsAt(ctx, c, pose, sk, lw, t, 'near');
 }
 

@@ -23,58 +23,55 @@
   "tail": 2.4,
   "lines": [
    {
-    "id": "n1",
+    "id": "c1",
     "who": "necmi",
-    "gap": 0.35,
-    "text": "Benim torunum Elif haftanın altı günü yalan söyler, yalnız bir günü doğruyu."
+    "gap": 0.12,
+    "text": "Elif, doğru söyle bakayım!"
    },
    {
-    "id": "d1",
-    "who": "defne",
-    "gap": 0.45,
-    "rate": "-2%",
-    "text": "Elif üç gün art arda ofise uğradı ve her gün bize bir şey söyledi."
+    "id": "c2",
+    "who": "necmi",
+    "gap": 0.35,
+    "text": "Haftanın altı günü yalan söyler, yalnız bir gün doğru."
    },
    {
     "id": "e1",
     "who": "necmi",
-    "gap": 1.5,
+    "gap": 0.9,
     "text": "Elif diyor ki: Ben perşembe ve cuma günleri yalan söylerim.",
-    "not": "Elif (çocuk) seslendirilmez (YAYIN_KURALLARI §4): 1. gün Elif dedesinin kulağına fısıldar, sözünü Necmi aktarır"
+    "not": "Çocuk seslendirilmez (YAYIN_KURALLARI §4): Elif sessizce Necmi Bey'e söyler, o aktarır"
    },
    {
     "id": "e2",
     "who": "hikmet",
-    "gap": 3,
+    "gap": 2.2,
     "text": "Elif diyor ki: Bugün günlerden salı, çarşamba ya da pazar.",
-    "not": "2. gün Elif Hikmet'in kulağına fısıldar, Hikmet aktarır"
+    "not": "2. gün Hikmet Bey aktarır"
    },
    {
     "id": "e3",
     "who": "defne",
-    "gap": 3,
-    "rate": "+2%",
+    "gap": 2.2,
     "text": "Elif diyor ki: Ben pazartesi ve cumartesi günleri yalan söylerim.",
-    "not": "3. gün Elif Defne'nin kulağına fısıldar, Defne aktarır"
+    "not": "3. gün Defne Hanım aktarır"
    },
    {
-    "id": "h2",
+    "id": "h1",
     "who": "hikmet",
-    "gap": 1,
-    "text": "Üç gün, üç söz. Elif haftanın hangi günü doğruyu söylüyor?"
+    "gap": 0.45,
+    "text": "Üç gün üst üste geldi, üç söz söyledi."
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 0.75,
+    "text": "Ben bu çocuğa hangi gün inanacağım?"
    },
    {
     "id": "d3",
     "who": "defne",
     "gap": 10.3,
-    "text": "Buldum! Hiçbirinde doğruyu söylemeseydi birinci ile üçüncü söz çelişirdi."
-   },
-   {
-    "id": "d4",
-    "who": "defne",
-    "gap": 0.35,
-    "text": "Günler çarşamba, perşembe ve cuma; doğru gün cuma.",
-    "tts": "Günler çarşamba, perşembe ve cuma, doğru gün cuma."
+    "text": "Buldum!"
    },
    {
     "id": "d6",
@@ -88,7 +85,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "h2>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -99,22 +96,66 @@
   "end": "d6>",
   "style": "yumusak"
  },
- "sfx": [],
+ "sfx": [
+  [
+   "swish",
+   "c2-0.1"
+  ],
+  [
+   "swish",
+   "e1-0.85"
+  ],
+  [
+   "swish",
+   "e2-1.8"
+  ],
+  [
+   "pop",
+   "e2-1.45"
+  ],
+  [
+   "swish",
+   "e2-0.8"
+  ],
+  [
+   "swish",
+   "e3-1.8"
+  ],
+  [
+   "pop",
+   "e3-1.45"
+  ],
+  [
+   "swish",
+   "e3-0.8"
+  ],
+  [
+   "swish",
+   "h1-0.1"
+  ],
+  [
+   "swish",
+   "q1-0.1"
+  ]
+ ],
  "v4": true,
  "sizinti": [
   "CUMA GÜNÜ DOĞRU",
   "DOĞRU GÜN CUMA",
   "ÇARŞAMBA VE PERŞEMBE"
  ],
+ "sorular": [
+  "Elif hangi gün doğru söylüyor?"
+ ],
  "cevapsiz": {
-  "kesim": 44.358,
-  "kart": 54.506,
+  "kesim": 39.46,
+  "kart": 42.79,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "d979b19f",
-  "tarih": "2026-12-25",
-  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "2cb1470b",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

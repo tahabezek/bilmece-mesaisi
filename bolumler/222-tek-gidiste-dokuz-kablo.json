@@ -23,46 +23,61 @@
   "tail": 2.4,
   "lines": [
    {
+    "id": "c0",
+    "who": "necmi",
+    "gap": 0.1,
+    "text": "Dokuz kablo, hepsi aynı!",
+    "rate": "-8%"
+   },
+   {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.26,
-    "text": "Necmi Bey, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok."
+    "gap": 0.35,
+    "text": "Necmi Bey, iki binanın arasında yerin altından dokuz kablo geçiyor. Hangi ucun karşıda hangisine denk geldiğini bilen yok.",
+    "rate": "-3%"
    },
    {
     "id": "h2",
     "who": "hikmet",
-    "gap": 0.42,
-    "text": "Kablolar tıpatıp aynı, içlerinde elektrik de yok."
+    "gap": 0.4,
+    "text": "Kablolar tıpatıp aynı, içlerinde elektrik de yok.",
+    "rate": "-3%"
    },
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.42,
-    "text": "Bu alet, aynı binadaki iki kablo ucu arasında bağlantı var mı, onu gösteriyor. Kabloları başka hiçbir yolla ayırt edemem."
+    "gap": 0.45,
+    "text": "Bu alet, aynı binadaki iki kablo ucu arasında bağlantı var mı, onu gösteriyor. Kabloları başka hiçbir yolla ayırt edemem.",
+    "rate": "-8%"
    },
    {
     "id": "c2",
     "who": "necmi",
-    "gap": 0.4,
-    "text": "Kablo uçlarını birbirine bağlayıp ayırabilir, etiketleyebilirim. Ama bunları yalnız bulunduğum binada yapabilirim."
+    "gap": 0.45,
+    "text": "Kablo uçlarını birbirine bağlayıp ayırabilir, etiketleyebilirim. Ama bunları yalnız bulunduğum binada yapabilirim.",
+    "rate": "-8%"
    },
    {
     "id": "h3",
     "who": "hikmet",
-    "gap": 0.42,
-    "text": "Yardımcın yok. Buradan bir kez karşıya gideceksin, bir kez geri döneceksin."
+    "gap": 0.5,
+    "text": "Yardımcınız yok. Buradan bir kez karşıya gideceksiniz, bir kez geri döneceksiniz.",
+    "rate": "-3%"
    },
    {
     "id": "c3",
     "who": "necmi",
-    "gap": 0.4,
-    "text": "O kadarı yeter. Dokuzunu da eşleştiririm."
+    "gap": 0.8,
+    "text": "O kadarı yeter. Dokuzunu da eşleştiririm.",
+    "rate": "-8%"
    },
    {
     "id": "q1",
     "who": "hikmet",
-    "gap": 0.6,
-    "text": "Defne Hanım, sizce Necmi Bey nasıl başaracak?"
+    "gap": 0.45,
+    "text": "Tek gidiş dönüşle dokuzunu nasıl eşleştireceksiniz, Necmi Bey?",
+    "tts": "Tek gidiş-dönüşle dokuzunu nasıl eşleştireceksiniz Necmi Bey?",
+    "rate": "-3%"
    },
    {
     "id": "d3",
@@ -110,14 +125,15 @@
   "Necmi Bey dokuz kabloyu tek gidiş-dönüşle nasıl eşleştirir?"
  ],
  "cevapsiz": {
-  "kesim": 50.51,
-  "kart": 54.39,
+  "kesim": 53.341,
+  "kart": 57.221,
   "tarih": "2026-11-20"
  },
+ "buldumSinir": 54,
  "denetim": {
   "surum": 2,
-  "sha": "cf9198d3",
-  "tarih": "2026-12-25",
-  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "05557b1d",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

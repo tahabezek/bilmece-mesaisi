@@ -1,4 +1,33 @@
 {
+ "c0": {
+  "key": "aeb542a35ccd",
+  "trimmed": "aeb542a35ccd",
+  "wkey": "aeb542a35ccd",
+  "heard": "9 sandalye, tek masa.",
+  "words": [
+   {
+    "w": "Dokuz",
+    "t0": 0.0,
+    "t1": 0.32
+   },
+   {
+    "w": "sandalye,",
+    "t0": 0.32,
+    "t1": 1.2
+   },
+   {
+    "w": "tek",
+    "t0": 1.2,
+    "t1": 1.5
+   },
+   {
+    "w": "masa!",
+    "t0": 1.5,
+    "t1": 1.82
+   }
+  ],
+  "dur": 2.13
+ },
  "h1": {
   "key": "1f4000f38c8d",
   "trimmed": "1f4000f38c8d",
@@ -329,63 +358,53 @@
   "dur": 1.57
  },
  "q1": {
-  "key": "d9b02759996c",
-  "trimmed": "d9b02759996c",
-  "wkey": "d9b02759996c",
-  "heard": "Devne Hanım, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksınız?",
+  "key": "4cde9e93006b",
+  "trimmed": "4cde9e93006b",
+  "wkey": "4cde9e93006b",
+  "heard": "9 sanatçıyı 4 gece nasıl oturtacaksınız, Defne Hanım.",
   "words": [
    {
-    "w": "Defne",
+    "w": "Dokuz",
     "t0": 0.0,
-    "t1": 0.4
-   },
-   {
-    "w": "Hanım,",
-    "t0": 0.4,
-    "t1": 0.68
-   },
-   {
-    "w": "bu",
-    "t0": 0.68,
-    "t1": 1.16
-   },
-   {
-    "w": "dokuz",
-    "t0": 1.16,
-    "t1": 1.54
+    "t1": 0.28
    },
    {
     "w": "sanatçıyı",
-    "t0": 1.54,
-    "t1": 2.16
+    "t0": 0.28,
+    "t1": 1.1
    },
    {
     "w": "dört",
-    "t0": 2.16,
-    "t1": 2.44
+    "t0": 1.1,
+    "t1": 1.32
    },
    {
     "w": "gece",
-    "t0": 2.44,
-    "t1": 2.66
-   },
-   {
-    "w": "boyunca",
-    "t0": 2.66,
-    "t1": 3.2
+    "t0": 1.32,
+    "t1": 1.6
    },
    {
     "w": "nasıl",
-    "t0": 3.2,
-    "t1": 3.46
+    "t0": 1.6,
+    "t1": 1.96
    },
    {
-    "w": "oturtacaksınız?",
-    "t0": 3.46,
-    "t1": 4.46
+    "w": "oturtacaksınız,",
+    "t0": 1.96,
+    "t1": 3.08
+   },
+   {
+    "w": "Defne",
+    "t0": 3.36,
+    "t1": 3.78
+   },
+   {
+    "w": "Hanım?",
+    "t0": 3.78,
+    "t1": 4.0
    }
   ],
-  "dur": 4.66
+  "dur": 4.2
  },
  "d3": {
   "key": "a4290d83712c",

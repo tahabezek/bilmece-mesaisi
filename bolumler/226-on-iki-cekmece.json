@@ -23,32 +23,34 @@
   "tail": 2.4,
   "lines": [
    {
+    "id": "h0",
+    "who": "hikmet",
+    "gap": 0.05,
+    "text": "Durun, çekmecelere dokunmak yok!"
+   },
+   {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.26,
-    "text": "Çekmeceler de numaralarınız da birden on ikiye kadar.",
-    "rate": "+0%"
+    "gap": 0.12,
+    "text": "Çekmeceler de numaralarınız da birden on ikiye kadar."
    },
    {
     "id": "h2",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Her çekmeceye rastgele bir kart konuyor. Her numara yalnız bir kartta yazılı.",
-    "rate": "+0%"
+    "text": "Her çekmeceye rastgele bir kart konuyor. Her numara yalnız bir kartta yazılı."
    },
    {
     "id": "h3",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Odaya tek tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder.",
-    "rate": "+0%"
+    "text": "Odaya tek tek girip en fazla altı çekmece açacaksınız. Biriniz numarasını bulamazsa takım kaybeder."
    },
    {
     "id": "h4",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Her yarışmacıdan sonra çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak.",
-    "rate": "+0%"
+    "text": "Her yarışmacıdan sonra çekmeceler kapanır. Konuşmak, işaret bırakmak, kart değiştirmek yasak."
    },
    {
     "id": "d1",
@@ -60,14 +62,14 @@
     "id": "h5",
     "who": "hikmet",
     "gap": 0.3,
-    "text": "Yaptığın takası kimse bilmeyecek. Baktıktan sonra kimseyle konuşamazsın.",
-    "rate": "+0%"
+    "text": "Yaptığınız takası kimse bilmeyecek. Baktıktan sonra kimseyle konuşamazsınız."
    },
    {
     "id": "c1",
     "who": "necmi",
     "gap": 0.3,
-    "text": "Kartlar konmadan önce stratejiyi belirliyoruz."
+    "text": "Kartlar konmadan önce stratejiyi belirliyoruz.",
+    "rate": "-8%"
    },
    {
     "id": "d2",
@@ -78,15 +80,9 @@
    {
     "id": "q1",
     "who": "necmi",
-    "gap": 0.3,
-    "text": "Nasıl bir strateji uygulamalıyız?"
-   },
-   {
-    "id": "q2",
-    "who": "hikmet",
-    "gap": 0.3,
-    "text": "Peki dört hak ve iki takasla da kesin olur muydu?",
-    "rate": "+4%"
+    "gap": 0.6,
+    "text": "Altışar hakla hepimiz kartımızı nasıl buluruz?",
+    "rate": "-8%"
    },
    {
     "id": "d3",
@@ -106,7 +102,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "q2>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -117,7 +113,48 @@
   "end": "d6>",
   "style": "yumusak"
  },
- "sfx": [],
+ "sfx": [
+  [
+   "swish",
+   "h1:2-0.2"
+  ],
+  [
+   "knock",
+   "h2:4+0.55"
+  ],
+  [
+   "knock",
+   "h2:8+0.5"
+  ],
+  [
+   "swish",
+   "h3-0.3"
+  ],
+  [
+   "knock",
+   "h4:3+0.05"
+  ],
+  [
+   "knock",
+   "h4:3+0.4"
+  ],
+  [
+   "knock",
+   "h4:3+0.75"
+  ],
+  [
+   "swish",
+   "d1-0.2"
+  ],
+  [
+   "swish",
+   "c1-0.25"
+  ],
+  [
+   "swish",
+   "q1-0.25"
+  ]
+ ],
  "v4": true,
  "sizinti": [
   "kendi numaralı çekmece",
@@ -130,18 +167,18 @@
   "çember"
  ],
  "sorular": [
-  "Takım nasıl bir strateji uygulamalı?",
-  "Dört çekmece hakkı ve iki takas hakkıyla da kesin olur muydu?"
+  "Altı hakla herkes kartını nasıl bulur?"
  ],
  "cevapsiz": {
-  "kesim": 55.399,
-  "kart": 59.259,
+  "kesim": 56.788,
+  "kart": 60.648,
   "tarih": "2026-11-20"
  },
+ "buldumSinir": 57,
  "denetim": {
   "surum": 2,
-  "sha": "5c901d88",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #104 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "01501ca7",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

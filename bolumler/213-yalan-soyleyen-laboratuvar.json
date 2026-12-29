@@ -23,9 +23,15 @@
   "tail": 2.4,
   "lines": [
    {
+    "id": "c0",
+    "who": "necmi",
+    "gap": 0.12,
+    "text": "Bu cihaz bana yalan söyledi!"
+   },
+   {
     "id": "a1",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.4,
     "text": "On altı su numunesinden yalnız birinde aradığımız madde var."
    },
    {
@@ -43,26 +49,27 @@
    {
     "id": "a2n",
     "who": "defne",
-    "gap": 1.1,
+    "gap": 1.6,
     "text": "Hiçbiri değilse negatif diyor."
    },
    {
     "id": "a2b",
     "who": "defne",
-    "gap": 0.5,
-    "text": "Aynı numuneyi birden çok teste de katabiliyorum."
+    "gap": 0.7,
+    "text": "Aynı numuneyi birden çok teste de katabiliyorum.",
+    "rate": "+6%"
    },
    {
     "id": "c1",
     "who": "necmi",
     "gap": 0.55,
-    "text": "Ama cihaz arızalı. Testlerin en fazla biri yanlış çıkabilir; hiç yanılmayabilir de."
+    "text": "Testlerin en fazla biri yanlış çıkabilir; hiç yanılmayabilir de."
    },
    {
     "id": "h1",
     "who": "hikmet",
     "gap": 0.45,
-    "text": "Yedi test hakkın var. Hangi teste hangi numuneler girecek, hepsini baştan yazacaksın; sonuçlara bakıp değiştirmek yok."
+    "text": "Yedi test hakkınız var. Hangi teste hangi numuneler girecek, hepsini baştan yazacaksınız; sonuçlara bakıp değiştirmek yok."
    },
    {
     "id": "a3",
@@ -73,14 +80,8 @@
    {
     "id": "q1",
     "who": "hikmet",
-    "gap": 0.45,
-    "text": "Sizce Defne Hanım bunu nasıl başarır?"
-   },
-   {
-    "id": "q2",
-    "who": "necmi",
-    "gap": 0.35,
-    "text": "Numune on yedi tane olsaydı yine başarabilir miydi?"
+    "gap": 0.85,
+    "text": "Yalan söyleyen cihazla nasıl kesin bulacaksınız, Defne Hanım?"
    },
    {
     "id": "d3",
@@ -100,7 +101,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "q2>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -112,6 +113,18 @@
   "style": "yumusak"
  },
  "sfx": [
+  [
+   "knock",
+   "c0+0.02"
+  ],
+  [
+   "buzz",
+   "c0+0.06"
+  ],
+  [
+   "knock",
+   "c0:3-0.05"
+  ],
   [
    "drop",
    "a2-0.45"
@@ -134,19 +147,19 @@
   ],
   [
    "drop",
-   "a2p:3+0.75"
-  ],
-  [
-   "drop",
-   "a2p:3+1.45"
+   "a2p:3+1.5"
   ],
   [
    "drop",
    "a2p:3+2.15"
   ],
   [
+   "drop",
+   "a2p:3+2.8"
+  ],
+  [
    "ding",
-   "a2n:2"
+   "a2p:3+3.3"
   ],
   [
    "drop",
@@ -158,19 +171,15 @@
   ],
   [
    "knock",
-   "c1:3+0.3"
+   "c1:0+0.3"
   ],
   [
    "buzz",
-   "c1:7"
+   "c1:4"
   ],
   [
    "swish",
    "h1:10-0.2"
-  ],
-  [
-   "pop",
-   "q2:1-0.1"
   ]
  ],
  "v4": true,
@@ -191,18 +200,17 @@
   "başaramaz"
  ],
  "sorular": [
-  "Defne Hanım maddeli numuneyi nasıl kesin bulur?",
-  "Numune 16 yerine 17 olsaydı yine başarabilir miydi?"
+  "Maddeli şişeyi nasıl kesin bulur?"
  ],
  "cevapsiz": {
-  "kesim": 49.164,
-  "kart": 52.774,
+  "kesim": 49.256,
+  "kart": 52.866,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "c328c313",
-  "tarih": "2026-12-24",
-  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "72208b04",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

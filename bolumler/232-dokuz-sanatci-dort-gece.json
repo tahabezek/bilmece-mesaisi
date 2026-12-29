@@ -23,9 +23,15 @@
   "tail": 2.4,
   "lines": [
    {
+    "id": "c0",
+    "who": "necmi",
+    "gap": 0.12,
+    "text": "Dokuz sandalye, tek masa!"
+   },
+   {
     "id": "h1",
     "who": "hikmet",
-    "gap": 0.26,
+    "gap": 0.3,
     "text": "Festivale dokuz sanatçı geliyor. Dört gece boyunca dokuzu birlikte, hep aynı yuvarlak masada yemek yiyecekler."
    },
    {
@@ -43,13 +49,13 @@
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.35,
+    "gap": 0.95,
     "text": "Bu masa yuvarlak; herkesin bir sağında, bir solunda biri var."
    },
    {
     "id": "d1",
     "who": "defne",
-    "gap": 0.35,
+    "gap": 0.9,
     "text": "Oturma planı benden."
    },
    {
@@ -61,8 +67,8 @@
    {
     "id": "q1",
     "who": "necmi",
-    "gap": 0.35,
-    "text": "Defne Hanım, bu dokuz sanatçıyı dört gece boyunca nasıl oturtacaksınız?"
+    "gap": 0.7,
+    "text": "Dokuz sanatçıyı dört gece nasıl oturtacaksınız, Defne Hanım?"
    },
    {
     "id": "d3",
@@ -93,7 +99,24 @@
   "end": "d6>",
   "style": "yumusak"
  },
- "sfx": [],
+ "sfx": [
+  [
+   "knock",
+   "c0+0.26"
+  ],
+  [
+   "pop",
+   "c1:5"
+  ],
+  [
+   "pop",
+   "c1:7"
+  ],
+  [
+   "swish",
+   "q1-0.1"
+  ]
+ ],
  "v4": true,
  "sizinti": [
   "sabit",
@@ -109,14 +132,14 @@
   "Dokuz sanatçı dört gece nasıl oturtulmalı?"
  ],
  "cevapsiz": {
-  "kesim": 39.288,
-  "kart": 42.988,
+  "kesim": 42.618,
+  "kart": 46.318,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "12e03382",
-  "tarih": "2026-12-25",
-  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "9d4255fc",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

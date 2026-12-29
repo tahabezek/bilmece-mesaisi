@@ -1,33 +1,24 @@
-// Bölüm 124 · BAYRAM KAPISI (v4 "hikâye" dili, cevapsız tasarım; storyboard: hikayeler/bolum_124_v5.md).
-// (6 Ara) Çocuklar seslendirilmez: bütün sözler Hikmet Bey'in (Elif merdiveni gösterir, Emir kâğıdı uzatır, Hikmet Bey okur).
-// Logline: Bayram sabahı Hikmet Bey'in kapısına bir kardeş grubundan yalnız ikisi çıkar; öbürleri merdivende bekler.
-// "Kaç kardeşsiniz, kaç şeker vereyim?" sorusuna Elif ile Emir birer bilmeceyle cevap verir.
-// GÖSTERME: merdivendeki kardeşler hiçbir karede yok (ne gölge, ne ayak, ne ses). Merdiven boşluğu yalnız yarım duvar ve
-// tırabzanla, aşağısı kadraj dışında. Kapı önünde ayakkabı dizisi yok (tek paspas). Kâsedeki şekerler üst üste yığılı,
-// sayılabilir dizi yok. Hikmet Bey'in parmak hesabı yok.
-// Yan karakterler (Elif, Emir) cast.js'e dokunulmadan bu dosyada türetilir. Her kare t'nin saf fonksiyonudur; Math.random
-// yok (şeker yığını tohumlu üreteçle); anlar ses çizelgesindeki kelime çapalarından okunur.
+// Bölüm 124 · BAYRAM KAPISI · v6 (29 Ara 2026, yeni tarz; storyboard: hikayeler/bolum_124_v6.md). Eski sürüm: arsiv/124_eski_2026-12-29/.
+// Kapı açılır; Hikmet Bey'in elinde boş şeker tabağı, kapıda iki kardeş. Çocuklar seslendirilmez (YAYIN_KURALLARI [G]):
+// Elif merdiveni gösterir, Emir kâğıt uzatır, iki cümleyi Hikmet Bey kâğıttan okur. Kâğıdın arka yüzü izleyiciye dönük.
+// GÖSTERME: merdivendeki kardeşler hiçbir karede yok (gölge, ayak, ayakkabı, ses yok); merdiven boşluğu yarım duvarla kapalı,
+// aşağısı kadraj dışında. Parmakla sayma yok. Şekerler kâsede yığın (sayılabilir sıra yok). Ekranda rakam yok: sayaç rakamsız
+// dilimdir (7, 4, 3 görünmesin diye). Sayaçta tabağa en çok 2 şeker konur (2 koyma, 2 geri alma).
+// Her kare t'nin saf fonksiyonudur; Math.random yok (şeker yığını tohumlu üreteçle).
 import * as H from './hikaye.js';
-import * as M from './mekan.js';
-const { ease, seg, clamp01, lerp, PAL, INK, LW, oyna, POZ } = H;
-const TAU = Math.PI * 2;
-const W = (t, a, d = 0.28) => ease.state(seg(t, a, d));
-const pIn = (t, a, b, d = 0.28, d2 = d) => W(t, a, d) * (1 - W(t, b, d2));
-const kar = (a, b, u) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u)];
+import { IF, mixE, pIn, W, bak } from './parca.js';
+import { talkAt, captionAt, wrap } from './sahne.js';
+const { lerp, seg, ease, clamp01, INK, spring, LW } = H, TAU = Math.PI * 2;
 
-// ═══════════════════════════ Çocuklar (kadroya eklenmez) ═══════════════════════════
-// Karakter kartı (dondurulmuş):
-//  Elif · 10 yaşında. Baş = 1 U, boy ≈ 2,5 U. Uzun koyu kahve saç (#3A2418), ten #E9B993, iri gözler.
-//    Bayramlık: vişne kırmızısı elbise #C4473A (gölge #A3382E), beyaz yuvarlak yaka, beyaz külotlu çorap #F2EDE2, kırmızı rugan
-//    ayakkabı #8E2A2E. Elinde küçük hardal bayram keseciği.
-//  Emir · 8 yaşında. Baş = 1 U, boy ≈ 2,35 U. Yana taranmış kestane saç (#5A3424), ten #DDA57C, iri gözler.
-//    Bayramlık: petrol yeşili ceket #2F6F6A (gölge #255955), kırmızı papyon, koyu gri pantolon #3E4247, siyah ayakkabı.
-//  Çizgi kalınlığı kadronunki (0,05). Siluet: Elif uzun saç + etek; Emir kısa, papyon.
-const EL = 'b124_elif', EM = 'b124_emir', HK = 'hikmet';
+// ═══════════ Kadro ═══════════
+// Yan karakter kartları (dondurulmuş, eski sürümden aynen): Elif 10 yaş (uzun koyu saç, vişne elbise, beyaz yaka, hardal kese),
+// Emir 8 yaş (yana taranmış kestane saç, petrol ceket, koyu gri pantolon). Baş = 1 U; ölçek Elif 215, Emir 196.
+const HK = 'hikmet', EL = 'b124_elif', EM = 'b124_emir';
+H.CARDS[HK].yeni = true;
 if (!H.CARDS[EL]) {
   const d = H.CARDS.defne;
   H.CARDS[EL] = {
-    ...d, key: EL, name: 'Elif', role: 'kardeş (yan karakter)', seed: 1241,
+    ...d, key: EL, name: 'Elif', role: 'kardeş (yan karakter)', seed: 1241, yeni: true,
     head: { w: 0.92, h: 1.0, ear: 0.11 }, neck: 0.03,
     torso: { ...d.torso, len: 0.66, shoulder: 0.52, hip: 0.56, depth: 0.36, belly: 0.02, color: '#C4473A', shade: '#A3382E' },
     arm: { ...d.arm, upper: 0.32, lower: 0.3, w: 0.13, hand: 0.11, color: '#C4473A', shade: '#A3382E' },
@@ -38,7 +29,7 @@ if (!H.CARDS[EL]) {
     features: ['skirt', 'hairLong'],
   };
   H.CARDS[EM] = {
-    ...d, key: EM, name: 'Emir', role: 'kardeş (yan karakter)', seed: 1243,
+    ...d, key: EM, name: 'Emir', role: 'kardeş (yan karakter)', seed: 1243, yeni: true,
     head: { w: 0.96, h: 1.0, ear: 0.13 }, neck: 0.03,
     torso: { ...d.torso, len: 0.6, shoulder: 0.5, hip: 0.5, depth: 0.36, belly: 0.04, color: '#2F6F6A', shade: '#255955' },
     arm: { ...d.arm, upper: 0.29, lower: 0.27, w: 0.14, hand: 0.11, color: '#2F6F6A', shade: '#255955' },
@@ -49,440 +40,217 @@ if (!H.CARDS[EL]) {
     features: ['jacket', 'hairSlick'],
   };
 }
-const SC = { [HK]: 250, [EL]: 215, [EM]: 196 };
-// Elif'in beyaz yuvarlak yakası (önden ve yandan)
-function yaka(K, p) {
-  const n = H.eklem(EL, p, 'neck'), s = p.s;
-  if (p.view === 'side') { K.ell(n[0] + 0.06 * s * (p.facing || 1), n[1] + 0.09 * s, 0.11 * s, 0.06 * s, '#F7F3EA', LW * 0.55, 0.2 * (p.facing || 1)); return; }
-  for (const sx of [-1, 1]) K.ell(n[0] + sx * 0.08 * s, n[1] + 0.09 * s, 0.1 * s, 0.06 * s, '#F7F3EA', LW * 0.55, sx * 0.25);
+const SC = { [HK]: 250, [EL]: 215, [EM]: 196 }, X = { [HK]: 780, [EL]: 270, [EM]: 470 };
+const RENK = { [HK]: '#FFD67A' };   // altyazı: konuşanın rengi (yalnız Hikmet Bey konuşur)
+const kisi = (k, o = {}) => H.kisi(k, { x: X[k], y: 1500, s: SC[k], ...H.POZ.dur, expr: IF.rahat, ...o, head: { tilt: 0, look: [0, 0.02], ...(o.head || {}) } });
+const BAS = Object.fromEntries([HK, EL, EM].map(k => [k, H.eklem(k, kisi(k), 'head')]));
+
+// ═══════════ Mekân: apartman sahanlığı, bayram sabahı. Üç ana renk: krem duvar, gök mavisi yağlı boya, kiremit ahşap ═══════════
+const C = { duvar: '#F4E8CF', boya: '#86B5C4', boyaK: '#5E93A5', zemin: '#DCD0BA', zeminK: '#C6B89E', ahsap: '#9A5B3C', ahsapK: '#7A4329', kasa: '#FBF4E4', ic: '#F0C987', icZemin: '#C98F5A', bosluk: '#6F9FB0', gok: '#CFE6EA', koyu: '#22313A', hardal: '#E3B34A', krem: '#FFF3DC' };
+const KX0 = 640, KX1 = 1010, KUST = 640, MERD = 150;
+const kam = (c, z, x, y) => { c.translate(540, 960); c.scale(z, z); c.translate(-x, -y); };
+
+function pencere(K, t) {   // döngüler: bulut kayar, kuş geçer
+  const c = K.ctx, x = 400, y = 916, w = 180, h = 68;
+  K.rect(x - 16, y - 16, w + 32, h + 32, C.kasa, LW);
+  c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip(); c.fillStyle = C.gok; c.fillRect(x, y, w, h);
+  const bx = x + ((t * 14 + 60) % (w + 150)) - 75; c.fillStyle = '#FFFFFF'; for (const [dx, dy, r] of [[0, 0, 16], [20, -7, 19], [42, 2, 15]]) { c.beginPath(); c.arc(bx + dx, y + 34 + dy, r, 0, TAU); c.fill(); }
+  for (const [fx, fw, fh, r] of [[0, 84, 56, '#E2B98C'], [92, 70, 78, '#B9CDBB'], [168, 60, 44, '#E8CFA6']]) { c.fillStyle = r; c.fillRect(x + fx, y + h - fh, fw, fh); c.fillStyle = C.kasa; for (let j = 0; j < 2; j++) c.fillRect(x + fx + 10, y + h - fh + 10 + j * 22, fw - 20, 10); }
+  const kx = x + ((t * 46) % (w + 120)) - 60, ky = y + 26 + 5 * Math.sin(t * 2.1), ka = 7 * Math.sin(t * 9); c.beginPath(); c.moveTo(kx - 15, ky - ka); c.quadraticCurveTo(kx - 7, ky - 8, kx, ky); c.quadraticCurveTo(kx + 7, ky - 8, kx + 15, ky - ka); c.lineWidth = 4; c.strokeStyle = INK; c.lineCap = 'round'; c.stroke();
+  c.restore(); K.rect(x, y, w, h, null, LW * 0.8); K.line(x + w / 2, y, x + w / 2, y + h, 5); K.rect(x - 26, y + h + 14, w + 52, 18, C.kasa, LW * 0.8, 4);
+}
+function merdiven(K) {   // boşluk yarım duvarla kapalı; basamak ve aşağısı görünmez, içinde kimse yok
+  const c = K.ctx, e = 0.62, L = 900 + MERD;
+  K.rect(-900, 1110, L, 1400, C.bosluk, 0);
+  c.beginPath(); c.moveTo(MERD, 1190); c.lineTo(-900, 1190 + e * L); c.lineTo(-900, 2600); c.lineTo(MERD, 2600); c.closePath(); K.fs(C.boyaK, LW);
+  K.line(MERD + 4, 1178, -900, 1178 + e * L, 24, INK); K.line(MERD + 4, 1178, -900, 1178 + e * L, 14, C.ahsap);
+  K.rect(MERD - 16, 1160, 36, 340, C.ahsap, LW, 4); K.circ(MERD + 2, 1152, 18, C.ahsap, LW);
+}
+function mekan(K, t) {
+  const c = K.ctx;
+  c.fillStyle = C.duvar; c.fillRect(-900, -900, 2900, 2010); c.fillStyle = C.boya; c.fillRect(-900, 1110, 2900, 390); K.line(-900, 1110, 2000, 1110, 6, C.boyaK);
+  c.fillStyle = C.zemin; c.fillRect(-900, 1500, 2900, 1200);
+  for (let x = -900; x < 2100; x += 120) K.line(x, 1500, x - 90, 2500, 3, C.zeminK); for (const y of [1585, 1700, 1850]) K.line(-900, y, 2000, y, 3, C.zeminK);
+  K.line(-900, 1500, 2000, 1500, LW);
+  pencere(K, t); merdiven(K);
+  // kapı: kasa, iç koridor, konsol (üstünde şeker kâsesi), içe açılan kanat (menteşe solda)
+  K.rect(KX0 - 28, KUST - 28, KX1 - KX0 + 56, 1500 - KUST + 28, C.kasa, LW);
+  c.save(); c.beginPath(); c.rect(KX0, KUST, KX1 - KX0, 1500 - KUST); c.clip();
+  c.fillStyle = C.ic; c.fillRect(KX0, KUST, 400, 900); c.fillStyle = C.icZemin; c.fillRect(KX0, 1340, 400, 200); K.line(KX0, 1340, KX1, 1340, 5);
+  K.rect(884, 1214, 122, 300, C.ahsap, LW, 4); K.rect(902, 1250, 86, 70, C.ahsapK, 4, 4); K.rect(874, 1196, 142, 24, C.ahsapK, LW, 5);
+  const ac = ease.enter(seg(t, -0.1, 0.6)), kw = lerp(260, 62, ac);
+  K.rect(KX0, KUST - 10, kw, 880, C.ahsap, LW); if (kw > 110) K.rect(KX0 + 26, KUST + 40, kw - 52, 330, C.ahsapK, 4, 4); K.circ(KX0 + kw - 20, 1110, 10, C.hardal, 4);
+  c.restore(); K.rect(KX0, KUST, KX1 - KX0, 1500 - KUST, null, LW);
+  K.rect(1052, 1040, 40, 58, C.kasa, 4, 6); K.circ(1072, 1069, 10, C.hardal, 3);   // zil (yazısız)
+  K.poly([[KX0 + 10, 1506], [KX1 - 10, 1506], [KX1 + 18, 1560], [KX0 - 18, 1560]], C.ahsap, LW * 0.8);   // paspas (ayakkabı yok)
 }
 
-const IF = {
-  notr: { brow: 0, browTilt: 0, eye: 1, pupil: 1, curve: 0.1, open: 0, w: 0.95 },
-  merak: { brow: 0.08, browTilt: -0.05, eye: 1.12, pupil: 0.85, curve: 0.06, open: 0, w: 0.8 },
-  dusun: { brow: 0.07, browTilt: -0.04, eye: 1.0, pupil: 0.95, curve: 0.04, open: 0, w: 0.8 },
-  tebessum: { brow: 0.04, browTilt: -0.06, eye: 0.92, pupil: 1, curve: 0.42, open: 0, w: 1.0 },
-  sevgi: { brow: 0.05, browTilt: -0.1, eye: 0.7, pupil: 1, curve: 0.5, open: 0, w: 1.0 },
-  sinsi: { brow: 0.02, browTilt: 0.12, eye: 0.88, pupil: 1, curve: 0.34, open: 0, w: 0.95 },   // "bunlar beni sınıyor"
-  kikir: { brow: 0.06, browTilt: -0.12, eye: 0.62, pupil: 1, curve: 0.62, open: 0, w: 1.08 },  // kıkırdama (ağız kapalı)
-  gulus: { brow: 0.05, browTilt: -0.1, eye: 0.95, pupil: 1, curve: 0.66, open: 0, w: 1.12 },
-};
+// ═══════════ Nesneler ═══════════
+const SR = ['#D9603F', '#E3B34A', '#2F7F7A', '#F7F1E3', '#7FA65A', '#B5643C'];
+const YIGIN = (() => { const r = H.mulberry32(12401), o = []; for (let i = 0; i < 46; i++) { const a = r() * Math.PI, q = Math.sqrt(r()); o.push([Math.cos(a) * 92 * q, -Math.sin(a) * 46 * q - 4, r() * TAU, SR[Math.floor(r() * SR.length)], 0.8 + 0.35 * r()]); } return o.sort((p, q) => q[1] - p[1]); })();
+function seker(K, x, y, a, r, k = 1) { const c = K.ctx; c.save(); c.translate(x, y); c.rotate(a); c.scale(k, k); K.poly([[-15, 0], [-27, -10], [-27, 10]], r, 3); K.poly([[15, 0], [27, -10], [27, 10]], r, 3); K.ell(0, 0, 18, 12, r, 3); c.restore(); }
+const KASE = [942, 1196], KK = 0.56, AL = [940, 1132];   // kâse konsolun üstünde; AL = elin yığına değdiği yer
+function kase(K) {   // şekerler üst üste yığın: sayılabilir sıra yok
+  const c = K.ctx; c.save(); c.translate(...KASE); c.scale(KK, KK);
+  c.save(); c.beginPath(); c.ellipse(0, -96, 104, 70, 0, Math.PI, 0); c.lineTo(104, -40); c.lineTo(-104, -40); c.closePath(); c.clip(); for (const [x, y, a, r, k] of YIGIN) seker(K, x, -96 + y * 1.25, a, r, k); c.restore();
+  c.beginPath(); c.moveTo(-112, -100); c.quadraticCurveTo(-104, -30, -30, -24); c.lineTo(30, -24); c.quadraticCurveTo(104, -30, 112, -100); c.closePath(); K.fs('#FBF4E4', LW / KK * 0.9);
+  K.rect(-40, -26, 80, 26, '#FBF4E4', LW / KK * 0.8, 6); K.line(-98, -78, 98, -78, 9, C.boyaK); c.restore();
+}
+const TABAK = [722, 1234], YUVA = [[-8, -17, 0.25], [36, -19, -0.3]], TUT = [TABAK[0] - 74, TABAK[1] + 6];
+function tabak(K, [x, y]) { K.ell(x, y, 90, 20, '#FBF4E4', LW); K.ell(x, y - 3, 58, 11, '#E9DFC8', 3); }
+function kese(K, [x, y], k = 1) {   // Elif'in bayram keseciği
+  const c = K.ctx; c.save(); c.translate(x, y); c.scale(k, k);
+  c.beginPath(); c.moveTo(-10, 2); c.quadraticCurveTo(-2, 22, -26, 34); c.moveTo(10, 2); c.quadraticCurveTo(2, 22, 26, 34); c.lineWidth = 5; c.strokeStyle = INK; c.stroke();
+  c.beginPath(); c.moveTo(-26, 34); c.quadraticCurveTo(-44, 70, -30, 96); c.quadraticCurveTo(0, 108, 30, 96); c.quadraticCurveTo(44, 70, 26, 34); c.closePath(); K.fs(C.hardal, LW);
+  K.line(-27, 42, 27, 42, 6, '#C4473A'); c.restore();
+}
+function yaka(K, p) { const n = H.eklem(EL, p, 'neck'), s = p.s; for (const m of [-1, 1]) K.ell(n[0] + m * 0.08 * s, n[1] + 0.09 * s, 0.1 * s, 0.06 * s, '#F7F3EA', LW * 0.6, m * 0.25); }
 
-// ═══════════════════════════ Nesneler ═══════════════════════════
-// Ayaklı cam şekerlik: (x, y) = ayağın alt ortası. Şekerler kubbe biçiminde, üst üste yığılı (tohumlu, dizi değil).
-const SEKER = (() => {
-  const r = H.mulberry32(12401), out = [], renk = ['#D9603F', '#E3B34A', '#2F7F7A', '#F2EDE2', '#C4473A', '#7FA65A', '#E58FA0'];
-  for (let i = 0; i < 46; i++) {
-    const a = r() * Math.PI, rr = Math.sqrt(r());
-    out.push([Math.cos(a) * 92 * rr, -Math.sin(a) * 46 * rr - 4, r() * TAU, renk[Math.floor(r() * renk.length)], 0.8 + 0.35 * r()]);
-  }
-  return out.sort((p, q) => q[1] - p[1]);
-})();
-function sekerCiz(K, x, y, a, c, k) {
-  const { ctx } = K; ctx.save(); ctx.translate(x, y); ctx.rotate(a); ctx.scale(k, k);
-  K.poly([[-17, 0], [-27, -9], [-27, 9]], c, 2.5); K.poly([[17, 0], [27, -9], [27, 9]], c, 2.5);
-  K.ell(0, 0, 18, 12, c, 3); K.line(-6, -8, -6, 8, 2, 'rgba(255,255,255,0.55)');
-  ctx.restore();
-}
-function sekerlik(K, [x, y], k = 1, kapak = 0) {
-  const { ctx } = K; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
-  K.ell(0, -4, 46, 10, 'rgba(225,238,236,0.95)', LW * 0.6);         // taban
-  K.rect(-12, -46, 24, 42, 'rgba(225,238,236,0.95)', LW * 0.5, 6);  // ayak
-  // şeker yığını (kâsenin ağzından taşan kubbe)
-  ctx.save(); ctx.beginPath(); ctx.ellipse(0, -96, 104, 66, 0, Math.PI, 0); ctx.lineTo(104, -40); ctx.lineTo(-104, -40); ctx.closePath(); ctx.clip();
-  for (const [sx, sy, a, c, kk] of SEKER) sekerCiz(K, sx, -96 + sy * 1.2, a, c, kk);
-  ctx.restore();
-  // kâse gövdesi (cam, dilimli)
-  ctx.beginPath(); ctx.moveTo(-112, -100); ctx.quadraticCurveTo(-104, -40, -20, -44); ctx.lineTo(20, -44); ctx.quadraticCurveTo(104, -40, 112, -100); ctx.closePath();
-  ctx.fillStyle = 'rgba(214,234,230,0.9)'; ctx.fill(); ctx.lineWidth = LW * 0.7; ctx.strokeStyle = INK; ctx.stroke();
-  for (const sx of [-70, -24, 24, 70]) K.line(sx, -96, sx * 0.5, -48, 3, 'rgba(255,255,255,0.8)');
-  K.ell(0, -100, 112, 12, 'rgba(236,246,244,0.9)', LW * 0.55);
-  ctx.restore();
-}
-// Elif'in bayram keseciği: sap noktası h (elin içi)
-function kese(K, [x, y], k = 1) {
-  const { ctx } = K; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
-  ctx.beginPath(); ctx.moveTo(-10, 2); ctx.quadraticCurveTo(-2, 22, -26, 34); ctx.moveTo(10, 2); ctx.quadraticCurveTo(2, 22, 26, 34); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(-26, 34); ctx.quadraticCurveTo(-44, 70, -30, 96); ctx.quadraticCurveTo(0, 108, 30, 96); ctx.quadraticCurveTo(44, 70, 26, 34); ctx.closePath();
-  K.fs('#E3B34A', LW * 0.6);
-  K.line(-28, 40, 28, 40, 5, '#C4473A');
-  for (const [px, py] of [[-12, 66], [12, 74], [0, 88]]) K.circ(px, py, 5, '#C4473A', 0);
-  ctx.restore();
-}
-
-// ═══════════════════════════ Mekân: apartman sahanlığı ═══════════════════════════
-const SAH = 'b124_sahanlik';
-const KAPI = { x0: 690, x1: 1010, ust: 720 };
-const PEN = { x: 230, y: 520, w: 260, h: 340 };
-const MERD = 110;   // sahanlığın bittiği yer: solunda merdiven boşluğu (aşağısı kadraj dışında)
-function koridor(K) {   // Hikmet Bey'in evinin içi (kapı açıklığından): sıcak duvar, halı yolluk, tavan ışığı; baş arkasında nesne yok
-  const { x0, x1, ust } = KAPI, { ctx } = K;
-  K.rect(x0, ust, x1 - x0, 1500 - ust, '#E9D3A6', 0, 0);
-  K.rect(x0, 1330, x1 - x0, 170, '#B88A58', 0, 0);
-  K.poly([[x0 + 60, 1500], [x1 - 60, 1500], [x1 - 110, 1330], [x0 + 110, 1330]], '#B5482A', 3);
-  for (let i = 0; i < 4; i++) K.line(x0 + 104 + i * 10, 1352 + i * 40, x1 - 104 - i * 10, 1352 + i * 40, 3, '#E3B34A');
-  K.line(x0, 1330, x1, 1330, 4);
-  // koridorun sonunda kapı (uzakta, yarı açık), başın çok altında
-  K.rect(x0 + 40, 1040, 90, 290, '#C9A06A', LW * 0.5, 2);
-  ctx.save(); ctx.globalAlpha = 0.28; K.poly([[x0 + 20, ust], [x1 - 20, ust], [x1 - 70, 1330], [x0 + 70, 1330]], '#FFF6DC', 0); ctx.restore();
-  // içe açılmış kapı kanadı (sağda)
-  K.poly([[x1 - 70, ust + 20], [x1, ust], [x1, 1500], [x1 - 70, 1470]], '#8A5A36', LW * 0.7);
-  K.circ(x1 - 56, 1110, 9, PAL.mustard, 3);
-}
-function merdiven(K) {   // merdiven boşluğu: yarım duvar ve ahşap tırabzan aşağı iner; basamaklar duvarın arkasında
-  const { ctx } = K;
-  // boşluk (aşağı kat, gölgede)
-  K.rect(-900, 1090, 900 + MERD, 900, '#B9AE96', 0, 0);
-  // inen yarım duvar (eğik), üstünde tırabzan
-  ctx.beginPath(); ctx.moveTo(MERD, 1180); ctx.lineTo(-900, 1180 + 0.62 * (900 + MERD)); ctx.lineTo(-900, 2400); ctx.lineTo(MERD, 2400); ctx.closePath();
-  ctx.fillStyle = '#A9BFA8'; ctx.fill(); ctx.lineWidth = LW; ctx.strokeStyle = INK; ctx.stroke();
-  K.line(MERD + 4, 1170, -900, 1170 + 0.62 * (900 + MERD), 22, INK); K.line(MERD + 4, 1170, -900, 1170 + 0.62 * (900 + MERD), 14, '#8A5A36');
-  K.rect(MERD - 14, 1150, 34, 350, '#8A5A36', LW * 0.7, 4);   // tırabzan babası
-  K.circ(MERD + 3, 1144, 16, '#8A5A36', LW * 0.6);
-}
-function sahanlikPenceresi(K, t) {
-  const { x, y, w, h } = PEN, I = { ...M.ISIK.sabah, trim: '#F3EDE0', gok: '#D8E7E2' };
-  M.pencere(K, x, y, w, h, { isik: I, t, gunes: 0.3, manzara: (K2, px, py, pw, ph) => {
-    const base = py + ph * 0.82;   // karşı apartmanlar (yazısız) + bayrak direği yok
-    for (const [fx, fw, fh, c] of [[0, 0.34, 0.42, '#D9B48A'], [0.36, 0.3, 0.56, '#C9D3C4'], [0.68, 0.34, 0.36, '#E3C9A0']]) {
-      K2.rect(px + pw * fx, base - ph * fh, pw * fw, ph * fh + 40, c, 3, 0);
-      for (let yy = base - ph * fh + 16; yy < base - 20; yy += 46) K2.rect(px + pw * fx + 14, yy, pw * fw - 28, 22, '#EEF2EE', 2, 2);
-    }
-    for (let i = 0; i < 2; i++) M.bulut(K2, px + ((i * 160 + t * 16) % (pw + 160)) - 80, py + 60 + i * 50, 0.55, '#FBF6EC');   // bulut döngüsü
-  }, marti: true });
-  K.rect(x - 26, y + h + 12, w + 52, 20, '#F3EDE0', LW * 0.6, 4);
-}
-function paspas(K) { K.poly([[KAPI.x0 + 20, 1500], [KAPI.x1 - 20, 1500], [KAPI.x1 + 10, 1556], [KAPI.x0 - 10, 1556]], '#A0573A', LW * 0.6); K.poly([[KAPI.x0 + 50, 1510], [KAPI.x1 - 50, 1510], [KAPI.x1 - 30, 1546], [KAPI.x0 + 30, 1546]], '#B86A48', 2.5); }
-M.mekanEkle(SAH, {
-  gen: [-900, 2000], dongu: ['pencerede bulut ve kuş', 'sahanlığa düşen güneş'],
-  arka(K, t) {
-    const { ctx } = K;
-    K.rect(-900, -600, 2900, 2100, '#EFE6D0', 0, 0);                         // üst duvar
-    K.rect(-900, 1100, 2900, 400, '#A9BFA8', 0, 0); K.line(-900, 1100, 2000, 1100, 6, '#7E9A84');   // yağlı boya alt duvar
-    K.rect(-900, 1500, 2900, 900, '#D8CDB6', 0, 0); K.line(-900, 1500, 2000, 1500, LW);               // mozaik sahanlık
-    for (let x = -900; x < 2000; x += 110) K.line(x, 1500, x - 80, 2400, 2.5, '#C4B8A0');
-    for (const yy of [1580, 1690, 1830]) K.line(-900, yy, 2000, yy, 2.5, '#C4B8A0');
-    sahanlikPenceresi(K, t);
-    // pencereden sahanlığa düşen güneş (yavaş kayan düz ışık; döngü)
-    const kay = 30 * Math.sin(TAU * t / 14);
-    ctx.save(); ctx.globalAlpha = 0.22; K.poly([[PEN.x + 40 + kay, 1500], [PEN.x + PEN.w + 40 + kay, 1500], [PEN.x + PEN.w + 200 + kay, 1640], [PEN.x + 140 + kay, 1640]], '#FFF2C8', 0); ctx.restore();
-    merdiven(K);
-    // kapı kasası + iç
-    K.rect(KAPI.x0 - 26, KAPI.ust - 26, KAPI.x1 - KAPI.x0 + 52, 1500 - KAPI.ust + 26, '#F3EDE0', LW);
-    koridor(K);
-    K.rect(KAPI.x0, KAPI.ust, KAPI.x1 - KAPI.x0, 1500 - KAPI.ust, null, LW * 0.8, 0);
-    // zil ve boş isimlik (yazısız)
-    K.rect(KAPI.x1 + 50, 1040, 40, 56, '#F3EDE0', LW * 0.5, 6); K.circ(KAPI.x1 + 70, 1068, 10, '#C9A64A', 3);
-    paspas(K);
-  },
-});
-
-// ═══════════════════════════ Kadraj (iskeletten) ═══════════════════════════
-function kadrajP(pozlar, z, cx, ka = 600) {   // pozlar: [[key, p]…]; en üst baş tepesi ekranda ka'da
-  let top = 1e9;
-  for (const [key, p] of pozlar) { const h = H.eklem(key, p, 'head'); top = Math.min(top, h[1] - 0.62 * p.s); }
-  return [z, cx, Math.round(top + (960 - ka) / z)];
-}
-function kadrajF(pozlar, cx, ka, fy) {   // en üst baş tepesi ekranda ka'da, ayaklar (zemin 1500) ekranda fy'de
-  let top = 1e9;
-  for (const [key, p] of pozlar) { const h = H.eklem(key, p, 'head'); top = Math.min(top, h[1] - 0.62 * p.s); }
-  const z = (fy - ka) / (1500 - top);
-  return [+z.toFixed(3), cx, Math.round(top + (960 - ka) / z)];
-}
-const ayakta = (key, x, o = {}) => H.kisi(key, { x, y: 1500, s: SC[key], ...POZ.dur, head: { tilt: 0, look: [0, 0] }, ...o, ...(o.head ? { head: { tilt: 0, look: [0, 0], ...o.head } } : {}) });
-const bak = (k, p, q) => { const h = H.eklem(k, p, 'head'); return [Math.max(-0.75, Math.min(0.75, (q[0] - h[0]) / 380)), Math.max(-0.5, Math.min(0.55, (q[1] - h[1]) / 420))]; };
-const X = { hik: 840, emir: 500, elif: 220, emirOp: 545, emir2: 550 };   // (6 Ara) Elif 300 → 220, Emir 480 → 500: iki kişilik planda kenarda yarım kalmasın
-// (6 Ara) Kâğıt: Emir cebinden katlanmış bir kâğıt çıkarır, Hikmet Bey'e uzatır; Hikmet Bey sol elinde tutup okur.
-const CEP = [X.emir2 + 40, 1362], UZAT = [X.emir2 + 88, 1282], BULUS = [680, 1228], OKU = [785, 1115];
-
-// ═══════════════════════════ build ═══════════════════════════
-// (6 Ara) Çocuklar seslendirilmez (YAYIN_KURALLARI §4, 117 dersi). Bütün sözler Hikmet Bey'in: Elif sözsüz merdiveni gösterir
-// ("Demek öbürleri aşağıda, merdivende bekliyor."), Emir kâğıdı uzatır ("Kâğıda mı yazdınız?…"), Hikmet Bey iki cümleyi
-// kâğıttan okur ("Elif yazmış: …", "Emir de yazmış: …"). Çocukların ağzı hiç oynamaz; kıkırdar, bakar, başını sallar.
+// ═══════════ Zaman ═══════════
+// Sayaç olayları (sayaç başından sn): tabağa koy (+) / kâseye geri al (−). Tabakta en çok 2 şeker; 2 koyma, 2 geri alma.
+const OLAY = [[1.0, 1, 0], [2.7, 1, 1], [5.6, -1, 1], [7.2, -1, 0]], BEK = [872, 1256];
+// Kâğıt: Emir uzatır (UZ), Hikmet Bey sağ eliyle tutar (HM), okuma yerine kaldırır (OKU), soru öncesi konsola bırakır (KON).
+const DUR = [12, 158];
+const EX2 = 532, UZ = [644, 1200], HM = [700, 1192], OKU = [866, 1172], KON = [898, 1186];
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const tm = {
-    cd, cd0, sayac: cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05, cevap: T('d3>') + 0.15,
-    h1: T('h1'), kac1: T('h1:3'), seker: T('h1:6'), h1s: T('h1>'),
-    hm: T('hm'), asagi: T('hm:2'), hms: T('hm>'),
-    hb: T('hb'), hadi: T('hb:3'), hbs: T('hb>'),
-    he: T('he'), heq: T('he:2'), hes: T('he>'),
-    hr: T('hr'), hrq: T('hr:3'), hrs: T('hr>'),
-    h3: T('h3'), durun: T('h3:3'), kacKiz: T('h3:5'), h3s: T('h3>'),
-  };
-  tm.merdKes = tm.h1s + 0.05; tm.hikKes = tm.hm - 0.1; tm.verKes = tm.hms + 0.1;
-  tm.eOkuKes = tm.he - 0.25; tm.mOkuKes = tm.hr - 0.25; tm.ucluKes = tm.h3 - 0.25;
-  tm.say2Kes = cd - 4.6;
-  tm.opucuk = 0.0;   // kare 0: Emir Hikmet Bey'in elini öpüyor (yandan); 0,3'te alnına koyar, ~1,1'de bırakır
-  tm.adim = tm.verKes + 0.05;          // Emir iki yan adımla Hikmet Bey'e yaklaşır (0,78 sn)
-  tm.cep = tm.verKes + 0.6;            // eli cebine
-  tm.cek = tm.verKes + 0.85;           // kâğıdı çıkarıp uzatmaya kaldırır
-  tm.ver = tm.verKes + 1.12;           // elden ele (elVer): Hikmet Bey "Kâğıda" derken tutar
-  tm.geri2 = tm.ver + 0.98;           // kâğıdı bırakınca iki yan adımla ablasının yanına döner
-  tm.isaret = tm.h1s - 0.25;           // Elif merdiveni gösterir
+  const S = { T, tl, tlS: tl, ep, cd, cd0, son: T('d6>') + 0.095, h1: T('h1'), hm: T('hm'), bek: T('hm:3'), hms: T('hm>'), he: T('he'), hes: T('he>'), hr: T('hr'), hrs: T('hr>'), q1: T('q1'), kac: T('q1:4'), q1s: T('q1>') };
+  S.p1 = S.hm - 0.14; S.p3 = S.hms + 0.05; S.p4 = S.hr - 0.2; S.p5 = S.q1 + 0.2; S.p6 = cd0;
+  S.tV = S.p3 + 0.85; S.tB = S.tV + 0.2; S.tK = S.q1 + 0.1;   // iki el kâğıtta · Emir bırakır · konsola bırakma başlar
+  // Hikmet Bey'in sağ eli sayaçta: kapalı formüllü iz (her hedef değişimi bir anahtar)
+  const yv = i => [TABAK[0] + YUVA[i][0], TABAK[1] + YUVA[i][1] - 14], el = [[0, BEK]];
+  for (const [a, yon, i] of OLAY) { const t = cd0 + a; if (yon > 0) el.push([t - 0.5, AL, 0.42], [t, yv(i), 0.5, ease.state, 34], [t + 0.68, BEK, 0.4]); else el.push([t - 0.5, yv(i), 0.42], [t, AL, 0.5, ease.state, 34], [t + 0.68, BEK, 0.4]); }
+  el.push([cd0 + 8.7, [AL[0] - 6, AL[1] - 26], 0.5]);   // yine kâseye uzanır, üstünde bekler: karar veremez
+  S.el = el;
+  return S;
+}
+const tabaktaki = (S, t) => { const n = [0, 0]; for (const [a, yon, i] of OLAY) { const q = S.cd0 + a; if (yon > 0 && t >= q + 0.5) n[i] = 1; if (yon < 0 && t >= q) n[i] = 0; } return n; };
+const eldeki = (S, t) => OLAY.find(([a]) => t >= S.cd0 + a && t < S.cd0 + a + 0.5);
+// kâğıdın arka yüzü izleyiciye dönük (yazı görünmez); u: 0 katlı, 1 açık
+function kagit(K, [x, y], u) { const w = lerp(74, 104, u), h = lerp(54, 126, u); K.rect(x - w / 2, y - h / 2, w, h, '#FBF6EA', LW * 0.8, 4); K.line(x - w / 2 + 6, y, x + w / 2 - 6, y, 3, '#D9CDB5'); if (u > 0.5) K.line(x, y - h / 2 + 6, x, y + h / 2 - 6, 3, '#D9CDB5'); }
 
-  const pH = ayakta(HK, X.hik), pEl = ayakta(EL, X.elif), pEm = ayakta(EM, X.emir);
-  const H3 = [[HK, pH], [EL, pEl], [EM, pEm]], C2 = [[EL, pEl], [EM, pEm]];
-  const K0 = {
-    kapi: kadrajF(H3, 532, 630, 1540),
-    merd: kadrajF(C2, 330, 600, 1600),
-    hik: kadrajF([[HK, pH]], 930, 600, 1880),
-    ver: kadrajF([[EM, pEm], [HK, pH]], 752, 620, 1700),
-    eOku: kadrajF(H3, 530, 640, 1600),
-    mOku: kadrajF([[EM, pEm], [HK, pH]], 752, 640, 1720),
-    uclu: kadrajF(H3, 532, 630, 1550),
-    say1: kadrajF(C2, 330, 850, 1660),    // sayaç: yüzler kutuların altında (kutular kartın hemen altında)
-    say2: kadrajF([[HK, pH]], 968, 840, 1960),
-    buldum: kadrajF([[HK, pH]], 930, 600, 1880),
-  };
-  tm.K0 = K0;
-  const film = H.sahneler([
-    { id: 'kapi', t0: 0, cam: [[0, ...K0.kapi]], itme: [1.05, -8, 8] },
-    { id: 'merd', t0: tm.merdKes, kisa: true, cam: [[0, ...K0.merd]], itme: [1.03, -6, 0] },
-    { id: 'hik', t0: tm.hikKes, cam: [[0, ...K0.hik]], itme: [1.05, 0, 6] },
-    { id: 'ver', t0: tm.verKes, cam: [[0, ...K0.ver]], itme: [1.0, 0, 10] },
-    { id: 'eOku', t0: tm.eOkuKes, cam: [[0, ...K0.eOku]], itme: [1.03, -4, 0] },
-    { id: 'mOku', t0: tm.mOkuKes, cam: [[0, ...K0.mOku]], itme: [1.0, 0, 10] },
-    { id: 'uclu', t0: tm.ucluKes, cam: [[0, ...K0.uclu]], itme: [1.05, 0, 8] },
-    { id: 'say1', t0: tm.sayac, cam: [[0, ...K0.say1]] },
-    { id: 'say2', t0: tm.say2Kes, cam: [[0, ...K0.say2]] },
-    { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...K0.buldum]] },
-    { id: 'cevap', t0: tm.cevap, cam: [[0, ...K0.uclu]], itme: [1.03, 0, 0] },
-    { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
-  ]);
-  for (const w of film.kontrol()) if (!/aynı hedef|sert kesme sayısı|zoom/.test(w)) console.error('sahne uyarısı: ' + w);
-  return { tm, film, tlS: tl, tlA: { ...tl, lines: [] } };
+// ═══════════ Oyun: üç kişi, tek mekân; plan yalnız kimin çizileceğini ve kamerayı seçer. Çocuklar hiç konuşmaz ═══════════
+function oyun(K, t, S, { hik = true, cocuk = true, elif = true } = {}) {
+  const tl = S.tl, sy = t - S.cd0, say = sy >= 0;
+  mekan(K, t); kase(K);
+  if (t >= S.tK + 0.4) K.poly([[862, 1190], [924, 1190], [916, 1204], [852, 1204]], '#FBF6EA', 4);   // konsola bırakılmış kâğıt
+  const HH = [X[HK], 900], ELH = BAS[EL], MR = [60, 1330], hop = (a, d = 1.0) => 6 * Math.abs(Math.sin(TAU * 2.4 * (t - a))) * pIn(t, a, a + d, 0.15);
+
+  // ——— Emir: kâğıdı vermek için iki yan adımla yaklaşır, soruya kadar orada kalır ———
+  const m = kisi(EM, { expr: IF.tebessum }), yakin = t >= S.p3 && t < S.p5;
+  if (yakin) H.yanAdim(m, t, { t0: S.p3, x0: X[EM], x1: EX2, adim: 2 }); else if (t >= S.p5) H.yanAdim(m, t, { t0: S.p5 + 0.1, x0: EX2, x1: X[EM], adim: 2 });
+  const EMH = [m.x, BAS[EM][1]], uzan = 1 - W(t, 0.3, 0.45);   // kare 0: eli tabağa uzanmış; "Durun" ile geri çeker
+  m.head.look = bak(EMH, HH); if (uzan > 0.4) m.head.look = bak(EMH, TABAK);
+  // ——— Elif ———
+  const gos = pIn(t, S.hm - 0.3, S.hms + 0.1, 0.3, 0.4);   // sözsüz: merdiveni gösterir
+  const e = kisi(EL, { expr: IF.tebessum }); e.head.look = bak(ELH, HH); e.lean = -2 * gos;
+  if (t >= S.p1 && t < S.p3) { if (t < S.bek) m.head.look = bak(EMH, MR); H.onayla(e, t, S.bek + 0.25, 2, 0.34); H.onayla(m, t, S.bek + 0.35, 2, 0.34); }
+  if (t >= S.p3 && t < S.p4) {   // "Elif yazmış": Elif kıkırdar, sonunda başını sallar
+    e.head.look = t < S.he ? bak(ELH, [EX2 + 100, 1200]) : bak(ELH, HH); e.expr = mixE(IF.tebessum, IF.sinsi, pIn(t, S.he, S.hes - 0.9, 0.3)); e.y -= hop(S.he + 0.15); H.onayla(e, t, S.hes - 0.75, 2, 0.34);
+    m.head.look = t < S.tB + 0.3 ? bak(EMH, UZ) : bak(EMH, HH);
+  }
+  // "Emir yazmış": Emir utanır, yere bakar; sonra kâğıdı parmağıyla gösterir, sonunda başını sallar. Ablası ona bakıp güler
+  const utan = pIn(t, S.hr + 0.05, S.hr + 1.25, 0.25, 0.3), goster = pIn(t, S.hr + 1.45, S.hrs - 0.55, 0.3, 0.3);
+  if (t >= S.p4 && t < S.p5) {
+    const lh = bak(EMH, [OKU[0], OKU[1] - 40]); m.head.look = [lerp(lerp(m.head.look[0], lh[0], goster), -0.15, utan), lerp(lerp(m.head.look[1], lh[1], goster), 0.55, utan)];
+    m.head.tilt = 9 * utan; m.lean = -3 * utan; m.expr = mixE(mixE(IF.tebessum, IF.gulus, goster), IF.kapali, 0.55 * utan); H.onayla(m, t, S.hrs - 0.5, 2, 0.34);
+    const bk = pIn(t, S.hr + 0.1, S.hrs - 0.2, 0.3, 0.3), le = bak(ELH, EMH); e.head.look = [lerp(e.head.look[0], le[0], bk), lerp(e.head.look[1], le[1], bk)]; e.expr = mixE(IF.tebessum, IF.sinsi, bk); e.y -= hop(S.hr + 0.3, 0.9);
+  }
+  // ——— Hikmet Bey: bütün sözler onun ———
+  const h = kisi(HK, { expr: IF.merak, talk: talkAt(tl, HK, t) }), dur = pIn(t, -0.5, 1.75, 0.3, 0.45);
+  h.head.look = bak(BAS[HK], EMH); h.head.tilt = -4 * dur;
+  if (t > S.hm - 0.1 && t < S.p3) h.head.look = [-0.8, 0.3];
+  // sağ el ve kâğıt
+  const al = W(t, S.tV - 0.38, 0.34), kal = ease.state(seg(t, S.tB, 0.45)), birak = ease.state(seg(t, S.tK, 0.4)), don = W(t, S.tK + 0.45, 0.35);
+  let elR = null, elW = 0;
+  if (t >= S.tV - 0.4 && !say) { const p = t < S.tK ? [lerp(HM[0], OKU[0], kal), lerp(HM[1], OKU[1], kal) - 30 * Math.sin(Math.PI * kal)] : [lerp(OKU[0], KON[0], birak), lerp(OKU[1], KON[1], birak)]; elR = p; elW = al * (1 - don); }
+  const okur = t >= S.tB + 0.3 && t < S.tK;
+  if (t >= S.p3 && t < S.tB + 0.3) { h.head.look = bak(BAS[HK], UZ, 300, 330); h.expr = IF.merak; }
+  if (okur) {   // okur; ilk cümleden sonra Elif'e bakar; ikinci cümlede kaşı kalkar; soru öncesi kâğıttan çocuklara bakıp düşünür
+    const b = pIn(t, S.hes - 0.45, S.hr - 0.25, 0.25), d1 = W(t, S.hrs + 0.02, 0.25), d2 = W(t, S.hrs + 0.4, 0.25), lk = bak(BAS[HK], [OKU[0] - 20, OKU[1] - 50], 300, 330), ce = bak(BAS[HK], ELH), cm = bak(BAS[HK], EMH), w = Math.max(b, d1);
+    h.head.look = [lerp(lerp(lk[0], ce[0], w), cm[0], d2), lerp(lerp(lk[1], ce[1], w), cm[1], d2)];
+    h.expr = t < S.hr - 0.25 ? mixE(IF.tebessum, IF.sinsi, b) : mixE(mixE(IF.tebessum, IF.kas, pIn(t, S.hr + 1.2, S.hrs + 0.3, 0.3, 0.2)), IF.dusun2, d1); h.head.tilt = lerp(4, -6, d1); }
+  if (t >= S.tK && !say) { const k = W(t, S.kac - 0.25, 0.35); h.head.look = [lerp(lerp(0.5, -0.42, don), -0.78, k), lerp(0.5, 0.3, k)]; h.expr = mixE(IF.dusun, IF.merak, k); h.head.tilt = lerp(3, -5, k); }
+  if (say) {
+    elR = H.iz(S.el, t); elW = 1;
+    const bek = [[S.cd0, 0], [S.cd0 + 3.55, 1, 0.3], [S.cd0 + 4.9, 0, 0.3], [S.cd0 + 9.2, 1, 0.35]], k = H.iz(bek, t), lk = bak(BAS[HK], elR, 300, 330), lc = bak(BAS[HK], sy > 9 ? EMH : ELH);
+    h.head.look = [lerp(lk[0], lc[0], k), lerp(lk[1], lc[1], k)]; h.expr = mixE(IF.dusun, IF.dusun2, pIn(t, S.cd0 + 4.9, S.cd0 + 8.6, 0.4)); h.head.tilt = lerp(3, -5, k);
+    // çocuklar: ele bakar, birbirine bakar, kıkırdar
+    const bb = pIn(t, S.cd0 + 3.5, S.cd0 + 5.0, 0.25) + pIn(t, S.cd0 + 8.9, S.cd0 + 12, 0.25);
+    const le = bak(ELH, elR, 520, 420), lm = bak(EMH, elR, 420, 420), ee = bak(ELH, EMH), mm = bak(EMH, ELH);
+    e.head.look = [lerp(le[0], ee[0], bb), lerp(le[1], ee[1], bb)]; m.head.look = [lerp(lm[0], mm[0], bb), lerp(lm[1], mm[1], bb)];
+    e.expr = mixE(IF.merak, IF.sinsi, bb); m.expr = mixE(IF.merak, IF.sinsi, bb); e.y -= hop(S.cd0 + 3.7, 1.1) + hop(S.cd0 + 9.1, 1.1); m.y -= hop(S.cd0 + 3.85, 1.1) + hop(S.cd0 + 9.0, 1.1);
+  }
+  if (t >= S.cd) { h.expr = IF.gulus; h.head.look = [-0.3, 0.1]; h.y -= H.buldumHop(t, S.cd + 0.3, 46); H.onayla(h, t, S.cd + 1.6, 3, 0.4); H.onayla(e, t, S.cd + 1.0, 4, 0.45); H.onayla(m, t, S.cd + 1.2, 4, 0.45); }
+
+  // ——— çizim: çocuklar → Hikmet Bey → tabak, şekerler, kâğıt → tutan eller ———
+  const emirde = t >= S.p3 && t < S.tB;
+  let mc = null;
+  if (cocuk) {
+    if (gos > 0) H.reach(EL, e, 'L', [X[EL] - 190, 1296], gos, 'B');
+    const kr = H.elYeri(EL, e, 'R', 'asagi'); H.reach(EL, e, 'R', [kr[0] + 4, kr[1] - 6], 1, 'A');
+    if (gos > 0.5) e.elYok = 'L';
+    if (elif) { const a = H.oyna(K, t, null, EL, e); yaka(K, e); kese(K, [a.handR[0], a.handR[1] - 4], 0.9); a.tut('R'); if (gos > 0.5) a.isaret('L', [X[EL] - 520, 1420]); }
+    if (uzan > 0) H.reach(EM, m, 'R', [TABAK[0] - 40, TABAK[1] - 20], uzan, 'A');
+    if (yakin) H.reach(EM, m, 'R', UZ, W(t, S.p3 + 0.3, 0.4) * (1 - W(t, S.tB, 0.3)), 'A');
+    if (goster > 0 && t >= S.p4) { H.reach(EM, m, 'R', [m.x + 96, 1268], goster, 'A'); if (goster > 0.5) m.elYok = 'R'; }
+    mc = H.oyna(K, t, null, EM, m); if (goster > 0.5 && t >= S.p4) mc.isaret('R', [OKU[0], OKU[1] - 30]);
+  }
+  if (hik) {
+    H.reach(HK, h, 'L', TUT, 1);
+    if (elR && elW > 0) H.reach(HK, h, 'R', elR, elW, 'A'); else if (dur > 0) h.armR = { sh: lerp(h.armR.sh, DUR[0], dur), el: lerp(h.armR.el, DUR[1], dur) };
+    const a = H.oyna(K, t, null, HK, h); tabak(K, TABAK);
+    const n = tabaktaki(S, t); n.forEach((v, i) => { if (v) seker(K, TABAK[0] + YUVA[i][0], TABAK[1] + YUVA[i][1], YUVA[i][2], SR[i ? 2 : 0]); });
+    a.tut('L');
+    if (emirde && mc) { kagit(K, [mc.handR[0] + 26, mc.handR[1] - 6], 0); H.grip(K, EM, mc.handR, m.s); if (t >= S.tV) a.tut('R'); }
+    else if (t >= S.tB && t < S.tK + 0.4) { kagit(K, [a.handR[0] - 26 + 8 * kal, a.handR[1] - 6 - 46 * kal * (1 - birak)], kal * (1 - birak)); a.tut('R'); }
+    const o = say && eldeki(S, t); if (o) { a.tut('R'); seker(K, a.handR[0] - 4, a.handR[1] + 22, 0.2, SR[o[2] ? 2 : 0]); }
+  } else if (emirde && mc) { kagit(K, [mc.handR[0] + 26, mc.handR[1] - 6], 0); H.grip(K, EM, mc.handR, m.s); }
 }
 
-// Kâğıdın durumu: kimin elinde, nerede (el hedefi), açık mı. Çizim tutan elin gerçek yerinde yapılır (el kâğıda değer).
-function kagitAt(t, tm) {
-  if (t < tm.cek - 0.12) return null;   // cepte
-  if (t < tm.ver) return { kim: 'emir', hedef: kar(CEP, UZAT, ease.enter(seg(t, tm.cek - 0.12, 0.34))), acik: 0, verW: 1, alW: 0 };
-  const v = H.elVer(t, tm.ver, UZAT, OKU, { bulus: BULUS });
-  return { kim: t < v.tB ? 'emir' : 'hikmet', hedef: v.p, acik: ease.state(seg(t, v.tS - 0.05, 0.3)), verW: v.verW, alW: v.alW, ortak: v.ortak, v };
+// ═══════════ Ekran: üst satır, altyazı, sayaç, takip kartı ═══════════
+function kart(K, s, t, a, b = 54, sol = false) {   // sol: hap kapının solundaki boş duvara yaslanır
+  const c = K.ctx, u = 0.8 + 0.2 * spring(t - a, 320, 30); c.save(); c.font = `800 ${b}px Rubik`; const w = c.measureText(s).width + 70; c.translate(sol ? 96 + w / 2 : 505, 335); c.scale(u, u); c.font = `800 ${b}px Rubik`;
+  c.beginPath(); c.roundRect(-w / 2, -48, w, 96, 48); c.fillStyle = C.koyu; c.fill(); K.text(s, 0, b * 0.35, b, C.krem, 800); c.restore();
 }
-
-// ═══════════════════════════ draw ═══════════════════════════
-const YA0 = 1240;
-export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
-  kartSon: -1,
-  drift: 0.008,
-  kamera(cam, t, B) {
-    const { tm } = S, sc = B.sc;
-    if (sc.itme) {   // sahne boyunca doğrusal itme
-      const u = clamp01((t - sc.t0) / (sc.t1 - sc.t0));
-      cam.zoom *= lerp(1, sc.itme[0], u); cam.cx += sc.itme[1] * u; cam.cy += sc.itme[2] * u;
-    }
-    if (sc.id === 'say1' || sc.id === 'say2') {   // sayaç: doğrusal itme (%9), yüzlere doğru
-      const k = tm.K0[sc.id], u = clamp01((t - sc.t0) / (sc.t1 - sc.t0));
-      Object.assign(cam, { zoom: Math.exp(lerp(Math.log(k[0]), Math.log(k[0] * 1.09), u)), cx: k[1] + (sc.id === 'say2' ? 20 : 0) * u, cy: k[2] + 40 * u });
-    }
-  },
-  dunya(K, t, B) { sahne(K, t, S, B); },
-  ekran(K, t, B) {
-    const { tm } = S;
-    const ya = B.sc.id === 'ver' || B.sc.id === 'mOku' ? YA0 + 130 : YA0;   // (6 Ara) iki kişilik planda balon Emir'in yüzüne binmesin
-    const kb = {}; for (const [k, h] of Object.entries(B.heads)) { const e = B.ekr(h); kb[k] = [B.cam.cx + (e[0] - 540) / B.cam.zoom, B.cam.cy + (ya - 185 - 960) / B.cam.zoom]; }
-    let alt = 300;
-    if (t < tm.proof) alt = 300 + H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
-    if (t >= tm.sayac - 0.05 && t < tm.buldum - 0.05) sozKutulari(K, t, tm, alt + 26);
-    sayac(K, t, tm.cd, { dur: ep.cdSure || 10 });
-    if (t < tm.end && !(t >= tm.sayac + 0.05 && t < tm.buldum - 0.05)) H.altyazi(K, S.tlS, t, B.cam, kb, { y: ya, split: { he: 7, hr: 6, h3: 3, d4: 7 }, kuyruksuz: B.sc.id === 'merd' });
-    if (globalThis.__dbg) H.guvenliAlan(K);
-  },
-});
-
-// Sayaçta iki cümle yazılı kalır (kartın altında, yüzlerin üstünde; okunurken kıpırdamaz)
-const SOZ = [
-  ['Elif:', 'Benim kaç kız kardeşim varsa, o kadar da erkek kardeşim var.', '#C4473A'],
-  ['Emir:', 'Benim erkek kardeşlerim, kız kardeşlerimin yarısı kadar.', '#2F6F6A'],
-];
-function sozKutulari(K, t, tm, y0) {
-  const { ctx } = K, size = 44, lh = 54, x = 96, w = 824;
-  let y = y0;
-  SOZ.forEach(([ad, soz, renk], i) => {
-    const a = tm.sayac + 0.2 + i * 0.08, inU = H.spring(t - a, H.UI[0], H.UI[1]), out = 1 - ease.exit(seg(t, tm.buldum - 0.3, 0.25));
-    // satır kırma (ölçülü)
-    ctx.font = `900 ${size}px Rubik`; const adW = ctx.measureText(ad + ' ').width;
-    ctx.font = `700 ${size}px Rubik`;
-    const kel = soz.split(' '), satir = []; let cur = '', ilk = true;
-    for (const k of kel) { const dene = cur ? cur + ' ' + k : k, lim = w - 70 - (ilk ? adW : 0); if (ctx.measureText(dene).width > lim && cur) { satir.push(cur); cur = k; ilk = false; } else cur = dene; }
-    satir.push(cur);
-    const h = 28 + satir.length * lh;
-    if (t >= a - 0.01) {
-      ctx.save(); ctx.globalAlpha = clamp01(out); ctx.translate(x + w / 2, y + h / 2); ctx.scale(lerp(0.9, 1, clamp01(inU)), lerp(0.9, 1, clamp01(inU))); ctx.globalAlpha *= clamp01(inU * 1.4);
-      K.rect(-w / 2 + 8, -h / 2 + 10, w, h, INK, 0, 22); K.rect(-w / 2, -h / 2, w, h, '#FBF6EA', LW, 22);
-      K.rect(-w / 2 + 14, -h / 2 + 14, 14, h - 28, renk, 0, 7);
-      ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-      satir.forEach((s, j) => {
-        let sx = -w / 2 + 48; const sy = -h / 2 + 14 + lh * (j + 1) - 12;
-        if (j === 0) { ctx.font = `900 ${size}px Rubik`; ctx.fillStyle = renk; ctx.fillText(ad, sx, sy); sx += adW; }
-        ctx.font = `700 ${size}px Rubik`; ctx.fillStyle = INK; ctx.fillText(s, sx, sy);
-      });
-      ctx.restore();
-    }
-    y += h + 18;
-  });
+const BOLUK = { he: [0, 7], hr: [0, 5], q1: [0, 4] };   // altyazı parçaları kelimenin ölçülmüş anında değişir
+function parca(q, t) {
+  const B = BOLUK[q.line.id]; if (!B) return q; const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < B.length && t >= w[B[k + 1]].t0 - 0.04) k++;
+  const a = k ? w[B[k]].t0 - 0.04 : q.line.t0 - 0.04, b = B[k + 1] ? w[B[k + 1]].t0 - 0.04 : q.line.t1 + 0.3; return { ...q, text: kel.slice(B[k], B[k + 1]).join(' '), age: t - a, left: b - t };
 }
-
-// "SEN DE DÜŞÜN!" sayacı (121 ile aynı yerleşim)
-function sayac(K, t, t1, { dur = 10 } = {}) {
-  const t0 = t1 - dur;
-  if (t < t0 - 0.05 || t >= t1) return;
-  const { ctx } = K, inU = H.spring(t - (t0 - 0.05), H.UI[0], H.UI[1]), out = 1 - ease.exit(seg(t, t1 - 0.3, 0.3));
-  const left = Math.max(0, t1 - t), n = Math.min(dur, Math.ceil(left - 1e-6)), since = 1 - (left % 1 || 1);
-  const pulse = 1 + 0.16 * (1 - ease.enter(clamp01(since / 0.35)));
-  const hot = n <= 3, x = 190, y = 1330, r = 68;
-  ctx.save(); ctx.translate(x, y); ctx.scale(inU * out, inU * out);
-  K.circ(8, 10, r, INK, 0); K.circ(0, 0, r, PAL.paper, LW);
-  ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, r - 11, -Math.PI / 2, -Math.PI / 2 + TAU * (left / dur)); ctx.closePath();
-  ctx.fillStyle = hot ? PAL.coral : PAL.mustard; ctx.fill();
-  K.circ(0, 0, r * 0.66, PAL.paper, LW * 0.8);
-  ctx.save(); ctx.scale(pulse, pulse); K.text(String(Math.max(n, 0)), 0, 21, 58, hot ? PAL.red : INK, 900); ctx.restore();
-  ctx.restore();
-  ctx.save(); ctx.translate(600, 1330); ctx.scale(inU * out, inU * out);
-  ctx.font = '900 50px Rubik'; const bw = ctx.measureText('SEN DE DÜŞÜN!').width + 60;
-  K.rect(-bw / 2 + 8, -38 + 10, bw, 76, INK, 0, 38); K.rect(-bw / 2, -38, bw, 76, PAL.mustard, LW, 38);
-  K.text('SEN DE DÜŞÜN!', 0, 18, 50, INK, 900);
-  ctx.restore();
+function altyazi(K, S, t) {
+  let q = captionAt(S.tl, t); if (!q || t >= S.cd0) return; q = parca(q, t); const c = K.ctx, L = wrap(c, q.text, 62, 800, 810), u = 0.9 + 0.1 * spring(q.age, 320, 30);
+  c.save(); c.translate(505, 1408 - (L.length - 1) * 74); c.scale(u, u); c.globalAlpha = clamp01(q.left / 0.1); c.font = '800 62px Rubik'; c.textAlign = 'center'; c.lineJoin = 'round';
+  L.forEach((r, i) => { c.lineWidth = 20; c.strokeStyle = C.koyu; c.strokeText(r, 0, i * 74); c.fillStyle = RENK[q.line.who] || C.krem; c.fillText(r, 0, i * 74); }); c.restore();
 }
-
-// Katlanmış / açılmış kâğıt (arka yüzü izleyiciye dönük: yazı görünmez). (x, y) = tutan elin yeri.
-function kagit(K, [x, y], acik, s, sol) {
-  const k = s / 250, w = lerp(70, 72, acik) * k * (s < 250 ? 250 / s : 1), h = lerp(52, 94, acik) * k * (s < 250 ? 250 / s : 1), { ctx } = K;
-  ctx.save(); ctx.translate(x + (sol ? -6 : 8) * k, y - h * 0.62); ctx.rotate((sol ? -0.12 : 0.1) * (1 - 0.4 * acik));
-  K.rect(-w / 2 + 4 * k, -h / 2 + 5 * k, w, h, 'rgba(31,26,23,0.25)', 0, 4 * k);
-  K.rect(-w / 2, -h / 2, w, h, '#FBF6EA', LW * 0.55, 4 * k);
-  K.line(-w / 2 + 3, 0, w / 2 - 3, 0, 2.5, '#D9CDB5');                          // katlama izi
-  if (acik > 0.5) K.line(0, -h / 2 + 3, 0, h / 2 - 3, 2, '#E3D8C4');
-  ctx.restore();
+function sayac(K, t, S) {   // rakamsız: dilim küçülür
+  if (t < S.cd0 || t > S.cd) return; const c = K.ctx, dur = S.cd - S.cd0, left = S.cd - t, u = spring(t - S.cd0, 320, 30) * (1 - ease.exit(seg(t, S.cd - 0.25, 0.25))), r = 44;
+  c.save(); c.translate(505, 438); c.scale(u, u); K.circ(-222, 0, r + 6, C.koyu, 0); K.circ(-222, 0, r - 4, C.krem, 0);
+  c.beginPath(); c.moveTo(-222, 0); c.arc(-222, 0, r - 4, -Math.PI / 2, -Math.PI / 2 + TAU * (1 - left / dur)); c.closePath(); c.fillStyle = left < 3 ? '#D9603F' : C.koyu; c.fill();
+  c.font = '900 58px Rubik'; c.lineJoin = 'round'; c.lineWidth = 18; c.strokeStyle = C.koyu; c.strokeText('SEN DE DÜŞÜN', -148, 21); K.text('SEN DE DÜŞÜN', -148, 21, 58, C.hardal, 900, 'left'); c.restore();
 }
-
-// ═══════════════════════════ Sahne (tek mekân, her plan aynı yerleşim) ═══════════════════════════
-function sahne(K, t, S, B) {
-  const { tm } = S, { heads } = B, id = B.sc.id, tl = S.tlS;
-  M.mekanCiz(K, SAH, 'arka', t);
-  const sayacta = t >= tm.sayac && t < tm.buldum - 0.05;
-  const emX = t < tm.geri2 ? lerp(X.emir, X.emir2, clamp01((t - tm.adim) / 0.78)) : lerp(X.emir2, X.emir, clamp01((t - tm.geri2) / 0.78));
-  const HH = [X.hik, 860], ELH = [X.elif, 1130], EMH = [emX, 1200];
-  const kg = kagitAt(t, tm);
-
-  // ——— Hikmet Bey: kapıda, sağ elinde şekerlik; konuşan hep o ———
-  const hp = ayakta(HK, X.hik, { expr: IF.tebessum });
-  const hO = { heads };
-  let kalk = 0;
-  if (id === 'say2') kalk = pIn(t, tm.say2Kes + 0.5, tm.say2Kes + 2.6, 0.4);    // kâseye bakıp düşünür
-  const KASE = [X.hik + 78, 1232 - 26 * kalk];
-  hO.R = [KASE, 1, 'B'];
-  hp.head.look = bak(HK, hp, EMH);
-  // kare 0: Emir elini öpüyor; Hikmet sol elini uzatmış
-  let opu = 0, alin = 0;
-  if (id === 'kapi') {
-    opu = 1 - W(t, 1.05, 0.4);                  // el öpme: 0 → 1,05 elde, 1,45'te biter
-    alin = pIn(t, 0.3, 0.85, 0.3, 0.25);        // 0,3: alnına koyar
-    hp.expr = t < 1.2 ? IF.sevgi : IF.tebessum;
-    hp.head.look = t < 1.6 ? bak(HK, hp, [X.emirOp + 80, 1180]) : t < tm.seker - 0.2 ? bak(HK, hp, ELH) : bak(HK, hp, KASE);
-    if (t > tm.isaret + 0.2) hp.head.look = [-0.6, 0.25];   // Elif merdiveni gösterince oraya bakar
-  }
-  if (id === 'merd' || id === 'hik') { hp.expr = t < tm.asagi + 0.5 ? IF.merak : IF.tebessum; hp.head.look = t < tm.asagi + 0.5 ? [-0.7, 0.3] : bak(HK, hp, ELH); }
-  if (id === 'ver') { hp.expr = t < tm.hadi ? IF.merak : IF.tebessum; hp.head.look = kg ? bak(HK, hp, kg.hedef) : bak(HK, hp, EMH); if (t > tm.hadi + 0.1) hp.head.look = bak(HK, hp, OKU); }
-  const okur = (a, b) => t >= a && t < b;
-  if (id === 'eOku') { const o = okur(tm.he - 0.3, tm.hes - 0.5); hp.expr = IF.tebessum; hp.head.look = o ? bak(HK, hp, OKU) : bak(HK, hp, ELH); hp.head.tilt = o ? 4 : 0; }
-  if (id === 'mOku') { const o = okur(tm.hr - 0.3, tm.hrs - 0.5); hp.expr = IF.tebessum; hp.head.look = o ? bak(HK, hp, OKU) : bak(HK, hp, EMH); hp.head.tilt = o ? 4 : 0; }
-  if (id === 'uclu') { hp.expr = t < tm.durun ? IF.sinsi : IF.tebessum; hp.head.look = bak(HK, hp, t < tm.durun ? EMH : ELH); if (t < tm.durun + 0.5) H.onayla(hp, t, tm.h3 + 0.5, 1, 0.42); }
-  if (id === 'say2') { hp.expr = IF.dusun; hp.head.look = t < tm.say2Kes + 2.4 ? bak(HK, hp, KASE) : [-0.2, -0.3]; hp.head.tilt = t < tm.say2Kes + 2.4 ? 4 : -5; }
-  if (id === 'cevap') { hp.expr = IF.tebessum; hp.head.look = bak(HK, hp, ELH); }
-  // kâğıt: alırken sol el ona gider, sonra okuma yerinde durur
-  if (kg && (kg.kim === 'hikmet' || kg.alW > 0.01)) hO.L = [kg.kim === 'hikmet' && t >= kg.v.tS ? OKU : kg.hedef, kg.kim === 'hikmet' ? 1 : kg.alW, 'A'];
-  if (id === 'buldum') { hp.expr = IF.gulus; hp.head.look = [0, -0.1]; hO.L = [H.elYeri(HK, hp, 'L', 'yukari'), W(t, tm.buldum - 0.05, 0.25), 'B']; }
-  hp.y -= H.buldumHop(t, tm.buldum, 46);
-
-  // ——— Emir ———
-  let mp;
-  const mO = { heads };
-  const GERI = { t0: 1.45, x0: X.emirOp, x1: X.emir, t1: 2.55 };
-  if (id === 'kapi' && t < GERI.t0) {   // yandan: eğilmiş, el öper
-    const eg = opu;
-    mp = H.kisi(EM, { view: 'side', facing: 1, x: X.emirOp, s: SC[EM], lean: 4 + 14 * eg, expr: IF.sevgi, head: { tilt: 12 * eg + 10 * alin, look: [0.5, 0.25 * eg] } });
-  } else if (id === 'kapi' && t < GERI.t1) {   // geri geri ablasının yanına döner
-    mp = H.yuru(EM, t, { ...GERI, s: SC[EM], geri: true, hiz: 200 }); mp.expr = IF.tebessum; mp.head = { ...mp.head, look: [0.5, 0] };
-  } else {
-    mp = ayakta(EM, X.emir, { expr: IF.tebessum });
-    if (t >= tm.adim && t < tm.geri2) H.yanAdim(mp, t, { t0: tm.adim, x0: X.emir, x1: X.emir2, adim: 2 });
-    else if (t >= tm.geri2) H.yanAdim(mp, t, { t0: tm.geri2, x0: X.emir2, x1: X.emir, adim: 2 });
-    mp.head.look = bak(EM, mp, HH);
-  }
-  // Elif
-  const lp = ayakta(EL, X.elif, { expr: IF.tebessum });
-  lp.head.look = bak(EL, lp, HH);
-  const lO = { heads };
-  const elifEl = H.elYeri(EL, lp, 'R', 'asagi');
-  lO.R = [[elifEl[0] + 4, elifEl[1] - 6], 1, 'A'];
-  // Elif sözsüz merdiveni gösterir (h1'in sonundan hm'nin sonuna); Hikmet Bey "Demek öbürleri aşağıda…" der
-  const isaret = pIn(t, tm.isaret, tm.hms - 0.4, 0.3, 0.35);
-  if (isaret > 0.01) { lp.head.look = isaret > 0.5 && t < tm.hm + 0.6 ? [-0.6, 0.25] : bak(EL, lp, HH); lp.expr = IF.tebessum; H.onayla(lp, t, tm.hms - 0.9, 1, 0.42); }
-  if (id === 'merd') mp.head.look = bak(EM, mp, [MERD, 1250]);
-  if (id === 'ver') {   // Emir yaklaşır, cebinden kâğıdı çıkarıp uzatır; Elif kardeşine bakıp kıkırdar
-    mp.expr = IF.sinsi; mp.head.look = bak(EM, mp, t < tm.cep ? HH : kg ? kg.hedef : CEP);
-    lp.expr = IF.kikir; lp.head.look = bak(EL, lp, EMH);
-    if (t < tm.cek - 0.12) mO.R = [CEP, W(t, tm.cep, 0.28), 'A'];
-    if (t > tm.hbs - 0.2) mp.head.look = bak(EM, mp, HH);
-  }
-  if (kg && kg.kim === 'emir') mO.R = [kg.hedef, 1, 'A'];
-  else if (kg && kg.verW > 0.01) mO.R = [kar(H.elYeri(EM, mp, 'R', 'asagi'), kg.hedef, kg.verW), 1, 'A'];
-  if (id === 'eOku') {   // "Elif yazmış": Elif kıkırdar, sonra Hikmet Bey'e bakıp başını sallar; Emir ablasına bakar
-    lp.expr = IF.kikir; lp.head.look = t < tm.heq + 0.3 ? bak(EL, lp, EMH) : bak(EL, lp, HH);
-    if (t > tm.he && t < tm.heq + 0.3) lp.y -= 5 * Math.abs(Math.sin(TAU * 2.4 * (t - tm.he)));
-    H.onayla(lp, t, tm.hes - 0.6, 2, 0.34);
-    mp.expr = IF.tebessum; mp.head.look = t < tm.heq + 0.6 ? bak(EM, mp, ELH) : bak(EM, mp, HH);
-  }
-  if (id === 'mOku') {   // "Emir de yazmış": Emir kıkırdar, sonra Hikmet Bey'e bakıp başını sallar
-    mp.expr = t < tm.hrq ? IF.kikir : IF.sinsi; mp.head.look = t < tm.hrq ? bak(EM, mp, ELH) : bak(EM, mp, HH);
-    if (t > tm.hr && t < tm.hrq + 0.2) mp.y -= 5 * Math.abs(Math.sin(TAU * 2.4 * (t - tm.hr)));
-    H.onayla(mp, t, tm.hrs - 0.6, 2, 0.34);
-    lp.expr = IF.kikir; lp.head.look = bak(EL, lp, EMH);
-  }
-  if (id === 'uclu') {   // "beni sınıyorsunuz": çocuklar sırıtır, birbirine bakar
-    lp.expr = IF.sinsi; mp.expr = IF.sinsi;
-    lp.head.look = t < tm.durun ? bak(EL, lp, EMH) : bak(EL, lp, HH); mp.head.look = t < tm.durun ? bak(EM, mp, ELH) : bak(EM, mp, HH);
-  }
-  if (sayacta) {   // sayaç: kıkırdaşır, sonra Hikmet Bey'e bakıp bekler (ağızlar kapalı)
-    const c0 = tm.sayac, k = (t - c0);
-    lp.expr = IF.kikir; mp.expr = IF.kikir;
-    const birbirine = (k > 0.6 && k < 2.8) || (k > 6.2 && k < 7.6);
-    lp.head.look = birbirine ? bak(EL, lp, EMH) : bak(EL, lp, HH); mp.head.look = birbirine ? bak(EM, mp, ELH) : bak(EM, mp, HH);
-    if (k > 0.8 && k < 2.6) { lp.y -= 5 * Math.abs(Math.sin(TAU * 2.4 * k)); mp.y -= 5 * Math.abs(Math.sin(TAU * 2.4 * k + 0.6)); }
-    if (k > 3.2 && k < 5.4) { mp.expr = IF.tebessum; lp.expr = IF.tebessum; lO.L = [H.elYeri(EL, lp, 'L', 'gogus'), pIn(t, c0 + 3.3, c0 + 5.2, 0.3), 'A']; }   // Elif kesesini iki eliyle tutar
-  }
-  if (id === 'cevap') { lp.expr = IF.gulus; mp.expr = IF.gulus; }
-  if (isaret > 0.01) lO.L = [[X.elif - 160, 1300], isaret, 'B'];   // kol merdiven boşluğuna doğru uzanır
-
-  // ——— el öpme: Hikmet'in sol eli Emir'in dudağında / alnında ———
-  let opEl = null;
-  if (id === 'kapi' && t < GERI.t0) {
-    const hc0 = H.eklem(EM, mp, 'head');
-    opEl = [hc0[0] + 0.52 * mp.s, hc0[1] + (0.3 - 0.28 * alin) * mp.s];
-    hO.L = [opEl, opu, 'A'];
-    mO.R = [[opEl[0] - 0.08 * mp.s, opEl[1] + 0.12 * mp.s], opu * (1 - alin), 'A'];
-  }
-
-  // ——— Çizim: Elif → Emir → Hikmet (eli Emir'in önünde) → kâğıt → tutan eller ———
-  const lc = oyna(K, t, tl, EL, lp, lO); yaka(K, lp);
-  kese(K, [lc.handR[0], lc.handR[1] - 4], 0.9); lc.tut('R');
-  if (isaret > 0.5) lc.isaret('L', [X.elif - 320, 1400]);
-  // el öperken Hikmet önce çizilir: Emir'in yüzü Hikmet'in elinin üstüne düşer (dudak elde), Emir'in eli de tutar
-  let hc = null;
-  const hikCiz = () => { hc = oyna(K, t, tl, HK, hp, hO); sekerlik(K, [hc.handR[0], hc.handR[1] + 24], 0.8); hc.tut('R'); };
-  const opuyor = !!opEl;
-  if (opuyor) hikCiz();
-  const mc = oyna(K, t, tl, EM, mp, mO);
-  if (!opuyor) hikCiz();
-  if (opEl && opu * (1 - alin) > 0.5) mc.tut('R');
-  if (kg) {
-    const hik = kg.kim === 'hikmet';
-    kagit(K, hik ? hc.handL : mc.handR, kg.acik, hik ? SC[HK] : SC[EM], hik);
-    if (!hik || kg.ortak) mc.tut('R');
-    if (hik || kg.ortak) hc.tut('L');
-  }
-  if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, H.eklem(HK, hp, 'head'), { son: tm.proof, k: hp.s / 245 });
+function kapanis(K, t, u) {   // takip kartı: aynı sahanlık; Hikmet Bey el sallar
+  const c = K.ctx; c.save(); kam(c, 1.15 + 0.012 * u, 565, 915); mekan(K, t); kase(K);
+  const e = ease.enter(seg(u, 0.25, 0.5));
+  for (const k of [EL, EM]) { const p = kisi(k, { expr: IF.gulus, head: { look: [0, 0], tilt: (k === EL ? 4 : -4) * e } }); if (k === EL) { const kr = H.elYeri(EL, p, 'R', 'asagi'); H.reach(EL, p, 'R', [kr[0] + 4, kr[1] - 6], 1, 'A'); } const a = H.oyna(K, t, null, k, p); if (k === EL) { yaka(K, p); kese(K, [a.handR[0], a.handR[1] - 4], 0.9); a.tut('R'); } }
+  const h = kisi(HK, { expr: IF.gulus, head: { tilt: 5 * Math.sin(u * 2.2), look: [0, 0] }, armR: { sh: lerp(16, 150, e), el: lerp(-30, 14 + 16 * Math.sin(u * 9), e) } }); H.reach(HK, h, 'L', TUT, 1);
+  const a = H.oyna(K, t, null, HK, h); tabak(K, TABAK); a.tut('L'); c.restore();
+  const s = 0.85 + 0.15 * spring(u + 0.12, 120, 24); c.save(); c.translate(505, 500); c.scale(s, s); c.beginPath(); c.roundRect(-385, -205, 770, 400, 40); c.fillStyle = C.koyu; c.fill();
+  K.text(K.up('Bilmece Mesaisi'), 0, -128, 44, C.hardal, 900); K.text('Her gün', 0, -34, 88, C.krem, 900); K.text('yeni bilmece', 0, 56, 88, C.krem, 900); c.beginPath(); c.roundRect(-150, 92, 300, 78, 39); c.fillStyle = '#D9603F'; c.fill(); K.text('Takip et', 0, 148, 50, '#FFF6E4', 800); c.restore();
+}
+const grup = (S, t) => { const k = ease.state(seg(t, S.hr - 0.1, 0.6)) - ease.state(seg(t, S.q1 - 0.15, 0.6)); return [1.24 + 0.0035 * (t - S.p3) + 0.19 * k, 552 + 10 * k]; };
+export function draw(K, t, ep, tl, S) {
+  const c = K.ctx;
+  if (t >= S.son) return kapanis(K, t, t - S.son);
+  c.save();
+  // Kadraj: zemin çizgisi ekranda sabit (gy); konuşmalı planlarda 1268 (altyazı figürlerin altındaki zemine düşer), sayaçta 525 + 770z
+  const G = (z, cx, gy = 1268) => kam(c, z, cx, 1500 - (gy - 960) / z);
+  if (t < S.p1) { G(1.26 + 0.006 * t, 560); oyun(K, t, S); }                                              // 1 grup planı: kapı açılır
+  else if (t < S.p3) { const q = t - S.p1; G(1.45 + 0.008 * q, 200 - 2 * q); oyun(K, t, S, { hik: false }); }   // 2 iki çocuk ve merdiven tarafı
+  else if (t < S.p6) { const [z, cx] = grup(S, t); G(z, cx); oyun(K, t, S); }                             // 3–5 grup planı; "Emir yazmış"ta 600 ms'de 1,15x yaklaşır, soruda geri açılır
+  else { const q = Math.min(t - S.p6, 10.5), k = spring(t - S.p6, 170, 26), z1 = 1.27 + 0.003 * q, [z0, x0] = grup(S, S.p6); G(lerp(z0, z1, k), lerp(x0, 566, k), lerp(1268, 525 + 770 * z1, k)); oyun(K, t, S); }   // 6 sayaç: kamera yayla aşağı iner, doğrusal itme
+  c.restore();
+  if (t < S.cd0) kart(K, 'Kaç kardeşler?', t, -1, 54, true); else if (t < S.cd) kart(K, 'Kaç kız, kaç erkek kardeşler?', t, S.cd0, 50);
+  altyazi(K, S, t); sayac(K, t, S);
+  if (globalThis.__dbg) H.guvenliAlan(K);
 }

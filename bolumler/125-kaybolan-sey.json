@@ -14,10 +14,10 @@
   "#çaymolası"
  ],
  "card": [
-  "Adını söylediğin an kaybolur.",
-  "Bu şey nedir?"
+  "Çaylar Necmi Bey'den.",
+  "Adını söyleyince kaybolan şey ne?"
  ],
- "caption": "Zeka sorusu: Mesai bitmek üzere. Necmi Bey çay molasında Defne Hanım'a bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne Hanım önce \"Sır mı?\" der, sonra \"Rüya mı?\" Necmi Bey başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
+ "caption": "Zeka sorusu: Mesai bitmek üzere. Necmi Bey çay molasında Defne Hanım'a bir bilmece sorar: \"Öyle bir şey var ki adını söylediğin anda kaybolur. Nedir?\" Defne Hanım önce \"Sır\" der, sonra \"Rüya\". Necmi Bey başını sallar: \"Söyleyince kaybolur dedim, anlatınca değil.\"\n\nAdını söylediğin anda kaybolan şey nedir?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
@@ -25,63 +25,50 @@
    {
     "id": "n1",
     "who": "necmi",
-    "gap": 0.3,
-    "text": "Defne Hanım, öyle bir şey var ki adını söylediğin anda kaybolur."
+    "gap": 0.12,
+    "text": "Bilirseniz çaylar benden!"
    },
    {
     "id": "n2",
     "who": "necmi",
     "gap": 0.45,
-    "text": "Haydi bil bakalım, nedir o?"
+    "text": "Adını söylediğiniz an kaybolur. Nedir?"
    },
    {
     "id": "d1",
     "who": "defne",
-    "gap": 0.6,
-    "text": "Sır mı? Söyleyince sır kalmaz ki."
+    "gap": 1,
+    "text": "Sır. Söyleyince sır kalmaz."
    },
    {
     "id": "n4",
     "who": "necmi",
-    "gap": 0.65,
-    "text": "Yok yok, sır değil."
+    "gap": 0.3,
+    "text": "Değil!"
    },
    {
     "id": "d2",
     "who": "defne",
-    "gap": 0.7,
-    "text": "Rüya mı o zaman? Anlatınca uçup gider."
+    "gap": 0.9,
+    "text": "Rüya. Anlatınca uçar gider."
    },
    {
     "id": "n3",
     "who": "necmi",
-    "gap": 0.55,
-    "text": "Söyleyince kaybolur dedim, anlatınca değil."
+    "gap": 0.4,
+    "text": "Anlatınca demedim, adını söyleyince dedim."
    },
    {
-    "id": "n5",
+    "id": "q1",
     "who": "necmi",
-    "gap": 0.6,
-    "text": "Mesai bitmeden bilirsen yarınki çaylar benden."
-   },
-   {
-    "id": "dq",
-    "who": "defne",
-    "gap": 0.8,
-    "text": "Adını söylediğim anda kaybolan şey ne olabilir?"
+    "gap": 1.3,
+    "text": "Mesai bitiyor Defne Hanım. Adını söyleyince ne kaybolur?"
    },
    {
     "id": "d3",
     "who": "defne",
     "gap": 10.3,
-    "text": "Buldum! Bu sessizlik."
-   },
-   {
-    "id": "d4",
-    "who": "defne",
-    "gap": 0.35,
-    "text": "Sessizlik dediğin an ses çıkarırsın; sessizlik bozulur.",
-    "tts": "Sessizlik dediğin an ses çıkarırsın, sessizlik bozulur."
+    "text": "Buldum!"
    },
    {
     "id": "d6",
@@ -95,7 +82,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "dq>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -106,7 +93,20 @@
   "end": "d6>",
   "style": "yumusak"
  },
- "sfx": [],
+ "sfx": [
+  [
+   "knock",
+   "n1+0.1"
+  ],
+  [
+   "swish",
+   "n2>+0.25"
+  ],
+  [
+   "swish",
+   "q1-0.1"
+  ]
+ ],
  "v4": true,
  "sizinti": [
   "SESSİZLİK",
@@ -117,15 +117,18 @@
   "ŞŞŞ",
   "KÜTÜPHANE"
  ],
+ "sorular": [
+  "Adını söyleyince kaybolan şey ne?"
+ ],
  "cevapsiz": {
-  "kesim": 35.906,
-  "kart": 43.784,
+  "kesim": 31.252,
+  "kart": 34.752,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "ec36ba43",
-  "tarih": "2026-12-25",
-  "not": "24 Ara: 'Defne Hanım' hitabı işlendi (replik, pano, açıklama, kart); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, altı kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "73cc682b",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

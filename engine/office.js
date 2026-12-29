@@ -197,7 +197,8 @@ export function riddleCard(K, x, y, w, lines, num, { size = 62, a = 1 } = {}) {
   rect(x, y, w, h, PAL.paper, LW, 26);
   lines.forEach((s, i) => text(s, x + w / 2, y + 52 + size * 0.78 + i * lh, size, INK, 800));
   // rozet
-  const bw = 290;
+  ctx.font = `900 36px Rubik`;
+  const bw = Math.max(290, Math.ceil(ctx.measureText(up(`Bilmece #${num}`)).width) + 56);   // "#109.5" gibi uzun sıralar taşmasın
   rect(x + 36, y - 32, bw, 62, PAL.mustard, LW, 31);
   text(up(`Bilmece #${num}`), x + 36 + bw / 2, y + 12, 36, INK, 900);
   ctx.restore();

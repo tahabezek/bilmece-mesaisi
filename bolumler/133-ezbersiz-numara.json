@@ -14,104 +14,110 @@
   "#bulmaca"
  ],
  "card": [
-  "12 torununun numarasını biliyor.",
+  "Bütün numaralar ezberinde.",
   "En sevdiğininkini neden bilmiyor?"
  ],
- "caption": "Zeka sorusu: Rıfat Dede on iki torununun telefon numarasını ezbere biliyor. Rehber kullanmıyor, aradığı her numarayı ezberden çeviriyor. Telefon çalınca da ekrana bakmadan açıyor. Bir tek Emre'nin numarasını bilmiyor; sorsan ilk iki rakamdan öteye gidemiyor. Oysa Emre onun en sevdiği torunu ve her gün konuşuyorlar. Emre de numarasını yıllardır değiştirmedi.\n\nRıfat Dede en çok konuştuğu torununun numarasını neden bilmiyor?",
+ "caption": "Zeka sorusu: Rıfat Dede rehber kullanmıyor; torunlarının numaraları ezberinde, aradığı her numarayı ezberden çeviriyor. Telefon çalınca da ekrana bakmadan açıyor. Bir tek Emre'nin numarasını bilmiyor; sorsan ilk iki rakamdan öteye gidemiyor. Oysa Emre onun en sevdiği torunu ve her gün konuşuyorlar. Emre de numarasını yıllardır değiştirmedi.\n\nRıfat Dede en çok konuştuğu torununun numarasını neden bilmiyor?",
  "voice": {
   "tight": 0.28,
   "tail": 2.4,
   "lines": [
    {
-    "id": "h1",
-    "who": "hikmet",
-    "gap": 0.3,
-    "text": "Rıfat Dede on iki torununun numarasını ezbere bilir.",
-    "not": "Hikmet Bey anlatır (balon kuyruksuz, ağzı oynamaz)"
-   },
-   {
     "id": "r1",
     "who": "hikmet",
-    "gap": 0.35,
+    "gap": 0.12,
     "rate": "-8%",
     "pitch": "-18Hz",
-    "text": "Bana rehber mi lazım? Hepsi burada!",
-    "not": "Rıfat Dede (yan karakter): sahnede who = b133_dede; ses Ahmet -18 Hz, -8% (son işlem yok)"
+    "text": "Rehber mi? Hepsi kafamda!",
+    "not": "Rıfat Dede (yan karakter): sahnede b133_dede; ses Ahmet -18 Hz, -8% (son işlem yok). r ile başlayan bütün satırlar dedenindir."
    },
    {
-    "id": "h2",
+    "id": "h1",
     "who": "hikmet",
-    "gap": 0.35,
-    "text": "Aradığı her numarayı ezberden çevirir."
-   },
-   {
-    "id": "h3",
-    "who": "hikmet",
-    "gap": 0.45,
-    "text": "Çalan telefonu da ekrana bakmadan açar."
+    "gap": 0.4,
+    "text": "Bütün torunlarınız ezberinizde mi?"
    },
    {
     "id": "r2",
     "who": "hikmet",
-    "gap": 0.3,
+    "gap": 0.4,
     "rate": "-8%",
     "pitch": "-18Hz",
-    "text": "Alo, buyur, dinliyorum!",
+    "text": "Hepsi!",
     "not": "Rıfat Dede"
-   },
-   {
-    "id": "h4",
-    "who": "hikmet",
-    "gap": 0.5,
-    "text": "Ama bir tek Emre'nin numarasını bilmez.",
-    "tts": "Ama bir tek Emrenin numarasını bilmez."
-   },
-   {
-    "id": "k1",
-    "who": "hikmet",
-    "gap": 0.35,
-    "text": "Rıfat Dede, Emre'nin numarası kaç?",
-    "tts": "Rıfat Dede, Emrenin numarası kaç?",
-    "not": "Hikmet Bey sahnede konuşur (ağzı oynar)"
    },
    {
     "id": "r3",
     "who": "hikmet",
-    "gap": 0.35,
+    "gap": 1.9,
     "rate": "-8%",
     "pitch": "-18Hz",
-    "text": "Sıfır beş... Sıfır beş... Ötesi gelmiyor!",
+    "text": "Alo… Emre'm!",
+    "tts": "Alo... Emrem!",
+    "not": "Rıfat Dede; replikten önce telefon iki kez çalar"
+   },
+   {
+    "id": "r4",
+    "who": "hikmet",
+    "gap": 0.55,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "En sevdiğim torunum. Her gün konuşuruz.",
     "not": "Rıfat Dede"
    },
    {
-    "id": "h5",
+    "id": "h2",
     "who": "hikmet",
-    "gap": 0.4,
-    "text": "Oysa Emre en sevdiği torunu, her gün konuşurlar."
+    "gap": 0.3,
+    "text": "Emre'nin numarası kaç?",
+    "tts": "Emrenin numarası kaç?"
    },
    {
-    "id": "h6",
+    "id": "r5a",
     "who": "hikmet",
     "gap": 0.35,
-    "text": "Üstelik Emre numarasını yıllardır değiştirmedi."
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Sıfır beş…",
+    "tts": "Sıfır beş...",
+    "not": "Rıfat Dede; kendinden emin başlar, sonra durur"
    },
    {
-    "id": "k2",
+    "id": "r5b",
     "who": "hikmet",
-    "gap": 0.45,
-    "text": "Sizce Rıfat Dede en sevdiği torununun numarasını neden bilmiyor?"
+    "gap": 2.6,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Ötesi gelmiyor!",
+    "not": "Rıfat Dede; 2,6 sn hatırlamaya çalışma oyunundan sonra, şaşkın"
+   },
+   {
+    "id": "h3",
+    "who": "hikmet",
+    "gap": 0.3,
+    "text": "Numarasını mı değiştirdi?"
+   },
+   {
+    "id": "r6",
+    "who": "hikmet",
+    "gap": 0.6,
+    "rate": "-8%",
+    "pitch": "-18Hz",
+    "text": "Yıllardır aynı!",
+    "not": "Rıfat Dede"
+   },
+   {
+    "id": "q1",
+    "who": "hikmet",
+    "gap": 0.7,
+    "text": "Hepsini ezbere bilen dede, Emre'ninkini neden bilmiyor?",
+    "tts": "Hepsini ezbere bilen dede, Emreninkini neden bilmiyor?"
    },
    {
     "id": "d3",
     "who": "hikmet",
     "gap": 10.3,
-    "text": "Buldum! Emre her gün dedesini kendisi arıyor."
-   },
-   {
-    "id": "d4",
-    "who": "hikmet",
-    "gap": 0.35,
-    "text": "Dede onun numarasını hiç tuşlamadı, ekranda da görmedi."
+    "text": "Buldum!"
    },
    {
     "id": "d6",
@@ -125,7 +131,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "k2>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -139,19 +145,47 @@
  "sfx": [
   [
    "swish",
-   "h3-0.45"
+   "h1-0.1"
   ],
   [
    "buzz",
-   "h3+0.25"
+   "r3-1.45"
   ],
   [
    "buzz",
-   "h3+0.85"
+   "r3-0.85"
   ],
   [
    "swish",
-   "h4-0.5"
+   "h2-0.1"
+  ],
+  [
+   "swish",
+   "q1-0.1"
+  ],
+  [
+   "pop",
+   "r5a+0.05"
+  ],
+  [
+   "pop",
+   "r5a:1+0.02"
+  ],
+  [
+   "pop",
+   "r5a>+1.15"
+  ],
+  [
+   "pop",
+   "r5a>+1.42"
+  ],
+  [
+   "swish",
+   "r5a>+0.85"
+  ],
+  [
+   "swish",
+   "r5b-0.12"
   ]
  ],
  "v4": true,
@@ -170,15 +204,18 @@
   "ekranda görmedi",
   "hiç görmedi"
  ],
+ "sorular": [
+  "En sevdiği torununun numarasını neden bilmiyor?"
+ ],
  "cevapsiz": {
-  "kesim": 44.454,
-  "kart": 54.852,
+  "kesim": 37.564,
+  "kart": 41.764,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "5d8cae91",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: sıra yenilendi, rozet #110 oldu; içerik aynı, yeniden render. Otomatik kapılar geçti, beş kare gözle kontrol edildi; cevap yeniden doğrulandı."
+  "sha": "3f0b3d65",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

@@ -19,7 +19,8 @@ for (const id of process.argv.slice(2)) {
   const cvp = !!ep.cevapsizTasarim, son = tl.lines[tl.lines.length - 1];
   const sure = cvp ? (d3.t0 - 0.12) + (tl.duration - (son.t1 + 0.1)) : tl.duration;
   ok('süre', sure <= 60, sure.toFixed(1) + ' sn' + (cvp ? ' (cevapsız kesim)' : ''));
-  const bl = cvp ? 50 : 38 + ((ep.cdSure || 5) - 5);   // (16 Kas) uzun sayaçlı bölümde sınır sayaç farkı kadar kayar
+  // (29 Ara) uzun kurallı bölümde replik araları 0,12–0,22 sn'ye sıkışıyordu; bölüm JSON'ı "buldumSinir" ile sınırı en çok 57'ye çekebilir.
+  const bl = cvp ? Math.min(57, Math.max(50, ep.buldumSinir || 50)) : 38 + ((ep.cdSure || 5) - 5);   // (16 Kas) uzun sayaçlı bölümde sınır sayaç farkı kadar kayar
   ok('Buldum', d3.t0 <= bl, d3.t0.toFixed(1) + ' sn (sınır ' + bl + ')');
   ok('kart', ep.card.length <= 2 && ep.card.every(s => s.length <= 40), ep.card.map(s => s.length).join('+') + ' harf');
   if (fs.existsSync(mp4)) {

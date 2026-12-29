@@ -301,10 +301,10 @@
   "dur": 1.28
  },
  "c1": {
-  "key": "d5c01940c697",
-  "trimmed": "d5c01940c697",
-  "wkey": "d5c01940c697",
-  "heard": "Sayıları bilmediğini, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.",
+  "key": "14cfe14e845b",
+  "trimmed": "14cfe14e845b",
+  "wkey": "14cfe14e845b",
+  "heard": "Sayıları bilmediğinizi, konuşmaya başlamadan önce de biliyordum. Ben de sayıları bilmiyorum.",
   "words": [
    {
     "w": "Sayıları",
@@ -312,57 +312,57 @@
     "t1": 0.58
    },
    {
-    "w": "bilmediğini,",
+    "w": "bilmediğinizi,",
     "t0": 0.58,
-    "t1": 1.34
+    "t1": 1.44
    },
    {
     "w": "konuşmaya",
-    "t0": 1.6,
-    "t1": 2.12
+    "t0": 1.76,
+    "t1": 2.3
    },
    {
     "w": "başlamadan",
-    "t0": 2.12,
-    "t1": 2.8
+    "t0": 2.3,
+    "t1": 2.98
    },
    {
     "w": "önce",
-    "t0": 2.8,
-    "t1": 3.12
+    "t0": 2.98,
+    "t1": 3.3
    },
    {
     "w": "de",
-    "t0": 3.12,
-    "t1": 3.28
+    "t0": 3.3,
+    "t1": 3.46
    },
    {
     "w": "biliyordum.",
-    "t0": 3.28,
-    "t1": 3.82
+    "t0": 3.46,
+    "t1": 4.0
    },
    {
     "w": "Ben",
-    "t0": 3.82,
-    "t1": 4.24
+    "t0": 4.0,
+    "t1": 4.41
    },
    {
     "w": "de",
-    "t0": 4.24,
-    "t1": 4.66
+    "t0": 4.41,
+    "t1": 4.82
    },
    {
     "w": "sayıları",
-    "t0": 4.66,
-    "t1": 5.12
+    "t0": 4.82,
+    "t1": 5.28
    },
    {
     "w": "bilmiyorum.",
-    "t0": 5.12,
-    "t1": 5.5
+    "t0": 5.28,
+    "t1": 5.66
    }
   ],
-  "dur": 5.918
+  "dur": 6.078
  },
  "d2": {
   "key": "074afb5da961",
@@ -428,43 +428,38 @@
   "dur": 1.47
  },
  "q1": {
-  "key": "de477cd21130",
-  "trimmed": "de477cd21130",
-  "wkey": "de477cd21130",
-  "heard": "Sizce ben hangi iki sayıyı seçtim?",
+  "key": "fb882c69b41b",
+  "trimmed": "fb882c69b41b",
+  "wkey": "fb882c69b41b",
+  "heard": "Ben hangi iki sayıyı seçtim?",
   "words": [
    {
-    "w": "Sizce",
+    "w": "Ben",
     "t0": 0.0,
-    "t1": 0.48
-   },
-   {
-    "w": "ben",
-    "t0": 0.48,
-    "t1": 0.68
+    "t1": 0.26
    },
    {
     "w": "hangi",
-    "t0": 0.68,
-    "t1": 1.14
+    "t0": 0.26,
+    "t1": 0.76
    },
    {
     "w": "iki",
-    "t0": 1.14,
-    "t1": 1.28
+    "t0": 0.76,
+    "t1": 0.88
    },
    {
     "w": "sayıyı",
-    "t0": 1.28,
-    "t1": 1.68
+    "t0": 0.88,
+    "t1": 1.3
    },
    {
     "w": "seçtim?",
-    "t0": 1.68,
-    "t1": 2.1
+    "t0": 1.3,
+    "t1": 1.76
    }
   ],
-  "dur": 2.29
+  "dur": 1.96
  },
  "d3": {
   "key": "a4290d83712c",

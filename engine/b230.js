@@ -1,395 +1,294 @@
-// Bölüm 230 · SEKİZ LAMBANIN SIRRI (v4 "hikâye" dili, gösteri bilmecesi, cevapsız tasarım; storyboard: hikayeler/bolum_230_v5.md).
-// 24 Ara 2026: kullanıcı eleştirisiyle yeniden yazıldı. Gerçek bir tur ekranda oynanır, gizli sayı izleyiciye söylenir.
-// Logline: Defne Hanım tek bir lambaya dokunur, Necmi Bey hepsini tersine çevirir; Hikmet Bey yine de gizli sayıyı söyler.
-// Kurgu: toplantı salonu; öndeki masada 0–7 numaralı sekiz dokunmatik masa lambası (numara abajurun üstünde). Üçü masanın
-// ARKASINDA durur; lambaların hepsi her geniş planda görünür.
-// Lamba durumları (her karede aynı tablo, lambalar()):
-//   gösteri öncesi (Hikmet Bey odada)       : 0, 2, 4, 5 yanık
-//   Necmi Bey düzeni kurar (3'ü yakar, 4'ü söndürür) → BAŞLANGIÇ: 0, 2, 3, 5 yanık
-//   Defne Hanım 2'yi söndürür               : 0, 3, 5 yanık
-//   Necmi Bey hepsini tersine çevirir       : 1, 2, 4, 6, 7 yanık (sayaçta böyle durur)
-// GÖSTERME: lambalar eş aralıklı, aynı model; grup, renk kodu, ok, hesap yok. Belirli lambaya yakın plan yok.
-// Gizli sayı kartı ("6") yalnız Necmi Bey Defne Hanım'a söylerken görünür; Hikmet Bey içerideyken görünmez.
+// Bölüm 230 · SEKİZ LAMBANIN SIRRI · v6 (29 Ara 2026, yeni tarz; storyboard: hikayeler/bolum_230_v6.md). Eski sürüm: arsiv/230_eski_2026-12-29/.
+// Gösteri odası: duvardan duvara uzun bir masa, üstünde 0–7 numaralı sekiz masa lambası. Üçü masanın ARKASINDA durur.
+// LAMBA DURUMLARI (tek kaynak: lambalar(); her karede aynı tablo, doğrulanmış örnek tur):
+//   gösteri öncesi (Hikmet Bey odada, kare 0)                  : 0, 2, 4, 5 yanık
+//   Necmi Bey düzeni kurar (3'ü yakar, 4'ü söndürür) → BAŞLANGIÇ : 0, 2, 3, 5 yanık
+//   Defne Hanım 2'yi söndürür                                    : 0, 3, 5 yanık
+//   Necmi Bey sekizini tersine çevirir                           : 1, 2, 4, 6, 7 yanık (sayaçta böyle durur)
+// GÖSTERME: lambalar eş aralıklı, aynı model; grup, renk kodu, ok, hesap, ikilik sayı yok. Belirli lambaya yakın plan yok.
+// Gizli sayı kartı ("6") yalnız Necmi Bey Defne Hanım'a söylerken görünür; o sırada Hikmet Bey dışarıdadır.
+// KADRAJ (v7): "masa planı" ana plandır: sekiz lamba güvenli alanın bütün genişliğini doldurur (x ≈ 104–906, lamba 96 px, numara 64 px),
+// sıra karenin ortasının biraz altında (y 1100–1240), kadro masanın arkasında göğüsten yukarı. Geniş plan (0,88x) yalnız Hikmet Bey'in çıkışı ve dönüşünde.
+// SADELİK: düz renk, tek kontur. Yanık lamba sarı dolu, sönük lamba koyu dolu; parlama, hale, ışık çokgeni yok.
 // Her kare t'nin saf fonksiyonudur; Math.random yok; anlar ses çizelgesindeki kelime çapalarından okunur.
 import * as H from './hikaye.js';
-import * as M from './mekan.js';
-const { ease, seg, clamp01, lerp, PAL, INK, LW, oyna, POZ } = H;
-const TAU = Math.PI * 2;
-const W = (t, a, d = 0.28) => ease.state(seg(t, a, d));
-const pIn = (t, a, b, d = 0.28, d2 = d) => W(t, a, d) * (1 - W(t, b, d2));
-const kar = (a, b, u) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u)];
+import { kisi as kisi0, IF, mixE, pIn, W, bak, TAU } from './parca.js';
+import { captionAt, wrap } from './sahne.js';
+const { lerp, seg, ease, clamp01, INK, spring, iz } = H;
 const HK = 'hikmet', DF = 'defne', NC = 'necmi';
+for (const k of [HK, DF, NC]) H.CARDS[k].yeni = true;   // yeni karakter çizimi (kadro2.js)
 
-const IF = {
-  notr: { brow: 0, browTilt: 0, eye: 1, pupil: 1, curve: 0.1, open: 0, w: 0.95 },
-  sinsi: { brow: 0.08, browTilt: 0.06, eye: 1.0, pupil: 1, curve: 0.42, open: 0, w: 1.0 },
-  tebessum: { brow: 0.04, browTilt: -0.06, eye: 0.9, pupil: 1, curve: 0.46, open: 0, w: 1.0 },
-  nTeb: { brow: 0.05, browTilt: -0.05, eye: 1.04, pupil: 0.95, curve: 0.42, open: 0, w: 1.0 },   // Necmi Bey (gözlük: göz kısılınca cam kararıyor)
-  merak: { brow: 0.08, browTilt: -0.05, eye: 1.12, pupil: 0.85, curve: 0.06, open: 0, w: 0.8 },
-  emin: { brow: 0.09, browTilt: -0.08, eye: 1.06, pupil: 0.9, curve: 0.34, open: 0, w: 0.95 },
-  hayret: { brow: 0.13, browTilt: -0.1, eye: 1.28, pupil: 0.75, curve: 0.04, open: 0, w: 0.7 },
-  dusun: { brow: 0.07, browTilt: -0.04, eye: 1.0, pupil: 0.95, curve: 0.04, open: 0, w: 0.8 },
-  dusun2: { brow: 0.05, browTilt: 0.25, eye: 0.9, pupil: 1, curve: -0.06, open: 0, w: 0.8 },
-  gulus: { brow: 0.05, browTilt: -0.1, eye: 0.95, pupil: 1, curve: 0.66, open: 0, w: 1.12 },
-  kas: { brow: 0.14, browTilt: -0.12, eye: 1.0, pupil: 1, curve: 0.4, open: 0, w: 1.0 },
-};
+// Üç ana renk: çam yeşili duvar · kiremit masa örtüsü · lamba sarısı. Koyu: sönük lamba, yazı zemini. Krem: yazı, kart.
+const C = { duvar: '#3F8275', duvarK: '#356F64', kapi: '#285750', ic: '#12201D', ortu: '#B9482F', ortuK: '#963824', masa: '#D9A05A', sari: '#F8CB45', koyu: '#182421', krem: '#FFF3D6', zemin: '#24443F' };
+const RENK = { defne: '#FFC4AA', necmi: '#E6EDB4', hikmet: '#FFD67A' };
+const KS = 1.34, YER = 1524, XD = 165, XD2 = 200, XN = 505, XH = 905, XHK = 935, XD3 = 150, DIS = -240;   // KS: kadro lambalara göre %16 büyük (figürler kareyi doldursun)   // XD2: Defne Hanım'ın Necmi Bey'e yaklaştığı ve 2'ye dokunduğu yer; XHK: Hikmet Bey'in kapı önü
+const LB = 1240, LH = 140, LX = i => 505 + 101 * (i - 3.5);                // lamba tabanı, boyu, sekiz lamba eş aralıklı (295 … 785)
+const MY = 1208, MO = 1274;                                               // masa üstü: arka ve ön kenar
+const KAPI = { x0: 965, x1: 1120, y: 470 };
+const BOY = k => H.BOY[k] * KS, kisi = (key, x, o = {}) => kisi0(key, x, { y: YER, s: BOY(key), ...o });
+const G = (x0, dx, y) => [x0 + dx * KS, YER - (1640 - y) * KS];   // KS = 1, zemin 1640 için yazılmış el hedefini ölçekler
+const ON0 = [1, 0, 1, 0, 1, 1, 0, 0];                                     // gösteri öncesi (kare 0): 0, 2, 4, 5
 
-// ═══════════════════════════ Ölçüler ═══════════════════════════
-const X = { [DF]: 225, [NC]: 540, [HK]: 860 }, XD2 = 290;   // XD2: Defne Hanım'ın Necmi Bey'e yaklaştığı ve 2 numaraya dokunduğu yer
-const KAPI = { x: 1000, y: 700, w: 215, h: 800, dis: 1340 };
-const MASA = { x0: 150, x1: 930, y: 1330 };              // masanın üst yüzü (lambaların tabanı)
-const LK = 1.4, LX = i => 218 + 92 * i;                  // sekiz lamba eş aralıklı
-const LTEPE = MASA.y - 4 - 122 * LK;                     // abajurun tepesi
-const ON0 = [1, 0, 1, 0, 1, 1, 0, 0];                    // gösteri öncesi (kare 0): 0, 2, 4, 5
-const ORTU = '#A8432E', ORTU2 = '#8C3524', KAB = '#C8B27E', KAB2 = '#A8915F', SONUK = '#8A968C', YANIK = '#F7CF4A', YANIK2 = '#FFF1B8';
-
-// ═══════════════════════════ Lamba ve masa ═══════════════════════════
-// Dokunmatik masa lambası (taban ortası x, y; k ölçek). Yanık: sarı abajur + düz ışık çokgeni; sönük: gri abajur. Numara abajurda.
-function lambaCiz(K, x, y, k, on, n) {
-  const { ctx } = K, lw = LW * 0.55 * Math.min(1.6, k) / k;
-  ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
-  if (on) K.poly([[-28, -58], [28, -58], [31, -6], [-31, -6]], '#FBE7A0', 0);
-  K.ell(0, -5, 24, 7, '#3F4A44', lw);
-  K.rect(-3.5, -60, 7, 54, '#3F4A44', lw * 0.8, 3);
-  K.circ(0, -53, 9, on ? YANIK2 : '#B9BDB4', lw * 0.7);
-  K.poly([[-17, -122], [17, -122], [30, -58], [-30, -58]], on ? YANIK : SONUK, lw);
-  K.text(String(n), 0, -74, 40, INK, 900);
-  ctx.restore();
-}
-function lambalar(t, tm) {
+// ——— lambalar ———
+function lambalar(t, S) {
   const on = ON0.slice();
-  if (t >= tm.p3) on[3] = 1;
-  if (t >= tm.p4) on[4] = 0;                     // → başlangıç: 0, 2, 3, 5
-  if (t >= tm.dokun) on[2] = 0;                  // Defne Hanım 2'yi söndürür → 0, 3, 5
-  if (t >= tm.ters) for (let i = 0; i < 8; i++) on[i] = 1 - on[i];   // → 1, 2, 4, 6, 7
+  if (t >= S.p3) on[3] = 1;
+  if (t >= S.p4) on[4] = 0;                                              // → başlangıç: 0, 2, 3, 5
+  if (t >= S.dokun) on[2] = 0;                                           // Defne Hanım 2'yi söndürür → 0, 3, 5
+  if (t >= S.ters) for (let i = 0; i < 8; i++) on[i] = 1 - on[i];        // → 1, 2, 4, 6, 7
   return on;
 }
+function lamba(K, x, on, n, k) {   // (x, LB) taban ortası; k: durum değişince kısa kabarma
+  const c = K.ctx; c.save(); c.translate(x, LB);
+  K.ell(0, -6, 35, 10, C.koyu, 6); K.rect(-6, -62, 12, 56, C.koyu, 0, 3);
+  c.translate(0, -98); c.scale(k, k); c.translate(0, 98);
+  K.poly([[-31, -LH], [31, -LH], [48, -56], [-48, -56]], on ? C.sari : C.koyu, 7);
+  K.text(String(n), 0, -74, 64, on ? C.koyu : C.krem, 900);
+  c.restore();
+}
 function masa(K, t, S) {
-  const { x0, x1, y } = MASA, on = lambalar(t, S.tm), w = x1 - x0;
-  K.rect(x0 - 16, y - 6, w + 32, 28, KAB2, LW * 0.8, 6);                        // üst tabla
-  const alt = y + 430, nz = 13;                                                 // masa örtüsü: etek ucu zikzaklı
-  K.poly([[x0, y + 22], [x1, y + 22], [x1, alt], ...Array.from({ length: 2 * nz - 1 }, (_, i) => [x1 - (i + 1) * w / (2 * nz), alt + (i % 2 ? 0 : 34)]), [x0, alt]], ORTU, LW * 0.8);
-  for (let j = 1; j < 8; j++) K.line(x0 + j * w / 8, y + 96, x0 + j * w / 8 + (j % 2 ? 6 : -6), alt - 8, 5, ORTU2);   // kıvrımlar
-  K.rect(x0, alt - 34, w, 14, PAL.mustard, 0, 0);
-  K.rect(x0, y + 44, w, 30, PAL.mustard, LW * 0.6, 0);                          // şerit
-  for (let i = 0; i < 8; i++) lambaCiz(K, LX(i), y - 4, LK, on[i], i);
-}
-const tepe = i => [LX(i), LTEPE - 24];   // dokunan elin yeri (abajurun tepesi)
-
-// ═══════════════════════════ Mekân: toplantı salonu, gösteri günü ═══════════════════════════
-const ISIK = { ...M.ISIK.gunduz };
-function oda(K, t, acik) {
-  const { ctx } = K;
-  M.oda(K, { x0: -900, x1: 2500, isik: ISIK, duvar: 'cizgili', zemin: 'ahsap' });
-  M.pencere(K, -330, 640, 330, 420, { isik: ISIK, t, manzara: 'istanbul', marti: true });
-  const p0 = [20, 770], p1 = [960, 760], n = 13, renk = [PAL.coral, PAL.mustard, PAL.cream, '#7E8460'];
-  ctx.beginPath(); ctx.moveTo(p0[0], p0[1]); ctx.quadraticCurveTo(490, 900, p1[0], p1[1]); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-  for (let i = 0; i < n; i++) {
-    const u = (i + 0.5) / n, x = (1 - u) * (1 - u) * p0[0] + 2 * u * (1 - u) * 490 + u * u * p1[0], y = (1 - u) * (1 - u) * p0[1] + 2 * u * (1 - u) * 900 + u * u * p1[1];
-    const s = 7 * Math.sin(TAU * (t / 2.3 + i * 0.13));
-    K.poly([[x - 26, y - 2], [x + 26, y - 2], [x + s, y + 62]], renk[i % 4], LW * 0.7);
+  const c = K.ctx, on = lambalar(t, S);
+  K.rect(-900, MO, 2900, 260, C.ortu, 6); K.poly([[-900, MY], [2000, MY], [2000, MO], [-900, MO]], C.masa, 6);
+  c.beginPath(); c.moveTo(-900, MO + 260); for (let x = -900; x < 2000; x += 90) { c.lineTo(x + 45, MO + 302); c.lineTo(x + 90, MO + 260); } c.closePath(); K.fs(C.ortu, 6);   // örtünün zikzak eteği
+  K.rect(-900, MO + 198, 2900, 22, C.ortuK, 0);
+  for (let i = 0; i < 8; i++) {
+    const deg = [i === 3 ? S.p3 : -9, i === 4 ? S.p4 : -9, i === 2 ? S.dokun : -9, S.ters + 0.012 * i], k = 1 + 0.07 * Math.max(...deg.map(a => H.nabiz(t, a, 0.3)));
+    lamba(K, LX(i), on[i], i, k);
   }
-  M.duvarSaati(K, 470, 985, 40, 14.2 + t / 60, t);
-  M.kapi(K, KAPI.x, KAPI.y, KAPI.w, KAPI.h, { acik, yon: -1, ic: '#1C3638', renk: '#8C6A44', isik: ISIK });
-  K.rect(1300, 1340, 110, 160, '#B5482A', LW, 8);
-  for (const [a, L] of [[-0.5, 170], [-0.15, 220], [0.25, 190], [0.6, 150]]) H.yaprak(K, 1355, 1345, L, -Math.PI / 2 + a + 0.03 * Math.sin(TAU * t / 3.1 + a * 5), PAL.green, 1);
 }
-const kapiXf = acik => KAPI.x + KAPI.w - KAPI.w * Math.cos(clamp01(acik) * 82 * Math.PI / 180);
-function asa(K, el, aci, L = 190) {
-  const { ctx } = K, d = [Math.cos(aci), Math.sin(aci)], a = [el[0] - d[0] * 34, el[1] - d[1] * 34], b = [el[0] + d[0] * L, el[1] + d[1] * L];
-  ctx.save(); ctx.lineCap = 'round';
-  H.strokeLine(ctx, a, b, 22, INK); H.strokeLine(ctx, a, b, 13, '#2A2A2A');
-  ctx.lineCap = 'butt';
-  H.strokeLine(ctx, [b[0] - d[0] * 30, b[1] - d[1] * 30], b, 13, PAL.cream); H.strokeLine(ctx, a, [a[0] + d[0] * 24, a[1] + d[1] * 24], 13, PAL.cream);
-  ctx.restore();
+const tepe = i => [LX(i), LB - LH];          // abajurun tepesi (parmağın değdiği yer)
+const elUst = (i, t, a) => [LX(i), LB - LH - 96 - 30 * (1 - pIn(t, a - 0.14, a + 0.18, 0.12, 0.14))];   // dokunan elin yeri: değişim anında parmak tepeye iner
+const elBas = (i, t, a) => [LX(i), LB - LH - 38 - 30 * (1 - pIn(t, a - 0.14, a + 0.18, 0.12, 0.14))];   // parmaksız basış: el tepeye iner, çene hizasının altında kalır
+const dokW = (t, a) => pIn(t, a - 0.5, a + 0.32, 0.3, 0.26);
+
+// ——— mekân ———
+function oda(K, t, acik) {
+  const c = K.ctx; c.fillStyle = C.duvar; c.fillRect(-900, -900, 2900, 3400); K.rect(-900, 900, 2900, 700, C.duvarK, 6); K.rect(-900, 1420, 2900, 1400, C.zemin, 6);
+  // bayrak ipi: hafif sallanır (sürekli döngü)
+  const p0 = [-160, 56], pk = [470, 104], p1 = [1130, 50], renk = [C.sari, C.ortu, C.krem];
+  c.beginPath(); c.moveTo(...p0); c.quadraticCurveTo(...pk, ...p1); c.lineWidth = 5; c.strokeStyle = INK; c.stroke();
+  for (let i = 0; i < 14; i++) { const u = (i + 0.5) / 14, x = (1 - u) ** 2 * p0[0] + 2 * u * (1 - u) * pk[0] + u * u * p1[0], y = (1 - u) ** 2 * p0[1] + 2 * u * (1 - u) * pk[1] + u * u * p1[1], s = 8 * Math.sin(TAU * (t / 2.3 + i * 0.13)); K.poly([[x - 25, y - 2], [x + 25, y - 2], [x + s, y + 50]], renk[i % 3], 5); }
+  // kapı: sağ duvarda; menteşe sağda, açılınca kanat sağda dar bir şerit kalır
+  const { x0, x1, y } = KAPI, w = (x1 - x0) * Math.cos(clamp01(acik) * 80 * Math.PI / 180);
+  K.rect(x0 - 12, y - 12, x1 - x0 + 24, 900, C.duvarK, 6, 4); K.rect(x0, y, x1 - x0, 900, C.ic, 5);
+  K.rect(x1 - w, y, w, 900, C.kapi, 5); if (w > 90) { K.rect(x1 - w + 20, y + 26, w - 40, 250, C.duvarK, 4, 4); K.rect(x1 - w + 20, y + 306, w - 40, 300, C.duvarK, 4, 4); K.circ(x1 - w + 20, y + 350, 9, C.sari, 4); }
+  return x1 - w;   // açıklığın sağ sınırı: içeri giren/çıkan buradan sonra görünmez
 }
-// Necmi Bey'in kumandası (tek düğme: hepsini tersine çevirir); el noktasında, dik
-function kumanda(K, el, bas = 0) {
-  const { ctx } = K;
-  ctx.save(); ctx.translate(el[0], el[1] - 30);
-  K.rect(-17, -40, 34, 78, '#2E3833', LW * 0.7, 8);
-  K.circ(0, -18 + 2 * bas, 10, PAL.red || PAL.coral, LW * 0.5);
-  K.rect(-9, 4, 18, 5, '#56645B', 0, 2); K.rect(-9, 14, 18, 5, '#56645B', 0, 2);
-  ctx.restore();
+function kumanda(K, el, bas) {   // tek düğmeli kumanda (hepsini tersine çevirir); elde, dik
+  const c = K.ctx; c.save(); c.translate(el[0], el[1] - 30);
+  K.rect(-18, -42, 36, 82, C.koyu, 5, 8); K.circ(0, -18 + 3 * bas, 10, C.ortu, 4); K.rect(-9, 6, 18, 5, C.duvar, 0, 2); K.rect(-9, 17, 18, 5, C.duvar, 0, 2); c.restore();
 }
-// Gizli sayı kartı: Necmi Bey'in elinde, üstünde yalnız "6"
-function sayiKarti(K, el, u) {   // u: 0 arka yüz → 1 ön yüz (dikey eksende döner)
-  const { ctx } = K, sx = Math.max(0.05, Math.abs(Math.cos(Math.PI * u)));
-  ctx.save(); ctx.translate(el[0], el[1] - 85); ctx.scale(sx, 1);
-  K.rect(-56 + 5, -73 + 6, 112, 146, INK, 0, 12);
-  K.rect(-56, -73, 112, 146, PAL.paper, LW * 0.8, 12);
-  if (u > 0.5) { K.text('6', 0, 33, 104, INK, 900); K.rect(-24, 47, 48, 8, INK, 0, 4); }
-  else { K.rect(-42, -59, 84, 118, PAL.mustard, LW * 0.5, 8); K.poly([[0, -30], [24, 0], [0, 30], [-24, 0]], PAL.paper, LW * 0.5); }
-  ctx.restore();
+function sayiKarti(K, el, u) {   // gizli sayı kartı; u: 0 arka yüz → 1 ön yüz (dikey eksende döner)
+  const c = K.ctx, sx = Math.max(0.05, Math.abs(Math.cos(Math.PI * u)));
+  c.save(); c.translate(el[0], el[1] - 100); c.scale(1.2 * sx, 1.2);
+  K.rect(-58, -76, 116, 152, C.krem, 6, 12);
+  if (u > 0.5) { K.text('6', 0, 34, 108, C.koyu, 900); K.rect(-24, 48, 48, 8, C.koyu, 0, 4); } else K.rect(-42, -60, 84, 120, C.ortu, 5, 8);
+  c.restore();
 }
 
-// ═══════════════════════════ Sayaç ve soru panosu (206'dan) ═══════════════════════════
-function sayac(K, t, t1, y, dur = 10) {
-  const t0 = t1 - dur;
-  if (t < t0 - 0.05 || t >= t1) return;
-  const { ctx } = K, inU = H.spring(t - (t0 - 0.05), H.UI[0], H.UI[1]), out = 1 - ease.exit(seg(t, t1 - 0.3, 0.3));
-  const left = Math.max(0, t1 - t), n = Math.min(dur, Math.ceil(left - 1e-6)), since = 1 - (left % 1 || 1);
-  const pulse = 1 + 0.16 * (1 - ease.enter(clamp01(since / 0.35))), hot = n <= 3, r = 46;
-  ctx.font = '900 50px Rubik'; const bw = ctx.measureText('SEN DE DÜŞÜN!').width + 44, tw = bw + 2 * r + 24, x0 = 505 - tw / 2;
-  ctx.save(); ctx.translate(505, y); ctx.scale(inU * out, inU * out); ctx.translate(-505, -y);
-  K.rect(x0 + 6, y - 30 + 7, bw, 60, INK, 0, 30); K.rect(x0, y - 30, bw, 60, PAL.mustard, LW, 30);
-  K.text('SEN DE DÜŞÜN!', x0 + bw / 2, y + 18, 50, INK, 900);
-  const cx = x0 + bw + 24 + r;
-  K.circ(cx + 5, y + 7, r, INK, 0); K.circ(cx, y, r, PAL.paper, LW);
-  ctx.beginPath(); ctx.moveTo(cx, y); ctx.arc(cx, y, r - 9, -Math.PI / 2, -Math.PI / 2 + TAU * (left / dur)); ctx.closePath();
-  ctx.fillStyle = hot ? PAL.coral : PAL.mustard; ctx.fill();
-  K.circ(cx, y, r * 0.72, PAL.paper, LW * 0.8);
-  ctx.save(); ctx.translate(cx, y); ctx.scale(pulse, pulse); K.text(String(Math.max(n, 0)), 0, 18, 50, hot ? PAL.red : INK, 900); ctx.restore();
-  ctx.restore();
-}
-function sorular(K, t, tm, L, y0) {
-  if (!L.length || t < tm.cd0 - 0.05 || t >= tm.cd) return;
-  const { ctx } = K, x0 = 70, w = 940, pad = 26, fs = 50, lh = 58, num = 58;
-  ctx.font = `700 ${fs}px Rubik`;
-  const sat = [];
-  L.forEach((m, i) => { let cur = ''; const out = [];
-    for (const k of m.split(' ')) { const dn = cur ? cur + ' ' + k : k; if (ctx.measureText(dn).width > w - 2 * pad - num - 20) { out.push(cur); cur = k; } else cur = dn; }
-    out.push(cur); out.forEach((o, j) => sat.push({ i, o, ilk: j === 0 })); });
-  const h = pad * 2 + sat.length * lh + (L.length - 1) * 16;
-  const inU = H.spring(t - tm.cd0, H.UI[0], H.UI[1]), out = 1 - ease.exit(seg(t, tm.cd - 0.3, 0.3));
-  ctx.save(); ctx.globalAlpha = clamp01(inU * 1.5) * out;
-  ctx.translate(540, y0); ctx.scale(0.94 + 0.06 * inU, 0.94 + 0.06 * inU); ctx.translate(-540, -y0);
-  K.rect(x0 + 8, y0 + 9, w, h, INK, 0, 26); K.rect(x0, y0, w, h, PAL.paper, LW, 26);
-  let y = y0 + pad + lh * 0.78;
-  sat.forEach((q, n) => {
-    if (q.ilk && n > 0) y += 16;
-    const g = ease.enter(seg(t, tm.cd0 + 0.15 + q.i * 0.3, 0.3));
-    ctx.save(); ctx.globalAlpha *= g; ctx.translate(0, 12 * (1 - g));
-    if (q.ilk) { K.circ(x0 + pad + 22, y - 16, 24, PAL.mustard, LW * 0.6); K.text(String(q.i + 1), x0 + pad + 22, y - 4, 32, INK, 900); }
-    ctx.font = `700 ${fs}px Rubik`; ctx.fillStyle = INK; ctx.textAlign = 'left'; ctx.fillText(q.o, x0 + pad + num, y);
-    ctx.restore(); y += lh;
-  });
-  ctx.restore();
-}
-
-// ═══════════════════════════ build ═══════════════════════════
-const kam = ([wx, wy], [sx, sy], z) => [z, Math.round(wx - (sx - 540) / z), Math.round(wy - (sy - 960) / z)];
-const ayakta = (key, x, o = {}) => H.kisi(key, { x, ...POZ.dur, ...o, head: { tilt: 0, look: [0, 0.02], ...(o.head || {}) } });
-const BAS = {}; for (const k of [HK, DF, NC]) BAS[k] = H.eklem(k, ayakta(k, X[k]), 'head');
+// ——— zaman ———
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const tm = {
-    cd, cd0, end: T('d6>') + 0.095, buldum: T('d3'), proof: T('d3>') + 0.05,
-    h1: T('h1'), ben: T('h1:7'), disari: T('h1:8'), h1s: T('h1>'),
-    c1: T('c1'), yaktim: T('c1:3'), sondur: T('c1:4'), defne: T('c1:5'), gizli: T('c1:7'), sifirla: T('c1:11'), alti: T('c1:14'), c1s: T('c1>'),
-    d1: T('d1'), iki2: T('d1:5'), sondururum: T('d1:7'), d1s: T('d1>'),
-    c2: T('c2'), bozma: T('c2:2'), istersem: T('c2:5'), ceviriyorum: T('c2:10'), c2s: T('c2>'),
-    h2: T('h2'), h2def: T('h2:3'), h2nec: T('h2:7'), bilm: T('h2:11'), h2s: T('h2>'),
-    h3: T('h3'), giz: T('h3:3'), alti2: T('h3:5'), h3s: T('h3>'),
-    c3: T('c3'), oyun: T('c3:1'), yine: T('c3:6'), c3s: T('c3>'),
-    q1: T('q1'), nasil: T('q1:7'), q1s: T('q1>'),
-  };
-  // lambalar
-  tm.p3 = tm.yaktim + 0.02; tm.p4 = tm.sondur + 0.04;   // Necmi Bey düzeni kurar
-  tm.dokun = tm.sondururum + 0.06;                                               // Defne Hanım 2'yi söndürür
-  tm.ters = tm.ceviriyorum + 0.3;                                                // Necmi Bey hepsini tersine çevirir
-  // kişiler
-  tm.hCik = tm.disari;                     // Hikmet Bey kapıdan çıkar
-  tm.dAdim = tm.defne - 0.02;              // Defne Hanım Necmi Bey'e yaklaşır
-  tm.kartT0 = tm.gizli - 0.1;              // kart 'gizli'de arkası dönük yükselir, 'altı'dan 0,06 sn önce ön yüzü döner
-  tm.dCik = tm.d1s + 0.1;                  // Defne Hanım sola, kadraj dışına çıkar
-  tm.kum = tm.bozma - 0.05;                // Necmi Bey kumandayı çıkarır
-  tm.hGir = tm.ters + 0.3;                 // Hikmet Bey girer
-  // sahneler
-  tm.sKur = tm.c1 - 0.12; tm.sIki = tm.defne - 0.1; tm.sDokun = tm.iki2 - 0.1; tm.sNec = tm.istersem - 0.1;
-  tm.sCevir = tm.ceviriyorum - 0.12; tm.sHik = tm.h2def - 0.1; tm.sBak = tm.h3 - 0.1; tm.sNec3 = tm.c3 - 0.1; tm.sSoru = tm.yine - 0.1;
-  tm.kartT1 = tm.sDokun - 0.42;            // kart kesmeden önce iner
-  tm.dGir = tm.sSoru - 0.15;               // Defne Hanım geri gelir (Hikmet Bey sayıyı söyledikten sonra)
-  const yB = BAS[NC][1];
-  const KAM = {
-    genis: kam([540, MASA.y], [505, 1375], 1.12),          // sekiz lamba güvenli alanda (x 93–917)
-    kur: kam([540, yB], [540, 900], 1.25),
-    iki0: kam([540, yB], [540, 950], 1.3),
-    iki1: kam([540, yB], [540, 960], 1.42),
-    nec: kam([540, yB], [540, 900], 1.45),
-    necHik: kam([679, yB], [540, 990], 1.3),
-    hik: kam([726, BAS[HK][1]], [540, 930], 1.42),
-    sayac: kam([540, MASA.y], [505, 1410], 0.81),
-  };
-  tm.KAM = KAM;
-  const G = KAM.genis;
-  const film = H.sahneler([
-    { id: 'genis', t0: 0, cam: [[0, ...G], [tm.disari - 0.1, G[0], G[1] + 60, G[2]]], itme: [1.02, 505, 1290] },
-    { id: 'kur', t0: tm.sKur, cam: [[0, ...KAM.kur]], itme: [1.03, 540, 1150] },
-    { id: 'iki', t0: tm.sIki, cam: [[0, ...KAM.iki0], [tm.gizli, ...KAM.iki1]] },
-    { id: 'dokun', t0: tm.sDokun, cam: [[0, ...G]], itme: [1.02, 505, 1290] },
-    { id: 'nec', t0: tm.sNec, cam: [[0, ...KAM.nec]], itme: [1.03, 540, 900] },
-    { id: 'cevir', t0: tm.sCevir, cam: [[0, ...G]], itme: [1.02, 505, 1290] },
-    { id: 'hik', t0: tm.sHik, cam: [[0, ...KAM.hik]], itme: [1.02, 200, 930] },
-    { id: 'bak', t0: tm.sBak, cam: [[0, ...G]], itme: [1.02, 505, 1290] },
-    { id: 'nec3', t0: tm.sNec3, cam: [[0, ...KAM.necHik]], itme: [1.02, 200, 990] },
-    { id: 'soru', t0: tm.sSoru, cam: [[0, ...G]], itme: [1.02, 505, 1290] },
-    { id: 'sayac', t0: cd0, cam: [[0, ...KAM.sayac]] },
-    { id: 'buldum', t0: tm.buldum - 0.05, kisa: true, cam: [[0, ...G]] },
-    { id: 'son', t0: tm.end, cam: [[0, 1, 540, 960]] },
-  ]);
-  for (const w of film.kontrol()) if (!/zoom|aynı hedef|sert kesme sayısı/.test(w)) console.error('sahne uyarısı: ' + w);
-  return { tm, film, tl, tlA: { ...tl, lines: [] } };
+  const S = { T, tl, ep, cd, cd0, son: T('d6>') + 0.095, buldum: T('d3') };
+  S.p3 = T('c1:3') + 0.02; S.p4 = T('c1:4') + 0.04;            // Necmi Bey düzeni kurar
+  S.dokun = T('d1:7') + 0.06;                                   // Defne Hanım 2'yi söndürür
+  S.ters = T('c2:10') + 0.3;                                    // Necmi Bey sekizini tersine çevirir
+  S.hDur = 0.3; S.hCik = T('h1>') - 0.12;                      // Hikmet Bey kapı önünde durur; "yok!"tan sonra çıkar
+  S.hGir = S.ters + 0.3; S.hGirBit = S.hGir + (1280 - XH) / 640;
+  S.dAdim = T('c1:5') - 0.02; S.dCik = T('d1>') + 0.1; S.dGir = T('c4:5') - 0.25;
+  S.kartT0 = T('c1:7') - 0.1; S.kartT1 = T('d1:5') - 0.52; S.kartDon = T('c1:14') - 0.34;
+  S.kum = T('c2:2') - 0.05;
+  // planlar
+  S.pMasa = T('c0:1') - 0.05; S.pIki = T('c1:5') - 0.1; S.pDokun = T('d1:5') - 0.1; S.pNec = T('c2:5') - 0.1; S.pCevir = T('c2:10') - 0.12;
+  S.pHik = T('h2:3') - 0.1; S.pBak = T('h3') - 0.1; S.pNec3 = T('c3') - 0.1; S.pSoru = T('c4:5') - 0.1;
+  return S;
 }
+const PLAN = [['kanca', () => 0], ['masa', S => S.pMasa], ['iki', S => S.pIki], ['dokun', S => S.pDokun], ['nec', S => S.pNec], ['cevir', S => S.pCevir], ['hik', S => S.pHik], ['bak', S => S.pBak], ['nec3', S => S.pNec3], ['soru', S => S.pSoru]];
+const planOf = (t, S) => { let r = ['kanca', 0]; for (const [id, f] of PLAN) if (t >= f(S)) r = [id, f(S)]; return r; };
+// kamera: [ölçek, lamba sırasının ekran merkezi x, lamba tabanının ekran y'si]. Sıra güvenli alanda kalsın diye |sx − 505| ≤ 415 − 275·ölçek.
+const GENIS = { kanca: 1, hik: 1 };
+const kam = (c, [z, sx, sy]) => { c.translate(sx, sy); c.scale(z, z); c.translate(-505, -LB); };
 
-// ═══════════════════════════ draw ═══════════════════════════
-function itme(cam, u, z, ax, ay) {
-  const z0 = cam.zoom, z1 = z0 * (1 + (z - 1) * u), wx = cam.cx + (ax - 540) / z0, wy = cam.cy + (ay - 960) / z0;
-  cam.zoom = z1; cam.cx = wx - (ax - 540) / z1; cam.cy = wy - (ay - 960) / z1;
-}
-export const draw = (K, t, ep, tl, S) => H.cerceve(K, t, ep, S.tlA, S, {
-  kartSon: -1,
-  drift: 0.006,
-  kamera(cam, t, B) {
-    const { tm } = S, sc = B.sc;
-    if (sc.itme) itme(cam, clamp01((t - sc.t0) / Math.min(8, (sc.t1 ?? tm.end) - sc.t0)), sc.itme[0], sc.itme[1], sc.itme[2]);
-    if (sc.id === 'sayac') itme(cam, clamp01((t - tm.cd0) / 10), 1.05, 505, 1410);
-  },
-  dunya(K, t, B) { sahne(K, t, S, B); },
-  ekran(K, t, B) {
-    const { tm } = S, id = B.sc.id;
-    if (t < tm.proof) B.top = 300 + H.riddleCard(K, 70, 300, 940, ep.card, ep.num, { size: 54 });
-    sayac(K, t, tm.cd, B.top + 62, ep.cdSure || 10);
-    if (id === 'sayac') sorular(K, t, tm, ep.sorular || [], B.top + 106);
-    if (t < tm.end && !(t >= tm.cd0 - 0.05 && t < tm.buldum - 0.05))
-      H.altyazi(K, S.tl, t, B.cam, B.heads, { y: 524, split: { h1: 7, c1: 5, d1: 5, c2: 5, h2: 7, h3: 3, c3: 6 } });
-    if (globalThis.__dbg) H.guvenliAlan(K);
-  },
-});
+// ——— sahne ———
+function sahne(K, t, S, id) {
+  const { T, tl } = S, c = K.ctx, s = t - S.cd0, say = s >= 0, bul = t >= S.buldum - 0.05;
+  const acik = Math.max(1 - W(t, S.hCik + 0.62, 0.25), pIn(t, S.hGir - 0.15, S.hGir + 0.75, 0.25, 0.3));
+  const kx = oda(K, t, acik);
 
-const bakF = (h, q, kx = 380, ky = 420) => [Math.max(-0.75, Math.min(0.75, (q[0] - h[0]) / kx)), Math.max(-0.3, Math.min(0.55, (q[1] - h[1]) / ky))];
-const KAMERA = [0, 0.02];
-function sahne(K, t, S, B) {
-  const { tm } = S, { heads } = B, id = B.sc.id, tl = S.tl, { ctx } = K;
-  const acik = Math.max(pIn(t, tm.hCik + 0.2, tm.hCik + 1.0, 0.3, 0.28), pIn(t, tm.hGir - 0.12, tm.hGir + 1.0, 0.25, 0.3));
-  oda(K, t, acik);
-  const xf = kapiXf(acik);
-
-  // ——— Hikmet Bey: 'dışarı'da çıkar, çevirmeden sonra girer ———
-  let hp = ayakta(HK, X[HK], { expr: IF.sinsi }), hYuru = false, hYok = false; const hO = { heads };
-  let asaAci = -1.2, asaEl = [X[HK] + 140, 1085];
-  const hGirBit = tm.hGir + 0.1 + (KAPI.dis - X[HK]) / 560;
-  if (t >= tm.hCik && t < tm.hGir + 0.1) {
-    if (t < tm.hCik + (KAPI.dis - X[HK]) / 520 + 0.05) { hp = H.yuru(HK, t, { t0: tm.hCik, x0: X[HK], x1: KAPI.dis, hiz: 520, poz: { expr: IF.sinsi } }); hYuru = true; }
-    else hYok = true;
-  } else if (t >= tm.hGir + 0.1 && t < hGirBit) { hp = H.yuru(HK, t, { t0: tm.hGir + 0.1, x0: KAPI.dis, x1: X[HK], hiz: 560, poz: { expr: IF.emin } }); hYuru = true; }
-  // ——— Defne Hanım: Necmi Bey'e yaklaşır, 2'ye dokunur, çıkar; Hikmet Bey sayıyı söyledikten sonra döner ———
-  let dp = ayakta(DF, X[DF], { expr: IF.tebessum }), dYuru = false, dYok = false; const dO = { heads };
-  if (t >= tm.dAdim && t < tm.dCik) H.yanAdim(dp, t, { t0: tm.dAdim, x0: X[DF], x1: XD2, adim: 2 });
-  if (t >= tm.dCik && t < tm.dGir) {
-    if (t < tm.dCik + (XD2 + 260) / 620) { dp = H.yuru(DF, t, { t0: tm.dCik, x0: XD2, x1: -260, hiz: 620, poz: { expr: IF.tebessum } }); dYuru = true; } else dYok = true;
-  } else if (t >= tm.dGir && t < tm.dGir + (X[DF] + 260) / 600) { dp = H.yuru(DF, t, { t0: tm.dGir, x0: -260, x1: X[DF], hiz: 600, poz: { expr: IF.tebessum } }); dYuru = true; }
+  // ——— Hikmet Bey: kare 0'da kapıya yürüyor; "bakmak yok"ta parmak sallar; çıkar; çevirmeden sonra girer ———
+  let h = kisi(HK, XH, { expr: IF.sinsi }), hYuru = false, hYok = false; const hO = {}; let hIsr = null;
+  if (t < S.hDur) { h = H.yuru(HK, t, { t0: -0.42, t1: S.hDur, x0: 700, x1: XHK, y: YER, s: BOY(HK), poz: { expr: IF.sinsi } }); hYuru = true; }
+  else if (t < S.hCik) {
+    const par = ease.enter(seg(t, S.hDur + 0.05, 0.35)), sal = pIn(t, T('h1:2') - 0.08, S.hCik - 0.05, 0.12);
+    h = kisi(HK, XHK, { expr: mixE(IF.sinsi, IF.kas, sal), head: { look: [-0.6, 0.04], tilt: -3 * par } });
+    hIsr = ['R', G(XHK, 104 + 20 * sal * Math.sin(TAU * (t - T('h1:2')) / 0.36), 1085)]; hO.R = [hIsr[1], par, 'B'];
+  } else if (t < S.hGir) { if (t < S.hCik + 0.75) { h = H.yuru(HK, t, { t0: S.hCik, x0: XHK, x1: 1300, hiz: 520, y: YER, s: BOY(HK), poz: { expr: IF.sinsi } }); hYuru = true; } else hYok = true; }
+  else if (t < S.hGirBit) { h = H.yuru(HK, t, { t0: S.hGir, x0: 1280, x1: XH, hiz: 640, y: YER, s: BOY(HK), poz: { expr: IF.emin } }); hYuru = true; }
+  if (!hYuru && !hYok && t >= S.hGirBit) H.yanAdim(h, t, { t0: T('h3') + 0.45, x0: XH, x1: XH - 34, adim: 2, sure: 0.4, ara: 0.3 });
+  // ——— Defne Hanım: Necmi Bey'e yaklaşır, 2'ye dokunur, soldan çıkar; Hikmet Bey sayıyı söyledikten sonra döner ———
+  let d = kisi(DF, t >= S.dGir ? XD3 : XD, { expr: IF.tebessum }), dYuru = false, dYok = false; const dO = {}; let dIsr = null;
+  if (t >= S.dAdim && t < S.dCik) H.yanAdim(d, t, { t0: S.dAdim, x0: XD, x1: XD2, adim: 1, sure: 0.4 });
+  if (t >= S.dCik && t < S.dGir) { if (t < S.dCik + (XD2 - DIS) / 640) { d = H.yuru(DF, t, { t0: S.dCik, x0: XD2, x1: DIS, hiz: 640, y: YER, s: BOY(DF), poz: { expr: IF.tebessum } }); dYuru = true; } else dYok = true; }
+  else if (t >= S.dGir && t < S.dGir + (XD3 - DIS) / 620) { d = H.yuru(DF, t, { t0: S.dGir, x0: DIS, x1: XD3, hiz: 620, y: YER, s: BOY(DF), poz: { expr: IF.tebessum } }); dYuru = true; }
   // ——— Necmi Bey ———
-  const np = ayakta(NC, X[NC], { expr: IF.merak }); const nO = { heads };
-  const hBas = [hp.x, BAS[HK][1]], dBas = [dp.x, BAS[DF][1]], lamb = [540, MASA.y - 90];
+  const sA = t - S.cd0, nx = sA > 0 && t < S.buldum - 0.05 ? iz([[0, XN], [S.cd0 + 0.35, XN - 62, 0.7], [S.cd0 + 1.75, XN - 8, 0.9], [S.cd0 + 4.3, XN, 0.6]], t) : XN;
+  const n = kisi(NC, nx, { expr: IF.merak }), nO = {}; let nIsr = [];
+  const hB = H.eklem(HK, kisi(HK, h.x, {}), 'head'), dB = H.eklem(DF, kisi(DF, d.x, {}), 'head'), nB = H.eklem(NC, n, 'head'), LAMB = [505, LB - 90], KAMERA = [0, 0.02];
+  if (!hYuru) h.head.look = h.head.look[0] ? h.head.look : bak(hB, nB); if (!dYuru) d.head.look = bak(dB, nB); n.head.look = [...KAMERA];
 
-  // varsayılan bakışlar
-  hp.head.look = bakF(BAS[HK], BAS[NC]); dp.head.look = bakF(dBas, BAS[NC]); np.head.look = KAMERA;
-
-  if (id === 'genis') {
-    // kanca: Hikmet Bey değneğiyle lambaları gösterir (0,3 sn'de hareket), "dışarı"da kapıya yürür
-    asaAci = lerp(-1.05, -1.7, pIn(t, 0.2, tm.ben - 0.15, 0.4, 0.3));   // değnek yüzün önünden geçmez
-    hp.expr = IF.sinsi; hp.head.look = t < 0.3 || t > tm.ben - 0.1 ? KAMERA : bakF(BAS[HK], lamb);
-    np.expr = IF.merak; np.head.look = t < tm.ben ? bakF(BAS[NC], lamb) : bakF(BAS[NC], hBas);
-    dp.head.look = t < tm.ben ? bakF(dBas, lamb) : bakF(dBas, hBas);
+  if (id === 'kanca') {   // Necmi Bey ve Defne Hanım, çıkan Hikmet Bey'i izler
+    n.head.look = bak(nB, hB); n.expr = IF.rahat; d.head.look = bak(dB, hB, 520); d.expr = IF.tebessum;
+    H.onayla(n, t, T('h1>') - 0.25, 1, 0.36);
   }
-  // Necmi Bey düzeni kurar: bir eli 3'ü yakar, öbür eli 4'ü söndürür
-  const wL4 = pIn(t, tm.p3 - 0.34, tm.p3 + 0.18, 0.3, 0.26);
-  const wR5 = pIn(t, tm.p4 - 0.34, tm.p4 + 0.2, 0.3, 0.28);
-  if (id === 'kur') {
-    np.expr = IF.nTeb; np.head.look = t < tm.p4 + 0.3 ? [0, 0.3] : KAMERA;
-    dp.expr = IF.merak; dp.head.look = bakF(dBas, [LX(3), LTEPE]);
-    if (wL4 > 0.01) nO.L = [tepe(3), wL4, 'A'];
-    if (wR5 > 0.01) nO.R = [tepe(4), wR5, 'A'];
+  if (id === 'masa') {   // "sıfırdan yediye": açık el sıranın üstünden geçer; sonra düzeni kurar: bir el 3'ü yakar, öbürü 4'ü söndürür
+    const gez = pIn(t, S.pMasa + 0.02, T('c0>') + 0.1, 0.3), ac = ease.state(seg(t, T('c0:1') + 0.05, 2.1)); H.onayla(n, t, T('c0:6') - 0.05, 1, 0.36);
+    const w3 = dokW(t, S.p3), w4 = dokW(t, S.p4);
+    n.expr = IF.rahat; n.head.look = t < T('c1') - 0.1 ? [lerp(-0.4, 0.4, ac), 0.4] : t < S.p4 + 0.3 ? [0, 0.34] : [...KAMERA]; n.lean = 2 * gez;
+    if (gez > 0.01) { nO.R = [[lerp(590, 760, ac), LB - LH - 50], gez, 'A']; nO.L = [[lerp(420, 250, ac), LB - LH - 50], gez, 'A']; }
+    if (w3 > 0.01) nO.L = [elBas(3, t, S.p3), w3, 'B'];
+    if (w4 > 0.01) nO.R = [elBas(4, t, S.p4), w4, 'B'];
+    d.expr = IF.merak; d.head.look = bak(dB, [t < T('c1') ? lerp(300, 760, ac) : LX(3), LB - LH], 300);
   }
-  // gizli sayı kartı (yalnız 'iki' sahnesinde)
-  const wK = pIn(t, tm.kartT0, tm.kartT1, 0.36, 0.3);
+  const wK = pIn(t, S.kartT0, S.kartT1, 0.36, 0.3);   // gizli sayı kartı: yalnız 'iki' planında
   if (id === 'iki') {
-    np.expr = IF.nTeb; np.head.look = t < tm.d1 ? bakF(BAS[NC], dBas) : bakF(BAS[NC], dBas);
-    dp.expr = t < tm.d1 - 0.1 ? IF.merak : IF.emin;
-    dp.head.look = t < tm.kartT0 + 0.1 ? bakF(dBas, BAS[NC]) : t < tm.d1 - 0.1 ? bakF(dBas, [X[NC] + 158, 1050]) : KAMERA;
-    H.onayla(dp, t, tm.alti + 0.45, 1, 0.36);
-    if (wK > 0.01) nO.R = [kar(H.elYeri(NC, np, 'R', 'asagi'), [X[NC] + 158, 1128], wK), wK, 'A'];
+    n.expr = IF.sinsi; n.head.look = bak(nB, dB); n.lean = -2;
+    const kartYer = G(XN, 172, 1228);
+    d.expr = t < T('d1') - 0.1 ? IF.merak : IF.emin; d.head.look = t < S.kartT0 + 0.1 ? bak(dB, nB) : t < T('d1') - 0.1 ? bak(dB, [kartYer[0], kartYer[1] - 90], 300) : [0.25, 0.02];
+    H.onayla(d, t, T('c1:14') + 0.45, 1, 0.36);
+    const bek = pIn(t, T('c1:10') - 0.1, S.kartDon, 0.35, 0.2), sal = bek * Math.sin(TAU * (t - T('c1:10')) / 0.9);   // "sıfırla yedi arasında": kartı oynatır, Defne Hanım uzanıp bakmaya çalışır
+    d.lean = 3 * bek; d.head.tilt = 5 * bek + 3 * sal; n.head.tilt = -4 * bek;
+    if (wK > 0.01) nO.R = [[lerp(XN + 90, kartYer[0] + 16 * sal, wK), lerp(1100, kartYer[1] - 22 * bek, wK)], wK, 'B'];
+    const bir = pIn(t, T('d1:2') - 0.25, T('d1:4') + 0.55, 0.3);   // "bir lambaya": tek parmak
+    if (bir > 0.01) { dO.L = [G(d.x, -128, 1235), bir, 'B']; if (bir > 0.5) dIsr = ['L', -1]; }
   }
-  // Defne Hanım 2 numaraya dokunur
-  const wD = pIn(t, tm.dokun - 0.36, tm.dokun + 0.24, 0.3, 0.26);
+  const wD = dokW(t, S.dokun);   // Defne Hanım 2 numaraya dokunur
   if (id === 'dokun') {
-    np.expr = t < tm.c2 ? IF.notr : IF.nTeb; np.head.look = t < tm.d1s ? bakF(BAS[NC], tepe(2)) : KAMERA;
-    if (!dYuru && !dYok) {
-      dp.expr = IF.dusun; dp.head.look = t < tm.dokun + 0.3 ? [0.2, 0.5] : KAMERA;
-      if (wD > 0.01) dO.R = [tepe(2), wD, 'A'];
-    }
+    n.expr = t < T('c2') ? IF.notr : IF.sinsi; n.head.look = t < T('d1>') ? bak(nB, tepe(2), 300) : [...KAMERA];
+    if (!dYuru && !dYok) { d.expr = IF.dusun; d.head.look = t < S.dokun + 0.3 ? [0.25, 0.5] : [0.3, 0.05]; if (wD > 0.01) { dO.R = [elUst(2, t, S.dokun), wD, 'B']; if (wD > 0.8) dIsr = ['R', 1]; } }
   }
-  // kumanda: 'bozma'da çıkar, çevirdikten sonra iner
-  const wU = W(t, tm.kum, 0.35) * (1 - W(t, tm.ters + 0.45, 0.4));
-  if (wU > 0.01) nO.R = [kar(H.elYeri(NC, np, 'R', 'asagi'), [X[NC] + 104, 1152], wU), wU, 'A'];
-  if (id === 'nec') { np.expr = IF.nTeb; np.head.look = KAMERA; }
+  let wU = W(t, S.kum, 0.35) * (1 - W(t, S.ters + 0.5, 0.4)); if (say && !bul) wU = pIn(s, 5.3, 7.7, 0.4); const bas = pIn(t, S.ters - 0.1, S.ters + 0.14, 0.08, 0.12);   // kumanda: "bozma"da çıkar, çevirdikten sonra iner
+  if (wU > 0.01) nO.R = [[lerp(n.x + 90, G(n.x, 118, 0)[0], wU), lerp(1100, G(0, 0, 1250)[1], wU) + 8 * bas], wU, 'B'];
+  if (id === 'nec') { n.expr = IF.sinsi; n.head.look = [...KAMERA]; n.head.tilt = 3 * Math.sin((t - S.pNec) * 2.2); H.onayla(n, t, T('c2:6'), 1, 0.4); }
   if (id === 'cevir') {
-    np.expr = t < tm.ters ? IF.nTeb : IF.gulus; np.head.look = t < tm.ters - 0.15 ? [0.25, 0.3] : t < tm.hGir ? bakF(BAS[NC], lamb) : bakF(BAS[NC], hBas);
-    hp.expr = IF.emin; if (!hYuru) hp.head.look = KAMERA;
+    n.expr = t < S.ters ? IF.sinsi : IF.gulus; n.head.look = t < S.ters - 0.15 ? [0.25, 0.3] : t < S.hGir + 0.1 ? bak(nB, LAMB, 300) : bak(nB, hB);
+    if (!hYuru) { h.expr = IF.emin; h.head.look = bak(hB, nB); }
   }
-  if (id === 'hik') {
-    hp.expr = t < tm.h2nec ? IF.emin : IF.sinsi; hp.head.look = t > tm.h2nec - 0.1 && t < tm.bilm - 0.1 ? bakF(BAS[HK], BAS[NC]) : KAMERA;
-    asaAci = lerp(-1.2, -1.5, pIn(t, tm.h2def - 0.1, tm.h2nec - 0.2, 0.25));
-    np.expr = IF.merak; np.head.look = bakF(BAS[NC], hBas);
-    H.omuzSilk(hp, t, tm.bilm - 0.05, 0.4);
+  if (!hYuru && !hYok && t >= T('h2') && t < S.pBak) {   // "Başta lambalar nasıldı…": açık el sıranın üstünde gezer, sonra iner
+    const w = pIn(t, T('h2') + 0.05, T('h2:7') + 0.3, 0.3, 0.35), g = Math.sin(TAU * (t - T('h2')) / 1.7);
+    hO.L = [G(h.x, -165 - 34 * g, 1296 + 8 * g), w, 'A']; n.head.tilt = 3 * g;
   }
-  if (id === 'bak') {
-    // "Yalnızca lambalara bakıyorum": bakış lamba sırasını baştan sona tarar; "Gizli sayı altı"da kameraya döner
-    const u = ease.state(seg(t, tm.h3 + 0.1, Math.max(0.6, tm.giz - tm.h3 - 0.3)));
-    hp.expr = t < tm.giz - 0.1 ? IF.dusun : IF.emin;
-    hp.head.look = t < tm.giz - 0.12 ? [lerp(-0.75, -0.1, u), 0.5] : KAMERA;
-    asaAci = lerp(-1.2, -1.62, W(t, tm.alti2 - 0.1, 0.3));
-    np.expr = t > tm.alti2 + 0.3 ? IF.hayret : IF.merak; np.head.look = bakF(BAS[NC], hBas);
+  if (id === 'hik') {   // "bilmiyorum": iki avuç açılır, omuz silker
+    const bil = pIn(t, T('h2:10') - 0.15, S.pBak + 0.3, 0.3);
+    h.expr = mixE(IF.emin, IF.sinsi, W(t, T('h2:7'), 0.4)); h.head.look = t > T('h2:7') - 0.1 && t < T('h2:10') ? bak(hB, nB) : [-0.12, 0.02]; h.head.tilt = 4 * bil;
+    H.omuzSilk(h, t, T('h2:10') - 0.12, 0.7);
+    H.onayla(h, t, T('h2:5'), 1, 0.36);
+    n.expr = IF.merak; n.head.look = bak(nB, hB);
   }
-  if (id === 'nec3') {
-    np.expr = t < tm.oyun ? IF.hayret : IF.merak; np.head.look = KAMERA;
-    H.onayla(np, t, tm.c3 + 0.04, 1, 0.34);
-    const wP = pIn(t, tm.oyun + 0.45, tm.c3s - 0.9, 0.3, 0.3);   // 'tek kelime': tek parmak
-    if (wP > 0.01) nO.L = [kar(H.elYeri(NC, np, 'L', 'asagi'), H.elYeri(NC, np, 'L', 'yukari'), wP), wP, 'A'];
-    hp.expr = IF.kas; hp.head.look = t < tm.oyun + 0.6 ? bakF(BAS[HK], BAS[NC]) : KAMERA;
-    asaAci = -1.62 + 0.42 * W(t, tm.oyun, 0.5);
+  if (id === 'bak') {   // "Yalnızca lambalara bakıyorum": bakış sırayı baştan sona tarar; "Gizli sayı altı"da kameraya döner
+    const u = ease.state(seg(t, T('h3') + 0.1, Math.max(0.6, T('h3:3') - T('h3') - 0.3))), son = W(t, T('h3:3') - 0.12, 0.25);
+    h.expr = mixE(IF.dusun, IF.emin, son); h.head.look = [lerp(lerp(-0.8, -0.1, u), 0, son), lerp(0.5, 0.02, son)]; h.lean = -3 * (1 - son); H.onayla(h, t, T('h3:5') + 0.05, 1, 0.4);
+    // şaşkınlık anı (≈ 1 sn, sözsüz): Necmi Bey lambalara bakar, geri çekilir, Hikmet Bey'e döner; Hikmet Bey gülümseyerek ona bakar
+    const A = T('h3>') - 0.1, sas = W(t, A, 0.25), lam = pIn(t, A + 0.05, A + 0.85, 0.2), nh = bak(nB, hB);
+    n.expr = mixE(IF.merak, IF.aydi, sas); n.head.look = [lerp(nh[0], -0.15, lam), lerp(nh[1], 0.5, lam)]; n.x = XN - 34 * sas; n.lean = -7 * sas + 9 * lam; n.head.tilt = -5 * W(t, A + 0.85, 0.25);
+    for (const [sd, m] of [['R', 1], ['L', -1]]) nO[sd] = [G(n.x, m * 128, 1268 - 10 * lam), sas, 'A'];   // iki el göğüs hizasına kalkar
+    if (t > A + 0.35) { h.expr = mixE(IF.emin, IF.sinsi, W(t, A + 0.35, 0.3)); h.head.look = [lerp(0, -0.55, W(t, A + 0.6, 0.3)), 0.03]; h.head.tilt = 4 * W(t, A + 0.6, 0.3); }
   }
-  if (id === 'soru') {
-    np.expr = IF.merak; np.head.look = KAMERA;
-    H.omuzSilk(np, t, tm.nasil - 0.05, 0.6);
-    hp.expr = IF.sinsi; hp.head.look = KAMERA;
-    if (!dYuru) { dp.expr = IF.tebessum; dp.head.look = KAMERA; }
+  if (id === 'nec3') {   // "Doğru!": baş sallar; "dışarıdaydı: görmedi, duymadı": eliyle kapıyı gösterir, başını iki yana sallar
+    n.expr = mixE(IF.aydi, IF.merak, W(t, T('c4'), 0.4)); n.head.look = [...KAMERA]; H.onayla(n, t, T('c3') + 0.04, 1, 0.34);
+    h.expr = IF.sinsi; h.head.look = t < T('c4') + 0.6 ? bak(hB, nB) : [-0.1, 0.02];
+    h.lean = -5 * pIn(t, T('c3') + 0.3, T('c3') + 1.0, 0.2, 0.25); H.onayla(h, t, T('c3') + 0.42, 1, 0.42);   // "Doğru!"ya küçük reverans
+    const kp = pIn(t, T('c4') + 0.05, T('c4:4') + 0.45, 0.25, 0.3), sal = pIn(t, T('c4:3') - 0.08, T('c4:4') + 0.45, 0.12, 0.2);   // "dışarıdaydı": kapıyı gösterir; "görmedi, duymadı": baş iki yana
+    if (kp > 0.01) { nO.R = [G(XN, 170, 1238), kp, 'B']; n.head.look = [0.55 * kp, 0.02]; }
+    n.head.tilt = 6 * sal * Math.sin(TAU * (t - T('c4:3')) / 0.55); n.lean = 3 * kp - 2 * sal;
   }
-  if (id === 'sayac') {
-    const u = t - tm.cd0;
-    np.expr = u < 4.8 ? IF.dusun : IF.dusun2;
-    np.head.look = [0.38 * Math.sin(TAU * u / 4.4 + 0.5), 0.3 + 0.16 * Math.sin(TAU * u / 3.1)];
-    dp.head.look = [0.3 * Math.sin(TAU * u / 5.1 + 2.2), -0.02 + 0.06 * Math.sin(TAU * u / 2.9)]; dp.expr = IF.tebessum;
-    hp.head.look = [0.26 * Math.sin(TAU * u / 3.8 + 1.1), 0.02]; hp.expr = IF.sinsi;
-    asaAci = -1.0 + 0.3 * Math.sin(TAU * u / 1.9);
-    if (u > 6.2) H.onayla(hp, t, tm.cd0 + 6.3, 1, 0.5);
+  if (id === 'soru' && !say) {   // Defne Hanım döner; Necmi Bey ikisine bakar, sonra sorar: iki avuç açık
+    const sor = pIn(t, T('q1:3') - 0.2, S.cd0 + 0.4, 0.3), bk = iz([[0, 0], [T('c4:7') - 0.1, 0.7, 0.3], [T('q1') - 0.15, -0.7, 0.3], [T('q1:3') - 0.15, 0, 0.3]], t);
+    n.expr = mixE(IF.merak, IF.kas, sor); n.head.look = [bk, 0.02]; n.head.tilt = 4 * bk + 4 * sor; n.lean = 3 * sor;
+    H.omuzSilk(n, t, T('q1:3') - 0.15, S.cd0 - T('q1:3') + 0.2);
+    h.expr = IF.sinsi; h.head.look = [-0.15, 0.02]; if (!dYuru) { d.expr = IF.tebessum; d.head.look = [0.2, 0.02]; H.onayla(d, t, T('c4:8') + 0.25, 1, 0.4); }
+    H.onayla(h, t, T('c4:7') + 0.1, 1, 0.4); h.head.tilt = 4 * pIn(t, T('c4:7'), T('q1') + 0.3, 0.3); n.lean += 4 * pIn(t, T('c4:5') + 0.1, T('c4>') + 0.2, 0.3);
+    H.omuzSilk(n, t, T('c4:7') - 0.05, 0.8);
   }
-  if (id === 'buldum') { dp.expr = IF.gulus; dp.head.look = KAMERA; dp.y -= H.buldumHop(t, tm.buldum, 46); np.head.look = bakF(BAS[NC], dBas); }
+  if (say && !bul) {   // sayaç: Necmi Bey sıraya bakar, ikisine döner, omuz silker; öbür ikisi sırrı tutar
+    const A = S.cd0, lx = iz([[0, 0], [A + 0.3, -0.7, 0.5], [A + 1.6, 0.7, 0.9], [A + 2.9, 0.8, 0.3], [A + 4.3, -0.8, 0.5], [A + 5.6, -0.45, 0.4], [A + 6.6, 0.5, 0.8], [A + 8.1, 0, 0.4]], t);
+    const ly = iz([[0, 0.02], [A + 0.3, 0.5, 0.5], [A + 2.9, 0.0, 0.3], [A + 5.6, 0.5, 0.4], [A + 8.1, 0.02, 0.4]], t);
+    const egil = pIn(s, 0.3, 2.7, 0.5) + pIn(s, 5.5, 7.6, 0.5), ac = pIn(s, 2.9, 4.1, 0.3) + pIn(s, 8.2, 9.8, 0.3);
+    const kb = pIn(s, 5.6, 7.5, 0.35); n.head.look = [lerp(lx, 0.4, kb), lerp(ly, 0.42, kb)]; n.lean = 7 * egil * (1 - kb); n.head.tilt = 5 * Math.sin(s * 1.9) * (1 - ac) + 6 * ac;
+    n.expr = mixE(mixE(IF.dusun, IF.dusun2, pIn(s, 4.4, 8.0, 0.5)), IF.kas, ac);
+    H.omuzSilk(n, t, A + 2.9, 0.9);
+    H.omuzSilk(n, t, A + 8.5, 0.7);
+    h.expr = IF.sinsi; h.head.look = iz([[0, [-0.15, 0.02]], [A + 1.0, [-0.5, 0.4], 0.5], [A + 2.9, [-0.7, 0.03], 0.4], [A + 4.6, [0, 0.02], 0.5], [A + 6.4, [-0.55, 0.3], 0.5], [A + 8.3, [-0.6, 0.03], 0.4]], t);
+    h.head.tilt = 3 * Math.sin(s * 1.4 + 1); H.omuzSilk(h, t, A + 3.2, 0.5); H.onayla(h, t, A + 8.9, 1, 0.5);
+    d.expr = IF.tebessum; d.head.look = iz([[0, [0.2, 0.02]], [A + 1.4, [0.55, 0.35], 0.5], [A + 3.3, [0.8, 0.02], 0.4], [A + 4.5, [0.55, 0.03], 0.4], [A + 6.2, [0, 0.02], 0.5], [A + 8.0, [0.6, 0.05], 0.5]], t);
+    d.head.tilt = 3 * Math.sin(s * 1.2 + 2); H.onayla(d, t, A + 6.3, 1, 0.5);
+  }
+  if (bul) { d.expr = IF.gulus; d.head.look = [0, -0.05]; d.y -= H.buldumHop(t, S.buldum, 40); n.expr = IF.merak; n.head.look = bak(nB, dB); }
 
-  // ——— çizim: kişiler (ellerindekilerle) → masa ve lambalar → lambaya dokunan eller ———
-  const klipli = (p, fn) => {
-    if (p.x < KAPI.x - 110) return fn();
-    ctx.save(); ctx.beginPath(); ctx.rect(-6000, -4000, 6000 + xf, 9000); ctx.clip(); fn(); ctx.restore();
-  };
+  // ——— çizim: kişiler (ellerindekilerle) → masa ve lambalar → lambaya değen parmaklar ———
+  const yok = L => L.map(q => q[0]).join('');
+  let hc = null, dc = null;
   if (!hYok) {
-    const ciz = () => {
-      if (!hYuru) hO.R = [asaEl, 1, 'B'];
-      const h = oyna(K, t, tl, HK, hp, hO);
-      asa(K, h.handR, hYuru ? (hp.facing > 0 ? -1.1 : -2.05) : asaAci); h.tut('R');
-    };
-    if (hYuru) klipli(hp, ciz); else ciz();
+    if (hIsr && hO.R[1] > 0.5) h.elYok = 'R';
+    const ciz = () => { hc = H.oyna(K, t, tl, HK, h, hO); if (h.elYok) hc.isaret('R', [hc.handR[0] - 4, hc.handR[1] - 200]); };
+    if (hYuru || h.x > 900) { c.save(); c.beginPath(); c.rect(-6000, -4000, 6000 + (h.x > KAPI.x0 - 40 ? kx : 9000), 9000); c.clip(); ciz(); c.restore(); } else ciz();
   }
-  let d = null;
-  if (!dYok) {
-    d = oyna(K, t, tl, DF, dp, dO);
-    if (id === 'buldum') H.buldumIsin(K, t, tm.buldum, H.eklem(DF, dp, 'head'), { son: tm.proof, k: dp.s / 245 });
-  }
-  const n = oyna(K, t, tl, NC, np, nO);
-  if (id === 'iki' && wK > 0.01) { sayiKarti(K, n.handR, W(t, tm.alti - 0.34, 0.28)); n.tut('R'); }
-  if (wU > 0.01) { kumanda(K, n.handR, pIn(t, tm.ters - 0.12, tm.ters + 0.12, 0.08, 0.12)); n.tut('R'); }
+  if (!dYok) { if (dIsr) d.elYok = dIsr[0]; dc = H.oyna(K, t, tl, DF, d, dO); if (dIsr && dIsr[1] < 0) dc.isaret('L', [dc.handL[0], dc.handL[1] - 200]); }
+  if (nIsr.length) n.elYok = yok(nIsr);
+  const nc = H.oyna(K, t, tl, NC, n, nO);
+  const nEl = sd => sd === 'L' ? nc.handL : nc.handR;
+  for (const q of nIsr) if (q[1] < 0) nc.isaret(q[0], [nEl(q[0])[0], nEl(q[0])[1] - 200]);
+  if (id === 'iki' && wK > 0.01) { sayiKarti(K, nc.handR, W(t, S.kartDon, 0.28)); nc.tut('R'); }
+  if (wU > 0.01 && id !== 'iki') { kumanda(K, nc.handR, bas); nc.tut('R'); }
   masa(K, t, S);
-  if (id === 'nec3' && nO.L) n.parmak('L', 1);
-  if (id === 'kur') { if (nO.L) n.tut('L'); if (wR5 > 0.01) n.tut('R'); }
-  if (d && dO.R) d.tut('R');
+  for (const q of nIsr) if (q[1] > 0) nc.isaret(q[0], [nEl(q[0])[0], nEl(q[0])[1] + 200]);
+  if (dc && dIsr && dIsr[1] > 0) dc.isaret('R', [dc.handR[0], dc.handR[1] + 200]);
+}
+
+// ——— ekran katmanı ———
+function kart(K, s, t, a) {
+  const c = K.ctx, u = 0.8 + 0.2 * spring(t - a, 320, 30); let b = 54; c.font = `800 ${b}px Rubik`; const w0 = c.measureText(s).width; if (w0 > 760) b = Math.max(44, Math.floor(b * 760 / w0));
+  c.save(); c.translate(505, 335); c.scale(u, u); c.font = `800 ${b}px Rubik`; const w = c.measureText(s).width + 56;
+  c.beginPath(); c.roundRect(-w / 2, -48, w, 96, 48); c.fillStyle = C.koyu; c.fill(); K.text(s, 0, b * 0.35, b, C.krem, 800); c.restore();
+}
+const BOLUK = { c0: [0, 3], c1: [0, 5, 10], d1: [0, 5], c2: [0, 5, 8, 10], h2: [0, 3, 7], h3: [0, 3], c4: [0, 5], q1: [0, 3] };   // altyazı parçaları: kelimenin anında değişir
+function parca(q, t) {
+  const BOL = BOLUK[q.line.id]; if (!BOL) return q; const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < BOL.length && t >= w[BOL[k + 1]].t0 - 0.04) k++;
+  const a = k ? w[BOL[k]].t0 - 0.04 : q.line.t0 - 0.04, b = BOL[k + 1] ? w[BOL[k + 1]].t0 - 0.04 : Math.max(q.line.t1 + 0.3, a + 1.3); return { ...q, text: kel.slice(BOL[k], BOL[k + 1]).join(' '), age: t - a, left: b - t };
+}
+function tut(S, t) {   // "Çeviriyorum.": satırın son parçası kısa; ekranda en az 1,25 sn kalsın diye satır bittikten sonra da tutulur
+  const L = S.tl.lines.find(l => l.id === 'c2'), a = L.words[10].t0 - 0.04; return t >= L.t1 && t < a + 1.3 ? { line: L, text: '', age: t - a, left: a + 1.3 - t } : null;
+}
+function altyazi(K, S, t) {
+  let q = captionAt(S.tl, t) || tut(S, t); if (!q || t >= S.cd0) return; q = parca(q, t); const c = K.ctx, L = wrap(c, q.text, 62, 800, 800), u = 0.9 + 0.1 * spring(q.age, 320, 30);
+  if (L.length > 2) console.error('altyazı 3 satır: ' + q.text);
+  c.save(); c.translate(505, 1408 - (L.length - 1) * 74); c.scale(u, u); c.globalAlpha = clamp01(q.left / 0.1); c.font = '800 62px Rubik'; c.textAlign = 'center'; c.lineJoin = 'round';
+  L.forEach((r, i) => { c.lineWidth = 20; c.strokeStyle = C.koyu; c.strokeText(r, 0, i * 74); c.fillStyle = RENK[q.line.who]; c.fillText(r, 0, i * 74); }); c.restore();
+}
+function sayac(K, t, S) {
+  if (t < S.cd0 || t > S.cd) return; const c = K.ctx, dur = S.cd - S.cd0, left = S.cd - t, u = spring(t - S.cd0, 320, 30) * (1 - ease.exit(seg(t, S.cd - 0.25, 0.25))), son = left < 3, r = 44;
+  c.save(); c.translate(505, 438); c.scale(u, u); const b = 1 + 0.1 * (1 - ease.enter(clamp01((1 - (left % 1)) / 0.35)));
+  c.lineCap = 'butt'; K.circ(-222, 0, r + 6, C.koyu, 0); c.beginPath(); c.arc(-222, 0, r - 5, -Math.PI / 2, -Math.PI / 2 + TAU * left / dur); c.lineWidth = 11; c.strokeStyle = son ? '#FF7A52' : C.sari; c.stroke(); K.text(String(Math.ceil(left)), -222, 18 * b, 50 * b, C.krem, 900);
+  c.font = '900 58px Rubik'; c.lineJoin = 'round'; c.lineWidth = 18; c.strokeStyle = C.koyu; c.strokeText('SEN DE DÜŞÜN', -148, 21); K.text('SEN DE DÜŞÜN', -148, 21, 58, C.sari, 900, 'left'); c.restore();
+}
+function kapanis(K, t, u, S) {   // takip kartı: aynı oda, lambalar son hâlinde; Hikmet Bey el sallar
+  const c = K.ctx; c.save(); kam(c, [1 + 0.003 * u, 505, 1570]); oda(K, t, 0);
+  const e = ease.enter(seg(u, 0.2, 0.5)), h = kisi(HK, XH, { expr: IF.gulus, head: { tilt: 4 * e, look: [-0.1, 0] } }), n = kisi(NC, XN, { expr: IF.tebessum, head: { look: [0, 0.02], tilt: -3 * e } }), d = kisi(DF, XD, { expr: IF.gulus, head: { look: [0.1, 0], tilt: 3 * e } });
+  H.oyna(K, t, null, DF, d); H.oyna(K, t, null, NC, n); H.oyna(K, t, null, HK, h, { R: [G(XH, 108 + 12 * Math.sin(u * 7), lerp(1330, 1165, e)), 1, 'B'] });
+  masa(K, t, S); c.restore();
+  const a = 0.85 + 0.15 * spring(u + 0.12, 120, 24); c.save(); c.translate(505, 500); c.scale(a, a); c.beginPath(); c.roundRect(-385, -205, 770, 400, 40); c.fillStyle = C.koyu; c.fill(); K.text(K.up('Bilmece Mesaisi'), 0, -128, 44, C.sari, 900); K.text('Her gün', 0, -34, 88, C.krem, 900); K.text('yeni bilmece', 0, 56, 88, C.krem, 900); c.beginPath(); c.roundRect(-150, 92, 300, 78, 39); c.fillStyle = C.ortu; c.fill(); K.text('Takip et', 0, 148, 50, C.krem, 800); c.restore();
+}
+export function draw(K, t, ep, tl, S) {
+  const c = K.ctx; if (t >= S.son) return kapanis(K, t, t - S.son, S);
+  const [id, t0] = planOf(t, S);
+  // geniş plan (0,88x): yalnız çıkış ve dönüş. Masa planı: sıra güvenli alanı doldurur; bütün film boyunca tek, çok yavaş doğrusal itme (1,00 → 1,03).
+  const k = GENIS[id] ? [0.88 + 0.006 * (t - t0), 550, LB] : [1 + 0.03 * clamp01((t - S.pMasa) / (S.cd - S.pMasa)), 505, LB];
+  c.save(); kam(c, k); sahne(K, t, S, id); c.restore();
+  if (t >= S.cd0) { if (t < S.cd) kart(K, 'Gizli sayıyı nasıl biliyor?', t, S.cd0); }
+  else if (t >= S.T('q1') - 0.04) kart(K, 'Gizli sayıyı nasıl biliyor?', t, S.T('q1') - 0.04);
+  else if (t >= S.pNec3) kart(K, 'Hikmet Bey sayıyı bildi!', t, S.pNec3);
+  else if (t >= S.pCevir && t < S.pNec3) kart(K, 'Hikmet Bey sayıyı bilecek mi?', t, S.pCevir);
+  else if (t >= S.pIki && t < S.pCevir) kart(K, 'Dışarıda: görmüyor, duymuyor', t, S.pIki);
+  else if (t < S.pIki) kart(K, 'Sekiz lamba, bir gizli sayı', t, -1);
+  altyazi(K, S, t); sayac(K, t, S);
+  if (globalThis.__dbg) H.guvenliAlan(K);
 }

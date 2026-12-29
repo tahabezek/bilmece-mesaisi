@@ -14,8 +14,8 @@
   "#bulmaca"
  ],
  "card": [
-  "Kampanya yazısı sokaktan ters.",
-  "Müşteriler nasıl düz okudu?"
+  "Camdaki yazı sokaktan ters.",
+  "Dördü de nasıl düz okudu?"
  ],
  "caption": "Zeka sorusu: Derya, yeni açtığı fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı: içeriden düz, sokaktan ters okunuyor. Necmi Bey düzeltmesini söyledi, Derya değiştirmedi. İlk gün kampanyaya dört müşteri geldi; dördü de yeni tıraş olmuştu. Hiçbiri yazıyı okumak için içeri girmemişti, yine de hepsi yazıyı düz görmüştü.\n\nTers yazıyı nasıl düz okudular?",
  "voice": {
@@ -23,67 +23,52 @@
   "tail": 2.4,
   "lines": [
    {
-    "id": "n1",
+    "id": "c1",
     "who": "necmi",
-    "gap": 0.3,
-    "text": "Derya, fotoğraf stüdyosunun camına kampanya yazısını ters yazdırdı."
-   },
-   {
-    "id": "n2",
-    "who": "necmi",
-    "gap": 0.4,
-    "text": "İçeriden düz okunuyor, sokaktan bakınca ters."
-   },
-   {
-    "id": "n3",
-    "who": "necmi",
-    "gap": 0.5,
+    "gap": 0.15,
     "text": "Derya, bu yazı ters olmuş!"
    },
    {
     "id": "dr1",
     "who": "defne",
-    "gap": 0.35,
+    "gap": 0.4,
     "rate": "+4%",
     "pitch": "+9Hz",
     "text": "Öyle kalsın Necmi Bey.",
-    "not": "Derya (yan karakter, genç fotoğrafçı): sahnede who = b186_derya; ses Emel +9 Hz, +4% (son işlem yok; Defne +2 Hz, +12%)"
+    "not": "Derya (yan karakter, genç fotoğrafçı): sahnede b186_derya; ses Emel +9 Hz, +4% (son işlem yok; Defne Hanım +2 Hz, +12%)"
    },
    {
-    "id": "n4",
-    "who": "necmi",
-    "gap": 0.6,
-    "text": "İlk gün kampanyaya dört müşteri geldi. Dördü de yeni tıraş olmuştu."
-   },
-   {
-    "id": "n5",
-    "who": "necmi",
-    "gap": 0.4,
-    "text": "Hiçbiri içeri girip okumamıştı. Yine de hepsi yazıyı düz görmüştü."
-   },
-   {
-    "id": "n6",
+    "id": "c2",
     "who": "necmi",
     "gap": 0.5,
-    "text": "Sizce ters yazıyı nasıl düz okudular?"
+    "text": "Sokaktan kimse okuyamaz bunu!"
+   },
+   {
+    "id": "dr2",
+    "who": "defne",
+    "gap": 2.9,
+    "rate": "+4%",
+    "pitch": "+9Hz",
+    "text": "Dört kişi geldi. Hiçbiri içeri girmeden yazıyı düz okumuş.",
+    "not": "Derya"
+   },
+   {
+    "id": "q1",
+    "who": "necmi",
+    "gap": 2.5,
+    "text": "Ben okuyamadım! Onlar ters yazıyı nasıl düz okudu?"
    },
    {
     "id": "d3",
     "who": "necmi",
     "gap": 10.3,
-    "text": "Buldum! Karşıdaki berberin aynasından okudular."
-   },
-   {
-    "id": "d4",
-    "who": "necmi",
-    "gap": 0.35,
-    "text": "Stüdyonun tam karşısı berber. Aynada ters yazı düz görünür."
+    "text": "Buldum!"
    },
    {
     "id": "d6",
     "who": "necmi",
     "gap": 0.7,
-    "text": "Bunu yeni tıraş olmuş bir arkadaşına gönder."
+    "text": "Bunu dikkatli bir arkadaşına gönder."
    }
   ]
  },
@@ -91,7 +76,7 @@
  "cdSure": 10,
  "music": {
   "think": [
-   "n6>",
+   "q1>",
    "d3"
   ],
   "riser": [
@@ -104,8 +89,44 @@
  },
  "sfx": [
   [
+   "knock",
+   "c1-0.1"
+  ],
+  [
+   "knock",
+   "c1+0.2"
+  ],
+  [
    "swish",
-   "n4-0.45"
+   "dr1-0.1"
+  ],
+  [
+   "swish",
+   "c2-0.1"
+  ],
+  [
+   "swish",
+   "c2>+0.3"
+  ],
+  [
+   "ding",
+   "c2>+2.4"
+  ],
+  [
+   "ding",
+   "c2>+4.3"
+  ],
+  [
+   "ding",
+   "c2>+6.2"
+  ],
+  [
+   "ding",
+   "c2>+8.1"
+  ],
+  [
+   "swish",
+   "q1-0.1"
   ]
  ],
  "v4": true,
@@ -120,15 +141,18 @@
   "karşı dükkân",
   "koltuk"
  ],
+ "sorular": [
+  "Dördü de yazıyı nasıl düz okudu?"
+ ],
  "cevapsiz": {
-  "kesim": 36.406,
-  "kart": 48.312,
+  "kesim": 29.776,
+  "kart": 33.776,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "8e8c149b",
-  "tarih": "2026-12-25",
-  "not": "24 Ara: 'Necmi Bey' hitabı işlendi (replik, pano etiketi, kart, açıklama); değişen replik yeniden seslendirildi, yeniden render. Otomatik kapılar geçti, sekiz kare gözle kontrol edildi. Ses dinlenmedi."
+  "sha": "745068ea",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }

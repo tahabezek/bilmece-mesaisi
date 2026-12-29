@@ -23,84 +23,97 @@
   "tail": 2.4,
   "lines": [
    {
+    "id": "a1",
+    "who": "defne",
+    "gap": 0.12,
+    "rate": "+6%",
+    "text": "Dur Çakır, kayık iki kişilik!"
+   },
+   {
     "id": "k1",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.4,
     "text": "Bugün karşı köyde düğün var, hepimiz gidiyoruz."
    },
    {
     "id": "k2",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.4,
     "text": "Hatice Nine, oğlu Kerem, öbür gelini Zehra, Zehra'nın kızı Elif, Çakır ve ben.",
     "tts": "Hatice Nine, oğlu Kerem, öbür gelini Zehra, Zehranın kızı Elif, Çakır ve ben."
    },
    {
     "id": "r1",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.65,
     "text": "Kimse yüzemez, Çakır da."
    },
    {
     "id": "r2",
     "who": "defne",
-    "gap": 0.26,
-    "text": "Kayık en çok iki kişi alır; Çakır da bir kişi sayılır."
+    "gap": 0.5,
+    "rate": "+6%",
+    "text": "Çakır da bir kişi sayılır."
    },
    {
     "id": "r3",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.4,
     "text": "Kürek çekmeyi yalnız Hatice Nine ile Kerem bilir."
    },
    {
     "id": "r4",
     "who": "defne",
-    "gap": 0.3,
+    "gap": 0.45,
     "text": "Kayık ortadaki kayalığa da yanaşabilir."
    },
    {
     "id": "r5",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.35,
     "text": "Kayalıkta, yanaşan kayık dahil, toplam en çok iki kişi bulunur."
    },
    {
     "id": "r6",
     "who": "defne",
-    "gap": 0.3,
-    "text": "Kerem yokken Hatice Nine hangimizle kalsa kavga çıkar."
+    "gap": 0.45,
+    "text": "Kerem yokken Hatice Nine, Zehra'yla ya da benimle kalsa kavga çıkar.",
+    "tts": "Kerem yokken Hatice Nine, Zehrayla ya da benimle kalsa kavga çıkar."
    },
    {
     "id": "r7",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.5,
     "text": "Kerem yokken Zehra'yla ben de kavga ederiz; Elif yanımızdaysa susarız.",
     "tts": "Kerem yokken Zehrayla ben de kavga ederiz; Elif yanımızdaysa susarız."
    },
    {
     "id": "r8",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.5,
+    "rate": "+6%",
     "text": "Hatice Nine de Kerem de yokken Çakır bize havlar."
    },
    {
     "id": "r9",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.6,
     "text": "Elif yanında büyük olmadan kalamaz."
    },
    {
     "id": "r10",
     "who": "defne",
-    "gap": 0.26,
+    "gap": 0.45,
     "text": "Kurallar kıyıda, kayalıkta ve kayıkta geçerli."
    },
    {
     "id": "q1",
-    "who": "defne",
-    "gap": 0.45,
-    "text": "Kimse kavga etmeden, köpek havlamadan herkes karşıya nasıl geçer?"
+    "who": "hikmet",
+    "gap": 0.5,
+    "rate": "+4%",
+    "pitch": "+8Hz",
+    "text": "E anne, hepimiz karşıya nasıl geçeceğiz?",
+    "not": "Kerem (yetişkin yan karakter, Hatice Nine'nin oğlu): sahnede genc kartı; ses Ahmet +8 Hz, +4% (son işlem yok; voices.json genc girdisi formantlı olduğu için kullanılmadı)"
    },
    {
     "id": "d3",
@@ -118,6 +131,7 @@
  },
  "countdown": "d3-0.3",
  "cdSure": 10,
+ "buldumSinir": 54,
  "music": {
   "think": [
    "q1>",
@@ -134,11 +148,23 @@
  "sfx": [
   [
    "pop",
-   "r2:3-0.06"
+   "a1:3-0.06"
   ],
   [
    "pop",
-   "r2:4-0.06"
+   "a1:4-0.06"
+  ],
+  [
+   "swish",
+   "k1-0.1"
+  ],
+  [
+   "swish",
+   "r1:1+0.3"
+  ],
+  [
+   "pop",
+   "r2:2-0.06"
   ],
   [
    "pop",
@@ -150,11 +176,19 @@
   ],
   [
    "swish",
-   "r6-0.5"
+   "r6-0.1"
+  ],
+  [
+   "knock",
+   "r6:9+0.15"
+  ],
+  [
+   "knock",
+   "r6:10+0.13"
   ],
   [
    "swish",
-   "q1-0.45"
+   "q1-0.1"
   ]
  ],
  "v4": true,
@@ -174,26 +208,18 @@
   "Elif'i karşıya",
   "bekleme yeri"
  ],
- "kurallar": [
-  "Kimse yüzemez.",
-  "Kayık: en çok 2 kişi (Çakır dahil).",
-  "Kürek: yalnız Hatice Nine ve Kerem.",
-  "Kayalık ve yanaşan kayık: toplam en çok 2 kişi.",
-  "Kerem yoksa Hatice Nine her gelinle kavga eder.",
-  "Kerem yoksa eltiler kavga eder; Elif yanlarındaysa susarlar.",
-  "Hatice Nine de Kerem de yoksa Çakır gelinlere havlar.",
-  "Elif büyüksüz kalamaz.",
-  "Kurallar kıyıda, kayalıkta, kayıkta geçerli."
+ "sorular": [
+  "Hepsi karşıya nasıl geçecek?"
  ],
  "cevapsiz": {
-  "kesim": 49.65,
-  "kart": 52.82,
+  "kesim": 52.55,
+  "kart": 55.72,
   "tarih": "2026-11-20"
  },
  "denetim": {
   "surum": 2,
-  "sha": "ab246c57",
-  "tarih": "2026-12-19",
-  "not": "19 Ara: kullanıcı isteğiyle incelenip mühürlendi (rozet #118). Cevap betikle doğrulandı (en kısa 16 sefer), kural panosu açıklamayla aynı dokuz madde, 12 kare gözle kontrol edildi. Bilinen sapma: anlatıcı ve soruyu soran Defne (14 Ara kuralından önce üretildi). Ses dinlenmedi."
+  "sha": "41462533",
+  "tarih": "2026-12-29",
+  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
  }
 }
