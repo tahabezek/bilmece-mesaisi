@@ -8,7 +8,7 @@ Onaylı değişiklik: `hikayeler/yeni_tarz_metinler_2026-12-28.md` "B grubu tasl
 | # | Plan | Görüntü | Replik |
 |---|---|---|---|
 | 1 | Geniş üçlü, 1,22x | Kare 0'da Necmi Bey bez keseyi masaya indiriyor (0,3 sn'de konar); "atın!"da keseyi ötekilere doğru iter, avucunu açar. Hikmet Bey elinde iki normal zar ve kurallar kitapçığıyla kalakalır (kaş kalkar), Defne Hanım keseye eğilir | Necmi Bey: Zarları ben yaptırdım, atın! |
-| 2 | Hikmet Bey + Defne Hanım, 1,3x | "iki normal zar"da Hikmet Bey elindeki beyaz zarları kaldırıp gösterir, "atılıyor"da tahtaya atar; Defne Hanım zarları izler | Hikmet Bey: Oyunumuzda yüzlerinde birden altıya sayılar olan iki normal zar atılıyor. |
+| 2 | Hikmet Bey + Defne Hanım, 1,3x | "iki normal zar"da Hikmet Bey elindeki beyaz zarları kaldırıp gösterir, "atılıyor"da tahtaya atar; Defne Hanım zarları izler | Hikmet Bey: Oyunumuzda yüzlerinde birden altıya kadar sayılar olan iki normal zar atılıyor. |
 | 3 | Üstten insert (tahta) | Zarların üst yüzü 2 ve 3; Hikmet Bey'in eli kırmızı piyonu beş hücre ilerletir. Kese kapalı, tahtanın yanında | Hikmet Bey: Ne olacağı yalnız iki zarın toplamına bağlı. |
 | 4 | Necmi Bey + Defne Hanım, 1,38x + itme | "İki"de iki parmak; "yaptırdım"da keseye vurur. "normal zardan farklı"da Defne Hanım'ın kaşı kalkar, başı geri gider, tahtadaki normal zarı eline alır | Necmi Bey: İki yeni zar yaptırdım, ikisi de altı yüzlü, ikisi de normal zardan farklı. |
 | 5 | Aynı plan (kesmesiz) | Keseyi kaldırır; "pozitif tam sayılar"da parmağıyla keseye iki kez vurur; "aynı sayı … olabilir"de başını eğip avucunu açar; keseyi masaya bırakır | Necmi Bey: Yüzlerde yalnız pozitif tam sayılar var; aynı sayı birden çok yüzde olabilir. |
@@ -65,7 +65,7 @@ Yeni zarların herhangi bir yüzü (zarlar hiçbir karede keseden çıkmaz, kese
 
 - **Açılış sırası:** Necmi Bey keseyi iki eliyle kaldırıp uzatır ("Zarları ben yaptırdım, atın!"). Hikmet Bey avucunu kaldırır: "Durun." Kese masaya iner (kapalı). Hikmet Bey masadaki iki beyaz normal zarı alır, avucunda gösterir, "atılıyor"da tahtaya atar. Beyaz zarlar kare 0'dan beri tahtanın yanında durur.
 - **h1 metni:** başa "Durun." eklendi; kalanı aynı. Plan kesmesi "Oyunumuzda"ya alındı.
-- **Altyazı:** "Durun. Oyunumuzda yüzlerinde" / "birden altıya sayılar olan"; d1 sonu "ve zarlar birbirinden bağımsız, değil mi?" tek parça. d1→c5 arası 0,35 sn.
+- **Altyazı:** "Durun. Oyunumuzda yüzlerinde" / "birden altıya kadar sayılar olan"; d1 sonu "ve zarlar birbirinden bağımsız, değil mi?" tek parça. d1→c5 arası 0,35 sn.
 - **Defne Hanım'ın zarı:** el zarın altında, yüz açık.
 - **Efekt:** zar düşme vuruşu inişten 0,09 sn önce. Kesenin masaya inişine vuruş eklendi.
 - **Kadraj:** ikili planların sol kenarı 345 (Hikmet Bey'in kulağı dışarıda); Hikmet Bey planlarında Necmi Bey kadraj dışına alındı. Tahtadaki zarlar ve yeşil piyon sağa kaydırıldı (üst yüzler 2 ve 3, piyon 5 adım aynı).

@@ -15,7 +15,7 @@
  ],
  "card": [
   "Tek dokunuş, sekiz lamba",
-  "Sihirbaz sayıyı nasıl okur?"
+  "Hikmet Bey sayıyı nasıl biliyor?"
  ],
  "caption": "Zeka sorusu: Bir odada 0'dan 7'ye kadar numaralandırılmış sekiz lamba var.\nOrganizatör lambalardan istediğini yakıyor, istediğini söndürüyor.\nArdından birinci yarışmacıyı odaya çağırıyor ve ona 0 ile 7 arasında gizli bir tam sayı söylüyor.\nBirinci yarışmacı yalnızca bir lambanın durumunu değiştirmek zorunda: yanan bir lambayı söndürebilir ya da sönük bir lambayı yakabilir.\nSonra odadan çıkıyor.\nAncak organizatörün özel bir hakkı var: İsterse sekiz lambanın hepsinin durumunu tersine çevirebiliyor; yananların hepsini söndürüp sönüklerin hepsini yakabiliyor.\nİkinci yarışmacı odaya giriyor.\nLambaların başlangıçtaki durumunu, arkadaşının hangi lambaya dokunduğunu ve organizatörün lambaları tersine çevirip çevirmediğini bilmiyor.\nBuna rağmen yalnızca lambaların son durumuna bakarak gizli sayıyı her seferinde doğru söylüyor.\nÖrneğin 0, 2, 3 ve 5 numaralı lambalar yanarken gizli sayı 6 ise birinci yarışmacı 2 numaralı lambayı söndürüyor; organizatör hepsini tersine çevirse de ikinci yarışmacı 6 diyor.\nYarışmacılar önceden ortak bir yöntem belirleyebiliyor, ancak oyun sırasında hiçbir şekilde iletişim kuramıyorlar.\n\n1) İki yarışmacı bunu nasıl başarıyor?\n2) Dokuz lamba ve 0'dan 8'e kadar dokuz farklı gizli sayı olsaydı aynı oyun mümkün olur muydu?",
  "voice": {
@@ -197,6 +197,6 @@
   "surum": 2,
   "sha": "da28f341",
   "tarih": "2026-12-29",
-  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
+  "not": "30 Ara metin turu: replik/ara/kart düzeltmesi sonrası yeniden mühür"
  }
 }

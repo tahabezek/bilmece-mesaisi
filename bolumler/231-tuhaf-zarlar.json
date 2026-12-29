@@ -32,37 +32,37 @@
     "id": "h1",
     "who": "hikmet",
     "gap": 0.45,
-    "text": "Durun. Oyunumuzda yüzlerinde birden altıya sayılar olan iki normal zar atılıyor. Ne olacağı yalnız iki zarın toplamına bağlı."
+    "text": "Durun. Oyunumuzda yüzlerinde birden altıya kadar sayılar olan iki normal zar atılıyor. Ne olacağı yalnız iki zarın toplamına bağlı."
    },
    {
     "id": "c1",
     "who": "necmi",
-    "gap": 0.3,
+    "gap": 0.45,
     "text": "İki yeni zar yaptırdım, ikisi de altı yüzlü, ikisi de normal zardan farklı.",
     "tts": "İkii yeni zar yaptırdım, ikisi de altı yüzlü, ikisi de normal zardan farklı."
    },
    {
     "id": "c2",
     "who": "necmi",
-    "gap": 0.3,
+    "gap": 0.45,
     "text": "Yüzlerde yalnız pozitif tam sayılar var; aynı sayı birden çok yüzde olabilir."
    },
    {
     "id": "d1",
     "who": "defne",
-    "gap": 0.3,
+    "gap": 0.45,
     "text": "Yeni zarların her yüzü eşit ihtimalle geliyor ve zarlar birbirinden bağımsız, değil mi?"
    },
    {
     "id": "c5",
     "who": "necmi",
-    "gap": 0.35,
+    "gap": 0.4,
     "text": "Evet, hem de hilesiz!"
    },
    {
     "id": "c3",
     "who": "necmi",
-    "gap": 0.3,
+    "gap": 0.45,
     "text": "Ama ikiden on ikiye her toplamın gelme ihtimali eskisiyle tıpatıp aynı. Başka bir toplam da çıkmıyor."
    },
    {
@@ -121,27 +121,27 @@
   ],
   [
    "knock",
-   "h1:11-0.33"
+   "h1:12-0.33"
   ],
   [
    "pop",
-   "h1:11+0.43"
+   "h1:12+0.43"
   ],
   [
    "pop",
-   "h1:11+0.79"
+   "h1:12+0.79"
   ],
   [
    "pop",
-   "h1:11+1.15"
+   "h1:12+1.15"
   ],
   [
    "pop",
-   "h1:11+1.51"
+   "h1:12+1.51"
   ],
   [
    "pop",
-   "h1:11+1.87"
+   "h1:12+1.87"
   ],
   [
    "knock",
@@ -199,15 +199,15 @@
   "Yeni zarların yüzlerinde hangi sayılar yazıyor?"
  ],
  "cevapsiz": {
-  "kesim": 54.414,
-  "kart": 58.254,
+  "kesim": 55.314,
+  "kart": 59.154,
   "tarih": "2026-11-20"
  },
- "buldumSinir": 55,
+ "buldumSinir": 62,
  "denetim": {
   "surum": 2,
-  "sha": "cf6fbdb3",
+  "sha": "20a3aa0d",
   "tarih": "2026-12-29",
-  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
+  "not": "30 Ara metin turu: replik/ara/kart düzeltmesi sonrası yeniden mühür"
  }
 }

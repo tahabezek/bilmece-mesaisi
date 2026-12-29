@@ -88,11 +88,11 @@ function bardak(K, [x, y], t, i) {
 // ——— zaman ———
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const S = { T, tl, ep, cd, cd0, son: T('d6>') + 0.095, buldum: T('d3'), p1: T('h1:1') - 0.04, pT: T('h1:11') - 0.08, p2: T('c1') - 0.04, p3: T('c2') - 0.04, p4: T('d1') - 0.04, p5: T('c3') - 0.04, p6: T('h2') - 0.04, p7: T('q1') - 0.04 };
-  S.push = T('c0:3') - 0.12; S.dur = T('h1') - 0.2; S.in = S.dur + 0.14; S.kap = Math.min(T('h1:1') + 0.5, T('h1:7') - 1.0);   // "Durun.": Hikmet Bey avucunu kaldırır, kese masaya iner; sonra masadaki normal zarları alır
+  const S = { T, tl, ep, cd, cd0, son: T('d6>') + 0.095, buldum: T('d3'), p1: T('h1:1') - 0.04, pT: T('h1:12') - 0.08, p2: T('c1') - 0.04, p3: T('c2') - 0.04, p4: T('d1') - 0.04, p5: T('c3') - 0.04, p6: T('h2') - 0.04, p7: T('q1') - 0.04 };
+  S.push = T('c0:3') - 0.12; S.dur = T('h1') - 0.2; S.in = S.dur + 0.14; S.kap = Math.min(T('h1:1') + 0.5, T('h1:8') - 1.0);   // "Durun.": Hikmet Bey avucunu kaldırır, kese masaya iner; sonra masadaki normal zarları alır
   //                                         // "atın!": kese onlara doğru itilir
-  S.ucus = 0.5; S.atis = Math.min(T('h1:10') - 0.15, S.pT - 0.66);      // "atılıyor": normal zarlar tahtaya atılır
-  S.adim = [0, 1, 2, 3, 4].map(i => T('h1:11') + 0.45 + i * 0.36);     // piyonun beş adımı (2 + 3)
+  S.ucus = 0.5; S.atis = Math.min(T('h1:11') - 0.15, S.pT - 0.66);      // "atılıyor": normal zarlar tahtaya atılır
+  S.adim = [0, 1, 2, 3, 4].map(i => T('h1:12') + 0.45 + i * 0.36);     // piyonun beş adımı (2 + 3)
   S.zarAl = T('c1:10') - 0.05; S.zarBirak = T('c3>') + 0.12;           // Defne Hanım normal zarı alır; şaşkınlıktan sonra bırakır
   S.cevir = [S.zarAl + 0.5, T('d1:4')];
   S.c2L = T('c2') - 0.12; S.c2D = T('c2>') - 0.3;                      // c2: Necmi Bey keseyi kaldırır, bırakır
@@ -160,7 +160,7 @@ function sahne(K, t, S, id) {
   // Hikmet Bey: sol elde kitapçık (h2'de kapanır, masaya yatar), sağ elde iki normal zar (h1'de atılır)
   const kapan = ease.state(seg(t, S.kapan, 0.4)), yat = ease.state(seg(t, S.yatir, 0.55)), kitapP = H.yay(KITAP_EL, KITAP_YER, yat, 26);
   const kitapW = 1 - W(t, S.yatir + 0.6, 0.3); if (kitapW > 0.01) hO.L = [kar(H.elYeri(HK, h, 'L', 'asagi'), [kitapP[0] + (yat > 0.5 ? 10 : -4), kitapP[1] - (yat > 0.5 ? 14 : 30)], kitapW), 1, 'B'];
-  const goster = pIn(t, T('h1:7') - 0.25, S.atis - 0.1, 0.3, 0.14), durP = pIn(t, S.dur, S.kap - 0.5, 0.2, 0.28), atU = W(t, S.atis - 0.12, 0.16) * (1 - W(t, S.atis + 0.2, 0.4));
+  const goster = pIn(t, T('h1:8') - 0.25, S.atis - 0.1, 0.3, 0.14), durP = pIn(t, S.dur, S.kap - 0.5, 0.2, 0.28), atU = W(t, S.atis - 0.12, 0.16) * (1 - W(t, S.atis + 0.2, 0.4));
   const elH0 = iz([[-1, H.elYeri(HK, h, 'R', 'asagi')], [S.dur, DUR, 0.24], [S.kap - 0.42, [(ZAR_ILK[0][0] + ZAR_ILK[1][0]) / 2 + 6, ZAR_ILK[0][1] - 62], 0.4], [S.kap + 0.12, [285, 1180], 0.4]], t);
   const elH = kar(kar(elH0, [280, 1132], goster), [340, 1215], atU);
   const zd = [0, 1].map(i => zarAt(i, t, S, elH, DF_ZAR));
@@ -185,8 +185,8 @@ function sahne(K, t, S, id) {
   }
   if (id === 'hd') {      // h1: masadaki normal zarları alır, "iki normal zar"da avucunda gösterir, "atılıyor"da tahtaya atar
     h.expr = mixE(mixE(IF.emin, IF.rahat, W(t, S.kap - 0.4, 0.3)), IF.emin, goster);
-    h.head.look = iz([[0, bak(hh, nh)], [S.kap - 0.5, bak(hh, ZAR_ILK[1]), 0.3], [T('h1:7') - 0.3, bak(hh, elH), 0.3], [T('h1:9'), [0.12, 0.02], 0.3], [S.atis - 0.1, bak(hh, ZAR_YER[0]), 0.25]], t);
-    d.expr = IF.dikkat; d.head.look = iz([[0, bak(dh, hh)], [S.kap - 0.3, bak(dh, ZAR_ILK[1]), 0.3], [T('h1:7') - 0.2, bak(dh, [280, 1110]), 0.3], [S.atis, bak(dh, ZAR_YER[0]), 0.3]], t);
+    h.head.look = iz([[0, bak(hh, nh)], [S.kap - 0.5, bak(hh, ZAR_ILK[1]), 0.3], [T('h1:8') - 0.3, bak(hh, elH), 0.3], [T('h1:10'), [0.12, 0.02], 0.3], [S.atis - 0.1, bak(hh, ZAR_YER[0]), 0.25]], t);
+    d.expr = IF.dikkat; d.head.look = iz([[0, bak(dh, hh)], [S.kap - 0.3, bak(dh, ZAR_ILK[1]), 0.3], [T('h1:8') - 0.2, bak(dh, [280, 1110]), 0.3], [S.atis, bak(dh, ZAR_YER[0]), 0.3]], t);
   }
   if (id === 'nd' && t < S.p3) {      // c1: "İki": iki parmak; "yaptırdım": keseye vurur; "normal zardan farklı": Defne Hanım'ın kaşı kalkar, normal zarı eline alır
     const iki = pIn(t, T('c1:0') - 0.15, T('c1:3') - 0.1, 0.25, 0.25), fark = W(t, T('c1:9') - 0.1, 0.35);
@@ -311,7 +311,7 @@ function kart(K, L, t, a) {   // üst satır: bir ya da iki satır, ≥ 44 px
   c.save(); c.translate(505, y); c.scale(u, u); c.beginPath(); c.roundRect(-w / 2, -hh / 2, w, hh, 48); c.fillStyle = C.koyu; c.fill();
   if (iki) { K.text(L[0], 0, -14, b, C.krem, 800); K.text(L[1], 0, 48, b, C.krem, 800); } else K.text(L[0], 0, b * 0.35, b, C.krem, 800); c.restore();
 }
-const BOLUK = { h1: [0, 3, 7, 11, 14], c1: [0, 4, 8], c2: [0, 6], d1: [0, 4, 7], c3: [0, 4, 8, 11], h2: [0, 4], q1: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
+const BOLUK = { h1: [0, 3, 8, 12, 15], c1: [0, 4, 8], c2: [0, 6], d1: [0, 4, 7], c3: [0, 4, 8, 11], h2: [0, 4], q1: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
 function parca(q, t) {
   const BOL = BOLUK[q.line.id]; if (!BOL) return q; const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < BOL.length && t >= w[BOL[k + 1]].t0 - 0.04) k++;
   const a = k ? w[BOL[k]].t0 - 0.04 : q.line.t0 - 0.04, b = BOL[k + 1] ? w[BOL[k + 1]].t0 - 0.04 : q.line.t1 + 0.3; return { ...q, text: kel.slice(BOL[k], BOL[k + 1]).join(' '), age: t - a, left: b - t };

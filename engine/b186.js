@@ -213,7 +213,7 @@ function p5(K, t, S) {
   kapiKanat(K, G, AKS); guvercinler(K, t, [[650, 1655, 0.2, -1]]);
   // eller: "Ben okuyamadım" göğüs → "Onlar" kapıyı gösterir → "nasıl" iki avuç açık; sayaçta düşünür, omuz silker
   const ben = pIn(t, S.T('q1') - 0.02, S.T('q1:2') - 0.15, 0.25), onlar = pIn(t, S.T('q1:2') - 0.12, S.T('q1:5') - 0.15, 0.28), nasil = pIn(t, S.T('q1:5') - 0.1, S.cd0 + 0.1, 0.3);
-  for (const [sd, m] of [['R', 1], ['L', -1]]) { H.reach(NC, n, sd, [n.x + m * 0.24 * n.s, YK - 1.42 * n.s], ben, 'B'); H.reach(NC, n, sd, [n.x + m * 0.8 * n.s, YK - 1.25 * n.s + 8 * Math.sin(q * 6)], nasil, 'B'); }
+  for (const [sd, m] of [['R', 1], ['L', -1]]) { H.reach(NC, n, sd, [n.x + m * (0.24 + 0.05 * Math.sin(q * 9)) * n.s, YK - 1.42 * n.s + 12 * Math.sin(q * 9)], ben, 'B'); H.reach(NC, n, sd, [n.x + m * 0.8 * n.s, YK - 1.25 * n.s + 8 * Math.sin(q * 6)], nasil, 'B'); }
   H.reach(NC, n, 'R', [n.x + 0.95 * n.s, YK - 1.55 * n.s], onlar, 'B'); if (onlar > 0) n.head.look = [lerp(n.head.look[0], 0.8, onlar), lerp(n.head.look[1], 0, onlar)];
   if (s > 0) { const du = pIn(t, S.cd0 + 6.8, S.cd0 + 8.0, 0.35); n.armR = { sh: lerp(n.armR.sh, 18, du), el: lerp(n.armR.el, -168, du) }; H.omuzSilk(n, t, S.cd0 + 8.3, 0.6); }
   if (bul) n.armR = { sh: lerp(n.armR.sh, 165, W(t, S.buldum, 0.25)), el: -10 };
