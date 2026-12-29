@@ -70,3 +70,13 @@ Yeni zarların herhangi bir yüzü (zarlar hiçbir karede keseden çıkmaz, kese
 - **Efekt:** zar düşme vuruşu inişten 0,09 sn önce. Kesenin masaya inişine vuruş eklendi.
 - **Kadraj:** ikili planların sol kenarı 345 (Hikmet Bey'in kulağı dışarıda); Hikmet Bey planlarında Necmi Bey kadraj dışına alındı. Tahtadaki zarlar ve yeşil piyon sağa kaydırıldı (üst yüzler 2 ve 3, piyon 5 adım aynı).
 - `buldumSinir`: 55 (Buldum 54,5 sn; aralar kısılmadı).
+
+## Senaryo revizyonu (30 Ara, kullanıcı onaylı): "eski zarlar kayıp"
+
+- **Replikler:** c0 "Zarlar kayıptı, yenisini yaptırdım. Atın!" · h1 "Durun. Bu oyun, yüzlerinde birden altıya kadar sayılar olan iki normal zarla oynanır. Ne olacağı yalnız iki zarın toplamına bağlı." · c1 "Yenileri de altı yüzlü. Ama ikisi de normal zardan farklı." Gerisi ve soru aynı.
+- **Gerçek normal zar yok:** masada, tahtada, Hikmet Bey'in ya da Defne Hanım'ın elinde zar görünmez; zar atılmaz. Bu turdaki "masadaki beyaz zarları alıp atar" ve "Defne Hanım zarı çevirir" oyunları kalktı.
+- **h1:** "Durun."da avuç (kese masaya iner, aynı). "yüzlerinde"de Hikmet Bey kitapçığı çevirir, sayfayı iki eliyle gösterir: düz çizim iki zar (örnek 2 + 3) ve altta altı yüz (1–6). "iki normal zarla"da sayfa biraz kalkar. Sayfa h2'ye kadar elinde kalır (d1 geniş planında da görünür).
+- **Üstten plan ("Ne olacağı … toplamına bağlı"):** tahtanın ortasında aynı sayfa açık durur (2 + 3); Hikmet Bey'in eli kırmızı piyonu beş hücre yürütür.
+- **c1:** Necmi Bey "Yenileri"de keseye vurur, "ikisi de"de iki parmak. **d1:** Defne Hanım keseyi gösterip sorar; eli boş.
+- **Sayaç:** Hikmet Bey'in işaret ettiği yer tahtadaki piyon (eskiden zar).
+- Kese hiç açılmaz; yeni zar yüzü hiçbir karede yok. Ekrandaki tek zar resmi kitapçıktaki normal zarlardır (1–6).

@@ -26,6 +26,7 @@ const TB = { ax0: 215, ax1: 565, ay: 1262, ox0: 193, ox1: 587, oy: 1376 };
 const tUV = (u, v) => [lerp(lerp(TB.ax0, TB.ox0, v), lerp(TB.ax1, TB.ox1, v), u), lerp(TB.ay, TB.oy, v)];
 const HUCRE = [C.mercan, C.sari, C.cam, C.krem];
 const arkaHucre = i => tUV((i + 0.5) / 8, 0.1);
+const SAYFA = [215, 1150];   // Hikmet Bey'in gösterdiği kitapçık sayfasının merkezi
 const PIYON = ['#C8432F', '#2F6E8A', '#3E8A4F'], PIYON_UV = [null, [0.94, 0.5], [0.6, 0.9]];
 const ZAR_UV = [[0.52, 0.42], [0.78, 0.74]], ZAR_YER = ZAR_UV.map(q => tUV(...q)), ZAR_ILK = [tUV(0.09, 0.78), tUV(0.28, 0.82)], ILK_ON = [6, 4], DUR = [318, 1085], ZAR_ON = [3, 1], ZAR_UST = [2, 3], ZS = 80, PK = 1.5;   // zarlar bilmecenin nesnesi: ekranda ≥ 90 px
 const BARDAK = [[704, 1374], [930, 1352]];
@@ -72,6 +73,14 @@ function kese(K, [x, y], sars = 0) {
   K.rect(-18, -4, 36, 11, C.ip, 3.2, 4); K.line(14, 3, 26, 21, 5, C.ip); K.circ(27, 23, 4.5, C.ip, 0); c.restore();
 }
 // Kurallar kitapçığı (kapağı kameraya dönük): [cx, cy] alt kenarın ortası; ac 1 açık, 0 kapalı; yat 0..1 masaya yatırılır. Kapakta yazı yok.
+function sayfa(K, [cx, cy], k = 1, sx = 1, rot = 0) {   // kitapçık sayfası: iki normal zarın düz resmi (örnek 2 + 3) ve altı yüz (1–6). Gerçek zar değil, çizim
+  const c = K.ctx; c.save(); c.translate(cx, cy); c.rotate(rot); c.scale(k * Math.max(0.06, sx), k);
+  K.rect(-124, -95, 24, 190, C.kitap, 4, 4); K.rect(-110, -95, 220, 190, C.krem, 4, 6);
+  const yuz = (x, y, z, n) => { K.rect(x - z / 2, y - z / 2, z, z, C.zar, Math.max(2.5, z * 0.06), z * 0.16); for (const [px, py] of PIP[n]) K.circ(x + px * z * 0.26, y + py * z * 0.26, z * 0.095, INK, 0); };
+  yuz(-54, -30, 78, 2); yuz(54, -30, 78, 3); K.line(-8, -30, 8, -30, 5, INK); K.line(0, -38, 0, -22, 5, INK);
+  for (let i = 0; i < 6; i++) yuz(-85 + i * 34, 58, 28, i + 1);
+  c.restore();
+}
 function kitapcik(K, [cx, cy], ac = 1, yat = 0) {
   const w = 88, h = lerp(132, 16, yat), sirt = cx + w / 2 * (1 - ac), co = Math.cos(Math.PI * (1 - ac)), xr = sirt + w * co;
   if (ac > 0.02) K.poly([[sirt - w, cy - h + 6 * ac], [sirt, cy - h], [sirt, cy], [sirt - w, cy + 4 * ac]], C.kitapK, 4);
@@ -88,18 +97,15 @@ function bardak(K, [x, y], t, i) {
 // ——— zaman ———
 export function build(ep, tl) {
   const T = e => H.at(tl, e), cd = T(ep.countdown), cd0 = cd - (ep.cdSure || 10);
-  const S = { T, tl, ep, cd, cd0, son: T('d6>') + 0.095, buldum: T('d3'), p1: T('h1:1') - 0.04, pT: T('h1:12') - 0.08, p2: T('c1') - 0.04, p3: T('c2') - 0.04, p4: T('d1') - 0.04, p5: T('c3') - 0.04, p6: T('h2') - 0.04, p7: T('q1') - 0.04 };
-  S.push = T('c0:3') - 0.12; S.dur = T('h1') - 0.2; S.in = S.dur + 0.14; S.kap = Math.min(T('h1:1') + 0.5, T('h1:8') - 1.0);   // "Durun.": Hikmet Bey avucunu kaldırır, kese masaya iner; sonra masadaki normal zarları alır
-  //                                         // "atın!": kese onlara doğru itilir
-  S.ucus = 0.5; S.atis = Math.min(T('h1:11') - 0.15, S.pT - 0.66);      // "atılıyor": normal zarlar tahtaya atılır
-  S.adim = [0, 1, 2, 3, 4].map(i => T('h1:12') + 0.45 + i * 0.36);     // piyonun beş adımı (2 + 3)
-  S.zarAl = T('c1:10') - 0.05; S.zarBirak = T('c3>') + 0.12;           // Defne Hanım normal zarı alır; şaşkınlıktan sonra bırakır
-  S.cevir = [S.zarAl + 0.5, T('d1:4')];
+  const S = { T, tl, ep, cd, cd0, son: T('d6>') + 0.095, buldum: T('d3'), p1: T('h1:1') - 0.04, pT: T('h1:13') - 0.08, p2: T('c1') - 0.04, p3: T('c2') - 0.04, p4: T('d1') - 0.04, p5: T('c3') - 0.04, p6: T('h2') - 0.04, p7: T('q1') - 0.04 };
+  S.push = T('c0:4') - 0.12; S.dur = T('h1') - 0.2; S.in = S.dur + 0.14;   // "Atın!": kese biraz daha uzatılır; "Durun.": Hikmet Bey avucunu kaldırır, kese masaya iner
+  S.cev = Math.max(T('h1:1') + 0.3, T('h1:3') - 0.3);                     // "yüzlerinde": kitapçığı çevirir, sayfadaki iki normal zar resmini gösterir (eski zarlar kayıp: masada gerçek normal zar yok)
+  S.adim = [0, 1, 2, 3, 4].map(i => T('h1:13') + 0.45 + i * 0.36);       // piyonun beş adımı (sayfadaki örnek: 2 + 3)
   S.c2L = T('c2') - 0.12; S.c2D = T('c2>') - 0.3;                      // c2: Necmi Bey keseyi kaldırır, bırakır
   S.c3L = T('c3:4') - 0.15; S.c3D = T('c3:11') - 0.3;                  // c3: kaldırır, sallar, bırakır
   S.al = T('q1') + 0.1;                                              // soru: keseyi Defne Hanım alır
   S.sallama = [T('c3:5') + 0.05, T('c3:9') + 0.1, cd0 + 1.5, cd0 + 2.3, cd0 + 3.9, cd0 + 4.5, cd0 + 6.7, cd0 + 7.4];
-  S.pat = [T('c1:3') + 0.05, T('c5:1') + 0.02, T('c5:3') + 0.02];      // keseye övünerek vurur
+  S.pat = [T('c1') + 0.14, T('c5:1') + 0.02, T('c5:3') + 0.02];      // keseye övünerek vurur
   S.kapan = T('h2:2'); S.yatir = T('h2:5') - 0.05;
   return S;
 }
@@ -131,20 +137,6 @@ function keseAt(t, S) {
   }
   return { p, el, w, sars, iki };
 }
-function zarAt(i, t, S, elH, elD) {
-  const yer = ZAR_YER[i], eldeP = [elH[0] - 44 + 84 * i, elH[1] - 8];   // zarlar avucun üstünde durur, yüzleri açık
-  if (t < S.kap) return { p: ZAR_ILK[i], n: ILK_ON[i] };
-  if (t < S.kap + 0.3) return { p: H.yay(ZAR_ILK[i], eldeP, ease.state((t - S.kap) / 0.3), 20), n: ILK_ON[i], elde: 'h', k: 1 };
-  if (t < S.atis) return { p: eldeP, n: ILK_ON[i], elde: 'h', k: 1 };
-  if (t < S.atis + S.ucus) { const u = (t - S.atis) / S.ucus; return { p: H.yay(eldeP, yer, ease.state(u), 80 + 24 * i), n: [1, 5, 4, 6, 2][Math.floor(u * 5) % 5], rot: (1 - u) * (2.6 + i) * Math.PI, ust: false, k: 1 }; }
-  if (i === 0 && t >= S.zarAl && t < S.zarBirak + 0.55) {
-    const al = ease.enter(seg(t, S.zarAl, 0.4)), bir = ease.state(seg(t, S.zarBirak, 0.5)), tut = [elD[0], elD[1] - 8], elde = al >= 1 && bir <= 0;
-    const tur = 4 * clamp01((t - S.cevir[0]) / (S.cevir[1] - S.cevir[0])), f = tur % 1, sira = [3, 1, 2, 4, 6];
-    return { p: bir > 0 ? H.yay(tut, yer, bir, 40) : H.yay(yer, tut, al, 40), k: 1 + 0.15 * al * (1 - bir), n: elde ? sira[Math.min(4, Math.floor(tur + 0.5))] : ZAR_ON[0], sx: elde && tur < 4 ? Math.abs(Math.cos(Math.PI * f)) : 1, ust: !elde, elde: elde ? 'd' : null, yolda: true };
-  }
-  return { p: yer, n: ZAR_ON[i] };
-}
-
 // ——— sahne (önden) ———
 function sahne(K, t, S, id) {
   const { T, tl } = S, s = t - S.cd0, say = id === 'son' && t >= S.cd0, bul = id === 'buldum';
@@ -157,17 +149,12 @@ function sahne(K, t, S, id) {
   const hO = {}, dO = {}, nO = {};
   let hPar = null, nPar = 0, hIsr = null, nIsr = null, dTutL = false, dTutR = false, nTutL = false, nTutR = false, hTutR = false;
 
-  // Hikmet Bey: sol elde kitapçık (h2'de kapanır, masaya yatar), sağ elde iki normal zar (h1'de atılır)
-  const kapan = ease.state(seg(t, S.kapan, 0.4)), yat = ease.state(seg(t, S.yatir, 0.55)), kitapP = H.yay(KITAP_EL, KITAP_YER, yat, 26);
-  const kitapW = 1 - W(t, S.yatir + 0.6, 0.3); if (kitapW > 0.01) hO.L = [kar(H.elYeri(HK, h, 'L', 'asagi'), [kitapP[0] + (yat > 0.5 ? 10 : -4), kitapP[1] - (yat > 0.5 ? 14 : 30)], kitapW), 1, 'B'];
-  const goster = pIn(t, T('h1:8') - 0.25, S.atis - 0.1, 0.3, 0.14), durP = pIn(t, S.dur, S.kap - 0.5, 0.2, 0.28), atU = W(t, S.atis - 0.12, 0.16) * (1 - W(t, S.atis + 0.2, 0.4));
-  const elH0 = iz([[-1, H.elYeri(HK, h, 'R', 'asagi')], [S.dur, DUR, 0.24], [S.kap - 0.42, [(ZAR_ILK[0][0] + ZAR_ILK[1][0]) / 2 + 6, ZAR_ILK[0][1] - 62], 0.4], [S.kap + 0.12, [285, 1180], 0.4]], t);
-  const elH = kar(kar(elH0, [280, 1132], goster), [340, 1215], atU);
-  const zd = [0, 1].map(i => zarAt(i, t, S, elH, DF_ZAR));
-  if (t < S.atis + 0.6) { hO.R = [elH, 1, t < S.kap - 0.02 ? 'A' : 'B']; hTutR = t >= S.kap + 0.28 && t < S.atis; if (durP > 0.25 && t < S.kap - 0.4) hPar = 5 * clamp01((durP - 0.25) / 0.5); }
-  else if (t < S.p2) { const g = W(t, S.pT - 0.45, 0.3); hO.R = [kar(H.elYeri(HK, h, 'R', 'asagi'), [arkaHucre(1)[0], arkaHucre(1)[1] - 80], g), Math.max(0.01, g), 'B']; }
-  // Defne Hanım: sol elde normal zar (c1 sonu → c3 sonu)
-  if (zd[0].yolda) dO.L = [[zd[0].p[0] - 2, zd[0].p[1] + 30], 1, 'A'];   // zar parmak uçlarının üstünde durur: el yüzü örtmez
+  // Hikmet Bey: sol elde kitapçık; h1'de çevirip sayfayı iki eliyle gösterir (h2'ye kadar), h2'de kapatıp masaya yatırır
+  const kapan = ease.state(seg(t, S.kapan, 0.4)), yat = ease.state(seg(t, S.yatir, 0.55));
+  const goster = t < S.p6 ? W(t, S.cev, 0.5) : 0, vurgu = pIn(t, T('h1:9') - 0.2, T('h1:12') + 0.2, 0.25, 0.3), durP = pIn(t, S.dur, S.cev - 0.35, 0.2, 0.28), zd = [];
+  const sayfaP = [SAYFA[0], SAYFA[1] - 12 * vurgu], kitapP = goster > 0 ? kar(KITAP_EL, [SAYFA[0] - 30, SAYFA[1] + 70], ease.state(clamp01(goster / 0.45))) : H.yay(KITAP_EL, KITAP_YER, yat, 26);
+  const kitapW = 1 - W(t, S.yatir + 0.6, 0.3); if (kitapW > 0.01) hO.L = [kar(kar(H.elYeri(HK, h, 'L', 'asagi'), [kitapP[0] + (yat > 0.5 ? 10 : -4), kitapP[1] - (yat > 0.5 ? 14 : 30)], kitapW), [sayfaP[0] - 110, sayfaP[1] + 88], goster), 1, 'B'];
+  if (t < S.p6) { hO.R = [iz([[-1, H.elYeri(HK, h, 'R', 'asagi')], [S.dur, DUR, 0.24], [S.cev - 0.3, [sayfaP[0] + 110, sayfaP[1] + 88], 0.45]], t), 1, 'A']; hTutR = goster > 0.9; if (durP > 0.25 && t < S.cev - 0.3) hPar = 5 * clamp01((durP - 0.25) / 0.5); }
   // Necmi Bey: sol el kesede (koyma, itme, kaldırma, vurma)
   const rN = H.elYeri(NC, n, 'L', 'asagi'); let patV = 0, patW = 0;
   for (const a of S.pat) { patV += Math.sin(Math.PI * clamp01((t - a) / 0.3)); patW = Math.max(patW, pIn(t, a - 0.32, a + 0.38, 0.26, 0.3)); }
@@ -183,16 +170,16 @@ function sahne(K, t, S, id) {
     h.expr = mixE(mixE(IF.merak, IF.kas, it), IF.emin, dr); h.head.look = iz([[0, bak(hh, kg)], [S.dur - 0.05, bak(hh, nh), 0.25]], t); h.head.tilt = 4 * it * (1 - dr);
     d.expr = mixE(IF.merak, IF.aydi, it); d.head.look = iz([[0, bak(dh, kg)], [S.dur + 0.1, bak(dh, hh), 0.25]], t); d.lean = 2 * it * (1 - dr);
   }
-  if (id === 'hd') {      // h1: masadaki normal zarları alır, "iki normal zar"da avucunda gösterir, "atılıyor"da tahtaya atar
-    h.expr = mixE(mixE(IF.emin, IF.rahat, W(t, S.kap - 0.4, 0.3)), IF.emin, goster);
-    h.head.look = iz([[0, bak(hh, nh)], [S.kap - 0.5, bak(hh, ZAR_ILK[1]), 0.3], [T('h1:8') - 0.3, bak(hh, elH), 0.3], [T('h1:10'), [0.12, 0.02], 0.3], [S.atis - 0.1, bak(hh, ZAR_YER[0]), 0.25]], t);
-    d.expr = IF.dikkat; d.head.look = iz([[0, bak(dh, hh)], [S.kap - 0.3, bak(dh, ZAR_ILK[1]), 0.3], [T('h1:8') - 0.2, bak(dh, [280, 1110]), 0.3], [S.atis, bak(dh, ZAR_YER[0]), 0.3]], t);
+  if (id === 'hd') {      // h1: avucunu indirir, "yüzlerinde"de kitapçığı çevirir; "iki normal zarla"da sayfayı biraz kaldırır
+    h.expr = mixE(IF.emin, IF.rahat, goster);
+    h.head.look = iz([[0, bak(hh, nh)], [S.cev - 0.3, bak(hh, SAYFA), 0.3], [T('h1:9') - 0.1, [0.12, 0.02], 0.3], [T('h1:11'), bak(hh, dh), 0.3]], t);
+    d.expr = IF.dikkat; d.head.look = iz([[0, bak(dh, hh)], [S.cev + 0.2, bak(dh, SAYFA), 0.3]], t);
   }
-  if (id === 'nd' && t < S.p3) {      // c1: "İki": iki parmak; "yaptırdım": keseye vurur; "normal zardan farklı": Defne Hanım'ın kaşı kalkar, normal zarı eline alır
-    const iki = pIn(t, T('c1:0') - 0.15, T('c1:3') - 0.1, 0.25, 0.25), fark = W(t, T('c1:9') - 0.1, 0.35);
+  if (id === 'nd' && t < S.p3) {      // c1: "Yenileri": keseye vurur; "ikisi de": iki parmak; "normal zardan farklı": Defne Hanım'ın kaşı kalkar
+    const iki = pIn(t, T('c1:5') - 0.15, T('c1:8'), 0.25, 0.25), fark = W(t, T('c1:7') - 0.1, 0.35);
     if (iki > 0.01) { nO.R = [kar(H.elYeri(NC, n, 'R', 'asagi'), [n.x + 110, 1108], iki), 1, 'A']; if (iki > 0.5) nPar = 2; }
-    n.expr = mixE(IF.emin, IF.sinsi, fark); n.head.look = iz([[0, [-0.15, 0.02]], [T('c1:3') - 0.1, bak(nh, kg), 0.25], [T('c1:4'), bak(nh, dh), 0.3]], t); H.onayla(n, t, T('c1:12'), 1, 0.4);
-    d.expr = mixE(IF.dikkat, IF.kas, fark); d.head.tilt = -4 * fark; d.head.look = iz([[0, bak(dh, nh)], [T('c1:3'), bak(dh, kg), 0.3], [T('c1:9') + 0.1, bak(dh, nh), 0.25], [S.zarAl - 0.05, bak(dh, ZAR_YER[0]), 0.25], [S.zarAl + 0.5, bak(dh, DF_ZAR), 0.3]], t);
+    n.expr = mixE(IF.emin, IF.sinsi, fark); n.head.look = iz([[0, bak(nh, kg)], [T('c1:2') - 0.1, bak(nh, dh), 0.3]], t); H.onayla(n, t, T('c1:9'), 1, 0.4);
+    d.expr = mixE(IF.dikkat, IF.kas, fark); d.head.tilt = -4 * fark; d.head.look = iz([[0, bak(dh, nh)], [T('c1') + 0.1, bak(dh, kg), 0.3], [T('c1:4'), bak(dh, nh), 0.25]], t);
   }
   if (id === 'nd' && t >= S.p3) {     // c2: keseyi kaldırır; "pozitif tam sayılar"da parmağıyla vurur; "aynı sayı … olabilir"de kaşını kaldırıp avucunu açar
     const vur = pIn(t, T('c2:2') - 0.25, T('c2:5') + 0.3, 0.25, 0.3), v = H.nabiz(t, T('c2:2') + 0.02, 0.3) + H.nabiz(t, T('c2:4') + 0.02, 0.3), ac = pIn(t, T('c2:6') - 0.15, S.p4 + 1, 0.3);
@@ -200,12 +187,12 @@ function sahne(K, t, S, id) {
     else if (ac > 0.01) nO.R = [kar(H.elYeri(NC, n, 'R', 'asagi'), [n.x + 150, 1118 - 8 * Math.sin((t - T('c2:6')) * 6) * ac], ac), 1, 'B'];
     n.expr = mixE(IF.emin, IF.sinsi, ac); n.head.tilt = 5 * ac; n.head.look = iz([[0, bak(nh, kg)], [T('c2:5'), [-0.1, 0.02], 0.3]], t);
   }
-  if (id === 'genis2') {     // d1: Defne Hanım elindeki normal zarı çevirir, keseyi gösterip sorar; Necmi Bey başını sallar. c5: keseye iki kez vurur
+  if (id === 'genis2') {     // d1: Defne Hanım keseyi gösterip sorar (Hikmet Bey sayfayı tutmayı sürdürür); Necmi Bey başını sallar. c5: keseye iki kez vurur
     if (t < T('c5') - 0.1) {
       const gos = pIn(t, T('d1:0') - 0.1, T('d1:7'), 0.3), sor = W(t, T('d1:11') - 0.15, 0.3);
       dO.R = [kar(H.elYeri(DF, d, 'R', 'asagi'), [d.x + 128, 1168 - 6 * Math.sin((t - T('d1')) * 6) * gos], gos), Math.max(0.01, gos), 'B'];
-      d.expr = mixE(IF.dikkat, IF.merak, sor); d.head.tilt = 5 * sor; d.head.look = iz([[0, bak(dh, DF_ZAR)], [T('d1:0'), bak(dh, kg), 0.3], [T('d1:4') - 0.1, bak(dh, DF_ZAR), 0.3], [T('d1:8') - 0.1, bak(dh, kg), 0.3], [T('d1:11') - 0.15, bak(dh, nh), 0.25]], t);
-      n.expr = IF.emin; n.head.look = iz([[0, bak(nh, DF_ZAR)], [T('d1:4'), bak(nh, dh), 0.3]], t); H.onayla(n, t, T('d1>') - 0.25, 1, 0.36);
+      d.expr = mixE(IF.dikkat, IF.merak, sor); d.head.tilt = 5 * sor; d.head.look = iz([[0, bak(dh, SAYFA)], [T('d1:0'), bak(dh, kg), 0.3], [T('d1:4') - 0.1, bak(dh, SAYFA), 0.3], [T('d1:8') - 0.1, bak(dh, kg), 0.3], [T('d1:11') - 0.15, bak(dh, nh), 0.25]], t);
+      n.expr = IF.emin; n.head.look = iz([[0, bak(nh, kg)], [T('d1:4'), bak(nh, dh), 0.3]], t); H.onayla(n, t, T('d1>') - 0.25, 1, 0.36);
     } else {
       n.expr = IF.gulus; n.head.look = iz([[0, bak(nh, dh)], [T('c5:1') - 0.1, bak(nh, kg), 0.2], [T('c5:3') + 0.35, bak(nh, dh), 0.3]], t); H.onayla(n, t, T('c5'), 1, 0.36);
       d.expr = mixE(IF.merak, IF.tebessum, W(t, T('c5:1'), 0.3)); d.head.look = iz([[0, bak(dh, nh)], [T('c5:1'), bak(dh, kg), 0.3]], t);
@@ -218,7 +205,7 @@ function sahne(K, t, S, id) {
     h.expr = mixE(mixE(IF.dikkat, IF.aydi, sas), IF.dusun, bit); h.lean = -3 * sas * (1 - bit); h.head.tilt = -4 * sas * (1 - bit);
     h.head.look = iz([[0, bak(hh, nh)], [S.c3L + 0.2, bak(hh, kg), 0.3], [T('c3:9') + 0.3, bak(hh, dh), 0.25], [T('c3:11') + 0.2, bak(hh, kg), 0.3], [T('c3>') + 0.1, bak(hh, KITAP_EL), 0.3]], t);
     d.expr = mixE(mixE(IF.dikkat, IF.aydi, sas), IF.dusun, bit); d.lean = -2 * sas * (1 - bit);
-    d.head.look = iz([[0, bak(dh, nh)], [S.c3L + 0.2, bak(dh, kg), 0.3], [T('c3:9') + 0.3, bak(dh, hh), 0.25], [T('c3:11') + 0.2, bak(dh, kg), 0.3], [S.zarBirak, bak(dh, ZAR_YER[0]), 0.3]], t);
+    d.head.look = iz([[0, bak(dh, nh)], [S.c3L + 0.2, bak(dh, kg), 0.3], [T('c3:9') + 0.3, bak(dh, hh), 0.25], [T('c3:11') + 0.2, bak(dh, kg), 0.3], [T('c3>') + 0.12, bak(dh, hh), 0.3]], t);
   }
   if (id === 'hd2') {     // h2: kitapçığa bakar, "hiçbir"de kapatır, "gerekmiyor"da masaya bırakır; Defne Hanım keseye bakar
     const k2 = pIn(t, S.kapan - 0.3, S.kapan + 0.55, 0.25, 0.3); if (k2 > 0.01) hO.R = [kar(H.elYeri(HK, h, 'R', 'asagi'), [KITAP_EL[0] + 54, KITAP_EL[1] - 70], k2), 1, 'B'];
@@ -242,7 +229,7 @@ function sahne(K, t, S, id) {
       d.expr = mixE(mixE(IF.dusun, IF.dusun2, pIn(s, 1.3, 3.3, 0.4)), IF.dikkat, kulak); d.head.tilt = iz([[0, 0], [c0 + 1.3, -5, 0.5], [c0 + 3.4, 0, 0.4], [c0 + 6.0, 7, 0.4], [c0 + 8.4, 0, 0.4]], t);
       d.head.look = iz([[0, bak(dh, kg)], [c0 + 1.3, [-0.3, -0.4], 0.4], [c0 + 3.3, bak(dh, kg), 0.35], [c0 + 6.0, [0.35, -0.15], 0.4], [c0 + 8.5, [0, 0.02], 0.4]], t); if (s > 5.1 && s < 6) hayir(d, t, c0 + 5.15, 2, 0.34);
       h.armR = { sh: lerp(h.armR.sh, H.POZ.dusun.armR.sh, cene), el: lerp(h.armR.el, H.POZ.dusun.armR.el, cene) };
-      if (isr > 0.01) { hO.R = [kar(H.elYeri(HK, h, 'R', 'asagi'), [330, 1180], isr), 1, 'A']; if (isr > 0.6) hIsr = [ZAR_YER[1][0], ZAR_YER[1][1] - 40]; }
+      if (isr > 0.01) { hO.R = [kar(H.elYeri(HK, h, 'R', 'asagi'), [330, 1180], isr), 1, 'A']; if (isr > 0.6) hIsr = [arkaHucre(6)[0], arkaHucre(6)[1] - 40]; }
       h.expr = mixE(IF.dusun2, IF.merak, Math.max(coz, isr)); h.lean = 3 * coz;
       h.head.look = iz([[0, bak(hh, kg)], [c0 + 1.6, [0.1, -0.35], 0.4], [c0 + 3.4, bak(hh, kg), 0.35], [c0 + 5.4, bak(hh, dh), 0.35], [c0 + 6.9, bak(hh, ZAR_YER[1]), 0.35], [c0 + 8.6, bak(hh, kg), 0.35]], t);
       n.expr = mixE(IF.gulus, IF.sinsi, coz); n.lean = -4 * coz; n.head.tilt = 4 * Math.sin(s * 0.9) * (1 - coz);
@@ -262,11 +249,11 @@ function sahne(K, t, S, id) {
   for (const z of zd) if (!z.elde && !z.yolda && z.rot === undefined) zar(K, z.p, z.n);
   if (yat >= 0.5) kitapcik(K, kitapP, 0, yat);
   if (ks.el !== 'd' && ks.p[1] >= KY - 1) { kese(K, ks.p, ks.sars); if (nTutL) nc.tut('L'); }
-  if (yat < 0.5) { kitapcik(K, kitapP, 1 - kapan, yat); hc.tut('L'); } else if (kitapW > 0.5) hc.tut('L');
+  if (goster >= 0.45) { sayfa(K, sayfaP, 1, ease.enter(clamp01((goster - 0.45) / 0.55))); hc.tut('L'); }
+  else if (yat < 0.5) { kitapcik(K, kitapP, 1 - kapan, yat); hc.tut('L'); } else if (kitapW > 0.5) hc.tut('L');
   for (const z of zd) if (z.elde === 'h') zar(K, z.p, z.n, { k: z.k });
   if (hTutR) hc.tut('R');
   for (const z of zd) if (z.rot !== undefined) zar(K, z.p, z.n, { rot: z.rot, ust: false, k: z.k });
-  if (zd[0].yolda) { zar(K, zd[0].p, zd[0].n, { k: zd[0].k, sx: zd[0].sx, ust: zd[0].ust }); if (dTutL) dc.tut('L'); }
   if (ks.el === 'd' || ks.p[1] < KY - 1) { kese(K, ks.p, ks.sars); if (ks.el === 'n' && nTutL) nc.tut('L'); if (ks.el === 'n' && nTutR) nc.tut('R'); if (ks.el === 'd') { if (dTutR) dc.tut('R'); if (dTutL) dc.tut('L'); } }
   if (nPar) nc.parmak('R', nPar, { toplam: 2 }); if (nIsr) nc.isaret('R', nIsr); if (hIsr) hc.isaret('R', hIsr); if (hPar) hc.parmak('R', hPar, { toplam: 5, ac: 0.3 });
 }
@@ -288,7 +275,7 @@ function ustten(K, t, S) {
     K.circ(kx, ky, 26, C.bez, 5); K.circ(kx, ky, 17, C.ip, 4); K.line(kx + 12, ky + 12, kx + 44, ky + 40, 7, C.ip); }
   // zarlar (üst yüzler 2 ve 3), sabit piyonlar
   const uz = ([x, y], nn, a) => { c.save(); c.translate(x, y); c.rotate(a); K.rect(-47, -41, 110, 110, C.golge, 0, 18); K.rect(-55, -55, 110, 110, C.zar, 6, 18); for (const [px, py] of PIP[nn]) K.circ(px * 29, py * 29, 11, INK, 0); c.restore(); };
-  uz(uUV(...ZAR_UV[0]), ZAR_UST[0], 0.2); uz(uUV(...ZAR_UV[1]), ZAR_UST[1], -0.15);
+  sayfa(K, uUV(0.5, 0.56), 1.5, 1, -0.05);   // kural kitapçığı tahtanın ortasında açık: örnek 2 + 3 → piyon beş hücre
   const pU = ([x, y], r, k = 1) => { K.circ(x + 7 * k, y + 9 * k, 34 * k, C.golge, 0); K.circ(x, y, 34 * k, r, 5.5); K.circ(x, y, 18 * k, r, 5); };
   pU(uUV(...PIYON_UV[1]), PIYON[1]); pU(uUV(...PIYON_UV[2]), PIYON[2]);
   // kırmızı piyon ve Hikmet Bey'in kolu (sol üstten, onun durduğu yerden girer)
@@ -311,7 +298,7 @@ function kart(K, L, t, a) {   // üst satır: bir ya da iki satır, ≥ 44 px
   c.save(); c.translate(505, y); c.scale(u, u); c.beginPath(); c.roundRect(-w / 2, -hh / 2, w, hh, 48); c.fillStyle = C.koyu; c.fill();
   if (iki) { K.text(L[0], 0, -14, b, C.krem, 800); K.text(L[1], 0, 48, b, C.krem, 800); } else K.text(L[0], 0, b * 0.35, b, C.krem, 800); c.restore();
 }
-const BOLUK = { h1: [0, 3, 8, 12, 15], c1: [0, 4, 8], c2: [0, 6], d1: [0, 4, 7], c3: [0, 4, 8, 11], h2: [0, 4], q1: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
+const BOLUK = { h1: [0, 4, 9, 13, 16], c1: [0, 4], c2: [0, 6], d1: [0, 4, 7], c3: [0, 4, 8, 11], h2: [0, 4], q1: [0, 4] };   // altyazı parçaları: kelimenin anında değişir
 function parca(q, t) {
   const BOL = BOLUK[q.line.id]; if (!BOL) return q; const w = q.line.words, kel = q.line.text.split(' '); let k = 0; while (k + 1 < BOL.length && t >= w[BOL[k + 1]].t0 - 0.04) k++;
   const a = k ? w[BOL[k]].t0 - 0.04 : q.line.t0 - 0.04, b = BOL[k + 1] ? w[BOL[k + 1]].t0 - 0.04 : q.line.t1 + 0.3; return { ...q, text: kel.slice(BOL[k], BOL[k + 1]).join(' '), age: t - a, left: b - t };
