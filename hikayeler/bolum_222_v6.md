@@ -26,7 +26,7 @@ Onaylı değişiklik: `hikayeler/yeni_tarz_metinler_2026-12-28.md` "B grubu tasl
 | 7 | Alet + uçlar (1,6x) | Probu bırakır, başını iki yana sallar | … Kabloları başka hiçbir yolla ayırt edemem. |
 | 8 | Necmi Bey yakın | Pense (açılıp kapanır), boş etiket demeti; "bulunduğum binada"da yeri gösterir | Necmi Bey: Kablo uçlarını birbirine bağlayıp ayırabilir, etiketleyebilirim. Ama bunları yalnız bulunduğum binada yapabilirim. |
 | 9 | Kesit | "karşıya": A'dan B'ye sarı kesik çizgi; "geri": B'den A'ya krem kesik çizgi | Hikmet Bey: Yardımcınız yok. Buradan bir kez karşıya gideceksiniz, bir kez geri döneceksiniz. |
-| 10 | Necmi Bey yakın | Eliyle geçiştirir, başparmağı göğsünde, başıyla onaylar | Necmi Bey: O kadarı yeter. Dokuzunu da eşleştiririm. |
+| 10 | Necmi Bey yakın | Önce uçlara bakıp tartar. "Mesai bitmek üzere": duvardaki saate (17.50) bakar, parmağıyla gösterir; "Bir kere": tek parmak; "o kadarı yeter": eliyle geçiştirir; "Dokuzunu da": başparmağı göğsünde, başıyla onaylar | Necmi Bey: Mesai bitmek üzere. Bir kere gider gelirim; o kadarı yeter. Dokuzunu da eşleştiririm. |
 | 11 | İkili | Hikmet Bey tek parmağını kaldırır ("tek"), sonra kabloları gösterir | Hikmet Bey: Tek gidiş dönüşle dokuzunu nasıl eşleştireceksiniz, Necmi Bey? |
 | 12 | Kamera sağa kayar (kesmesiz): kablolar + Necmi Bey + Defne Hanım | 10 sn sayaç. Defne Hanım merdivenden gelir, kablolara bakıp düşünür. Necmi Bey planını kurar (c3'teki iddiasıyla çelişmesin diye çaresiz oynamaz): işaret parmağıyla uçları havadan tek tek sayar, merdivene bakar, kendi kendine başıyla onaylar. Kabloya dokunmaz, uçları bağlamaz, gruplamaz | (üst satır) Dokuz kabloyu nasıl eşleştirecek? |
 | 13 | (kesimden sonra) | Defne Hanım: Buldum! / paylaş cümlesi; takip kartı aynı bodrumda | |

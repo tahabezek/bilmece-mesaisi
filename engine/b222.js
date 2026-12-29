@@ -64,7 +64,9 @@ function canta(K, [x, y]) {
   c.beginPath(); c.moveTo(x - 64, y - 80); c.lineTo(x + 64, y - 80); c.lineTo(x + 74, y); c.lineTo(x - 74, y); c.closePath(); K.fs(C.kiremit, 6); K.rect(x - 70, y - 88, 140, 18, C.kiremitK, 5, 6);
   c.beginPath(); c.moveTo(x - 40, y - 86); c.quadraticCurveTo(x, y - 142, x + 40, y - 86); c.lineWidth = 14; c.strokeStyle = INK; c.stroke(); c.lineWidth = 6; c.strokeStyle = C.kiremitK; c.stroke();
 }
-function saat(K, x, y, r, t) { const kol = (a, u, lw, col = INK) => K.line(x, y, x + Math.sin(a) * r * u, y - Math.cos(a) * r * u, lw, col); K.circ(x, y, r + 9, C.koyu, 0); K.circ(x, y, r, C.krem, 5); for (let i = 0; i < 12; i++) { const a = TAU * i / 12; K.line(x + Math.sin(a) * r * 0.78, y - Math.cos(a) * r * 0.78, x + Math.sin(a) * r * 0.9, y - Math.cos(a) * r * 0.9, 4); } kol(TAU * 10.2 / 12, 0.5, 8); kol(TAU * 12 / 60, 0.74, 6); kol(TAU * (t + 20) / 60, 0.82, 3, C.kiremit); K.circ(x, y, 6, INK, 0); }
+const SAAT = [800, 800];
+function saat(K, x, y, r, t) { const kol = (a, u, lw, col = INK) => K.line(x, y, x + Math.sin(a) * r * u, y - Math.cos(a) * r * u, lw, col); K.circ(x, y, r + 9, C.koyu, 0); K.circ(x, y, r, C.krem, 5); for (let i = 0; i < 12; i++) { const a = TAU * i / 12; K.line(x + Math.sin(a) * r * 0.78, y - Math.cos(a) * r * 0.78, x + Math.sin(a) * r * 0.9, y - Math.cos(a) * r * 0.9, 4); } kol(TAU * (5 + 50 / 60) / 12, 0.5, 8); kol(TAU * 50 / 60, 0.74, 6);   // 17.50: mesai bitmek üzere
+  kol(TAU * (t + 20) / 60, 0.82, 3, C.kiremit); K.circ(x, y, 6, INK, 0); }
 function tabela(K, x, y, s, w = 300) { K.rect(x - w / 2, y - 44, w, 88, C.krem, 7, 12); K.text(s, x, y + 19, 52, C.koyu, 900); }
 
 // ——— A bodrumu ———
@@ -73,7 +75,7 @@ function bodrum(K, t) {
   const c = K.ctx; c.fillStyle = C.mavi; c.fillRect(-900, -900, 3200, 3400); K.rect(-900, 1330, 3200, 176, C.maviK, 6); K.rect(-900, FL, 3200, 1500, C.zemin, 6);
   for (let i = -3; i < 8; i++) K.line(i * 260 - 80, FL + 4, i * 260 - 220, FL + 700, 4, C.zeminK);
   K.rect(390, 788, 44, 30, C.metalK, 6, 4); K.rect(380, 796, 30, FL - 796, C.metalK, 6, 6); K.rect(372, FL - 28, 46, 28, C.metal, 5, 4);   // kablo borusu: kutudan zemine iner (kablolar yerin altından gelir)
-  saat(K, 800, 800, 40, t); kutu(K);
+  saat(K, SAAT[0], SAAT[1], 40, t); kutu(K);
   for (const x of [HX, NX]) K.ell(x, FL + 6, 118, 14, C.zeminK, 0);
 }
 // ——— B deposu ———
@@ -135,7 +137,7 @@ function sahne(K, t, S, id) {
   const h = kisi(HK, HX, { expr: IF.sinsi }), n = kisi(NC, NX, { expr: IF.rahat, armL: { sh: 20, el: -16 }, armR: { sh: 22, el: -20 } });
   const hh = H.eklem(HK, h, 'head'), nh = H.eklem(NC, n, 'head'), dh = H.eklem(DF, kisi(DF, DX), 'head'), KAB = [540, 1120], hO = {}, nO = {};
   h.head.look = bak(hh, nh); n.head.look = bak(nh, hh);
-  let L = asili(), nTut = null, hTut = null, klips = null, prob = null, pense = 0, etiket = 0, yer = 0, hPar = 0, nSay = null;
+  let L = asili(), nTut = null, hTut = null, klips = null, prob = null, pense = 0, etiket = 0, yer = 0, hPar = 0, nSay = null, nGos = 0, nPar = 0;
 
   if (id === 'kanca' || id === 'iki') {   // Necmi Bey dokuz ucu tek elde kaldırır (kare 0'da el yolda), sonra bırakır
     const u = ease.state(seg(t, -0.45, 0.8)) * (1 - ease.state(seg(t, S.p1 + 0.12, 0.55))), G = [578, lerp(1180, 1104, u)], rot = 0.13 * H.sars(t, T('c0:2') - 0.02, 0.75, 2.6);
@@ -169,11 +171,14 @@ function sahne(K, t, S, id) {
     nO.R = [[NX + 132, 1236], pense, 'B']; nO.L = yer > 0.01 ? [[NX - 132, 1290 + 16 * H.nabiz(t, T('c2:9'), 0.4) + 16 * H.nabiz(t, T('c2:10'), 0.4)], yer, 'A'] : [[NX - 122, 1216], Math.max(etiket, 0.001), 'B'];
     n.head.look = t < T('c2:5') - 0.2 ? bak(nh, [NX + 132, 1230]) : t < T('c2:6') ? bak(nh, [NX - 122, 1210]) : t < T('c2:8') - 0.2 ? [-0.1, 0.02] : [-0.2, 0.45]; n.expr = IF.emin; if (t >= T('c2:6') && t < T('c2:8')) hayir(n, t, T('c2:6'), 1, 0.4);
   }
-  if (id === 'nec3') {   // "O kadarı yeter": eliyle geçiştirir; "Dokuzunu da": başparmağı göğsünde
+  if (id === 'nec3') {   // "Mesai bitmek üzere": duvardaki saate bakar, parmağıyla gösterir; "Bir kere": tek parmak; "o kadarı yeter": eliyle geçiştirir; "Dokuzunu da": başparmağı göğsünde
     klips = [KX(8), UC + BAKIR - 6];
-    const a = pIn(t, T('c3') - 0.02, T('c3:3') - 0.15, 0.3, 0.3), b = W(t, T('c3:3') - 0.12, 0.35); const tw = 1 - W(t, T('c3') - 0.22, 0.26), tu = clamp01((t - S.p9) / Math.max(0.2, T('c3') - 0.22 - S.p9));   // tartar: gözü uçlarda gezer, sonra karar
-    n.expr = mixE(mixE(IF.emin, IF.gulus, 0.35 * b), IF.dusun, tw); n.head.look = tw > 0.5 ? [-0.75 + 0.3 * ease.state(tu), 0.32] : [-0.5, 0.02]; n.head.tilt = -4 * a + 3 * b + 5 * tw; n.lean = -2 * b;
-    nO.R = [[NX + 178, 1222 + 22 * Math.sin((t - T('c3')) * 9) * a], a, 'B']; nO.L = [[NX - 40, 1232], b, 'B']; H.onayla(n, t, T('c3:5') + 0.1, 1, 0.42);
+    const yk = pIn(t, T('c3') + 0.02, T('c3:3') - 0.26, 0.3, 0.28), tp = pIn(t, T('c3:3') - 0.14, T('c3:7') - 0.3, 0.28, 0.26);
+    const a = pIn(t, T('c3:7') - 0.02, T('c3:10') - 0.15, 0.3, 0.3), b = W(t, T('c3:10') - 0.12, 0.35); const tw = 1 - W(t, T('c3') - 0.22, 0.26), tu = clamp01((t - S.p9) / Math.max(0.2, T('c3') - 0.22 - S.p9));   // tartar: gözü uçlarda gezer, sonra karar
+    n.expr = mixE(mixE(IF.emin, IF.gulus, 0.35 * b), IF.dusun, tw); n.head.look = tw > 0.5 ? [-0.75 + 0.3 * ease.state(tu), 0.32] : yk > 0.5 ? [0.12, -0.5] : [-0.5, 0.02]; n.head.tilt = -4 * a + 3 * b + 5 * tw - 5 * yk - 3 * tp; n.lean = -2 * b;
+    nGos = yk; nPar = tp;
+    nO.R = yk > 0.01 ? [[NX + 172, 1022], yk, 'A'] : tp > 0.01 ? [[NX + 142, 1108 - 10 * H.nabiz(t, T('c3:4'), 0.4)], tp, 'A'] : [[NX + 178, 1222 + 22 * Math.sin((t - T('c3:7')) * 9) * a], a, 'B'];
+    nO.L = [[NX - 40, 1232], b, 'B']; H.onayla(n, t, T('c3:12') + 0.1, 1, 0.42);
   }
   if (id === 'soru' && !say) {   // Hikmet Bey: "tek" (bir parmak), sonra kabloları gösterir
     klips = [KX(8), UC + BAKIR - 6];
@@ -200,7 +205,7 @@ function sahne(K, t, S, id) {
   const hVar = id === 'iki' || id === 'iki2' || id === 'soru';
   let hc, nc;
   if (hVar) { if (hPar > 0.5) h.elYok = 'R'; hc = H.oyna(K, t, tl, HK, h, hO); }
-  if (nSay) n.elYok = 'L';
+  if (nSay) n.elYok = 'L'; if (nGos > 0.5 || nPar > 0.5) n.elYok = 'R';
   nc = H.oyna(K, t, tl, NC, n, nO);
   // Defne Hanım: sayaçta merdivenden gelir, kablolara bakıp düşünür
   if (say || bul) {
@@ -225,6 +230,8 @@ function sahne(K, t, S, id) {
   if (nc && etiket > 0.5 && yer < 0.01) { etiketCiz(K, [nc.handL[0], nc.handL[1] - 4], 0.12 * Math.sin(TAU * (t - T('c2:5')) / 1.4)); nc.tut('L'); }
   if (nc && yer > 0.6) nc.isaret('L', [NX - 200, FL]);
   if (nc && nSay) nc.isaret('L', nSay);
+  if (nc && nGos > 0.5) nc.isaret('R', [SAAT[0] + 6, SAAT[1] + 30]);
+  if (nc && nPar > 0.5) nc.isaret('R', [nc.handR[0] + 4, nc.handR[1] - 200]);
 }
 function sahneKesit(K, t, S, id) {   // küçük Hikmet Bey ve Necmi Bey A bodrumunda; B bodrumu boş
   const { T, tl } = S; kesit(K, t);
@@ -241,7 +248,7 @@ function kart(K, s, t, a) {
   c.beginPath(); c.roundRect(-w / 2, -48, w, 96, 48); c.fillStyle = C.koyu; c.fill(); K.text(s, 0, b * 0.35, b, C.krem, 800); c.restore();
 }
 // altyazı parçaları: [metindeki kelime, ses çizelgesindeki kelime]; parça, kelimesinin ölçülmüş anında değişir
-const BOLUK = { h1: [[0, 0], [5, 5], [10, 10], [14, 14]], h2: [[0, 0], [3, 3]], c1: [[0, 0], [4, 4], [8, 8], [13, 13]], c2: [[0, 0], [3, 3], [6, 6], [10, 10]], h3: [[0, 0], [2, 2], [7, 7]], q1: [[0, 0], [4, 3]], d6: [[0, 0], [3, 3]] };
+const BOLUK = { h1: [[0, 0], [5, 5], [10, 10], [14, 14]], h2: [[0, 0], [3, 3]], c1: [[0, 0], [4, 4], [8, 8], [13, 13]], c2: [[0, 0], [3, 3], [6, 6], [10, 10]], h3: [[0, 0], [2, 2], [7, 7]], c3: [[0, 0], [3, 3], [10, 10]], q1: [[0, 0], [4, 3]], d6: [[0, 0], [3, 3]] };
 function altyazi(K, S, t) {
   if (t >= S.cd0 && t < S.buldum - 0.05) return; const Ls = S.tl.lines; let l = null;
   for (let i = Ls.length - 1; i >= 0; i--) { const e = Math.min(Math.max(Ls[i].t1 + 0.3, Ls[i].t0 + 1.25), (Ls[i + 1]?.t0 ?? 1e9) - 0.04, i + 1 < Ls.length && Ls[i + 1].id === 'd3' ? S.cd0 : 1e9); if (t >= Ls[i].t0 - 0.04 && t < e) { l = { ...Ls[i], e }; break; } }

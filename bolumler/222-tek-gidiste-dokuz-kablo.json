@@ -68,7 +68,7 @@
     "id": "c3",
     "who": "necmi",
     "gap": 0.8,
-    "text": "O kadarı yeter. Dokuzunu da eşleştiririm.",
+    "text": "Mesai bitmek üzere. Bir kere gider gelirim; o kadarı yeter. Dokuzunu da eşleştiririm.",
     "rate": "-8%"
    },
    {
@@ -125,15 +125,15 @@
   "Necmi Bey dokuz kabloyu tek gidiş-dönüşle nasıl eşleştirir?"
  ],
  "cevapsiz": {
-  "kesim": 53.341,
-  "kart": 57.221,
+  "kesim": 56.608,
+  "kart": 60.488,
   "tarih": "2026-11-20"
  },
- "buldumSinir": 54,
+ "buldumSinir": 60,
  "denetim": {
   "surum": 2,
-  "sha": "05557b1d",
-  "tarih": "2026-12-29",
-  "not": "29 Ara: yeni tarz yeniden çekim; kareler gözle denetlendi, ilk izleyen gözü beş sorusu ve bağımsız göz denetimi uygulandı; ses dinlenmedi (kulak kontrolü kullanıcıda)"
+  "sha": "87935060",
+  "tarih": "2026-12-30",
+  "not": "30 Ara: tek gidiş dönüşün gerekçesi (mesai bitmek üzere)"
  }
 }
