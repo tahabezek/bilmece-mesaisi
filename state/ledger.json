@@ -1725,11 +1725,11 @@
     },
     "2026-12-31T17:00Z": {
       "episode": "226-on-iki-cekmece",
-      "status": "scheduled",
+      "status": "skipped",
       "at": "2026-12-29T21:52:35.704Z",
       "dueAt": "2026-12-31T17:00:00.000Z",
       "elle": true,
-      "note": "30 Ara: Buffer API kotası dolu olduğu için Buffer sitesinden elle kuruldu (10 MB altına yeniden sıkıştırılmış kopya yüklendi); postId yok"
+      "note": "31 Ara 18:50: kullanıcı isteğiyle yayından çekildi, Buffer taslaklarında duruyor; bu yuvaya kullanıcının hazırladığı başka video girecek"
     }
   }
 }
