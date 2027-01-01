@@ -1730,6 +1730,24 @@
       "dueAt": "2026-12-31T17:00:00.000Z",
       "elle": true,
       "note": "31 Ara 18:50: kullanıcı isteğiyle yayından çekildi, Buffer taslaklarında duruyor; bu yuvaya kullanıcının hazırladığı başka video girecek"
+    },
+    "2026-12-31T19:00Z": {
+      "episode": "322-yilin-son-hediyesi",
+      "status": "sent",
+      "at": "2026-12-31T18:47:07.535Z",
+      "dueAt": "2026-12-31T19:00:00.000Z",
+      "elle": true,
+      "note": "31 Ara 21:47: kullanıcı isteğiyle 22:00 TR'ye Buffer sitesinden elle kuruldu (API kotası bitti; 9,2 MB kopya); postId yok",
+      "link": "https://www.instagram.com/reel/Dhn7bPpqT8H/"
+    },
+    "2027-01-01T19:16Z": {
+      "episode": "231-tuhaf-zarlar",
+      "status": "sent",
+      "at": "2027-01-01T19:17:10.423Z",
+      "dueAt": "2027-01-01T19:16:00.000Z",
+      "elle": true,
+      "note": "1 Oca 22:14: kullanıcı isteğiyle Buffer sitesinden elle hemen yayınlandı (9,4 MB kopya); postId yok",
+      "link": "https://www.instagram.com/reel/Dhqh8fdzIGb/"
     }
   }
 }
