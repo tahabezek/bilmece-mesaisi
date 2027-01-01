@@ -1748,6 +1748,14 @@
       "elle": true,
       "note": "1 Oca 22:14: kullanıcı isteğiyle Buffer sitesinden elle hemen yayınlandı (9,4 MB kopya); postId yok",
       "link": "https://www.instagram.com/reel/Dhqh8fdzIGb/"
+    },
+    "2027-01-02T17:00Z": {
+      "episode": "213-yalan-soyleyen-laboratuvar",
+      "status": "scheduled",
+      "at": "2027-01-01T22:36:00.834Z",
+      "dueAt": "2027-01-02T17:00:00.000Z",
+      "elle": true,
+      "note": "2 Oca: kullanıcı isteğiyle 20:00 TR yuvasına Buffer sitesinden elle kuruldu (9,3 MB kopya); postId yok"
     }
   }
 }
